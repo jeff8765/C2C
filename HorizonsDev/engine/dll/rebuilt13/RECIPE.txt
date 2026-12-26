@@ -1,0 +1,5 @@
+rebuilt13 recipe (2026-11-20): rebuilt11 + Realistic Culture Spread softening from XML (defines HZ_RCS_COST_PERCENT, HZ_RCS_CITY_RING)
+base: the rebuilt11 state (engine/dll/rebuilt11/RECIPE.txt); rebuilt12's stranded memory is NOT in it
+then: python engine/apply_patches13culture.py --src=<copy>/Sources   (sha1 a69a008dc7269e60c9728308cf2fe847af405166; copy in scripts/)
+build: bash content/r10/engine/dll/rebuilt8-rc3/build8.sh 13 (FinalRelease, incremental in scratchpad c2cbuild8core, 28 min)
+result: see sha1.txt

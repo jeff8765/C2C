@@ -1,0 +1,102 @@
+PASS  A1 travel and light delay turns of all 12 ships at all 9 speeds, and the news turns at Normal (4 stages) and Snail (landfall, daughter world), equal plan\ships_r15.tsv (288 numbers)
+PASS  A2 stage offsets keep at least STAGE_MIN_GAP turns between stages at every speed: ULTRAFAST 0/2/5/9; BLITZ 0/4/10/18; NORMAL 0/8/20/35; LONG 0/16/40/70; EPIC 0/24/60/105; MARATHON 0/32/80/140; SNAIL 0/48/120/210; EONS 0/64/160/280; ETERNITY 0/80/200/350
+PASS  A3 HzVoyagesData has the 12 ships of the plan with the live Depart numbers (citizens 20/24/28/32/36/40, 10/12/12/14/16/18)
+PASS  B1 activation on the first pulse: v 1, t0 30, the halls found with launch turn = the LATEST turn whose year is <= the build year (7 -> 7, 10 -> 11 where turns share a year; unknown time -> 30), each marked seed
+PASS  B2 T and D fixed at launch from the speed (Normal: Alpha Centauri 25 / 1, Lalande 21185 20 / 1)
+PASS  B3 a hall that appears in an ACTIVE ledger: launch turn from its year, never later than the previous turn (built 12, seen 13 -> L 12; not a seed)
+PASS  B4 seeding asks the cities only once: a later pulse of the same players costs 60 engine calls
+PASS  C1 catch-up at activation (hall built turn 10, activated turn 60): stages 1-3 handled in ONE pulse, st 3
+PASS  C2 one marker only - the last (S3) in the capital; S1 and S2 never left behind
+PASS  C3 ONE summary message, no per-stage message, no world message to the rivals
+PASS  C4 the bursts of every stage passed, paid at once: (100 + 100 + 150) per mille x 100,000 = 35,000 beakers into the current research
+PASS  C5 the feast of landfall in the capital (20 x 100 / 100 turns)
+PASS  C6 stage 4 on its own news turn (71): the own message, a world line to the civilization that met us (1), none to the one that did not (2), one replay line; S4 replaces S3
+PASS  C7 nothing more after the last stage (no second burst, no message)
+PASS  C8 a ship launched in a running ledger: news of stages 1-4 on turns 22, 30, 42, 57 exactly
+PASS  C9 every changeHasBuilding of a marker went to player 0's capital or took one away: 4 gives, 3 removals
+PASS  D1 landfall marker in the capital (Old)
+PASS  D2 keep step (turn 48): the marker given to the new capital, the copy in the old one removed - exactly one
+PASS  D3a not a keep turn (51): nothing given back yet
+PASS  D3 keep step (turn 52): a lost marker given back, a wrong stage's marker taken away
+PASS  D4 no capital on a keep turn: nothing is given, nothing fails
+PASS  E1 an AI launches the cheapest ship whose technology it has held for AI_LAG (15) turns, on its own AI_PERIOD cadence: Lalande 21185 by player 1, first seen turn 3, launched turn 19
+PASS  E2 what Depart does: 10 citizens leave the largest city (60 -> 50), the food box halved (5000 -> 3000 of 6000), the hall rises there, the feast (20), 6000 culture to the owner, the ship made (world count 1) and killed with delay (True, -1), the live DV news only to civilizations that have met the launcher (0; not 2, who has not - patch 15.1 F6)
+PASS  E3 the gold price (production needed 24,000 x AI_GOLD_PERCENT 10 %%, DECISIONS_R15 20): 1,000,000 - 2,400
+PASS  E4 the ledger entry of the launch: L 19, ai 1, T 20, D 1
+PASS  E5 nothing of the human player was touched (no building, unit, gold or citizen change of player 0)
+PASS  E6 one AI player: at most AI_MAX_PER_TEAM (4) ships, at least AI_GAP (12) turns apart: [(19, 1, 'LALANDE_21185'), (59, 1, 'GLIESE_1061'), (71, 1, 'ALPHA_CENTAURI'), (83, 1, 'LUYTENS_STAR')]
+PASS  E7 no launch with a city too small (12 < 10 + 3) or a treasury too small (2,399 < 2,400)
+PASS  E8 ... and a launch once both are just enough
+PASS  E9 never for a team with a human seat: an AI on the human's team and a human seat under autoplay launch nothing
+PASS  E10 reserve: humanNeed 3, freeStars 4
+PASS  E11 with 4 free and a human needing 3, the AI takes ONE star (4 - 1 >= 3) and then stops
+PASS  E12 with 3 free and a human needing 3, no AI launch at all
+PASS  E13 seven AI teams with every technology, gold and citizens, 300 turns at Ultrafast: 8 launches; free stars never fall below what the human team still needs (lowest margin 0); 4 stars stay free
+PASS  E14 ... no AI team above AI_MAX_PER_TEAM
+PASS  F1 the hook put in twice: _RULES['landfall'] is HzVoyages' rule, the remembered original is round 8's own
+PASS  F2 activation records the teams that owned The Fleet Is Away: [2]
+PASS  F3 an 'old' team keeps round 8's flat timer (the original rule answers)
+PASS  F4 a new team without an arrival: False
+PASS  F5 a new team on the turn the word of its first arrival is home (L 10 + 25 + 1 = 36): True, whatever the pulse order
+PASS  F6 a damaged record: the rule gives round 8's answer
+PASS  F7 HzCrescendo without _RULES: the hook does nothing, nothing fails
+PASS  F8 _RULES without 'landfall': the hook does nothing
+PASS  F9 HzCrescendo absent (round 8 removed): the hook does nothing, the pulse still runs
+PASS  F10 after a reload the new copy's rule is in the dictionary and the remembered original is still round 8's (never the old copy's)
+PASS  G a record of another version: set aside under 'bad', a fresh record activated and seeded from the halls, the turn goes on
+PASS  G a record with a broken entry: set aside under 'bad', a fresh record activated and seeded from the halls, the turn goes on
+PASS  G not a dictionary at all: set aside under 'bad', a fresh record activated and seeded from the halls, the turn goes on
+PASS  H1 the owner is gone: the entry becomes an orphan (o = the turn it was found)
+PASS  H2 The Orphan Ship story for a civilization that had met the owner (true), not for one that had not
+PASS  H3 its landfall news is world news only (to 0 who met the owner, not to 2), no marker for anybody, no burst
+PASS  H4 the orphan's colony runs to its last stage (st 4) on world news alone; no error
+PASS  H5 a reused slot: the old part moves to 'gone' with its ship (an orphan), the new civilization starts fresh
+PASS  I1 no current research at the news: the burst waits in the record (due 100 per mille), nothing paid
+PASS  I2 paid on the next pulse with a research goal, x 1.5 with the Long Watch Receiver: 15,000
+PASS  I3 a huge cost (10^10 x 0.15): one payment never exceeds BURST_CAP (10^9)
+PASS  I4 ... and never pushes the engine's int progress past 2,000,000,000 (progress 1.9e9: 100,000,000 paid)
+PASS  J1 before any ship: every story rule answers False
+PASS  J2 under way: Two Skies and Wait true; Carrier not yet (2 x speed turns after launch = turn 3)
+PASS  J3 Carrier on turn 3
+PASS  J4 Shield: past 25 percent (ceil(25 x 0.25) = 7 turns after launch: turn 8, not 7)
+PASS  J5 Silence: the first ship past 55 percent (ceil(13.75) = 14 turns: turn 15)
+PASS  J6 First Light of Alpha Centauri: 90 percent of the way (23 turns) + 90 percent of the light time (1) = turn 25, before the word of landfall (27); not for another star; not for player 2
+PASS  J7 Rival Sail: player 0 has met 1, which has a ship (true); player 2 has met nobody (false)
+PASS  J8 Star Taken: team 0 holds Embryo Colonization and team 1 launched Lalande 21185 (true); team 2 holds nothing
+PASS  J9 Quiet Air from the word of landfall (27), not on the arrival itself (26)
+PASS  J10 Slow Conversation: two light times (2 x 1) after the word of landfall: turn 29, not 28
+PASS  J11 Wait false once the ship has arrived
+PASS  J12 an unknown trigger name: False, noted once
+PASS  J13 Last Ship once all twelve stars are in the ledger
+PASS  J14 storyCanDo through the trigger index (Carrier), and False for a broken argument
+PASS  J15 every LS / LP trigger of plan\events_r15.tsv that names hzVoyagesStory has a rule here
+PASS  K1 ledger(0): own / met / unknown, the stage whose news is home and the next news turn (the tab's rows)
+PASS  K2 an unknown owner is written with the UNKNOWN_KEY text
+PASS  K3 Book facts for player 0: own launch and landfall, the met rival's launch and landfall, nothing of the unknown power (4 clauses)
+PASS  K4 the BUG class: OnLoad and GameStart handlers, the Book source registered, the hook in, no tab without LO
+PASS  L1 an engine failure inside the pulse: False returned, the turn goes on, each failing step logged ONCE (['halls'])
+PASS  L2 pulse with a broken argument: False
+PASS  L3 every text key the module asked for is in the batch's GameText or a live key
+PASS  L4 cost: a whole game turn of 8 players with all twelve ships in ledgers (no news, no keep turn for most) needs 318 engine calls
+PASS  W1 removal: the wrappers answer False without the module (logged once each), the record stays in the save unread, round 8's Landfall rule is the file's own
+PASS  W2 installed again on turn 60: the record is found (t0 unchanged), stages 2 and 3 that came meanwhile are caught up in one pulse with one summary message
+PASS  W3 the wrapper of the stories passes through (Two Skies for player 0: True)
+PASS  W4 without SdToolKit: the pulse returns False and notes it once
+PASS  P15.1 F6a recipients of news naming player 1 (team 1): the met players 0 and 6 and the team mate 3; not the launcher, not 2 or 5 (never met team 1), not the dead 4: [0, 3, 6]
+PASS  P15.1 F6b a negative team hears nothing and asks nothing
+PASS  P15.1 F6c a real AI launch (player 1) when the human has NOT met it: its team mate 3 hears the departure, the human 0 and player 2 get no line (launches [(19, 1, 'LALANDE_21185')])
+interpreter: Python 2.4.1
+RESULT: 87 checks, 0 failed
+
+--- stderr of the module (first 40 lines) ---
+HzVoyages: the stored ledger was damaged or of another version - set aside under 'bad', a fresh one is seeded from the Departure Halls - not logged again
+HzVoyages: the stored ledger was damaged or of another version - set aside under 'bad', a fresh one is seeded from the Departure Halls - not logged again
+HzVoyages: the stored ledger was damaged or of another version - set aside under 'bad', a fresh one is seeded from the Departure Halls - not logged again
+HzVoyages: story: EVENTTRIGGER_HZ_LP_NOT_A_RULE calls hzVoyagesStory but has no rule in HzVoyages._STORIES - it never fires - not logged again
+HzVoyages: story failed (AttributeError: 'NoneType' object has no attribute 'eTrigger') - safe default used; further failures of it are not logged
+HzVoyages: halls failed (RuntimeError: fake failure in getBuildingCount) - safe default used; further failures of it are not logged
+HzVoyages: pulse failed (AttributeError: 'NoneType' object has no attribute 'ePlayer') - safe default used; further failures of it are not logged
+HzVoyages wrapper hzVoyagesPulse: HzVoyages could not be used - safe default; not logged again
+HzVoyages wrapper hzVoyagesStory: HzVoyages could not be used - safe default; not logged again
+HzVoyages: record (SdToolKit) failed (ImportError: No module named SdToolKit) - safe default used; further failures of it are not logged
+HzVoyages: SdToolKit unusable - the ledger cannot be kept - not logged again

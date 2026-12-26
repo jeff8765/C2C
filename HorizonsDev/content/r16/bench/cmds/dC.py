@@ -1,0 +1,6 @@
+execfile(os.path.join(os.path.dirname(cfg['scenario']), 'cmds', 'dlib.py'), globals())
+say("DIAL C turn %d: %s | M2 %s" % (GC.getGame().getGameTurn(), ship15(), mult("M2")))
+n = dialTo([0, 0, 0, 8])
+s = snap()
+say("DIAL -> mirrors (%d calls): %s | markers %s | M2 at once %s" % (n, s["beam"], s["markers"], s["M2"]))
+autoplay(3)

@@ -1,0 +1,777 @@
+====================================================================================================
+BUILDING_HZ_CULTURED_MEAT_VATS [Horizons_RS_CIV4Buildi] tech=TECH_BIOMATERIALS x89 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_HYDROPONICS_LAB or= live=staged
+   ConstructSound = AS2D_BUILD_GRANARY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_BIOMATERIALS
+   bPrereqPower = 1
+   iCost = 2005
+   iCostSizeModifier = 3
+   iCostCountModifier = 0
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 2
+   iHurryCostModifier = 100
+   YieldChanges: iYield=2
+   CommerceChanges: iCommerce=3
+   PrereqInCityBuildings: BuildingType=BUILDING_HYDROPONICS_LAB
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_CULTURED_MEAT iNumFreeBonuses=1
+   PropertyManipulators: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_WATER_POLLUTION iAmountPerTurn=3
+   STRATEGY: Produces Cultured Meat, which makes every connected city a little healthier. Build one early in a city that already has a hydroponics lab.
+====================================================================================================
+BUILDING_HZ_SUPERCONDUCTOR_WORKS [Horizons_RS_CIV4Buildi] tech=TECH_METAMATERIALS x94 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_FACTORY or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_METAMATERIALS
+   bPrereqPower = 1
+   iCost = 2505
+   iCostSizeModifier = 3
+   iCostCountModifier = 0
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 2
+   iHurryCostModifier = 100
+   YieldChanges: iYield=0 iYield=4
+   CommerceChanges: iCommerce=3
+   PrereqInCityBuildings: BuildingType=BUILDING_FACTORY
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_RT_SUPERCONDUCTORS iNumFreeBonuses=1
+   PropertyManipulators: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_AIR_POLLUTION iAmountPerTurn=5
+   STRATEGY: Produces Room-Temperature Superconductors for your Earth cities, unlocking the Lossless Power Grid and speeding up qubit fabrication. Needs a factory in the city.
+====================================================================================================
+BUILDING_HZ_QUBIT_FAB [Horizons_RS_CIV4Buildi] tech=TECH_QUANTUM_COMPUTING x107 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_QUANTUM_LAB or= live=staged
+   ConstructSound = AS2D_BUILD_LABORATORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_QUANTUM_COMPUTING
+   bPrereqPower = 1
+   iCost = 4315
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 100
+   CommerceChanges: iCommerce=3 iCommerce=4
+   PrereqInCityBuildings: BuildingType=BUILDING_QUANTUM_LAB
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_QUBIT_ARRAYS iNumFreeBonuses=1
+   BonusProductionModifiers: BonusType=BONUS_HZ_RT_SUPERCONDUCTORS iProductonModifier=25
+   STRATEGY: Produces Qubit Arrays, needed by the Quantum Data Centre. Builds faster where superconductors are available; requires a quantum lab.
+====================================================================================================
+BUILDING_HZ_MICROGRAVITY_FOUNDRY [Horizons_RS_CIV4Buildi] tech=TECH_LIQUID_METALS x100 obs= auto= disable= cats=CISLUNAR terr= repl= inCity=BUILDING_SPACE_COLONY_CISLUNAR or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_CISLUNAR
+   PrereqTech = TECH_LIQUID_METALS
+   iCost = 4555
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 8
+   YieldChanges: iYield=0 iYield=10
+   YieldModifiers: iYield=0 iYield=10
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_CISLUNAR
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_MICROGRAVITY_ALLOYS iNumFreeBonuses=1
+   STRATEGY: The first orbital factory: it boosts production in a cislunar colony and produces Microgravity Alloys, which other orbital works and Earth builders use to build faster.
+====================================================================================================
+BUILDING_HZ_ZBLAN_DRAWING_TOWER [Horizons_RS_CIV4Buildi] tech=TECH_AMPLIFIED_WAVELENGTHS x106 obs= auto= disable= cats=CISLUNAR terr= repl= inCity=BUILDING_SPACE_COLONY_CISLUNAR or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_CISLUNAR
+   PrereqTech = TECH_AMPLIFIED_WAVELENGTHS
+   iCost = 4855
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 8
+   CommerceChanges: iCommerce=10 iCommerce=25
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_CISLUNAR
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_ZBLAN_FIBER iNumFreeBonuses=1
+   STRATEGY: Adds research and gold to a cislunar colony and produces ZBLAN Optical Fiber. Ship it to Earth with an Orbital Fiber Receiving Depot to power the Photonic Backbone Exchange.
+====================================================================================================
+BUILDING_HZ_BIOREACTOR_MODULE [Horizons_RS_CIV4Buildi] tech=TECH_DESIGNER_MICROBIOLOGY x109 obs= auto= disable= cats=CISLUNAR terr= repl= inCity=BUILDING_SPACE_COLONY_CISLUNAR or= live=staged
+   ConstructSound = AS2D_BUILD_LABORATORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_CISLUNAR
+   PrereqTech = TECH_DESIGNER_MICROBIOLOGY
+   iCost = 4955
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iHealth = 2
+   iAsset = 8
+   CommerceChanges: iCommerce=0 iCommerce=20
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_CISLUNAR
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_ORBITAL_BIOLOGICS iNumFreeBonuses=1
+   STRATEGY: Improves health and research in a cislunar colony and produces Orbital Biologics, which keep connected cities healthier and can be shipped down to Earth clinics.
+====================================================================================================
+BUILDING_HZ_LIGHTSAIL_FILM_WORKS [Horizons_RS_CIV4Buildi] tech=TECH_PHOTONIC_SATELLITES x117 obs= auto= disable= cats=CISLUNAR terr= repl= inCity=BUILDING_HZ_MICROGRAVITY_FOUNDRY or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_CISLUNAR
+   PrereqTech = TECH_PHOTONIC_SATELLITES
+   iCost = 6555
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 8
+   YieldChanges: iYield=0 iYield=12
+   CommerceChanges: iCommerce=15
+   PrereqInCityBuildings: BuildingType=BUILDING_HZ_MICROGRAVITY_FOUNDRY
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_LIGHTSAIL_FILM iNumFreeBonuses=1
+   STRATEGY: Produces Lightsail Film for the Lightsail Courier Port. Must be built in a cislunar city that already has a Microgravity Alloy Foundry.
+====================================================================================================
+BUILDING_HZ_POLAR_ICE_MINE [Horizons_RS_CIV4Buildi] tech=TECH_LUNAR_COLONIZATION x101 obs= auto= disable= cats=LUNAR terr= repl= inCity=BUILDING_SPACE_COLONY_LUNAR_BASE or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_LUNAR
+   PrereqTech = TECH_LUNAR_COLONIZATION
+   iCost = 4555
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iHealth = 1
+   iAsset = 8
+   YieldChanges: iYield=4 iYield=6
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_LUNAR_BASE
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_WATER_ICE iNumFreeBonuses=1
+   STRATEGY: Gives a lunar colony a little food, production and health and produces Water Ice for its hydroponics. One is also needed before Venus can import ice.
+====================================================================================================
+BUILDING_HZ_REGOLITH_KILNS [Horizons_RS_CIV4Buildi] tech=TECH_LUNAR_MANUFACTURING x102 obs= auto= disable= cats=LUNAR terr= repl= inCity=BUILDING_SPACE_COLONY_LUNAR_BASE,BUILDING_FB4_REGOLITH_SINTER_WORKS or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_LUNAR
+   PrereqTech = TECH_LUNAR_MANUFACTURING
+   iCost = 4655
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 8
+   YieldChanges: iYield=0 iYield=10
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_LUNAR_BASE BuildingType=BUILDING_FB4_REGOLITH_SINTER_WORKS
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_SINTERED_REGOLITH iNumFreeBonuses=1
+   STRATEGY: Adds production to a lunar colony with a Regolith Sintering Works and produces Sintered Regolith, which unlocks the Regolith Print Yard.
+====================================================================================================
+BUILDING_HZ_DEUTERIUM_FRACTIONATOR [Horizons_RS_CIV4Buildi] tech=TECH_DEEP_SPACE_COLONIES x111 obs= auto= disable= cats=JOVIAN terr=JUPITER,SATURN,URANUS,NEPTUNE repl= inCity=BUILDING_FB5_AEROSTAT_ANCHORAGE or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_JOVIAN
+   PrereqOrTerrain: TerrainType=TERRAIN_JUPITER bPrereqTerrain=1 TerrainType=TERRAIN_SATURN bPrereqTerrain=1 TerrainType=TERRAIN_URANUS bPrereqTerrain=1 TerrainType=TERRAIN_NEPTUNE bPrereqTerrain=1
+   PrereqTech = TECH_DEEP_SPACE_COLONIES
+   iCost = 6355
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 8
+   YieldChanges: iYield=0 iYield=12
+   CommerceChanges: iCommerce=15
+   PrereqInCityBuildings: BuildingType=BUILDING_FB5_AEROSTAT_ANCHORAGE
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_DEUTERIUM iNumFreeBonuses=1
+   STRATEGY: Produces Deuterium in a colony floating on a gas giant that has an Aerostat Anchorage. Deuterium speeds the Diamond Rain Dredge and can be shipped to Earth to boost industry.
+====================================================================================================
+BUILDING_HZ_ICY_MOON_ICE_QUARRY [Horizons_RS_CIV4Buildi] tech=TECH_KUIPER_BELT_EXPLORATION x112 obs= auto= disable= cats=JOVIAN,TITANIC terr=TITAN,EUROPA,GANYMEDE,CALLISTO,ENCELADUS,UMBRIEL,TRITON repl= inCity= or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_JOVIAN MapCategoryType=MAPCATEGORY_TITANIC
+   PrereqOrTerrain: TerrainType=TERRAIN_TITAN bPrereqTerrain=1 TerrainType=TERRAIN_EUROPA bPrereqTerrain=1 TerrainType=TERRAIN_GANYMEDE bPrereqTerrain=1 TerrainType=TERRAIN_CALLISTO bPrereqTerrain=1 TerrainType=TERRAIN_ENCELADUS bPrereqTerrain=1 TerrainType=TERRAIN_UMBRIEL bPrereqTerrain=1 TerrainType=TERRAIN_TRITON bPrereqTerrain=1
+   PrereqTech = TECH_KUIPER_BELT_EXPLORATION
+   iCost = 6355
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 8
+   YieldChanges: iYield=4 iYield=10
+   CommerceChanges: iCommerce=10
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_WATER_ICE iNumFreeBonuses=1
+   STRATEGY: Gives a colony on an icy moon or on Titan food, production and gold and supplies it with Water Ice, so it can build an Ice-Fed Hydroponics Reservoir.
+====================================================================================================
+BUILDING_HZ_THOLIN_DUNE_HARVESTER [Horizons_RS_CIV4Buildi] tech=TECH_ABYSS_COLONIZATION x115 obs= auto= disable= cats=TITANIC terr=TITAN repl= inCity=BUILDING_SPACE_COLONY_TITAN_BASE or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_TITANIC
+   PrereqOrTerrain: TerrainType=TERRAIN_TITAN bPrereqTerrain=1
+   PrereqTech = TECH_ABYSS_COLONIZATION
+   iCost = 6455
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 8
+   YieldChanges: iYield=0 iYield=12
+   CommerceChanges: iCommerce=10
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_TITAN_BASE
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_THOLIN_POLYMERS iNumFreeBonuses=1
+   STRATEGY: Adds production and gold to a Titan colony and produces Tholin Polymers, which the Tholin Bioplastics Plant turns into industry.
+====================================================================================================
+BUILDING_HZ_NITROGEN_CONDENSERY [Horizons_RS_CIV4Buildi] tech=TECH_THERMAL_NEGATION x118 obs= auto= disable= cats=TITANIC terr= repl= inCity=BUILDING_SPACE_COLONY_TITAN_BASE,BUILDING_FB5_CRYOGENIC_CHEMISTRY_INSTITUTE or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_TITANIC
+   PrereqTech = TECH_THERMAL_NEGATION
+   iCost = 6655
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 8
+   YieldChanges: iYield=0 iYield=8
+   CommerceChanges: iCommerce=0 iCommerce=20
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_TITAN_BASE BuildingType=BUILDING_FB5_CRYOGENIC_CHEMISTRY_INSTITUTE
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_CRYOGENIC_NITROGEN iNumFreeBonuses=1
+   STRATEGY: Adds research to a Titan colony with a Cryogenic Chemistry Institute and produces Cryogenic Nitrogen, which feeds hydroponics and boosts the Tholin Bioplastics Plant.
+====================================================================================================
+BUILDING_HZ_DIAMOND_RAIN_DREDGE [Horizons_RS_CIV4Buildi] tech=TECH_ATOMIC_SCALE_ENGINEERING x126 obs= auto= disable= cats=JOVIAN terr=JUPITER,SATURN,URANUS,NEPTUNE repl= inCity=BUILDING_FB5_AEROSTAT_ANCHORAGE or= live=staged
+   ConstructSound = AS2D_BUILD_ACCELERATOR
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_JOVIAN
+   PrereqOrTerrain: TerrainType=TERRAIN_JUPITER bPrereqTerrain=1 TerrainType=TERRAIN_SATURN bPrereqTerrain=1 TerrainType=TERRAIN_URANUS bPrereqTerrain=1 TerrainType=TERRAIN_NEPTUNE bPrereqTerrain=1
+   PrereqTech = TECH_ATOMIC_SCALE_ENGINEERING
+   iCost = 12855
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 10
+   YieldChanges: iYield=0 iYield=20
+   CommerceChanges: iCommerce=40
+   PrereqInCityBuildings: BuildingType=BUILDING_FB5_AEROSTAT_ANCHORAGE
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_DEEP_DIAMOND iNumFreeBonuses=1
+   BonusYieldChanges: BonusType=BONUS_HZ_DEUTERIUM iYield=0 iYield=5
+   STRATEGY: A rich gas-giant industry that produces Deep-Atmosphere Diamond, making every connected city happier; works harder where deuterium is available. Needs an Aerostat Anchorage.
+====================================================================================================
+BUILDING_HZ_CORONAL_PLASMA_SIPHON [Horizons_RS_CIV4Buildi] tech=TECH_STAR_LIFTING x132 obs= auto= disable= cats=SOLAR_SYSTEM terr=SUN,MERCURY,INNER_SOLAR_SYSTEM repl= inCity=BUILDING_SPACE_COLONY_DEEP_SPACE or= live=staged
+   ConstructSound = AS2D_BUILD_ACCELERATOR
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain: TerrainType=TERRAIN_SUN bPrereqTerrain=1 TerrainType=TERRAIN_MERCURY bPrereqTerrain=1 TerrainType=TERRAIN_INNER_SOLAR_SYSTEM bPrereqTerrain=1
+   PrereqTech = TECH_STAR_LIFTING
+   iCost = 13155
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 12
+   YieldChanges: iYield=0 iYield=25
+   CommerceChanges: iCommerce=30
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_DEEP_SPACE
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_SOLAR_PLASMA iNumFreeBonuses=1
+   STRATEGY: The great industry of the inner system: build it in a deep-space colony close to the Sun or on Mercury to produce Lifted Solar Plasma for the Stellar Plasma Forge and for Earth.
+====================================================================================================
+BUILDING_HZ_ALLOY_DOWNPORT [Horizons_RS_CIV4Buildi] tech=TECH_ORBITAL_FLIGHT x108 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_COMMERCIAL_SPACEPORT or= live=staged
+   ConstructSound = AS2D_BUILD_HARBOR
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_ORBITAL_FLIGHT
+   bPrereqPower = 1
+   iCost = 4485
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 100
+   CommerceChanges: iCommerce=8
+   PrereqInCityBuildings: BuildingType=BUILDING_COMMERCIAL_SPACEPORT
+   PrereqAmountBuildings: BuildingType=BUILDING_HZ_MICROGRAVITY_FOUNDRY iNumBuildingNeeded=1
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_MICROGRAVITY_ALLOYS iNumFreeBonuses=1
+   STRATEGY: Brings Microgravity Alloys down to Earth once you own a Microgravity Alloy Foundry anywhere. Build it in a city with a Commercial Spaceport.
+====================================================================================================
+BUILDING_HZ_FIBER_RECEIVING_DEPOT [Horizons_RS_CIV4Buildi] tech=TECH_PLANETARY_ECONOMICS x108 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_COMMERCIAL_SPACEPORT or= live=staged
+   ConstructSound = AS2D_BUILD_HARBOR
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_PLANETARY_ECONOMICS
+   bPrereqPower = 1
+   iCost = 4485
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 100
+   CommerceChanges: iCommerce=8
+   PrereqInCityBuildings: BuildingType=BUILDING_COMMERCIAL_SPACEPORT
+   PrereqAmountBuildings: BuildingType=BUILDING_HZ_ZBLAN_DRAWING_TOWER iNumBuildingNeeded=1
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_ZBLAN_FIBER iNumFreeBonuses=1
+   STRATEGY: Brings ZBLAN Optical Fiber down to Earth once you own a ZBLAN Fiber Drawing Tower, opening the way to the Photonic Backbone Exchange. Needs a Commercial Spaceport.
+====================================================================================================
+BUILDING_HZ_BIOLOGICS_TERMINAL [Horizons_RS_CIV4Buildi] tech=TECH_PLANETARY_TRADE x111 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_COMMERCIAL_SPACEPORT or= live=staged
+   ConstructSound = AS2D_BUILD_HARBOR
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_PLANETARY_TRADE
+   bPrereqPower = 1
+   iCost = 5055
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 100
+   CommerceChanges: iCommerce=8
+   PrereqInCityBuildings: BuildingType=BUILDING_COMMERCIAL_SPACEPORT
+   PrereqAmountBuildings: BuildingType=BUILDING_HZ_BIOREACTOR_MODULE iNumBuildingNeeded=1
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_ORBITAL_BIOLOGICS iNumFreeBonuses=1
+   STRATEGY: Brings Orbital Biologics down to Earth once you own a Microgravity Bioreactor Module, making Earth cities healthier and allowing the Orbital Biologics Clinic.
+====================================================================================================
+BUILDING_HZ_DEUTERIUM_TERMINAL [Horizons_RS_CIV4Buildi] tech=TECH_HYPERMAGNETICS x112 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_COMMERCIAL_SPACEPORT or= live=staged
+   ConstructSound = AS2D_BUILD_HARBOR
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_HYPERMAGNETICS
+   bPrereqPower = 1
+   iCost = 5255
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 100
+   CommerceChanges: iCommerce=8
+   PrereqInCityBuildings: BuildingType=BUILDING_COMMERCIAL_SPACEPORT
+   PrereqAmountBuildings: BuildingType=BUILDING_HZ_DEUTERIUM_FRACTIONATOR iNumBuildingNeeded=1
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_DEUTERIUM iNumFreeBonuses=1
+   STRATEGY: Brings Deuterium to Earth once you own a Deuterium Fractionation Aerostat, which strengthens a Lossless Power Grid. Needs a Commercial Spaceport.
+====================================================================================================
+BUILDING_HZ_DIAMOND_EXCHANGE [Horizons_RS_CIV4Buildi] tech=TECH_FUSION_SPACECRAFT x126 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_STARPORT or= live=staged
+   ConstructSound = AS2D_BUILD_MARKETPLACE
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_FUSION_SPACECRAFT
+   bPrereqPower = 1
+   iCost = 9105
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 100
+   CommerceChanges: iCommerce=15
+   PrereqInCityBuildings: BuildingType=BUILDING_STARPORT
+   PrereqAmountBuildings: BuildingType=BUILDING_HZ_DIAMOND_RAIN_DREDGE iNumBuildingNeeded=1
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_DEEP_DIAMOND iNumFreeBonuses=1
+   STRATEGY: Brings Deep-Atmosphere Diamond to Earth once you own a Diamond Rain Dredge, making your Earth cities happier. Needs a Starport.
+====================================================================================================
+BUILDING_HZ_PLASMA_RECEIVING_STATION [Horizons_RS_CIV4Buildi] tech=TECH_ASTROENGINEERING x133 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_STARPORT or= live=staged
+   ConstructSound = AS2D_BUILD_ACCELERATOR
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_ASTROENGINEERING
+   bPrereqPower = 1
+   iCost = 11755
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 100
+   YieldChanges: iYield=0 iYield=10
+   CommerceChanges: iCommerce=10
+   PrereqInCityBuildings: BuildingType=BUILDING_STARPORT
+   PrereqAmountBuildings: BuildingType=BUILDING_HZ_CORONAL_PLASMA_SIPHON iNumBuildingNeeded=1
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_SOLAR_PLASMA iNumFreeBonuses=1
+   STRATEGY: Brings Lifted Solar Plasma to Earth once you own a Coronal Plasma Siphon, adding production to the receiving city. Needs a Starport.
+====================================================================================================
+BUILDING_HZ_VENUS_ICE_DOCK [Horizons_RS_CIV4Buildi] tech=TECH_LUNAR_TRADE x109 obs= auto= disable= cats=VENUSIAN terr= repl= inCity=BUILDING_SPACE_COLONY_VENUS or= live=staged
+   ConstructSound = AS2D_BUILD_HARBOR
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_VENUSIAN
+   PrereqTech = TECH_LUNAR_TRADE
+   iCost = 4755
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 6
+   CommerceChanges: iCommerce=10
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_VENUS
+   PrereqAmountBuildings: BuildingType=BUILDING_HZ_POLAR_ICE_MINE iNumBuildingNeeded=1
+   ExtraFreeBonuses: FreeBonus=BONUS_HZ_WATER_ICE iNumFreeBonuses=1
+   STRATEGY: Imports Water Ice into a Venus colony once you own a Polar Crater Ice Mine on the Moon, so the colony can build an Ice-Fed Hydroponics Reservoir.
+====================================================================================================
+BUILDING_HZ_ICE_HYDROPONICS_RESERVOIR [Horizons_RS_CIV4Buildi] tech=TECH_VERTICAL_FARMING x105 obs= auto= disable= cats=CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,TITANIC,SOLAR_SYSTEM terr= repl= inCity= or= live=staged
+   ConstructSound = AS2D_BUILD_GRANARY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_CISLUNAR MapCategoryType=MAPCATEGORY_LUNAR MapCategoryType=MAPCATEGORY_MARTIAN MapCategoryType=MAPCATEGORY_VENUSIAN MapCategoryType=MAPCATEGORY_JOVIAN MapCategoryType=MAPCATEGORY_TITANIC MapCategoryType=MAPCATEGORY_SOLAR_SYSTEM
+   PrereqTech = TECH_VERTICAL_FARMING
+   iCost = 4755
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iHealth = 1
+   iAsset = 6
+   YieldChanges: iYield=8
+   Bonus = BONUS_HZ_WATER_ICE
+   BonusYieldChanges: BonusType=BONUS_HZ_CRYOGENIC_NITROGEN iYield=3
+   BonusHealthChanges: BonusType=BONUS_HZ_ORBITAL_BIOLOGICS iHealthChange=1
+   STRATEGY: A food and health building for any space colony that has Water Ice. It grows even more food with Cryogenic Nitrogen and is healthier with Orbital Biologics.
+====================================================================================================
+BUILDING_HZ_REGOLITH_PRINT_YARD [Horizons_RS_CIV4Buildi] tech=TECH_AUTOMATED_URBANIZATION x104 obs= auto= disable= cats=LUNAR terr= repl= inCity=BUILDING_SPACE_COLONY_LUNAR_BASE or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_LUNAR
+   PrereqTech = TECH_AUTOMATED_URBANIZATION
+   iCost = 4655
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iHappiness = 1
+   iAsset = 8
+   YieldChanges: iYield=0 iYield=12
+   Bonus = BONUS_HZ_SINTERED_REGOLITH
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_LUNAR_BASE
+   STRATEGY: Adds production and a little happiness to a lunar colony that has Sintered Regolith. Pair it with the Sintered Regolith Kilns.
+====================================================================================================
+BUILDING_HZ_LIGHTSAIL_COURIER_PORT [Horizons_RS_CIV4Buildi] tech=TECH_ASTEROID_EXTRACTION x119 obs= auto= disable= cats=CISLUNAR terr= repl= inCity=BUILDING_SPACE_COLONY_CISLUNAR or= live=staged
+   ConstructSound = AS2D_BUILD_HARBOR
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_CISLUNAR
+   PrereqTech = TECH_ASTEROID_EXTRACTION
+   iCost = 6755
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iTradeRoutes = 2
+   iAsset = 8
+   CommerceChanges: iCommerce=20
+   Bonus = BONUS_HZ_LIGHTSAIL_FILM
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_CISLUNAR
+   BonusProductionModifiers: BonusType=BONUS_HZ_MICROGRAVITY_ALLOYS iProductonModifier=50
+   BonusCommercePercentChanges: BonusType=BONUS_HZ_ZBLAN_FIBER iCommercePercent=10
+   STRATEGY: Opens new trade routes and gold for a cislunar colony that has Lightsail Film. Builds faster with Microgravity Alloys and earns more gold with ZBLAN Optical Fiber.
+====================================================================================================
+BUILDING_HZ_THOLIN_BIOPLASTICS_PLANT [Horizons_RS_CIV4Buildi] tech=TECH_ANIMAMATERIALS x116 obs= auto= disable= cats=TITANIC terr= repl= inCity=BUILDING_SPACE_COLONY_TITAN_BASE or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_TITANIC
+   PrereqTech = TECH_ANIMAMATERIALS
+   iCost = 6555
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 8
+   YieldChanges: iYield=0 iYield=12
+   YieldModifiers: iYield=0 iYield=10
+   CommerceChanges: iCommerce=10
+   Bonus = BONUS_HZ_THOLIN_POLYMERS
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_TITAN_BASE
+   BonusYieldModifiers: BonusType=BONUS_HZ_CRYOGENIC_NITROGEN iYield=0 iYield=5
+   STRATEGY: A strong production building for a Titan colony that has Tholin Polymers. Works even better with Cryogenic Nitrogen.
+====================================================================================================
+BUILDING_HZ_DIAMOND_ANVIL_LAB [Horizons_RS_CIV4Buildi] tech=TECH_PLANET_CRACKING x130 obs= auto= disable= cats=JOVIAN terr=JUPITER,SATURN,URANUS,NEPTUNE repl= inCity= or= live=staged
+   ConstructSound = AS2D_BUILD_LABORATORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_JOVIAN
+   PrereqOrTerrain: TerrainType=TERRAIN_JUPITER bPrereqTerrain=1 TerrainType=TERRAIN_SATURN bPrereqTerrain=1 TerrainType=TERRAIN_URANUS bPrereqTerrain=1 TerrainType=TERRAIN_NEPTUNE bPrereqTerrain=1
+   PrereqTech = TECH_PLANET_CRACKING
+   iCost = 13055
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 10
+   CommerceChanges: iCommerce=0 iCommerce=60
+   CommerceModifiers: iCommerce=0 iCommerce=10
+   SpecialistCounts: SpecialistType=SPECIALIST_SCIENTIST iSpecialistCount=1
+   Bonus = BONUS_HZ_DEEP_DIAMOND
+   STRATEGY: A major research building for a giant-planet colony that has Deep-Atmosphere Diamond, with a resident scientist.
+====================================================================================================
+BUILDING_HZ_PLASMA_FORGE [Horizons_RS_CIV4Buildi] tech=TECH_ARTIFICIAL_STARS x134 obs= auto= disable= cats=SOLAR_SYSTEM terr= repl= inCity=BUILDING_SPACE_COLONY_DEEP_SPACE or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_SOLAR_SYSTEM
+   PrereqTech = TECH_ARTIFICIAL_STARS
+   iCost = 13255
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 10000
+   iConquestProb = 66
+   iAsset = 12
+   YieldChanges: iYield=0 iYield=30
+   YieldModifiers: iYield=0 iYield=20
+   Bonus = BONUS_HZ_SOLAR_PLASMA
+   PrereqInCityBuildings: BuildingType=BUILDING_SPACE_COLONY_DEEP_SPACE
+   STRATEGY: The strongest production building of the web, for a deep-space colony that has Lifted Solar Plasma. Build it in your main shipyards and megastructure builders.
+====================================================================================================
+BUILDING_HZ_LOSSLESS_POWER_GRID [Horizons_RS_CIV4Buildi] tech=TECH_WIRELESS_ELECTRICITY x105 obs= auto= disable= cats=EARTH terr= repl= inCity= or= live=staged
+   ConstructSound = AS2D_BUILD_FACTORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_WIRELESS_ELECTRICITY
+   bPrereqPower = 1
+   iCost = 3975
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 100
+   iMaintenanceModifier = -5
+   YieldChanges: iYield=0 iYield=4
+   YieldModifiers: iYield=0 iYield=5
+   Bonus = BONUS_HZ_RT_SUPERCONDUCTORS
+   BonusYieldModifiers: BonusType=BONUS_HZ_DEUTERIUM iYield=0 iYield=5
+   BonusProductionModifiers: BonusType=BONUS_HZ_MICROGRAVITY_ALLOYS iProductonModifier=25
+   STRATEGY: Raises production and lowers maintenance in Earth cities with Room-Temperature Superconductors. Fusion fuel from Deuterium raises its output further, and Microgravity Alloys speed its construction.
+====================================================================================================
+BUILDING_HZ_PHOTONIC_BACKBONE [Horizons_RS_CIV4Buildi] tech=TECH_CYBERSOCIAL_INTEGRATION x109 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_CLOUD_SERVER or= live=staged
+   ConstructSound = AS2D_BUILD_BROADCASTTOWER
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_CYBERSOCIAL_INTEGRATION
+   bPrereqPower = 1
+   iCost = 4655
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 100
+   CommerceChanges: iCommerce=5 iCommerce=10
+   CommerceModifiers: iCommerce=0 iCommerce=5
+   Bonus = BONUS_HZ_ZBLAN_FIBER
+   PrereqInCityBuildings: BuildingType=BUILDING_CLOUD_SERVER
+   STRATEGY: A research and gold building for Earth cities with a cloud server once ZBLAN Optical Fiber has been brought down from orbit.
+====================================================================================================
+BUILDING_HZ_BIOLOGICS_CLINIC [Horizons_RS_CIV4Buildi] tech=TECH_HOMO_SUPERIOR x112 obs= auto= disable= cats=EARTH terr= repl= inCity= or= live=staged
+   ConstructSound = AS2D_BUILD_LABORATORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_HOMO_SUPERIOR
+   bPrereqPower = 1
+   iCost = 5255
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 100
+   iHealth = 3
+   CommerceChanges: iCommerce=-5
+   SpecialistCounts: SpecialistType=SPECIALIST_DOCTOR iSpecialistCount=1
+   Bonus = BONUS_HZ_ORBITAL_BIOLOGICS
+   BonusHealthChanges: BonusType=BONUS_HZ_CULTURED_MEAT iHealthChange=1
+   PropertyManipulators: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_DISEASE iAmountPerTurn=-15
+   STRATEGY: A health building for Earth cities that receive Orbital Biologics, with a doctor and less disease. Healthier still where Cultured Meat is available.
+====================================================================================================
+BUILDING_HZ_QUANTUM_DATA_CENTRE [Horizons_RS_CIV4Buildi] tech=TECH_SIMULATED_REALITY x112 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_QUANTUM_LAB or= live=staged
+   ConstructSound = AS2D_BUILD_LABORATORY
+   fVisibilityPriority = 1
+   MapCategoryTypes: MapCategoryType=MAPCATEGORY_EARTH
+   PrereqTech = TECH_SIMULATED_REALITY
+   bPrereqPower = 1
+   iCost = 5255
+   iCostSizeModifier = 1
+   iCostCountModifier = 1
+   iCostMaterialsModifier = 1
+   iCostComplexityModifier = 1
+   iHurryCostModifier = 100
+   CommerceChanges: iCommerce=0 iCommerce=15 iCommerce=0 iCommerce=5
+   SpecialistCounts: SpecialistType=SPECIALIST_SCIENTIST iSpecialistCount=1
+   Bonus = BONUS_HZ_QUBIT_ARRAYS
+   PrereqInCityBuildings: BuildingType=BUILDING_QUANTUM_LAB
+   BonusCommercePercentChanges: BonusType=BONUS_HZ_RT_SUPERCONDUCTORS iCommercePercent=0 iCommercePercent=10
+   STRATEGY: A research and espionage building for Earth cities with a quantum lab and Qubit Arrays. Room-Temperature Superconductors raise its research further.
+
+
+######## referenced buildings
+BUILDING_CLOUD_SERVER [Regular_CIV4BuildingIn] tech=TECH_CLOUD_COMPUTING x89 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_COMPUTER_NETWORK or= live=1
+BUILDING_COMMERCIAL_SPACEPORT [Regular_CIV4BuildingIn] tech=TECH_COMMERCIAL_SPACEFLIGHT x93 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_COMMERCIAL_AIRPORT or= live=1
+BUILDING_FACTORY [Regular_CIV4BuildingIn] tech=TECH_ASSEMBLY_LINE x65 obs= auto= disable= cats=EARTH terr= repl= inCity= or= live=1
+BUILDING_FB4_REGOLITH_SINTER_WORKS [FutureBuildings4_CIV4B] tech=TECH_NANO_ARCHITECTURE x100 obs= auto= disable= cats=LUNAR terr= repl= inCity=BUILDING_SPACE_COLONY_LUNAR_BASE or= live=1
+BUILDING_FB5_AEROSTAT_ANCHORAGE [FutureBuildings5_CIV4B] tech=TECH_HYPERSONIC_FLIGHT x101 obs= auto= disable= cats=JOVIAN terr=JUPITER,SATURN,URANUS,NEPTUNE repl= inCity= or= live=1
+BUILDING_FB5_CRYOGENIC_CHEMISTRY_INSTITUTE [FutureBuildings5_CIV4B] tech=TECH_HYPOTHETICAL_BIOCHEMISTRY x109 obs= auto= disable= cats=TITANIC terr= repl= inCity= or= live=1
+BUILDING_HYDROPONICS_LAB [Regular_CIV4BuildingIn] tech=TECH_HYDROPONICS x81 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_LABORATORY,BUILDING_GREENHOUSE,BUILDING_WATER_PIPES or= live=1
+BUILDING_HZ_BIOREACTOR_MODULE [Horizons_RS_CIV4Buildi] tech=TECH_DESIGNER_MICROBIOLOGY x109 obs= auto= disable= cats=CISLUNAR terr= repl= inCity=BUILDING_SPACE_COLONY_CISLUNAR or= live=staged
+BUILDING_HZ_CORONAL_PLASMA_SIPHON [Horizons_RS_CIV4Buildi] tech=TECH_STAR_LIFTING x132 obs= auto= disable= cats=SOLAR_SYSTEM terr=SUN,MERCURY,INNER_SOLAR_SYSTEM repl= inCity=BUILDING_SPACE_COLONY_DEEP_SPACE or= live=staged
+BUILDING_HZ_DEUTERIUM_FRACTIONATOR [Horizons_RS_CIV4Buildi] tech=TECH_DEEP_SPACE_COLONIES x111 obs= auto= disable= cats=JOVIAN terr=JUPITER,SATURN,URANUS,NEPTUNE repl= inCity=BUILDING_FB5_AEROSTAT_ANCHORAGE or= live=staged
+BUILDING_HZ_DIAMOND_RAIN_DREDGE [Horizons_RS_CIV4Buildi] tech=TECH_ATOMIC_SCALE_ENGINEERING x126 obs= auto= disable= cats=JOVIAN terr=JUPITER,SATURN,URANUS,NEPTUNE repl= inCity=BUILDING_FB5_AEROSTAT_ANCHORAGE or= live=staged
+BUILDING_HZ_MICROGRAVITY_FOUNDRY [Horizons_RS_CIV4Buildi] tech=TECH_LIQUID_METALS x100 obs= auto= disable= cats=CISLUNAR terr= repl= inCity=BUILDING_SPACE_COLONY_CISLUNAR or= live=staged
+BUILDING_HZ_POLAR_ICE_MINE [Horizons_RS_CIV4Buildi] tech=TECH_LUNAR_COLONIZATION x101 obs= auto= disable= cats=LUNAR terr= repl= inCity=BUILDING_SPACE_COLONY_LUNAR_BASE or= live=staged
+BUILDING_HZ_ZBLAN_DRAWING_TOWER [Horizons_RS_CIV4Buildi] tech=TECH_AMPLIFIED_WAVELENGTHS x106 obs= auto= disable= cats=CISLUNAR terr= repl= inCity=BUILDING_SPACE_COLONY_CISLUNAR or= live=staged
+BUILDING_QUANTUM_LAB [Regular_CIV4BuildingIn] tech=TECH_QUANTUM_TELEPORTATION x92 obs= auto= disable= cats=EARTH terr= repl= inCity=BUILDING_UNIVERSITY or= live=1
+BUILDING_SPACE_COLONY_CISLUNAR [P2K_CIV4BuildingInfos.] tech=TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS x100 obs= auto=1 disable= cats=CISLUNAR terr= repl= inCity= or= live=0
+BUILDING_SPACE_COLONY_DEEP_SPACE [P2K_CIV4BuildingInfos.] tech=TECH_DEEP_SPACE_COLONIES x111 obs= auto=1 disable= cats=SOLAR_SYSTEM terr= repl= inCity= or= live=0
+BUILDING_SPACE_COLONY_LUNAR_BASE [P2K_CIV4BuildingInfos.] tech=TECH_LUNAR_COLONIZATION x101 obs= auto=1 disable= cats=LUNAR terr= repl= inCity= or= live=0
+BUILDING_SPACE_COLONY_TITAN_BASE [P2K_CIV4BuildingInfos.] tech=TECH_ABYSS_COLONIZATION x115 obs= auto=1 disable= cats=TITANIC terr= repl= inCity= or= live=0
+BUILDING_SPACE_COLONY_VENUS [P2K_CIV4BuildingInfos.] tech=TECH_PLANETARY_COLONIZATION x102 obs= auto=1 disable= cats=VENUSIAN terr= repl= inCity= or= live=0
+BUILDING_STARPORT [Regular_CIV4BuildingIn] tech=TECH_ASTROGATION_CONSTELLATION x114 obs= auto= disable= cats=EARTH terr= repl= inCity= or= live=1
+
+######## bonus web
+BONUS_HZ_CRYOGENIC_NITROGEN producers=['BUILDING_HZ_NITROGEN_CONDENSERY']
+      used by BUILDING_HZ_ICE_HYDROPONICS_RESERVOIR (BonusYieldChanges)
+      used by BUILDING_HZ_THOLIN_BIOPLASTICS_PLANT (BonusYieldModifiers)
+BONUS_HZ_CULTURED_MEAT producers=['BUILDING_HZ_CULTURED_MEAT_VATS']
+      used by BUILDING_HZ_BIOLOGICS_CLINIC (BonusHealthChanges)
+BONUS_HZ_DEEP_DIAMOND producers=['BUILDING_HZ_DIAMOND_RAIN_DREDGE', 'BUILDING_HZ_DIAMOND_EXCHANGE']
+      used by BUILDING_HZ_DIAMOND_ANVIL_LAB (AND-req)
+BONUS_HZ_DEUTERIUM producers=['BUILDING_HZ_DEUTERIUM_FRACTIONATOR', 'BUILDING_HZ_DEUTERIUM_TERMINAL']
+      used by BUILDING_HZ_DIAMOND_RAIN_DREDGE (BonusYieldChanges)
+      used by BUILDING_HZ_LOSSLESS_POWER_GRID (BonusYieldModifiers)
+BONUS_HZ_LIGHTSAIL_FILM producers=['BUILDING_HZ_LIGHTSAIL_FILM_WORKS']
+      used by BUILDING_HZ_LIGHTSAIL_COURIER_PORT (AND-req)
+BONUS_HZ_MICROGRAVITY_ALLOYS producers=['BUILDING_HZ_MICROGRAVITY_FOUNDRY', 'BUILDING_HZ_ALLOY_DOWNPORT']
+      used by BUILDING_HZ_LIGHTSAIL_COURIER_PORT (BonusProductionModifiers)
+      used by BUILDING_HZ_LOSSLESS_POWER_GRID (BonusProductionModifiers)
+BONUS_HZ_ORBITAL_BIOLOGICS producers=['BUILDING_HZ_BIOREACTOR_MODULE', 'BUILDING_HZ_BIOLOGICS_TERMINAL']
+      used by BUILDING_HZ_ICE_HYDROPONICS_RESERVOIR (BonusHealthChanges)
+      used by BUILDING_HZ_BIOLOGICS_CLINIC (AND-req)
+BONUS_HZ_QUBIT_ARRAYS producers=['BUILDING_HZ_QUBIT_FAB']
+      used by BUILDING_HZ_QUANTUM_DATA_CENTRE (AND-req)
+BONUS_HZ_RT_SUPERCONDUCTORS producers=['BUILDING_HZ_SUPERCONDUCTOR_WORKS']
+      used by BUILDING_HZ_QUBIT_FAB (BonusProductionModifiers)
+      used by BUILDING_HZ_LOSSLESS_POWER_GRID (AND-req)
+      used by BUILDING_HZ_QUANTUM_DATA_CENTRE (BonusCommercePercentChanges)
+BONUS_HZ_SINTERED_REGOLITH producers=['BUILDING_HZ_REGOLITH_KILNS']
+      used by BUILDING_HZ_REGOLITH_PRINT_YARD (AND-req)
+BONUS_HZ_SOLAR_PLASMA producers=['BUILDING_HZ_CORONAL_PLASMA_SIPHON', 'BUILDING_HZ_PLASMA_RECEIVING_STATION']
+      used by BUILDING_HZ_PLASMA_FORGE (AND-req)
+BONUS_HZ_THOLIN_POLYMERS producers=['BUILDING_HZ_THOLIN_DUNE_HARVESTER']
+      used by BUILDING_HZ_THOLIN_BIOPLASTICS_PLANT (AND-req)
+BONUS_HZ_WATER_ICE producers=['BUILDING_HZ_POLAR_ICE_MINE', 'BUILDING_HZ_ICY_MOON_ICE_QUARRY', 'BUILDING_HZ_VENUS_ICE_DOCK']
+      used by BUILDING_HZ_ICE_HYDROPONICS_RESERVOIR (AND-req)
+BONUS_HZ_ZBLAN_FIBER producers=['BUILDING_HZ_ZBLAN_DRAWING_TOWER', 'BUILDING_HZ_FIBER_RECEIVING_DEPOT']
+      used by BUILDING_HZ_LIGHTSAIL_COURIER_PORT (BonusCommercePercentChanges)
+      used by BUILDING_HZ_PHOTONIC_BACKBONE (AND-req)
+
+######## terrains
+TERRAIN_ASTEROID_SURFACE ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_BADLAND ['MAPCATEGORY_EARTH'] ['bFound']
+TERRAIN_BARREN ['MAPCATEGORY_EARTH'] ['bFound']
+TERRAIN_BRANESPACE ['MAPCATEGORY_HYPERSPACE'] ['bFound']
+TERRAIN_CALLISTO ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_CISLUNAR_SPACE ['MAPCATEGORY_CISLUNAR'] ['bFound']
+TERRAIN_COAST ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_COAST_DEEP ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_COAST_DEEP_POLAR ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_COAST_DEEP_TROPICAL ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_COAST_POLAR ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_COAST_TROPICAL ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_DESERT ['MAPCATEGORY_EARTH'] ['bFoundCoast', 'bFoundFreshWater']
+TERRAIN_DISTANT_COSMOS ['MAPCATEGORY_DISTANT'] ['bFound']
+TERRAIN_DISTANT_FUTURE ['MAPCATEGORY_HYPERSPACE'] ['bFound']
+TERRAIN_DISTANT_PAST ['MAPCATEGORY_HYPERSPACE'] ['bFound']
+TERRAIN_DUNES ['MAPCATEGORY_EARTH'] ['bFoundCoast', 'bFoundFreshWater']
+TERRAIN_ENCELADUS ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_EUROPA ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_GALACTIC_CORE ['MAPCATEGORY_GALACTIC', 'MAPCATEGORY_MILKY_WAY'] ['bFound']
+TERRAIN_GANYMEDE ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_GRASSLAND ['MAPCATEGORY_EARTH'] ['bFound']
+TERRAIN_GREEN_MARS ['MAPCATEGORY_MARTIAN'] ['bFound']
+TERRAIN_GREEN_MOON ['MAPCATEGORY_LUNAR'] ['bFound']
+TERRAIN_HILL [] []
+TERRAIN_HYPERSPACE ['MAPCATEGORY_HYPERSPACE'] ['bFound']
+TERRAIN_ICE ['MAPCATEGORY_EARTH'] ['bFoundCoast', 'bFoundFreshWater']
+TERRAIN_INFECTED_WATER [] []
+TERRAIN_INNER_SOLAR_SYSTEM ['MAPCATEGORY_SOLAR_SYSTEM'] ['bFound']
+TERRAIN_INTERGALACTIC_VOID ['MAPCATEGORY_UNIVERSAL'] ['bFound']
+TERRAIN_IO ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_JAGGED ['MAPCATEGORY_EARTH'] ['bFound']
+TERRAIN_JUPITER ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_KUIPER_BELT_OBJECT ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_LAKE ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_LAKE_SHORE ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_LAVA_OCEAN ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_AQUATIC', 'MAPCATEGORY_JOVIAN'] []
+TERRAIN_LOCAL_GROUP ['MAPCATEGORY_UNIVERSAL'] ['bFound']
+TERRAIN_LUNAR_DOME ['MAPCATEGORY_LUNAR'] ['bFound']
+TERRAIN_LUNAR_HIGHLAND ['MAPCATEGORY_LUNAR'] ['bFound']
+TERRAIN_LUNAR_MARE ['MAPCATEGORY_LUNAR'] ['bFound']
+TERRAIN_LUNAR_REGOLITH ['MAPCATEGORY_LUNAR'] ['bFound']
+TERRAIN_LUNAR_RILLE ['MAPCATEGORY_LUNAR'] ['bFound']
+TERRAIN_LUSH ['MAPCATEGORY_EARTH'] ['bFound']
+TERRAIN_MARSH ['MAPCATEGORY_EARTH'] ['bFoundCoast', 'bFoundFreshWater']
+TERRAIN_MARTIAN_BARREN ['MAPCATEGORY_MARTIAN'] ['bFound']
+TERRAIN_MARTIAN_DESERT ['MAPCATEGORY_MARTIAN'] ['bFoundCoast', 'bFoundFreshWater']
+TERRAIN_MARTIAN_DUNES ['MAPCATEGORY_MARTIAN'] ['bFoundCoast', 'bFoundFreshWater']
+TERRAIN_MARTIAN_ICE ['MAPCATEGORY_MARTIAN'] ['bFoundCoast', 'bFoundFreshWater']
+TERRAIN_MARTIAN_PERMAFROST ['MAPCATEGORY_MARTIAN'] ['bFound']
+TERRAIN_MARTIAN_PLAINS ['MAPCATEGORY_MARTIAN'] ['bFound']
+TERRAIN_MARTIAN_ROCKY ['MAPCATEGORY_MARTIAN'] ['bFound']
+TERRAIN_MERCURY ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_METHANE_OCEAN ['MAPCATEGORY_TITANIC', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_MILKY_WAY ['MAPCATEGORY_GALACTIC', 'MAPCATEGORY_MILKY_WAY'] ['bFound']
+TERRAIN_MUDDY ['MAPCATEGORY_EARTH'] ['bFoundCoast', 'bFoundFreshWater']
+TERRAIN_NEBULA ['MAPCATEGORY_GALACTIC', 'MAPCATEGORY_MILKY_WAY'] ['bFound']
+TERRAIN_NEPTUNE ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_NEUTRON_STAR ['MAPCATEGORY_GALACTIC', 'MAPCATEGORY_MILKY_WAY'] ['bFound']
+TERRAIN_NONE [] ['bFound']
+TERRAIN_OBSERVABLE_UNIVERSE ['MAPCATEGORY_UNIVERSAL'] ['bFound']
+TERRAIN_OCEAN ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_OCEAN_POLAR ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_OCEAN_TROPICAL ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_ORBIT ['MAPCATEGORY_CISLUNAR'] ['bFound']
+TERRAIN_ORION_ARM ['MAPCATEGORY_GALACTIC', 'MAPCATEGORY_MILKY_WAY'] ['bFound']
+TERRAIN_OUTER_SOLAR_SYSTEM ['MAPCATEGORY_SOLAR_SYSTEM'] ['bFound']
+TERRAIN_PEAK [] []
+TERRAIN_PERMAFROST ['MAPCATEGORY_EARTH'] ['bFound']
+TERRAIN_PLAGUED_WATER [] []
+TERRAIN_PLAINS ['MAPCATEGORY_EARTH'] ['bFound']
+TERRAIN_RED_DWARF ['MAPCATEGORY_GALACTIC', 'MAPCATEGORY_PLASMA'] ['bFound']
+TERRAIN_RED_GIANT ['MAPCATEGORY_GALACTIC', 'MAPCATEGORY_PLASMA'] ['bFound']
+TERRAIN_ROCKY ['MAPCATEGORY_EARTH'] ['bFound']
+TERRAIN_SALT_FLATS ['MAPCATEGORY_EARTH'] ['bFoundCoast', 'bFoundFreshWater']
+TERRAIN_SATURN ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_SCRUB ['MAPCATEGORY_EARTH'] ['bFound']
+TERRAIN_SEA ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_SEA_DEEP ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_SEA_DEEP_POLAR ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_SEA_DEEP_TROPICAL ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_SEA_POLAR ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_SEA_TROPICAL ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_STAR_CLUSTER ['MAPCATEGORY_GALACTIC', 'MAPCATEGORY_MILKY_WAY'] ['bFound']
+TERRAIN_SUBSURFACE_OCEAN ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_AQUATIC', 'MAPCATEGORY_SUBTERRANEAN', 'MAPCATEGORY_JOVIAN'] []
+TERRAIN_SUN ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_PLASMA'] []
+TERRAIN_SUN_LIKE_STAR ['MAPCATEGORY_GALACTIC', 'MAPCATEGORY_PLASMA'] ['bFound']
+TERRAIN_TAIGA ['MAPCATEGORY_EARTH'] ['bFound']
+TERRAIN_TITAN ['MAPCATEGORY_TITANIC'] ['bFound']
+TERRAIN_TRANSNEPTUNIAN_SPACE ['MAPCATEGORY_SOLAR_SYSTEM'] ['bFound']
+TERRAIN_TRANSTELLAR_SPACE ['MAPCATEGORY_GALACTIC', 'MAPCATEGORY_INTERSTELLAR'] ['bFound']
+TERRAIN_TRENCH ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_TRENCH_POLAR ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_TRENCH_TROPICAL ['MAPCATEGORY_EARTH', 'MAPCATEGORY_AQUATIC'] []
+TERRAIN_TRITON ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_TUNDRA ['MAPCATEGORY_EARTH'] ['bFound']
+TERRAIN_UMBRIEL ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_URANUS ['MAPCATEGORY_SOLAR_SYSTEM', 'MAPCATEGORY_JOVIAN'] ['bFound']
+TERRAIN_VENUS ['MAPCATEGORY_VENUSIAN'] ['bFound']
+TERRAIN_VENUS_HIGHLANDS ['MAPCATEGORY_VENUSIAN'] ['bFound']
+TERRAIN_VENUS_LOWLANDS ['MAPCATEGORY_VENUSIAN'] ['bFound']
+TERRAIN_VIRGO_SUPERCLUSTER ['MAPCATEGORY_UNIVERSAL'] ['bFound']

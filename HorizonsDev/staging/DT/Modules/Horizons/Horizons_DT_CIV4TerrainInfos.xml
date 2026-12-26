@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!-- Horizons module, batch DT (round 13 "Deep Time"): the exposed continental shelf of the Ice Age world (DECISIONS_R13 decision 7). Placed only by the C2C_Sol map script's glacial pass (batch DM) and by HzDeepTime.py; the thaw turns it back into coast. Flat land, 1 food 0 production 1 commerce (DECISIONS_R13 27: CvGame::normalizeRemoveBadTerrain needs food + production above 1 and normalizeAddGoodTerrain food of 4, so no start normaliser can choose it), movement 1; NO city may be founded on it (bFound 0, no coast / fresh-water found flags: DECISIONS_R13 21) - CvPlayer::canFound refuses it for the human, the AI's found values and every starting-plot search. No improvement lists it in TerrainMakesValid, no feature or bonus lists it; two spawn rules of batch WA list it (SPAWN_HZ_WOOLLY_RHINOCEROS, SPAWN_HZ_IRISH_ELK, restated in zDepend_Horizons_DT_CIV4SpawnInfos.xml, decision 17). Intended: poor land to walk, hunt and work, not to invest in. Element order as in XML/Schema/C2C_CIV4TerrainSchema.xml. -->
+<Civ4TerrainInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4TerrainSchema.xml">
+	<TerrainInfos>
+		<TerrainInfo>
+			<Type>TERRAIN_HZ_SHELF</Type>
+			<Description>TXT_KEY_TERRAIN_HZ_SHELF</Description>
+			<Civilopedia>TXT_KEY_TERRAIN_HZ_SHELF_PEDIA</Civilopedia>
+			<ArtDefineTag>ART_DEF_TERRAIN_HZ_SHELF</ArtDefineTag>
+			<Yields>
+				<iYield>1</iYield>
+				<iYield>0</iYield>
+				<iYield>1</iYield>
+			</Yields>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+			</MapCategoryTypes>
+			<bFound>0</bFound>
+			<iMovement>1</iMovement>
+			<Button>Art/Interface/Buttons/BaseTerrain/DuneGraben.dds</Button>
+			<WorldSoundscapeAudioScript>ASSS_PLAINS_SELECT_AMB</WorldSoundscapeAudioScript>
+		</TerrainInfo>
+	</TerrainInfos>
+</Civ4TerrainInfos>

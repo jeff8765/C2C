@@ -1,0 +1,103 @@
+type	name	src	yields	river	movement	defense	culture_distance	flags	climate	mapcat	theme
+TERRAIN_GRASSLAND	Grassland	core	2/0/0	0/0/0	1			bFound		EARTH	
+TERRAIN_LUSH	Lush	core	3/0/0	0/0/0	1			bFound		EARTH	reclaim
+TERRAIN_PLAINS	Plains	core	1/1/0	0/0/0	1			bFound		EARTH	
+TERRAIN_BARREN	Barren	core	0/0/0	0/0/0	1		2	bFound		EARTH	
+TERRAIN_ROCKY	Rocky	core	0/2/0	0/0/0	2	20	1	bFound		EARTH	
+TERRAIN_BADLAND	Badland	core	0/1/0	0/0/0	2	20	1	bFound		EARTH	
+TERRAIN_JAGGED	Jagged	core	0/1/0	0/0/0	2	20	2	bFound		EARTH	
+TERRAIN_DESERT	Desert	core	0/0/0	0/0/0	2		2	bFoundCoast bFoundFreshWater		EARTH	reclaim
+TERRAIN_SCRUB	Scrub	core	1/0/0	0/0/0	1	10	1	bFound		EARTH	
+TERRAIN_DUNES	Dunes	core	0/0/0	0/0/0	4	15	3	bFoundCoast bFoundFreshWater		EARTH	
+TERRAIN_SALT_FLATS	Salt Flats	core	0/0/0	0/0/0	1		2	bFoundCoast bFoundFreshWater		EARTH	
+TERRAIN_TAIGA	Taiga	core	1/0/0	0/0/0	2		1	bFound		EARTH	
+TERRAIN_TUNDRA	Tundra	core	0/0/0	0/0/0	3		2	bFound		EARTH	
+TERRAIN_PERMAFROST	Permafrost	core	0/0/0	0/0/0	3		3	bFound		EARTH	
+TERRAIN_ICE	Ice	core	0/0/0	0/0/0	4		4	bFoundCoast bFoundFreshWater		EARTH	
+TERRAIN_MARSH	Marsh	core	1/1/0	0/0/0	3	20	2	bFoundCoast bFoundFreshWater		EARTH	water
+TERRAIN_MUDDY	Muddy	core	1/1/0	0/0/0	2	10	1	bFoundCoast bFoundFreshWater		EARTH	
+TERRAIN_COAST	Coast	core	2/0/1	0/0/0	2	10	2		CLIMATE_ZONE_TEMPERATE	EARTH AQUATIC	
+TERRAIN_COAST_POLAR	Polar Coast	core	2/0/1	0/0/0	2	10	2		CLIMATE_ZONE_POLAR	EARTH AQUATIC	
+TERRAIN_COAST_TROPICAL	Tropical Coast	core	2/0/1	0/0/0	2	10	2		CLIMATE_ZONE_TROPICAL	EARTH AQUATIC	
+TERRAIN_OCEAN	Ocean	core	1/0/1	0/0/0	2		4		CLIMATE_ZONE_TEMPERATE	EARTH AQUATIC	
+TERRAIN_OCEAN_POLAR	Polar Ocean	core	1/0/1	0/0/0	2		4		CLIMATE_ZONE_POLAR	EARTH AQUATIC	
+TERRAIN_OCEAN_TROPICAL	Tropical Ocean	core	1/0/1	0/0/0	2		4		CLIMATE_ZONE_TROPICAL	EARTH AQUATIC	
+TERRAIN_SEA	Sea	core	1/0/1	0/0/0	2		3		CLIMATE_ZONE_TEMPERATE	EARTH AQUATIC	
+TERRAIN_SEA_POLAR	Polar Sea	core	1/0/1	0/0/0	2		3		CLIMATE_ZONE_POLAR	EARTH AQUATIC	
+TERRAIN_SEA_TROPICAL	Tropical Sea	core	1/0/1	0/0/0	2		3		CLIMATE_ZONE_TROPICAL	EARTH AQUATIC	
+TERRAIN_COAST_DEEP	Deep Coast	core	1/0/1	0/0/0	2		2		CLIMATE_ZONE_TEMPERATE	EARTH AQUATIC	
+TERRAIN_COAST_DEEP_POLAR	Polar Deep Coast	core	1/0/1	0/0/0	2		2		CLIMATE_ZONE_POLAR	EARTH AQUATIC	
+TERRAIN_COAST_DEEP_TROPICAL	Tropical Deep Coast	core	1/0/1	0/0/0	2		2		CLIMATE_ZONE_TROPICAL	EARTH AQUATIC	
+TERRAIN_SEA_DEEP	Deep Sea	core	1/0/1	0/0/0	2		3		CLIMATE_ZONE_TEMPERATE	EARTH AQUATIC	
+TERRAIN_SEA_DEEP_POLAR	Polar Deep Sea	core	1/0/1	0/0/0	2		3		CLIMATE_ZONE_POLAR	EARTH AQUATIC	
+TERRAIN_SEA_DEEP_TROPICAL	Tropical Deep Sea	core	1/0/1	0/0/0	2		3		CLIMATE_ZONE_TROPICAL	EARTH AQUATIC	
+TERRAIN_TRENCH	Oceanic Trench	core	1/0/1	0/0/0	2		4		CLIMATE_ZONE_TEMPERATE	EARTH AQUATIC	
+TERRAIN_TRENCH_POLAR	Polar Trench	core	1/0/1	0/0/0	2		4		CLIMATE_ZONE_POLAR	EARTH AQUATIC	
+TERRAIN_TRENCH_TROPICAL	Tropical Trench	core	1/0/1	0/0/0	2		4		CLIMATE_ZONE_TROPICAL	EARTH AQUATIC	
+TERRAIN_LAKE_SHORE	Freshwater Coast	core	3/0/1	0/0/0	2	10	1	bFreshWaterTerrain		EARTH AQUATIC	water
+TERRAIN_LAKE	Freshwater Sea	core	2/0/1	0/0/0	2		2	bFreshWaterTerrain		EARTH AQUATIC	water
+TERRAIN_INFECTED_WATER	Infected Water	core	-5/-5/-5	0/0/0	6		6				water
+TERRAIN_PLAGUED_WATER	Plagued Water	core	-10/-10/-10	0/0/0	20		6				water
+TERRAIN_PEAK	Peak	core	0/0/0	0/0/0	2		3				
+TERRAIN_HILL	Hill	core	0/0/0	0/0/0	1		1				
+TERRAIN_NONE	No terrain	core	0/0/0	0/0/0	1		20	bFound			
+TERRAIN_MERCURY	Mercury	module:Pepper2000	0/0/2	0/0/0	3		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_VENUS	Venus	module:Pepper2000	0/0/2	0/0/0	3		2	bFound		VENUSIAN	
+TERRAIN_VENUS_LOWLANDS	Venus Lowlands	module:Pepper2000	0/0/2	0/0/0	3		2	bFound		VENUSIAN	
+TERRAIN_VENUS_HIGHLANDS	Venus Highlands	module:Pepper2000	0/0/2	0/0/0	3		2	bFound		VENUSIAN	
+TERRAIN_ASTEROID_SURFACE	Asteroid Surface	module:Pepper2000	0/0/2	0/0/0	3		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_JUPITER	Jupiter	module:Pepper2000	0/0/2	0/0/0	3		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_IO	Io	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_GANYMEDE	Ganymede	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_EUROPA	Europa	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_CALLISTO	Callisto	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_SATURN	Saturn	module:Pepper2000	0/0/2	0/0/0	3		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_TITAN	Titan	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		TITANIC	
+TERRAIN_ENCELADUS	Enceladus	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_LAVA_OCEAN	Lava Ocean	module:Pepper2000	0/0/2	0/0/0	1		2			SOLAR_SYSTEM AQUATIC JOVIAN	
+TERRAIN_METHANE_OCEAN	Methane Ocean	module:Pepper2000	0/0/2	0/0/0	1		2			TITANIC AQUATIC	
+TERRAIN_SUBSURFACE_OCEAN	Subsurface Ocean	module:Pepper2000	0/0/2	0/0/0	1		2			SOLAR_SYSTEM AQUATIC SUBTERRANEAN JOVIAN	
+TERRAIN_URANUS	Uranus	module:Pepper2000	0/0/2	0/0/0	3		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_UMBRIEL	Umbriel	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_NEPTUNE	Neptune	module:Pepper2000	0/0/2	0/0/0	3		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_TRITON	Triton	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_KUIPER_BELT_OBJECT	Kuiper Belt Object	module:Pepper2000	0/0/2	0/0/0	3		2	bFound		SOLAR_SYSTEM JOVIAN	
+TERRAIN_SUN	Sun	module:Pepper2000	0/0/2	0/0/0	1		2	bImpassable		SOLAR_SYSTEM PLASMA	
+TERRAIN_INNER_SOLAR_SYSTEM	Inner Solar System	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		SOLAR_SYSTEM	
+TERRAIN_OUTER_SOLAR_SYSTEM	Outer Solar System	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		SOLAR_SYSTEM	
+TERRAIN_TRANSNEPTUNIAN_SPACE	Transneptunian Space	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		SOLAR_SYSTEM	
+TERRAIN_TRANSTELLAR_SPACE	Transtellar Space	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		GALACTIC INTERSTELLAR	
+TERRAIN_RED_DWARF	Red Dwarf	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		GALACTIC PLASMA	
+TERRAIN_SUN_LIKE_STAR	Sun-Like Star	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		GALACTIC PLASMA	
+TERRAIN_RED_GIANT	Red Giant	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		GALACTIC PLASMA	
+TERRAIN_ORION_ARM	Orion Arm	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		GALACTIC MILKY_WAY	
+TERRAIN_MILKY_WAY	Milky Way	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		GALACTIC MILKY_WAY	
+TERRAIN_NEUTRON_STAR	Neutron Star	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		GALACTIC MILKY_WAY	
+TERRAIN_NEBULA	Nebula	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		GALACTIC MILKY_WAY	
+TERRAIN_STAR_CLUSTER	Star Cluster	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		GALACTIC MILKY_WAY	
+TERRAIN_GALACTIC_CORE	Galactic Core	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		GALACTIC MILKY_WAY	
+TERRAIN_LOCAL_GROUP	Local Group	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		UNIVERSAL	
+TERRAIN_VIRGO_SUPERCLUSTER	Virgo Supercluster	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		UNIVERSAL	
+TERRAIN_OBSERVABLE_UNIVERSE	Observable Universe	module:Pepper2000	0/0/2	0/0/0	1		2	bFound		UNIVERSAL	
+TERRAIN_INTERGALACTIC_VOID	Intergalactic Void	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		UNIVERSAL	
+TERRAIN_DISTANT_COSMOS	Distant Cosmos	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		DISTANT	
+TERRAIN_HYPERSPACE	Hyperspace	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		HYPERSPACE	
+TERRAIN_DISTANT_PAST	Distant Past	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		HYPERSPACE	
+TERRAIN_DISTANT_FUTURE	Distant Future	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		HYPERSPACE	
+TERRAIN_BRANESPACE	Branespace	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		HYPERSPACE	
+TERRAIN_GREEN_MOON	Green Moon	module:Pepper2000	1/0/2	0/0/0	3		2	bFound		LUNAR	reclaim
+TERRAIN_GREEN_MARS	Green Mars	module:Pepper2000	1/0/2	0/0/0	3		2	bFound		MARTIAN	reclaim
+TERRAIN_ORBIT	Orbit	module:Pepper2000	0/0/1	0/0/0	1		3	bFound bImpassable		CISLUNAR	
+TERRAIN_CISLUNAR_SPACE	Cislunar Space	module:Pepper2000	0/0/1	0/0/0	1		2	bFound		CISLUNAR	
+TERRAIN_LUNAR_DOME	Lunar Dome	module:Pepper2000	0/0/2	0/0/0	2		3	bFound		LUNAR	
+TERRAIN_LUNAR_MARE	Lunar Mare	module:Pepper2000	0/0/2	0/0/0	1	25	3	bFound		LUNAR	
+TERRAIN_LUNAR_HIGHLAND	Lunar Highland	module:Pepper2000	0/0/2	0/0/0	2		3	bFound		LUNAR	
+TERRAIN_LUNAR_REGOLITH	Lunar Regolith	module:Pepper2000	0/0/2	0/0/0	1		3	bFound		LUNAR	
+TERRAIN_LUNAR_RILLE	Lunar Rille	module:Pepper2000	0/0/2	0/0/0	3	-25	3	bFound		LUNAR	
+TERRAIN_MARTIAN_ICE	Martian Ice	module:Pepper2000	0/0/2	0/0/0	4		3	bFoundCoast bFoundFreshWater		MARTIAN	
+TERRAIN_MARTIAN_PERMAFROST	Martian Permafrost	module:Pepper2000	0/0/2	0/0/0	3		2	bFound		MARTIAN	
+TERRAIN_MARTIAN_DESERT	Martian Desert	module:Pepper2000	0/0/2	0/0/0	3	-25	2	bFoundCoast bFoundFreshWater		MARTIAN	reclaim
+TERRAIN_MARTIAN_DUNES	Martian Dunes	module:Pepper2000	0/0/2	0/0/0	4		2	bFoundCoast bFoundFreshWater		MARTIAN	
+TERRAIN_MARTIAN_BARREN	Martian Barren	module:Pepper2000	0/0/2	0/0/0	1			bFound		MARTIAN	
+TERRAIN_MARTIAN_PLAINS	Martian Plains	module:Pepper2000	0/0/2	0/0/0	1			bFound		MARTIAN	
+TERRAIN_MARTIAN_ROCKY	Martian Rocky	module:Pepper2000	0/0/2	0/0/0	2	25		bFound		MARTIAN	

@@ -1,0 +1,29 @@
+﻿  tech unit: revert the core patch (the weave's script)
+    core tech file reverted by apply_core_patch_techs.py: its original, 1106602 bytes, sha256 009688077074; backup removed
+  font unit: GameFont.tga put back from the copy taken at install
+  font unit: GameFont_75.tga put back from the copy taken at install
+  core patch staging\LG\_work\apply_core_patch_lg.py: revert
+    mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+    Assets/Python/EntryPoints/CvRandomEventInterface.py: LG blocks removed
+        backup kept (it differs from the reverted file: other patches of the pack)
+    Assets/Python/Screens/Advisors/CvForeignAdvisor.py: LG blocks removed
+        backup kept (it differs from the reverted file: other patches of the pack)
+    Assets/Python/Screens/Advisors/CvCivicsScreen.py: LG blocks removed
+        backup kept (it differs from the reverted file: other patches of the pack)
+    Assets/Python/Contrib/HzTapestry.py: LG blocks removed
+  Assets\Python\Contrib\HzTapestry.py: byte-identical to before the test install
+  Assets\Python\EntryPoints\CvRandomEventInterface.py: byte-identical to before the test install
+  Assets\Python\Screens\Advisors\CvCivicsScreen.py: byte-identical to before the test install
+  Assets\Python\Screens\Advisors\CvForeignAdvisor.py: byte-identical to before the test install
+  Assets\XML\Technologies\CIV4TechInfos.xml: the revert left differences - RESTORED from the copy taken at install (now byte-identical)
+  Assets\XML\Technologies\CIV4TechInfos.xml.pre-horizons.bak: the revert left differences - RESTORED from the copy taken at install (now byte-identical)
+  Assets\res\Fonts\GameFont.tga: byte-identical to before the test install
+  Assets\res\Fonts\GameFont.tga.pre-horizons.bak: byte-identical to before the test install
+  Assets\res\Fonts\GameFont_75.tga: byte-identical to before the test install
+  Assets\res\Fonts\GameFont_75.tga.pre-horizons.bak: byte-identical to before the test install
+  tech unit: the round-8 module tech file is back (VERIFIED byte-identical)
+  tech unit: = the archived round-8 unit in tools/tech_units/r8 (module and core file): VERIFIED
+  core tech file: VERIFIED byte-identical to before the test install (1122932 bytes, sha256 9c28ee51c2d65b86)
+  GameFont.tga: VERIFIED byte-identical to before the test install (760787 bytes, sha256 fea99e2f82e65794)
+  GameFont_75.tga: VERIFIED byte-identical to before the test install (523924 bytes, sha256 627e0c9fdd00d5bc)
+test install removed: 1697 files, 0 empty art folders, 10 changed mod files checked

@@ -1,0 +1,39 @@
+# Round 10 "Strata": the plot-art models of the complementary improvements, read by make_layer_lsystem.py (version 2).
+# Filled by the model makers' hand-backs (CONTENT_PLAN_R10.md section 7). One row per model; several rows for the same
+# type + piece = era / art-style variants in one leaf (give each its era list). A row REPLACES the stand-in of that
+# piece (BAND) or of the whole Type (piece "-"). Empty table = every Type uses its stand-in.
+# Columns (tab-separated; "-" = not set):
+#   type       without the IMPROVEMENT_ prefix (e.g. SOLAR_PANELS)
+#   piece      "-" for a one-model home (NE NW CN CW CE); SW / S / SE for the three BAND pieces
+#   nif        model path as in an art define, e.g. Art/Structures/Improvements/Horizons/hz_solar_a1_sw.nif
+#   kfm        animation file or "-"
+#   scale      LSystem <Scale> or "-" (new models are built in world units: 1)
+#   translate  x,y in LSystem units (15 world units each) or "-" = the home's / piece's default
+#              (NE 4,4  NW -4,4  CN 0,4  CW -5,0  CE 5,0  SW -4,-4  S 0,-4  SE 4,-4)
+#   rotate     degrees or "-" (LSystem <Rotate> of the production's To; the first row of a piece decides)
+#   era        C2C_ERA_* list for this variant or "-" (all eras)
+#   source     who / which hand-back (free text)
+#   scalars    optional, extra ArtRef scalars, comma list (e.g. bForceGround:1,bZMode_Ground:1 - ONLY for flat ground decals;
+#              bZMode_Ground switches depth write / test off and breaks 3D models) or "-" = none (the default)
+type	piece	nif	kfm	scale	translate	rotate	era	source	scalars
+# --- group A, solar band (r10-art-a): ONE merged model per Type in TILE coordinates (origin = tile centre), translate 0,0, scale 1, never rotated - the three piece rows drew one piece per tile (goal ArtRef placed once)
+SOLAR_PANELS	-	Art/Terrain/Horizons/hz_impr_solar_panels/hz_impr_solar_panels_band.nif	-	1	0,0	-	-	r10-art-a merged band model in tile coordinates (one production, one ArtRef, bApplyRotation:0)	-
+HZ_PHOTOVOLTAIC_PARK	-	Art/Terrain/Horizons/hz_impr_photovoltaic_park/hz_impr_photovoltaic_park_band.nif	-	1	0,0	-	-	r10-art-a merged band model in tile coordinates (one production, one ArtRef, bApplyRotation:0)	-
+HZ_TANDEM_SOLAR_PARK	-	Art/Terrain/Horizons/hz_impr_tandem_solar_park/hz_impr_tandem_solar_park_band.nif	-	1	0,0	-	-	r10-art-a merged band model in tile coordinates (one production, one ArtRef, bApplyRotation:0)	-
+COLONY_SOLAR_ARRAY	-	Art/Terrain/Horizons/hz_impr_colony_solar_array/hz_impr_colony_solar_array_band.nif	-	1	0,0	-	-	r10-art-a merged band model in tile coordinates (one production, one ArtRef, bApplyRotation:0)	-
+HZ_RECTENNA_FIELD	-	Art/Terrain/Horizons/hz_impr_rectenna_field/hz_impr_rectenna_field_band.nif	-	1	0,0	-	-	r10-art-a merged band model in tile coordinates (one production, one ArtRef, bApplyRotation:0)	-
+# --- group E, compact works (r10-art-e, stage4\r10-art-e\HANDBACK.md section 3): scale 1 at the home, no rotation, no KFM
+ARCHEOLOGICAL_SITE	-	Art/Terrain/Horizons/hz_impr_archaeological_site/hz_impr_archaeological_site.nif	-	1	0,4	-	-	r10-art-e E1 (the live art define stays ForestPreserve.nif: the new model reaches the game only through this row)	-
+FOSSIL_DIG_SITE	-	Art/Terrain/Horizons/hz_impr_fossil_dig_site/hz_impr_fossil_dig_site.nif	-	1	0,4	-	-	r10-art-e E2 (the live art define stays ForestPreserve.nif: the new model reaches the game only through this row)	-
+HZ_WAYSIDE_SHRINE	-	Art/Terrain/Horizons/hz_impr_wayside_shrine/hz_impr_wayside_shrine.nif	-	1	0,4	-	-	r10-art-e E3	-
+HZ_WAYSIDE_INN	-	Art/Terrain/Horizons/hz_impr_wayside_inn/hz_impr_wayside_inn.nif	-	1	-4,4	-	-	r10-art-e E4	-
+HZ_PUMPJACK	-	Art/Terrain/Horizons/hz_impr_pumpjack/hz_impr_pumpjack.nif	-	1	5,0	-	-	r10-art-e E5 (static: no KFM)	-
+HZ_SEISMIC_SURVEY	-	Art/Terrain/Horizons/hz_impr_seismic_survey/hz_impr_seismic_survey.nif	-	1	5,0	-	-	r10-art-e E6	-
+HZ_CARBON_CAPTURE	-	Art/Terrain/Horizons/hz_impr_carbon_capture/hz_impr_carbon_capture.nif	-	1	4.8,0	-	-	r10-art-e E7 (34 wide: 4.8 keeps it inside the plot)	-
+HZ_AIRBORNE_WIND	-	Art/Terrain/Horizons/hz_impr_airborne_wind/hz_impr_airborne_wind.nif	-	1	-4,4	-	-	r10-art-e E8	-
+# --- r10-art-a handback section 0.3 (decision 37): new turbine / offshore turbine / well models (decision 40: their art defines are overridden - artdefine_overrides.tsv; the Windmill stays the live stone mill in every era)
+MODERN_WINDMILL	-	Art/Terrain/Horizons/hz_impr_wind_turbine/hz_impr_wind_turbine.nif	-	1	4,4	-	-	r10-art-a handback 0.3	-
+SEA_MILL	-	Art/Terrain/Horizons/hz_impr_offshore_turbine/hz_impr_offshore_turbine.nif	-	0.8	4,4	-	-	r10-art-a handback 0.3 (smaller than the farm, as the live 0.75 vs 1.0)	-
+HZ_OFFSHORE_WIND_FARM	-	Art/Terrain/Horizons/hz_impr_offshore_turbine/hz_impr_offshore_turbine.nif	-	1	4,4	-	-	r10-art-a handback 0.3	-
+GROUNDWATER_WELL	-	Art/Terrain/Horizons/hz_impr_groundwater_well/hz_impr_groundwater_well.nif	-	1	-5,0	-	-	r10-art-a handback 0.3 (centred model: the OilWell OVERRIDE does not apply)	-
+WINDMILL	-	Art/Structures/Improvements/WindMill/WindMill.nif	Art/Structures/Improvements/WindMill/WindMill.kfm	-	4,4	-	-	decision 40: the live stone windmill with its live KFM, every era (the era split never took effect; the turbine look belongs to the Modern Windmill)	-

@@ -1,0 +1,137 @@
+    base final: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\final_r11_2208
+    engine: rebuilt15-rc1 (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r12\engine\dll\rebuilt15-rc1\CvGameCoreDLL.dll)
+    |   backups/r8_state -> backups_r8_state
+    |   backups/r9_state -> backups_r9_state
+    |   backups/r10_state -> backups_r10_state
+    |   + 39 round-12 files (Config, the build schema); the governor installer in C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\pa1\sbx\HorizonsDev\governor
+    |   the game holds a test stage (VK VL): undone in the COPY from its manifest
+    |     36 files of the stage deleted from the copy, 0 watched files and the shared art define put back
+PASS  sandbox made
+PASS  the sandbox is the round-11 game (art define = the round-11 install's, no round-12 pack file)
+    Act I batches staged now: KA KB KT KS KE KP KX
+    |   final/Assets/Python/Contrib/HzAtlas.py: 1 line edited by strata_py_patch.py (as its apply does at install)
+    |   plot-art file generated from Assets/XML/Buildings/CIV4PlotLSystem.xml.pre-horizons.bak (sha256 e18e3b563e17): 1060044 bytes, 45 complementary Types drawn, 0 skipped; 42 models named
+    |   final/strata: the plot-art file names 42 models, 16 of them pack models - all in final/
+    |   art-define overrides (decision 40): 5 live art defines replaced by Horizons_GX_ArtOverrides_CIV4ArtDefines_Improvement.xml (from content\r10\engine\gfx\artdefine_overrides.tsv): ARCHEOLOGICAL_SITE, FOSSIL_DIG_SITE, GROUNDWATER_WELL, MODERN_WINDMILL, SEA_MILL
+    |   KFM rule (decision 40): 45 ArtRefs of the plot-art file, each with a KFM exactly when its art define has one (art-define overrides applied)
+    |   LG: final/Assets/Python/Contrib/HzTapestry.py: LG's two insertions applied (after DA's and BA's)
+    |   great-person names: 750 unique names, each with its name text and its _PEDIA text
+    | gathered 1080 files into C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\pa1\final_1\Assets
+PASS  gather --r12-acts=I exit 0
+    | MOVIE DEFINE: hz_sol_assembly: ART_DEF_MOVIE_HZ_SOL_ASSEMBLY is taken by sol_assembly - this splash is ART_DEF_MOVIE_HZ_SOL_ASSEMBLY_DC (the batch's MovieDefineTag must say so)
+    | packed: 3854 icons, 1040 splashes, 494 event pictures, 29 leader pictures, 20 flags, 112 alias pictures
+    | DXT pictures: 0 compressed, 1609 taken from the cache art\prod\.packcache
+    | religion buttons: 6 greyed _D twins
+PASS  pack (I) exit 0
+    final_all = a copy of the assembled final C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\asm12\final
+PASS  final_all carries the round-12 re-homes (3 files with "hz-rehome r12" marks)
+    [defines OFF] final_1 against the sandbox: files: 6607  {'same': 6375, 'CHANGE': 8, 'new': 224}  (same = size and time stamp of final
+PASS  [defines OFF] check with Act I in final/: exit 0
+    |   core tech file reverted by apply_core_patch_techs.py: its original, 1106602 bytes, sha256 009688077074; backup removed
+    | installed 232 files (0 mod files replaced with backup, 8 pack files refreshed)
+    | core patch LD (apply_core_patch_ld.py): already applied
+    | core patch AY (apply_core_patch_ay.py):
+    | core patch TX (apply_core_patch_tx.py):
+    | core patch DA (apply_core_patch_da.py):
+    | core patch BA (apply_core_patch_ba.py):
+    | core patch GX (apply_core_patch_gx.py):
+    | core patch GX (apply_core_patch_r10.py):
+    | core patch GU (apply_core_patch_gu.py):
+    | core patch LG (apply_core_patch_lg.py):
+    | core patch KA (apply_core_patch_r12.py):
+    | core patch KA (apply_core_patch_r12defs.py):
+    | Assets/XML/GlobalDefinesAlt.xml: switch OFF - nothing to apply
+    | core patch KP (apply_core_patch_kp.py):
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+PASS  [defines OFF] install Act I exit 0
+PASS  [defines OFF] tech unit r12, DLL = rebuilt15-rc1, KA schema patched
+PASS  [defines OFF] defines block in GlobalDefinesAlt.xml: absent (file untouched)
+      round 12 Act I: final/ carries KA KB KT KS KE KP KX; installed KA KB KT KS KE KP KX
+      round 12 Act II: final/ carries -; installed -
+      round 12 Act III: final/ carries -; installed -
+PASS  [defines OFF] check --deep after Act I: exit 0, every file same, no "!!!"
+PASS  [defines OFF] a second install: installed 0 files
+    |   tech unit preflight ok (scratch copy): check, apply, apply again, revert; 518 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 501 of them; core file 1106602 -> 1135164 bytes; every prerequisite resolves; revert = original bytes
+    |   module tech file Horizons_TX_CIV4TechInfos.xml replaced by the unit's (518 technologies)
+    |   core tech file patched (1135164 bytes, sha256 6c693afdeff9; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    |   tech unit swapped: r11 (518 technologies), core tech file sha 6c693afdeff9
+    | removed 26 files of batches KA KB KT KS KE KP KX, 85 art-define entries, 196 pictures (start a new game afterwards)
+    | NOTE: saves made while round 12 Act I was installed hold round-12 technology, building, build, improvement, feature and unit Types and CANNOT be loaded after this removal. Acts II (models) and III (the History screen) leave no Type in a save. Saves from before the round-12 install and new games are fine.
+PASS  [defines OFF] remove KA KB KT KS KE KP KX exit 0
+PASS  [defines OFF] round 11's unit, the DLL, the schema and GlobalDefinesAlt.xml back
+        ? Assets/Config/init.xml (same size, time 1794424333 -> 1796194008, not hashed on both sides)
+        ? Assets/CvGameCoreDLL.dll (same size, time 1795327847 -> 1796194008, not hashed on both sides)
+    fingerprint: added 0, removed 0, changed 0, unchanged 6692, touched (same bytes, other time) 5, time differs without a hash 2
+PASS  [defines OFF] fingerprint 0 / 0 / 0 after Act I out
+    [defines ON] final_1 against the sandbox: files: 6607  {'same': 6375, 'CHANGE': 8, 'new': 224}  (same = size and time stamp of final
+PASS  [defines ON] check with Act I in final/: exit 0
+    |   core tech file reverted by apply_core_patch_techs.py: its original, 1106602 bytes, sha256 009688077074; backup removed
+    | installed 232 files (0 mod files replaced with backup, 8 pack files refreshed)
+    | core patch LD (apply_core_patch_ld.py): already applied
+    | core patch AY (apply_core_patch_ay.py):
+    | core patch TX (apply_core_patch_tx.py):
+    | core patch DA (apply_core_patch_da.py):
+    | core patch BA (apply_core_patch_ba.py):
+    | core patch GX (apply_core_patch_gx.py):
+    | core patch GX (apply_core_patch_r10.py):
+    | core patch GU (apply_core_patch_gu.py):
+    | core patch LG (apply_core_patch_lg.py):
+    | core patch KA (apply_core_patch_r12.py):
+    | core patch KA (apply_core_patch_r12defs.py):
+    | Assets/XML/GlobalDefinesAlt.xml: patched (backup GlobalDefinesAlt.xml.pre-horizons.bak created; values from Assets\Modules\Horizons\Horizons_KA_GlobalDefines.xml)
+    | core patch KP (apply_core_patch_kp.py):
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+PASS  [defines ON] install Act I exit 0
+PASS  [defines ON] tech unit r12, DLL = rebuilt15-rc1, KA schema patched
+PASS  [defines ON] defines block in GlobalDefinesAlt.xml: present
+      round 12 Act I: final/ carries KA KB KT KS KE KP KX; installed KA KB KT KS KE KP KX
+      round 12 Act II: final/ carries -; installed -
+      round 12 Act III: final/ carries -; installed -
+PASS  [defines ON] check --deep after Act I: exit 0, every file same, no "!!!"
+PASS  [defines ON] a second install: installed 0 files
+    |   tech unit preflight ok (scratch copy): check, apply, apply again, revert; 518 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 501 of them; core file 1106602 -> 1135164 bytes; every prerequisite resolves; revert = original bytes
+    |   module tech file Horizons_TX_CIV4TechInfos.xml replaced by the unit's (518 technologies)
+    |   core tech file patched (1135164 bytes, sha256 6c693afdeff9; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    |   tech unit swapped: r11 (518 technologies), core tech file sha 6c693afdeff9
+    | removed 26 files of batches KA KB KT KS KE KP KX, 85 art-define entries, 196 pictures (start a new game afterwards)
+    | NOTE: saves made while round 12 Act I was installed hold round-12 technology, building, build, improvement, feature and unit Types and CANNOT be loaded after this removal. Acts II (models) and III (the History screen) leave no Type in a save. Saves from before the round-12 install and new games are fine.
+PASS  [defines ON] remove KA KB KT KS KE KP KX exit 0
+PASS  [defines ON] round 11's unit, the DLL, the schema and GlobalDefinesAlt.xml back
+        ? Assets/Config/init.xml (same size, time 1794424333 -> 1796194238, not hashed on both sides)
+        ? Assets/CvGameCoreDLL.dll (same size, time 1795327847 -> 1796194238, not hashed on both sides)
+    fingerprint: added 0, removed 0, changed 0, unchanged 6691, touched (same bytes, other time) 6, time differs without a hash 2
+PASS  [defines ON] fingerprint 0 / 0 / 0 after Act I out
+    final_all against the sandbox: files: 6648  {'same': 6375, 'CHANGE': 8, 'new': 265}  (same = size and time stamp of final
+PASS  check with the whole round in final/: exit 0
+    | Assets/Python/Contrib/DynamicCivNames.py  (LF)  unchanged
+    |     AP LEADER_HZ_TRUNG_TRAC               in block
+    |     AP LEADER_HZ_AMANIRENAS               in block
+    |     AQ LEADER_HZ_TAMAR                    in block
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6648 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install Acts I + II + III exit 0
+PASS  whole round: tech unit r12, DLL, schema, defines block, re-home marks in the game copy
+      round 12 Act I: final/ carries KA KB KT KS KE KP KX; installed KA KB KT KS KE KP KX
+      round 12 Act II: final/ carries VK VL; installed VK VL
+      round 12 Act III: final/ carries JK; installed JK
+PASS  check --deep after the whole round: exit 0, no "!!!"
+PASS  whole round, a second install: installed 0 files
+    installed round-12 batches before the removal: KA KB KT KS KE KP KX VK VL JK
+    |   XML/GameText/Modules/Horizons/Horizons_QG_CIV4GameText.xml: back as round 11 had it
+    | tech unit: the archived round-11 unit comes back (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\tools\tech_units\r11)
+    |   tech unit preflight ok (scratch copy): check, apply, apply again, revert; 518 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 501 of them; core file 1106602 -> 1135164 bytes; every prerequisite resolves; revert = original bytes
+    |   module tech file Horizons_TX_CIV4TechInfos.xml replaced by the unit's (518 technologies)
+    |   core tech file patched (1135164 bytes, sha256 6c693afdeff9; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    |   tech unit swapped: r11 (518 technologies), core tech file sha 6c693afdeff9
+    | removed 27 files of batches KA KB KT KS KE KP KX VK VL JK, 85 art-define entries, 197 pictures (start a new game afterwards)
+    | NOTE: saves made while round 12 Act I was installed hold round-12 technology, building, build, improvement, feature and unit Types and CANNOT be loaded after this removal. Acts II (models) and III (the History screen) leave no Type in a save. Saves from before the round-12 install and new games are fine.
+PASS  remove every round-12 batch exit 0
+        ? Assets/Config/init.xml (same size, time 1794424333 -> 1796194444, not hashed on both sides)
+        ? Assets/CvGameCoreDLL.dll (same size, time 1795327847 -> 1796194444, not hashed on both sides)
+    fingerprint: added 0, removed 0, changed 0, unchanged 6690, touched (same bytes, other time) 7, time differs without a hash 2
+PASS  fingerprint 0 / 0 / 0 after the whole round out
+PASS  the DLL, the schema and GlobalDefinesAlt.xml the start bytes
+
+ALL PASS

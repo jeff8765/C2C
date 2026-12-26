@@ -1,0 +1,29 @@
+FILE: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\PrivateMaps\Multimaps\MM_06_OUTER_SOLAR_SYSTEM.CivBeyondSwordWBSave
+grid 48x96 = 4608 plots; wrapX=1 wrapY=0
+plots written: 4608
+    TERRAIN_JUPITER                   140 plots  ptypes={'2': 140}  bbox x[17..30] y[11..20]  riverPlots=0 cities=0
+    TERRAIN_SATURN                    117 plots  ptypes={'2': 117}  bbox x[17..29] y[32..40]  riverPlots=0 cities=0
+    TERRAIN_URANUS                     96 plots  ptypes={'2': 96}  bbox x[18..29] y[53..60]  riverPlots=0 cities=0
+    TERRAIN_NEPTUNE                    96 plots  ptypes={'2': 96}  bbox x[18..29] y[73..80]  riverPlots=0 cities=0
+    TERRAIN_EUROPA                     36 plots  ptypes={'2': 36}  bbox x[8..13] y[9..14]  riverPlots=0 cities=0
+        bonuses : {'BONUS_EXTRATERRESTRIAL_MICROBES': 4}
+    TERRAIN_IO                         36 plots  ptypes={'2': 36}  bbox x[8..13] y[17..22]  riverPlots=0 cities=0
+    TERRAIN_ENCELADUS                  36 plots  ptypes={'2': 36}  bbox x[33..38] y[35..40]  riverPlots=0 cities=0
+        bonuses : {'BONUS_EXTRATERRESTRIAL_MICROBES': 5}
+    TERRAIN_GANYMEDE                   36 plots  ptypes={'2': 36}  bbox x[34..39] y[9..14]  riverPlots=0 cities=0
+    TERRAIN_CALLISTO                   36 plots  ptypes={'2': 36}  bbox x[34..39] y[17..22]  riverPlots=0 cities=0
+    TERRAIN_TRITON                     25 plots  ptypes={'2': 25}  bbox x[10..14] y[76..80]  riverPlots=0 cities=0
+    TERRAIN_UMBRIEL                    25 plots  ptypes={'2': 25}  bbox x[33..37] y[56..60]  riverPlots=0 cities=0
+    TERRAIN_TITAN                       4 plots  ptypes={'2': 4}  bbox x[13..14] y[39..40]  riverPlots=0 cities=0
+FILE: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\PublicMaps\SM - Standard_Solar_System_v10.CivBeyondSwordWBSave
+
+stderr: Traceback (most recent call last):
+  File "C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\99ec33f0-f481-442c-8b4b-f065fe5a7d13\scratchpad\mapfix\wb_census.py", line 25, in <module>
+    print("grid %dx%d = %d plots; wrapX=%s wrapY=%s" % (W, H, W * H, wrap.group(1), wrap.group(2)))
+        
+FILE: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\PublicMaps\SM - Snofru Duel16_V2.CivBeyondSwordWBSave
+
+stderr: Traceback (most recent call last):
+  File "C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\99ec33f0-f481-442c-8b4b-f065fe5a7d13\scratchpad\mapfix\wb_census.py", line 25, in <module>
+    print("grid %dx%d = %d plots; wrapX=%s wrapY=%s" % (W, H, W * H, wrap.group(1), wrap.group(2)))
+        

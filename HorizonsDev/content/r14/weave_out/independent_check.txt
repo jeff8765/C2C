@@ -1,0 +1,9 @@
+== round-14 weave dry run checked against the game as it is now
+method proof: pristine core + round 12's emitted patch + its TX = the live tree: YES (1484 techs, 0 differ)
+live tree 1484 techs, candidate 1596 (+112); round-14 techs in the candidate: 112 of 112
+reachability fixpoint: 1476 of 1476 enabled techs researchable
+live tree: 1364 of 1364 enabled techs researchable
+round-14 arrows (OR, into and out of the 112): spans 1 col: 159, 2 col: 4, 3 col: 1
+changes to existing techs: AND added (round 14) 73, AND removed 1, OR moved through a round-14 tech 24, OR taken over by round 14 24
+== findings (1)
+CHANGE TECH_HZ_RIVER_BASIN_PLANNING loses AND TECH_HZ_PERENNIAL_IRRIGATION (a frozen pack technology of an installed round)

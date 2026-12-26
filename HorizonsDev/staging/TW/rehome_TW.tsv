@@ -1,0 +1,5 @@
+type	kind	old_tech	new_tech	why
+BUILDING_SMOKE_SIGNALS	building	TECH_FIRE_MAKING	TECH_HZ_SIGNALING	Smoke signals are the very subject of Signaling (smoke, fire, drum and horn signals); Signaling sits right after Fire Making. rehome_check.py: column 10 -> 11, nothing stranded. VERDICT: SAFE-LATER
+BUILDING_SEAL_MAKER	building	TECH_MAIL	TECH_HZ_TOKENS_AND_SEALS	The seal maker is the craftsman of Tokens and Seals; seals are Mesopotamian, far older than the postal service of Mail. rehome_check.py: column 33 -> 25.5. VERDICT: SAFE-EARLIER
+BUILDING_FACTORY_TYPEWRITERS	building	TECH_MACHINE_TOOLS	TECH_HZ_TYPEWRITER	A typewriter factory is exactly the subject of Typewriter; its AND requirement Journalism stays. rehome_check.py: column 64 -> 66, Typewriters bonus available from 66 instead of 64, 0 newly stranded. VERDICT: SAFE-LATER
+BUILDING_HZ_WORLD_WIDE_WEB	building	TECH_KNOWLEDGE_MANAGEMENT	TECH_HZ_HYPERTEXT	The World Wide Web IS hypertext for everyone (1989-91), the plan's own note for Hypertext; named in the thread brief. rehome_check.py: column 89 -> 87.5. VERDICT: SAFE-EARLIER

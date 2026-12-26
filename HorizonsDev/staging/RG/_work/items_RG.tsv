@@ -1,0 +1,16 @@
+kind	type	name	tech	cost	cost_col	cats	summary
+REG	BUILDING_HZ_COLLEGIUM_SCHOLA	Collegium Schola	TECH_HZ_COLLEGIA	280	40	MAPCATEGORY_EARTH	+2 production, +1 gold, +1 culture, 1 Engineer slot, crime -3; trains the Fabri
+WW	BUILDING_HZ_PIAZZALE_CORPORAZIONI	Piazzale delle Corporazioni	TECH_HZ_COLLEGIA	1680	40	MAPCATEGORY_EARTH	+1 trade route, +25 percent trade route yield, +5 gold, +4 culture, +2 production, +1 happy, Great Merchant points, tourism 3; coastal, needs pop 6 and a Collegium Schola
+REG	BUILDING_HZ_STATE_ARSENAL	State Arsenal	TECH_HZ_ARSENAL_PRODUCTION	380	49	MAPCATEGORY_EARTH	+2 production, +20 percent production of ships, +10 percent military production, flammability +5 (once); coastal, needs a Shipyard, Drydock or Naval Yard
+REG	BUILDING_HZ_WEAVERS_COTTAGES	Weavers' Cottages	TECH_HZ_PUTTING_OUT_SYSTEM	380	49	MAPCATEGORY_EARTH	+2 production, +3 gold, +1 culture; needs wool, cotton, silk or flax
+WW	BUILDING_HZ_LAVENHAM_GUILDHALL	Lavenham Guildhall	TECH_HZ_PUTTING_OUT_SYSTEM	2280	49	MAPCATEGORY_EARTH	+2 happy, +6 gold, +6 culture (doubles), +10 percent production, Great Merchant points, tourism 4; needs pop 6 and Weavers' Cottages
+REG	BUILDING_HZ_MILL_VILLAGE	Mill Village	TECH_HZ_FACTORY_SYSTEM	580	60	MAPCATEGORY_EARTH	+3 production, +1 happy, crime -5
+WW	BUILDING_HZ_CROMFORD_MILL	Cromford Mill	TECH_HZ_FACTORY_SYSTEM	3480	60	MAPCATEGORY_EARTH	+25 percent production, +4 production, +4 gold, +2 research, Great Engineer points, tourism 2; needs a river, pop 7 and a Mill Village
+REG	BUILDING_HZ_TIME_STUDY_OFFICE	Time-Study Office	TECH_HZ_SCIENTIFIC_MANAGEMENT	870	70	MAPCATEGORY_EARTH	+10 percent production, +3 research, education 3
+NW	BUILDING_HZ_CAPSTONE_GUILD	Central Institute of Labour	TECH_HZ_SCIENTIFIC_MANAGEMENT	1740	70	MAPCATEGORY_EARTH	capstone: every Mill Village +3 gold, every Time-Study Office +3 research; Great Engineer points, education 14, Tradition of the Guild for units trained here; needs 2 Mill Villages and 2 Time-Study Offices
+REG	BUILDING_HZ_SAFETY_INSPECTORATE	Safety Inspectorate	TECH_HZ_OCCUPATIONAL_SAFETY	1685	85	MAPCATEGORY_EARTH	+2 health, +1 happy, +1 production, disease -5, flammability -10 (once)
+WW	BUILDING_HZ_INTERNATIONAL_LABOUR_OFFICE	International Labour Office	TECH_HZ_OCCUPATIONAL_SAFETY	10110	85	MAPCATEGORY_EARTH	+1 health and +1 happy in every city, +4 research, +6 culture, Great Statesman points, tourism 3; needs pop 10 and a Safety Inspectorate
+REG	BUILDING_HZ_TELEOPERATION_DECK	Teleoperation Deck	TECH_HZ_TELEROBOTICS	4655	109	MAPCATEGORY_CISLUNAR,MAPCATEGORY_SOLAR_SYSTEM	space: +8 production, +4 gold, +6 research, 1 Engineer slot
+REG	BUILDING_HZ_SUPERVISORY_CONTROL_ROOM	Supervisory Control Room	TECH_HZ_TELEROBOTICS	4655	109	MAPCATEGORY_CISLUNAR,MAPCATEGORY_SOLAR_SYSTEM	space: +4 production, +3 percent production, +12 research, 1 Scientist slot; needs a Teleoperation Deck
+UNIT	UNIT_HZ_FABRI	Fabri	TECH_HZ_COLLEGIA	200	40	MAPCATEGORY_EARTH	Worker x19 (90 hammers, work rate 150); Dog Worker x25 (120, 225); Road Builders x36 (170, 200); Assarters x48 (210, 240) -> Industrial Era Worker x75 (600, 300)
+UNIT	UNIT_HZ_TELEROBOTIC_ROVER	Telerobotic Rover	TECH_HZ_TELEROBOTICS	1600	109	MAPCATEGORY_LUNAR	Lunar Bulldozer x125 (1700 hammers, work rate 400, no upgrade); Lunar Worker x132 (2000, 500, needs a Lunar Droid Factory)

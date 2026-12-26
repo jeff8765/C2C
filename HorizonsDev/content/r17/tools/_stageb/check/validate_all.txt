@@ -1,0 +1,36 @@
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+---- summary ----
+files: 36  (BuildingArtInfo x11, BuildingInfo x11, HintInfo x1, NewConceptInfo x1, TEXT x12)
+new buildings: 326 (WW 63, NW 33, regular 230); events: 0; triggers: 0; text keys: 1026
+other staged batches read for cross-batch references: 284 (0 Types, 21408 text keys)
+round 17 (round 11 base): judged against the installed game (R11-BASE, hz_refs_r17.json); no planned technology (round 17); batches FP FQ FH FL FM FR FI FT FU FO FS FG; cut-off live column 0; 49 rules (validate_r11.py --rules)
+round 11 note: R11-SPACE BUILDING_HZ_GREENHOUSE_GAS_DESIGN_LAB lists the named world(s) MARTIAN (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SILICA_AEROGEL_WORKS lists the named world(s) MARTIAN (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_MARTIAN_EXTENSION_SERVICE lists the named world(s) MARTIAN (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_LICHEN_CRUST_NURSERY lists the named world(s) MARTIAN (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_MARTIAN_SOIL_SURVEY lists the named world(s) MARTIAN (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_EXOSPHERE_WATCH_STATION lists the named world(s) LUNAR (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_LUNAR_AIR_COMMISSION lists the named world(s) LUNAR (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_DRY_ICE_QUARRY lists the named world(s) VENUSIAN (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_CARBON_ICE_BURIAL_AUTHORITY lists the named world(s) VENUSIAN (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_COLD_TRAP_STATION lists the named world(s) LUNAR (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+part A: ERRORS 0, WARNINGS 0
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+round 17 note: R17-NEED FP: 35 plan rows, need 42 (cap 48), staged 42 (REG 29, NW 3, WW 10), rows met 35, owed 0
+round 17 note: R17-NEED FQ: 16 plan rows, need 22 (cap 25), staged 22 (REG 14, NW 3, WW 5), rows met 16, owed 0
+round 17 note: R17-NEED FH: 18 plan rows, need 24 (cap 27), staged 24 (REG 18, NW 0, WW 6), rows met 18, owed 0
+round 17 note: R17-NEED FL: 18 plan rows, need 25 (cap 28), staged 25 (REG 18, NW 1, WW 6), rows met 18, owed 0
+round 17 note: R17-NEED FM: 28 plan rows, need 38 (cap 43), staged 38 (REG 25, NW 6, WW 7), rows met 28, owed 0
+round 17 note: R17-NEED FR: 23 plan rows, need 27 (cap 31), staged 27 (REG 20, NW 2, WW 5), rows met 23, owed 0
+round 17 note: R17-NEED FI: 24 plan rows, need 29 (cap 33), staged 29 (REG 21, NW 2, WW 6), rows met 24, owed 0
+round 17 note: R17-NEED FT: 22 plan rows, need 28 (cap 32), staged 28 (REG 20, NW 1, WW 7), rows met 22, owed 0
+round 17 note: R17-NEED FU: 28 plan rows, need 30 (cap 34), staged 30 (REG 21, NW 5, WW 4), rows met 28, owed 0
+round 17 note: R17-NEED FO: 22 plan rows, need 23 (cap 26), staged 23 (REG 17, NW 1, WW 5), rows met 22, owed 0
+round 17 note: R17-NEED FS: 29 plan rows, need 38 (cap 43), staged 38 (REG 27, NW 9, WW 2), rows met 29, owed 0
+ERRORS: 0  WARNINGS: 0

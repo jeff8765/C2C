@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, round 11, batch RR: unit art defines. Every model, animation and shadow is a live one; new are the Type and the Button -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- Mobile Machine Shop: clone of ART_DEF_UNIT_AUTO_ELECTRICIAN (model Art/Units/auto_electrician/mercedes_wolf.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_MOBILE_MACHINE_SHOP</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_mobile_machine_shop.dds</Button>
+			<fScale>0.45</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/Units/auto_electrician/mercedes_wolf.nif</NIF>
+			<KFM>Art/Units/Tank/Tank.kfm</KFM>
+			<SHADERNIF>Art/Units/auto_electrician/mercedes_wolf.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/ModernArmorShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<TrailDefinition>
+				<Texture>Art/Shared/tanktread.dds</Texture>
+				<fWidth>0.8</fWidth>
+				<fLength>130.0</fLength>
+				<fTaper>0.0</fTaper>
+				<fFadeStartTime>0.2</fFadeStartTime>
+				<fFadeFalloff>0.35</fFadeFalloff>
+			</TrailDefinition>
+			<fBattleDistance>0.5</fBattleDistance>
+			<fRangedDeathTime>0.12</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>NONE</AudioRunTypeLoop>
+				<AudioRunTypeEnd>NONE</AudioRunTypeEnd>
+			</AudioRunSounds>
+			<SelectionSound>AS3D_UN_TANK_FORT</SelectionSound>
+			<ActionSound>AS3D_UN_TANK_FORT</ActionSound>
+		</UnitArtInfo>
+		<!-- Orbital Assembly Swarm: clone of ART_DEF_UNIT_MAGSAIL_SHIP (model Art/Units/FinalFrontier_ConstructionShip/ConstructionShip.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_ORBITAL_ASSEMBLY_SWARM</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_orbital_assembly_swarm.dds</Button>
+			<fScale>0.5</fScale>
+			<fInterfaceScale>.7</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_ConstructionShip/ConstructionShip.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_ConstructionShip/ConstructionShip.kfm</KFM>
+			<SHADERNIF>Art/Units/FinalFrontier_ConstructionShip/ConstructionShip_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/WorkboatShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>0.2</fBankRate>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_SPACESHIP_FORTIFY</SelectionSound>
+			<ActionSound>AS3D_UN_SPACESHIP_FORTIFY</ActionSound>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

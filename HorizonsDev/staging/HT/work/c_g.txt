@@ -1,0 +1,46 @@
+
+# EUROPEAN_EXTREMELY_LARGE_TELESCOPE [WW x88 EXOPLANET_DISCOVERY cost 11550 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; iConquestProb=100 ; Advisor=SCIENCE ; PrereqTech=T_EXOPLANET_DISCOVERY ; CommerceChanges=(-5 35) ; GlobalBuildingExtraCommerces=((OBSERVATORY (0 5))) ; PrereqInCityBuildings=(OBSERVATORY) ; 
+  ReplacementBuildings=(POLLUTION_BLACKENED_SKIES) ; costmods=3/0/2/2 ; 
+
+# SLOAN_DIGITAL_SKY_SURVEY [WW x89 SUPERSTRING_THEORY cost 12030 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; iConquestProb=100 ; Advisor=SCIENCE ; PrereqTech=T_SUPERSTRING_THEORY ; CommerceChanges=(-10 25) ; GlobalBuildingExtraCommerces=((PLANETARIUM (5))) ; PrereqInCityBuildings=(OBSERVATORY) ; 
+  ReplacementBuildings=(POLLUTION_BLACKENED_SKIES) ; costmods=2/0/1/2 ; 
+
+# RUDOLPHINE [WW x54 HELIOCENTRISM cost 2730 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; Advisor=SCIENCE ; PrereqTech=T_HELIOCENTRISM ; ObsoleteTech=T_RADAR ; iConquestProb=100 ; iHappiness=-2 ; CommerceChanges=(0 12 3) ; PrereqInCityBuildings=(OBSERVATORY) ; 
+  PrereqAmountBuildings=((OBSERVATORY 3)) ; ReplacementBuildings=(POLLUTION_BLACKENED_SKIES) ; iTradeRoutes=2 ; SpecialistCounts=((SP_SCIENTIST 2)) ; GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=2 ; 
+  iPrereqPopulation=7 ; PropertyManipulators=(( P_EDUCATION 15)) ; costmods=0/1/0/1 ; 
+
+# ASTRONOMICAL_DATABASE [REG x88 EXOPLANET_DISCOVERY cost 1925 live=True EARTH] Regular
+  Advisor=SCIENCE ; PrereqTech=T_EXOPLANET_DISCOVERY ; CommerceChanges=(-1 5 1) ; PrereqInCityBuildings=(UNIVERSITY PLANETARIUM) ; ReplacementBuildings=(POLLUTION_BLACKENED_SKIES) ; 
+  PropertyManipulators=(( P_EDUCATION 5)) ; costmods=1/0/1/2 ; 
+
+# NEUTRINO_OBSERVATORY [REG x91 IMAGINARY_PHYSICS cost 2205 live=True EARTH] Regular
+  Advisor=SCIENCE ; PrereqTech=T_IMAGINARY_PHYSICS ; CommerceChanges=(-5 8) ; TechCommerceChanges=((T_AMPLIFIED_WAVELENGTHS (0 900)) (T_OPTRONICS (0 1000))) ; PrereqInCityBuildings=(OBSERVATORY PHYSICS_LAB) ; 
+  ReplacementBuildings=(POLLUTION_BLACKENED_SKIES) ; costmods=3/0/2/2 ; 
+
+# KEPLER_SPACE_TELESCOPE [WW x88 EXOPLANET_DISCOVERY cost 11550 live=True EARTH] P2K
+  iMaxGlobalInstances=1 ; iConquestProb=100 ; Advisor=SCIENCE ; PrereqTech=T_EXOPLANET_DISCOVERY ; CommerceChanges=(-1 10 10) ; GlobalBuildingExtraCommerces=((JET_PROPULSION_LABORATORY (0 5))) ; 
+  PrereqAmountBuildings=((JET_PROPULSION_LABORATORY 1)) ; PropertyManipulators=(( P_EDUCATION 5)) ; 
+
+# JAMES_WEBB_SPACE_TELESCOPE [WW x88 EXOPLANET_DISCOVERY cost 11550 live=True EARTH] P2K
+  iMaxGlobalInstances=1 ; iConquestProb=100 ; Advisor=SCIENCE ; PrereqTech=T_EXOPLANET_DISCOVERY ; CommerceChanges=(-10 20) ; FreeBuilding=OBSERVATORY ; PrereqAmountBuildings=((JET_PROPULSION_LABORATORY 1)) ; 
+  PrereqInCityBuildings=(OBSERVATORY) ; ReplacementBuildings=(POLLUTION_BLACKENED_SKIES) ; PropertyManipulators=(( P_EDUCATION 10)) ; 
+
+# BUILDING_HUBBLE_SPACE_TELESCOPE NOT FOUND
+
+# GLOBAL_STOCK_EXCHANGE [WW x102 MEGACORPORATIONS cost 21150 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; Advisor=ECONOMY ; PrereqTech=T_MEGACORPORATIONS ; iPrereqPopulation=7 ; PrereqInCityBuildings=(STOCK_MARKET) ; iGlobalTradeRoutes=3 ; iAsset=7 ; Flavors=((F_GOLD 10)) ; iConquestProb=100 ; 
+  iHurryCostModifier=100 ; bNukeImmune=1 ; costmods=3/2/1/2 ; 
+
+# BUILDING_INTERNATIONAL_SPACE_STATION NOT FOUND
+
+# WIKIPEDIA [WW x90 ONLINE_COMMUNITY cost 12630 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; Advisor=SCIENCE ; PrereqTech=T_ONLINE_COMMUNITY ; iPrereqPopulation=7 ; Bonus=B_COMPUTERS ; PrereqAmountBuildings=((WIKIA 3)) ; PrereqInCityBuildings=(WIKIA) ; GreatPeopleUnitType=UNIT_SCIENTIST ; 
+  iGreatPeopleRateChange=1 ; iFreeTechs=1 ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; PropertyManipulators=(( P_EDUCATION 30)) ; bPrereqPower=1 ; costmods=0/0/0/2 ; 
+
+# TOKYO_SKY_TREE [WW x88 COMMUNICATION_NETWORKS cost 11550 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; Advisor=CULTURE ; PrereqTech=T_COMMUNICATION_NETWORKS ; Bonus=B_STEEL_WARES ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; 
+  iConquestProb=100 ; iAsset=10 ; CommerceModifiers=(0 0 25) ; BuildingHappinessChanges=((BROADCAST_TOWER 3) (COMMUNICATION_TOWER 3) (NETWORK_NODE 3)) ; PrereqInCityBuildings=(SKYSCRAPER) ; iLineOfSight=3 ; 
+  iPrereqPopulation=13 ; bPrereqPower=1 ; costmods=3/0/1/1 ; 

@@ -1,0 +1,17 @@
+$ python tools\test_stage.py status
+(exit 0)
+batches: KA KB KT KS KE KP KX VK VL JK
+state: complete
+files created: 270 (still present: 270)
+changed: Assets\Config\init.xml (as installed)
+changed: Assets\CvGameCoreDLL.dll (as installed)
+changed: Assets\CvGameCoreDLL.pdb (as installed)
+changed: Assets\Python\EntryPoints\CvRandomEventInterface.py (as installed)
+changed: Assets\Python\Screens\CvMainInterface.py (as installed)
+changed: Assets\XML\Schema\C2C_CIV4UnitSchema.xml (as installed)
+changed: Assets\XML\Technologies\CIV4TechInfos.xml (as installed)
+changed: Assets\XML\Technologies\CIV4TechInfos.xml.pre-horizons.bak (as installed)
+tech unit (weave output C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r12\weave\out):
+  installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+skyline (VK VL): Assets\Modules\Horizons\Horizons_CIV4ArtDefines_Building.xml as installed, 18 wonder models (BUILDING_HZ_CATALHOYUK, BUILDING_HZ_COLOSSUS_OF_DJEHUTIHOTEP, BUILDING_HZ_DOLNI_VESTONICE, BUILDING_HZ_GARDEN_OF_THUTMOSE, BUILDING_HZ_GREAT_BALL_COURT, BUILDING_HZ_LALIBELA_CHURCHES, BUILDING_HZ_NABTA_PLAYA, BUILDING_HZ_NEWGRANGE, BUILDING_HZ_PANTHEON, BUILDING_HZ_PILLARS_OF_ASHOKA, BUILDING_HZ_PYRAMIDS_OF_MEROE, BUILDING_HZ_STELAE_OF_AKSUM, BUILDING_HZ_STEP_PYRAMID, BUILDING_HZ_TOWER_OF_HERCULES, BUILDING_HZ_TOWER_OF_JERICHO, BUILDING_HZ_TOWER_OF_LONDON, BUILDING_HZ_TOWER_OF_THE_WINDS, BUILDING_HZ_VALLEY_OF_THE_TEMPLES)
+engine unit: rebuilt15-rc1 in use (sha1 0c6dca52a0e0); the stage asked for rebuilt15-rc1; before the stage: rebuilt14

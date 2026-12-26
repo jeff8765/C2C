@@ -1,0 +1,144 @@
+﻿FILE: C:\Users\jeffr\OneDrive\Documents\My Games\Beyond the Sword\Saves\WorldBuilder\WBQuickSave.CivBeyondSwordWBSave
+grid 124x200 = 24800 plots; wrapX=1 wrapY=0
+plots written: 24800
+
+PlotType legend: 0=PEAK 1=HILLS 2=LAND 3=OCEAN
+
+TERRAIN_OUTER_SOLAR_SYSTEM       1884 plots  ptypes={'2': 1884}  bbox x[0..123] y[92..113]  riverPlots=0 cities=0
+    features: {'FEATURE_ASTEROIDS': 116, 'FEATURE_PLANETARY_RING': 74, 'FEATURE_SMALL_MOON': 25}
+
+TERRAIN_TRANSTELLAR_SPACE        1732 plots  ptypes={'2': 1732}  bbox x[0..123] y[128..142]  riverPlots=0 cities=0
+    features: {'FEATURE_OORT_CLOUD': 124, 'FEATURE_DESERT_PLANET': 22, 'FEATURE_OCEAN_PLANET': 16, 'FEATURE_SUPER_EARTH': 12, 'FEATURE_MINI_NEPTUNE': 10, 'FEATURE_BROWN_DWARF': 8, 'FEATURE_HOT_JUPITER': 8, 'FEATURE_WHITE_DWARF': 8, 'FEATURE_CARBON_PLANET': 6, 'FEATURE_CHTHONIAN_PLANET': 3}
+    bonuses : {'BONUS_XENOFAUNA': 5, 'BONUS_XENOFLORA': 5}
+
+TERRAIN_TRANSNEPTUNIAN_SPACE     1686 plots  ptypes={'2': 1686}  bbox x[0..123] y[114..129]  riverPlots=0 cities=0
+    features: {'FEATURE_OORT_CLOUD': 124, 'FEATURE_ASTEROIDS': 91, 'FEATURE_SEDNOID': 11}
+    bonuses : {'BONUS_ORGANIC_VOLATILES': 1, 'BONUS_METALLIC_ASTEROID': 1}
+
+TERRAIN_ORION_ARM                1334 plots  ptypes={'2': 1334}  bbox x[0..123] y[143..153]  riverPlots=0 cities=0
+    features: {'FEATURE_BLUE_DWARF': 15, 'FEATURE_BLUE_SUPERGIANT': 6, 'FEATURE_BLACK_HOLE': 4}
+    bonuses : {'BONUS_ABANDONED_CIVILIZATION': 4}
+
+TERRAIN_CISLUNAR_SPACE           1184 plots  ptypes={'2': 1184}  bbox x[0..123] y[61..74]  riverPlots=0 cities=0
+
+TERRAIN_INNER_SOLAR_SYSTEM       1149 plots  ptypes={'2': 1149}  bbox x[0..123] y[75..110]  riverPlots=0 cities=0
+    features: {'FEATURE_ASTEROIDS': 119}
+
+TERRAIN_MILKY_WAY                1088 plots  ptypes={'2': 1088}  bbox x[0..123] y[154..164]  riverPlots=0 cities=0
+    features: {'FEATURE_BLUE_DWARF': 6, 'FEATURE_BLUE_SUPERGIANT': 2}
+    bonuses : {'BONUS_ABANDONED_CIVILIZATION': 8}
+
+TERRAIN_LOCAL_GROUP               868 plots  ptypes={'2': 868}  bbox x[0..123] y[165..171]  riverPlots=0 cities=0
+    features: {'FEATURE_DWARF_GALAXY': 30, 'FEATURE_GALAXY': 2}
+    bonuses : {'BONUS_ABANDONED_MEGASTRUCTURE': 2}
+
+TERRAIN_VIRGO_SUPERCLUSTER        868 plots  ptypes={'2': 868}  bbox x[0..123] y[172..178]  riverPlots=0 cities=0
+    features: {'FEATURE_DWARF_GALAXY': 133, 'FEATURE_GALAXY': 22}
+    bonuses : {'BONUS_ABANDONED_MEGASTRUCTURE': 22}
+
+TERRAIN_DISTANT_COSMOS            868 plots  ptypes={'2': 868}  bbox x[0..123] y[186..192]  riverPlots=0 cities=0
+    bonuses : {'BONUS_EXOTIC_LIFEFORMS': 30, 'BONUS_QUANTONIUM_CRYSTALS': 4}
+
+TERRAIN_HYPERSPACE                868 plots  ptypes={'2': 868}  bbox x[0..123] y[193..199]  riverPlots=0 cities=0
+
+TERRAIN_OBSERVABLE_UNIVERSE       502 plots  ptypes={'2': 502}  bbox x[0..123] y[179..185]  riverPlots=0 cities=0
+    features: {'FEATURE_QUASAR': 12}
+    bonuses : {'BONUS_EXOTIC_LIFEFORMS': 3}
+
+TERRAIN_ORBIT                     372 plots  ptypes={'2': 372}  bbox x[0..123] y[58..60]  riverPlots=0 cities=0
+
+TERRAIN_INTERGALACTIC_VOID        366 plots  ptypes={'2': 366}  bbox x[0..123] y[180..185]  riverPlots=0 cities=0
+
+TERRAIN_LUNAR_REGOLITH            282 plots  ptypes={'2': 278, '1': 4}  bbox x[26..96] y[65..70]  riverPlots=0 cities=0
+    features: {'FEATURE_CRATER_SMALL': 8, 'FEATURE_CRATER_MEDIUM': 4, 'FEATURE_CRATER_LARGE': 2}
+    bonuses : {'BONUS_IRON_ORE': 1}
+
+TERRAIN_GALACTIC_CORE             235 plots  ptypes={'2': 235}  bbox x[35..87] y[157..161]  riverPlots=0 cities=0
+    features: {'FEATURE_BLUE_SUPERGIANT': 10, 'FEATURE_BLACK_HOLE': 8, 'FEATURE_BLUE_DWARF': 6, 'FEATURE_SUPERMASSIVE_BLACK_HOLE': 1}
+
+TERRAIN_VENUS                     218 plots  ptypes={'2': 218}  bbox x[36..70] y[78..88]  riverPlots=0 cities=0
+
+TERRAIN_JUPITER                   212 plots  ptypes={'2': 212}  bbox x[7..44] y[100..105]  riverPlots=0 cities=0
+
+TERRAIN_SATURN                    188 plots  ptypes={'2': 188}  bbox x[51..84] y[100..105]  riverPlots=0 cities=0
+
+TERRAIN_MARTIAN_PLAINS            167 plots  ptypes={'2': 116, '1': 44, '0': 7}  bbox x[77..116] y[79..87]  riverPlots=0 cities=0
+    bonuses : {'BONUS_MARTIAN_BLUEBERRIES': 6}
+
+TERRAIN_LUNAR_RILLE               130 plots  ptypes={'2': 107, '1': 23}  bbox x[29..93] y[64..71]  riverPlots=0 cities=0
+    bonuses : {'BONUS_HELIUM_3': 8, 'BONUS_CARBON_DIOXIDE_ICE': 4, 'BONUS_TITANIUM_ORE': 2}
+
+TERRAIN_MARTIAN_BARREN            100 plots  ptypes={'2': 89, '1': 11}  bbox x[77..120] y[79..87]  riverPlots=0 cities=0
+    bonuses : {'BONUS_MARTIAN_BLUEBERRIES': 2}
+
+TERRAIN_TITAN                      84 plots  ptypes={'2': 63, '1': 21}  bbox x[56..79] y[107..110]  riverPlots=0 cities=0
+    bonuses : {'BONUS_EXTRATERRESTRIAL_MICROBES': 2}
+
+TERRAIN_SUN                        78 plots  ptypes={'2': 78}  bbox x[7..16] y[79..87]  riverPlots=0 cities=0
+
+TERRAIN_VENUS_LOWLANDS             78 plots  ptypes={'2': 77, '1': 1}  bbox x[38..68] y[79..87]  riverPlots=0 cities=0
+
+TERRAIN_MARTIAN_ICE                76 plots  ptypes={'2': 67, '1': 9}  bbox x[80..117] y[78..88]  riverPlots=0 cities=0
+
+TERRAIN_VENUS_HIGHLANDS            73 plots  ptypes={'1': 71, '2': 2}  bbox x[38..67] y[79..87]  riverPlots=0 cities=0
+
+TERRAIN_LUNAR_HIGHLAND             68 plots  ptypes={'1': 68}  bbox x[37..87] y[65..70]  riverPlots=0 cities=0
+    bonuses : {'BONUS_IRON_ORE': 5, 'BONUS_TITANIUM_ORE': 4, 'BONUS_BAUXITE_ORE': 2}
+
+TERRAIN_URANUS                     56 plots  ptypes={'2': 56}  bbox x[91..102] y[100..105]  riverPlots=0 cities=0
+
+TERRAIN_NEPTUNE                    56 plots  ptypes={'2': 56}  bbox x[109..120] y[100..105]  riverPlots=0 cities=0
+
+TERRAIN_KUIPER_BELT_OBJECT         54 plots  ptypes={'2': 54}  bbox x[10..122] y[113..126]  riverPlots=0 cities=0
+    bonuses : {'BONUS_METALLIC_ASTEROID': 11, 'BONUS_ORGANIC_VOLATILES': 8}
+
+TERRAIN_CALLISTO                   52 plots  ptypes={'2': 37, '1': 15}  bbox x[12..25] y[107..110]  riverPlots=0 cities=0
+
+TERRAIN_GANYMEDE                   52 plots  ptypes={'2': 40, '1': 12}  bbox x[26..39] y[95..98]  riverPlots=0 cities=0
+
+TERRAIN_SUN_LIKE_STAR              50 plots  ptypes={'2': 50}  bbox x[8..120] y[131..139]  riverPlots=0 cities=0
+
+TERRAIN_LUNAR_MARE                 50 plots  ptypes={'2': 50}  bbox x[38..86] y[65..70]  riverPlots=0 cities=0
+
+TERRAIN_MARTIAN_DESERT             49 plots  ptypes={'2': 37, '1': 12}  bbox x[86..118] y[79..87]  riverPlots=0 cities=0
+    bonuses : {'BONUS_MARTIAN_BLUEBERRIES': 4}
+
+TERRAIN_MERCURY                    45 plots  ptypes={'2': 31, '1': 14}  bbox x[23..29] y[80..86]  riverPlots=0 cities=0
+
+TERRAIN_STAR_CLUSTER               43 plots  ptypes={'2': 43}  bbox x[12..123] y[146..161]  riverPlots=0 cities=0
+
+TERRAIN_RED_DWARF                  40 plots  ptypes={'2': 40}  bbox x[4..120] y[131..139]  riverPlots=0 cities=0
+
+TERRAIN_MARTIAN_PERMAFROST         40 plots  ptypes={'2': 37, '1': 3}  bbox x[79..118] y[79..87]  riverPlots=0 cities=0
+    bonuses : {'BONUS_EXTRATERRESTRIAL_MICROBES': 3}
+
+TERRAIN_RED_GIANT                  36 plots  ptypes={'2': 36}  bbox x[14..101] y[131..139]  riverPlots=0 cities=0
+
+TERRAIN_MARTIAN_DUNES              36 plots  ptypes={'2': 29, '1': 7}  bbox x[77..120] y[79..87]  riverPlots=0 cities=0
+
+TERRAIN_IO                         26 plots  ptypes={'2': 22, '1': 4}  bbox x[32..39] y[107..110]  riverPlots=0 cities=0
+
+TERRAIN_EUROPA                     23 plots  ptypes={'2': 23}  bbox x[12..19] y[95..98]  riverPlots=0 cities=0
+    bonuses : {'BONUS_EXTRATERRESTRIAL_MICROBES': 1}
+
+TERRAIN_NEUTRON_STAR               22 plots  ptypes={'2': 22}  bbox x[6..116] y[146..161]  riverPlots=0 cities=0
+
+TERRAIN_LUNAR_DOME                 22 plots  ptypes={'1': 22}  bbox x[29..95] y[66..70]  riverPlots=0 cities=0
+    bonuses : {'BONUS_BAUXITE_ORE': 6, 'BONUS_IRON_ORE': 5, 'BONUS_TITANIUM_ORE': 4}
+
+TERRAIN_ENCELADUS                  20 plots  ptypes={'2': 13, '1': 7}  bbox x[65..70] y[95..98]  riverPlots=0 cities=0
+
+TERRAIN_UMBRIEL                    20 plots  ptypes={'1': 8, '2': 12}  bbox x[94..99] y[95..98]  riverPlots=0 cities=0
+
+TERRAIN_TRITON                     20 plots  ptypes={'1': 6, '2': 14}  bbox x[112..117] y[95..98]  riverPlots=0 cities=0
+
+TERRAIN_ASTEROID_SURFACE           17 plots  ptypes={'2': 17}  bbox x[6..109] y[91..92]  riverPlots=0 cities=0
+    bonuses : {'BONUS_METALLIC_ASTEROID': 6, 'BONUS_ORGANIC_VOLATILES': 5}
+
+TERRAIN_METHANE_OCEAN               8 plots  ptypes={'3': 8}  bbox x[59..75] y[108..109]  riverPlots=0 cities=0
+
+TERRAIN_NEBULA                      6 plots  ptypes={'2': 6}  bbox x[14..116] y[147..150]  riverPlots=0 cities=0
+
+TERRAIN_SUBSURFACE_OCEAN            5 plots  ptypes={'3': 5}  bbox x[15..17] y[96..97]  riverPlots=0 cities=0
+
+TERRAIN_LAVA_OCEAN                  2 plots  ptypes={'3': 2}  bbox x[35..36] y[108..108]  riverPlots=0 cities=0

@@ -1,0 +1,264 @@
+batch	tech	name	col	row	era	src	global	count_now	need	ww_now	nw_now	ord_now	has	weak	special	units_n	units
+FH	TECH_CANDLE_MAKING	Candle Making	28	19	ANC	core	0	1	1	0	0	1	ORD Candlemaker's Shop			0	
+FH	TECH_DIVINATION	Divination	28	17	ANC	core	0	1	1	1	0	0	WW The Oracle		ORD Augur; ORD Mystic's Hut	0	
+FH	TECH_LEISURE	Leisure	28	7	ANC	core	0	1	1	0	0	1	ORD Pavilion			0	
+FH	TECH_MATRIARCHY	Matriarchy	29	15	ANC	core	0	0	2	0	0	0				0	
+FH	TECH_RESURRECTION	Resurrection	29	19	ANC	core	0	0	2	0	0	0				0	
+FH	TECH_SPECIALIZATION	Specialization	29	5	ANC	core	0	1	1	0	0	1	ORD Animal Tamer Complex			40	Tamed Panther; Tamed Lion; Tamed Camel; Tamed Llama; Tamed Donkey; Tamed Horse; Tamed Bison; Tamed Buffalo
+FH	TECH_GEARS	Gears	30	7	ANC	core	0	1	1	1	0	0	WW Antikythera Mechanism			0	
+FH	TECH_LOCKS	Locks	30	1	ANC	core	0	1	1	0	0	1	ORD Locksmith		WW Culture (Romani)	2	Burglar; Beggar
+FH	TECH_MAGIC	Magic	30	17	ANC	core	0	1	1	0	0	1	ORD Magic Shop			0	
+FH	TECH_MONOTHEISM	Monotheism	30	11	ANC	core	0	1	1	1	0	0	WW Pergamon Altar		WW Culture (Israeli); WW Masada	2	Solomon; Maccabeus
+FH	TECH_PATRIARCHY	Patriarchy	30	15	ANC	core	0	0	2	0	0	0				0	
+FH	TECH_CENTRAL_HEATING	Central Heating	31	5	ANC	core	0	1	1	0	0	1	ORD Hypocausts			0	
+FH	TECH_HYDRAULIC_MINING	Hydraulic Mining	31	7	ANC	core	0	1	1	1	0	0	WW Las Medulas			0	
+FH	TECH_KARMA	Karma	31	15	ANC	core	0	0	2	0	0	0				0	
+FH	TECH_CLOUD_PATTERNS	Cloud Patterns	32	1	ANC	core	0	1	1	0	0	1	ORD Cloud Observer's Hut			1	Viracocha
+FH	TECH_LINGUISTICS	Linguistics	32	3	ANC	core	0	0	2	0	0	0			WW Culture (Sogdian); WW Culture (Bashkir); WW Culture (Saffarid)	5	Bard; Persian Poet; Magos; Bashkir Shaman; Teshub Priest
+FH	TECH_REINCARNATION	Reincarnation	32	15	ANC	core	0	0	2	0	0	0			ORD Cow Shrine; ORD Elephant Shrine	0	
+FH	TECH_HZ_EARTHEN_DAMS	Earthen Dams	34	7	ANC	pack	0	1	1	1	0	0	WW Marib Dam			0	
+FI	TECH_INDUSTRIAL_LIFESTYLE	Industrial Lifestyle	81	9	IND	core	0	1	1	1	0	0	WW Tomioka Silk Mill		WW Mosque of Muhammad Ali	0	
+FI	TECH_DEPUTIZATION	Deputization	82	5	IND	core	0	1	1	0	0	1	ORD Sheriff's Office	ORD Saloon		5	Sheriff; Gunfighter; Outlaw; Texas Ranger; Windradyne
+FI	TECH_MILITARY_SCIENCE	Military Science	82	15	IND	core	0	1	1	1	0	0	WW Arc de Triomphe		WW Culture (Afghan); WW Culture (Paraguayan)	18	Sniper; Captured Colonel; Warlord Colonel; Navajo Rifleman; Mocovi Tracker; Mohawk Tracker; Tarkka Ampuja; Aurangzeb
+FI	TECH_EMANCIPATION	Emancipation	83	5	IND	core	0	1	1	0	1	0	NW Emancipation Proclamation			1	Buffalo Soldiers
+FI	TECH_STEAMPUNK	Steampunk	83	13	IND	core	0	0	2	0	0	0				0	
+FI	TECH_THERMODYNAMICS	Thermodynamics	83	17	IND	core	0	1	1	0	0	1	ORD Cement Mill	ORD Hydrogen Generator		0	
+FI	TECH_BALLOON_WARFARE	Balloon	84	15	IND	core	0	1	1	0	0	1	ORD Balloon Rides			1	Blimp
+FI	TECH_HZ_STEAM_DREDGING	Steam Dredging	84	19	IND	pack	0	1	1	1	0	0	WW Manchester Ship Canal			0	
+FI	TECH_FIREFIGHTING	Firefighting	85	5	IND	core	0	1	1	0	1	0	NW National Fire Service			1	Flame Pioneers
+FI	TECH_HZ_VULCANIZATION	Vulcanization	85	15	IND	pack	0	1	1	0	0	1	ORD Rubber Goods Works	ORD Factory (Rubber)		0	
+FI	TECH_REFINING	Refining	85	19	IND	core	0	0	2	0	0	0		ORD Dry Cleaner; ORD Mine (Jet); ORD Oil Refinery	WW Culture (Kuwaiti); WW Culture (Norwegian)	0	
+FI	TECH_COMBUSTION	Combustion	86	19	IND	core	0	0	2	0	0	0			ORD Creative Constructions Contractors	1	Motor War Car
+FI	TECH_MARXISM	Marxism	86	15	IND	core	0	0	2	0	0	0			ORD Social Services	0	
+FI	TECH_METEOROLOGY	Meteorology	86	1	IND	core	0	1	1	0	0	1	ORD Meteorology Lab			0	
+FI	TECH_POLYMERIZATION	Polymerization	86	17	IND	core	0	0	2	0	0	0		ORD Chemical Plant; ORD Rubber Plant		0	
+FI	TECH_BARBED_WIRE	Barbed Wire	87	5	IND	core	0	1	1	0	0	1	ORD Barbwire Fence			0	
+FI	TECH_WOMENS_SUFFRAGE	Women's Suffrage	88	17	IND	core	0	1	1	0	0	1	ORD Day Care Center	ORD Speakeasy	WW Women's Suffrage	0	
+FI	TECH_ANIMATION	Animation	91	3	IND	core	0	1	1	0	0	1	ORD Animation Studio			0	
+FI	TECH_EXPRESSIONISM	Expressionism	91	19	IND	core	0	1	1	1	0	0	WW Chilehaus			0	
+FI	TECH_HZ_SYNTHETIC_GEMS	Synthetic Gems	94	17	IND	pack	0	1	1	0	0	1	ORD Synthetic Ruby Works			0	
+FI	TECH_HZ_MARGINALISM	Marginalism	96	3	IND	pack	0	1	1	0	0	1	ORD Faculty of Economics			0	
+FI	TECH_HZ_FISHERIES_SCIENCE	Fisheries Science	97	15	IND	pack	0	1	1	0	0	1	ORD Landings Statistics Office			1	Steam Trawler
+FI	TECH_HZ_STATISTICAL_MECHANICS	Statistical Mechanics	98	3	IND	pack	0	1	1	0	0	1	ORD Theoretical Physics Seminar			0	
+FI	TECH_HZ_TITLE_REGISTRATION	Title Registration	99	7	IND	pack	0	1	1	0	0	1	ORD Land Registry			0	
+FL	TECH_CLASSICAL_LIFESTYLE	Classical Lifestyle	35	11	CLA	core	0	0	2	0	0	0				0	
+FL	TECH_ALPHABET	Alphabet	36	15	CLA	core	0	0	2	0	0	0			WW Culture (Cherokee)	3	Sargon; Baal-Eser II; Semiramis
+FL	TECH_ARISTOCRACY	Aristocracy	36	3	CLA	core	0	0	2	0	0	0			WW Culture (French)	3	Noble; Scythian Scale Rider; Korynephoroi
+FL	TECH_ATHLETICS	Athletics	37	7	CLA	core	0	1	1	0	0	1	ORD Athletic Fields			1	Stickball Players
+FL	TECH_DEMOCRACY	Democracy	38	19	CLA	core	0	0	2	0	0	0			ORD Agora; WW Culture (Batavian); ORD Forum; ORD Polis Council	3	Pericles; Themistocles; Julius Civilis
+FL	TECH_MOUNTED_ARCHERY	Mounted Archery	38	1	CLA	core	0	0	2	0	0	0			WW Culture (Berber); WW Culture (Comanche); WW Culture (Dzungar); WW Culture (Fatimid); WW Culture (Manchurian); WW Culture (Scythian); WW Culture (Uighur)	16	Horse Archer; Camel Archer; Zebra Archer; Deer Archer; Giraffe Archer; Llama Archer; Numidian Cavalry; Keshik
+FL	TECH_STIRRUP	Stirrup	38	3	CLA	core	0	1	1	0	0	1	ORD Knight's Stable		WW Culture (Bavarian); WW Culture (Bulgarian); WW Culture (Waray)	10	Light Cavalry; Savanna Cavalry; Fulani Cavalry; Mandekalu; Khagan Cavalry; Amazon Rider; Waray Riders; Marhathegnoz
+FL	TECH_CALLIGRAPHY	Calligraphy	39	9	CLA	core	0	1	1	0	0	1	ORD Calligraphy School		WW Culture (Tangut)	0	
+FL	TECH_PHILOSOPHY	Philosophy	41	17	CLA	core	0	1	1	1	0	0	WW Angkor Wat		WW Yeru Wensakha; WW Ruwanwelisaya; WW Culture (Navajo)	7	Guan Yu; Hiawatha; Narbona; Shang Yang; Teres; Agaparo; Lars Porsena
+FL	TECH_WATERPROOF_CONCRETE	Waterproof Concrete	41	15	CLA	core	0	1	1	0	0	1	ORD Waterproof Cement Maker			1	Urinatores
+FL	TECH_HZ_DIVERSION_WEIRS	Diversion Weirs	42	13	CLA	pack	0	1	1	1	0	0	WW Zhengguo Canal			0	
+FL	TECH_INSURANCE	Insurance	42	9	CLA	core	0	0	2	0	0	0		ORD Insurance Office		0	
+FL	TECH_MOSAIC_WORKING	Mosaic Working	43	9	CLA	core	0	0	2	0	0	0		ORD Mosaic Workshop; ORD Plaza		0	
+FL	TECH_WEATHER_LORE	Weather Lore	43	19	CLA	core	0	1	1	0	0	1	ORD Weather Vanes			1	Caravan Guides
+FL	TECH_GEOCENTRISM	Geocentrism	44	19	CLA	core	0	1	1	1	0	0	WW Almagest			0	
+FL	TECH_HZ_WINDOW_GLASS	Window Glass	44	7	CLA	pack	0	1	1	0	0	1	ORD Glazier's Shop			0	
+FL	TECH_HZ_CATOPTRICS	Catoptrics	45	19	CLA	pack	0	1	1	0	0	1	ORD Mirror Maker's Workshop			0	
+FL	TECH_HZ_MEMORY_ARTS	Memory Arts	45	5	CLA	pack	0	1	1	0	0	1	ORD Mnemonist's School			0	
+FM	TECH_MEDIEVAL_LIFESTYLE	Medieval Lifestyle	48	9	MED	core	0	0	2	0	0	0			WW Umayyad Mosque	0	
+FM	TECH_FIRE_BRIGADES	Fire Brigades	49	11	MED	core	0	1	1	0	0	1	ORD Fire Brigade			0	
+FM	TECH_HZ_KITES	Kites	49	3	MED	pack	0	1	1	0	0	1	ORD Kite Maker's Workshop			0	
+FM	TECH_VASSALAGE	Vassalage	49	17	MED	core	0	1	1	1	0	0	WW Himeji Samurai Castle		WW Culture (Majapahit); WW Culture (Bengali)	4	Aristocrat; Dharmapala; Velaikkarar; Varangian Guard
+FM	TECH_EXECUTIONS	Executions	50	11	MED	core	0	1	1	0	0	1	ORD Gallows			0	
+FM	TECH_FUNDAMENTALISM	Fundamentalism	50	1	MED	core	0	0	2	0	0	0			WW Alamut; WW Hellsmouth Sanctuary; WW King's Crusade	3	Inquisitor; Crusader; Hashishin
+FM	TECH_HZ_HORSE_COLLAR	Horse Collar	50	15	MED	pack	0	1	1	0	0	1	ORD Farrier			1	Horse Leeches
+FM	TECH_PAPACY	Papacy	50	3	MED	core	0	0	2	0	0	0			WW Aachen Cathedral; WW Apostolic Palace	0	
+FM	TECH_RAT_CATCHING	Rat Catching	52	3	MED	core	0	0	2	0	0	0		ORD Rat Catcher		0	
+FM	TECH_ARMOR_CRAFTING	Armor Crafting	54	19	MED	core	0	0	2	0	0	0			WW Culture (Danish); WW Culture (Flemish); WW Culture (Ghana); WW Culture (Kitaran); WW Culture (Kurdish); WW Culture (Mameluk); WW Culture (Slovenian); WW Culture (Swiss) (+1)	23	Heavy Axeman; Heavy Swordsman; Heavy Pikeman; Swiss Pikeman; Rajput; Leidang; Qiang Pikeman; Chwezi Elites
+FM	TECH_PLAGUE_MEDICINE	Plague Medicine	54	3	MED	core	0	1	1	0	0	1	ORD Doctor's Office			1	Doctor
+FM	TECH_ARMORED_CAVALRY	Armored Cavalry	55	3	MED	core	0	1	1	0	1	0	NW Guild (Hostlers)		WW Culture (Arabian); WW Culture (Armenian); WW Culture (Breton); WW Culture (Cantonese); WW Culture (Qing); WW Culture (Tatar); WW Culture (Turkmen); WW Culture (Uruguayan)	28	Knight; War Elephant; Camel Knight; Bear Knight; War Mammoth; Zebra Knight; Camel Archer; Cataphract
+FM	TECH_CHARTERS	Charters	55	15	MED	core	0	1	1	0	0	1	ORD Masterpiece Hall			0	
+FM	TECH_CHIVALRY	Chivalry	56	3	MED	core	0	0	2	0	0	0			WW Culture (Lithuanian); WW Culture (Songhai)	18	Ra Fist; Ra Knight; Mailed Knight; Lord; Petyhorcy; Azawad Cavalry; Monaspa Guard; Chapul
+FM	TECH_COAL_MINING	Coal Mining	56	19	MED	core	0	0	2	0	0	0		ORD Mine (Coal)		0	
+FM	TECH_HZ_PORCELAIN_MAKING	Porcelain Making	56	13	MED	pack	0	1	1	0	0	1	ORD Dragon Kiln			0	
+FM	TECH_PARLIAMENTS	Parliaments	56	15	MED	core	0	0	2	0	0	0			ORD Court Chaplain's Office; ORD King's Council; ORD Marshal's Office; ORD Steward's Office	0	
+FM	TECH_WARRANTS_AND_DECREES	Warrants and Decrees	56	7	MED	core	0	1	1	0	0	1	ORD Guardhouse			4	Guard; Huaca Guardians; Petra Guard; Bhayangkara Guard
+FM	TECH_ALGEBRA	Algebra	57	11	MED	core	0	0	2	0	0	0			WW Great Mosque of Djenné	0	
+FM	TECH_CLOCKPUNK	Clockpunk	57	1	MED	core	0	0	2	0	0	0				0	
+FM	TECH_HZ_MINERAL_ACIDS	Mineral Acids	57	19	MED	pack	0	1	1	0	0	1	ORD Aqua Fortis Works			0	
+FM	TECH_TOURNAMENTS	Tournaments	57	3	MED	core	0	1	1	0	0	1	ORD Royal Tournament		WW Field of the Cloth of Gold; NW King's Tournament	0	
+FM	TECH_HZ_BARBERING	Barbering	60	11	MED	pack	0	1	1	0	0	1	ORD Barber's Bathhouse			1	Barber-Surgeon
+FM	TECH_HZ_DIVING_BELL	Diving Bell	60	17	MED	pack	0	1	1	0	0	1	ORD Salvage Wharf			0	
+FM	TECH_HZ_PIKE_SQUARES	Pike Squares	60	3	MED	pack	0	1	1	0	0	1	ORD Pike Yard			0	
+FM	TECH_HZ_PUBLIC_POST	Public Post	60	13	MED	pack	0	1	1	0	0	1	ORD Letter Office			0	
+FM	TECH_HZ_DENTISTRY	Dentistry	61	11	MED	pack	0	1	1	0	0	1	ORD Tooth-Drawer's Booth			0	
+FM	TECH_HZ_NOTARIAL_REGISTERS	Notarial Registers	62	11	MED	pack	0	1	1	0	0	1	ORD Notary's Office			0	
+FO	TECH_HZ_SCANNING_PROBE_MICROSCOPY	Scanning Probe Microscopy	129	3	INF	pack	0	1	1	0	0	1	ORD Probe Microscopy Suite			0	
+FO	TECH_HZ_PROOF_ASSISTANTS	Proof Assistants	130	17	INF	pack	0	1	1	0	0	1	ORD Formal Proof Library			0	
+FO	TECH_HZ_REWILDING	Rewilding	130	19	INF	pack	0	1	1	0	0	1	ORD Reintroduction Centre			1	Anti-Poaching Rangers
+FO	TECH_UNMANNED_AIR_VEHICLES	Unmanned Air Vehicles	130	1	INF	core	0	1	1	0	0	1	ORD Factory (Unmanned Aircrafts)			4	Drone Tactical Bomber; Recon Drone; Loitering Munition Team; Drone Reconnaissance Team
+FO	TECH_FLASH_MEMORY	Flash Memory	132	15	INF	core	0	1	1	0	0	1	ORD Factory (Flash Memory Devices)		ORD Wafer Fab	1	Avionics Technicians
+FO	TECH_GENETIC_BIOCHEMISTRY	Genetic Biochemistry	132	3	INF	core	0	1	1	0	0	1	ORD Fertility Clinic			0	
+FO	TECH_NEURAL_NETWORKS	Neural Networks	134	11	INF	core	0	1	1	0	0	1	ORD Neuroscience Center			1	Aegis Cruiser
+FO	TECH_HZ_LIVESTOCK_GENOMICS	Livestock Genomics	135	7	INF	pack	0	1	1	0	0	1	ORD Genomic Breeding Centre			0	
+FO	TECH_HZ_COLOUR_MANAGEMENT	Colour Management	136	15	INF	pack	0	1	1	0	0	1	ORD Colour Proofing House			0	
+FO	TECH_DIRECT_MERCHANDISING	Direct Merchandising	137	13	INF	core	0	1	1	0	0	1	ORD Crowdfunding Platform			0	
+FO	TECH_MICROWAVE_WEAPONRY	Microwave Weaponry	137	19	INF	core	0	1	1	0	0	1	ORD Active Denial System	ORD Microwave Power Plant; ORD Solar Power Satellite		0	
+FO	TECH_LUNAR_BASES	Lunar Bases	138	5	INF	core	0	1	1	0	1	0	NW Space Studies Institute	NW Lunar Outpost		0	
+FO	TECH_PERSONALIZED_HEALTH	Personalized Health	139	3	INF	core	0	1	1	1	0	0	WW Global Vipassana Pagoda	ORD Factory (Hyposprays); ORD Factory (Medical Tricoders); ORD Factory (Stim Packs)		1	Tiltrotor Medevac
+FO	TECH_RAILGUN	Railgun	139	19	INF	core	0	1	1	0	0	1	ORD Railgun Battery			0	
+FO	TECH_MICROMECHANICS	Micromechanics	140	11	INF	core	0	1	1	0	0	1	ORD 4D Printing Studio			1	NLOS Cannon
+FO	TECH_COILGUN	Coilgun	141	19	INF	core	0	1	1	0	0	1	ORD Coilgun Proving Ground			1	Plasma Armor
+FO	TECH_BRAIN_MACHINE_INTERFACE	Brain-Machine Interface	142	17	INF	core	0	1	1	0	0	1	ORD Factory (Neuroimplants)			0	
+FO	TECH_GENESIS_BIOLOGY	Genesis Biology	142	1	INF	core	0	0	2	0	0	0		ORD Genetica Apparel Shop; ORD Genetica Salon; WW Species Recovery Center		0	
+FO	TECH_HZ_GENOME_EDITING	Genome Editing	142	3	INF	pack	0	1	1	0	0	1	ORD Gene Therapy Clinic			0	
+FO	TECH_HZ_NETWORK_CENTRIC_WARFARE	Network-Centric Warfare	142	11	INF	pack	0	1	1	0	0	1	ORD Joint Operations Centre			0	
+FO	TECH_HZ_OCEAN_FLOOR_MINING	Ocean-Floor Mining	142	7	INF	pack	0	1	1	0	0	1	ORD Nodule Processing Plant			0	
+FO	TECH_HZ_ANALOG_MISSIONS	Analog Missions	144	7	INF	pack	0	1	1	0	0	1	ORD Analog Habitat			0	
+FP	TECH_LANGUAGE	Language	1	17	PRE	core	0	0	2	0	0	0			ORD Community Discussions	0	
+FP	TECH_DECEPTION	Deception	3	5	PRE	core	0	1	1	0	0	1	ORD Lookout Post		ORD Exile Practices	3	Watcher; Exile; Neanderthal Watcher
+FP	TECH_HERBALISM	Herbalism	3	11	PRE	core	0	1	1	0	0	1	ORD Wild Herbs Gatherer			2	Wise Woman; Neanderthal Wise Woman
+FP	TECH_TRAILS	Trails	3	3	PRE	core	0	1	1	0	0	1	ORD Trails			2	Scout; Neanderthal Scout
+FP	TECH_COOPERATION	Cooperation	4	5	PRE	core	0	1	1	0	0	1	ORD Childcare Hut		ORD Child Labor Crew; ORD Wet Nurse	0	
+FP	TECH_HARD_HAMMER_PERCUSSION	Hard-Hammer Percussion	4	7	PRE	core	0	1	1	0	0	1	ORD Stoneworker			2	Clubman; Neanderthal Clubman
+FP	TECH_PERSISTENCE_HUNTING	Persistence Hunting	4	9	PRE	core	0	1	1	0	0	1	ORD Hunting Instructions			3	Chaser; Master Chaser; Neanderthal Chaser
+FP	TECH_SHELTER_BUILDING	Shelter Building	4	1	PRE	core	0	1	1	0	0	1	ORD Childbirth Hut			0	
+FP	TECH_CULTURAL_IDENTITY	Cultural Identity	6	17	PRE	core	0	1	1	0	0	1	ORD Elder Council	ORD Military Standard (Workers)		0	
+FP	TECH_PIERCING	Piercing	6	7	PRE	core	0	1	1	0	0	1	ORD Awl Maker's Hearth			0	
+FP	TECH_SCRAPING	Scraping	6	3	PRE	core	0	1	1	0	0	1	ORD Hide Scraping Rack			0	
+FP	TECH_BARK_WORKING	Bark Working	7	3	PRE	core	0	1	1	0	0	1	ORD Bark Gatherer		WW Culture (Mi'kmaq)	0	
+FP	TECH_POISON_CRAFTING	Poison Crafting	7	11	PRE	core	0	1	1	0	0	1	ORD Unit Reward - Snake Pit	ORD Belladonna; ORD Curare; ORD Poison Crafter	WW Culture (Carib)	1	Carib Blowgunner
+FP	TECH_FLINT_KNAPPING	Flint Knapping	8	9	PRE	core	0	1	1	0	0	1	ORD Flint Knapper			0	
+FP	TECH_CONDUCT	Conduct	9	17	PRE	core	0	1	1	0	0	1	ORD Sentry Post	ORD Executioner; ORD Public Stoning		2	Enforcers; Neanderthal Enforcers
+FP	TECH_MICROLITH	Microlith	9	9	PRE	core	0	0	2	0	0	0		NW Microlith Workshop		0	
+FP	TECH_THEFT	Theft	9	15	PRE	core	0	1	1	0	0	1	ORD Thieves' Hideout			1	Thief
+FP	TECH_AXE_MAKING	Axe Making	10	9	PRE	core	0	1	1	1	0	0	WW LL Cactus Hill		WW Culture (Iroquois); WW Culture (Liangzhu); WW Culture (Sioux)	5	Stone Axeman; Neanderthal Stone Axeman; Dog Soldier; Tomahawk Thrower; Jade Axeman
+FP	TECH_PORTABLE_SHELTERS	Portable Shelters	10	11	PRE	core	0	1	1	0	0	1	ORD Travois Maker			0	
+FP	TECH_SPEAR_MAKING	Spear Making	10	1	PRE	core	0	0	2	0	0	0			WW Culture (Arawak)	4	Stone Spearman; Neanderthal Stone Spearman; Mapinguari (Stone Spearmen); Yurupari
+FP	TECH_TATTOOS	Tattoos	10	13	PRE	core	0	1	1	0	0	1	ORD Tattooer		ORD Bloodhuntress's Hut; WW Culture (Maori)	1	Tewhatewha
+FP	TECH_HEAT_TREATMENT	Heat Treatment	11	3	PRE	core	0	0	2	0	0	0			ORD Branding Hut; WW Culture (Mapuche)	1	Ironwood Clubman
+FP	TECH_HZ_SIGNALING	Signaling	11	7	PRE	pack	0	1	1	0	0	1	ORD Signal Drums	ORD Smoke Signals		1	Trailblazer
+FP	TECH_SPEARFISHING	Spearfishing	11	1	PRE	core	0	1	1	0	0	1	ORD Spearfisher			0	
+FP	TECH_STONE_BUILDING	Stone Building	11	11	PRE	core	0	1	1	1	0	0	WW LL Meadowcroft Rockshelter			0	
+FP	TECH_ATLATL_MAKING	Atlatl Making	12	11	PRE	core	0	1	1	1	0	0	WW Ancient Way of the Wind			1	Atlatlist
+FP	TECH_SLASH_AND_BURN	Slash-and-Burn	12	5	PRE	core	0	1	1	0	0	1	ORD Fire Abatis			0	
+FP	TECH_OBSIDIAN_WEAPONS	Obsidian Weapons	13	3	PRE	core	0	1	1	1	0	0	WW Ancient Way of the Warrior		WW Culture (Aztec); WW Culture (Mayan); WW Culture (Mixtec); WW Culture (Nazca); WW Culture (Tlatilco); WW Culture (Tlaxcaltec); WW Culture (Toltec); WW Culture (Zapotec)	18	Obsidian Maceman; Obsidian Axeman; Obsidian Swordsman; Obsidian Spearman; Neanderthal Obsidian Spearman; Neanderthal Obsidian Swordsman; Neanderthal Obsidian Axeman; Neanderthal Obsidian Maceman
+FP	TECH_CHIEFDOM	Chiefdom	14	9	PRE	core	0	0	2	0	0	0		ORD Unit Reward - Governor's Pets	NW Chief's Funeral Pyre; ORD Chief's Hut	0	
+FP	TECH_HZ_OUTRIGGER_CANOES	Outrigger Canoes	14	3	PRE	pack	0	1	1	0	0	1	ORD Canoe House			1	Outrigger
+FP	TECH_SLAVERY	Slavery	15	11	PRE	core	0	0	2	0	0	0				0	
+FP	TECH_WARFARE	Warfare	15	7	PRE	core	0	1	1	0	0	1	ORD Stick Combat	ORD Fighting Pit; WW Ikhanda	WW Culture (Papuan); ORD Warrior's Hut	3	Log Ram; Neanderthal Log Ram; Papuan Cannibal
+FP	TECH_FELINE_DOMESTICATION	Feline Domestication	16	5	PRE	core	0	1	1	0	0	1	ORD Cat Breeder	WW Animal Trainer (Big Cat)	ORD Cat Shrine	0	
+FP	TECH_MYSTICISM	Mysticism	17	17	PRE	core	0	1	1	1	0	0	WW Catalhoyuk		ORD Painted Rock Shelter; ORD Divine Monument	0	
+FP	TECH_MEGAFAUNA_DOMESTICATION	Megafauna Domestication	18	13	PRE	core	0	0	2	0	0	0				8	Bear Rider; Mammoth Rider; Neanderthal Mammoth Rider; Asiatic War Rhinoceros; Trained Cat; Bison Rider; Deer Rider; Llama Rider
+FQ	TECH_BREAD_MAKING	Bread Making	21	11	ANC	core	0	1	1	0	0	1	ORD Bakery			0	
+FQ	TECH_CASTE_SYSTEM	Caste System	21	19	ANC	core	0	0	2	0	0	0			WW Culture (Fulani)	1	Medjay
+FQ	TECH_CONSCIOUSNESS	Consciousness	21	13	ANC	core	0	1	1	1	0	0	WW Ancient Way of the Shadows	ORD Trance Hut		0	
+FQ	TECH_HZ_SPINNING	Spinning	21	7	ANC	pack	0	1	1	0	0	1	ORD Spinners' Workshop			0	
+FQ	TECH_ANCESTOR_WORSHIP	Ancestor Worship	22	17	ANC	core	0	0	2	0	0	0			WW Culture (Chinese); ORD Shrine	0	
+FQ	TECH_POLYTHEISM	Polytheism	22	13	ANC	core	0	0	2	0	0	0			WW Culture (Egyptian); WW Culture (Indian); WW Culture (Sumerian); ORD Temple of An; ORD Temple of Enki; ORD Temple of Enlil; ORD Temple of Inanna; ORD Temple of Ki (+4)	0	
+FQ	TECH_STANDARDIZATION	Standardization	23	13	ANC	core	0	1	1	0	0	1	ORD Market Scales			0	
+FQ	TECH_LEAD_WORKING	Lead Working	24	15	ANC	core	0	1	1	0	0	1	ORD Smith (Lead)	ORD Mine (Cinnabar); ORD Mine (Lead); NW National Smelter - Lead; ORD Smelter (Lead)		0	
+FQ	TECH_NEGOTIATION	Negotiation	24	5	ANC	core	0	1	1	0	0	1	ORD Negotiator's Hut			0	
+FQ	TECH_PULLEY	Pulley	24	11	ANC	core	0	0	2	0	0	0		ORD Pulley Wheel		0	
+FQ	TECH_FOLK_MEDICINE	Folk Medicine	25	1	ANC	core	0	1	1	0	0	1	ORD Acupuncturist's Shop		WW Culture (Mani)	2	Medicine Man; Maniq Speaker
+FQ	TECH_HZ_FIRE_SETTING	Fire-Setting	25	19	ANC	pack	0	1	1	0	0	1	ORD Fire-Setting Gallery			0	
+FQ	TECH_FALCONRY	Falconry	27	19	ANC	core	0	0	2	0	0	0		ORD Falconer; ORD Unit Reward - Hawking Hut		1	Falconers
+FQ	TECH_HZ_ABACUS	Abacus	27	3	ANC	pack	0	1	1	0	0	1	ORD Counting Board			0	
+FQ	TECH_PIRACY	Piracy	27	5	ANC	core	0	0	2	0	0	0			WW Culture (Omani); ORD Smuggler's Shanty	0	
+FQ	TECH_SOAP_MAKING	Soap Making	27	1	ANC	core	0	1	1	0	0	1	ORD Soap Maker	ORD Lye Maker		0	
+FR	TECH_RENAISSANCE_LIFESTYLE	Renaissance Lifestyle	63	9	REN	core	0	1	1	0	0	1	ORD Journeymen's Hostel		WW Selimiye Mosque	0	
+FR	TECH_ASTRONOMY	Astronomy	65	15	REN	core	0	1	1	0	0	1	ORD Observatory	WW Copernicus' Observatory	WW Culture (Safavid)	8	Lord Nelson; Yi Sun-Sin; Ulugh Beg; Fakhr el Din II; Wanli; Ismail I; Tariacuri; Hayreddin
+FR	TECH_LEADERSHIP	Leadership	65	3	REN	core	0	1	1	0	0	1	ORD Guard Dog Trainer	ORD Garrison	WW Culture (Argentinian)	6	Guard Dogs; Viceroy; Guard Cat; Pontoon Train; Stradiot; Ironsides
+FR	TECH_POLITICAL_PHILOSOPHY	Political Philosophy	65	9	REN	core	0	1	1	0	1	0	NW Ain-i-Akbari	ORD Conspirators' Hideout; ORD Spy Safe House; NW Spy Training Facility	NW House of Parliament	4	Sleeper Cell; Scoundrel; Hajduk; Intelligencer
+FR	TECH_COLONIALISM	Colonialism	66	15	REN	core	0	1	1	0	0	1	ORD Yerba Mill		WW Culture (Brazilian); WW Culture (Chechen); WW Culture (Chilean); WW Culture (Haitian); WW Culture (Jamaican)	4	Colonist; Cunhambebe; Mule Train; Rogers' Rangers
+FR	TECH_LEAD_GLASS	Lead Glass	66	19	REN	core	0	1	1	1	0	0	WW Murano Glassmakers			0	
+FR	TECH_NAVAL_CANNON	Naval Cannon	66	7	REN	core	0	1	1	1	0	0	WW East India Company		WW Culture (Dutch); ORD Pirate's Cove	4	Galleon; East Indiaman; Treasure Ship; Patamar
+FR	TECH_CRITICAL_THOUGHT	Critical Thought	68	9	REN	core	0	1	1	1	0	0	WW Museum Wormianum		ORD Revivalist Church	0	
+FR	TECH_HELIOCENTRISM	Heliocentrism	68	11	REN	core	0	1	1	1	0	0	WW Rudolphine			0	
+FR	TECH_HZ_GLASSHOUSES	Glasshouses	68	19	REN	pack	0	1	1	0	0	1	ORD Orangery			0	
+FR	TECH_PATENT_RIGHTS	Patent Rights	69	13	REN	core	0	1	1	0	0	1	ORD Patent Office			0	
+FR	TECH_STOCK_BROKERING	Stock Brokering	69	15	REN	core	0	1	1	1	0	0	WW Wall Street	ORD Accounting Firm; ORD Stock Market		0	
+FR	TECH_CALCULUS	Calculus	71	13	REN	core	0	1	1	1	0	0	WW Kerala School of Mathematics			0	
+FR	TECH_EXPLOSIVES	Explosives	71	5	REN	core	0	0	2	0	0	0		ORD Ammunitions Workshop	WW Culture (Cambeba)	7	Grenadier; Great Bombard; Organ Gun; Twafo; Jadid Grenadiers; Cabanagem Rebel; Mysore Rocket Corps
+FR	TECH_HZ_ARTIFICIAL_COLD	Artificial Cold	72	19	REN	pack	0	1	1	0	0	1	ORD Sorbet House			0	
+FR	TECH_LIBERALISM	Liberalism	72	9	REN	core	0	1	1	0	1	0	NW National Library Service			7	Tiradentes; Pedro de Aguado; Stefan Razvan; Xicotencatl II; Tuxawa; Halakwulup; Expedition of the Thousand
+FR	TECH_MINE_WARFARE	Mine Warfare	72	1	REN	core	0	0	2	0	0	0		ORD Landmines		1	Sappers
+FR	TECH_CONSTITUTION	Constitution	73	9	REN	core	0	1	1	0	0	1	ORD Jail	NW Maximum Security Prison	WW Culture (Confederates); WW Culture (Sudanese); WW Culture (Turkish)	8	Jose de San Martin; Theodoros Kolokotronis; Jahai; Ludovit Stur; Muhammad Ahmad; Jose Rizal; Ataturk; Jose Ballivian
+FR	TECH_ELIXIRS_AND_TONICS	Elixirs and Tonics	73	1	REN	core	0	1	1	0	0	1	ORD Surgeon's Office	ORD Snake Oil Sales		2	Surgeon; Kallawaya
+FR	TECH_RIFLING	Rifling	73	15	REN	core	0	0	2	0	0	0			WW Culture (Amis); WW Culture (Ecuadorian); WW Culture (Herero); WW Culture (Kenyan); WW Culture (Klamath); WW Culture (Quebecker); WW Culture (Samoan); WW Culture (Texan)	32	Big Game Hunter; Rifleman; Partisan; Master Big Game Hunter; Redcoat; Klamath Rifleman; Herero Rebel; Jaeger
+FR	TECH_REPRESENTATIVE_DEMOCRACY	Representative Democracy	75	9	REN	core	0	0	2	0	0	0		WW Independence Hall	WW Culture (American); ORD District Office; ORD Presidential Monument; WW Statue of Liberty	12	Thomas Jefferson; Dos Santos; Philibert Tsiranana; Obafemi Awolowo; Benazir Bhutto; Adelard Godbout; Aili Keskitalo; Leopold Senghor
+FR	TECH_HZ_POLITICAL_PARTIES	Political Parties	76	5	REN	pack	0	1	1	0	0	1	ORD Political Club			0	
+FR	TECH_HZ_MUTUAL_AID	Mutual Aid	78	11	REN	pack	0	1	1	0	0	1	ORD Friendly Society Hall			0	
+FS	TECH_NANOTECH_LIFESTYLE	Nanotech Lifestyle	145	9	NAN	core	0	1	1	0	0	1	ORD Ring Playing Fields [space]			0	
+FS	TECH_NANOPUNK	Nanopunk	148	11	NAN	core	0	0	2	0	0	0				0	
+FS	TECH_BIOPUNK	Biopunk	149	11	NAN	core	0	0	2	0	0	0				0	
+FS	TECH_HZ_CARE_ROBOTICS	Care Robotics	149	19	NAN	pack	0	1	1	0	0	1	ORD Assisted Living Wing			0	
+FS	TECH_HZ_STRUCTURAL_COLOUR	Structural Colour	153	9	NAN	pack	0	1	1	0	0	1	ORD Photonic Pigment Plant			0	
+FS	TECH_HZ_VIRTUAL_COUPLING	Virtual Coupling	153	3	NAN	pack	0	1	1	0	0	1	ORD Convoy Control Centre			0	
+FS	TECH_CRYSTALPUNK	Crystalpunk	162	13	TRA	core	0	0	2	0	0	0				0	
+FS	TECH_CYBERPUNK	Cyberpunk	162	7	TRA	core	0	0	2	0	0	0				0	
+FS	TECH_HZ_SUPER_GREENHOUSE_GASES	Super-Greenhouse Gases	166	13	TRA	pack	0	1	1	1	0	0	WW The Super-Greenhouse Works [space]			0	
+FS	TECH_HZ_SOLID_STATE_GREENHOUSE	Solid-State Greenhouse	169	19	TRA	pack	0	0	2	0	0	0				0	
+FS	TECH_HZ_AUTOMATED_MATHEMATICS	Automated Mathematics	170	17	TRA	pack	0	1	1	0	0	1	ORD Theorem Foundry			0	
+FS	TECH_HZ_EMERGENCY_PRESERVATION	Emergency Preservation	170	9	TRA	pack	0	1	1	0	0	1	ORD Emergency Preservation Unit			0	
+FS	TECH_HZ_SOIL_GENESIS	Soil Genesis	170	13	TRA	pack	0	0	2	0	0	0				0	
+FS	TECH_HZ_MICROBIAL_ELECTROSYNTHESIS	Microbial Electrosynthesis	171	19	TRA	pack	0	1	1	0	0	1	ORD Electrosynthesis Cell Hall			0	
+FS	TECH_HZ_RELATIVISTIC_GEODESY	Relativistic Geodesy	171	15	TRA	pack	0	1	1	0	0	1	ORD Optical Clock Network			0	
+FS	TECH_HZ_SYNTHETIC_TORPOR	Synthetic Torpor	171	11	TRA	pack	0	1	1	0	0	1	ORD Torpor Ward [space]			0	
+FS	TECH_HZ_WASTE_TRANSMUTATION	Waste Transmutation	173	3	TRA	pack	0	1	1	0	0	1	ORD Transmutation Reactor			0	
+FS	TECH_SPACEPUNK	Spacepunk	176	7	GAL	core	0	0	2	0	0	0				0	
+FS	TECH_HZ_ARTIFICIAL_LUNAR_ATMOSPHERE	Artificial Lunar Atmosphere	177	7	GAL	pack	0	0	2	0	0	0				0	
+FS	TECH_HZ_ATMOSPHERIC_FREEZE_OUT	Atmospheric Freeze-Out	178	17	GAL	pack	0	0	2	0	0	0				0	
+FS	TECH_HZ_OFF_WORLD_HERITAGE	Off-World Heritage	178	19	GAL	pack	0	1	1	0	0	1	ORD Landing Site Reserve [space]			0	
+FS	TECH_HZ_LOW_ENERGY_TRANSFERS	Low-Energy Transfers	179	17	GAL	pack	0	1	1	0	0	1	ORD Transfer Planning Office [space]			0	
+FS	TECH_HZ_ROLLING_STEWARDSHIP	Rolling Stewardship	179	15	GAL	pack	0	1	1	0	0	1	ORD Stewardship Chapter House			0	
+FS	TECH_HZ_LUNAR_BIOREPOSITORY	Lunar Biorepository	181	19	GAL	pack	0	1	1	0	0	1	ORD Lunar Cell Vault [space]			0	
+FS	TECH_HZ_ENGINEERED_RADIORESISTANCE	Engineered Radioresistance	183	19	GAL	pack	0	1	1	0	0	1	ORD Radioresistance Clinic [space]			0	
+FS	TECH_HZ_PULSAR_TIMESCALE	Pulsar Timescale	183	17	GAL	pack	0	1	1	0	0	1	ORD Pulsar Timing Array			0	
+FS	TECH_HZ_DEEP_SPACE_PARALLAX	Deep-Space Parallax	184	17	GAL	pack	0	1	1	0	0	1	ORD Parallax Baseline Station [space]			0	
+FS	TECH_HZ_RED_DWARF_HABITABILITY	Red Dwarf Habitability	184	19	GAL	pack	0	1	1	0	0	1	ORD Terminator Climate Laboratory			0	
+FS	TECH_HZ_WAIT_CALCULATION	Wait Calculation	184	3	GAL	pack	0	1	1	0	1	0	NW Wait Calculation Bureau			0	
+FT	TECH_ATOMIC_LIFESTYLE	Atomic Lifestyle	100	9	ATO	core	0	0	2	0	0	0			WW Great Mosque of Touba	0	
+FT	TECH_PROPAGANDA	Propaganda	101	7	ATO	core	0	0	2	0	0	0			NW Propaganda Net; ORD Propaganda Office	0	
+FT	TECH_TRENCH_WARFARE	Trench Warfare	101	15	ATO	core	0	1	1	1	0	0	WW Maginot Line			16	Trench Infantry; Trench Cavalry; Trench Machine Gun; Camel Trench Cavalry; Giraffe Trench Cavalry; Digger; Brigade Piron; Paiute Cavalry
+FT	TECH_AUTOMATIC_WEAPONS	Automatic Weapons	102	15	ATO	core	0	1	1	0	1	0	NW Flak Tower		WW Berlin Wall	13	Modern Grenadier; Infantry; Light Anti-Air Gun; Machine Gun; Flamethrower; Modern Imperial Guard; Gudari; New Zealander Infantry
+FT	TECH_THEORY_OF_RELATIVITY	Theory of Relativity	102	3	ATO	core	0	1	1	1	0	0	WW Einstein's Laboratory			0	
+FT	TECH_ARMORED_VEHICLES	Armored Vehicles	103	11	ATO	core	0	1	1	0	0	1	ORD Factory (Tanks)			3	Early Tank; Armored Car; Destroyer
+FT	TECH_COAST_GUARD	Coast Guard	103	19	ATO	core	0	1	1	0	0	1	ORD Coast Guard Station	ORD Ferry Terminal		4	Coast Guard Cutter; Assault Ship; Malaccan Pirate; Motor Torpedo Boat
+FT	TECH_GUERRILLA_WARFARE	Guerrilla Warfare	103	15	ATO	core	0	0	2	0	0	0		ORD Booby Traps; ORD Rebel Camp		13	Militia (Modern); Artillery; Guerrilla; Post-apocalyptic Giraffe Urban Rider; Vietcong; Trieu Thi Trinh; Jasir Arafat; Ian Smith
+FT	TECH_AGRICHEMICALS	Agrichemicals	104	13	ATO	core	0	1	1	0	0	1	ORD Organic Farm	ORD Pesticide Manufacturer		0	
+FT	TECH_AMPHIBIOUS_WARFARE	Amphibious Warfare	104	19	ATO	core	0	1	1	0	0	1	ORD Factory (Hovercrafts)			6	Marine; Hovercraft; Navy SEAL; UNITA Forces; Los Marinos; Erna
+FT	TECH_DIESELPUNK	Dieselpunk	104	17	ATO	core	0	0	2	0	0	0				0	
+FT	TECH_MECHANIZED_WARFARE	Mechanized Warfare	104	11	ATO	core	0	1	1	0	0	1	ORD Automated Firing Range			15	Bazooka; Light Tank; Medium Tank; Heavy Tank; Jeep; Police APC; Motor Pool; Battleship
+FT	TECH_ROCKETRY	Rocketry	104	9	ATO	core	0	1	1	1	0	0	WW Thumba Rocket Station	ORD Rocket Fuel Refinery	ORD Aluminum Co. Research and Development	1	V1 Missile
+FT	TECH_DADA	Dada	105	3	ATO	core	0	1	1	1	0	0	WW Cabaret Voltaire			0	
+FT	TECH_PHYSICAL_CHEMISTRY	Physical Chemistry	105	13	ATO	core	0	0	2	0	0	0		ORD Factory (Fiberglass)		0	
+FT	TECH_HZ_MASS_SPECTROMETRY	Mass Spectrometry	106	13	ATO	pack	0	1	1	0	0	1	ORD Mass Spectrometry Laboratory			0	
+FT	TECH_BIOLOGICAL_WARFARE	Biological Warfare	107	13	ATO	core	0	0	2	0	0	0		ORD Biological Warfare Lab; ORD Germ Traps; NW Secret Army Base		0	
+FT	TECH_SURREALISM	Surrealism	107	1	ATO	core	0	1	1	1	0	0	WW Dali Theatre and Museum			0	
+FT	TECH_ADVANCED_AVIATION	Advanced Aviation	108	11	ATO	core	0	1	1	0	0	1	ORD Commercial Airport			5	Propeller Bomber; Propeller Naval Fighter; Paratrooper; Flight Technician; Tuskegee Airmen
+FT	TECH_MICROWAVES	Microwaves	108	15	ATO	core	0	1	1	0	0	1	ORD Factory (Microwave Ovens)			0	
+FT	TECH_JET_PROPULSION	Jet Propulsion	109	11	ATO	core	0	1	1	0	0	1	ORD Factory (Jet Engines)			7	MRBM; Early Jet Fighter; Recon Plane; Aircraft Settler; Jet Technician; Carrier; Air Freighter
+FT	TECH_SEMICONDUCTORS	Semiconductors	109	19	ATO	core	0	1	1	0	0	1	ORD High-Tech Coal Power Plant	ORD Factory (Microchips)		6	Jet Bomber; Jet Naval Fighter; Mobile Artillery; Auto Electrician; Modern Battleship; Modern Destroyer
+FU	TECH_ATOMPUNK	Atompunk	110	13	ATO	core	0	0	2	0	0	0				0	
+FU	TECH_DEEP_SEA_EXPLORATION	Deep Sea Exploration	110	15	ATO	core	0	1	1	1	0	0	WW Mission to Challenger Deep	ORD Deep Sea Lab		0	
+FU	TECH_LEGALIZED_GAMBLING	Legalized Gambling	110	3	ATO	core	0	1	1	1	0	0	WW Monte Carlo	ORD Casino; WW Circus Circus Casino; ORD Comedy Club; ORD Gentleman's Club; WW Las Vegas Strip; WW Luxor Casino; ORD Pachinko Arcade; WW Stratosphere Casino		0	
+FU	TECH_SUPERSONIC_FLIGHT	Supersonic Flight	110	9	ATO	core	0	1	1	1	0	0	WW Space Needle			1	Hypersonic Recon Plane
+FU	TECH_HZ_RADIOMETRIC_DATING	Radiometric Dating	111	13	ATO	pack	0	1	1	0	0	1	ORD Radiocarbon Laboratory			0	
+FU	TECH_LASER	Laser	111	17	ATO	core	0	1	1	0	0	1	ORD Laser Eye Surgery Clinic	ORD Accelerator		3	Modern Sniper; Special Forces; SSG
+FU	TECH_MODERN_SEISMOLOGY	Modern Seismology	111	15	ATO	core	0	1	1	0	0	1	ORD Modern Earthworks	ORD Rare Earth Mineral Mine		0	
+FU	TECH_HZ_CHROMATOGRAPHY	Chromatography	112	7	ATO	pack	0	1	1	0	0	1	ORD Chromatography Laboratory			0	
+FU	TECH_ASTRONAUTICS	Astronautics	113	11	ATO	core	0	1	1	1	0	0	WW Vostok 1	WW Baikonur Cosmodrome; NW Deep Space Research Institute		1	Astronautic Technician
+FU	TECH_HZ_GLASS_FIBER	Glass Fiber	113	13	ATO	pack	0	1	1	0	0	1	ORD Glass Wool Plant			0	
+FU	TECH_MODERN_WARFARE	Modern Warfare	113	9	ATO	core	0	1	1	0	0	1	ORD Military Surplus Store			8	Hydrogen Bomb; Helicopter Gunship; Modern Paratrooper; Modern Hovercraft; Modern Medevac Helicopter; Modern Carrier; Royal Special Forces; Grenade Launcher Team
+FU	TECH_FIRE_SUPPRESSION	Fire Suppression	114	13	ATO	core	0	1	1	0	0	1	ORD Fire Dock			1	Modern Flamethrower
+FU	TECH_HZ_PUBLIC_KEY_CRYPTOGRAPHY	Public-Key Cryptography	114	15	ATO	pack	0	1	1	0	0	1	ORD Certificate Authority			1	Case Officers
+FU	TECH_MICROPROCESSOR	Microprocessor	114	17	ATO	core	0	1	1	0	0	1	ORD Factory (Personal Electronics)			1	Software Developer
+FU	TECH_GENETICS	Genetics	115	7	ATO	core	0	1	1	0	0	1	ORD Mechanical Organs Lab			0	
+FU	TECH_GUIDED_WEAPONS	Guided Weapons	115	9	ATO	core	0	1	1	0	0	1	ORD Anti-Missile Batteries			10	IRBM; Biological Warfare Missile; Guided Missile; Jet Tactical Bomber; F14 Tomcat; Mobile SAM; Missile Cruiser; Nuclear Submarine
+FU	TECH_ASTROBIOLOGY	Astrobiology	116	13	ATO	core	0	1	1	0	0	1	ORD Astrobiology Lab			0	
+FU	TECH_ASTROGEOLOGY	Astrogeology	116	15	ATO	core	0	0	2	0	0	0		ORD Meteorite Lab		0	
+FU	TECH_URBAN_CULTURE	Urban Culture	116	3	ATO	core	0	1	1	0	0	1	ORD Ordinance - National Smoking Prohibition	ORD Ecstasy Lab; ORD Meth Lab		3	Street Gang; Somali Pirate; Hezbollah
+FU	TECH_HZ_SOLID_STATE_PHYSICS	Solid-State Physics	118	5	ATO	pack	0	1	1	0	0	1	ORD Crystal Growth Laboratory			0	
+FU	TECH_HZ_LAND_CONSOLIDATION	Land Consolidation	122	19	ATO	pack	0	1	1	0	0	1	ORD Land Consolidation Board			0	
+FU	TECH_HZ_LASER_MACHINING	Laser Machining	122	15	ATO	pack	0	1	1	0	0	1	ORD Laser Cutting Shop			0	
+FU	TECH_HZ_PROPORTIONAL_REPRESENTATION	Proportional Representation	122	11	ATO	pack	0	1	1	0	0	1	ORD Counting Hall			0	
+FU	TECH_HZ_DIGITAL_TYPOGRAPHY	Digital Typography	125	1	ATO	pack	0	1	1	0	0	1	ORD Font Foundry			0	
+FU	TECH_HZ_LAND_INFORMATION_SYSTEMS	Land Information Systems	125	15	ATO	pack	0	1	1	0	0	1	ORD Parcel Database Centre			0	
+FU	TECH_HZ_TELEWORK	Telework	125	17	ATO	pack	0	1	1	0	0	1	ORD Telework Hub			0	
+FU	TECH_HZ_TRAUMA_SYSTEMS	Trauma Systems	125	3	ATO	pack	0	1	1	0	0	1	ORD Trauma Centre			0	
+FU	TECH_HZ_ELECTION_OBSERVATION	Election Observation	126	13	ATO	pack	0	1	1	0	0	1	ORD Election Observers' Mission			0	

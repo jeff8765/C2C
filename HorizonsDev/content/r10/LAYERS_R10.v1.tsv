@@ -1,0 +1,92 @@
+# Round 10 "Strata" - layer and land-use table of the LIVE improvements (design version 1, 2026-11-16, coordinator)
+# Only rows that differ from the default are listed. Default = primary, carries no mark, refuses no mark.
+# layer: C = complementary (bSecondaryLayer 1), P = primary (listed only because it carries a mark)
+# home (drawing, ENGINE_MAP_GFX section C): NE / NW = tall thing in a back corner, BAND = front U band of ground pieces, C = compact model beside the centre, - = primary (centre)
+# family: complementaries of one upgrade / pillage chain; the engine derives it from the XML edges, this column is the INTENDED result (a check for batch GX)
+# Types without the IMPROVEMENT_ prefix. Source of the list: research\census_compact.txt (314 live improvements).
+type	file	layer	home	family	carries	refuses	note
+WINDMILL	core	C	NE	wind
+MODERN_WINDMILL	core	C	NE	wind			the "Wind Turbine"; refuses nothing, shares with farms and with solar
+WATERMILL	core	C	C	waterpower	WATERWORKS		needs a compact model (GFX 4)
+HYDRO_DAM	core	C	C	waterpower	WATERWORKS		needs a compact model (GFX 4)
+WOODEN_WATCHTOWER	core	C	NW	lookout
+STONE_WATCHTOWER	core	C	NW	lookout
+STEEL_WATCHTOWER	core	C	NW	lookout
+RADAR_TOWER	core	C	NW	lookout			scale about 0.45 (GFX 4)
+RADIO_TOWER	core	C	NW	radio			own family unless the XML chains it to the lookout line (GX checks)
+GROUNDWATER_WELL	core	C	C	well	WATERWORKS		carries irrigation
+SOLAR_PANELS	core	C	BAND	solar	SOLAR	CROPLAND PASTURE WOODLAND PRESERVE	rung 1 of the solar ladder; terrain widened (guide 3)
+ARCHEOLOGICAL_SITE	core	C	C	dig			needs a compact model (GFX 4)
+FOSSIL_DIG_SITE	core	C	C	dig2			needs a compact model (GFX 4)
+SEA_MILL	core	C	NE	seawind	WIND_SEA
+TIDAL_HARNESS	core	C	C	tide	WATERWORKS		needs a compact model (GFX 4)
+HZ_TIDE_MILL	Horizons_WI	C	C	tide	WATERWORKS		GX adds the upgrade edge Tide Mill -> Tidal Harness
+AQUATIC_ANTI_AIR_DEFENSE	core	C	NW	seadefence			no acts-as-city flag, so allowed (core G3)
+COLONY_SOLAR_ARRAY	P2K	C	BAND	solar_colony	SOLAR	CROPLAND PASTURE WOODLAND	lunar / Martian / Venusian ground: shares with Lunar and Martian mines, habitats, hydroponics
+SPACE_SOLAR_ARRAY	P2K	C	BAND	solar_space	SPACE_COLLECTOR		PENDING the megacity re-measure (decision 16): falls back to primary if a space tile gets too rich
+SOLAR_CONCENTRATOR	P2K	C	BAND	solar_space2	SPACE_COLLECTOR		PENDING as above
+HZ_MIRROR_SWARM	Horizons_OT	C	BAND	solar_space3	SPACE_COLLECTOR		PENDING as above
+# --- primaries that carry a mark ---
+FARM	core	P	-		CROPLAND
+SEED_CAMP	core	P	-		CROPLAND
+ORCHARD	core	P	-		CROPLAND
+FRUIT_PICKING_CAMP	core	P	-		CROPLAND
+FRUIT_GATHERING_CAMP	core	P	-		CROPLAND
+WINERY	core	P	-		CROPLAND
+GRAPE_PICKING_CAMP	core	P	-		CROPLAND
+GRAPE_GATHERING_CAMP	core	P	-		CROPLAND
+PLANTATION	core	P	-		CROPLAND
+PLANT_PICKING_CAMP	core	P	-		CROPLAND
+PLANT_GATHERING_CAMP	core	P	-		CROPLAND
+SILK_FARM	core	P	-		CROPLAND		mulberry groves
+MUSHROOM_GATHERER	core	P	-		CROPLAND
+THATCH_CUTTER	core	P	-		CROPLAND
+HZ_OPEN_SKY_FIELDS	Horizons_WT	P	-		CROPLAND
+HZ_STEPPE_FARMSTEAD	Horizons_WT	P	-		CROPLAND
+HZ_FROST_HARDY_ORCHARD	Horizons_WT	P	-		CROPLAND
+HZ_REGOLITH_GARDENS	Horizons_WT	P	-		CROPLAND
+HZ_TUNDRA_MEADOW	Horizons_WT	P	-		PASTURE
+MARTIAN_FARM	P2K	P	-		CROPLAND		open ground on green Mars
+PASTURE	core	P	-		PASTURE
+NOMADIC_HERD	core	P	-		PASTURE
+HZ_REINDEER_CAMP	Horizons_WI	P	-		PASTURE
+WOOD_GATHERER	core	P	-		WOODLAND
+LUMBERJACK	core	P	-		WOODLAND
+LUMBERMILL	core	P	-		WOODLAND
+TREEFARM	core	P	-		WOODLAND
+HYBRID_FOREST	core	P	-		WOODLAND
+JUNGLE_CAMP	core	P	-		WOODLAND
+HZ_BOREAL_WOODLAND	Horizons_WT	P	-		WOODLAND
+FOREST_PRESERVE	core	P	-		WOODLAND PRESERVE
+NATURE_PRESERVE	core	P	-		PRESERVE
+WILDLIFE_SANCTUARY	core	P	-		PRESERVE
+HUNTING_PRESERVE	core	P	-		PRESERVE
+MARINE_PRESERVE	core	P	-		PRESERVE
+MINE	core	P	-		MINING		carried for later content; nothing refuses it in version 1
+SHAFT_MINE	core	P	-		MINING
+MODERN_MINE	core	P	-		MINING
+CORE_MINE	core	P	-		MINING
+EARLY_MOUNTAIN_MINE	core	P	-		MINING
+MOUNTAIN_MINE	core	P	-		MINING
+QUARRY	core	P	-		MINING
+EARLY_QUARRY	core	P	-		MINING
+COTTAGE	core	P	-		SETTLEMENT		solar over a settlement = rooftop pieces (GFX 3)
+HAMLET	core	P	-		SETTLEMENT
+VILLAGE	core	P	-		SETTLEMENT
+TOWN	core	P	-		SETTLEMENT
+SUBURBS	core	P	-		SETTLEMENT
+HZ_OPEN_AIR_TOWNSHIP	Horizons_WT	P	-		SETTLEMENT
+FISHING_BOATS	core	P	-		WATER_SURFACE		for the water batch (floating solar refuses it, offshore wind does not)
+WHALING_BOATS	core	P	-		WATER_SURFACE
+WHALING_SHIPS	core	P	-		WATER_SURFACE
+HARVEST_KELP	core	P	-		WATER_SURFACE
+HZ_NORI_FARM	Horizons_WI	P	-		WATER_SURFACE
+HZ_KELP_FARM	Horizons_WI	P	-		WATER_SURFACE
+HZ_MUSSEL_BOUCHOTS	Horizons_WI	P	-		WATER_SURFACE
+HZ_SHELLFISH_PARKS	Horizons_WI	P	-		WATER_SURFACE
+HZ_FISH_WEIR	Horizons_WI	P	-		WATER_SURFACE
+# --- stay PRIMARY although the modmod made them complementary ---
+# AQUATIC_FORCEFIELD: acts as a city + zone of control (core G3).
+# BEACON_* / LIGHTHOUSE_* (6): feature-changing builds, never an improvement on the map; they already share with Fishing Boats (core G4).
+# The fort line, every colony / station / habitat / base, the per-resource improvements of rounds 3 and 9, the Solar Fuel Array: primary.
+# The 65 AnimalPlacing IMPROVEMENT_BONUS_* and all TERRAFORM_ / PLANT_ / PLACE_ pseudo-improvements: outside the layer system.

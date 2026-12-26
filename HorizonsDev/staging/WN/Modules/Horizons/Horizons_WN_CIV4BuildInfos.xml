@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Horizons module, batch WN: one build per improvement (the AI weighs only improvements that have a -->
+<!-- build; iTime below 10000, CvWorkerService::GetFastestBuildForImprovementType). iCost is gold. No -->
+<!-- FeatureStructs: no build removes a feature. Builders: zDepend_Horizons_WN_CIV4UnitInfos.xml. Generated. -->
+<Civ4BuildInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4UnitSchema.xml">
+	<BuildInfos>
+		<!-- Summer Pasture: 500 / 10 gold -->
+		<BuildInfo>
+			<Type>BUILD_HZ_SUMMER_PASTURE</Type>
+			<Description>TXT_KEY_BUILD_HZ_SUMMER_PASTURE</Description>
+			<PrereqTech>TECH_HZ_PASTORAL_NOMADISM</PrereqTech>
+			<iTime>500</iTime>
+			<iCost>10</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_SUMMER_PASTURE</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_summer_pasture.dds</Button>
+		</BuildInfo>
+		<!-- Cattle Ranch: 1000 / 40 gold -->
+		<BuildInfo>
+			<Type>BUILD_HZ_CATTLE_RANCH</Type>
+			<Description>TXT_KEY_BUILD_HZ_CATTLE_RANCH</Description>
+			<PrereqTech>TECH_HZ_RANCHING</PrereqTech>
+			<iTime>1000</iTime>
+			<iCost>40</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_CATTLE_RANCH</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_cattle_ranch.dds</Button>
+		</BuildInfo>
+		<!-- Tuntian Farm Colony: 700 / 25 gold -->
+		<BuildInfo>
+			<Type>BUILD_HZ_TUNTIAN</Type>
+			<Description>TXT_KEY_BUILD_HZ_TUNTIAN</Description>
+			<PrereqTech>TECH_HZ_FRONTIER_SETTLEMENT</PrereqTech>
+			<iTime>700</iTime>
+			<iCost>25</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_TUNTIAN</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_tuntian.dds</Button>
+		</BuildInfo>
+		<!-- Breakwater: 600 / 20 gold -->
+		<BuildInfo>
+			<Type>BUILD_HZ_BREAKWATER</Type>
+			<Description>TXT_KEY_BUILD_HZ_BREAKWATER</Description>
+			<PrereqTech>TECH_HZ_ARTIFICIAL_HARBORS</PrereqTech>
+			<iTime>600</iTime>
+			<iCost>20</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_BREAKWATER</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_breakwater.dds</Button>
+		</BuildInfo>
+		<!-- Polder: 1200 / 60 gold -->
+		<BuildInfo>
+			<Type>BUILD_HZ_POLDER</Type>
+			<Description>TXT_KEY_BUILD_HZ_POLDER</Description>
+			<PrereqTech>TECH_HZ_COASTAL_ENGINEERING</PrereqTech>
+			<iTime>1200</iTime>
+			<iCost>60</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_POLDER</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_polder.dds</Button>
+		</BuildInfo>
+		<!-- Village Tank: 500 / 10 gold -->
+		<BuildInfo>
+			<Type>BUILD_HZ_VILLAGE_TANK</Type>
+			<Description>TXT_KEY_BUILD_HZ_VILLAGE_TANK</Description>
+			<PrereqTech>TECH_IRRIGATION</PrereqTech>
+			<iTime>500</iTime>
+			<iCost>10</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_VILLAGE_TANK</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_village_tank.dds</Button>
+		</BuildInfo>
+		<!-- Saltpetre Beds: 800 / 30 gold; obsolete at TECH_HZ_NITROGEN_FIXATION -->
+		<BuildInfo>
+			<Type>BUILD_HZ_SALTPETRE_BEDS</Type>
+			<Description>TXT_KEY_BUILD_HZ_SALTPETRE_BEDS</Description>
+			<PrereqTech>TECH_GUNPOWDER</PrereqTech>
+			<ObsoleteTech>TECH_HZ_NITROGEN_FIXATION</ObsoleteTech>
+			<iTime>800</iTime>
+			<iCost>30</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_SALTPETRE_BEDS</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_saltpetre_beds.dds</Button>
+		</BuildInfo>
+		<!-- Hydrophone Array: 1500 / 100 gold -->
+		<BuildInfo>
+			<Type>BUILD_HZ_HYDROPHONE_ARRAY</Type>
+			<Description>TXT_KEY_BUILD_HZ_HYDROPHONE_ARRAY</Description>
+			<PrereqTech>TECH_HZ_LANGUAGE_MODELS</PrereqTech>
+			<iTime>1500</iTime>
+			<iCost>100</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_HYDROPHONE_ARRAY</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_hydrophone_array.dds</Button>
+		</BuildInfo>
+		<!-- Rodwell: 2000 / 150 gold -->
+		<BuildInfo>
+			<Type>BUILD_HZ_RODWELL</Type>
+			<Description>TXT_KEY_BUILD_HZ_RODWELL</Description>
+			<PrereqTech>TECH_LUNAR_MANUFACTURING</PrereqTech>
+			<iTime>2000</iTime>
+			<iCost>150</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_RODWELL</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_rodwell.dds</Button>
+		</BuildInfo>
+	</BuildInfos>
+</Civ4BuildInfos>

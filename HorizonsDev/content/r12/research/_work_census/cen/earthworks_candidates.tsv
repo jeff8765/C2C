@@ -1,0 +1,301 @@
+type	name	kind	src	status	tech	col	era	cost	needs	effect	match
+BUILDING_ROPE_BRIDGE	Rope Bridge	ordinary	core	live	TECH_BINDING	5	PREHISTORIC	30	river; map EARTH; bonus BONUS_ROPE	F/P/C 0/0/1; F/P/C % 0/0/1; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 1; Defense -1	BRIDGE
+BUILDING_LOG_BRIDGE	Log Bridge	ordinary	core	live	TECH_WOODWORKING	11	PREHISTORIC	62	river; map EARTH; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER	F/P/C 0/0/2; F/P/C % 0/0/2; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 2; Defense -1	BRIDGE
+BUILDING_LL_RICHARDSON_ISLAND	LL Richardson Island	world	core	live	TECH_ANIMISM	13	PREHISTORIC	296	coast; map EARTH	F/P/C 2/5; G/R/C/E 2	ISLAND
+BUILDING_FLOCKS_OF_DUCK	Flocks of Duck	ordinary	core	live	TECH_POULTRY_DOMESTICATION	16	PREHISTORIC	184	map EARTH	F/P/C 1; G/R/C/E 0/0/1	LOCKS
+BUILDING_FLOCKS_OF_PEACOCK	Flocks of Peacock	ordinary	core	live	TECH_POULTRY_DOMESTICATION	16	PREHISTORIC	184	map EARTH	F/P/C 1; G/R/C/E 0/0/1	LOCKS
+BUILDING_FLOCKS_OF_TURKEY	Flocks of Turkey	ordinary	core	live	TECH_POULTRY_DOMESTICATION	16	PREHISTORIC	184	map EARTH	F/P/C 1; G/R/C/E 0/0/1	LOCKS
+BUILDING_BAMBOO_BRIDGE	Bamboo Bridge	ordinary	core	live	TECH_SEDENTARY_LIFESTYLE	19	ANCIENT	111	river; map EARTH; or-bonus BONUS_WOOD,BONUS_BAMBOO	F/P/C 0/0/3; F/P/C % 0/0/3; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 3; Defense -1	BRIDGE
+BUILDING_HZ_COVERED_DRAINS	Covered Drains	ordinary	Horizons	live	TECH_HZ_BRICKMAKING	21	ANCIENT	125	map EARTH; or-bonus BONUS_CLAY,BONUS_FINE_CLAY	G/R/C/E -1; Health 1; propertymanipulators	DRAIN
+BUILDING_PLANTATION_DATE_PALM	Plantation (Date Palm)	ordinary	core	live	TECH_ORCHARDS	23	ANCIENT	139	map EARTH	F/P/C 1; G/R/C/E 1; Health 1; propertymanipulators	PALM
+BUILDING_STONE_BRIDGE	Stone Bridge	ordinary	core	live	TECH_MASONRY	24	ANCIENT	146	river; map EARTH; bonus BONUS_STONE	F/P/C 0/0/4; F/P/C % 0/0/4; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 4; Defense -1	BRIDGE
+BUILDING_HZ_DHOLAVIRA	Reservoirs of Dholavira	world	Horizons	live	TECH_IRRIGATION	27	ANCIENT	960	orterrain DESERT,DUNES,SCRUB,SALT_FLATS; map EARTH; or-bonus BONUS_STONE,BONUS_BRICKS	G/R/C/E 0/0/5; Health 4; GreatPeopleRateChange 4; FoodKept 25; provides fresh water; propertymanipulators	RESERVOIR
+BUILDING_IRRIGATION_CANALS	Irrigation Canals	ordinary	core	live	TECH_IRRIGATION	27	ANCIENT	160	river; map EARTH	G/R/C/E -1; river plots F/P/C 1	CANAL,IRRIGAT
+BUILDING_PALM_WEEVIL_GATHERER	Palm Weevil Gatherer	ordinary	core	live	TECH_SERICULTURE	27	ANCIENT	160	map EARTH	F/P/C 1; G/R/C/E 1/0/1	PALM
+BUILDING_HZ_IFUGAO_RICE_TERRACES	Ifugao Rice Terraces	world	Horizons	live	TECH_HZ_TERRACE_FARMING	28	ANCIENT	1008	orterrain HILL; map EARTH	G/R/C/E 0/0/9; GreatPeopleRateChange 3; plotyield; propertymanipulators	TERRACE
+BUILDING_RICE_TERRACE	Rice Terrace	ordinary	core	live	TECH_HZ_TERRACE_FARMING	28	ANCIENT	332	river; orterrain HILL; map EARTH	F/P/C 2; G/R/C/E 1; Health 1; propertymanipulators	TERRACE
+BUILDING_TERRACE	Terrace	ordinary	core	live	TECH_HZ_TERRACE_FARMING	28	ANCIENT	332	river; orterrain HILL; map EARTH; or-bonus BONUS_STONE,BONUS_BRICKS	F/P/C 2; G/R/C/E 1; Health 1	TERRACE
+BUILDING_LOCKSMITH	Locksmith	ordinary	core	live	TECH_LOCKS	30	ANCIENT	184	map EARTH; or-bonus BONUS_COPPER_WARES,BONUS_IRON_WARES,BONUS_STEEL_WARES	G/R/C/E 1/0/0/5; propertymanipulators	LOCKS
+BUILDING_GARBAGE_DOCK	Garbage Dock	ordinary	core	live	TECH_SEAFARING	31	ANCIENT	192	coast; map EARTH	G/R/C/E -5; Happiness -1; Health 5; propertymanipulators	DOCK
+BUILDING_GOVERNORS_MENAGERIE	Unit Reward - Governor's Menagerie	ordinary	core	live	TECH_HZ_MENAGERIES	33	ANCIENT	300	map EARTH; bonus BONUS_BRICKS	G/R/C/E 0/0/1; Happiness 1	ERIE
+BUILDING_HZ_GREAT_COLONNADE_OF_PALMYRA	Great Colonnade of Palmyra	world	Horizons	live	TECH_HZ_CAMEL_SADDLES	33	ANCIENT	1200	map EARTH	G/R/C/E 5/0/4; Happiness 1; TradeRoutes 2; GreatPeopleRateChange 3; propertymanipulators	PALM
+BUILDING_HZ_SALTERIES_OF_BAELO_CLAUDIA	Salteries of Baelo Claudia	world	Horizons	live	TECH_HZ_FISH_SALTING	33	ANCIENT	1200	coast; map EARTH	G/R/C/E 5/0/3; Health 2; TradeRoutes 1; GreatPeopleRateChange 2; AreaHealth 1; propertymanipulators	ERIE
+BUILDING_HZ_TOWER_MENAGERIE	Tower Menagerie	world	Horizons	live	TECH_HZ_MENAGERIES	33	ANCIENT	1200	map EARTH	G/R/C/E 0/0/3; Happiness 1; GreatPeopleRateChange 2; propertymanipulators; buildinghappiness	ERIE
+BUILDING_BRICK_BRIDGE	Brick Bridge	ordinary	core	live	TECH_CONSTRUCTION	38	CLASSICAL	234	river; map EARTH; bonus BONUS_WOOD; or-bonus BONUS_STONE,BONUS_BRICKS	F/P/C 0/0/5; F/P/C % 0/0/5; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 5; Defense -1	BRIDGE
+BUILDING_HZ_TRAJANS_BRIDGE	Trajan's Bridge	world	Horizons	live	TECH_CONSTRUCTION	38	CLASSICAL	1404	river; map EARTH	F/P/C 0/5; G/R/C/E 0/0/3; TradeRoutes 1; GreatPeopleRateChange 2; MilitaryProductionModifier 20; propertymanipulators	BRIDGE
+BUILDING_CISTERN	Cistern	ordinary	core	live	TECH_HZ_QANATS	39	CLASSICAL	270	map EARTH; or-bonus BONUS_MARBLE,BONUS_STONE,BONUS_BRICKS	G/R/C/E -2; Health 1; provides fresh water	CISTERN
+BUILDING_HZ_QANAT_CHANNEL	Qanat Channel	ordinary	Horizons	live	TECH_HZ_QANATS	39	CLASSICAL	243	orterrain DESERT,DUNES,SCRUB,SALT_FLATS; map EARTH	G/R/C/E -1; Health 1; provides fresh water; terrainyield	QANAT
+BUILDING_HZ_QANAT_OF_GONABAD	Qanat of Gonabad	world	Horizons	live	TECH_HZ_QANATS	39	CLASSICAL	1458	map EARTH	G/R/C/E 0/0/3; Health 2; GreatPeopleRateChange 2; FoodKept 10; terrainyield; propertymanipulators	QANAT
+BUILDING_HZ_STEPWELL	Stepwell	ordinary	Horizons	live	TECH_HZ_QANATS	39	CLASSICAL	243	map EARTH; or-bonus BONUS_STONE,BONUS_BRICKS	G/R/C/E 0/0/1; Happiness 1; Health 1; provides fresh water; propertymanipulators	STEPWELL
+BUILDING_HZ_ASTRONOMERS_TERRACE	Astronomers' Terrace	ordinary	Horizons	live	TECH_HZ_STAR_CATALOGUES	40	CLASSICAL	243	map EARTH	G/R/C/E 0/2/1; propertymanipulators	TERRACE
+BUILDING_AQUEDUCT	Aqueduct	ordinary	core	live	TECH_CANAL_SYSTEMS	41	CLASSICAL	252	map EARTH; or-bonus BONUS_STONE,BONUS_MARBLE,BONUS_BRICKS	G/R/C/E -5; Health 2; provides fresh water; propertymanipulators	AQUEDUCT
+BUILDING_CHINAMPA	Chinampa	ordinary	core	live	TECH_CANAL_SYSTEMS	41	CLASSICAL	252	river; orterrain MARSH; map EARTH	F/P/C 2; G/R/C/E 1	CHINAMPA
+BUILDING_GONDOLA_CANALS	Gondola Canals	ordinary	core	live	TECH_CANAL_SYSTEMS	41	CLASSICAL	252	map EARTH	F/P/C 0/2; G/R/C/E 1	CANAL
+BUILDING_HZ_DUJIANGYAN	Dujiangyan Irrigation System	world	Horizons	live	TECH_CANAL_SYSTEMS	41	CLASSICAL	1512	river; map EARTH	G/R/C/E 0/0/3; river plots F/P/C 1; Health 2; GreatPeopleRateChange 3; FoodKept 25; propertymanipulators	IRRIGAT
+BUILDING_HZ_LINGQU_CANAL	Lingqu Canal	world	Horizons	live	TECH_CANAL_SYSTEMS	41	CLASSICAL	1512	river; map EARTH	F/P/C 3/3; G/R/C/E 3; GreatPeopleRateChange 2	CANAL
+BUILDING_LANDFILL	Landfill	ordinary	core	live	TECH_SANITATION	43	CLASSICAL	270	map EARTH	G/R/C/E -10; Happiness -1; Health 3; propertymanipulators	LANDFILL
+BUILDING_REPAIR_DOCK	Repair Dock	ordinary	core	live	TECH_MACHINERY	43	CLASSICAL	270	coast; map EARTH		DOCK
+BUILDING_WEATHER_VANES	Weather Vanes	ordinary	core	live	TECH_WEATHER_LORE	43	CLASSICAL	270	map EARTH; or-bonus BONUS_COPPER_WARES,BONUS_BRONZE_WARES,BONUS_IRON_WARES	F/P/C 2; G/R/C/E 0/1/2; propertymanipulators	WEATHER
+BUILDING_HZ_WATERWORKS_OF_SHUSHTAR	Waterworks of Shushtar	world	Horizons	live	TECH_WATERWHEELS	44	CLASSICAL	1680	river; map EARTH	F/P/C 2/6; F/P/C % 0/10; river plots F/P/C 0/1; GreatPeopleRateChange 2	WATERWORKS
+BUILDING_NORIA	Noria	ordinary	core	live	TECH_WATERWHEELS	44	CLASSICAL	280	river; map EARTH; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER	G/R/C/E -3; river plots F/P/C 1; Health 1	NORIA
+BUILDING_HZ_HARBOR_MOLE	Harbor Mole	ordinary	Horizons	live	TECH_HZ_ARTIFICIAL_HARBORS	45	CLASSICAL	280	coast; map EARTH	G/R/C/E 1; TradeRouteModifier 10	_MOLE
+BUILDING_HZ_MIRROR_MAKERS_WORKSHOP	Mirror Maker's Workshop	ordinary	Horizons	live	TECH_HZ_CATOPTRICS	45	CLASSICAL	280	map EARTH; or-bonus BONUS_BRONZE_WARES,BONUS_SILVER_WARES,BONUS_GLASSWARE	G/R/C/E 1/0/1	MIRROR
+BUILDING_CASTLE_DRAWBRIDGE	Castle Drawbridge	ordinary	core	live	TECH_ENGINEERING	48	MEDIEVAL	300	river; map EARTH; bonus BONUS_IRON_WARES; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER	TradeRoutes 1; TradeRouteModifier 3	BRIDGE
+BUILDING_COVERED_BRIDGE	Covered Bridge	ordinary	core	live	TECH_ENGINEERING	48	MEDIEVAL	300	river; map EARTH; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER	F/P/C 0/0/6; F/P/C % 0/0/6; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 6; Defense -1	BRIDGE
+BUILDING_HZ_GRAND_CANAL	The Grand Canal	world	Horizons	live	TECH_CIVIL_SERVICE	48	MEDIEVAL	1800	river; coast; map EARTH	F/P/C 3; G/R/C/E 0/0/3; TradeRoutes 2; GreatPeopleRateChange 2; propertymanipulators	CANAL
+BUILDING_HZ_ZHAOZHOU_BRIDGE	Zhaozhou Bridge	world	Horizons	live	TECH_ENGINEERING	48	MEDIEVAL	1800	river; map EARTH	F/P/C 0/3/3; TradeRoutes 1; TradeRouteModifier 20; GreatPeopleRateChange 2	BRIDGE
+BUILDING_HZ_DRAINAGE_ADIT	Drainage Adit	ordinary	Horizons	live	TECH_HZ_MINE_DRAINAGE	50	MEDIEVAL	320	orterrain HILL; map EARTH	F/P/C 0/2; F/P/C % 0/5; propertymanipulators	DRAIN
+BUILDING_GREAT_CHINAMPA	Great Chinampa	ordinary	core	live	TECH_AGRICULTURAL_TOOLS	51	MEDIEVAL	332	river; orterrain MARSH; map EARTH	F/P/C 2; G/R/C/E 1; Health 1	CHINAMPA
+BUILDING_WHALERS_DOCK	Whalers Dock	ordinary	core	live	TECH_COMMERCIAL_WHALING	53	MEDIEVAL	344	map EARTH	F/P/C 2; G/R/C/E 1	DOCK
+BUILDING_CULTURE_PANAMAN	Culture (Panaman)	culture	module:Cultures	live	TECH_GUNPOWDER	62	RENAISSANCE	2460	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses	PANAMA
+BUILDING_CAUSEWAY	Causeway	ordinary	core	live	TECH_METALLURGY	63	RENAISSANCE	425	river; map EARTH; or-bonus BONUS_STONE,BONUS_MARBLE,BONUS_BRICKS	F/P/C 0/0/8; F/P/C % 0/0/8; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 8; Defense -1	CAUSEWAY
+BUILDING_HZ_PALMANOVA	Palmanova	world	Horizons	live	TECH_HZ_BASTION_FORTIFICATION	63	RENAISSANCE	2550	map EARTH	G/R/C/E 0/0/3; Defense 50; GreatPeopleRateChange 2; propertymanipulators; globalbuildingextracommerces	PALM
+BUILDING_HZ_WEATHER_GLASS_STATION	Weather Glass Station	ordinary	Horizons	live	TECH_WEATHER_FORECASTING	64	RENAISSANCE	440	coast; map EARTH; bonus BONUS_GLASSWARE	F/P/C 1; G/R/C/E 0/3	WEATHER
+BUILDING_HZ_CANAL_BASIN	Canal Basin	ordinary	Horizons	live	TECH_HZ_CANAL_LOCKS	67	RENAISSANCE	475	river; map EARTH	F/P/C 0/2; G/R/C/E 2; TradeRoutes 1; TradeRouteModifier 10; propertymanipulators	CANAL
+BUILDING_HZ_CANAL_DU_MIDI	Canal du Midi	world	Horizons	live	TECH_HZ_CANAL_LOCKS	67	RENAISSANCE	2850	map EARTH	F/P/C 0/3; G/R/C/E 0/0/4; TradeRoutes 2; GreatPeopleRateChange 2; propertymanipulators; globalbuildingextracommerces	CANAL
+BUILDING_HZ_ERIE_CANAL	Erie Canal	world	Horizons	live	TECH_HZ_CANAL_LOCKS	67	RENAISSANCE	2850	river; map EARTH	G/R/C/E 6; TradeRoutes 2; TradeRouteModifier 25; GreatPeopleRateChange 2	CANAL,ERIE
+BUILDING_CHAIN_BRIDGE	Chain Bridge	ordinary	core	live	TECH_PHYSICS	70	RENAISSANCE	515	river; map EARTH; bonus BONUS_IRON_WARES; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER	F/P/C 0/0/9; F/P/C % 0/0/9; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 9; Defense -1	BRIDGE
+BUILDING_HZ_IRON_BRIDGE	The Iron Bridge	world	Horizons	live	TECH_HZ_COKE_SMELTING	72	RENAISSANCE	3330	river; map EARTH; bonus BONUS_IRON_INGOTS	G/R/C/E 0/0/4; TradeRoutes 1; GreatPeopleRateChange 3; propertymanipulators	BRIDGE
+BUILDING_HZ_SODA_WATER_WORKS	Soda Water Works	ordinary	Horizons	live	TECH_HZ_PNEUMATIC_CHEMISTRY	72	RENAISSANCE	555	map EARTH; bonus BONUS_GLASSWARE	G/R/C/E 2; Happiness 1; Health 1	WATER_WORKS
+BUILDING_HZ_WIND_TUNNEL	Wind Tunnel	ordinary	Horizons	live	TECH_HZ_AERODYNAMICS	73	RENAISSANCE	580	map EARTH	G/R/C/E 0/3; propertymanipulators	TUNNEL
+BUILDING_HZ_CAPSTONE_HARBOR	West India Docks	national	Horizons	live	TECH_HZ_ENCLOSED_DOCKS	75	RENAISSANCE	1160	coast; map EARTH	G/R/C/E 3; GreatPeopleRateChange 2; freepromo; propertymanipulators; globalbuildingextracommerces	DOCKS
+BUILDING_HZ_WET_DOCK	Wet Dock	ordinary	Horizons	live	TECH_HZ_ENCLOSED_DOCKS	75	RENAISSANCE	580	coast; map EARTH	G/R/C/E 2; propertymanipulators	DOCK
+BUILDING_DUTCH_DIKE	Dutch Dike	national	core	live	TECH_STEAM_POWER	79	INDUSTRIAL	1260	river; coast; map EARTH; bonus BONUS_DUTCH; or-bonus BONUS_BRICKS,BONUS_CEMENT	river plots F/P/C 0/1; GreatPeopleRateChange 2	DIKE
+BUILDING_ELLIS_ISLAND	Ellis Island	world	core	live	TECH_STEAM_POWER	79	INDUSTRIAL	3780	coast; map EARTH	G/R/C/E 0/0/2; GreatPeopleRateChange 2; propertymanipulators	ISLAND
+BUILDING_LEVEE	Levee	ordinary	core	live	TECH_STEAM_POWER	79	INDUSTRIAL	630	river; map EARTH	river plots F/P/C 0/1	LEVEE
+BUILDING_RESERVOIR	Reservoir	ordinary	core	live	TECH_STEAM_POWER	79	INDUSTRIAL	630	map EARTH; or-bonus BONUS_BRICKS,BONUS_STONE,BONUS_MARBLE	G/R/C/E -2; Health 2; provides fresh water	RESERVOIR
+BUILDING_SEAWALLS	Seawalls	ordinary	core	live	TECH_STEAM_POWER	79	INDUSTRIAL	630	coast; map EARTH	Defense 5; plotyield	SEAWALL
+BUILDING_TRUSS_BRIDGE	Truss Bridge	ordinary	core	live	TECH_STEAM_POWER	79	INDUSTRIAL	630	river; map EARTH; or-bonus BONUS_PRIME_TIMBER,BONUS_IRON_WARES,BONUS_STEEL_WARES	F/P/C 0/0/10; F/P/C % 0/0/10; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 10; Defense -1	BRIDGE
+BUILDING_HYDROGEN_GENERATOR	Hydrogen Generator	ordinary	core	live	TECH_THERMODYNAMICS	80	INDUSTRIAL	655	fresh water; map EARTH	F/P/C 0/3; G/R/C/E 1; Health -1; extrafreebonuses; propertymanipulators	HYDRO
+BUILDING_HZ_FISHERIES_LABORATORY	Fisheries Laboratory	ordinary	Horizons	live	TECH_HZ_OCEANOGRAPHY	80	INDUSTRIAL	655	coast; map EARTH	G/R/C/E 0/2; bonusyield; propertymanipulators	ERIE
+BUILDING_HZ_CHINCHA_GUANO_WORKS	Chincha Islands Guano Works	world	Horizons	live	TECH_HZ_MINERAL_FERTILIZERS	82	INDUSTRIAL	4260	map EARTH	G/R/C/E % 50; extrafreebonuses	ISLAND
+BUILDING_DRYDOCK	Drydock	ordinary	Horizons	live	TECH_STEEL	83	INDUSTRIAL	740	coast; map EARTH; bonus BONUS_STEEL_WARES; or-bonus BONUS_CEMENT	F/P/C 0/2; Health -1	DOCK
+BUILDING_HZ_ASWAN_LOW_DAM	Aswan Low Dam	world	Horizons	live	TECH_AGRICULTURAL_ENGINEERING	83	INDUSTRIAL	4440	river; map EARTH	F/P/C 7; F/P/C % 15; Health 2; GreatPeopleRateChange 2	ASWAN,_DAM,_DAM_
+BUILDING_HZ_BROOKLYN_BRIDGE	Brooklyn Bridge	world	Horizons	live	TECH_STEEL	83	INDUSTRIAL	4440	river; map EARTH; bonus BONUS_STEEL_WARES	F/P/C 0/0/12; G/R/C/E 0/0/6; TradeRoutes 1; GreatPeopleRateChange 2; propertymanipulators	BRIDGE,BROOKLYN
+BUILDING_SMALL_STEEL_ARCH_BRIDGE	Small Steel Arch Bridge	ordinary	core	live	TECH_STEEL	83	INDUSTRIAL	740	river; map EARTH; bonus BONUS_STEEL_WARES	F/P/C 0/0/11; F/P/C % 0/0/11; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 11; Defense -1	BRIDGE
+BUILDING_HOUSING_BOONDOCKS	Housing (Boondocks)	ordinary	core	given (iCost<=0)	TECH_TELEPHONE	85	INDUSTRIAL	0	fresh water; map EARTH	F/P/C 0/5; G/R/C/E 2/0/3	DOCKS
+BUILDING_HYDRO_PLANT	Hydro Plant	ordinary	core	live	TECH_HYDROELECTRICITY	85	INDUSTRIAL	800	river; map EARTH; bonus BONUS_CEMENT; or-bonus BONUS_IRON_WARES,BONUS_STEEL_WARES	F/P/C 0/25; G/R/C/E 5; Health 4; propertymanipulators	HYDRO
+BUILDING_HZ_CORINTH_CANAL	Corinth Canal	world	Horizons	live	TECH_CIVIL_ENGINEERING	85	INDUSTRIAL	4800	coast; map EARTH	G/R/C/E 18/0/3; TradeRoutes 2; TradeRouteModifier 25; GreatPeopleRateChange 2; propertymanipulators	CANAL,CORINTH
+BUILDING_HZ_GANGES_CANAL	Ganges Canal	world	Horizons	live	TECH_CIVIL_ENGINEERING	85	INDUSTRIAL	4800	river; map EARTH	F/P/C 10; F/P/C % 15; river plots F/P/C 1; Health 2; GreatPeopleRateChange 1	CANAL
+BUILDING_HZ_HOOVER_DAM	Hoover Dam	world	Horizons	live	TECH_HYDROELECTRICITY	85	INDUSTRIAL	4800	river; map EARTH; bonus BONUS_CEMENT; or-bonus BONUS_IRON_WARES,BONUS_STEEL_WARES	F/P/C 0/25; G/R/C/E 0/0/3; river plots F/P/C 1; GreatPeopleRateChange 2; propertymanipulators	HOOVER,_DAM,_DAM_
+BUILDING_HZ_PANAMA_CANAL	Panama Canal	world	Horizons	live	TECH_CIVIL_ENGINEERING	85	INDUSTRIAL	4800	coast; map EARTH; bonus BONUS_CEMENT; or-bonus BONUS_IRON_WARES,BONUS_STEEL_WARES	G/R/C/E 5/0/3; CoastalTradeRoutes 1; GreatPeopleRateChange 3; propertymanipulators	CANAL,PANAMA
+BUILDING_POWER_GORGE	Effect - Three Gorges Dam	ordinary	core	given (iCost<=0)	TECH_HYDROELECTRICITY	85	INDUSTRIAL	0	map EARTH	F/P/C 0/25; Happiness 10; Health 10	GORGES,_DAM
+BUILDING_THREE_GORGES_DAM	Three Gorges Dam	world	core	live	TECH_HYDROELECTRICITY	85	INDUSTRIAL	4800	river; map EARTH; bonus BONUS_CEMENT; or-bonus BONUS_IRON_WARES,BONUS_STEEL_WARES	G/R/C/E -5; GreatPeopleRateChange 2	GORGES,_DAM,_DAM_
+BUILDING_HZ_ADAMS_POWER_PLANT	Adams Power Plant	world	Horizons	live	TECH_HZ_ALTERNATING_CURRENT	86	INDUSTRIAL	4800	river; map EARTH	F/P/C 0/16; GreatPeopleRateChange 3; propertymanipulators	DAMS
+BUILDING_GOLDEN_GATE_BRIDGE	Golden Gate Bridge	world	core	live	TECH_MOTORIZED_TRANSPORTATION	87	INDUSTRIAL	4980	river; map EARTH; bonus BONUS_STEEL_WARES	G/R/C/E -20/0/10; Happiness 1; TradeRoutes 1; TradeRouteModifier 50; Defense -5; GreatPeopleRateChange 3; propertymanipulators	BRIDGE,GOLDEN_GATE
+BUILDING_HZ_LEGACY_CANALS	Interoceanic Canal Authority	national	Horizons	live	TECH_FOREIGN_POLICY	87	INDUSTRIAL	1660	map EARTH	G/R/C/E 23/0/8; GreatPeopleRateChange 8	CANAL
+BUILDING_HZ_SUEZ_CANAL	Suez Canal	world	Horizons	live	TECH_FOREIGN_POLICY	87	INDUSTRIAL	4980	coast; map EARTH	G/R/C/E 12/0/3; TradeRoutes 2; GreatPeopleRateChange 3; propertymanipulators	CANAL,SUEZ
+BUILDING_LARGE_STEEL_ARCH_BRIDGE	Large Steel Arch Bridge	ordinary	core	live	TECH_MOTORIZED_TRANSPORTATION	87	INDUSTRIAL	830	river; map EARTH; bonus BONUS_STEEL_WARES	F/P/C 0/0/12; F/P/C % 0/0/12; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 12; Defense -1	BRIDGE
+BUILDING_NATIONAL_WEATHER_SERVICE	National Weather Service	national	core	live	TECH_RADIO	88	INDUSTRIAL	1740	map EARTH	G/R/C/E % 0/7; GreatPeopleRateChange 2	WEATHER
+BUILDING_HZ_JURONG_ISLAND	Jurong Island	world	Horizons	live	TECH_HZ_PETROCHEMICALS	90	INDUSTRIAL	5220	coast; map EARTH	F/P/C % 0/10; G/R/C/E 15; TradeRouteModifier 25; GreatPeopleRateChange 2; propertymanipulators; globalbuildingextracommerces	ISLAND
+BUILDING_HZ_CAPSTONE_MIRROR	Royal Central Institute of Gymnastics	national	Horizons	live	TECH_HZ_PHYSICAL_CULTURE	91	INDUSTRIAL	1740	map EARTH	freepromo; globalbuildingextracommerces	MIRROR
+BUILDING_HZ_CAPSTONE_NET	Commission of Fish and Fisheries	national	Horizons	live	TECH_HZ_FISH_HATCHERIES	93	INDUSTRIAL	1740	coast; map EARTH	freepromo; globalbuildingextracommerces	ERIE
+BUILDING_DESALINATION_PLANT	Desalination Plant	ordinary	core	live	TECH_INDUSTRIALISM	97	ATOMIC	950	coast; fresh water; map EARTH	G/R/C/E -5; Health 3	DESALIN
+BUILDING_HQ_WONKA_CONFECTIONERIES	HQ - Wonka Confectioneries	world	core	given (iCost<=0)	TECH_INDUSTRIALISM	97	ATOMIC	0	map EARTH	G/R/C/E 0/0/2; GreatPeopleRateChange 1	ERIE
+BUILDING_WONKA_CONFECTIONERIES_SHOP	Wonka Confectioneries Shop	ordinary	core	live	TECH_INDUSTRIALISM	97	ATOMIC	950	map EARTH	G/R/C/E 0/0/3	ERIE
+BUILDING_HZ_AKOSOMBO_DAM	Akosombo Dam	world	Horizons	live	TECH_ADVANCED_METALLURGY	98	ATOMIC	5940	river; map EARTH	F/P/C 0/12; F/P/C % 0/15; GreatPeopleRateChange 2	_DAM,_DAM_
+BUILDING_HZ_BOSPHORUS_BRIDGE	Bosphorus Bridge	world	Horizons	live	TECH_HIGHWAY_SYSTEMS	101	ATOMIC	6780	coast; map EARTH	G/R/C/E 15; G/R/C/E % 5; Happiness 1; TradeRoutes 1; TradeRouteModifier 25; GreatPeopleRateChange 2	BRIDGE
+BUILDING_HZ_HYDROPHONE_STATION	Hydrophone Station	ordinary	Horizons	live	TECH_SONAR	101	ATOMIC	1130	coast; map EARTH; or-bonus BONUS_COPPER_WIRES,BONUS_FIBER_OPTIC_CABLES	G/R/C/E -2/0/0/3	HYDRO
+BUILDING_SMALL_SUSPENSION_BRIDGE	Small Suspension Bridge	ordinary	core	live	TECH_HIGHWAY_SYSTEMS	101	ATOMIC	1130	river; map EARTH; bonus BONUS_STEEL_WARES	F/P/C 0/0/13; F/P/C % 0/0/13; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 13; Defense -1	BRIDGE
+BUILDING_USER_EXPERIENCE_RESEARCH_LAB	User Experience Research Lab	ordinary	core	live	TECH_COMPUTER_SCIENCE	103	ATOMIC	1180	map EARTH	G/R/C/E 0/5/5	ERIE
+BUILDING_SOLAR_MIRROR_ARRAY_POWER_PLANT	Solar Mirror Array Power Plant	ordinary	core	live	TECH_SOLAR_POWER	106	ATOMIC	1345	orterrain DESERT; map EARTH; bonus BONUS_GLASSWARE; or-bonus BONUS_SILVER_WARES	F/P/C 0/4; G/R/C/E -1	MIRROR
+BUILDING_HYDROPONICS_LAB	Hydroponics Lab	ordinary	core	live	TECH_HYDROPONICS	107	ATOMIC	1410	fresh water; map EARTH	F/P/C 4; G/R/C/E 3	HYDRO
+BUILDING_HYDROPONIC_VEGETABLE_GARDEN	Hydroponic Vegetable Garden	ordinary	core	live	TECH_HYDROPONICS	107	ATOMIC	1410	fresh water; map EARTH	F/P/C 4; G/R/C/E 3; Health 1	HYDRO
+BUILDING_MOLECULAR_BIOLOGY_LAB	Molecular Biology Lab	ordinary	core	live	TECH_MOLECULAR_BIOLOGY	107	ATOMIC	1410	map EARTH	G/R/C/E -15/5; extrafreebonuses	_MOLE
+BUILDING_HZ_AKASHI_KAIKYO_BRIDGE	Akashi Kaikyo Bridge	world	Horizons	live	TECH_HZ_EARTHQUAKE_ENGINEERING	108	ATOMIC	8460	coast; map EARTH	F/P/C 0/0/4; G/R/C/E 12; Happiness 2; TradeRoutes 2; TradeRouteModifier 25; GreatPeopleRateChange 3	BRIDGE
+BUILDING_ALUMINUM_RECLAMATION_PLANT	Aluminum Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_CANNED_FOOD,BONUS_SODA_POP,BONUS_BICYCLES	Health -1; propertymanipulators	RECLAM
+BUILDING_COPPER_RECLAMATION_PLANT	Copper Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_COPPER_WIRES,BONUS_MICROCHIPS,BONUS_METAMATERIALS	Health -1; propertymanipulators	RECLAM
+BUILDING_GLASS_RECLAMATION_PLANT	Glass Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_WATER_BOTTLES,BONUS_SODA_POP,BONUS_FIBERGLASS	Health -1; propertymanipulators	RECLAM
+BUILDING_GOLD_RECLAMATION_PLANT	Gold Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_JEWELRY	Health -1; propertymanipulators	RECLAM
+BUILDING_IRON_RECLAMATION_PLANT	Iron Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_PARTS,BONUS_BICYCLES,BONUS_AUTOMOBILES	Health -1; propertymanipulators	RECLAM
+BUILDING_LEAD_RECLAMATION_PLANT	Lead Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_PARTS,BONUS_AUTOMOBILES	Health -1; propertymanipulators	RECLAM
+BUILDING_PAPER_RECLAMATION_PLANT	Paper Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_BOOKS,BONUS_NEWSPAPERS	Health -1; propertymanipulators	RECLAM
+BUILDING_PLASTIC_RECLAMATION_PLANT	Plastic Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_BLENDER,BONUS_CELLPHONES,BONUS_COMPUTERS	Health -1; propertymanipulators	RECLAM
+BUILDING_PLATINUM_RECLAMATION_PLANT	Platinum Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_JEWELRY,BONUS_EXOSKELETONS	Health -1; propertymanipulators	RECLAM
+BUILDING_RUBBER_RECLAMATION_PLANT	Rubber Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_TIRES,BONUS_AUTOMOBILES,BONUS_AIRCRAFT	Health -1; propertymanipulators	RECLAM
+BUILDING_SILVER_RECLAMATION_PLANT	Silver Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_JEWELRY	Health -1; propertymanipulators	RECLAM
+BUILDING_STEEL_RECLAMATION_PLANT	Steel Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_CANNED_FOOD,BONUS_SODA_POP,BONUS_ENERGY_DRINK	Health -1; propertymanipulators	RECLAM
+BUILDING_TIN_RECLAMATION_PLANT	Tin Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_CANNED_FOOD,BONUS_PARTS	Health -1; propertymanipulators	RECLAM
+BUILDING_TITANIUM_RECLAMATION_PLANT	Titanium Reclamation Plant	ordinary	core	live	TECH_RECYCLING	109	ATOMIC	1475	map EARTH; or-bonus BONUS_PARTS,BONUS_BICYCLES,BONUS_METAMATERIALS	Health -1; propertymanipulators	RECLAM
+BUILDING_WEATHER_STATION	Weather Station	ordinary	core	live	TECH_LONG_RANGE_FORECASTING	109	ATOMIC	1475	map EARTH	G/R/C/E % 0/1; freepromo	WEATHER
+BUILDING_CLIMATE_SATELLITE	Climate Satellite	ordinary	module:Pepper2000	live	TECH_CLIMATE_MODELS	110	ATOMIC	1540	map EARTH	G/R/C/E -5/8	CLIMATE
+BUILDING_FIRE_DOCK	Fire Dock	ordinary	core	live	TECH_FIRE_SUPPRESSION	110	ATOMIC	1540	coast; map EARTH; bonus BONUS_STEEL_WARES; or-bonus BONUS_CEMENT	G/R/C/E -2; Health 1	DOCK
+BUILDING_LARGE_SUSPENSION_BRIDGE	Large Suspension Bridge	ordinary	core	live	TECH_NEW_URBANISM	110	ATOMIC	1540	river; map EARTH; bonus BONUS_STEEL_WARES	F/P/C 0/0/14; F/P/C % 0/0/14; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 14; Defense -1	BRIDGE
+BUILDING_MODERN_WATERWORKS	Modern Waterworks	ordinary	Horizons	live	TECH_NEW_URBANISM	110	ATOMIC	1540	map EARTH	F/P/C 9; G/R/C/E 0/0/1; Happiness 1; Health 9; provides fresh water; terrainyield; bonusyield; propertymanipulators	WATERWORKS
+BUILDING_ANTI_MISSILE_BATTERIES	Anti-Missile Batteries	ordinary	core	live	TECH_GUIDED_WEAPONS	111	ATOMIC	1605	map EARTH; bonus BONUS_AMMUNITION	Defense 25	ERIE
+BUILDING_RIVER_RAFTING_DOCK	River Rafting Dock	ordinary	core	live	TECH_EXTREME_SPORTS	111	ATOMIC	1605	river; map EARTH	G/R/C/E 1; Happiness 1; Health 1	DOCK
+BUILDING_HZ_CHANNEL_TUNNEL	Channel Tunnel	world	Horizons	live	TECH_HZ_HIGH_SPEED_RAIL	112	ATOMIC	10110	coast; map EARTH	F/P/C 0/0/15; G/R/C/E 25; TradeRoutes 2; TradeRouteModifier 25; GreatPeopleRateChange 3; propertymanipulators	TUNNEL
+BUILDING_HZ_WEATHER_FORECAST_OFFICE	Weather Forecast Office	ordinary	Horizons	live	TECH_HZ_UPPER_AIR_SOUNDINGS	114	ATOMIC	1685	map EARTH	F/P/C 2; G/R/C/E 2; propertymanipulators	WEATHER
+BUILDING_HZ_AFSLUITDIJK	Afsluitdijk	world	Horizons	live	TECH_HZ_COASTAL_ENGINEERING	116	ATOMIC	10110	coast; map EARTH	F/P/C 0/4; G/R/C/E 0/0/4; Happiness 2; Health 3; GreatPeopleRateChange 3; propertymanipulators; buildinghappiness	AFSLUIT,DIJK
+BUILDING_HZ_DELTA_WORKS	Delta Works	world	Horizons	live	TECH_HZ_COASTAL_ENGINEERING	116	ATOMIC	9630	coast; map EARTH	F/P/C 3; Health 2; GreatPeopleRateChange 2; propertymanipulators; buildinghappiness	DELTA_WORKS
+BUILDING_HZ_FISHERIES_QUOTA_BOARD	Fisheries Quota Board	ordinary	Horizons	live	TECH_HZ_FISHERIES_MANAGEMENT	116	ATOMIC	1685	coast; map EARTH; or-bonus BONUS_FISH,BONUS_CRAB,BONUS_CLAM	G/R/C/E 2; bonusyield; propertymanipulators	ERIE
+BUILDING_BIOSPHERE_2	Biosphere 2	world	module:Pepper2000	live	TECH_CHAOS_THEORY	121	INFORMATION	11070	map EARTH	F/P/C 4; G/R/C/E 0/20/10; Happiness -1	BIOSPHER
+BUILDING_HZ_ITAIPU_DAM	Itaipu Dam	world	Horizons	live	TECH_RENEWABLE_ENERGY	123	INFORMATION	11550	river; map EARTH	F/P/C 0/10; F/P/C % 0/20; propertymanipulators	ITAIPU,_DAM,_DAM_
+BUILDING_TIDAL_FARM	Tidal Farm	ordinary	core	live	TECH_RENEWABLE_ENERGY	123	INFORMATION	1925	coast; map EARTH; bonus BONUS_ALUMINUM_WARES; or-bonus BONUS_STEEL_WARES	F/P/C 0/4; G/R/C/E -1	TIDAL
+BUILDING_PALM_ISLANDS	Palm Islands	world	core	live	TECH_UNMANNED_NAVAL_VEHICLES	124	INFORMATION	12030	coast; map EARTH	G/R/C/E 10/0/10; GreatPeopleRateChange 2; globalbuildingextracommerces	ISLAND,PALM
+BUILDING_SOLAR_WEATHER_MONITOR	Solar Weather Monitor	national	module:Pepper2000	live	TECH_SOLAR_PROPULSION	124	INFORMATION	4010	map EARTH	G/R/C/E -25/10	WEATHER
+BUILDING_HZ_MARINA_BARRAGE	Marina Barrage	world	Horizons	live	TECH_ECOLOGICAL_ENGINEERING	125	INFORMATION	12630	coast; map EARTH	F/P/C 12; Happiness 1; Health 3; propertymanipulators	BARRAGE
+BUILDING_MICROWAVE_POWER_PLANT	Microwave Power Plant	ordinary	core	live	TECH_MICROWAVE_WEAPONRY	130	INFORMATION	2405	map EARTH; bonus BONUS_MICROCHIPS; or-bonus BONUS_NANOTUBES	F/P/C 0/16; G/R/C/E -20	WAVE_POWER
+BUILDING_TRANSTELLAR_HYDROGEN_MAP	Transtellar Hydrogen Map	ordinary	module:Pepper2000	dead	TECH_INTERSTELLAR_TRADE	130	GALACTIC	2536	map INTERSTELLAR	G/R/C/E 0/125	HYDRO
+BUILDING_CO2_RESERVOIR	CO2 Reservoir	ordinary	core	live	TECH_INDUSTRIAL_ECOLOGY	131	INFORMATION	2505	map EARTH	G/R/C/E -2; Health 1; propertymanipulators	RESERVOIR
+BUILDING_METALLIC_HYDROGEN_PLANT	Metallic Hydrogen Plant	ordinary	core	live	TECH_METAMATERIALS	131	INFORMATION	2505	map EARTH	F/P/C 0/4; G/R/C/E 5; extrafreebonuses; propertymanipulators	HYDRO
+BUILDING_BACTERIUM_LANDFILL	Bacterium Landfill	ordinary	core	live	TECH_BACTERIUM_ENGINEERING	134	INFORMATION	2865	map EARTH	G/R/C/E -5/1; Health 1; propertymanipulators	LANDFILL
+BUILDING_ENERGY_ISLAND	Energy Island	ordinary	core	live	TECH_MARINE_ARCHITECTURE	134	INFORMATION	2865	coast; map EARTH	F/P/C 5/25; propertymanipulators	ISLAND
+BUILDING_HYDROCARBON_REFINERY	Hydrocarbon Refinery	ordinary	core	live	TECH_BACTERIUM_ENGINEERING	134	INFORMATION	2865	map EARTH; or-bonus BONUS_GRASS,BONUS_REEDS,BONUS_STRAW	G/R/C/E 10; Health -1; propertymanipulators	HYDRO
+BUILDING_HZ_HONG_KONG_ZHUHAI_MACAO_BRIDGE	Hong Kong-Zhuhai-Macao Bridge	world	Horizons	live	TECH_MARINE_ARCHITECTURE	134	INFORMATION	17190	coast; map EARTH	F/P/C 0/0/10; G/R/C/E 25; Happiness 1; TradeRoutes 2; GreatPeopleRateChange 3	BRIDGE
+BUILDING_KHAZAR_ISLANDS	Khazar Islands	world	core	live	TECH_MARINE_ARCHITECTURE	134	INFORMATION	17190	coast; map EARTH	F/P/C 0/0/5; G/R/C/E 0/0/10; GreatPeopleRateChange 2; plotyield	ISLAND
+BUILDING_SEASTEAD	Seastead	ordinary	core	live	TECH_MARINE_ARCHITECTURE	134	INFORMATION	2865	coast; map EARTH	F/P/C 4/4/5; G/R/C/E 5/5/5/-5; Defense -50; propertymanipulators	SEASTEAD
+BUILDING_NEPTUNE_ATMOSPHERIC_PROBE	Neptune Atmospheric Probe	world	module:Pepper2000	live	TECH_JOVIAN_EXPLORATION	135	INFORMATION	17910	map EARTH	G/R/C/E 0/60; globalbuildingextracommerces	ATMOSPHER
+BUILDING_URANUS_ATMOSPHERIC_PROBE	Uranus Atmospheric Probe	world	module:Pepper2000	live	TECH_JOVIAN_EXPLORATION	135	INFORMATION	17910	map EARTH	G/R/C/E 0/60; globalbuildingextracommerces	ATMOSPHER
+BUILDING_INTERGALACTIC_TERRAFORMING_BASE	Intergalactic Terraforming Base	ordinary	module:Pepper2000	dead	TECH_DIRECTED_PANSPERMIA	138	COSMIC	2634	map UNIVERSAL	F/P/C 5; G/R/C/E 50/50	TERRAFORM
+BUILDING_CISLUNAR_DRYDOCK	Cislunar Drydock	ordinary	module:Pepper2000	live	TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS	139	NANOTECH	528	map CISLUNAR	unitcombatfreeexperiences	DOCK
+BUILDING_CRYSTAL_ISLAND	Crystal Island	world	core	live	TECH_NANO_ARCHITECTURE	139	NANOTECH	19470	map EARTH	F/P/C 0/5; G/R/C/E 7/7/7	ISLAND
+BUILDING_FB11_FUSION_TENDER_DOCK	Fusion Tender Dock	ordinary	module:FutureBuildings	live	TECH_FUSION	139	NANOTECH	3355	map CISLUNAR	G/R/C/E 30/0/0/0; Health 2	DOCK
+BUILDING_HZ_ARRIVALS_QUARANTINE_DOCK	Arrivals Quarantine Dock	ordinary	Horizons	live	TECH_PROTOTYPED_PATHOGENS	139	NANOTECH	3245	map CISLUNAR,SOLAR_SYSTEM	G/R/C/E 0/0/0/10; Health 1; propertymanipulators	DOCK
+BUILDING_HZ_LUNAR_LIQUID_MIRROR	The Lunar Liquid-Mirror Telescope	world	Horizons	live	TECH_LIQUID_METALS	139	NANOTECH	19470	map LUNAR	G/R/C/E 0/60/10; G/R/C/E % 0/10; GreatPeopleRateChange 3	MIRROR
+BUILDING_MEGATOWER_SKYBRIDGE	Megatower (Skybridge)	ordinary	core	live	TECH_NANO_ARCHITECTURE	139	NANOTECH	3245	map EARTH; bonus BONUS_METAMATERIALS	G/R/C/E -5; TradeRouteModifier 5; propertymanipulators	BRIDGE
+BUILDING_SUBTERRANEAN_TUNNEL_NETWORK	Subterranean Tunnel Network	ordinary	core	live	TECH_AUTOMATED_TRAFFIC	139	NANOTECH	3245	map EARTH	F/P/C 0/0/5; G/R/C/E 5; propertymanipulators	TUNNEL
+BUILDING_TRANSTELLAR_ALDERSON_DISK_MENAGERIE	Transtellar Alderson Disk Menagerie	ordinary	module:Pepper2000	dead	TECH_ULTIMA_ARCHITECTURE	139	COSMIC	5515	map INTERSTELLAR	G/R/C/E 0/175; Happiness 1	ERIE
+BUILDING_FB4_MERCURY_THERMOELECTRIC_TERRACES	Mercurian Thermoelectric Terraces	ordinary	module:FutureBuildings	live	TECH_NANOGENERATORS	140	NANOTECH	3255	orterrain MERCURY; map SOLAR_SYSTEM	G/R/C/E 25	TERRACE
+BUILDING_LUNAR_HYDROPONICS_FARM	Lunar Hydroponics Farm	ordinary	module:Pepper2000	live	TECH_LUNAR_COLONIZATION	140	NANOTECH	160	map LUNAR; bonus BONUS_GLASSWARE	F/P/C 5; G/R/C/E -10; techyield	HYDRO
+BUILDING_MARTIAN_HYDROPONICS_ARRAY	Martian Hydroponics Array	ordinary	module:Pepper2000	live	TECH_PLANETARY_COLONIZATION	141	NANOTECH	702	map MARTIAN	F/P/C 5; Health 1; techyield; extrafreebonuses	HYDRO
+BUILDING_FB4_CHRYSE_AQUIFER_BORE	Chryse Aquifer Bore	ordinary	module:FutureBuildings	live	TECH_INTERNAL_SHOCKWAVE_ENGINE	142	NANOTECH	3655	map MARTIAN	F/P/C 15; Health 2	AQUIFER
+BUILDING_FB7_TITAN_FEEDSTOCK_REFINERY	Hydrocarbon Feedstock Refinery	ordinary	module:FutureBuildings	live	TECH_PLASTIC_ELECTRONICS	142	NANOTECH	5155	map TITANIC	F/P/C 0/20/0; F/P/C % 0/100/0; G/R/C/E 10/0/0	HYDRO
+BUILDING_HZ_ATMOSPHERE_SKIMMER_HANGAR	Atmosphere Skimmer Hangar	ordinary	Horizons	live	TECH_INTERNAL_SHOCKWAVE_ENGINE	142	NANOTECH	3665	orterrain OUTER_SOLAR_SYSTEM; map SOLAR_SYSTEM	F/P/C 0/8; G/R/C/E 15	ATMOSPHER
+BUILDING_ATMOSPHERIC_WATER_GENERATOR	Atmospheric Water Generator	ordinary	core	live	TECH_NOVUS_CHEMISTRY	143	NANOTECH	3805	map EARTH; bonus BONUS_NOVUS_CHEMICALS	F/P/C 5; G/R/C/E -5; propertymanipulators	ATMOSPHER
+BUILDING_MARTIAN_HYDROPONICS_COMPLEX	Martian Hydroponics Complex	ordinary	module:Pepper2000	live	TECH_ELECTROMAGNETIC_FIELD_SHIELDING	143	NANOTECH	905	map MARTIAN	F/P/C 8; F/P/C % 50; G/R/C/E 100/40; Health 1; techyield; extrafreebonuses; propertymanipulators	HYDRO
+BUILDING_VENUS_HYDROGEN_GENERATOR	Venus Hydrogen Generator	ordinary	module:Pepper2000	live	TECH_PLANETARY_MANUFACTURING	143	NANOTECH	905	map VENUSIAN	F/P/C 5/20	HYDRO
+BUILDING_ADVANCED_FLOODWALL	Advanced Floodwall	ordinary	core	live	TECH_WARMACHINES	144	NANOTECH	3975	coast; map EARTH	Health 3; Defense 5; plotyield	FLOOD
+BUILDING_FB4_MARTIAN_AEROPONIC_TERRACE	Martian Aeroponic Terrace	ordinary	module:FutureBuildings	live	TECH_VERTICAL_FARMING	144	NANOTECH	4655	map MARTIAN	F/P/C 20; Health 2	TERRACE
+BUILDING_FB5_COMETARY_VOLATILE_REFINERY	Cometary Volatile Refinery	ordinary	module:FutureBuildings	live	TECH_NANOROBOTICS	144	NANOTECH	6355	orterrain KUIPER_BELT_OBJECT,TRANSNEPTUNIAN_SPACE; map SOLAR_SYSTEM	F/P/C 0/25/0; G/R/C/E 30/0/0; extrafreebonuses	COMET,VOLATILE
+BUILDING_FB6_STACKED_HYDROPONIC_TIERS	Stacked Hydroponic Tiers	ordinary	module:FutureBuildings	live	TECH_VERTICAL_FARMING	144	NANOTECH	5655	map CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,TITANIC,SOLAR_SYSTEM	F/P/C 12/0/0; Health 2; techyield	HYDRO
+BUILDING_HZ_ALLOTMENT_TERRACES	Allotment Terraces	ordinary	Horizons	live	TECH_VERTICAL_FARMING	144	NANOTECH	3975	map CISLUNAR,SOLAR_SYSTEM	F/P/C 15; Happiness 2; Health 1	TERRACE
+BUILDING_HZ_ICE_HYDROPONICS_RESERVOIR	Ice-Fed Hydroponics Reservoir	ordinary	Horizons	live	TECH_VERTICAL_FARMING	144	NANOTECH	4755	map CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,TITANIC,SOLAR_SYSTEM; bonus BONUS_HZ_WATER_ICE	F/P/C 8; Health 1; bonusyield	HYDRO,RESERVOIR
+BUILDING_HZ_ISLAND_ONE	Island One	world	Horizons	live	TECH_SUPERSTRONG_ALLOYS	145	NANOTECH	28755	map CISLUNAR	G/R/C/E 40/0/20/0; Happiness 3; globalbuildingextracommerces	ISLAND
+BUILDING_HZ_OBERTHS_MIRROR	Oberth's Mirror	world	Horizons	live	TECH_PHOTON_THERMODYNAMICS	145	NANOTECH	37255	orterrain CISLUNAR_SPACE; map CISLUNAR	G/R/C/E 30/0/40; Happiness 4; Health 2; GlobalHappiness 1; propertymanipulators	MIRROR
+BUILDING_TRANSATLANTIC_TUNNEL	Transatlantic Tunnel	world	core	live	TECH_SUPERSTRONG_ALLOYS	145	NANOTECH	24870	coast; map EARTH	F/P/C 0/0/40; TradeRoutes 1	TUNNEL
+BUILDING_FB5_MAGNETOSPHERE_TETHER	Magnetospheric Tether Array	ordinary	module:FutureBuildings	live	TECH_HZ_SPACE_TETHERS	146	NANOTECH	6455	map JOVIAN	F/P/C 0/30/0; F/P/C % 0/15/0; G/R/C/E 0/25/0	MAGNETOSPHER
+BUILDING_CLIMATE_GEOENGINEERING	Climate Geoengineering	ordinary	core	live	TECH_HZ_SOLAR_GEOENGINEERING	147	NANOTECH	4655	map EARTH		CLIMATE,GEOENGINEER
+BUILDING_GREAT_GREEN_WALL	Great Green Wall	world	core	live	TECH_ENVIRONMENTAL_ECONOMICS	147	NANOTECH	25890	orterrain DESERT,DUNES,ROCKY; map EARTH	F/P/C 20; propertymanipulators	GREAT_GREEN_WALL
+BUILDING_HZ_CIVILIAN_CLIMATE_CORPS	Civilian Climate Corps	national	Horizons	live	TECH_ENVIRONMENTAL_ECONOMICS	147	NANOTECH	8630	map EARTH	G/R/C/E 0/0/5; WorkerSpeedModifier 25; propertymanipulators	CLIMATE
+BUILDING_HZ_FEEDSTOCK_RECLAMATION_PLANT	Feedstock Reclamation Plant	ordinary	Horizons	live	TECH_HZ_PERSONAL_FABRICATION	147	NANOTECH	4315	map CISLUNAR,SOLAR_SYSTEM	F/P/C 0/6; G/R/C/E 4; Health 1	RECLAM
+BUILDING_HZ_L1_SUNSHADE	The L1 Sunshade	world	Horizons	live	TECH_HZ_SOLAR_GEOENGINEERING	147	NANOTECH	38755	orterrain CISLUNAR_SPACE; map CISLUNAR	G/R/C/E 30/0/30; Happiness 2; Health 4; GlobalHealth 1; propertymanipulators	SUNSHADE
+BUILDING_HZ_MOLECULAR_SHUTTLE_LABORATORY	Molecular Shuttle Laboratory	ordinary	Horizons	live	TECH_HZ_MOLECULAR_MACHINES	147	NANOTECH	4315	map EARTH; bonus BONUS_NANOTUBES	F/P/C 0/3; G/R/C/E 0/8; G/R/C/E % 0/5; propertymanipulators	_MOLE
+BUILDING_FB4_CISLUNAR_ORBITAL_DRYDOCK	Cislunar Orbital Drydock	ordinary	module:FutureBuildings	live	TECH_ORBITAL_FLIGHT	148	NANOTECH	5455	map CISLUNAR	F/P/C 0/20; MilitaryProductionModifier 25; Experience 2	DOCK
+BUILDING_HZ_VENUS_ICE_DOCK	Venusian Ice Freight Dock	ordinary	Horizons	live	TECH_LUNAR_TRADE	149	NANOTECH	4755	map VENUSIAN	G/R/C/E 10; extrafreebonuses	DOCK
+BUILDING_INTERSTELLAR_MOLECULAR_DISRUPTION_DEVICE	Interstellar Molecular Disruption Device	ordinary	module:Pepper2000	dead	TECH_STRING_MANIPULATION	149	TRANSCENDENT	8197	map PLASMA,MILKY_WAY		_MOLE
+BUILDING_LIFE_HYDROGEN_PEROXIDE	Life - Hydrogen Peroxide	national	module:Pepper2000	live	TECH_HYPOTHETICAL_BIOCHEMISTRY	149	NANOTECH	4733	map MARTIAN	F/P/C 5; G/R/C/E 0/500	HYDRO
+BUILDING_HZ_GROWN_ROOT_TERRACES	Grown Root Terraces	ordinary	Horizons	live	TECH_HZ_GROWN_ARCHITECTURE	151	NANOTECH	4655	map CISLUNAR,SOLAR_SYSTEM	F/P/C 15; Health 2; propertymanipulators	TERRACE
+BUILDING_HZ_LIVING_ROOT_BRIDGES	Living Root Bridges	world	Horizons	live	TECH_HZ_GROWN_ARCHITECTURE	151	NANOTECH	27930	river; orfeature JUNGLE,BAMBOO,FOREST; map EARTH	G/R/C/E 0/0/10; GreatPeopleRateChange 2; AreaHealth 2; propertymanipulators; globalbuildingextracommerces	BRIDGE
+BUILDING_DEEP_SPACE_HYDROPONICS	Deep Space Hydroponics	ordinary	module:Pepper2000	live	TECH_DEEP_SPACE_COLONIES	153	TRANSHUMAN	823	map SOLAR_SYSTEM	F/P/C 5; G/R/C/E 0/200	HYDRO
+BUILDING_FB8_MAGNETIC_BERTH	Magnetospheric Berth Array	ordinary	module:FutureBuildings	live	TECH_HYPERMAGNETICS	154	TRANSHUMAN	6055	map CISLUNAR	G/R/C/E 10; Health 3; TradeRouteModifier 20	MAGNETOSPHER
+BUILDING_HZ_COMET_CISTERN	Comet Cistern	ordinary	Horizons	live	TECH_KUIPER_BELT_EXPLORATION	154	TRANSHUMAN	6555	map CISLUNAR,SOLAR_SYSTEM	F/P/C 60/0/0; Health 2; propertymanipulators	CISTERN,COMET
+BUILDING_LIFE_HYDROGEN_SULFIDE	Life - Hydrogen-Sulfide	national	module:Pepper2000	live	TECH_KUIPER_BELT_EXPLORATION	154	TRANSHUMAN	1918	orterrain GANYMEDE; map SOLAR_SYSTEM	F/P/C 5/100; G/R/C/E 300	HYDRO
+BUILDING_CLIMATE_CONTROLLED_ARCOLOGY	Climate-Controlled Arcology	ordinary	core	live	TECH_EVOLVED_CONSTRUCTION	156	TRANSHUMAN	5655	map EARTH	Health 1; propertymanipulators	CLIMATE
+BUILDING_FB12_TRANSMUTING_HYDROPONICS	Transmuting Hydroponic Stacks	ordinary	module:FutureBuildings	live	TECH_BOTANICAL_ALCHEMY	156	TRANSHUMAN	6355	map SOLAR_SYSTEM	F/P/C 25/0/0; G/R/C/E 0/0/10/0; Health 3	HYDRO
+BUILDING_HZ_HULL_OUTFITTING_DOCK	Modular Hull Outfitting Dock	ordinary	Horizons	live	TECH_EVOLVED_CONSTRUCTION	156	TRANSHUMAN	6455	map CISLUNAR,SOLAR_SYSTEM; bonus BONUS_HZ_HABITAT_MODULES		DOCK
+BUILDING_HZ_MARTIAN_MAGNETIC_SHIELD	The Martian Magnetic Shield	world	Horizons	live	TECH_HZ_ARTIFICIAL_MAGNETOSPHERES	156	TRANSHUMAN	33930	map MARTIAN	F/P/C 0/30; G/R/C/E 0/60/20; Happiness 4; Health 6; GlobalHealth 1	MAGNETIC_SHIELD
+BUILDING_HZ_MINI_MAGNETOSPHERE_CANOPY	Mini-Magnetosphere Canopy	ordinary	Horizons	live	TECH_HZ_ARTIFICIAL_MAGNETOSPHERES	156	TRANSHUMAN	5655	map LUNAR,SOLAR_SYSTEM	Happiness 1; Health 3	MAGNETOSPHER
+BUILDING_HZ_WONDER_OF_NATURE_HALLEY	Wonder of Nature (Halley's Comet)	ordinary	Horizons	live	TECH_ASTROGATION_CONSTELLATION	156	TRANSHUMAN	6955	orfeature PLATY_HZ_NW_HALLEY; map SOLAR_SYSTEM	G/R/C/E 6/14/18; Happiness 3; GreatPeopleRateChange 2; propertymanipulators	COMET
+BUILDING_FB5_EUROPA_HYDROTHERMAL_FARM	Europan Hydrothermal Farm	ordinary	module:FutureBuildings	live	TECH_ARTIFICIAL_LIFE	157	TRANSHUMAN	5455	orterrain EUROPA,SUBSURFACE_OCEAN; map JOVIAN	F/P/C 20/0/0; Happiness 1; Health 3	HYDRO
+BUILDING_HZ_ENCLOSURE_DAM	Northern European Enclosure Dam	world	Horizons	live	TECH_ABYSS_COLONIZATION	157	TRANSHUMAN	35430	coast; map EARTH	F/P/C 0/10; GreatPeopleRateChange 2; buildinghappiness	_DAM,_DAM_
+BUILDING_HZ_THOLIN_DUNE_HARVESTER	Tholin Dune Harvester	ordinary	Horizons	live	TECH_ABYSS_COLONIZATION	157	TRANSHUMAN	6455	orterrain TITAN; map TITANIC	F/P/C 0/12; G/R/C/E 10; extrafreebonuses	DUNE
+BUILDING_TITAN_HYDROCARBON_REFINERY	Titan Hydrocarbon Refinery	ordinary	module:Pepper2000	live	TECH_ABYSS_COLONIZATION	157	TRANSHUMAN	1452	map TITANIC	F/P/C 0/50; extrafreebonuses	HYDRO
+BUILDING_FB12_LOW_G_MENAGERIE	Low-Gravity Menagerie	ordinary	module:FutureBuildings	live	TECH_MYTHOLOGICAL_BESTIARY	158	TRANSHUMAN	6555	map CISLUNAR,SOLAR_SYSTEM	G/R/C/E 0/0/25/0; Happiness 4; propertymanipulators	ERIE
+BUILDING_FB5_JOVIAN_VOLATILES_EXCHANGE	Jovian Volatiles Exchange	ordinary	module:FutureBuildings	live	TECH_KNOWLEDGE_MERCANTILISM	158	TRANSHUMAN	6955	map JOVIAN	G/R/C/E 40/0/0; G/R/C/E % 15/0/0; TradeRoutes 2	VOLATILE
+BUILDING_REWILDERNESS	Rewilderness	ordinary	core	live	TECH_GAIA_ECOLOGY	158	TRANSHUMAN	6155	map EARTH	propertymanipulators	REWILD
+BUILDING_VENUS_BIOTIC_ATMOSPHERE	Venus Biotic Atmosphere	ordinary	module:Pepper2000	live	TECH_GAIA_ECOLOGY	158	TRANSHUMAN	3065	map VENUSIAN; bonus BONUS_NOVUS_CHEMICALS	F/P/C 5; G/R/C/E 0/250/50; Happiness 1; Health 1	ATMOSPHER
+BUILDING_FB12_CLOSED_BIOSPHERE_DECK	Closed Biosphere Deck	ordinary	module:FutureBuildings	live	TECH_HZ_CLOSED_ECOSYSTEMS	159	TRANSHUMAN	6555	map CISLUNAR	F/P/C 25/0/0; G/R/C/E 0/0/10/0; Health 4; propertymanipulators	BIOSPHER
+BUILDING_FB8_BIOSPHERE_TORUS	Closed Biosphere Torus	ordinary	module:FutureBuildings	live	TECH_HZ_CLOSED_ECOSYSTEMS	159	TRANSHUMAN	11255	map CISLUNAR,SOLAR_SYSTEM	F/P/C 15/0/0; Happiness 1; Health 4	BIOSPHER
+BUILDING_HZ_COMETARY_NITROGEN_STILL	Cometary Nitrogen Still	ordinary	Horizons	live	TECH_HZ_COMET_HARVESTING	159	TRANSHUMAN	6405	map CISLUNAR,SOLAR_SYSTEM	Health 2; extrafreebonuses	COMET
+BUILDING_HZ_COMET_TANKER_YARD	Comet Tanker Yard	ordinary	Horizons	live	TECH_HZ_COMET_HARVESTING	159	TRANSHUMAN	6405	map CISLUNAR,SOLAR_SYSTEM; or-bonus BONUS_HZ_WATER_ICE	F/P/C 0/10; G/R/C/E 20; extrafreebonuses	COMET
+BUILDING_HZ_COMET_WATER_WORKS	Comet Water Works	ordinary	Horizons	live	TECH_HZ_COMET_HARVESTING	159	TRANSHUMAN	6405	map SOLAR_SYSTEM	F/P/C 6; Health 2	COMET,WATER_WORKS
+BUILDING_HZ_VERNADSKY_BIOSPHERE	Vernadsky Biosphere	world	Horizons	live	TECH_HZ_CLOSED_ECOSYSTEMS	159	TRANSHUMAN	38430	map CISLUNAR,SOLAR_SYSTEM	G/R/C/E 0/0/40/0; GlobalHealth 2; globalbuildingextracommerces	BIOSPHER
+BUILDING_OORT_CLOUD_COMET_DISASSEMBLY	Oort Cloud Comet Disassembly	ordinary	module:Pepper2000	live	TECH_HZ_COMET_HARVESTING	159	TRANSHUMAN	2536	orfeature OORT_CLOUD; map INTERSTELLAR,SOLAR_SYSTEM	F/P/C 10/200/20; G/R/C/E 200	COMET
+BUILDING_DEEP_SPACE_ORGANIC_VOLATILE_EXTRACTION	Deep Space Organic Volatile Extraction	ordinary	module:Pepper2000	live	TECH_ASTEROID_EXTRACTION	161	TRANSHUMAN	2363	map SOLAR_SYSTEM	F/P/C 10/30	VOLATILE
+BUILDING_FB4_AREOSYNOPTIC_BUREAU	Areosynoptic Weather Bureau	ordinary	module:FutureBuildings	live	TECH_WEATHER_CONTROL	161	TRANSHUMAN	8055	map MARTIAN	F/P/C % 0/10; G/R/C/E 30; Happiness 3; MaintenanceModifier -10	WEATHER
+BUILDING_FB8_CLIMATE_TELEMETRY	Terrestrial Climate Telemetry Array	ordinary	module:FutureBuildings	live	TECH_WEATHER_CONTROL	161	TRANSHUMAN	7655	map CISLUNAR,SOLAR_SYSTEM	G/R/C/E 0/20; Health 2	CLIMATE
+BUILDING_FB8_NEO_RECLAMATION_DOCK	Near-Earth Object Reclamation Dock	ordinary	module:FutureBuildings	live	TECH_ASTEROID_EXTRACTION	161	TRANSHUMAN	7655	map CISLUNAR	F/P/C 0/0/15; G/R/C/E 15	DOCK,RECLAM
+BUILDING_HZ_EUROPAN_HYDROBOT_BAY	Europan Hydrobot Bay	ordinary	Horizons	live	TECH_HZ_EXTRATERRESTRIAL_SUBMERSIBLES	161	TRANSHUMAN	6905	orterrain EUROPA,ENCELADUS,SUBSURFACE_OCEAN; map JOVIAN	G/R/C/E 10/30; Happiness 1	HYDRO
+BUILDING_HZ_MIRROR_FURNACE_WORKS	Mirror Furnace Works	ordinary	Horizons	live	TECH_ASTEROID_EXTRACTION	161	TRANSHUMAN	6855	orimprovement HZ_MIRROR_SWARM; map CISLUNAR,SOLAR_SYSTEM	F/P/C 0/30/0; F/P/C % 0/10/0	MIRROR
+BUILDING_HZ_PLANETARY_WEATHER_SERVICE	Planetary Weather Service	world	Horizons	live	TECH_WEATHER_CONTROL	161	TRANSHUMAN	41430	map EARTH	F/P/C 181	WEATHER
+BUILDING_HZ_WEATHERMAKERS_PAVILION	Weathermakers' Pavilion	ordinary	Horizons	live	TECH_WEATHER_CONTROL	161	TRANSHUMAN	6905	map CISLUNAR,SOLAR_SYSTEM	G/R/C/E 0/0/20; Happiness 2; propertymanipulators	WEATHER
+BUILDING_LUNAR_COMETARY_BOMBARDMENT	Lunar Cometary Bombardment	ordinary	module:Pepper2000	live	TECH_ASTEROID_EXTRACTION	161	TRANSHUMAN	2212	map LUNAR	F/P/C 0/5; G/R/C/E -10/150	COMET
+BUILDING_MERCURY_COMETARY_BOMBARDMENT	Mercury Cometary Bombardment	ordinary	module:Pepper2000	live	TECH_ASTEROID_EXTRACTION	161	TRANSHUMAN	2363	orterrain MERCURY; map SOLAR_SYSTEM	F/P/C 10	COMET
+BUILDING_VENUS_HYDROGEN_BOMBARDMENT	Venus Hydrogen Bombardment	ordinary	module:Pepper2000	live	TECH_ASTEROID_EXTRACTION	161	TRANSHUMAN	4032	map VENUSIAN	F/P/C 0/20; G/R/C/E 0/250	HYDRO
+BUILDING_FB8_SALVAGE_BAY	Molecular Salvage Bay	ordinary	module:FutureBuildings	live	TECH_NANO_DISASSEMBLY	162	TRANSHUMAN	8055	map CISLUNAR,SOLAR_SYSTEM	G/R/C/E 20; Health 3	_MOLE
+BUILDING_FB9_HULL_RECLAMATION_YARD	Hull Reclamation Yard	ordinary	module:FutureBuildings	live	TECH_NANO_DISASSEMBLY	162	TRANSHUMAN	7455	map SOLAR_SYSTEM	G/R/C/E 25/0/0/0; Health 2; propertymanipulators	RECLAM
+BUILDING_HZ_MARTIAN_POLAR_MIRROR	The Martian Polar Mirror	world	Horizons	live	TECH_HZ_PLANETARY_CLIMATE_ENGINEERING	162	TRANSHUMAN	53955	orterrain INNER_SOLAR_SYSTEM; map SOLAR_SYSTEM	G/R/C/E 94/140/94; globalbuildingextracommerces	MIRROR
+BUILDING_HZ_MOLECULAR_LINE_OBSERVATORY	Molecular Line Observatory	ordinary	Horizons	live	TECH_MOLECULAR_SCANNING	162	TRANSHUMAN	7205	map CISLUNAR,SOLAR_SYSTEM	G/R/C/E 0/45; GreatPeopleRateChange 2	_MOLE
+BUILDING_HZ_PLANETARY_CLIMATE_OFFICE	Planetary Climate Office	ordinary	Horizons	live	TECH_HZ_PLANETARY_CLIMATE_ENGINEERING	162	TRANSHUMAN	7205	map LUNAR,MARTIAN,VENUSIAN,TITANIC	G/R/C/E 0/20; Happiness 2; propertymanipulators	CLIMATE
+BUILDING_NANO_RECLAMATION_YARD	Nano Reclamation Yard	ordinary	module:FutureBuildings	live	TECH_NANO_DISASSEMBLY	162	TRANSHUMAN	7455	map EARTH	F/P/C 0/10; Health 2; propertymanipulators	RECLAM
+BUILDING_MARTIAN_ORBITAL_MIRROR_ARRAY	Martian Orbital Mirror Array	ordinary	module:Pepper2000	live	TECH_HZ_ORBITAL_REFLECTORS	163	TRANSHUMAN	3362	map MARTIAN	F/P/C 0/60	MIRROR
+BUILDING_FB10_KESSLER_RECLAMATION	The Kessler Reclamation	world	module:FutureBuildings	live	TECH_NANOTROIDS	164	TRANSHUMAN	30255	map CISLUNAR,SOLAR_SYSTEM	G/R/C/E 0/0/40/0; Health 4; GlobalHealth 3; GlobalHappiness 2; propertymanipulators	RECLAM
+BUILDING_FB8_HYDROPONIC_RINGS	Orbital Hydroponic Rings	ordinary	module:FutureBuildings	live	TECH_EXTRATERRESTRIAL_AGRICULTURE	164	TRANSHUMAN	8855	map CISLUNAR	F/P/C 25/0/0; Health 2	HYDRO
+BUILDING_FB12_PARATERRAFORMED_SHELL	Paraterraformed Shell Deck	ordinary	module:FutureBuildings	live	TECH_PARATERRAFORMING	168	GALACTIC	10855	map CISLUNAR	F/P/C 25/0/0; G/R/C/E 0/0/10/0; Happiness 2; Health 4	PARATERRA
+BUILDING_HZ_COMET_STEERING_STATION	Comet Steering Station	ordinary	Horizons	live	TECH_HZ_VOLATILE_IMPORT	168	GALACTIC	8405	map SOLAR_SYSTEM,JOVIAN,TITANIC	F/P/C 0/30; TradeRoutes 1	COMET
+BUILDING_HZ_NITROGEN_EXPORT_WORKS	Nitrogen Export Works	ordinary	Horizons	live	TECH_HZ_VOLATILE_IMPORT	168	GALACTIC	8405	map VENUSIAN	G/R/C/E 40; TradeRoutes 1	PORT_WORKS
+BUILDING_HZ_SNOW_LINE_AQUEDUCT	The Snow Line Aqueduct	world	Horizons	live	TECH_HZ_VOLATILE_IMPORT	168	GALACTIC	50430	map CISLUNAR,SOLAR_SYSTEM	F/P/C 0/33; G/R/C/E 88/0/22; Happiness 2; Health 6; GlobalHealth 1; propertymanipulators	AQUEDUCT
+BUILDING_HZ_VOLATILE_CRACKING_PLANT	Volatile Cracking Plant	ordinary	Horizons	live	TECH_HZ_VOLATILE_IMPORT	168	GALACTIC	8405	map CISLUNAR,SOLAR_SYSTEM	F/P/C 0/18; G/R/C/E 15; extrafreebonuses; propertymanipulators	VOLATILE
+BUILDING_ORBITAL_BIOSPHERE_RESERVE	Orbital Biosphere Reserve	ordinary	module:FutureBuildings	live	TECH_ASTROECOLOGY	168	GALACTIC	11555	map EARTH	G/R/C/E 0/5/15; Happiness 2; Health 4; propertymanipulators	BIOSPHER
+BUILDING_BIOSPHERE_RESTORATION_AGENCY	Biosphere Restoration Agency	ordinary	module:FutureBuildings	live	TECH_PLANETARY_TERRAFORMING	169	GALACTIC	11855	map EARTH	G/R/C/E 0/0/15; Health 5; propertymanipulators	BIOSPHER
+BUILDING_EFFECT_TERRAFORMED_MARS	Effect - Terraformed Mars	ordinary	module:Pepper2000	given (iCost<=0)	TECH_PLANETARY_TERRAFORMING	169	GALACTIC	0	map MARTIAN	F/P/C 20; G/R/C/E 100/200/10; propertymanipulators	TERRAFORM
+BUILDING_EFFECT_TERRAFORMED_VENUS	Effect - Terraformed Venus	ordinary	module:Pepper2000	given (iCost<=0)	TECH_PLANETARY_TERRAFORMING	169	GALACTIC	0	map VENUSIAN	F/P/C 20; G/R/C/E 125/250/50; propertymanipulators	TERRAFORM
+BUILDING_FB12_TERRAFORMING_EXCHANGE	Terraforming Volatiles Exchange	ordinary	module:FutureBuildings	live	TECH_PLANETARY_TERRAFORMING	169	GALACTIC	11255	map CISLUNAR	G/R/C/E 40/0/20/0; TradeRoutes 2; TradeRouteModifier 25	TERRAFORM,VOLATILE
+BUILDING_HZ_BROWNFIELD_RECLAMATION_OFFICE	Brownfield Reclamation Office	ordinary	Horizons	live	TECH_HZ_EARTH_RESTORATION	169	GALACTIC	8755	map EARTH	G/R/C/E 0/0/15; Happiness 2; propertymanipulators	RECLAM
+BUILDING_HZ_PLANETARY_CLIMATE_WATCH	Planetary Climate Watch	ordinary	Horizons	live	TECH_PLANETARY_TERRAFORMING	169	GALACTIC	8755	map CISLUNAR,SOLAR_SYSTEM	G/R/C/E 15/45; Health 1	CLIMATE
+BUILDING_TERRAFORMED_MARS	Terraformed Mars	world	module:Pepper2000	live	TECH_PLANETARY_TERRAFORMING	169	GALACTIC	27966	map MARTIAN	G/R/C/E 0/0/100	TERRAFORM
+BUILDING_TERRAFORMED_MERCURY	Terraformed Mercury	world	module:Pepper2000	live	TECH_PLANETARY_TERRAFORMING	169	GALACTIC	18377	orterrain MERCURY; map SOLAR_SYSTEM	F/P/C 50/50/10	TERRAFORM
+BUILDING_TERRAFORMED_VENUS	Terraformed Venus	world	module:Pepper2000	live	TECH_PLANETARY_TERRAFORMING	169	GALACTIC	27966	map VENUSIAN	F/P/C 30/30/10; G/R/C/E 0/0/100	TERRAFORM
+BUILDING_FB5_METALLIC_HYDROGEN_TAP	Metallic Hydrogen Tap	ordinary	module:FutureBuildings	live	TECH_ATOMIC_SCALE_ENGINEERING	170	GALACTIC	13255	orterrain JUPITER,SATURN,URANUS,NEPTUNE; map JOVIAN	F/P/C 0/45/0; F/P/C % 0/20/0; G/R/C/E 0/40/0	HYDRO
+BUILDING_HZ_COMET_RENDEZVOUS_WORKS	Comet Rendezvous Works	ordinary	Horizons	live	TECH_FUSION_SPACECRAFT	170	GALACTIC	9105	map SOLAR_SYSTEM	F/P/C 0/15; G/R/C/E 10	COMET
+BUILDING_HZ_HQ_OUTER_VOLATILES	Outer System Volatiles Headquarters	world	Horizons	given (iCost<=0)	TECH_FUSION_SPACECRAFT	170	GALACTIC	0	map EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,TITANIC,SOLAR_SYSTEM	F/P/C 0/6; G/R/C/E 10; GreatPeopleRateChange 1	VOLATILE
+BUILDING_HZ_SUNSHADE_CRYOGENICS_LAB	Sunshade Cryogenics Laboratory	ordinary	Horizons	live	TECH_HZ_PLANETARY_SUNSHADES	170	GALACTIC	9105	map CISLUNAR,SOLAR_SYSTEM	F/P/C 0/10; G/R/C/E 0/55	SUNSHADE
+BUILDING_HZ_VENUS_SUNSHADE	Venus Sunshade	world	Horizons	live	TECH_HZ_PLANETARY_SUNSHADES	170	GALACTIC	54630	map VENUSIAN	F/P/C 60/0/0; G/R/C/E 0/0/70/0; Happiness 4; Health 7; globalbuildingextracommerces	SUNSHADE
+BUILDING_HZ_VOLATILES_BUNKERING_DEPOT	Volatiles Bunkering Depot	ordinary	Horizons	live	TECH_FUSION_SPACECRAFT	170	GALACTIC	9105	map EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,TITANIC,SOLAR_SYSTEM	F/P/C 0/3	VOLATILE
+BUILDING_MERCURY_SUNSHADE	Mercury Sunshade	world	module:Pepper2000	live	TECH_HZ_PLANETARY_SUNSHADES	170	GALACTIC	9454	orterrain MERCURY; map SOLAR_SYSTEM	F/P/C 5/10; globalbuildingextracommerces	SUNSHADE
+BUILDING_EFFECT_TERRAFORMED_LUNA	Effect - Terraformed Luna	ordinary	module:Pepper2000	given (iCost<=0)	TECH_LUNAR_TERRAFORMING	171	GALACTIC	0	map LUNAR	F/P/C 15; G/R/C/E 20/20/4; propertymanipulators	TERRAFORM
+BUILDING_FB12_SELENIAN_ATMOSPHERE_WATCH	Selenian Atmosphere Watch	ordinary	module:FutureBuildings	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	12055	map CISLUNAR	G/R/C/E 0/40/20/0; Health 2	ATMOSPHER
+BUILDING_HZ_FORTNIGHT_MIRROR_ARRAY	Fortnight Mirror Array	ordinary	Horizons	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	9455	orterrain GREEN_MOON,GREEN_MOON; map LUNAR	terrainyield	MIRROR
+BUILDING_HZ_TERRAFORMERS_ICE_WHARF	Terraformers' Ice Wharf	ordinary	Horizons	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	9455	orterrain TRANSNEPTUNIAN_SPACE; map SOLAR_SYSTEM	F/P/C 0/18; G/R/C/E 45	TERRAFORM
+BUILDING_SELENE_TERRAFORMING_DIRECTORATE	Selene Terraforming Directorate	ordinary	module:FutureBuildings	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	12555	map EARTH	G/R/C/E 0/15/5; Happiness 2	TERRAFORM
+BUILDING_TERRAFORMED_CALLISTO	Terraformed Callisto	world	module:Pepper2000	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	22747	orterrain CALLISTO; map SOLAR_SYSTEM	F/P/C 50/20/5	TERRAFORM
+BUILDING_TERRAFORMED_CERES	Terraformed Ceres	world	module:Pepper2000	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	22747	orterrain ASTEROID_SURFACE; map SOLAR_SYSTEM	F/P/C 30/0/30; G/R/C/E 50/50/100	TERRAFORM
+BUILDING_TERRAFORMED_EUROPA	Terraformed Europa	world	module:Pepper2000	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	22747	orterrain EUROPA; map SOLAR_SYSTEM	F/P/C 50/50	TERRAFORM
+BUILDING_TERRAFORMED_GANYMEDE	Terraformed Ganymede	world	module:Pepper2000	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	22747	orterrain GANYMEDE; map SOLAR_SYSTEM	F/P/C 25/10/10	TERRAFORM
+BUILDING_TERRAFORMED_LUNA	Terraformed Luna	world	module:Pepper2000	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	14476	map LUNAR	F/P/C 10; propertymanipulators	TERRAFORM
+BUILDING_TERRAFORMED_OBERON	Terraformed Oberon	world	module:Pepper2000	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	22747	orterrain UMBRIEL; map SOLAR_SYSTEM	F/P/C 30/50/5	TERRAFORM
+BUILDING_TERRAFORMED_PLUTO	Terraformed Pluto	world	module:Pepper2000	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	22747	orterrain KUIPER_BELT_OBJECT; map SOLAR_SYSTEM	F/P/C 20/0/50; G/R/C/E 50/50/100	TERRAFORM
+BUILDING_TERRAFORMED_TITAN	Terraformed Titan	world	module:Pepper2000	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	22747	map TITANIC	F/P/C 50/50	TERRAFORM
+BUILDING_TERRAFORMED_TITANIA	Terraformed Titania	world	module:Pepper2000	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	22747	orterrain UMBRIEL; map SOLAR_SYSTEM	F/P/C 30/50/5	TERRAFORM
+BUILDING_TERRAFORMED_TRITON	Terraformed Triton	world	module:Pepper2000	live	TECH_LUNAR_TERRAFORMING	171	GALACTIC	22747	orterrain TRITON; map SOLAR_SYSTEM	F/P/C 50/50/10	TERRAFORM
+BUILDING_FB12_ATOMIZATION_RECLAMATION_BAY	Atomization Reclamation Bay	ordinary	module:FutureBuildings	live	TECH_ATOMIZATION_FIELD	172	GALACTIC	12455	map SOLAR_SYSTEM	G/R/C/E 25/0/0/0; Health 4; propertymanipulators	RECLAM
+BUILDING_FB7_VENUS_DEEP_ATMOSPHERE_REFINERY	Deep Atmosphere Refinery Complex	ordinary	module:FutureBuildings	live	TECH_ATOMIZATION_FIELD	172	GALACTIC	13655	map VENUSIAN	F/P/C 0/55/0; F/P/C % 0/300/0; G/R/C/E 25/0/0; Health -3	ATMOSPHER
+BUILDING_HZ_SEEDSHIP_FITTING_DOCK	Seedship Fitting Dock	ordinary	Horizons	live	TECH_HZ_EMBRYO_COLONIZATION	172	GALACTIC	9805	map CISLUNAR,SOLAR_SYSTEM	F/P/C 0/20/0	DOCK
+BUILDING_HZ_TRITON_PLUME_TERRACES	Triton Plume Terraces	ordinary	Horizons	live	TECH_COSMIC_PERSPECTIVE	172	GALACTIC	12855	orterrain TRITON; map JOVIAN,SOLAR_SYSTEM	G/R/C/E 15/0/30/0; Happiness 4; propertymanipulators	TERRACE
+BUILDING_MOLECULAR_ASSEMBLER	Molecular Assembler	ordinary	core	live	TECH_MOLECULAR_ASSEMBLY	173	GALACTIC	10155	map EARTH	F/P/C % 0/40; G/R/C/E 5; techyield; extrafreebonuses; propertymanipulators	_MOLE
+BUILDING_MOLECULAR_FEED	Molecular Feed	ordinary	core	live	TECH_MOLECULAR_ASSEMBLY	173	GALACTIC	10155	map EARTH	F/P/C 6/6; G/R/C/E 10; propertymanipulators	_MOLE
+BUILDING_HZ_CRYOVOLATILE_WORKS	Cryovolatile Works	ordinary	Horizons	live	TECH_PLANET_SCOUTING	174	GALACTIC	10555	map SOLAR_SYSTEM	F/P/C 0/20; Health 2	VOLATILE
+BUILDING_INTERSTELLAR_BASE_TIDALLY_LOCKED_PLANET	Interstellar Base - Tidally Locked Planet	ordinary	module:Pepper2000	live	TECH_PLANET_SCOUTING	174	GALACTIC	2536	orterrain RED_DWARF; map PLASMA	F/P/C 3/50; G/R/C/E -5/50	TIDAL
+BUILDING_INTERSTELLAR_COMET_DUST_COLLECTION	Interstellar Comet Dust Collection	ordinary	module:Pepper2000	live	TECH_PLANET_CRACKING	174	GALACTIC	2536	map PLASMA,MILKY_WAY	F/P/C 3/30; G/R/C/E 50	COMET
+BUILDING_NEPTUNE_VOLATILE_MINE	Neptune Volatile Mine	ordinary	module:Pepper2000	live	TECH_PLANET_CRACKING	174	GALACTIC	7810	orterrain NEPTUNE; map SOLAR_SYSTEM	F/P/C 0/100/10; G/R/C/E 50	VOLATILE
+BUILDING_HZ_ADAMS_ARC_CONSERVANCY	Adams Arc Conservancy	ordinary	Horizons	live	TECH_GRAVITY_CONTROL	175	GALACTIC	13455	orterrain NEPTUNE; map JOVIAN,SOLAR_SYSTEM	G/R/C/E 0/0/35/0; Happiness 3; propertymanipulators	DAMS
+BUILDING_HZ_FORMATION_FLYING_MIRROR_ARRAY	Formation-Flying Mirror Array	ordinary	Horizons	live	TECH_HZ_HYPERTELESCOPES	175	GALACTIC	10955	map CISLUNAR,SOLAR_SYSTEM	G/R/C/E 0/40/5	MIRROR
+BUILDING_FB12_STAR_LIFT_TERMINAL	Star-Lift Volatiles Terminal	ordinary	module:FutureBuildings	live	TECH_STAR_LIFTING	176	GALACTIC	14055	map CISLUNAR	G/R/C/E 40/20/0/0; TradeRoutes 3; TradeRouteModifier 20	VOLATILE
+BUILDING_INTERSTELLAR_TERRAFORMED_PLANET	Interstellar Terraformed Planet	ordinary	module:Pepper2000	live	TECH_ECOSYNTHESIS	176	GALACTIC	3212	map PLASMA,MILKY_WAY	F/P/C 15/25; Happiness 1	TERRAFORM
+BUILDING_JOVIAN_MAGNETOSPHERE_POWER_PLANT	Jovian Magnetosphere Power Plant	world	module:Pepper2000	live	TECH_PLANET_ENGINEERING	176	GALACTIC	38544	orterrain JUPITER; map SOLAR_SYSTEM	F/P/C 0/500	MAGNETOSPHER
+BUILDING_FB12_JOVIAN_BONDED_WAREHOUSE	Jovian Volatiles Bonded Warehouse	ordinary	module:FutureBuildings	live	TECH_JOVIAN_TERRAFORMING	177	GALACTIC	14455	map CISLUNAR	G/R/C/E 40/0/0/0; Health 2; TradeRoutes 3; TradeRouteModifier 20	VOLATILE
+BUILDING_FB6_JOVIAN_VOLATILES_CONSORTIUM	Jovian Volatiles Consortium	national	module:FutureBuildings	live	TECH_JOVIAN_TERRAFORMING	177	GALACTIC	26255	map JOVIAN	F/P/C 0/40/0; F/P/C % 0/15/0; G/R/C/E 30/0/0/0; GlobalHealth 2	VOLATILE
+BUILDING_HZ_SERIES_HULL_LINE	Series Hull Line	ordinary	Horizons	live	TECH_ORBITAL_ENGINEERING	177	GALACTIC	11755	map CISLUNAR,SOLAR_SYSTEM	F/P/C 0/20	ERIE
+BUILDING_INTERSTELLAR_TERRAFORMED_GAS_GIANT	Interstellar Terraformed Gas Giant	ordinary	module:Pepper2000	live	TECH_JOVIAN_TERRAFORMING	177	GALACTIC	3611	map PLASMA,MILKY_WAY	F/P/C 10/0/10; G/R/C/E 10/10/30	TERRAFORM
+BUILDING_JOVIAN_VOLATILES_IMPORTER	Jovian Volatiles Importer	ordinary	module:FutureBuildings	live	TECH_JOVIAN_TERRAFORMING	177	GALACTIC	14555	map EARTH	F/P/C 0/10; G/R/C/E 10	VOLATILE
+BUILDING_TERRAFORMED_JUPITER	Terraformed Jupiter	world	module:Pepper2000	live	TECH_JOVIAN_TERRAFORMING	177	GALACTIC	42829	orterrain JUPITER; map SOLAR_SYSTEM	F/P/C 50/0/30	TERRAFORM
+BUILDING_TERRAFORMED_NEPTUNE	Terraformed Neptune	world	module:Pepper2000	live	TECH_JOVIAN_TERRAFORMING	177	GALACTIC	42829	orterrain NEPTUNE; map SOLAR_SYSTEM	F/P/C 20/0/20; G/R/C/E 0/500	TERRAFORM
+BUILDING_TERRAFORMED_SATURN	Terraformed Saturn	world	module:Pepper2000	live	TECH_JOVIAN_TERRAFORMING	177	GALACTIC	42829	orterrain SATURN; map SOLAR_SYSTEM	F/P/C 20/0/50	TERRAFORM
+BUILDING_TERRAFORMED_URANUS	Terraformed Uranus	world	module:Pepper2000	live	TECH_JOVIAN_TERRAFORMING	177	GALACTIC	42829	orterrain URANUS; map SOLAR_SYSTEM	F/P/C 20/0/20; G/R/C/E 500	TERRAFORM
+BUILDING_HZ_LIFTED_HYDROGEN_DEPOT	Lifted Hydrogen Depot	ordinary	Horizons	live	TECH_HZ_STELLAR_HUSBANDRY	178	GALACTIC	12155	map CISLUNAR,SOLAR_SYSTEM	G/R/C/E 60	HYDRO
+BUILDING_EU_UNIVERSITY_OF_CAMBRIDGE	EU University of Cambridge	world	core	live				1472	map EARTH	G/R/C/E -100/0/4; G/R/C/E % 0/20; GreatPeopleRateChange 2; propertymanipulators	BRIDGE
+BUILDING_HZ_FLOOD_TABLET	The Flood Tablet	ordinary	Horizons	given (iCost<=0)				-1	map EARTH	G/R/C/E 0/2/3; Happiness 1; GreatPeopleRateChange 1; propertymanipulators	FLOOD
+BUILDING_HZ_GARDEN_GREEN_MARS	The Greening of Mars	ordinary	Horizons	given (iCost<=0)				-1	map EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM,JOVIAN,TITANIC	G/R/C/E 0/0/50; GlobalHappiness 1; globalbuildingextracommerces	GREEN_MARS
+BUILDING_POLLUTION_TOXIC_ATMOSPHERE	Pollution (Toxic Atmosphere)	ordinary	core	given (iCost<=0)				0	map EARTH	F/P/C -10/-10/-10; Happiness -10; Health -10; GlobalHealth -1; plotyield; propertymanipulators	ATMOSPHER
+BUILDING_POLLUTION_TOXIC_HYDROSPHERE	Pollution (Toxic Hydrosphere)	ordinary	core	given (iCost<=0)				0	map EARTH	F/P/C -10/-10/-10; Happiness -10; Health -10; GlobalHealth -1; plotyield; propertymanipulators	HYDRO

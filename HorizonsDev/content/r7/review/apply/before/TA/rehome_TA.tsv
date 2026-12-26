@@ -1,0 +1,4 @@
+type	kind	old_tech	new_tech	why
+BUILDING_BRICK_MASON	building	TECH_MASONRY	TECH_HZ_BRICKMAKING	it IS the brickworks of Brickmaking (moulds and kiln, gives Bricks); rehome_check: column 24 -> 21, EARLIER by 3, nothing stranded; its Bricks start to work at Masonry (TechCityTrade), the tech right after. VERDICT: SAFE-EARLIER
+BUILDING_CISTERN	building	TECH_SANITATION	TECH_HZ_QANATS	lined water storage is named in the Qanats plan note (qanats, cisterns, stepwells); rehome_check: column 39 -> 36, EARLIER by 3, nothing stranded. VERDICT: SAFE-EARLIER
+BUILDING_SKYSCRAPER	building	TECH_CIVIL_ENGINEERING	TECH_HZ_ELEVATORS	the tall building is the subject of Elevators (plan note: the safety elevator and the steel frame); rehome_check: column 68 -> 66, EARLIER by 2, nothing stranded (it still needs power and steel or iron wares). VERDICT: SAFE-EARLIER

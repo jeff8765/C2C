@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons round 10 "Strata" (DLL rebuilt8, core step E2): texts the DLL asks for - plot hover, improvement help,
+     build help, land-use mark names. First wording by the engine step; batch GU owns the wording.
+     Goes to Assets\XML\GameText\Modules\Horizons\ (with core1's Horizons_GE_CIV4GameText.xml). -->
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../../../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_STRATA_PLOT_COMPLEMENTARY</Tag>
+		<English>%s1_ImpName (beside)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_STRATA_HELP_COMPLEMENTARY</Tag>
+		<English>Complementary: built beside the tile's primary improvement and at most one other complementary improvement of another family. A better member of its own family replaces it in its place.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_STRATA_HELP_COMPLEMENTARY_OPTION_OFF</Tag>
+		<English>Complementary with the game option Several Improvements per Tile; in this game it is built as the tile's only improvement.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_STRATA_HELP_LAND_USE</Tag>
+		<English>Land use: %s1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_STRATA_HELP_REFUSES</Tag>
+		<English>Cannot share a tile with: %s1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_STRATA_ACTION_KEEPS</Tag>
+		<English>Keeps the %s1_ImpName</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_STRATA_ACTION_REPLACES</Tag>
+		<English>Replaces the %s1_ImpName (same family)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_STRATA_ACTION_DOWNGRADE</Tag>
+		<English>[COLOR_WARNING_TEXT]Cannot replace the %s1_ImpName: it is the better member of the family[COLOR_REVERT]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_STRATA_ACTION_NO_ROOM</Tag>
+		<English>[COLOR_WARNING_TEXT]No free place for another complementary improvement on this tile[COLOR_REVERT]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_STRATA_ACTION_LAND_USE</Tag>
+		<English>[COLOR_WARNING_TEXT]Cannot share the tile with the %s1_ImpName[COLOR_REVERT]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_STRATA_ACTION_FEATURE_NEEDED</Tag>
+		<English>[COLOR_WARNING_TEXT]Would clear the %s2_FeatureName that the %s1_ImpName needs[COLOR_REVERT]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_CROPLAND</Tag>
+		<English>cropland</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_PASTURE</Tag>
+		<English>pasture</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_WOODLAND</Tag>
+		<English>woodland</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_PRESERVE</Tag>
+		<English>nature preserve</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_SOLAR</Tag>
+		<English>solar field</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_WIND</Tag>
+		<English>wind farm</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_WIND_SEA</Tag>
+		<English>offshore wind</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_WATERWORKS</Tag>
+		<English>waterworks</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_MINING</Tag>
+		<English>mining</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_INDUSTRY</Tag>
+		<English>industry</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_SETTLEMENT</Tag>
+		<English>settlement</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_MILITARY</Tag>
+		<English>military works</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_WATER_SURFACE</Tag>
+		<English>water surface</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_SEABED</Tag>
+		<English>seabed</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_AIRSPACE</Tag>
+		<English>airspace</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LANDUSE_SPACE_COLLECTOR</Tag>
+		<English>space collector</English>
+	</TEXT>
+</Civ4GameText>

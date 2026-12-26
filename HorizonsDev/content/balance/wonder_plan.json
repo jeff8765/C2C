@@ -1,0 +1,6600 @@
+[
+ {
+  "type": "BUILDING_FB10_SOLAR_POLAR_SENTINELS",
+  "rel": "Modules/FutureBuildings/FutureBuildings10_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 28255,
+  "v_before": 127.8,
+  "target": 155.45,
+  "v_after": 156.3,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     40,
+     30,
+     0
+    ],
+    "new": [
+     0,
+     54,
+     40,
+     0
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 4,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FIFTEEN_HOUR_WEEK",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 48630,
+  "v_before": 258.0,
+  "target": 299.03,
+  "v_after": 308.8,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     60
+    ],
+    "new": [
+     0,
+     0,
+     75
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 6,
+    "new": 8
+   },
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SNOW_LINE_AQUEDUCT",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 50430,
+  "v_before": 298.2,
+  "target": 310.09,
+  "v_after": 320.1,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     30
+    ],
+    "new": [
+     0,
+     33
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     80,
+     0,
+     20
+    ],
+    "new": [
+     88,
+     0,
+     22
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 5,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CHAMBER_OF_HULLS",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 50430,
+  "v_before": 283.0,
+  "target": 310.09,
+  "v_after": 325.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     60,
+     0,
+     80
+    ],
+    "new": [
+     70,
+     0,
+     93
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 3,
+    "new": 4
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_POLAR_STATITE",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 52530,
+  "v_before": 140.8,
+  "target": 323.01,
+  "v_after": 323.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     40,
+     60,
+     0,
+     80
+    ],
+    "new": [
+     99,
+     148,
+     0,
+     198
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ASILOMAR_COMPACT",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 52530,
+  "v_before": 210.6,
+  "target": 323.01,
+  "v_after": 323.7,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     20
+    ],
+    "new": [
+     0,
+     31
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     100,
+     0,
+     60
+    ],
+    "new": [
+     0,
+     157,
+     0,
+     94
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 3,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ATOMIC_LIBRARY",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 54630,
+  "v_before": 250.0,
+  "target": 335.92,
+  "v_after": 336.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     120,
+     80,
+     20
+    ],
+    "new": [
+     0,
+     166,
+     110,
+     28
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     0,
+     10
+    ],
+    "new": [
+     0,
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LAST_MINE",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 54630,
+  "v_before": 159.0,
+  "target": 335.92,
+  "v_after": 336.3,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     30
+    ],
+    "new": [
+     0,
+     65
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     120,
+     0,
+     40
+    ],
+    "new": [
+     259,
+     0,
+     86
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SOLAR_POSTAL_UNION",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 56730,
+  "v_before": 172.0,
+  "target": 348.83,
+  "v_after": 349.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     100,
+     40,
+     0,
+     20
+    ],
+    "new": [
+     214,
+     86,
+     0,
+     43
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CAPITAL_HULL",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 56730,
+  "v_before": 204.2,
+  "target": 348.83,
+  "v_after": 349.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     80,
+     0,
+     60,
+     40
+    ],
+    "new": [
+     143,
+     0,
+     108,
+     72
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 3,
+    "new": 5
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_GREAT_WHIPPLE_SHIELD",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 58830,
+  "v_before": 242.4,
+  "target": 361.75,
+  "v_after": 362.4,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     40
+    ],
+    "new": [
+     0,
+     62
+    ]
+   },
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     60,
+     40
+    ],
+    "new": [
+     0,
+     92,
+     62
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iHealth",
+    "old": 4,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HYPERTELESCOPE",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 63330,
+  "v_before": 220.0,
+  "target": 389.42,
+  "v_after": 389.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     160,
+     40,
+     20
+    ],
+    "new": [
+     0,
+     290,
+     72,
+     36
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_GREAT_ASSEMBLER",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 60930,
+  "v_before": 200.0,
+  "target": 374.66,
+  "v_after": 375.4,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     80
+    ],
+    "new": [
+     0,
+     170
+    ]
+   },
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     60
+    ],
+    "new": [
+     128
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TRIBUNAL_OF_THE_COMMONS",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 60930,
+  "v_before": 335.8,
+  "target": 374.66,
+  "v_after": 375.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     60,
+     0,
+     80,
+     40
+    ],
+    "new": [
+     73,
+     0,
+     97,
+     48
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 4,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PSYCHE_WORKS",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 79155,
+  "v_before": 273.0,
+  "target": 486.72,
+  "v_after": 487.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     100
+    ],
+    "new": [
+     0,
+     192
+    ]
+   },
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     80
+    ],
+    "new": [
+     153
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FOLDED_CITY",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 65730,
+  "v_before": 324.2,
+  "target": 404.17,
+  "v_after": 410.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     40
+    ],
+    "new": [
+     0,
+     50
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     60,
+     40,
+     120
+    ],
+    "new": [
+     75,
+     50,
+     150
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     0,
+     10
+    ],
+    "new": [
+     0,
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 3,
+    "new": 4
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CAPLAN_THRUSTER",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 85155,
+  "v_before": 282.0,
+  "target": 523.62,
+  "v_after": 523.9,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     80
+    ],
+    "new": [
+     0,
+     151
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     80,
+     80
+    ],
+    "new": [
+     151,
+     151
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_VENUS_SPIN_WORKS",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 85155,
+  "v_before": 224.0,
+  "target": 523.62,
+  "v_after": 523.7,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     60
+    ],
+    "new": [
+     0,
+     139
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     60,
+     40,
+     80
+    ],
+    "new": [
+     139,
+     93,
+     186
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SUPRAMUNDANE_SHELL",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 105755,
+  "v_before": 392.0,
+  "target": 650.29,
+  "v_after": 650.7,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     40
+    ],
+    "new": [
+     0,
+     91
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     60,
+     0,
+     80
+    ],
+    "new": [
+     137,
+     0,
+     183
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 5,
+    "new": 8
+   },
+   {
+    "tag": "iHealth",
+    "old": 5,
+    "new": 8
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_KUIPER_LANTERN",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 91155,
+  "v_before": 255.6,
+  "target": 560.51,
+  "v_after": 562.3,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     60
+    ],
+    "new": [
+     0,
+     151
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     60,
+     0,
+     60
+    ],
+    "new": [
+     151,
+     0,
+     151
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 4,
+    "new": 7
+   },
+   {
+    "tag": "iHealth",
+    "old": 4,
+    "new": 7
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SHKADOV_THRUSTER",
+  "rel": "Modules/Horizons/Horizons_BQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 113855,
+  "v_before": 464.8,
+  "target": 700.09,
+  "v_after": 723.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     100
+    ],
+    "new": [
+     0,
+     150
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     100,
+     80
+    ],
+    "new": [
+     0,
+     150,
+     120
+    ]
+   },
+   {
+    "tag": "iGlobalHappiness",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_RUBBLE_PILE_CYLINDER",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 37855,
+  "v_before": 116.3,
+  "target": 208.26,
+  "v_after": 209.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     50
+    ],
+    "new": [
+     0,
+     89
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     20
+    ],
+    "new": [
+     0,
+     0,
+     35
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PEARSONS_LUNAR_ELEVATOR",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 56255,
+  "v_before": 140.5,
+  "target": 309.49,
+  "v_after": 311.3,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     40
+    ],
+    "new": [
+     0,
+     92
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     60,
+     40
+    ],
+    "new": [
+     137,
+     92
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SLEEPERS_TRUST",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 32730,
+  "v_before": 162.7,
+  "target": 180.06,
+  "v_after": 181.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     40,
+     60
+    ],
+    "new": [
+     0,
+     45,
+     68
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 4,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_STARWISP",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 32730,
+  "v_before": 145.7,
+  "target": 180.06,
+  "v_after": 189.3,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     90,
+     20
+    ],
+    "new": [
+     0,
+     113,
+     25
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TRANSIT_OF_EARTH_EXPEDITION",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 33930,
+  "v_before": 153.8,
+  "target": 186.67,
+  "v_after": 198.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     60,
+     60
+    ],
+    "new": [
+     0,
+     75,
+     75
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CALLISTO_EXPEDITION",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 35430,
+  "v_before": 148.1,
+  "target": 194.92,
+  "v_after": 195.9,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     20
+    ],
+    "new": [
+     0,
+     28
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     80,
+     40
+    ],
+    "new": [
+     0,
+     110,
+     55
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DAISYWORLD_HABITAT",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 36930,
+  "v_before": 157.7,
+  "target": 203.17,
+  "v_after": 203.4,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     30,
+     40
+    ],
+    "new": [
+     0,
+     39,
+     53
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 3,
+    "new": 4
+   },
+   {
+    "tag": "iHealth",
+    "old": 6,
+    "new": 8
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HELIOGYRO_FLEET",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 38430,
+  "v_before": 155.2,
+  "target": 211.42,
+  "v_after": 212.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     30
+    ],
+    "new": [
+     0,
+     44
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     60,
+     40
+    ],
+    "new": [
+     88,
+     59
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ASTROCHICKEN_HATCHERY",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 45030,
+  "v_before": 159.8,
+  "target": 247.73,
+  "v_after": 248.5,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     30
+    ],
+    "new": [
+     0,
+     47
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     20,
+     70
+    ],
+    "new": [
+     32,
+     110
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_GREAT_FRESNEL_LENS",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 59855,
+  "v_before": 198.4,
+  "target": 329.29,
+  "v_after": 330.3,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     40
+    ],
+    "new": [
+     0,
+     71
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     60,
+     80
+    ],
+    "new": [
+     106,
+     141
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TRIBUNAL_OF_MINDS",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 39930,
+  "v_before": 123.25,
+  "target": 219.68,
+  "v_after": 220.25,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     40,
+     40,
+     40
+    ],
+    "new": [
+     0,
+     80,
+     80,
+     80
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MARTIAN_POLAR_MIRROR",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 53955,
+  "v_before": 142.4,
+  "target": 296.83,
+  "v_after": 298.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     40,
+     60,
+     40
+    ],
+    "new": [
+     94,
+     140,
+     94
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PROJECT_LONGSHOT",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 43230,
+  "v_before": 154.5,
+  "target": 237.83,
+  "v_after": 238.7,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     100,
+     20
+    ],
+    "new": [
+     0,
+     160,
+     32
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MEDUSA",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 46830,
+  "v_before": 114.5,
+  "target": 257.64,
+  "v_after": 258.7,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     60
+    ],
+    "new": [
+     0,
+     142
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     40
+    ],
+    "new": [
+     0,
+     94
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MERCURY_QUARRY",
+  "rel": "Modules/Horizons/Horizons_BY_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 70155,
+  "v_before": 156.4,
+  "target": 385.96,
+  "v_after": 386.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     60
+    ],
+    "new": [
+     0,
+     166
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     80
+    ],
+    "new": [
+     222
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MAUNA_LOA_OBSERVATORY",
+  "rel": "Modules/Horizons/Horizons_CC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 10110,
+  "v_before": 34.74,
+  "target": 53.0,
+  "v_after": 53.64,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     6
+    ],
+    "new": [
+     0,
+     12
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     20
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PALERMO_STONE",
+  "rel": "Modules/Horizons/Horizons_CD_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 1200,
+  "v_before": 4.45,
+  "target": 14.94,
+  "v_after": 15.07,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "tag": "GlobalCommerceModifiers",
+    "old": [
+     2
+    ],
+    "new": [
+     7
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 7
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PERSEPOLIS_FORTIFICATION_ARCHIVE",
+  "rel": "Modules/Horizons/Horizons_CD_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1566,
+  "v_before": 10.44,
+  "target": 12.48,
+  "v_after": 12.54,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ARCHIVE_CROWN_OF_ARAGON",
+  "rel": "Modules/Horizons/Horizons_CD_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_MEDIEVAL",
+  "cost": 2280,
+  "v_before": 8.92,
+  "target": 15.29,
+  "v_after": 15.42,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     7,
+     6
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PAVILLON_DE_BRETEUIL",
+  "rel": "Modules/Horizons/Horizons_CD_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 5220,
+  "v_before": 25.71,
+  "target": 29.41,
+  "v_after": 30.18,
+  "note": "",
+  "edits": [
+   {
+    "tag": "GlobalYieldModifiers",
+    "old": [
+     0,
+     3
+    ],
+    "new": [
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     5,
+     2
+    ],
+    "new": [
+     0,
+     6,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ESTONIAN_DATA_EMBASSY",
+  "rel": "Modules/Horizons/Horizons_CD_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 12030,
+  "v_before": 30.9,
+  "target": 42.01,
+  "v_after": 42.9,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     0,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FONDACO_DEI_TEDESCHI",
+  "rel": "Modules/Horizons/Horizons_CI_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_MEDIEVAL",
+  "cost": 1992,
+  "v_before": 12.25,
+  "target": 13.36,
+  "v_after": 17.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3,
+     0,
+     2
+    ],
+    "new": [
+     4,
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 25,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_WORLDS_COLUMBIAN_EXPOSITION",
+  "rel": "Modules/Horizons/Horizons_CI_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 5220,
+  "v_before": 27.72,
+  "target": 29.41,
+  "v_after": 30.52,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     6,
+     8
+    ],
+    "new": [
+     0,
+     7,
+     9
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateModifier",
+    "old": 25,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_UPPER_HARZ_WATER_SYSTEM",
+  "rel": "Modules/Horizons/Horizons_CM_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_MEDIEVAL",
+  "cost": 1920,
+  "v_before": 11.62,
+  "target": 12.88,
+  "v_after": 15.07,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     3
+    ],
+    "new": [
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BINGHAM_CANYON_MINE",
+  "rel": "Modules/Horizons/Horizons_CM_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 5220,
+  "v_before": 17.68,
+  "target": 29.41,
+  "v_after": 30.28,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     8
+    ],
+    "new": [
+     0,
+     14
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SHAKEY",
+  "rel": "Modules/Horizons/Horizons_CN_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 10110,
+  "v_before": 43.84,
+  "target": 53.0,
+  "v_after": 53.84,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     8
+    ],
+    "new": [
+     0,
+     14
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BARABAR_CAVES",
+  "rel": "Modules/Horizons/Horizons_CP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 1200,
+  "v_before": 13.35,
+  "target": 14.94,
+  "v_after": 15.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_IBADAT_KHANA",
+  "rel": "Modules/Horizons/Horizons_CP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_RENAISSANCE",
+  "cost": 2730,
+  "v_before": 10.29,
+  "target": 11.11,
+  "v_after": 13.14,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     5
+    ],
+    "new": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TSIOLKOVSKY_HOUSE",
+  "rel": "Modules/Horizons/Horizons_CP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 5220,
+  "v_before": 16.92,
+  "target": 29.41,
+  "v_after": 29.72,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     6,
+     3
+    ],
+    "new": [
+     0,
+     11,
+     6
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DE_STAR_ARRAY",
+  "rel": "Modules/Horizons/Horizons_CR_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 39930,
+  "v_before": 96.5,
+  "target": 219.68,
+  "v_after": 221.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     30
+    ],
+    "new": [
+     0,
+     95
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 10
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LABYRINTH_PAVILION",
+  "rel": "Modules/Horizons/Horizons_CS_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 10110,
+  "v_before": 34.2,
+  "target": 53.0,
+  "v_after": 53.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     5,
+     8
+    ],
+    "new": [
+     0,
+     11,
+     17
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TOLEDO_TRANSLATORS",
+  "rel": "Modules/Horizons/Horizons_CT_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_MEDIEVAL",
+  "cost": 2280,
+  "v_before": 9.12,
+  "target": 15.29,
+  "v_after": 15.67,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     20
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_VILLA_DIODATI",
+  "rel": "Modules/Horizons/Horizons_CT_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 5220,
+  "v_before": 18.96,
+  "target": 29.41,
+  "v_after": 30.36,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     3,
+     5
+    ],
+    "new": [
+     0,
+     6,
+     9
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_GREAT_FIRE_MONUMENT",
+  "rel": "Modules/Horizons/Horizons_CU_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 5220,
+  "v_before": 19.16,
+  "target": 29.41,
+  "v_after": 29.56,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     2,
+     3
+    ],
+    "new": [
+     0,
+     4,
+     7
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DOOMSDAY_CLOCK",
+  "rel": "Modules/Horizons/Horizons_CU_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 17910,
+  "v_before": 35.6,
+  "target": 62.54,
+  "v_after": 66.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     10,
+     4
+    ],
+    "new": [
+     0,
+     23,
+     9
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CROYDON_AIRPORT",
+  "rel": "Modules/Horizons/Horizons_CV_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 10110,
+  "v_before": 40.2,
+  "target": 53.0,
+  "v_after": 59.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TEMPELHOF_AIRPORT",
+  "rel": "Modules/Horizons/Horizons_CV_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 10110,
+  "v_before": 15.28,
+  "target": 53.0,
+  "v_after": 55.58,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     13
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 9
+   },
+   {
+    "tag": "iFoodKept",
+    "old": 20,
+    "new": 50
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_COLOSSUS_OF_DJEHUTIHOTEP",
+  "rel": "Modules/Horizons/Horizons_CW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 408,
+  "v_before": 3.86,
+  "target": 16.53,
+  "v_after": 17.66,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 10
+   },
+   {
+    "tag": "iWorkerSpeedModifier",
+    "old": 10,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TOKAIDO_SHINKANSEN",
+  "rel": "Modules/Horizons/Horizons_CW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 10110,
+  "v_before": 49.28,
+  "target": 53.0,
+  "v_after": 58.56,
+  "note": "",
+  "edits": [
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 25,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_GOMBE_STREAM_RESEARCH_CENTRE",
+  "rel": "Modules/Horizons/Horizons_CZ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 10110,
+  "v_before": 30.86,
+  "target": 53.0,
+  "v_after": 53.21,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     25
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SOL_ASSEMBLY",
+  "rel": "Modules/Horizons/Horizons_DC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 50430,
+  "v_before": 131.5,
+  "target": 310.09,
+  "v_after": 310.3,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     60,
+     40
+    ],
+    "new": [
+     0,
+     0,
+     190,
+     127
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 9
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SOLAR_COMMONS_AUTHORITY",
+  "rel": "Modules/Horizons/Horizons_DC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 60930,
+  "v_before": 276.4,
+  "target": 374.66,
+  "v_after": 391.8,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     40
+    ],
+    "new": [
+     0,
+     0,
+     60
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iGlobalTradeRoutes",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PLOUGHSHARE_FOUNDRY",
+  "rel": "Modules/Horizons/Horizons_DC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 60930,
+  "v_before": 248.0,
+  "target": 374.66,
+  "v_after": 375.6,
+  "note": "no scalable effect; filled +116 YieldChanges[1]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     116
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BOREALIS_SEA",
+  "rel": "Modules/Horizons/Horizons_DG_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 50430,
+  "v_before": 221.8,
+  "target": 310.09,
+  "v_after": 310.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     50
+    ],
+    "new": [
+     0,
+     0,
+     91
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 3,
+    "new": 5
+   },
+   {
+    "tag": "iHealth",
+    "old": 4,
+    "new": 7
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MAMMOTH_STEPPE_RESERVE",
+  "rel": "Modules/Horizons/Horizons_DG_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 52530,
+  "v_before": 247.4,
+  "target": 323.01,
+  "v_after": 367.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     40
+    ],
+    "new": [
+     0,
+     0,
+     60
+    ]
+   },
+   {
+    "tag": "iGlobalHappiness",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_JEZERO_SUCCESSION_RESERVE",
+  "rel": "Modules/Horizons/Horizons_DG_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 54630,
+  "v_before": 295.2,
+  "target": 335.92,
+  "v_after": 336.8,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     100,
+     50
+    ],
+    "new": [
+     0,
+     132,
+     66
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LANDSCAPE_OF_THORNS",
+  "rel": "Modules/Horizons/Horizons_DK_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 35430,
+  "v_before": 121.5,
+  "target": 194.92,
+  "v_after": 201.5,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     40
+    ],
+    "new": [
+     0,
+     0,
+     60
+    ]
+   },
+   {
+    "tag": "iGlobalHealth",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HOKULEA",
+  "rel": "Modules/Horizons/Horizons_DK_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 52530,
+  "v_before": 202.8,
+  "target": 323.01,
+  "v_after": 347.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     50
+    ],
+    "new": [
+     0,
+     0,
+     75
+    ]
+   },
+   {
+    "tag": "iGlobalHappiness",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HALBERSTADT_ORGAN",
+  "rel": "Modules/Horizons/Horizons_DK_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 58830,
+  "v_before": 219.0,
+  "target": 361.75,
+  "v_after": 362.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     50
+    ],
+    "new": [
+     0,
+     0,
+     117
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     0,
+     25
+    ],
+    "new": [
+     0,
+     0,
+     60
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 7
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BAIAMES_NGUNNHU",
+  "rel": "Modules/Horizons/Horizons_FA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 480,
+  "v_before": 9.36,
+  "target": 19.44,
+  "v_after": 20.16,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     7
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iHealth",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CARNUNTUM_MITHRAEUM",
+  "rel": "Modules/Horizons/Horizons_FA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1680,
+  "v_before": 5.34,
+  "target": 13.39,
+  "v_after": 13.74,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   },
+   {
+    "tag": "iMilitaryProductionModifier",
+    "old": 15,
+    "new": 40
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BERING_STRAIT_CROSSING",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_NANOTECH",
+  "cost": 19470,
+  "v_before": 23.5,
+  "target": 31.84,
+  "v_after": 33.27,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     5
+    ],
+    "new": [
+     6
+    ]
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 50,
+    "new": 65
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_WARDENCLYFFE",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_NANOTECH",
+  "cost": 23850,
+  "v_before": 29.5,
+  "target": 39.0,
+  "v_after": 40.4,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     15
+    ],
+    "new": [
+     0,
+     19
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_QUANTUM_INTERNET",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_NANOTECH",
+  "cost": 25890,
+  "v_before": 22.7,
+  "target": 42.33,
+  "v_after": 43.7,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     10,
+     0,
+     10
+    ],
+    "new": [
+     0,
+     25,
+     0,
+     25
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ROSETTA_PROJECT",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_NANOTECH",
+  "cost": 26910,
+  "v_before": 28.4,
+  "target": 44.0,
+  "v_after": 44.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     12
+    ],
+    "new": [
+     0,
+     0,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SAHARA_FOREST_PROJECT",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 30330,
+  "v_before": 46.5,
+  "target": 166.86,
+  "v_after": 167.0,
+  "note": "capped at x6; filled +70 YieldChanges[0]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     5
+    ],
+    "new": [
+     100
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 3,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FUTURE_CIRCULAR_COLLIDER",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 30330,
+  "v_before": 67.8,
+  "target": 166.86,
+  "v_after": 178.8,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     15
+    ],
+    "new": [
+     0,
+     38
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     15
+    ],
+    "new": [
+     0,
+     40
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 8
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_EARTH_BIOGENOME_PROJECT",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 31530,
+  "v_before": 82.5,
+  "target": 173.46,
+  "v_after": 173.5,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     33
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 3,
+    "new": 6
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 7
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MANHATTAN_DOME",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 32730,
+  "v_before": 131.9,
+  "target": 180.06,
+  "v_after": 181.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "iHappiness",
+    "old": 4,
+    "new": 6
+   },
+   {
+    "tag": "iHealth",
+    "old": 5,
+    "new": 8
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PROJECT_CYBERSYN",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 32730,
+  "v_before": 55.5,
+  "target": 180.06,
+  "v_after": 180.9,
+  "note": "capped at x6; filled +39 YieldChanges[1]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     10
+    ],
+    "new": [
+     60
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 6
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     39
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_C4_RICE_PROJECT",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 33930,
+  "v_before": 159.0,
+  "target": 186.67,
+  "v_after": 192.5,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     6
+    ],
+    "new": [
+     14
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HALF_EARTH",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 36930,
+  "v_before": 131.8,
+  "target": 203.17,
+  "v_after": 255.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     10
+    ],
+    "new": [
+     0,
+     0,
+     18
+    ]
+   },
+   {
+    "tag": "iAreaHappiness",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TATLINS_TOWER",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 36930,
+  "v_before": 68.7,
+  "target": 203.17,
+  "v_after": 203.3,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     20,
+     10
+    ],
+    "new": [
+     0,
+     0,
+     69,
+     35
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 5
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 10
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PLANETARY_WEATHER_SERVICE",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 41430,
+  "v_before": 57.6,
+  "target": 227.93,
+  "v_after": 228.6,
+  "note": "capped at x6; filled +121 YieldChanges[0]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     10
+    ],
+    "new": [
+     181
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BROADACRE_CITY",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 48630,
+  "v_before": 197.0,
+  "target": 299.03,
+  "v_after": 300.0,
+  "note": "capped at x6; filled +53 YieldChanges[0]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     10
+    ],
+    "new": [
+     113
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ANTARCTIC_WORLD_PARK",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 50430,
+  "v_before": 252.2,
+  "target": 310.09,
+  "v_after": 365.4,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     10,
+     15
+    ],
+    "new": [
+     0,
+     13,
+     19
+    ]
+   },
+   {
+    "tag": "iGlobalHappiness",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TRANSAQUA",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 52530,
+  "v_before": 134.8,
+  "target": 323.01,
+  "v_after": 323.8,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     20
+    ],
+    "new": [
+     99
+    ]
+   },
+   {
+    "tag": "iAreaHealth",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MUNDANEUM",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 56730,
+  "v_before": 94.4,
+  "target": 348.83,
+  "v_after": 349.4,
+  "note": "capped at x6; filled +325 CommerceChanges[2]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     20
+    ],
+    "new": [
+     0,
+     0,
+     445
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_OVERVIEW_INSTITUTE",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 63330,
+  "v_before": 125.6,
+  "target": 389.42,
+  "v_after": 389.6,
+  "note": "capped at x6; filled +288 CommerceChanges[2]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     15
+    ],
+    "new": [
+     0,
+     0,
+     378
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 4,
+    "new": 7
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CALDERA_COOLING_WELLS",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 63330,
+  "v_before": 49.5,
+  "target": 389.42,
+  "v_after": 390.5,
+  "note": "capped at x6; filled +85 YieldChanges[1]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     25
+    ],
+    "new": [
+     0,
+     235
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 12
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_NEWTONS_CENOTAPH",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 65730,
+  "v_before": 262.25,
+  "target": 404.17,
+  "v_after": 427.75,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     20
+    ],
+    "new": [
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 4,
+    "new": 6
+   },
+   {
+    "tag": "iGlobalGreatPeopleRateModifier",
+    "old": 15,
+    "new": 25
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_RODEN_CRATER",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 68130,
+  "v_before": 90.4,
+  "target": 418.93,
+  "v_after": 419.2,
+  "note": "capped at x6; filled +36 CommerceChanges[2]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     25
+    ],
+    "new": [
+     0,
+     0,
+     186
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     0,
+     20
+    ],
+    "new": [
+     0,
+     0,
+     60
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 18
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SPACEGUARD",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 68130,
+  "v_before": 65.0,
+  "target": 418.93,
+  "v_after": 419.7,
+  "note": "capped at x6; filled +277 YieldChanges[1]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     60
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     277
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_GARDEN_EARTH",
+  "rel": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 70530,
+  "v_before": 244.2,
+  "target": 433.69,
+  "v_after": 434.2,
+  "note": "capped at x6; filled +105 YieldChanges[0]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     10,
+     0,
+     15
+    ],
+    "new": [
+     60,
+     0,
+     90
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     105
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TOWER_OF_JERICHO",
+  "rel": "Modules/Horizons/Horizons_HA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 666,
+  "v_before": 5.35,
+  "target": 8.29,
+  "v_after": 8.4,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_NEWGRANGE",
+  "rel": "Modules/Horizons/Horizons_HA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 918,
+  "v_before": 9.12,
+  "target": 11.43,
+  "v_after": 11.57,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     5
+    ],
+    "new": [
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SKARA_BRAE",
+  "rel": "Modules/Horizons/Horizons_HA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 1056,
+  "v_before": 8.8,
+  "target": 13.15,
+  "v_after": 14.25,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_STEP_PYRAMID",
+  "rel": "Modules/Horizons/Horizons_HA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 834,
+  "v_before": 8.43,
+  "target": 10.38,
+  "v_after": 10.88,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SHIPSHEDS_OF_ZEA",
+  "rel": "Modules/Horizons/Horizons_HA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 834,
+  "v_before": 2.65,
+  "target": 10.38,
+  "v_after": 10.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_EPIC_OF_GILGAMESH",
+  "rel": "Modules/Horizons/Horizons_HA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 1008,
+  "v_before": 8.54,
+  "target": 12.55,
+  "v_after": 14.34,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     0,
+     10
+    ],
+    "new": [
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_STABLES_OF_KIKKULI",
+  "rel": "Modules/Horizons/Horizons_HA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 1104,
+  "v_before": 2.65,
+  "target": 13.75,
+  "v_after": 14.3,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BABYLONIAN_KITCHEN",
+  "rel": "Modules/Horizons/Horizons_HA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 1104,
+  "v_before": 12.1,
+  "target": 13.75,
+  "v_after": 23.3,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iGlobalHealth",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DHOLAVIRA",
+  "rel": "Modules/Horizons/Horizons_HA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 960,
+  "v_before": 7.92,
+  "target": 11.95,
+  "v_after": 14.33,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iFoodKept",
+    "old": 15,
+    "new": 25
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SPARTAN_SCYTALE",
+  "rel": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1350,
+  "v_before": 7.2,
+  "target": 10.76,
+  "v_after": 10.9,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     3,
+     10
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HELEPOLIS",
+  "rel": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1458,
+  "v_before": 1.5,
+  "target": 11.62,
+  "v_after": 12.3,
+  "note": "capped at x6; filled +3 YieldChanges[1]",
+  "edits": [
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 6
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_EXAMINATION_HALL",
+  "rel": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1458,
+  "v_before": 10.37,
+  "target": 11.62,
+  "v_after": 13.78,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iGlobalGreatPeopleRateModifier",
+    "old": 10,
+    "new": 15
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ROYAL_ROAD",
+  "rel": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1296,
+  "v_before": 7.8,
+  "target": 10.33,
+  "v_after": 12.24,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 25,
+    "new": 40
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SIGIRIYA",
+  "rel": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1680,
+  "v_before": 12.06,
+  "target": 13.39,
+  "v_after": 14.76,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DUJIANGYAN",
+  "rel": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1512,
+  "v_before": 9.0,
+  "target": 12.05,
+  "v_after": 12.96,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iFoodKept",
+    "old": 15,
+    "new": 25
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DERINKUYU",
+  "rel": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1512,
+  "v_before": 6.75,
+  "target": 12.05,
+  "v_after": 12.25,
+  "note": "no scalable effect; filled +5 YieldChanges[1]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DOMESDAY_BOOK",
+  "rel": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_MEDIEVAL",
+  "cost": 1860,
+  "v_before": 7.22,
+  "target": 12.48,
+  "v_after": 13.33,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "GlobalCommerceModifiers",
+    "old": [
+     3
+    ],
+    "new": [
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TABULA_ROGERIANA",
+  "rel": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_MEDIEVAL",
+  "cost": 2136,
+  "v_before": 10.93,
+  "target": 14.33,
+  "v_after": 14.38,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     3,
+     3
+    ],
+    "new": [
+     0,
+     4,
+     4
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 25,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DAMASCUS_FORGES",
+  "rel": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_MEDIEVAL",
+  "cost": 2136,
+  "v_before": 7.9,
+  "target": 14.33,
+  "v_after": 15.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4,
+     0,
+     2
+    ],
+    "new": [
+     7,
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_QHAPAQ_NAN",
+  "rel": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_MEDIEVAL",
+  "cost": 2208,
+  "v_before": 9.41,
+  "target": 14.81,
+  "v_after": 15.17,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iWorkerSpeedModifier",
+    "old": 25,
+    "new": 40
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SPRINGFIELD_ARMORY",
+  "rel": "Modules/Horizons/Horizons_HI_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 4620,
+  "v_before": 12.71,
+  "target": 26.03,
+  "v_after": 26.21,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   },
+   {
+    "tag": "iMilitaryProductionModifier",
+    "old": 15,
+    "new": 35
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SPERRY_GYROSCOPE_WORKS",
+  "rel": "Modules/Horizons/Horizons_HI_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 4980,
+  "v_before": 15.0,
+  "target": 28.06,
+  "v_after": 29.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     6
+    ],
+    "new": [
+     0,
+     14
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BATEAU_LAVOIR",
+  "rel": "Modules/Horizons/Horizons_HI_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 5220,
+  "v_before": 26.13,
+  "target": 29.41,
+  "v_after": 31.28,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     8
+    ],
+    "new": [
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     0,
+     10
+    ],
+    "new": [
+     0,
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SUEZ_CANAL",
+  "rel": "Modules/Horizons/Horizons_HI_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 4980,
+  "v_before": 19.72,
+  "target": 28.06,
+  "v_after": 31.02,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     8,
+     0,
+     2
+    ],
+    "new": [
+     12,
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 50,
+    "new": 75
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PANAMA_CANAL",
+  "rel": "Modules/Horizons/Horizons_HI_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 4800,
+  "v_before": 25.76,
+  "target": 27.04,
+  "v_after": 30.16,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4,
+     0,
+     2
+    ],
+    "new": [
+     5,
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SS_GREAT_BRITAIN",
+  "rel": "Modules/Horizons/Horizons_HI_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 3930,
+  "v_before": 12.12,
+  "target": 22.14,
+  "v_after": 22.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 50,
+    "new": 90
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SKUNK_WORKS",
+  "rel": "Modules/Horizons/Horizons_HN_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 11070,
+  "v_before": 13.2,
+  "target": 38.66,
+  "v_after": 38.8,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     0,
+     8
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     22
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_NATIONAL_IGNITION_FACILITY",
+  "rel": "Modules/Horizons/Horizons_HN_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 13830,
+  "v_before": 44.0,
+  "target": 48.3,
+  "v_after": 49.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     -20,
+     30
+    ],
+    "new": [
+     -20,
+     35
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ROSLIN_INSTITUTE",
+  "rel": "Modules/Horizons/Horizons_HN_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 11550,
+  "v_before": 34.25,
+  "target": 40.33,
+  "v_after": 44.25,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     4
+    ],
+    "new": [
+     5
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     -10,
+     15
+    ],
+    "new": [
+     -10,
+     19
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SHANGHAI_MAGLEV",
+  "rel": "Modules/Horizons/Horizons_HN_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 11550,
+  "v_before": 20.6,
+  "target": 40.33,
+  "v_after": 40.8,
+  "note": "capped at x6; filled +2 YieldChanges[1]",
+  "edits": [
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 25,
+    "new": 75
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TAT_8",
+  "rel": "Modules/Horizons/Horizons_HN_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 11070,
+  "v_before": 29.0,
+  "target": 38.66,
+  "v_after": 38.7,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     8
+    ],
+    "new": [
+     12
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 50,
+    "new": 75
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ALPHAGO_MATCH",
+  "rel": "Modules/Horizons/Horizons_HN_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 13230,
+  "v_before": 34.0,
+  "target": 46.2,
+  "v_after": 46.8,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     10,
+     10
+    ],
+    "new": [
+     0,
+     18,
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SPACEPORT_AMERICA",
+  "rel": "Modules/Horizons/Horizons_HN_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 13230,
+  "v_before": 33.0,
+  "target": 46.2,
+  "v_after": 46.4,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     20,
+     0,
+     5
+    ],
+    "new": [
+     29,
+     0,
+     7
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_OSIRIS_REX",
+  "rel": "Modules/Horizons/Horizons_HN_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 16470,
+  "v_before": 55.0,
+  "target": 57.51,
+  "v_after": 58.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     30,
+     5
+    ],
+    "new": [
+     0,
+     33,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_WORLD_WIDE_WEB",
+  "rel": "Modules/Horizons/Horizons_HN_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 12030,
+  "v_before": 37.2,
+  "target": 42.01,
+  "v_after": 42.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LAETOLI_FOOTPRINTS",
+  "rel": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 60,
+  "v_before": 0.6,
+  "target": 2.43,
+  "v_after": 3.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     1
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_OLDUVAI_GORGE",
+  "rel": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 210,
+  "v_before": 2.95,
+  "target": 8.51,
+  "v_after": 8.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "iWorkerSpeedModifier",
+    "old": 15,
+    "new": 40
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LION_MAN",
+  "rel": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 210,
+  "v_before": 2.68,
+  "target": 8.51,
+  "v_after": 8.68,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SCHONINGEN_SPEARS",
+  "rel": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 240,
+  "v_before": 1.0,
+  "target": 9.72,
+  "v_after": 10.4,
+  "note": "capped at x6; filled +4 YieldChanges[1]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     6,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SIBUDU_CAVE",
+  "rel": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 300,
+  "v_before": 3.4,
+  "target": 12.15,
+  "v_after": 12.4,
+  "note": "capped at x6; filled +1 YieldChanges[0]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 5
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SAHUL_CROSSING",
+  "rel": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 336,
+  "v_before": 3.04,
+  "target": 13.61,
+  "v_after": 13.92,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 10,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_WONDERWERK_HEARTH",
+  "rel": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 480,
+  "v_before": 9.92,
+  "target": 19.44,
+  "v_after": 19.92,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     6
+    ]
+   },
+   {
+    "tag": "iGlobalHealth",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DOLNI_VESTONICE",
+  "rel": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 480,
+  "v_before": 5.02,
+  "target": 19.44,
+  "v_after": 20.42,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1,
+     0,
+     3
+    ],
+    "new": [
+     4,
+     0,
+     13
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 9
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_NABTA_PLAYA",
+  "rel": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 444,
+  "v_before": 4.0,
+  "target": 17.98,
+  "v_after": 18.4,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     2,
+     1
+    ],
+    "new": [
+     0,
+     10,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CATALHOYUK",
+  "rel": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 588,
+  "v_before": 4.28,
+  "target": 23.82,
+  "v_after": 23.84,
+  "note": "capped at x6; filled +3 YieldChanges[0]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     24
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 1,
+    "new": 4
+   },
+   {
+    "tag": "iFoodKept",
+    "old": 20,
+    "new": 50
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_AMSTERDAM_BOURSE",
+  "rel": "Modules/Horizons/Horizons_HR_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_RENAISSANCE",
+  "cost": 2730,
+  "v_before": 8.2,
+  "target": 11.11,
+  "v_after": 11.24,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     15
+    ],
+    "new": [
+     20
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TURTLE_SHIP_YARDS",
+  "rel": "Modules/Horizons/Horizons_HR_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_RENAISSANCE",
+  "cost": 2850,
+  "v_before": 3.81,
+  "target": 11.59,
+  "v_after": 13.56,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PORTSMOUTH_BLOCK_MILLS",
+  "rel": "Modules/Horizons/Horizons_HR_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_RENAISSANCE",
+  "cost": 3330,
+  "v_before": 12.01,
+  "target": 13.55,
+  "v_after": 13.55,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     20
+    ],
+    "new": [
+     0,
+     25
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_URANIBORG",
+  "rel": "Modules/Horizons/Horizons_HR_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_RENAISSANCE",
+  "cost": 2550,
+  "v_before": 7.96,
+  "target": 10.37,
+  "v_after": 10.56,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     -20,
+     8,
+     3
+    ],
+    "new": [
+     -20,
+     10,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ZEPPELIN_WORKS",
+  "rel": "Modules/Horizons/Horizons_HT_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 5940,
+  "v_before": 20.32,
+  "target": 31.14,
+  "v_after": 31.76,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 25,
+    "new": 40
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CRADLE_OF_NAVAL_AVIATION",
+  "rel": "Modules/Horizons/Horizons_HT_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 5940,
+  "v_before": 11.2,
+  "target": 31.14,
+  "v_after": 31.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 7
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_KEROMAN_SUBMARINE_BASE",
+  "rel": "Modules/Horizons/Horizons_HT_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 6180,
+  "v_before": 9.84,
+  "target": 32.4,
+  "v_after": 32.84,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 7
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SOSUS_NETWORK",
+  "rel": "Modules/Horizons/Horizons_HT_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 6780,
+  "v_before": 20.0,
+  "target": 35.55,
+  "v_after": 38.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     0,
+     12
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     27
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HABER_BOSCH_WORKS",
+  "rel": "Modules/Horizons/Horizons_HT_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 6480,
+  "v_before": 14.1,
+  "target": 33.97,
+  "v_after": 37.7,
+  "note": "",
+  "edits": [
+   {
+    "tag": "GlobalYieldModifiers",
+    "old": [
+     5
+    ],
+    "new": [
+     9
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CHAIN_HOME",
+  "rel": "Modules/Horizons/Horizons_HT_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 7080,
+  "v_before": 8.0,
+  "target": 37.12,
+  "v_after": 40.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 10
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_VEHICLE_ASSEMBLY_BUILDING",
+  "rel": "Modules/Horizons/Horizons_HT_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 9630,
+  "v_before": 24.32,
+  "target": 50.49,
+  "v_after": 50.52,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     6,
+     4
+    ],
+    "new": [
+     0,
+     16,
+     11
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ALDRIN_CYCLERS",
+  "rel": "Modules/Horizons/Horizons_OW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 29255,
+  "v_before": 140.9,
+  "target": 160.95,
+  "v_after": 161.5,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     40,
+     0,
+     20,
+     0
+    ],
+    "new": [
+     59,
+     0,
+     29,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BUBBLEWORLD",
+  "rel": "Modules/Horizons/Horizons_OW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 32755,
+  "v_before": 141.8,
+  "target": 180.2,
+  "v_after": 183.5,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     60,
+     0
+    ],
+    "new": [
+     0,
+     75,
+     0
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     30,
+     0
+    ],
+    "new": [
+     0,
+     0,
+     38,
+     0
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CERES_MEGASATELLITE",
+  "rel": "Modules/Horizons/Horizons_OW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 34255,
+  "v_before": 112.0,
+  "target": 210.63,
+  "v_after": 210.8,
+  "note": "capped at x6; filled +8 YieldChanges[1]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     40,
+     0,
+     0
+    ],
+    "new": [
+     40,
+     8,
+     0
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     30,
+     0
+    ],
+    "new": [
+     0,
+     0,
+     180,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MAKAPANSGAT_PEBBLE",
+  "rel": "Modules/Horizons/Horizons_QC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 90,
+  "v_before": 2.0,
+  "target": 3.65,
+  "v_after": 4.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     1
+    ],
+    "new": [
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PHAISTOS_DISC",
+  "rel": "Modules/Horizons/Horizons_QC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 708,
+  "v_before": 3.35,
+  "target": 8.81,
+  "v_after": 8.85,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ENNIGALDI_NANNAS_MUSEUM",
+  "rel": "Modules/Horizons/Horizons_QC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 834,
+  "v_before": 7.55,
+  "target": 10.38,
+  "v_after": 10.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_VOYNICH_MANUSCRIPT",
+  "rel": "Modules/Horizons/Horizons_QC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_MEDIEVAL",
+  "cost": 1920,
+  "v_before": 11.97,
+  "target": 12.88,
+  "v_after": 12.96,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     2,
+     4
+    ],
+    "new": [
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateModifier",
+    "old": 25,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TOMB_OF_EURYSACES",
+  "rel": "Modules/Horizons/Horizons_QF_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1458,
+  "v_before": 10.26,
+  "target": 11.62,
+  "v_after": 12.36,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BRONZE_IMMORTAL",
+  "rel": "Modules/Horizons/Horizons_QF_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1458,
+  "v_before": 6.06,
+  "target": 11.62,
+  "v_after": 11.76,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_REVOLVING_DINING_ROOM",
+  "rel": "Modules/Horizons/Horizons_QF_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1680,
+  "v_before": 9.63,
+  "target": 13.39,
+  "v_after": 16.53,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 3,
+    "new": 5
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CROOKED_SPIRE",
+  "rel": "Modules/Horizons/Horizons_QF_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_MEDIEVAL",
+  "cost": 1920,
+  "v_before": 6.91,
+  "target": 12.88,
+  "v_after": 13.41,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DUNMORE_PINEAPPLE",
+  "rel": "Modules/Horizons/Horizons_QF_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_RENAISSANCE",
+  "cost": 3210,
+  "v_before": 11.27,
+  "target": 13.06,
+  "v_after": 14.72,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_WINCHESTER_HOUSE",
+  "rel": "Modules/Horizons/Horizons_QF_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 4620,
+  "v_before": 11.04,
+  "target": 26.03,
+  "v_after": 26.04,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CHEVALS_IDEAL_PALACE",
+  "rel": "Modules/Horizons/Horizons_QF_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 4800,
+  "v_before": 12.6,
+  "target": 27.04,
+  "v_after": 28.35,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   },
+   {
+    "tag": "iWorkerSpeedModifier",
+    "old": 20,
+    "new": 45
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ROCK_GARDEN_CHANDIGARH",
+  "rel": "Modules/Horizons/Horizons_QF_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 8850,
+  "v_before": 27.76,
+  "target": 46.4,
+  "v_after": 50.36,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     17
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_RUSSELLS_TEAPOT",
+  "rel": "Modules/Horizons/Horizons_QF_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 35755,
+  "v_before": 196.8,
+  "target": 219.86,
+  "v_after": 387.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     20
+    ],
+    "new": [
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "tag": "iGlobalHappiness",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iGlobalHealth",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HOME_INSURANCE_BUILDING",
+  "rel": "Modules/Horizons/Horizons_TA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 4440,
+  "v_before": 21.6,
+  "target": 25.01,
+  "v_after": 26.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     6
+    ],
+    "new": [
+     8
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ARISTOTLES_LAGOON",
+  "rel": "Modules/Horizons/Horizons_TB_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1566,
+  "v_before": 9.9,
+  "target": 12.48,
+  "v_after": 13.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     3,
+     2
+    ],
+    "new": [
+     0,
+     4,
+     3
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TABULA_PEUTINGERIANA",
+  "rel": "Modules/Horizons/Horizons_TC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1458,
+  "v_before": 7.56,
+  "target": 11.62,
+  "v_after": 12.42,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 20,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_VENUS_SUNSHADE",
+  "rel": "Modules/Horizons/Horizons_TD_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 54630,
+  "v_before": 266.8,
+  "target": 335.92,
+  "v_after": 348.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     40,
+     0
+    ],
+    "new": [
+     0,
+     0,
+     70,
+     0
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iHealth",
+    "old": 4,
+    "new": 7
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DUDLEY_CASTLE_ENGINE",
+  "rel": "Modules/Horizons/Horizons_TE_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_RENAISSANCE",
+  "cost": 3210,
+  "v_before": 12.34,
+  "target": 13.06,
+  "v_after": 13.44,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     4
+    ],
+    "new": [
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ROYAL_INSTITUTION",
+  "rel": "Modules/Horizons/Horizons_TE_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 3930,
+  "v_before": 19.6,
+  "target": 22.14,
+  "v_after": 24.78,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     15
+    ],
+    "new": [
+     0,
+     20
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ADAMS_POWER_PLANT",
+  "rel": "Modules/Horizons/Horizons_TE_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 4800,
+  "v_before": 17.72,
+  "target": 27.04,
+  "v_after": 27.32,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     16
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_IFUGAO_RICE_TERRACES",
+  "rel": "Modules/Horizons/Horizons_TF_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 1008,
+  "v_before": 6.55,
+  "target": 12.55,
+  "v_after": 12.65,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HOLKHAM_HALL",
+  "rel": "Modules/Horizons/Horizons_TF_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_RENAISSANCE",
+  "cost": 3330,
+  "v_before": 12.87,
+  "target": 13.55,
+  "v_after": 14.47,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     4
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_JINGDEZHEN_KILNS",
+  "rel": "Modules/Horizons/Horizons_TG_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 1566,
+  "v_before": 12.4,
+  "target": 19.5,
+  "v_after": 19.7,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3,
+     0,
+     4
+    ],
+    "new": [
+     6,
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_IRON_BRIDGE",
+  "rel": "Modules/Horizons/Horizons_TG_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_RENAISSANCE",
+  "cost": 3330,
+  "v_before": 11.48,
+  "target": 13.55,
+  "v_after": 14.33,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BAYAN_OBO",
+  "rel": "Modules/Horizons/Horizons_TG_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 11070,
+  "v_before": 25.6,
+  "target": 38.66,
+  "v_after": 39.1,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     6
+    ],
+    "new": [
+     0,
+     9
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     10,
+     5
+    ],
+    "new": [
+     14,
+     7
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TREATY_OF_KADESH",
+  "rel": "Modules/Horizons/Horizons_TJ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 1200,
+  "v_before": 8.35,
+  "target": 14.94,
+  "v_after": 15.1,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TWELVE_TABLES",
+  "rel": "Modules/Horizons/Horizons_TJ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1566,
+  "v_before": 8.16,
+  "target": 12.48,
+  "v_after": 12.96,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PEACE_PALACE",
+  "rel": "Modules/Horizons/Horizons_TJ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 4800,
+  "v_before": 14.04,
+  "target": 27.04,
+  "v_after": 27.24,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     13
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CTESIBIUS_WATER_CLOCK",
+  "rel": "Modules/Horizons/Horizons_TK_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 1200,
+  "v_before": 7.62,
+  "target": 14.94,
+  "v_after": 15.33,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     3,
+     2
+    ],
+    "new": [
+     0,
+     7,
+     4
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TEDDINGTON_CAESIUM_CLOCK",
+  "rel": "Modules/Horizons/Horizons_TK_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 7680,
+  "v_before": 28.74,
+  "target": 40.26,
+  "v_after": 41.64,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     20
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PARACAS_MANTLES",
+  "rel": "Modules/Horizons/Horizons_TL_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 918,
+  "v_before": 8.7,
+  "target": 11.43,
+  "v_after": 11.75,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_EDWIN_SMITH_PAPYRUS",
+  "rel": "Modules/Horizons/Horizons_TM_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 1008,
+  "v_before": 10.6,
+  "target": 12.55,
+  "v_after": 13.05,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DIFFERENCE_ENGINE",
+  "rel": "Modules/Horizons/Horizons_TN_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 5220,
+  "v_before": 27.83,
+  "target": 29.41,
+  "v_after": 29.43,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     8,
+     3
+    ],
+    "new": [
+     0,
+     9,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SULTAN_HAN",
+  "rel": "Modules/Horizons/Horizons_TP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 918,
+  "v_before": 5.62,
+  "target": 11.43,
+  "v_after": 14.12,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 25,
+    "new": 65
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MEDICI_BANK",
+  "rel": "Modules/Horizons/Horizons_TP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_MEDIEVAL",
+  "cost": 2136,
+  "v_before": 8.52,
+  "target": 14.33,
+  "v_after": 14.66,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 50,
+    "new": 90
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PICCADILLY_LIGHTS",
+  "rel": "Modules/Horizons/Horizons_TP_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 4620,
+  "v_before": 22.92,
+  "target": 26.03,
+  "v_after": 31.32,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_RIBEIRA_DAS_NAUS",
+  "rel": "Modules/Horizons/Horizons_TQ_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_RENAISSANCE",
+  "cost": 2460,
+  "v_before": 6.3,
+  "target": 10.01,
+  "v_after": 12.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SAR_I_SANG_LAPIS_MINES",
+  "rel": "Modules/Horizons/Horizons_TR_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 918,
+  "v_before": 9.1,
+  "target": 11.43,
+  "v_after": 12.2,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     5
+    ]
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CHINCHA_GUANO_WORKS",
+  "rel": "Modules/Horizons/Horizons_TR_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 4260,
+  "v_before": 18.3,
+  "target": 24.0,
+  "v_after": 24.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     25
+    ],
+    "new": [
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_COLOGNE_ELECTRONIC_STUDIO",
+  "rel": "Modules/Horizons/Horizons_TS_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 9630,
+  "v_before": 25.36,
+  "target": 50.49,
+  "v_after": 53.92,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10,
+     10
+    ],
+    "new": [
+     0,
+     25,
+     25
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TRIPITAKA_KOREANA",
+  "rel": "Modules/Horizons/Horizons_TW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_MEDIEVAL",
+  "cost": 2136,
+  "v_before": 9.25,
+  "target": 14.33,
+  "v_after": 14.46,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "tag": "GlobalCommerceModifiers",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ARPANET",
+  "rel": "Modules/Horizons/Horizons_TW_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 8460,
+  "v_before": 39.55,
+  "target": 44.35,
+  "v_after": 44.98,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     10,
+     2
+    ],
+    "new": [
+     0,
+     12,
+     2
+    ]
+   },
+   {
+    "tag": "GlobalCommerceModifiers",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SHACKLETON_RIM_GARDENS",
+  "rel": "Modules/Horizons/Horizons_WT_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 63330,
+  "v_before": 364.6,
+  "target": 389.42,
+  "v_after": 389.8,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     50
+    ],
+    "new": [
+     0,
+     0,
+     92
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HELLAS_LAKE_DISTRICT",
+  "rel": "Modules/Horizons/Horizons_WT_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 68130,
+  "v_before": 294.0,
+  "target": 418.93,
+  "v_after": 419.4,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     60
+    ],
+    "new": [
+     0,
+     0,
+     269
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SHANIDAR_CAVE",
+  "rel": "Modules/Horizons/Horizons_XA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 300,
+  "v_before": 9.36,
+  "target": 12.15,
+  "v_after": 16.96,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iAreaHealth",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CHANKILLO",
+  "rel": "Modules/Horizons/Horizons_XA_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 1404,
+  "v_before": 8.16,
+  "target": 11.19,
+  "v_after": 11.26,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     3
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     1,
+     3
+    ],
+    "new": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ }
+]

@@ -1,0 +1,5067 @@
+{
+ "IMPROVEMENT_MOAI": {
+  "files": [
+   "Modules\\Cultures\\Cultures_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_LUSH",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MEGALITH_CONSTRUCTION",
+   "bNoFreshWater": "1",
+   "iUniqueRange": "2",
+   "yield": "-1/0/1",
+   "techyields": "MASONRY:0/0/1 SCULPTURE:0/0/1 AESTHETICS:0/0/1 ANCESTOR_WORSHIP:0/0/1 ARCHEOLOGY:0/0/2 TOURISM:0/0/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_DONKEY": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_HORSE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_ELEPHANTS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_BISON": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_CAMEL": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_COW": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_DEER": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_BEAVERS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_KANGAROO": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_LLAMA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_MAMMOTH": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_PIG": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_POULTRY": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_RABBIT": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_SEA_LION_AND_SEAL": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_SHEEP": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_WALRUS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_GUINEA_PIGS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_PARROTS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_BARLEY": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_CORN": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_FLAX": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_POMEGRANATE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_KAVA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_GUAVAS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_MELONS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_POTATOES": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_PUMPKIN": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_RICE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_SQUASH": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_WHEAT": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_ALMONDS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_APPLE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_BANANA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_COCONUT": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_DATES": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_FIG": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_LEMONS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_MANGO": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_OLIVES": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_PAPAYA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_PISTACHIO": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_GRAPES": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_HENNA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_INDIGO": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_RUBBER": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_PRIME_TIMBER": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_HEMP": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_COCA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_COCOA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_COFFEE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_COTTON": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_INCENSE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_MUSHROOMS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_OPIUM": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_PAPYRUS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_PEYOTE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_PRICKLY_PEAR": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_RESIN": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_SILK": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_SPICES": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_SUGAR": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_TEA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_TOBACCO": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BONUS_VANILLA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_SPACE_STATION_LV1": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ORBIT"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SPACE_STATIONS",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_SPACE_STATION_LV2",
+   "iUniqueRange": "2",
+   "yield": "1/1/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_SPACE_STATION_LV2": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ORBIT"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SPACE_TOURISM",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_SPACE_STATION_LV3",
+   "ImprovementPillage": "IMPROVEMENT_SPACE_STATION_LV1",
+   "iUniqueRange": "2",
+   "yield": "2/2/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_SPACE_STATION_LV3": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ORBIT"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ASTEROID_MINING",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "ImprovementPillage": "IMPROVEMENT_SPACE_STATION_LV2",
+   "iUniqueRange": "2",
+   "yield": "3/3/3",
+   "techyields": "ORBITAL_MEGASTRUCTURES:1/3/2 COLONY_ARCOLOGY:1/3/3 STAR_LIFTING:1/4/3 STELLAR_ENGINE:1/4/3"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_LUNAR_ARCOLOGY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MEGASTRUCTURES",
+   "bExtraterresial": "1",
+   "yield": "5/5/12",
+   "techyields": "PARATERRAFORMING:1/0/0 ORGANIC_CITIES:4/4/0 COLONY_ARCOLOGY:6/6/0 STELLAR_ENGINE:8/8/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_VENUS_SURFACE_MINE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_VENUS",
+   "TERRAIN_VENUS_HIGHLANDS",
+   "TERRAIN_VENUS_LOWLANDS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ABYSS_COLONIZATION",
+   "bExtraterresial": "1",
+   "yield": "0/10/0",
+   "techyields": "NANOMINING:0/3/0 PLANETARY_TRADE:0/0/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_VENUS_AERIAL_FARM": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_VENUS",
+   "TERRAIN_VENUS_HIGHLANDS",
+   "TERRAIN_VENUS_LOWLANDS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_BOTANICAL_ALCHEMY",
+   "bExtraterresial": "1",
+   "yield": "5/0/0",
+   "techyields": "ARTIFICIAL_PHOTOSYNTHESIS:3/0/0 EXTRATERRESTRIAL_AGRICULTURE:4/0/0 ECOSYNTHESIS:5/0/0 STELLAR_ENGINE:5/0/0 KARDASHEV_ASCENSION:8/0/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_MARTIAN_MINE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_MARTIAN_DESERT",
+   "TERRAIN_MARTIAN_DUNES",
+   "TERRAIN_MARTIAN_BARREN",
+   "TERRAIN_MARTIAN_PLAINS",
+   "TERRAIN_MARTIAN_ROCKY",
+   "TERRAIN_GREEN_MARS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANETARY_EXTRACTION",
+   "bExtraterresial": "1",
+   "yield": "1/4/0",
+   "techyields": "NANOMINING:0/5/0 PLANETARY_TRADE:0/0/2"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_EXTRATERRESTRIAL_MICROBES",
+   "BONUS_MARTIAN_BLUEBERRIES"
+  ]
+ },
+ "IMPROVEMENT_MARTIAN_FARM": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_MARTIAN_ICE",
+   "TERRAIN_MARTIAN_PERMAFROST",
+   "TERRAIN_MARTIAN_BARREN",
+   "TERRAIN_MARTIAN_PLAINS",
+   "TERRAIN_GREEN_MARS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_EXTRATERRESTRIAL_AGRICULTURE",
+   "bExtraterresial": "1",
+   "yield": "15/1/3",
+   "techyields": "PLANETARY_TERRAFORMING:3/0/0 ECOSYNTHESIS:4/0/0 STELLAR_ENGINE:5/0/0 KARDASHEV_ASCENSION:8/0/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_MOON": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_TERRAFORMING",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_MARS": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_MARTIAN_ICE",
+   "TERRAIN_MARTIAN_PERMAFROST",
+   "TERRAIN_MARTIAN_DESERT",
+   "TERRAIN_MARTIAN_DUNES",
+   "TERRAIN_MARTIAN_BARREN",
+   "TERRAIN_MARTIAN_PLAINS",
+   "TERRAIN_MARTIAN_ROCKY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANETARY_TERRAFORMING",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_NEUTRON_STAR": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_STAR_CLUSTER"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_INDUCED_SUPERNOVA",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [
+   "FEATURE_BLUE_SUPERGIANT"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_HYPERSPACE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_OBSERVABLE_UNIVERSE",
+   "TERRAIN_INTERGALACTIC_VOID",
+   "TERRAIN_DISTANT_COSMOS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_DUALFLUX_QUANTUM_TEMPORAL_RIFT",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_PAST": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_HYPERSPACE",
+   "TERRAIN_DISTANT_FUTURE",
+   "TERRAIN_BRANESPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TIME_REVERSAL",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_FUTURE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_HYPERSPACE",
+   "TERRAIN_DISTANT_PAST",
+   "TERRAIN_BRANESPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TIME_REVERSAL",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_BRANESPACE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_HYPERSPACE",
+   "TERRAIN_DISTANT_FUTURE",
+   "TERRAIN_DISTANT_PAST"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_STRING_MANIPULATION",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_PLACE_ASTEROID": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_CISLUNAR_SPACE",
+   "TERRAIN_INNER_SOLAR_SYSTEM",
+   "TERRAIN_OUTER_SOLAR_SYSTEM",
+   "TERRAIN_TRANSNEPTUNIAN_SPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ASTEROID_BELT_PROBES",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_PLACE_GALAXY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LOCAL_GROUP",
+   "TERRAIN_VIRGO_SUPERCLUSTER"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GALACTIFORMING",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_SPACE_SOLAR_ARRAY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_CISLUNAR_SPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SOLAR_PROPULSION",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "yield": "0/5/5",
+   "techyields": "ARTIFICIAL_PHOTOSYNTHESIS:1/0/0 PHOTONIC_SATELLITES:0/0/1 SOLAR_ORDNANCE:0/1/1 ORBITAL_MEGASTRUCTURES:4/4/4 STELLAR_ENGINE:6/6/6 KARDASHEV_ASCENSION:8/8/8 STAR_LIFTING:1/4/3 ARTIFICIAL_STARS:1/3/3"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_SOLAR_CONCENTRATOR": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_INNER_SOLAR_SYSTEM",
+   "TERRAIN_OUTER_SOLAR_SYSTEM",
+   "TERRAIN_TRANSNEPTUNIAN_SPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SOLAR_ORDNANCE",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "yield": "0/10/5",
+   "techyields": "FUSION_SPACECRAFT:0/0/1 PLANETARY_MEGASTRUCTURES:0/2/1 MOLECULAR_ASSEMBLY:0/2/1 STAR_LIFTING:0/3/2 ARTIFICIAL_STARS:0/3/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_MERCURY_SOLAR_ARRAY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_MERCURY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_DEEP_SPACE_COLONIES",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "yield": "0/8/0",
+   "techyields": "SOLAR_ORDNANCE:0/8/8 STELLAR_ENGINE:0/12/12 KARDASHEV_ASCENSION:0/16/16"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_MERCURY_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_MERCURY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_THERMAL_NEGATION",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "yield": "2/0/7",
+   "techyields": "COLONY_ARCOLOGY:4/0/6"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_ASTEROID_MINE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_ASTEROID_MINING",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "yield": "3/3/0",
+   "techyields": "ACOUSTOPHORESIS:0/1/0 NANOMINING:0/2/0 ASTEROID_EXTRACTION:3/0/0"
+  },
+  "feat": [
+   "FEATURE_ASTEROIDS"
+  ],
+  "bonus": [
+   "BONUS_METALLIC_ASTEROID",
+   "BONUS_ORGANIC_VOLATILES"
+  ]
+ },
+ "IMPROVEMENT_BLUE_SUPERGIANT_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_ARTIFICIAL_STARS",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "yield": "0/10/20"
+  },
+  "feat": [
+   "FEATURE_BLUE_SUPERGIANT"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_NEUTRON_STAR_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_NEUTRON_STAR"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_NEUTRONIUM",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "yield": "0/10/20"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BIOTIC_NEUTRON_STAR": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_NEUTRON_STAR"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GRAND_UNIFICATION_BIOLOGY",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "yield": "20/10/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_SOLAR_TRADING_POST": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_INNER_SOLAR_SYSTEM",
+   "TERRAIN_OUTER_SOLAR_SYSTEM",
+   "TERRAIN_TRANSNEPTUNIAN_SPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MAGNETIC_SAILS",
+   "bExtraterresial": "1",
+   "iUniqueRange": "2",
+   "yield": "0/0/8",
+   "techyields": "PLANETARY_TRADE:0/0/1 CLOSED_ECONOMIES:0/0/3 STAR_LIFTING:0/1/4 STELLAR_ENGINE:0/1/4"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_SUN_SCOOP": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_SUN"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_STAR_LIFTING",
+   "bExtraterresial": "1",
+   "iUniqueRange": "2",
+   "yield": "0/25/1",
+   "techyields": "STELLAR_ENGINE:0/20/10 KARDASHEV_ASCENSION:0/30/20"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_JOVIAN_SCOOP": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_JUPITER",
+   "TERRAIN_SATURN",
+   "TERRAIN_URANUS",
+   "TERRAIN_NEPTUNE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COLONY_ARCOLOGY",
+   "bExtraterresial": "1",
+   "iUniqueRange": "2",
+   "yield": "0/15/0",
+   "techyields": "FUSION_SPACECRAFT:0/10/6 ARTIFICIAL_STARS:0/20/10"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_JOVIAN_FLOATING_CITY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_JUPITER",
+   "TERRAIN_SATURN",
+   "TERRAIN_URANUS",
+   "TERRAIN_NEPTUNE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COLONY_ARCOLOGY",
+   "bExtraterresial": "1",
+   "iUniqueRange": "2",
+   "yield": "0/0/12",
+   "techyields": "COLONY_ARCOLOGY:6/0/6 ARTIFICIAL_STARS:10/10/10"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_JOVIAN_LUNAR_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_IO",
+   "TERRAIN_GANYMEDE",
+   "TERRAIN_EUROPA",
+   "TERRAIN_CALLISTO",
+   "TERRAIN_TITAN",
+   "TERRAIN_ENCELADUS",
+   "TERRAIN_UMBRIEL",
+   "TERRAIN_TRITON"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_KUIPER_BELT_EXPLORATION",
+   "bExtraterresial": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_JOVIAN_LUNAR_ARCOLOGY",
+   "iUniqueRange": "2",
+   "yield": "0/3/3"
+  },
+  "feat": [
+   "FEATURE_SMALL_MOON"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_JOVIAN_LUNAR_ARCOLOGY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_IO",
+   "TERRAIN_GANYMEDE",
+   "TERRAIN_EUROPA",
+   "TERRAIN_CALLISTO",
+   "TERRAIN_TITAN",
+   "TERRAIN_ENCELADUS",
+   "TERRAIN_UMBRIEL",
+   "TERRAIN_TRITON"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MEGASTRUCTURES",
+   "bExtraterresial": "1",
+   "ImprovementPillage": "IMPROVEMENT_JOVIAN_LUNAR_BASE",
+   "iUniqueRange": "2",
+   "yield": "2/5/7",
+   "techyields": "COLONY_ARCOLOGY:6/6/6 ARTIFICIAL_STARS:8/8/8"
+  },
+  "feat": [
+   "FEATURE_SMALL_MOON"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_DISTANT_PAST_CITY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_DISTANT_PAST"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TIME_REVERSAL",
+   "bExtraterresial": "1",
+   "iUniqueRange": "2",
+   "yield": "10/0/30"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_DISTANT_FUTURE_CITY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_DISTANT_FUTURE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TIME_REVERSAL",
+   "bExtraterresial": "1",
+   "iUniqueRange": "2",
+   "yield": "0/10/30"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_PARATERRAFORMED_ASTEROID": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ASTEROID_SURFACE",
+   "TERRAIN_KUIPER_BELT_OBJECT"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PARATERRAFORMING",
+   "bExtraterresial": "1",
+   "iUniqueRange": "2",
+   "yield": "10/3/3",
+   "techyields": "ECOSYNTHESIS:1/0/0 STELLAR_ENGINE:10/0/0"
+  },
+  "feat": [
+   "FEATURE_SEDNOID",
+   "FEATURE_PLANETARY_RING",
+   "FEATURE_OORT_CLOUD",
+   "FEATURE_ASTEROIDS"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_BRANE_FACTORY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BRANESPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_BRANE_CONSTRUCTION",
+   "bExtraterresial": "1",
+   "iUniqueRange": "2",
+   "yield": "0/25/5"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BRANE_FARM": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BRANESPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_BRANE_CONSTRUCTION",
+   "bExtraterresial": "1",
+   "iUniqueRange": "2",
+   "yield": "15/0/5"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_SPIRITUAL_REALM": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BRANESPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SPIRITUAL_REALMS",
+   "bExtraterresial": "1",
+   "iUniqueRange": "2",
+   "yield": "5/5/30",
+   "techyields": "ARCHETYPAL_VECTOR_SPACES:0/0/3"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_INTERSTELLAR_TRADING_POST": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_TRANSTELLAR_SPACE",
+   "TERRAIN_ORION_ARM"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_INTERSTELLAR_TRADE",
+   "bExtraterresial": "1",
+   "iUniqueRange": "2",
+   "yield": "0/0/10",
+   "techyields": "ARTIFICIAL_STARS:1/0/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_ABANDONED_CIVILIZATION"
+  ]
+ },
+ "IMPROVEMENT_SUPERNOVA_MINE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_NEUTRON_STAR"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_INDUCED_SUPERNOVA",
+   "bExtraterresial": "1",
+   "yield": "0/25/1",
+   "techyields": "ZEPTOTECHNOLOGY:0/5/0 OMEGA_MINUS_ENGINEERING:0/5/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_INTERGALACTIC_RESEARCH_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LOCAL_GROUP",
+   "TERRAIN_VIRGO_SUPERCLUSTER",
+   "TERRAIN_OBSERVABLE_UNIVERSE",
+   "TERRAIN_INTERGALACTIC_VOID"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_INTERGALACTIC_COLONIZATION",
+   "bExtraterresial": "1",
+   "yield": "0/1/10"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_XENOFLORA",
+   "BONUS_XENOFAUNA",
+   "BONUS_ABANDONED_CIVILIZATION",
+   "BONUS_ABANDONED_MEGASTRUCTURE"
+  ]
+ },
+ "IMPROVEMENT_COSMIC_EXPANSION_NODE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_INTERGALACTIC_VOID"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_DARK_ENERGY_HARVESTING",
+   "bExtraterresial": "1",
+   "yield": "0/40/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TRUE_VACUUM": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_INTERGALACTIC_VOID"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CONTROLLED_VACUUM_COLLAPSE",
+   "bExtraterresial": "1",
+   "yield": "25/5/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_DYSON_SPHERE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_MILKY_WAY",
+   "TERRAIN_GALACTIC_CORE",
+   "TERRAIN_ORION_ARM",
+   "TERRAIN_STAR_CLUSTER",
+   "TERRAIN_NEBULA",
+   "TERRAIN_RED_GIANT",
+   "TERRAIN_SUN_LIKE_STAR",
+   "TERRAIN_RED_DWARF"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ASTROENGINEERING",
+   "bExtraterresial": "1",
+   "yield": "5/10/0",
+   "techyields": "STELLAR_COMPUTING:0/0/3 STELLAR_ENGINE:0/0/3"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_INTERSTELLAR_RESEARCH_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_MILKY_WAY",
+   "TERRAIN_GALACTIC_CORE",
+   "TERRAIN_ORION_ARM",
+   "TERRAIN_STAR_CLUSTER",
+   "TERRAIN_NEBULA",
+   "TERRAIN_RED_GIANT",
+   "TERRAIN_SUN_LIKE_STAR",
+   "TERRAIN_RED_DWARF",
+   "TERRAIN_TRANSTELLAR_SPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANET_SCOUTING",
+   "bExtraterresial": "1",
+   "yield": "0/1/10"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_XENOFLORA",
+   "BONUS_XENOFAUNA",
+   "BONUS_ABANDONED_CIVILIZATION",
+   "BONUS_ABANDONED_MEGASTRUCTURE"
+  ]
+ },
+ "IMPROVEMENT_TERRAFORMED_PLANET": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_ECOSYNTHESIS",
+   "bExtraterresial": "1",
+   "yield": "20/0/1",
+   "techyields": "ECOSYNTHESIS:0/5/0 SINGULARITY_STABILIZATION:0/0/3"
+  },
+  "feat": [
+   "FEATURE_CARBON_PLANET",
+   "FEATURE_CHTHONIAN_PLANET",
+   "FEATURE_DESERT_PLANET",
+   "FEATURE_ROGUE_PLANET",
+   "FEATURE_SUPER_EARTH",
+   "FEATURE_OCEAN_PLANET",
+   "FEATURE_HOT_JUPITER",
+   "FEATURE_MINI_NEPTUNE"
+  ],
+  "bonus": [
+   "BONUS_XENOFLORA",
+   "BONUS_XENOFAUNA"
+  ]
+ },
+ "IMPROVEMENT_ARTIFICIAL_PLANET": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_MILKY_WAY",
+   "TERRAIN_GALACTIC_CORE",
+   "TERRAIN_ORION_ARM",
+   "TERRAIN_TRANSTELLAR_SPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ARTIFICIAL_PLANETS",
+   "bExtraterresial": "1",
+   "yield": "20/5/3"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_STAR_SCOOP": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_MILKY_WAY",
+   "TERRAIN_GALACTIC_CORE",
+   "TERRAIN_ORION_ARM",
+   "TERRAIN_RED_GIANT",
+   "TERRAIN_SUN_LIKE_STAR",
+   "TERRAIN_RED_DWARF"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_STAR_LIFTING",
+   "bExtraterresial": "1",
+   "yield": "0/25/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_BIOTIC_GALAXY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LOCAL_GROUP",
+   "TERRAIN_VIRGO_SUPERCLUSTER",
+   "TERRAIN_OBSERVABLE_UNIVERSE",
+   "TERRAIN_DISTANT_COSMOS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GALACTIC_ECOLOGY",
+   "bExtraterresial": "1",
+   "yield": "25/0/1",
+   "techyields": "COMPUTRONIUM_UNIVERSE:0/5/0 GALACTIFORMING:0/0/3 NOOGENESIS:0/0/3 GRAND_UNIFICATION_BIOLOGY:3/0/0 PANPSYCHISM:0/0/3"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_HELIOFORMED_BROWN_DWARF": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_ARTIFICIAL_STARS",
+   "bExtraterresial": "1",
+   "yield": "7/7/7",
+   "techyields": "STELLAR_ENGINE:0/0/3 ARTIFICIAL_STARS:0/3/0"
+  },
+  "feat": [
+   "FEATURE_BROWN_DWARF"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_DISTANT_RESEARCH_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_DISTANT_COSMOS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ENDLESS_EXPLORATION",
+   "bExtraterresial": "1",
+   "yield": "0/1/15"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_EXOTIC_LIFEFORMS",
+   "BONUS_ABANDONED_MEGASTRUCTURE"
+  ]
+ },
+ "IMPROVEMENT_CISLUNAR_EXPANSION_MODULE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_CISLUNAR_SPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ORBITAL_MEGASTRUCTURES",
+   "bExtraterresial": "1",
+   "yield": "1/1/6",
+   "techyields": "MOLECULAR_ASSEMBLY:1/1/0 STAR_LIFTING:1/2/4 STELLAR_ENGINE:1/2/4"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_SATELLITE_STATION": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_INNER_SOLAR_SYSTEM",
+   "TERRAIN_OUTER_SOLAR_SYSTEM",
+   "TERRAIN_TRANSNEPTUNIAN_SPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COLONY_ARCOLOGY",
+   "bExtraterresial": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_ARCOLOGY_MOON",
+   "yield": "1/1/8",
+   "techyields": "MOLECULAR_ASSEMBLY:1/1/0 STAR_LIFTING:1/2/4 STELLAR_ENGINE:1/2/4"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_ARCOLOGY_MOON": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_INNER_SOLAR_SYSTEM",
+   "TERRAIN_OUTER_SOLAR_SYSTEM",
+   "TERRAIN_TRANSNEPTUNIAN_SPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANET_ENGINEERING",
+   "bExtraterresial": "1",
+   "ImprovementPillage": "IMPROVEMENT_SATELLITE_STATION",
+   "yield": "4/11/10",
+   "techyields": "ARTIFICIAL_PLANETS:2/4/3 MEGASTRONG_ALLOYS:2/4/3 STELLAR_ENGINE:2/4/4"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_INTERSTELLAR_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ORION_ARM",
+   "TERRAIN_MILKY_WAY",
+   "TERRAIN_GALACTIC_CORE",
+   "TERRAIN_NEBULA",
+   "TERRAIN_STAR_CLUSTER"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ADVANCED_SEEDSHIPS",
+   "bExtraterresial": "1",
+   "yield": "1/1/12",
+   "techyields": "FEMTOTECHNOLOGY:1/1/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_INTERGALACTIC_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_VIRGO_SUPERCLUSTER"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_INTERGALACTIC_COLONIZATION",
+   "bExtraterresial": "1",
+   "yield": "1/1/20",
+   "techyields": "DARK_ENERGY_HARVESTING:1/1/0"
+  },
+  "feat": [
+   "FEATURE_DWARF_GALAXY",
+   "FEATURE_GALAXY"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_SUPERCLUSTER_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_OBSERVABLE_UNIVERSE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COSMIC_ENGINEERING",
+   "bExtraterresial": "1",
+   "yield": "1/1/25"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_OBSERVABLE_UNIVERSE_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_DISTANT_COSMOS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CONTROLLED_INFLATION",
+   "bExtraterresial": "1",
+   "yield": "2/2/30"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_PARALLEL_UNIVERSE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_OBSERVABLE_UNIVERSE",
+   "TERRAIN_DISTANT_COSMOS",
+   "TERRAIN_INTERGALACTIC_VOID",
+   "TERRAIN_HYPERSPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_EXPERIMENTAL_COSMOLOGY",
+   "bExtraterresial": "1",
+   "yield": "3/3/35",
+   "techyields": "REALITY_REPROGRAMMING:1/1/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TIME_MANIFOLD": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_DISTANT_PAST",
+   "TERRAIN_DISTANT_FUTURE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MULTIDIMENSIONAL_TIME",
+   "bExtraterresial": "1",
+   "yield": "5/5/30"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_CISLUNAR_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_CISLUNAR_SPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ION_BEAMS",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "10",
+   "iCultureRange": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_SOLAR_SYSTEM_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_INNER_SOLAR_SYSTEM",
+   "TERRAIN_OUTER_SOLAR_SYSTEM",
+   "TERRAIN_TRANSNEPTUNIAN_SPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SOLAR_ORDNANCE",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "10",
+   "iCultureRange": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_INTERSTELLAR_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ORION_ARM",
+   "TERRAIN_TRANSTELLAR_SPACE",
+   "TERRAIN_MILKY_WAY",
+   "TERRAIN_GALACTIC_CORE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEAPONIZED_GRAVITY_FIELDS",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "10",
+   "iCultureRange": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_INTERGALACTIC_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LOCAL_GROUP",
+   "TERRAIN_VIRGO_SUPERCLUSTER",
+   "TERRAIN_INTERGALACTIC_VOID",
+   "TERRAIN_OBSERVABLE_UNIVERSE",
+   "TERRAIN_DISTANT_COSMOS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_EXTREME_ENERGY_WEAPONS",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "10",
+   "iCultureRange": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_HYPERSPACE_BUNKER": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_HYPERSPACE",
+   "TERRAIN_DISTANT_PAST",
+   "TERRAIN_DISTANT_FUTURE",
+   "TERRAIN_BRANESPACE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COSMIC_WARFARE",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "10",
+   "iCultureRange": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_LUNAR_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_COLONIZATION",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_LUNAR_OUTPOST",
+   "yield": "0/0/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_LUNAR_OUTPOST": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_LUNAR_HABITATION_COMPLEX",
+   "ImprovementPillage": "IMPROVEMENT_LUNAR_BASE",
+   "yield": "0/0/4"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_LUNAR_HABITATION_COMPLEX": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANETARY_MANUFACTURING",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "ImprovementPillage": "IMPROVEMENT_LUNAR_OUTPOST",
+   "yield": "0/0/10"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_LUNAR_MINE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "ImprovementPillage": "IMPROVEMENT_LUNAR_MINING_OUTPOST",
+   "yield": "0/5/0",
+   "techyields": "NANOMINING:0/5/0 LUNAR_TRADE:0/0/2"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_IRON_ORE",
+   "BONUS_BAUXITE_ORE",
+   "BONUS_TITANIUM_ORE"
+  ]
+ },
+ "IMPROVEMENT_LUNAR_MINING_OUTPOST": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_COLONIZATION",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_LUNAR_MINE",
+   "yield": "0/1/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_IRON_ORE",
+   "BONUS_BAUXITE_ORE",
+   "BONUS_TITANIUM_ORE"
+  ]
+ },
+ "IMPROVEMENT_COLONY_HABITAT_SMALL": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON",
+   "TERRAIN_MARTIAN_ICE",
+   "TERRAIN_MARTIAN_PERMAFROST",
+   "TERRAIN_MARTIAN_DESERT",
+   "TERRAIN_MARTIAN_DUNES",
+   "TERRAIN_MARTIAN_BARREN",
+   "TERRAIN_MARTIAN_PLAINS",
+   "TERRAIN_GREEN_MARS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_COLONIZATION",
+   "bExtraterresial": "1",
+   "bRequiresFlatlands": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_COLONY_HABITAT_MEDIUM",
+   "yield": "0/0/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_COLONY_HABITAT_MEDIUM": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON",
+   "TERRAIN_MARTIAN_ICE",
+   "TERRAIN_MARTIAN_PERMAFROST",
+   "TERRAIN_MARTIAN_DESERT",
+   "TERRAIN_MARTIAN_DUNES",
+   "TERRAIN_MARTIAN_BARREN",
+   "TERRAIN_MARTIAN_PLAINS",
+   "TERRAIN_GREEN_MARS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "bExtraterresial": "1",
+   "bRequiresFlatlands": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_COLONY_HABITAT_LARGE",
+   "ImprovementPillage": "IMPROVEMENT_COLONY_HABITAT_SMALL",
+   "yield": "0/0/5",
+   "techyields": "LUNAR_TOURISM:0/0/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_COLONY_HABITAT_LARGE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON",
+   "TERRAIN_MARTIAN_ICE",
+   "TERRAIN_MARTIAN_PERMAFROST",
+   "TERRAIN_MARTIAN_DESERT",
+   "TERRAIN_MARTIAN_DUNES",
+   "TERRAIN_MARTIAN_BARREN",
+   "TERRAIN_MARTIAN_PLAINS",
+   "TERRAIN_GREEN_MARS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANETARY_MANUFACTURING",
+   "bExtraterresial": "1",
+   "bRequiresFlatlands": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_COLONY_HABITAT_HUGE",
+   "ImprovementPillage": "IMPROVEMENT_COLONY_HABITAT_MEDIUM",
+   "yield": "1/1/8",
+   "techyields": "ORBITAL_FLIGHT:0/0/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_COLONY_HABITAT_HUGE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON",
+   "TERRAIN_MARTIAN_ICE",
+   "TERRAIN_MARTIAN_PERMAFROST",
+   "TERRAIN_MARTIAN_DESERT",
+   "TERRAIN_MARTIAN_DUNES",
+   "TERRAIN_MARTIAN_BARREN",
+   "TERRAIN_MARTIAN_PLAINS",
+   "TERRAIN_GREEN_MARS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_TRADE",
+   "bExtraterresial": "1",
+   "bRequiresFlatlands": "1",
+   "ImprovementPillage": "IMPROVEMENT_COLONY_HABITAT_LARGE",
+   "yield": "1/2/10",
+   "techyields": "ORGANIC_CITIES:1/0/0 LUNAR_MEGASTRUCTURES:0/0/1 PLANETARY_TRADE:0/0/1 PLANETARY_MEGASTRUCTURES:0/0/1 DATA_ARCHIVAL:0/0/1 COLONY_ARCOLOGY:0/0/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_COLONY_HYDROPONICS": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON",
+   "TERRAIN_MARTIAN_ICE",
+   "TERRAIN_MARTIAN_PERMAFROST",
+   "TERRAIN_MARTIAN_DESERT",
+   "TERRAIN_MARTIAN_DUNES",
+   "TERRAIN_MARTIAN_BARREN",
+   "TERRAIN_MARTIAN_PLAINS",
+   "TERRAIN_GREEN_MARS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "bExtraterresial": "1",
+   "bRequiresFlatlands": "1",
+   "yield": "3/0/0",
+   "techyields": "AUGMENTED_CONSUMABLES:1/0/0 VERTICAL_FARMING:1/0/0 ACCELERATED_GERMINATION:1/0/0 ENVIRONMENTAL_ECONOMICS:1/0/1 PLANETARY_ECONOMICS:1/0/1 BOTANICAL_ALCHEMY:1/0/0 ARTIFICIAL_EVOLUTION:2/0/0 EXTRATERRESTRIAL_AGRICULTURE:2/0/0 PARATERRAFORMING:3/0/0 ECOSYNTHESIS:4/0/0 STELLAR_ENGINE:5/0/0 KARDASHEV_ASCENSION:10/0/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_COLONY_MANUFACTORY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON",
+   "TERRAIN_MARTIAN_ICE",
+   "TERRAIN_MARTIAN_PERMAFROST",
+   "TERRAIN_MARTIAN_DESERT",
+   "TERRAIN_MARTIAN_DUNES",
+   "TERRAIN_MARTIAN_BARREN",
+   "TERRAIN_MARTIAN_PLAINS",
+   "TERRAIN_GREEN_MARS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "bExtraterresial": "1",
+   "bRequiresFlatlands": "1",
+   "yield": "0/5/0",
+   "techyields": "SUPERSTRONG_ALLOYS:0/1/0 LUNAR_MEGASTRUCTURES:0/1/0 MEGASTRUCTURE_ENGINEERING:0/1/0 PLANETARY_MANUFACTURING:0/1/0 PLANETARY_MEGASTRUCTURES:0/1/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_COLONY_EXTRACTION_FACILITY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "bExtraterresial": "1",
+   "bHillsMakesValid": "1",
+   "bOutsideBorders": "1",
+   "yield": "0/6/0",
+   "techyields": "LUNAR_TRADE:0/0/5 PLANETARY_MANUFACTURING:0/1/0 SUPERSTRONG_ALLOYS:0/1/0 NANOMINING:0/2/0 MEGASTRONG_ALLOYS:0/1/0 TELEPORTATION:0/1/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_CARBON_DIOXIDE_ICE",
+   "BONUS_HELIUM_3"
+  ]
+ },
+ "IMPROVEMENT_COLONY_SOLAR_ARRAY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUNAR_DOME",
+   "TERRAIN_LUNAR_MARE",
+   "TERRAIN_LUNAR_HIGHLAND",
+   "TERRAIN_LUNAR_REGOLITH",
+   "TERRAIN_LUNAR_RILLE",
+   "TERRAIN_GREEN_MOON",
+   "TERRAIN_MARTIAN_ICE",
+   "TERRAIN_MARTIAN_PERMAFROST",
+   "TERRAIN_MARTIAN_DESERT",
+   "TERRAIN_MARTIAN_DUNES",
+   "TERRAIN_MARTIAN_BARREN",
+   "TERRAIN_MARTIAN_PLAINS",
+   "TERRAIN_GREEN_MARS",
+   "TERRAIN_VENUS",
+   "TERRAIN_VENUS_HIGHLANDS",
+   "TERRAIN_VENUS_LOWLANDS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "bExtraterresial": "1",
+   "yield": "0/5/5",
+   "techyields": "ENVIRONMENTAL_ECONOMICS:0/1/1 PLANETARY_ECONOMICS:0/1/1 SOLAR_ORDNANCE:0/6/6 STELLAR_ENGINE:0/8/8 KARDASHEV_ASCENSION:0/10/10"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_LISTENING_NODE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_CISLUNAR_SPACE",
+   "TERRAIN_ORBIT"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANETARY_DEFENSES",
+   "bExtraterresial": "1",
+   "bOutsideBorders": "1",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_INDIGENOUS_COMMUNITY": {
+  "files": [
+   "Modules\\zWIP\\ExtraDiplomacy\\ExtraDiplomacyIP_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "bRequiresFeature": "1",
+   "yield": "-1/0/-1",
+   "techyields": "EDUCATION:1/4/4"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_MESOAMERICAN_TEMPLE": {
+  "files": [
+   "Modules\\zWIP\\Sacred_Sites\\SacredSites_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_MUDDY",
+   "TERRAIN_MARSH",
+   "TERRAIN_LUSH",
+   "TERRAIN_GRASSLAND"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "iUniqueRange": "2",
+   "yield": "-2/0/2",
+   "techyields": "SUNDIAL:0/0/1 SCULPTURE:0/0/1 ORNAMENTATION:0/0/1 CALENDAR:0/0/1 ARCHEOLOGY:0/0/2 TOURISM:0/0/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_STONE_CIRCLE": {
+  "files": [
+   "Modules\\zWIP\\Sacred_Sites\\SacredSites_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MEGALITH_CONSTRUCTION",
+   "bNoFreshWater": "1",
+   "iUniqueRange": "2",
+   "yield": "-1/0/1",
+   "techyields": "STARGAZING:0/0/1 SCULPTURE:0/0/1 AESTHETICS:0/0/1 PRIESTHOOD:0/0/1 ARCHEOLOGY:0/0/2 TOURISM:0/0/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_PYRAMIDS": {
+  "files": [
+   "Modules\\zWIP\\Sacred_Sites\\SacredSites_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_DUNES",
+   "TERRAIN_DESERT",
+   "TERRAIN_SCRUB",
+   "TERRAIN_PLAINS",
+   "TERRAIN_SALT_FLATS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "bRequiresFlatlands": "1",
+   "iUniqueRange": "2",
+   "yield": "-2/0/2",
+   "techyields": "SCULPTURE:0/0/1 AESTHETICS:0/0/1 MUMMIFICATION:0/0/2 ARCHEOLOGY:0/0/2 TOURISM:0/0/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_ASIAN_TEMPLE": {
+  "files": [
+   "Modules\\zWIP\\Sacred_Sites\\SacredSites_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "bRequiresFeature": "1",
+   "iUniqueRange": "2",
+   "yield": "-2/0/2",
+   "techyields": "SCULPTURE:0/0/1 POLYTHEISM:0/0/1 MEDITATION:0/0/2 ARCHEOLOGY:0/0/2 TOURISM:0/0/2"
+  },
+  "feat": [
+   "FEATURE_FOREST",
+   "FEATURE_FOREST_ANCIENT",
+   "FEATURE_BAMBOO",
+   "FEATURE_JUNGLE"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_ZIGGURAT": {
+  "files": [
+   "Modules\\zWIP\\Sacred_Sites\\SacredSites_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_SCRUB",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "bRequiresFlatlands": "1",
+   "iUniqueRange": "2",
+   "yield": "-2/0/2",
+   "techyields": "SCRIPTURES:0/0/1 SCULPTURE:0/0/1 AESTHETICS:0/0/1 CODE_OF_LAWS:0/0/1 ARCHEOLOGY:0/0/2 TOURISM:0/0/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TIDAL_POOLS": {
+  "files": [
+   "Modules\\zWIP\\TidalPools\\TidalPools_CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SCAVENGING",
+   "bWaterImprovement": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_FISHING_BOATS"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_CLAM",
+   "BONUS_CRAB",
+   "BONUS_FISH",
+   "BONUS_SHRIMP",
+   "BONUS_LOBSTER"
+  ]
+ },
+ "IMPROVEMENT_SANITIZE_WATER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_INFECTED_WATER",
+   "TERRAIN_PLAGUED_WATER"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_AQUACULTURE",
+   "bWaterImprovement": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_WILDLIFE_SANCTUARY": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_TOURISM",
+   "ImprovementPillage": "IMPROVEMENT_HUNTING_PRESERVE",
+   "yield": "0/0/3",
+   "techyields": "ECOLOGY:0/0/1 ECOLOGICAL_ENGINEERING:0/0/1 ENVIRONMENTAL_ECONOMICS:0/0/1 ARTIFICIAL_EVOLUTION:2/0/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_ELEPHANTS",
+   "BONUS_BEAVERS",
+   "BONUS_PARROTS",
+   "BONUS_SEA_LION_AND_SEAL",
+   "BONUS_WALRUS",
+   "BONUS_MAMMOTH",
+   "BONUS_BISON",
+   "BONUS_DEER",
+   "BONUS_GUINEA_PIGS",
+   "BONUS_KANGAROO",
+   "BONUS_RABBIT"
+  ]
+ },
+ "IMPROVEMENT_HUNTING_PRESERVE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_MONARCHY",
+   "ImprovementUpgrade": "IMPROVEMENT_WILDLIFE_SANCTUARY",
+   "ImprovementPillage": "IMPROVEMENT_HUNTING_CAMP",
+   "yield": "1/0/0",
+   "techyields": "MATCHLOCK:0/0/1 SEMI_AUTOMATIC_WEAPONS:0/0/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_DEER",
+   "BONUS_BEAVERS",
+   "BONUS_GUINEA_PIGS",
+   "BONUS_ELEPHANTS",
+   "BONUS_KANGAROO",
+   "BONUS_BISON",
+   "BONUS_SEA_LION_AND_SEAL",
+   "BONUS_WALRUS",
+   "BONUS_MAMMOTH",
+   "BONUS_RABBIT",
+   "BONUS_PARROTS"
+  ]
+ },
+ "IMPROVEMENT_HUNTING_CAMP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementUpgrade": "IMPROVEMENT_HUNTING_PRESERVE",
+   "ImprovementPillage": "IMPROVEMENT_SCAVENGING_CAMP",
+   "yield": "1/0/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_DEER",
+   "BONUS_BEAVERS",
+   "BONUS_GUINEA_PIGS",
+   "BONUS_ELEPHANTS",
+   "BONUS_KANGAROO",
+   "BONUS_BISON",
+   "BONUS_SEA_LION_AND_SEAL",
+   "BONUS_WALRUS",
+   "BONUS_MAMMOTH",
+   "BONUS_RABBIT",
+   "BONUS_PARROTS"
+  ]
+ },
+ "IMPROVEMENT_PASTURE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementUpgrade": "IMPROVEMENT_VERTICAL_FARM",
+   "ImprovementPillage": "IMPROVEMENT_NOMADIC_HERD",
+   "techyields": "REFRIGERATION:0/0/1 GENE_MANIPULATION:1/0/1 BARBED_WIRE:0/1/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_COW",
+   "BONUS_HORSE",
+   "BONUS_PIG",
+   "BONUS_SHEEP",
+   "BONUS_CAMEL",
+   "BONUS_DONKEY",
+   "BONUS_LLAMA",
+   "BONUS_POULTRY"
+  ]
+ },
+ "IMPROVEMENT_NOMADIC_HERD": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_CANINE_DOMESTICATION",
+   "ImprovementUpgrade": "IMPROVEMENT_PASTURE",
+   "ImprovementPillage": "IMPROVEMENT_SCAVENGING_CAMP"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_COW",
+   "BONUS_PIG",
+   "BONUS_SHEEP",
+   "BONUS_HORSE",
+   "BONUS_CAMEL",
+   "BONUS_DONKEY",
+   "BONUS_LLAMA",
+   "BONUS_POULTRY"
+  ]
+ },
+ "IMPROVEMENT_SCAVENGING_CAMP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SCAVENGING",
+   "ImprovementUpgrade": "IMPROVEMENT_NOMADIC_HERD"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_BISON",
+   "BONUS_DEER",
+   "BONUS_BEAVERS",
+   "BONUS_GUINEA_PIGS",
+   "BONUS_ELEPHANTS",
+   "BONUS_KANGAROO",
+   "BONUS_MAMMOTH",
+   "BONUS_RABBIT",
+   "BONUS_SEA_LION_AND_SEAL",
+   "BONUS_WALRUS",
+   "BONUS_POULTRY",
+   "BONUS_PARROTS",
+   "BONUS_COW",
+   "BONUS_PIG",
+   "BONUS_SHEEP",
+   "BONUS_HORSE",
+   "BONUS_CAMEL",
+   "BONUS_DONKEY",
+   "BONUS_LLAMA"
+  ]
+ },
+ "IMPROVEMENT_WINERY": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_FERMENTATION",
+   "ImprovementUpgrade": "IMPROVEMENT_VERTICAL_FARM",
+   "ImprovementPillage": "IMPROVEMENT_GRAPE_PICKING_CAMP",
+   "yield": "1/0/1",
+   "techyields": "TRADE:0/0/1 CURRENCY:0/0/1 AGRICULTURAL_ENGINEERING:1/0/1 GLOBALIZATION:0/0/1 GENE_MANIPULATION:0/0/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_GRAPES"
+  ]
+ },
+ "IMPROVEMENT_FRUIT_PICKING_CAMP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementUpgrade": "IMPROVEMENT_ORCHARD",
+   "ImprovementPillage": "IMPROVEMENT_FRUIT_GATHERING_CAMP",
+   "yield": "0/0/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_APPLE",
+   "BONUS_BANANA",
+   "BONUS_LEMONS",
+   "BONUS_SPICES",
+   "BONUS_ALMONDS",
+   "BONUS_FIG",
+   "BONUS_MANGO",
+   "BONUS_PAPAYA",
+   "BONUS_COCONUT",
+   "BONUS_DATES",
+   "BONUS_PISTACHIO",
+   "BONUS_POMEGRANATE",
+   "BONUS_PRICKLY_PEAR",
+   "BONUS_OLIVES",
+   "BONUS_GUAVAS"
+  ]
+ },
+ "IMPROVEMENT_FRUIT_GATHERING_CAMP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_GATHERING",
+   "ImprovementUpgrade": "IMPROVEMENT_FRUIT_PICKING_CAMP",
+   "techyields": "BARTER:0/0/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_APPLE",
+   "BONUS_BANANA",
+   "BONUS_LEMONS",
+   "BONUS_SPICES",
+   "BONUS_ALMONDS",
+   "BONUS_FIG",
+   "BONUS_MANGO",
+   "BONUS_PAPAYA",
+   "BONUS_COCONUT",
+   "BONUS_DATES",
+   "BONUS_PISTACHIO",
+   "BONUS_POMEGRANATE",
+   "BONUS_PRICKLY_PEAR",
+   "BONUS_OLIVES",
+   "BONUS_GUAVAS"
+  ]
+ },
+ "IMPROVEMENT_ORCHARD": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_ORCHARDS",
+   "ImprovementUpgrade": "IMPROVEMENT_VERTICAL_FARM",
+   "ImprovementPillage": "IMPROVEMENT_FRUIT_PICKING_CAMP",
+   "yield": "2/0/1",
+   "techyields": "TRADE:0/0/1 CURRENCY:0/0/1 AGRICULTURAL_ENGINEERING:1/0/1 GLOBALIZATION:0/0/1 GENE_MANIPULATION:1/0/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_APPLE",
+   "BONUS_BANANA",
+   "BONUS_LEMONS",
+   "BONUS_SPICES",
+   "BONUS_ALMONDS",
+   "BONUS_FIG",
+   "BONUS_MANGO",
+   "BONUS_PAPAYA",
+   "BONUS_COCONUT",
+   "BONUS_DATES",
+   "BONUS_PISTACHIO",
+   "BONUS_POMEGRANATE",
+   "BONUS_PRICKLY_PEAR",
+   "BONUS_OLIVES",
+   "BONUS_GUAVAS"
+  ]
+ },
+ "IMPROVEMENT_GRAPE_PICKING_CAMP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementUpgrade": "IMPROVEMENT_WINERY",
+   "ImprovementPillage": "IMPROVEMENT_GRAPE_GATHERING_CAMP",
+   "yield": "0/0/1",
+   "techyields": "AGRICULTURE:1/0/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_GRAPES"
+  ]
+ },
+ "IMPROVEMENT_GRAPE_GATHERING_CAMP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_GATHERING",
+   "ImprovementUpgrade": "IMPROVEMENT_GRAPE_PICKING_CAMP",
+   "techyields": "BARTER:0/0/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_GRAPES"
+  ]
+ },
+ "IMPROVEMENT_PLANTATION": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_CALENDAR",
+   "ImprovementUpgrade": "IMPROVEMENT_VERTICAL_FARM",
+   "ImprovementPillage": "IMPROVEMENT_PLANT_PICKING_CAMP",
+   "yield": "0/0/4",
+   "techyields": "SPICE_TRADE:0/0/1 DRUG_TRADE:0/0/1 AGRICULTURAL_ENGINEERING:0/0/1 GENE_MANIPULATION:0/0/1 DERIVATIVES:0/0/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_INCENSE",
+   "BONUS_SUGAR",
+   "BONUS_HEMP",
+   "BONUS_COCA",
+   "BONUS_COCOA",
+   "BONUS_COFFEE",
+   "BONUS_COTTON",
+   "BONUS_TOBACCO",
+   "BONUS_RUBBER",
+   "BONUS_TEA",
+   "BONUS_FLAX",
+   "BONUS_OPIUM",
+   "BONUS_PAPYRUS",
+   "BONUS_RESIN",
+   "BONUS_PEYOTE",
+   "BONUS_HENNA",
+   "BONUS_INDIGO",
+   "BONUS_VANILLA",
+   "BONUS_KAVA"
+  ]
+ },
+ "IMPROVEMENT_PLANT_PICKING_CAMP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementUpgrade": "IMPROVEMENT_PLANTATION",
+   "ImprovementPillage": "IMPROVEMENT_PLANT_GATHERING_CAMP",
+   "yield": "0/0/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_HEMP",
+   "BONUS_COCA",
+   "BONUS_COFFEE",
+   "BONUS_COCOA",
+   "BONUS_COTTON",
+   "BONUS_INCENSE",
+   "BONUS_SUGAR",
+   "BONUS_TEA",
+   "BONUS_TOBACCO",
+   "BONUS_FLAX",
+   "BONUS_OPIUM",
+   "BONUS_PAPYRUS",
+   "BONUS_RESIN",
+   "BONUS_PEYOTE",
+   "BONUS_HENNA",
+   "BONUS_INDIGO",
+   "BONUS_VANILLA",
+   "BONUS_KAVA",
+   "BONUS_RUBBER",
+   "BONUS_SILK"
+  ]
+ },
+ "IMPROVEMENT_PLANT_GATHERING_CAMP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_GATHERING",
+   "ImprovementUpgrade": "IMPROVEMENT_PLANT_PICKING_CAMP",
+   "techyields": "BARTER:0/0/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_HEMP",
+   "BONUS_COCA",
+   "BONUS_COFFEE",
+   "BONUS_COCOA",
+   "BONUS_COTTON",
+   "BONUS_INCENSE",
+   "BONUS_SUGAR",
+   "BONUS_TEA",
+   "BONUS_TOBACCO",
+   "BONUS_FLAX",
+   "BONUS_OPIUM",
+   "BONUS_PAPYRUS",
+   "BONUS_RESIN",
+   "BONUS_PEYOTE",
+   "BONUS_HENNA",
+   "BONUS_INDIGO",
+   "BONUS_VANILLA",
+   "BONUS_KAVA",
+   "BONUS_RUBBER",
+   "BONUS_SILK"
+  ]
+ },
+ "IMPROVEMENT_MUSHROOM_GATHERER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_GATHERING",
+   "ImprovementUpgrade": "IMPROVEMENT_VERTICAL_FARM",
+   "techyields": "BARTER:0/0/1 AGRICULTURE:1/0/0 TRADE:0/0/1 FUNGICULTURE:1/0/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_MUSHROOMS"
+  ]
+ },
+ "IMPROVEMENT_SILK_FARM": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SERICULTURE",
+   "ImprovementUpgrade": "IMPROVEMENT_VERTICAL_FARM",
+   "yield": "0/0/1",
+   "techyields": "CURRENCY:0/0/1 MERCANTILISM:0/0/1 ZOOLOGY:0/0/1 GLOBALIZATION:0/0/1 GENE_MANIPULATION:0/0/1 PLASTIC_ELECTRONICS:0/0/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_SILK"
+  ]
+ },
+ "IMPROVEMENT_GEOTHERMAL_FACTORY": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_VOLCANOLOGY",
+   "yield": "0/10/0",
+   "techyields": "PLANETARY_ECONOMICS:0/0/2 TELEPORTATION:0/1/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_GEOTHERMAL_ENERGY"
+  ]
+ },
+ "IMPROVEMENT_ARCHEOLOGICAL_SITE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SCIENTIFIC_METHOD",
+   "bOutsideBorders": "1",
+   "yield": "0/0/0",
+   "techyields": "TOURISM:0/0/2"
+  },
+  "feat": [
+   "FEATURE_CITY_RUINS",
+   "FEATURE_ARCOLOGY_RUINS"
+  ],
+  "bonus": [
+   "BONUS_ANCIENT_RELICS"
+  ]
+ },
+ "IMPROVEMENT_HYDROCARBON_WELL": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_REFINING",
+   "ImprovementPillage": "IMPROVEMENT_TAR_GATHERER",
+   "yield": "0/5/2",
+   "techyields": "PLASTICS:0/0/1 MODERN_SEISMOLOGY:0/1/1 NANOMINING:0/1/1 DERIVATIVES:0/0/1"
+  },
+  "feat": [
+   "FEATURE_TAR_PIT"
+  ],
+  "bonus": [
+   "BONUS_OIL",
+   "BONUS_NATURAL_GAS"
+  ]
+ },
+ "IMPROVEMENT_TAR_GATHERER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_ADHESIVES",
+   "bRequiresFeature": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_HYDROCARBON_WELL",
+   "yield": "0/2/0",
+   "techyields": "SHIP_BUILDING:0/1/0 GEOLOGY:0/1/0 PALEONTOLOGY:0/0/1"
+  },
+  "feat": [
+   "FEATURE_TAR_PIT"
+  ],
+  "bonus": [
+   "BONUS_OIL"
+  ]
+ },
+ "IMPROVEMENT_NATURE_PRESERVE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_TOURISM",
+   "bRequiresFeature": "1",
+   "yield": "0/0/0",
+   "techyields": "ECOLOGY:0/0/1 ECOLOGICAL_ENGINEERING:0/0/1 ENVIRONMENTAL_ECONOMICS:0/0/1 PLANETARY_ECONOMICS:0/0/1 SENTIENT_EARTH:0/0/1"
+  },
+  "feat": [
+   "FEATURE_CRATER",
+   "FEATURE_TAR_PIT",
+   "FEATURE_POLAR_ROCK_ARCH",
+   "FEATURE_POLAR_ROCK_ARCH2",
+   "FEATURE_POLAR_ROCK_FORM1",
+   "FEATURE_POLAR_ROCK_FORM2",
+   "FEATURE_POLAR_ROCK_FORM3",
+   "FEATURE_POLAR_ROCK_FORM4",
+   "FEATURE_DARK_ROCK_ARCH",
+   "FEATURE_DARK_ROCK_ARCH2",
+   "FEATURE_DARK_ROCK_FORM1",
+   "FEATURE_DARK_ROCK_FORM2",
+   "FEATURE_DARK_ROCK_FORM3",
+   "FEATURE_DARK_ROCK_FORM4",
+   "FEATURE_ROCK_ARCH",
+   "FEATURE_ROCK_ARCH2",
+   "FEATURE_ROCK_FORM1",
+   "FEATURE_ROCK_FORM2",
+   "FEATURE_ROCK_FORM3",
+   "FEATURE_ROCK_FORM4",
+   "FEATURE_PLATY_EVEREST",
+   "FEATURE_PLATY_FUJI",
+   "FEATURE_PLATY_BAIKAL",
+   "FEATURE_PLATY_BARRINGER_CRATER",
+   "FEATURE_PLATY_BASALT_ORGAN",
+   "FEATURE_PLATY_DEVILS_TABLE",
+   "FEATURE_PLATY_SOPKA",
+   "FEATURE_PLATY_NGORONGORO_CRATER",
+   "FEATURE_PLATY_NUKUORO",
+   "FEATURE_PLATY_PAMUKKALE",
+   "FEATURE_PLATY_PRAVCICKA_BRANA",
+   "FEATURE_PLATY_SINAI",
+   "FEATURE_PLATY_ULURU",
+   "FEATURE_PLATY_VICTORIA_FALLS"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_FOSSIL_DIG_SITE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_PALEONTOLOGY",
+   "yield": "0/0/0",
+   "techyields": "TOURISM:0/0/2"
+  },
+  "feat": [
+   "FEATURE_TAR_PIT"
+  ],
+  "bonus": [
+   "BONUS_FOSSIL_BEDS"
+  ]
+ },
+ "IMPROVEMENT_SALT_GATHERER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_SALT_FLATS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_HARD_HAMMER_PERCUSSION",
+   "ImprovementUpgrade": "IMPROVEMENT_QUARRY",
+   "yield": "0/1/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_SALT",
+   "BONUS_NATRON"
+  ]
+ },
+ "IMPROVEMENT_VERTICAL_FARM": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_MARSH",
+   "TERRAIN_LUSH",
+   "TERRAIN_SCRUB",
+   "TERRAIN_MUDDY",
+   "TERRAIN_TAIGA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_VERTICAL_FARMING",
+   "bFreshWaterMakesValid": "1",
+   "bRequiresFlatlands": "1",
+   "ImprovementPillage": "IMPROVEMENT_FARM",
+   "yield": "15/1/10",
+   "techyields": "ARTIFICIAL_EVOLUTION:3/0/1 ORGANIC_CITIES:3/0/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_CORN",
+   "BONUS_RICE",
+   "BONUS_WHEAT",
+   "BONUS_POTATOES",
+   "BONUS_BARLEY",
+   "BONUS_MELONS",
+   "BONUS_PUMPKIN",
+   "BONUS_SQUASH",
+   "BONUS_MUSHROOMS",
+   "BONUS_GRAPES",
+   "BONUS_APPLE",
+   "BONUS_BANANA",
+   "BONUS_LEMONS",
+   "BONUS_SPICES",
+   "BONUS_ALMONDS",
+   "BONUS_FIG",
+   "BONUS_MANGO",
+   "BONUS_PAPAYA",
+   "BONUS_COCONUT",
+   "BONUS_DATES",
+   "BONUS_PISTACHIO",
+   "BONUS_POMEGRANATE",
+   "BONUS_PRICKLY_PEAR",
+   "BONUS_OLIVES",
+   "BONUS_GUAVAS",
+   "BONUS_PIG",
+   "BONUS_SHEEP",
+   "BONUS_COW",
+   "BONUS_POULTRY",
+   "BONUS_SUGAR",
+   "BONUS_COCOA",
+   "BONUS_COFFEE",
+   "BONUS_TEA",
+   "BONUS_FLAX",
+   "BONUS_VANILLA",
+   "BONUS_KAVA",
+   "BONUS_PAPYRUS",
+   "BONUS_COTTON",
+   "BONUS_OPIUM",
+   "BONUS_PEYOTE",
+   "BONUS_TOBACCO",
+   "BONUS_HENNA",
+   "BONUS_INDIGO",
+   "BONUS_COCA",
+   "BONUS_INCENSE",
+   "BONUS_RUBBER",
+   "BONUS_RESIN",
+   "BONUS_CAMEL",
+   "BONUS_DONKEY",
+   "BONUS_HORSE",
+   "BONUS_LLAMA",
+   "BONUS_HEMP",
+   "BONUS_SILK"
+  ]
+ },
+ "IMPROVEMENT_FARM": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_MARSH",
+   "TERRAIN_LUSH",
+   "TERRAIN_SCRUB",
+   "TERRAIN_MUDDY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_AGRICULTURE",
+   "bFreshWaterMakesValid": "1",
+   "bRequiresFlatlands": "1",
+   "bRequiresIrrigation": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_VERTICAL_FARM",
+   "ImprovementPillage": "IMPROVEMENT_SEED_CAMP",
+   "yield": "2/0/0",
+   "techyields": "CROP_ROTATION:1/0/0 BIOLOGY:1/0/0 AGRICULTURAL_ENGINEERING:1/0/0 MACHINE_TOOLS:1/0/0 GENE_MANIPULATION:1/0/0 BIOMATERIALS:0/0/1 DERIVATIVES:0/0/1 CLOUD_PATTERNS:1/0/0 IRRIGATION:1/0/0 PLOUGH:1/0/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_CORN",
+   "BONUS_RICE",
+   "BONUS_WHEAT",
+   "BONUS_POTATOES",
+   "BONUS_BARLEY",
+   "BONUS_MELONS",
+   "BONUS_PUMPKIN",
+   "BONUS_SQUASH"
+  ]
+ },
+ "IMPROVEMENT_SEED_CAMP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_LUSH",
+   "TERRAIN_SCRUB",
+   "TERRAIN_MUDDY",
+   "TERRAIN_DESERT"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GATHERING",
+   "bFreshWaterMakesValid": "1",
+   "bRequiresFlatlands": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_FARM",
+   "yield": "1/0/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_WHEAT",
+   "BONUS_POTATOES",
+   "BONUS_RICE",
+   "BONUS_CORN",
+   "BONUS_BARLEY",
+   "BONUS_MELONS",
+   "BONUS_PUMPKIN",
+   "BONUS_SQUASH"
+  ]
+ },
+ "IMPROVEMENT_MOUNTAIN_MINE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_MOUNTAINEERING",
+   "bPeakMakesValid": "1",
+   "ImprovementPillage": "IMPROVEMENT_EARLY_MOUNTAIN_MINE",
+   "yield": "0/6/0",
+   "techyields": "EXPLOSIVES:0/1/0 STEAM_POWER:0/1/0 GAS_LIGHTING:0/1/0 NITROGLYCERIN:0/1/0 MODERN_SEISMOLOGY:0/1/0 ROBOTICS:0/1/0 NANOMINING:0/1/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_EARLY_MOUNTAIN_MINE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_MINING",
+   "ImprovementUpgrade": "IMPROVEMENT_MOUNTAIN_MINE",
+   "yield": "0/2/0",
+   "techyields": "IRON_WORKING:0/1/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_GOLD_ORE",
+   "BONUS_SILVER_ORE",
+   "BONUS_COPPER_ORE",
+   "BONUS_TIN_ORE",
+   "BONUS_LEAD_ORE",
+   "BONUS_PLATINUM_ORE",
+   "BONUS_IRON_ORE",
+   "BONUS_SULPHUR",
+   "BONUS_STONE",
+   "BONUS_OBSIDIAN",
+   "BONUS_MARBLE",
+   "BONUS_TURQUOISE",
+   "BONUS_JADE",
+   "BONUS_DIAMOND",
+   "BONUS_RUBIES",
+   "BONUS_SAPPHIRES",
+   "BONUS_COAL"
+  ]
+ },
+ "IMPROVEMENT_CORE_MINE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_NANOMINING",
+   "bHillsMakesValid": "1",
+   "ImprovementPillage": "IMPROVEMENT_MODERN_MINE",
+   "yield": "0/15/2"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_BAUXITE_ORE",
+   "BONUS_COAL",
+   "BONUS_COPPER_ORE",
+   "BONUS_GOLD_ORE",
+   "BONUS_IRON_ORE",
+   "BONUS_SILVER_ORE",
+   "BONUS_URANIUM",
+   "BONUS_SULPHUR",
+   "BONUS_LEAD_ORE",
+   "BONUS_AMBER",
+   "BONUS_RUBIES",
+   "BONUS_SAPPHIRES",
+   "BONUS_DIAMOND",
+   "BONUS_PLATINUM_ORE",
+   "BONUS_TIN_ORE",
+   "BONUS_TITANIUM_ORE",
+   "BONUS_GEODE",
+   "BONUS_MARBLE",
+   "BONUS_STONE",
+   "BONUS_SALT",
+   "BONUS_NATRON",
+   "BONUS_OBSIDIAN",
+   "BONUS_FINE_CLAY",
+   "BONUS_TURQUOISE",
+   "BONUS_JADE",
+   "BONUS_MANGANESE"
+  ]
+ },
+ "IMPROVEMENT_MODERN_MINE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MODERN_SEISMOLOGY",
+   "bHillsMakesValid": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_CORE_MINE",
+   "ImprovementPillage": "IMPROVEMENT_SHAFT_MINE",
+   "yield": "0/13/1",
+   "techyields": "ROBOTICS:0/1/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_BAUXITE_ORE",
+   "BONUS_COAL",
+   "BONUS_COPPER_ORE",
+   "BONUS_GOLD_ORE",
+   "BONUS_IRON_ORE",
+   "BONUS_SILVER_ORE",
+   "BONUS_URANIUM",
+   "BONUS_SULPHUR",
+   "BONUS_LEAD_ORE",
+   "BONUS_AMBER",
+   "BONUS_RUBIES",
+   "BONUS_SAPPHIRES",
+   "BONUS_DIAMOND",
+   "BONUS_PLATINUM_ORE",
+   "BONUS_TIN_ORE",
+   "BONUS_TITANIUM_ORE",
+   "BONUS_GEODE",
+   "BONUS_MANGANESE"
+  ]
+ },
+ "IMPROVEMENT_SHAFT_MINE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_EXPLOSIVES",
+   "bHillsMakesValid": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_MODERN_MINE",
+   "ImprovementPillage": "IMPROVEMENT_MINE",
+   "yield": "0/8/0",
+   "techyields": "GEOLOGY:0/1/0 STEAM_POWER:0/1/0 GAS_LIGHTING:0/1/0 NITROGLYCERIN:0/1/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_BAUXITE_ORE",
+   "BONUS_COAL",
+   "BONUS_COPPER_ORE",
+   "BONUS_GOLD_ORE",
+   "BONUS_IRON_ORE",
+   "BONUS_SILVER_ORE",
+   "BONUS_URANIUM",
+   "BONUS_SULPHUR",
+   "BONUS_LEAD_ORE",
+   "BONUS_AMBER",
+   "BONUS_RUBIES",
+   "BONUS_SAPPHIRES",
+   "BONUS_DIAMOND",
+   "BONUS_PLATINUM_ORE",
+   "BONUS_TIN_ORE",
+   "BONUS_TITANIUM_ORE",
+   "BONUS_GEODE",
+   "BONUS_MANGANESE"
+  ]
+ },
+ "IMPROVEMENT_MINE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MINING",
+   "bHillsMakesValid": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_SHAFT_MINE",
+   "ImprovementPillage": "IMPROVEMENT_STONE_TOOLS_WORKSHOP",
+   "yield": "0/4/0",
+   "techyields": "HYDRAULIC_MINING:0/1/0 IRON_WORKING:0/1/0 COAL_MINING:0/1/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_BAUXITE_ORE",
+   "BONUS_COAL",
+   "BONUS_COPPER_ORE",
+   "BONUS_GOLD_ORE",
+   "BONUS_IRON_ORE",
+   "BONUS_SILVER_ORE",
+   "BONUS_URANIUM",
+   "BONUS_SULPHUR",
+   "BONUS_LEAD_ORE",
+   "BONUS_AMBER",
+   "BONUS_RUBIES",
+   "BONUS_SAPPHIRES",
+   "BONUS_DIAMOND",
+   "BONUS_PLATINUM_ORE",
+   "BONUS_TIN_ORE",
+   "BONUS_GEODE",
+   "BONUS_MANGANESE"
+  ]
+ },
+ "IMPROVEMENT_QUARRY": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "ImprovementUpgrade": "IMPROVEMENT_CORE_MINE",
+   "ImprovementPillage": "IMPROVEMENT_EARLY_QUARRY",
+   "yield": "0/5/1",
+   "techyields": "HYDRAULIC_MINING:0/1/0 GEOLOGY:0/1/0 EXPLOSIVES:0/1/0 NITROGLYCERIN:0/1/0 CIVIL_ENGINEERING:0/0/1 ANDROIDS:0/1/0"
+  },
+  "feat": [
+   "FEATURE_POLAR_ROCK_ARCH",
+   "FEATURE_POLAR_ROCK_ARCH2",
+   "FEATURE_POLAR_ROCK_FORM1",
+   "FEATURE_POLAR_ROCK_FORM2",
+   "FEATURE_POLAR_ROCK_FORM3",
+   "FEATURE_POLAR_ROCK_FORM4",
+   "FEATURE_DARK_ROCK_ARCH",
+   "FEATURE_DARK_ROCK_ARCH2",
+   "FEATURE_DARK_ROCK_FORM1",
+   "FEATURE_DARK_ROCK_FORM2",
+   "FEATURE_DARK_ROCK_FORM3",
+   "FEATURE_DARK_ROCK_FORM4",
+   "FEATURE_ROCK_ARCH",
+   "FEATURE_ROCK_ARCH2",
+   "FEATURE_ROCK_FORM1",
+   "FEATURE_ROCK_FORM2",
+   "FEATURE_ROCK_FORM3",
+   "FEATURE_ROCK_FORM4"
+  ],
+  "bonus": [
+   "BONUS_MARBLE",
+   "BONUS_STONE",
+   "BONUS_SALT",
+   "BONUS_NATRON",
+   "BONUS_OBSIDIAN",
+   "BONUS_FINE_CLAY",
+   "BONUS_TURQUOISE",
+   "BONUS_JADE"
+  ]
+ },
+ "IMPROVEMENT_EARLY_QUARRY": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MINING",
+   "bHillsMakesValid": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_QUARRY",
+   "ImprovementPillage": "IMPROVEMENT_STONE_TOOLS_WORKSHOP",
+   "yield": "0/4/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_STONE",
+   "BONUS_OBSIDIAN",
+   "BONUS_MARBLE",
+   "BONUS_FINE_CLAY",
+   "BONUS_TURQUOISE",
+   "BONUS_JADE"
+  ]
+ },
+ "IMPROVEMENT_STONE_TOOLS_WORKSHOP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TOOL_MAKING",
+   "bHillsMakesValid": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_MINE",
+   "yield": "0/1/0",
+   "techyields": "MICROLITH:0/1/0 TRIBALISM:0/1/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_GOLD_ORE",
+   "BONUS_SILVER_ORE",
+   "BONUS_COPPER_ORE",
+   "BONUS_AMBER",
+   "BONUS_STONE",
+   "BONUS_OBSIDIAN",
+   "BONUS_MARBLE",
+   "BONUS_FINE_CLAY",
+   "BONUS_TURQUOISE",
+   "BONUS_JADE"
+  ]
+ },
+ "IMPROVEMENT_HYBRID_FOREST": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_PLANETARY_ECONOMICS",
+   "bRequiresFeature": "1",
+   "ImprovementPillage": "IMPROVEMENT_TREEFARM",
+   "yield": "1/12/6",
+   "techyields": "SENTIENT_EARTH:1/0/0"
+  },
+  "feat": [
+   "FEATURE_FOREST",
+   "FEATURE_FOREST_ANCIENT",
+   "FEATURE_BAMBOO",
+   "FEATURE_SAVANNA",
+   "FEATURE_JUNGLE",
+   "FEATURE_MANGROVE"
+  ],
+  "bonus": [
+   "BONUS_APPLE",
+   "BONUS_HEMP",
+   "BONUS_RESIN",
+   "BONUS_PRIME_TIMBER"
+  ]
+ },
+ "IMPROVEMENT_TREEFARM": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "bRequiresFeature": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_HYBRID_FOREST",
+   "ImprovementPillage": "IMPROVEMENT_LUMBERMILL",
+   "yield": "0/10/4",
+   "techyields": "ECOLOGICAL_ENGINEERING:0/1/1"
+  },
+  "feat": [
+   "FEATURE_FOREST",
+   "FEATURE_FOREST_ANCIENT",
+   "FEATURE_BAMBOO",
+   "FEATURE_JUNGLE",
+   "FEATURE_MANGROVE"
+  ],
+  "bonus": [
+   "BONUS_APPLE",
+   "BONUS_HEMP",
+   "BONUS_RESIN",
+   "BONUS_PRIME_TIMBER"
+  ]
+ },
+ "IMPROVEMENT_LUMBERMILL": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_MACHINERY",
+   "bRequiresFeature": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_TREEFARM",
+   "ImprovementPillage": "IMPROVEMENT_LUMBERJACK",
+   "yield": "0/6/4",
+   "techyields": "GUILDS:0/1/0 STEAM_POWER:0/1/0 INDUSTRIALISM:0/1/0"
+  },
+  "feat": [
+   "FEATURE_FOREST",
+   "FEATURE_FOREST_ANCIENT",
+   "FEATURE_BAMBOO",
+   "FEATURE_MANGROVE",
+   "FEATURE_JUNGLE"
+  ],
+  "bonus": [
+   "BONUS_APPLE",
+   "BONUS_HEMP",
+   "BONUS_RESIN",
+   "BONUS_PRIME_TIMBER"
+  ]
+ },
+ "IMPROVEMENT_LUMBERJACK": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "bRequiresFeature": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_LUMBERMILL",
+   "ImprovementPillage": "IMPROVEMENT_WOOD_GATHERER",
+   "yield": "0/3/1",
+   "techyields": "TRADE:0/0/1 THE_WHEEL:0/1/0 MATHEMATICS:0/0/1 CONSTRUCTION:0/1/0"
+  },
+  "feat": [
+   "FEATURE_FOREST",
+   "FEATURE_FOREST_ANCIENT",
+   "FEATURE_BAMBOO",
+   "FEATURE_JUNGLE",
+   "FEATURE_MANGROVE"
+  ],
+  "bonus": [
+   "BONUS_APPLE",
+   "BONUS_HEMP",
+   "BONUS_RESIN",
+   "BONUS_PRIME_TIMBER"
+  ]
+ },
+ "IMPROVEMENT_WOOD_GATHERER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SIMPLE_WOOD_WORKING",
+   "bRequiresFeature": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_LUMBERJACK",
+   "yield": "0/1/0",
+   "techyields": "CARPENTRY:0/1/0"
+  },
+  "feat": [
+   "FEATURE_FOREST",
+   "FEATURE_FOREST_ANCIENT",
+   "FEATURE_BAMBOO",
+   "FEATURE_JUNGLE",
+   "FEATURE_MANGROVE"
+  ],
+  "bonus": [
+   "BONUS_RESIN",
+   "BONUS_PRIME_TIMBER"
+  ]
+ },
+ "IMPROVEMENT_SUBURBS": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_LUSH",
+   "TERRAIN_SCRUB",
+   "TERRAIN_MUDDY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GAS_LIGHTING",
+   "bFreshWaterMakesValid": "1",
+   "ImprovementPillage": "IMPROVEMENT_TOWN",
+   "iCulture": "40",
+   "iCultureRange": "2",
+   "yield": "0/4/13",
+   "techyields": "CIVIL_ENGINEERING:0/1/0 MASS_TRANSIT:0/0/1 CONSUMERISM:0/0/1 3D_PRINTING:0/0/1 ORGANIC_CITIES:1/0/0 MEGASTRUCTURE_ENGINEERING:0/1/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TOWN": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_LUSH",
+   "TERRAIN_SCRUB",
+   "TERRAIN_MUDDY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GUILDS",
+   "bFreshWaterMakesValid": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_SUBURBS",
+   "ImprovementPillage": "IMPROVEMENT_VILLAGE",
+   "iCulture": "20",
+   "iCultureRange": "1",
+   "yield": "0/4/10",
+   "techyields": "PRINTING_PRESS:0/0/1 SOCIAL_CONTRACT:0/0/1 ECONOMICS:0/0/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_VILLAGE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_LUSH",
+   "TERRAIN_SCRUB",
+   "TERRAIN_MUDDY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CITY_PLANNING",
+   "bFreshWaterMakesValid": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_TOWN",
+   "ImprovementPillage": "IMPROVEMENT_HAMLET",
+   "iCulture": "10",
+   "iCultureRange": "0",
+   "yield": "0/3/8",
+   "techyields": "CIVIL_SERVICE:0/0/1 ENGINEERING:0/1/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_HAMLET": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_LUSH",
+   "TERRAIN_SCRUB",
+   "TERRAIN_MUDDY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "bFreshWaterMakesValid": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_VILLAGE",
+   "ImprovementPillage": "IMPROVEMENT_COTTAGE",
+   "iCulture": "5",
+   "yield": "0/1/6",
+   "techyields": "TRADE:0/0/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_COTTAGE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_LUSH",
+   "TERRAIN_SCRUB",
+   "TERRAIN_MUDDY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CARPENTRY",
+   "bFreshWaterMakesValid": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_HAMLET",
+   "iCulture": "2",
+   "yield": "0/0/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_MANUFACTURING_COMPLEX": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_ICE",
+   "TERRAIN_LUSH",
+   "TERRAIN_PLAINS",
+   "TERRAIN_MUDDY",
+   "TERRAIN_PERMAFROST",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_SCRUB",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MANUFACTURING",
+   "bRequiresFlatlands": "1",
+   "ImprovementPillage": "IMPROVEMENT_FACTORY",
+   "yield": "-3/11/4",
+   "techyields": "ROBOTICS:0/1/0 3D_PRINTING:0/0/1 RAPID_PROTOTYPING:0/1/1 PLANETARY_MANUFACTURING:0/1/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_FACTORY": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_BARREN",
+   "TERRAIN_LUSH",
+   "TERRAIN_SCRUB",
+   "TERRAIN_MUDDY",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_TAIGA",
+   "TERRAIN_DESERT",
+   "TERRAIN_ICE",
+   "TERRAIN_PERMAFROST",
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ASSEMBLY_LINE",
+   "bRequiresFlatlands": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_MANUFACTURING_COMPLEX",
+   "ImprovementPillage": "IMPROVEMENT_WORKSHOP",
+   "yield": "-2/9/2",
+   "techyields": "INDUSTRIALISM:0/1/0 CONSUMERISM:0/0/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_WORKSHOP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_LUSH",
+   "TERRAIN_SCRUB",
+   "TERRAIN_MUDDY",
+   "TERRAIN_BARREN",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_TAIGA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MACHINERY",
+   "bFreshWaterMakesValid": "1",
+   "bRequiresFlatlands": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_FACTORY",
+   "yield": "-1/4/0",
+   "techyields": "GUILDS:0/1/1 CHEMISTRY:0/1/0 REPLACEABLE_PARTS:0/1/0"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_HYDRO_DAM": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_HYDROELECTRICITY",
+   "bRiverSideMakesValid": "1",
+   "bRequiresFlatlands": "1",
+   "bRequiresRiverSide": "1",
+   "ImprovementPillage": "IMPROVEMENT_WATERMILL",
+   "yield": "0/9/4",
+   "techyields": "WIRELESS_ELECTRICITY:0/0/1 ENVIRONMENTAL_ECONOMICS:0/1/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_WATERMILL": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_WATERWHEELS",
+   "bRiverSideMakesValid": "1",
+   "bRequiresFlatlands": "1",
+   "bRequiresRiverSide": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_HYDRO_DAM",
+   "yield": "2/3/1",
+   "techyields": "AGRICULTURAL_TOOLS:1/0/0 REPLACEABLE_PARTS:0/1/0 ELECTRICITY:0/1/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_MODERN_WINDMILL": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_ICE",
+   "TERRAIN_PERMAFROST",
+   "TERRAIN_PLAINS",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_SALT_FLATS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "ImprovementPillage": "IMPROVEMENT_WINDMILL",
+   "yield": "0/7/6",
+   "techyields": "WIRELESS_ELECTRICITY:0/1/1 WEATHER_CONTROL:0/1/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_WINDMILL": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_WINDMILLS",
+   "bHillsMakesValid": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_MODERN_WINDMILL",
+   "yield": "2/1/3",
+   "techyields": "AGRICULTURAL_TOOLS:1/0/0 REPLACEABLE_PARTS:0/1/0 ELECTRICITY:0/1/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_RADIO_TOWER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_RADIO",
+   "bPeakMakesValid": "1",
+   "bOutsideBorders": "1",
+   "iCulture": "30",
+   "iCultureRange": "1",
+   "yield": "0/2/3",
+   "techyields": "WIRELESS_ELECTRICITY:0/0/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_SOLAR_PANELS": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_DESERT",
+   "TERRAIN_BARREN",
+   "TERRAIN_SCRUB",
+   "TERRAIN_DUNES",
+   "TERRAIN_SALT_FLATS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SOLAR_POWER",
+   "bRequiresFlatlands": "1",
+   "yield": "0/3/3",
+   "techyields": "NANOTECHNOLOGY:0/0/1 MICROMECHANICS:0/0/1 WIRELESS_ELECTRICITY:0/1/0 FUEL_CELLS:0/0/1 RAPID_PROTOTYPING:0/0/1 ENVIRONMENTAL_ECONOMICS:0/1/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_FOREST_PRESERVE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_WILDLIFE_CONSERVATION",
+   "bRequiresFeature": "1",
+   "yield": "0/0/0",
+   "techyields": "ECOLOGY:0/0/1"
+  },
+  "feat": [
+   "FEATURE_FOREST",
+   "FEATURE_FOREST_ANCIENT",
+   "FEATURE_BAMBOO",
+   "FEATURE_SAVANNA",
+   "FEATURE_JUNGLE"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_GROUNDWATER_WELL": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MODERN_SEISMOLOGY"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_PEAT_CUTTER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_IRON_WORKING",
+   "bRequiresFeature": "1",
+   "yield": "0/3/1"
+  },
+  "feat": [
+   "FEATURE_PEAT_BOG"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_THATCH_CUTTER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "bRequiresFeature": "1",
+   "ImprovementPillage": "IMPROVEMENT_SEED_CAMP",
+   "yield": "0/1/1",
+   "techyields": "COPPER_WORKING:0/1/0 CONSTRUCTION:0/1/1 ASSEMBLY_LINE:0/-2/2 MANUFACTURING:0/-1/1 TOURISM:0/0/1"
+  },
+  "feat": [
+   "FEATURE_VERY_TALL_GRASS"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_GEOGLYPH": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_SALT_FLATS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_STARGAZING",
+   "bRequiresFlatlands": "1",
+   "iUniqueRange": "2",
+   "yield": "-1/0/1",
+   "techyields": "MATHEMATICS:0/0/1 SCULPTURE:0/0/1 AESTHETICS:0/0/1 GEOMETRY:0/0/2 ARCHEOLOGY:0/0/2 TOURISM:0/0/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_MACHU_PICCHU": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_PEAK"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MOUNTAINEERING",
+   "bPeakMakesValid": "1",
+   "yield": "1/0/6"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_JUNGLE_CAMP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_NATUROPATHY",
+   "bRequiresFeature": "1",
+   "ImprovementPillage": "IMPROVEMENT_SEED_CAMP",
+   "yield": "1/1/0",
+   "techyields": "SEDENTARY_LIFESTYLE:1/0/0 MEDICINE:0/0/1 TOURISM:0/0/1 HUNTING:1/0/0 WILDLIFE_CONSERVATION:0/0/1"
+  },
+  "feat": [
+   "FEATURE_JUNGLE"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_DESERT_CAMP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_SCRUB"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_NATUROPATHY",
+   "bRequiresIrrigation": "1",
+   "ImprovementPillage": "IMPROVEMENT_SEED_CAMP",
+   "yield": "1/0/1",
+   "techyields": "SEDENTARY_LIFESTYLE:0/0/1 MEDICINE:0/0/1 TOURISM:0/0/1 HUNTING:1/0/0 WILDLIFE_CONSERVATION:0/0/1"
+  },
+  "feat": [
+   "FEATURE_CACTUS",
+   "FEATURE_OASIS"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_WETLANDS_CAMP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_MARSH",
+   "TERRAIN_MUDDY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_NATUROPATHY",
+   "ImprovementPillage": "IMPROVEMENT_SEED_CAMP",
+   "yield": "0/1/1",
+   "techyields": "SEDENTARY_LIFESTYLE:0/1/0 MEDICINE:0/0/1 TOURISM:0/0/1 HUNTING:1/0/0 WILDLIFE_CONSERVATION:0/0/1"
+  },
+  "feat": [
+   "FEATURE_SWAMP",
+   "FEATURE_FLOOD_PLAINS"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_RADAR_TOWER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_ICE",
+   "TERRAIN_LUSH",
+   "TERRAIN_MARSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_PERMAFROST",
+   "TERRAIN_PLAINS",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_SALT_FLATS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_RADAR",
+   "bOutsideBorders": "1",
+   "ImprovementPillage": "IMPROVEMENT_STEEL_WATCHTOWER",
+   "iUniqueRange": "0",
+   "iCulture": "20"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_STEEL_WATCHTOWER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_ICE",
+   "TERRAIN_LUSH",
+   "TERRAIN_MARSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_PERMAFROST",
+   "TERRAIN_PLAINS",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_SALT_FLATS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_STEEL",
+   "bOutsideBorders": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_RADAR_TOWER",
+   "ImprovementPillage": "IMPROVEMENT_STONE_WATCHTOWER",
+   "iUniqueRange": "0",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "10"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_STONE_WATCHTOWER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_ICE",
+   "TERRAIN_LUSH",
+   "TERRAIN_MARSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_PERMAFROST",
+   "TERRAIN_PLAINS",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_SALT_FLATS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "bOutsideBorders": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_STEEL_WATCHTOWER",
+   "ImprovementPillage": "IMPROVEMENT_WOODEN_WATCHTOWER",
+   "iUniqueRange": "0",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "4"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_WOODEN_WATCHTOWER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_ICE",
+   "TERRAIN_LUSH",
+   "TERRAIN_MARSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_PERMAFROST",
+   "TERRAIN_PLAINS",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_SALT_FLATS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CARPENTRY",
+   "bOutsideBorders": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_STONE_WATCHTOWER",
+   "iUniqueRange": "0",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_COMMAND_CENTER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_ICE",
+   "TERRAIN_LUSH",
+   "TERRAIN_MARSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_PERMAFROST",
+   "TERRAIN_PLAINS",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_SALT_FLATS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_METAMATERIALS",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "ImprovementPillage": "IMPROVEMENT_COMMAND_BUNKER",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "20",
+   "iCultureRange": "2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_COMMAND_BUNKER": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_ICE",
+   "TERRAIN_LUSH",
+   "TERRAIN_MARSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_PERMAFROST",
+   "TERRAIN_PLAINS",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_SALT_FLATS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ELECTRICITY",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_COMMAND_CENTER",
+   "ImprovementPillage": "IMPROVEMENT_FORT",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "10",
+   "iCultureRange": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_FORT": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_ICE",
+   "TERRAIN_LUSH",
+   "TERRAIN_MARSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_PERMAFROST",
+   "TERRAIN_PLAINS",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_SALT_FLATS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MATHEMATICS",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_COMMAND_BUNKER",
+   "ImprovementPillage": "IMPROVEMENT_WOODEN_PALISADE",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "5",
+   "iCultureRange": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_FORTIFIED_CAVE_WITH_CACHE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_POTTERY",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_FORT",
+   "ImprovementPillage": "IMPROVEMENT_FORTIFIED_CAVE",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "3",
+   "iCultureRange": "1"
+  },
+  "feat": [
+   "FEATURE_CAVES"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_FORTIFIED_CAVE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SHELTER_BUILDING",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_FORTIFIED_CAVE_WITH_CACHE",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "2"
+  },
+  "feat": [
+   "FEATURE_CAVES"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_WOODEN_PALISADE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_ICE",
+   "TERRAIN_LUSH",
+   "TERRAIN_MARSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_PERMAFROST",
+   "TERRAIN_PLAINS",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_SALT_FLATS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CARPENTRY",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_FORT",
+   "ImprovementPillage": "IMPROVEMENT_ABATIS_THORN_HEDGE",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_ABATIS_THORN_HEDGE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_ICE",
+   "TERRAIN_LUSH",
+   "TERRAIN_MARSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_PERMAFROST",
+   "TERRAIN_PLAINS",
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_SALT_FLATS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SHELTER_BUILDING",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_WOODEN_PALISADE",
+   "iUniqueRange": "2",
+   "bUpgradeRequiresFortify": "1",
+   "iCulture": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_YOUNG_FOREST": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_TAIGA",
+   "TERRAIN_SCRUB",
+   "TERRAIN_ROCKY",
+   "TERRAIN_LUSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_MARSH"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GUILDS"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_GROW_FOREST": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "yield": "0/0/0"
+  },
+  "feat": [
+   "FEATURE_FOREST_YOUNG"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_PLANT_BAMBOO": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_ROCKY",
+   "TERRAIN_LUSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_MARSH"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_PLANT_SAVANNA": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_ROCKY",
+   "TERRAIN_LUSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_MARSH"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_PLANT_JUNGLE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_MARSH",
+   "TERRAIN_SCRUB",
+   "TERRAIN_ROCKY",
+   "TERRAIN_LUSH",
+   "TERRAIN_MUDDY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_LUSH": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_MUDDY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_GRASS": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_PLAINS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_PLAINS": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_LUSH",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_SCRUB",
+   "TERRAIN_TAIGA",
+   "TERRAIN_ROCKY"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_ROCKY": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_PLAINS",
+   "TERRAIN_BARREN",
+   "TERRAIN_JAGGED"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_MUDDY": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_MARSH"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_TAIGA": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_TUNDRA"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_TUNDRA": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_PERMAFROST"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_PERMAFROST": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_ICE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_SCRUB": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_DESERT",
+   "TERRAIN_BADLAND"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_DESERT": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_DUNES"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_TERRAFORM_DUNES": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_SALT_FLATS"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_WHALING_SHIPS": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_COMMERCIAL_WHALING",
+   "bWaterImprovement": "1",
+   "ImprovementPillage": "IMPROVEMENT_WHALING_BOATS",
+   "yield": "0/0/3",
+   "techyields": "WEATHER_FORECASTING:1/0/1 NAVAL_CANNON:0/1/1 CORPORATION:0/0/1 SCREW_PROPELLER:1/1/1 MARINE_BIOLOGY:1/0/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_WHALE"
+  ]
+ },
+ "IMPROVEMENT_WHALING_BOATS": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_HARPOON_MAKING",
+   "bWaterImprovement": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_WHALING_SHIPS",
+   "yield": "0/0/1",
+   "techyields": "WEATHER_LORE:0/0/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_WHALE"
+  ]
+ },
+ "IMPROVEMENT_FISHING_BOATS": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_FISHING",
+   "bWaterImprovement": "1",
+   "yield": "0/0/1",
+   "techyields": "WEATHER_LORE:0/0/1 WEATHER_FORECASTING:1/0/1 SONAR:1/0/1 AQUACULTURE:1/0/1 ARTIFICIAL_EVOLUTION:1/0/0 MARINE_BIOLOGY:1/0/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_CLAM",
+   "BONUS_CRAB",
+   "BONUS_FISH",
+   "BONUS_MUREX",
+   "BONUS_PEARLS",
+   "BONUS_SHRIMP",
+   "BONUS_LOBSTER"
+  ]
+ },
+ "IMPROVEMENT_HARVEST_KELP": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_FISHING",
+   "bWaterImprovement": "1",
+   "bRequiresFeature": "1",
+   "yield": "0/0/0",
+   "techyields": "AQUACULTURE:1/0/1 ARTIFICIAL_EVOLUTION:1/0/0"
+  },
+  "feat": [
+   "FEATURE_KELP",
+   "FEATURE_SEA_GRASS"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_LIGHTHOUSE_CORAL": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_ENGINEERING",
+   "bWaterImprovement": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [
+   "FEATURE_CORAL_REEF",
+   "FEATURE_CORAL_REEF_BEACON"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_LIGHTHOUSE_REEF": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_ENGINEERING",
+   "bWaterImprovement": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [
+   "FEATURE_REEF",
+   "FEATURE_REEF_BEACON"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_LIGHTHOUSE_GREAT_BARRIER_REEF": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_ENGINEERING",
+   "bWaterImprovement": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [
+   "FEATURE_PLATY_GREAT_BARRIER",
+   "FEATURE_GREAT_BARRIER_REEF_BEACON"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_BEACON_CORAL": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SAILING",
+   "bWaterImprovement": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [
+   "FEATURE_CORAL_REEF"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_BEACON_REEF": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SAILING",
+   "bWaterImprovement": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [
+   "FEATURE_REEF"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_BEACON_GREAT_BARRIER_REEF": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SAILING",
+   "bWaterImprovement": "1",
+   "bOutsideBorders": "1"
+  },
+  "feat": [
+   "FEATURE_PLATY_GREAT_BARRIER"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_MARINE_PRESERVE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_TOURISM",
+   "bWaterImprovement": "1",
+   "bRequiresFeature": "1",
+   "yield": "0/0/0"
+  },
+  "feat": [
+   "FEATURE_CORAL_REEF_LIGHTHOUSE",
+   "FEATURE_REEF_LIGHTHOUSE",
+   "FEATURE_PLATY_GREAT_BARRIER",
+   "FEATURE_PLATY_NUKUORO",
+   "FEATURE_PLATY_SHARK_BAY",
+   "FEATURE_PLATY_SUGARLOAF"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_TIDAL_HARNESS": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_COAST",
+   "TERRAIN_COAST_POLAR",
+   "TERRAIN_COAST_TROPICAL"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "bWaterImprovement": "1",
+   "yield": "-2/3/2",
+   "techyields": "WIRELESS_ELECTRICITY:0/1/1 WEATHER_CONTROL:0/1/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_SEA_MILL": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_COAST",
+   "TERRAIN_COAST_POLAR",
+   "TERRAIN_COAST_TROPICAL",
+   "TERRAIN_COAST_DEEP",
+   "TERRAIN_COAST_DEEP_POLAR",
+   "TERRAIN_COAST_DEEP_TROPICAL",
+   "TERRAIN_LAKE_SHORE",
+   "TERRAIN_SEA",
+   "TERRAIN_SEA_POLAR",
+   "TERRAIN_SEA_TROPICAL",
+   "TERRAIN_SEA_DEEP",
+   "TERRAIN_SEA_DEEP_POLAR",
+   "TERRAIN_SEA_DEEP_TROPICAL",
+   "TERRAIN_LAKE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "bWaterImprovement": "1",
+   "yield": "0/0/4",
+   "techyields": "WIRELESS_ELECTRICITY:0/0/2 WEATHER_CONTROL:0/0/2"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_EXTRACTION_FACILITY": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_SUPERSTRONG_ALLOYS",
+   "bWaterImprovement": "1",
+   "ImprovementPillage": "IMPROVEMENT_OFFSHORE_PLATFORM",
+   "yield": "0/5/5",
+   "techyields": "NANOMINING:0/1/1 TELEPORTATION:0/1/0"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_OIL",
+   "BONUS_NATURAL_GAS",
+   "BONUS_METHANE_ICE",
+   "BONUS_HYDROTHERMAL_VENT"
+  ]
+ },
+ "IMPROVEMENT_OFFSHORE_PLATFORM": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_PLASTICS",
+   "bWaterImprovement": "1",
+   "ImprovementUpgrade": "IMPROVEMENT_EXTRACTION_FACILITY",
+   "yield": "0/0/1",
+   "techyields": "GLOBALIZATION:0/0/1 DEEP_SEA_EXPLORATION:0/1/0 MODERN_SEISMOLOGY:0/1/1"
+  },
+  "feat": [],
+  "bonus": [
+   "BONUS_OIL",
+   "BONUS_NATURAL_GAS"
+  ]
+ },
+ "IMPROVEMENT_SUBMERGED_TOWN": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_COAST",
+   "TERRAIN_COAST_POLAR",
+   "TERRAIN_COAST_TROPICAL",
+   "TERRAIN_OCEAN",
+   "TERRAIN_OCEAN_POLAR",
+   "TERRAIN_OCEAN_TROPICAL",
+   "TERRAIN_SEA",
+   "TERRAIN_SEA_POLAR",
+   "TERRAIN_SEA_TROPICAL",
+   "TERRAIN_COAST_DEEP",
+   "TERRAIN_COAST_DEEP_POLAR",
+   "TERRAIN_COAST_DEEP_TROPICAL",
+   "TERRAIN_SEA_DEEP",
+   "TERRAIN_SEA_DEEP_POLAR",
+   "TERRAIN_SEA_DEEP_TROPICAL",
+   "TERRAIN_TRENCH",
+   "TERRAIN_TRENCH_POLAR",
+   "TERRAIN_TRENCH_TROPICAL",
+   "TERRAIN_LAKE_SHORE",
+   "TERRAIN_LAKE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MARINE_ARCHITECTURE",
+   "bWaterImprovement": "1",
+   "yield": "1/1/1",
+   "techyields": "DNA_COMPUTING:0/0/1 TELEPORTATION:0/1/1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_AQUATIC_ANTI_AIR_DEFENSE": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_COAST",
+   "TERRAIN_COAST_POLAR",
+   "TERRAIN_COAST_TROPICAL",
+   "TERRAIN_OCEAN",
+   "TERRAIN_OCEAN_POLAR",
+   "TERRAIN_OCEAN_TROPICAL",
+   "TERRAIN_SEA",
+   "TERRAIN_SEA_POLAR",
+   "TERRAIN_SEA_TROPICAL",
+   "TERRAIN_COAST_DEEP",
+   "TERRAIN_COAST_DEEP_POLAR",
+   "TERRAIN_COAST_DEEP_TROPICAL",
+   "TERRAIN_SEA_DEEP",
+   "TERRAIN_SEA_DEEP_POLAR",
+   "TERRAIN_SEA_DEEP_TROPICAL",
+   "TERRAIN_TRENCH",
+   "TERRAIN_TRENCH_POLAR",
+   "TERRAIN_TRENCH_TROPICAL",
+   "TERRAIN_LAKE_SHORE",
+   "TERRAIN_LAKE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ORBITAL_FLIGHT",
+   "bWaterImprovement": "1",
+   "bOutsideBorders": "1",
+   "iCulture": "5"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_AQUATIC_FORCEFIELD": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_COAST",
+   "TERRAIN_COAST_POLAR",
+   "TERRAIN_COAST_TROPICAL",
+   "TERRAIN_OCEAN",
+   "TERRAIN_OCEAN_POLAR",
+   "TERRAIN_OCEAN_TROPICAL",
+   "TERRAIN_SEA",
+   "TERRAIN_SEA_POLAR",
+   "TERRAIN_SEA_TROPICAL",
+   "TERRAIN_COAST_DEEP",
+   "TERRAIN_COAST_DEEP_POLAR",
+   "TERRAIN_COAST_DEEP_TROPICAL",
+   "TERRAIN_SEA_DEEP",
+   "TERRAIN_SEA_DEEP_POLAR",
+   "TERRAIN_SEA_DEEP_TROPICAL",
+   "TERRAIN_TRENCH",
+   "TERRAIN_TRENCH_POLAR",
+   "TERRAIN_TRENCH_TROPICAL",
+   "TERRAIN_LAKE_SHORE",
+   "TERRAIN_LAKE"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SHIELDING",
+   "bWaterImprovement": "1",
+   "bOutsideBorders": "1",
+   "bActsAsCity": "1",
+   "iUniqueRange": "2",
+   "iCulture": "10",
+   "iCultureRange": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_LAND_WORKED": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_WATER_WORKED": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_CITY_RUINS": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_CITY_RUINS_ARCOLOGY": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {},
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_GOODY_HUT": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_DESERT",
+   "TERRAIN_TAIGA",
+   "TERRAIN_MARSH",
+   "TERRAIN_LUSH",
+   "TERRAIN_SCRUB",
+   "TERRAIN_MUDDY"
+  ],
+  "tags": {
+   "bGoody": "1"
+  },
+  "feat": [
+   "FEATURE_JUNGLE",
+   "FEATURE_FOREST",
+   "FEATURE_FOREST_ANCIENT",
+   "FEATURE_SWAMP"
+  ],
+  "bonus": []
+ },
+ "IMPROVEMENT_GOODY_ISLAND": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [
+   "TERRAIN_COAST",
+   "TERRAIN_LAKE_SHORE"
+  ],
+  "tags": {
+   "bWaterImprovement": "1",
+   "bGoody": "1"
+  },
+  "feat": [],
+  "bonus": []
+ },
+ "IMPROVEMENT_CITY": {
+  "files": [
+   "XML\\Terrain\\CIV4ImprovementInfos.xml"
+  ],
+  "terr": [],
+  "tags": {
+   "PrereqTech": "TECH_DUMMY",
+   "bActsAsCity": "1"
+  },
+  "feat": [],
+  "bonus": []
+ }
+}

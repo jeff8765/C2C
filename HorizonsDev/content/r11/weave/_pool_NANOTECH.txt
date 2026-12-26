@@ -1,0 +1,146 @@
+era NANOTECH columns 140-153, round-11 columns []
+free clean cells: 149:1,19 150:5,19 152:19 153:1,3,5,15,17,19
+-- sources (x y name type) within 8 of x=153
+  145  1 Magnetic Sails                     TECH_MAGNETIC_SAILS
+  145  3 Planetary Manufacturing            TECH_PLANETARY_MANUFACTURING
+  145  5 Helium-3 Mining                    TECH_HZ_HELIUM3_MINING (r7)
+  145  7 Electromagnetic Field Shielding    TECH_ELECTROMAGNETIC_FIELD_SHIELDING
+  145  9 Nanoelectronics                    TECH_NANOELECTRONICS
+  145 11 Orbital Solar Power                TECH_HZ_ORBITAL_SOLAR_POWER (r7)
+  145 13 Automated Urbanization             TECH_AUTOMATED_URBANIZATION
+  145 15 Biomimetics                        TECH_BIOMIMETICS
+  145 17 Novus Chemistry                    TECH_NOVUS_CHEMISTRY
+  145 19 Rapid Recuperation                 TECH_RAPID_RECUPERATION
+  146  1 Interplanetary Internet            TECH_HZ_INTERPLANETARY_INTERNET (r7)
+  146  3 Spin Gravity                       TECH_HZ_SPIN_GRAVITY (r7)
+  146  5 Wireless Electricity               TECH_WIRELESS_ELECTRICITY
+  146  7 Nanorobotics                       TECH_NANOROBOTICS
+  146  9 Warmachines                        TECH_WARMACHINES
+  146 11 Advanced Computers                 TECH_ADVANCED_COMPUTERS
+  146 13 Vertical Farming                   TECH_VERTICAL_FARMING
+  146 15 De-Extinction                      TECH_HZ_DE_EXTINCTION (r7)
+  146 17 Anti-Aging Medicine                TECH_ANTI_AGING_MEDICINE
+  146 19 Bionics                            TECH_BIONICS
+  147  1 Photon Thermodynamics              TECH_PHOTON_THERMODYNAMICS
+  147  3 Supersonic Rails                   TECH_SUPERSONIC_RAILS
+  147  5 Accelerated Germination            TECH_ACCELERATED_GERMINATION
+  147  7 Interactive Glass                  TECH_INTERACTIVE_GLASS
+  147  9 Amplified Wavelengths              TECH_AMPLIFIED_WAVELENGTHS
+  147 11 Droids                             TECH_DROIDS
+  147 13 Superstrong Alloys                 TECH_SUPERSTRONG_ALLOYS
+  147 15 Civilizational Refuges             TECH_HZ_CIVILIZATIONAL_REFUGES (r8)
+  147 17 Smart Drugs                        TECH_SMART_DRUGS
+  147 19 Exocortex Networks                 TECH_EXOCORTEX_NETWORKS
+  148  1 Machine Ethics                     TECH_HZ_MACHINE_ETHICS (r8)
+  148  5 Carbon Capture                     TECH_HZ_CARBON_CAPTURE (r7)
+  148  7 Robot Leagues                      TECH_HZ_ROBOT_LEAGUES (r8)
+  148 11 Synthetic Personhood               TECH_HZ_SYNTHETIC_PERSONHOOD (r7)
+  148 15 Space Tethers                      TECH_HZ_SPACE_TETHERS (r7)
+  148 17 Nanomedicine                       TECH_HZ_NANOMEDICINE (r7)
+  148 19 Memory Prostheses                  TECH_HZ_MEMORY_PROSTHESES (r8)
+  149  3 Skyroads                           TECH_SKYROADS
+  149  5 Environmental Economics            TECH_ENVIRONMENTAL_ECONOMICS
+  149  7 Solar Geoengineering               TECH_HZ_SOLAR_GEOENGINEERING (r8)
+  149  9 Quantum Computing                  TECH_QUANTUM_COMPUTING
+  149 11 Androids                           TECH_ANDROIDS
+  149 13 Ion Beams                          TECH_ION_BEAMS
+  149 15 Molecular Machines                 TECH_HZ_MOLECULAR_MACHINES (r8)
+  149 17 Regenerative Medicine              TECH_REGENERATIVE_MEDICINE
+  150  1 Orbital Flight                     TECH_ORBITAL_FLIGHT
+  150  3 Levitation                         TECH_LEVITATION
+  150  7 Battlefield Sports                 TECH_BATTLEFIELD_SPORTS
+  150  9 Universal Translator               TECH_UNIVERSAL_TRANSLATOR
+  150 11 Planetary Economics                TECH_PLANETARY_ECONOMICS
+  150 13 Electromagnetic Voltage            TECH_ELECTROMAGNETIC_VOLTAGE
+  150 15 DNA Computing                      TECH_DNA_COMPUTING
+  150 17 Cyberimmunology                    TECH_CYBERIMMUNOLOGY
+  151  1 Cloaking                           TECH_CLOAKING
+  151  3 Exo-Earth Imaging                  TECH_HZ_EXO_EARTH_IMAGING (r8)
+  151  5 Cybersocial Integration            TECH_CYBERSOCIAL_INTEGRATION
+  151  7 Personal Robots                    TECH_PERSONAL_ROBOTS
+  151  9 Lunar Trade                        TECH_LUNAR_TRADE
+  151 11 Supercharged Crystallography       TECH_SUPERCHARGED_CRYSTALLOGRAPHY
+  151 13 Designer Microbiology              TECH_DESIGNER_MICROBIOLOGY
+  151 15 Hypothetical Biochemistry          TECH_HYPOTHETICAL_BIOCHEMISTRY
+  151 17 Dystopia Pathogens                 TECH_DYSTOPIA_PATHOGENS
+  151 19 Cybernetics                        TECH_CYBERNETICS
+  152  3 Post-Quantum Cryptography          TECH_HZ_POST_QUANTUM_CRYPTOGRAPHY (r8)
+  152  5 In-Space Assembly                  TECH_HZ_IN_SPACE_ASSEMBLY (r8)
+  152 17 Commons Governance                 TECH_HZ_COMMONS_GOVERNANCE (r8)
+  153  7 Pressurized Rovers                 TECH_HZ_PRESSURIZED_ROVERS (r8)
+  153 11 Deep-Time Archives                 TECH_HZ_DEEP_TIME_ARCHIVES (r8)
+  153 13 Grown Architecture                 TECH_HZ_GROWN_ARCHITECTURE (r8)
+-- dependents (x name type ands) in 154-171
+  155 Deep Space Colonies                TECH_DEEP_SPACE_COLONIES             ands 4
+  155 Artificial Photosynthesis          TECH_ARTIFICIAL_PHOTOSYNTHESIS       ands 4
+  155 Unification Physics                TECH_UNIFICATION_PHYSICS             ands 2
+  155 Binary Legislation                 TECH_BINARY_LEGISLATION              ands 3
+  155 Synthetic Synesthesia              TECH_SYNTHETIC_SYNESTHESIA           ands 2
+  155 Neuron Engineering                 TECH_NEURON_ENGINEERING              ands 3
+  155 Planetary Trade                    TECH_PLANETARY_TRADE                 ands 2
+  155 Species Uplifting                  TECH_SPECIES_UPLIFTING               ands 0
+  156 Kuiper Belt Exploration            TECH_KUIPER_BELT_EXPLORATION         ands 3
+  156 Hypermagnetics                     TECH_HYPERMAGNETICS                  ands 1
+  156 Simulated Reality                  TECH_SIMULATED_REALITY               ands 4
+  156 Frost Beams                        TECH_FROST_BEAMS                     ands 0
+  156 Binary Subconsciousness            TECH_BINARY_SUBCONSCIOUSNESS         ands 3
+  156 Utopia Destiny                     TECH_UTOPIA_DESTINY                  ands 4
+  156 Novo Paleontology                  TECH_NOVO_PALEONTOLOGY               ands 4
+  156 Homo Superior                      TECH_HOMO_SUPERIOR                   ands 1
+  156 Quadruple Helix                    TECH_QUADRUPLE_HELIX                 ands 2
+  157 Weightless Flight                  TECH_WEIGHTLESS_FLIGHT               ands 2
+  157 Megastructure Engineering          TECH_MEGASTRUCTURE_ENGINEERING       ands 1
+  157 Synergetics                        TECH_SYNERGETICS                     ands 1
+  157 Smart Dust                         TECH_SMART_DUST                      ands 0
+  157 Social Calculus                    TECH_SOCIAL_CALCULUS                 ands 2
+  157 Artificial Evolution               TECH_ARTIFICIAL_EVOLUTION            ands 2
+  157 Cryonics                           TECH_CRYONICS                        ands 2
+  157 Binary Semiotics                   TECH_BINARY_SEMIOTICS                ands 1
+  158 Astrogation Constellation          TECH_ASTROGATION_CONSTELLATION       ands 4
+  158 Anti-Gravity Fields                TECH_ANTI_GRAVITY_FIELDS             ands 1
+  158 Mind Uploading                     TECH_MIND_UPLOADING                  ands 3
+  158 Optronics                          TECH_OPTRONICS                       ands 1
+  158 Evolved Construction               TECH_EVOLVED_CONSTRUCTION            ands 3
+  158 Botanical Alchemy                  TECH_BOTANICAL_ALCHEMY               ands 1
+  158 Nutraceutical Animals              TECH_NUTRACEUTICAL_ANIMALS           ands 1
+  158 Whole Brain Emulation              TECH_WHOLE_BRAIN_EMULATION           ands 2
+  159 Orbital Megastructures             TECH_ORBITAL_MEGASTRUCTURES          ands 3
+  159 Shielding                          TECH_SHIELDING                       ands 2
+  159 Technological Singularity          TECH_TECHNOLOGICAL_SINGULARITY       ands 3
+  159 Organic Cities                     TECH_ORGANIC_CITIES                  ands 2
+  159 Abyss Colonization                 TECH_ABYSS_COLONIZATION              ands 4
+  159 Nanomining                         TECH_NANOMINING                      ands 1
+  159 Artificial Life                    TECH_ARTIFICIAL_LIFE                 ands 2
+  159 Comprehensive Cybernetics          TECH_COMPREHENSIVE_CYBERNETICS       ands 2
+  160 Frictionless Flight                TECH_FRICTIONLESS_FLIGHT             ands 1
+  160 Animamaterials                     TECH_ANIMAMATERIALS                  ands 2
+  160 Transhumanism                      TECH_TRANSHUMANISM                   ands 2
+  160 Knowledge Mercantilism             TECH_KNOWLEDGE_MERCANTILISM          ands 1
+  160 Apocalyptic Pathogens              TECH_APOCALYPTIC_PATHOGENS           ands 3
+  160 Gaia Ecology                       TECH_GAIA_ECOLOGY                    ands 3
+  160 Artificial Nucleosynthesis         TECH_ARTIFICIAL_NUCLEOSYNTHESIS      ands 2
+  160 Speculative Physiology             TECH_SPECULATIVE_PHYSIOLOGY          ands 2
+  160 Mythological Bestiary              TECH_MYTHOLOGICAL_BESTIARY           ands 3
+  160 Sapientroids                       TECH_SAPIENTROIDS                    ands 2
+  161 Advanced Shielding                 TECH_ADVANCED_SHIELDING              ands 2
+  161 Advanced Warmachines               TECH_ADVANCED_WARMACHINES            ands 1
+  161 Photonic Satellites                TECH_PHOTONIC_SATELLITES             ands 1
+  161 Terra Computer                     TECH_TERRA_COMPUTER                  ands 3
+  161 Binary Psychokinesis               TECH_BINARY_PSYCHOKINESIS            ands 3
+  161 Human Transmutation                TECH_HUMAN_TRANSMUTATION             ands 2
+  162 Nanomorphics                       TECH_NANOMORPHICS                    ands 3
+  162 Thermal Negation                   TECH_THERMAL_NEGATION                ands 1
+  163 Asteroid Extraction                TECH_ASTEROID_EXTRACTION             ands 2
+  163 Planetary Defenses                 TECH_PLANETARY_DEFENSES              ands 4
+  163 Nanoshielding                      TECH_NANOSHIELDING                   ands 1
+  163 Sentient Earth                     TECH_SENTIENT_EARTH                  ands 3
+  163 Weather Control                    TECH_WEATHER_CONTROL                 ands 2
+  163 Subterranean Exploration           TECH_SUBTERRANEAN_EXPLORATION        ands 0
+  164 Nano-Disassembly                   TECH_NANO_DISASSEMBLY                ands 1
+  164 Molecular Scanning                 TECH_MOLECULAR_SCANNING              ands 2
+  165 Solar Ordnance                     TECH_SOLAR_ORDNANCE                  ands 2
+  165 Lunar Megastructures               TECH_LUNAR_MEGASTRUCTURES            ands 0
+  166 Nuclear Pulse Propulsion           TECH_NUCLEAR_PULSE_PROPULSION        ands 1
+  166 Planetary Megastructures           TECH_PLANETARY_MEGASTRUCTURES        ands 1
+  166 Nanotroids                         TECH_NANOTROIDS                      ands 1
+  166 Extraterrestrial Agriculture       TECH_EXTRATERRESTRIAL_AGRICULTURE    ands 3

@@ -1,0 +1,50 @@
+# memwatch11 r15_U6b start 2026-12-06 18:21:08
+18:21:21 +12.0 game pid 23248 (handle True)
+18:21:21 +12.0 ws 35 private 20 virtual 181 largest-free 2046 free 3914
+18:21:23 +15.0 ws 32 private 20 virtual 175 largest-free 2046 free 3920
+18:21:25 +17.0 ws 34 private 22 virtual 177 largest-free 2046 free 3918
+18:21:27 +19.0 ws 34 private 23 virtual 177 largest-free 2046 free 3918
+18:21:29 +21.0 ws 35 private 23 virtual 181 largest-free 2046 free 3914
+18:21:31 +23.0 ws 35 private 23 virtual 181 largest-free 2046 free 3914
+18:21:33 +25.0 ws 36 private 24 virtual 181 largest-free 2046 free 3914
+18:21:35 +27.0 ws 36 private 24 virtual 181 largest-free 2046 free 3914
+18:21:37 +29.0 ws 36 private 25 virtual 181 largest-free 2046 free 3914
+18:21:39 +31.0 ws 37 private 25 virtual 190 largest-free 2046 free 3905
+18:21:41 +33.1 ws 37 private 25 virtual 191 largest-free 2046 free 3904
+18:21:43 +35.1 ws 45 private 34 virtual 519 largest-free 2046 free 3576
+18:21:45 +37.1 ws 46 private 35 virtual 519 largest-free 2046 free 3576
+18:21:47 +39.1 ws 90 private 52 virtual 1486 largest-free 1790 free 2609
+18:21:49 +41.1 ws 114 private 74 virtual 1508 largest-free 1790 free 2587
+18:21:51 +43.1 ws 301 private 274 virtual 1728 largest-free 1790 free 2366
+18:21:53 +45.1 ws 278 private 243 virtual 1789 largest-free 1790 free 2305
+18:21:55 +47.1 ws 398 private 366 virtual 1840 largest-free 1790 free 2255
+18:21:57 +49.2 ws 495 private 474 virtual 1918 largest-free 1790 free 2177
+18:21:59 +51.2 ws 496 private 467 virtual 1946 largest-free 1790 free 2149
+18:22:01 +53.2 ws 468 private 436 virtual 1905 largest-free 1790 free 2190
+18:22:03 +55.3 ws 599 private 572 virtual 2017 largest-free 1790 free 2078
+18:22:05 +57.3 ws 601 private 574 virtual 2017 largest-free 1790 free 2078
+18:22:07 +59.3 ws 608 private 642 virtual 2030 largest-free 1789 free 2065
+18:22:09 +61.4 ws 605 private 576 virtual 2028 largest-free 1790 free 2067
+18:22:11 +63.4 ws 633 private 703 virtual 2382 largest-free 1508 free 1713
+18:22:13 +65.4 ws 658 private 728 virtual 2406 largest-free 1508 free 1689
+18:22:15 +67.5 ws 681 private 742 virtual 2424 largest-free 1508 free 1670
+18:22:17 +69.5 ws 681 private 742 virtual 2422 largest-free 1508 free 1673
+18:22:19 +71.5 ws 681 private 742 virtual 2422 largest-free 1508 free 1673
+18:22:21 +73.6 LOG INIT 2026-12-06 18:22:21
+18:22:21 +73.6 ws 828 private 890 virtual 2575 largest-free 1381 free 1520
+18:22:23 +75.6 ws 830 private 892 virtual 2575 largest-free 1381 free 1520
+18:22:26 +77.7 ws 830 private 892 virtual 2575 largest-free 1381 free 1520
+18:22:28 +79.7 ws 830 private 892 virtual 2575 largest-free 1381 free 1520
+18:22:30 +81.8 ws 830 private 892 virtual 2575 largest-free 1381 free 1520
+18:22:32 +83.9 ws 830 private 892 virtual 2575 largest-free 1381 free 1520
+18:22:34 +85.9 ws 830 private 892 virtual 2575 largest-free 1381 free 1520
+18:22:36 +88.0 ws 860 private 910 virtual 2615 largest-free 1365 free 1480
+18:22:38 +90.0 LOG START NEW turn=0 map=C2C_Sol 88x88 plots=7744 world=WORLDSIZE_DUEL speed=GAMESPEED_NORMAL era=C2C_ERA_PREHISTORIC players=8 cities=0 units=4 buildings=8415 unitTypes=2417
+18:22:38 +90.0 ws 935 private 951 virtual 2621 largest-free 1334 free 1474
+18:22:40 +92.1 game process ended
+SUMMARY run r15_U6b
+SUMMARY markers (s after watcher start): game process 12, INIT 74, START NEW 90
+SUMMARY watcher start -> INIT (main menu: XML + Python loaded): 74 s
+SUMMARY INIT -> START NEW: 16 s; LOADFILE request -> START LOAD (save load): -; START LOAD -> LOADED: -
+SUMMARY memory at the last sample (+90 s): working set 935 MB, private 951 MB, VIRTUAL 2621 MB, largest free 1334 MB, free 1474 MB
+SUMMARY peak virtual 2621 MB (+90 s); smallest largest-free block 1334 MB (+90 s); 39 samples

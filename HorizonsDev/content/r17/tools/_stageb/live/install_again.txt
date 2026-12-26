@@ -1,0 +1,125 @@
+﻿tech unit preflight ok (scratch copy): check, apply, apply again, revert; 661 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 580 of them; core file 1106602 -> 1138231 bytes; every prerequisite resolves; revert = original bytes
+engine unit: rebuilt21 in use now (sha1 78540b57f794); round 10 will use rebuilt21 (present in engine/dll)
+engine unit (round 12 Act I): rebuilt21 in use now (sha1 78540b57f794); Act I will use rebuilt21 (present)
+round 12: final/ carries KA KB KT KS KE KP KX VK VL JK (acts I,II,III); installed now: KA KB KT KS KE KP KX VK VL JK
+round 13: final/ carries DT DM FD DX YA (acts I,II); installed now: DT DM FD DX YA; map script in final/: mapfix/v5
+round 14: final/ carries 41 batches; installed now: 41; tech unit in the game: r15
+round 15: final/ carries 8 batches; installed now: 8; tech unit in the game: r15
+round 16: final/ carries 8 batches; installed now: 8 (no tech unit of its own; in the game: r15)
+16.1: the pre-16.1 files are kept already (9, since 2026-12-09 19:25:43, C:\Users\jeffr\Downloads\Caveman2Cosmos\HorizonsDev\backups\p161)
+patch 16.1: final/ carries SL SM; installed now: SL SM; DLL in use: rebuilt21
+round 17: final/ carries 12 batches; installed now: 12 (no tech unit of its own; in the game: r15)
+BUILDING_DYSON_SWARM_COORDINATOR: already fixed
+BUILDING_SOLAR_DYSON_SPHERE: already fixed
+engine unit: variant rebuilt21: present in C:\Users\jeffr\Downloads\Caveman2Cosmos\HorizonsDev\engine\dll\rebuilt21
+  already in use: rebuilt21
+  in use now: rebuilt21  (10489856 bytes, sha1 78540b57f794)
+engine unit: rebuilt21 in use (before round 10: rebuilt7g, written down in C:\Users\jeffr\Downloads\Caveman2Cosmos\HorizonsDev\backups\r10_engine.json)
+installed 0 files (0 mod files replaced with backup, 0 pack files refreshed)
+pruned 0 stale files from the pack's own folders
+MLF: already registered
+map script: already installed
+core patch LD (apply_core_patch_ld.py): already applied
+core patch AY (apply_core_patch_ay.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/Python/Platyping/NaturalWonders.py: already applied
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Python/Contrib/HzAtlas.py: updated
+core patch TX (apply_core_patch_tx.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/Python/Contrib/HzTapestry.py: updated
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Python/Screens/Advisors/CvCivicsScreen.py: already applied
+Assets/Python/Screens/Advisors/CvForeignAdvisor.py: already applied
+Assets/Python/Contrib/DynamicCivNames.py: already applied
+core patch DA (apply_core_patch_da.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Python/Screens/CvVictoryScreen.py: already applied
+Assets/Python/Contrib/HzTapestry.py: patched (pack file, no backup)
+core patch BA (apply_core_patch_ba.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Python/Contrib/HzTapestry.py: patched (pack file, no backup)
+core patch GX (apply_core_patch_gx.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/XML/Schema/C2C_CIV4TerrainSchema.xml: already applied
+core patch GX (apply_core_patch_r10.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+    option  Assets/XML/GameInfo/CIV4GameOptionInfos.xml: GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS applied (last entry)
+    lsystem Assets/XML/Buildings/CIV4PlotLSystem.xml: applied (generated 1060044 bytes, 45 Types drawn, from original e18e3b563e17)
+    python  strata_py_patch.py: 4 of 5 edits applied (1 pending)
+check: ok - each part is applied or can be applied
+Assets/XML/GameInfo/CIV4GameOptionInfos.xml: already applied
+Assets/XML/Buildings/CIV4PlotLSystem.xml: already applied
+    python  written   Assets/Python/Contrib/HzAtlas.py
+    python  unchanged Assets/Python/CvGameUtils.py
+    python  unchanged Assets/Python/EntryPoints/CvRandomEventInterface.py
+core patch GU (apply_core_patch_gu.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/XML/GameText/Global_CIV4GameText.xml: already applied
+Assets/XML/GameText/Improvements_CIV4GameText.xml: already applied
+Assets/XML/GameText/Build_CIV4GameText.xml: already applied
+core patch LG (apply_core_patch_lg.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Python/Screens/Advisors/CvForeignAdvisor.py: already applied
+Assets/Python/Screens/Advisors/CvCivicsScreen.py: already applied
+Assets/Python/Contrib/HzTapestry.py: patched (pack file, no backup)
+core patch KA (apply_core_patch_r12.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/XML/Schema/C2C_CIV4UnitSchema.xml: already applied
+core patch KA (apply_core_patch_r12defs.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/XML/GlobalDefinesAlt.xml: switch OFF - nothing to apply
+core patch KP (apply_core_patch_kp.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Config/init.xml: already applied
+core patch JK (apply_core_patch_jk.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/Python/Screens/CvMainInterface.py: already applied
+Assets/Config/init.xml: already applied
+core patch DT (apply_core_patch_dt.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Config/init.xml: patched (existing backup kept)
+Assets/Python/Contrib/HzHistory.py: already applied
+core patch LV (apply_core_patch_lv.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Config/init.xml: patched (existing backup kept)
+core patch SW (apply_core_patch_sw.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Config/init.xml: patched (existing backup kept)
+core patch SL (apply_core_patch_sl.py):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+Assets/Config/init.xml: already applied
+core patch tables (core_patch.py AP AQ):
+mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos; batches: AP AQ
+Assets/Python/EntryPoints/CvCultureLinkInterface.py  (LF)  unchanged
+    AP CIVILIZATION_HZ_VIETNAM            in block
+    AP CIVILIZATION_HZ_MAJAPAHIT          in block
+    AP CIVILIZATION_HZ_CHOLA              in block
+    AP CIVILIZATION_HZ_NUBIA              in block
+    AP CIVILIZATION_HZ_SWAHILI            in block
+    AP CIVILIZATION_HZ_KONGO              in block
+    AP CIVILIZATION_HZ_PHOENICIA          in block
+    AP CIVILIZATION_HZ_ARMENIA            in block
+    AQ CIVILIZATION_HZ_GEORGIA            in block
+    AQ CIVILIZATION_HZ_HUNGARY            in block
+    AQ CIVILIZATION_HZ_VENICE             in block
+    AQ CIVILIZATION_HZ_HUNS               in block
+    AQ CIVILIZATION_HZ_MAPUCHE            in block
+    AQ CIVILIZATION_HZ_SHAWNEE            in block
+    AQ CIVILIZATION_HZ_HAITI              in block
+    AQ CIVILIZATION_HZ_GRAN_COLOMBIA      in block
+Assets/Python/Contrib/DynamicCivNames.py  (LF)  unchanged
+    AP LEADER_HZ_TRUNG_TRAC               in block
+    AP LEADER_HZ_AMANIRENAS               in block
+    AQ LEADER_HZ_TAMAR                    in block
+tech unit: core patch (apply_core_patch_techs.py apply):
+  core tech file patched (1138231 bytes, sha256 6c4e992b203f; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+verified: all 8286 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+verified: tech unit whole - installed: 944 core technologies + 661 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)

@@ -1,0 +1,282 @@
+# memwatch11 r11b3_lg start 2026-11-28 21:08:18
+21:08:18 +0.0 LOG INIT 2026-11-28 21:05:32
+21:08:18 +0.0 LOG START NEW turn=0 map=C2C_Sol 88x88 plots=7744 world=WORLDSIZE_DUEL speed=GAMESPEED_NORMAL era=C2C_ERA_PREHISTORIC players=8 cities=0 units=4 buildings=7760 unitTypes=2415
+21:08:18 +0.0 LOG SCENARIO loaded C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\bench\scenarios\grandeur_lg.py
+21:08:18 +0.0 LOG R11 OK G1 HzGrandeur.selfCheck(): 0 problems []
+21:08:18 +0.0 LOG R11 OK G1 HzGrandeurData: 69 capstones (want 69), 60 stories (want 60), 14 prospect resources (want 14)
+21:08:18 +0.0 LOG R11 OK G1 PythonErr.log of the running game is empty (0 lines) []
+21:08:18 +0.0 LOG R11 INSTR HzGrandeur.pulse / storyTurn / canAsk wrapped (count + time); HzGrandeur.CyInterface records addMessage
+21:08:18 +0.0 LOG SCENARIO onStart done in 0.21 s
+21:08:18 +0.0 LOG R11 OK G2 turn 0, no column-25 technology yet: pulse calls 0 (want 0), 'HzGrandeur:' lines 0
+21:08:18 +0.0 LOG T 0 4.063 players=8 cities=2 units=4 pop=10 gold=259 score=120
+21:08:18 +0.0 LOG R11 OK G2 turn 1, no column-25 technology yet: pulse calls 0 (want 0), 'HzGrandeur:' lines 0
+21:08:18 +0.0 LOG T 1 1.176 players=8 cities=2 units=8 pop=10 gold=308 score=120
+21:08:18 +0.0 LOG R11 OK G2 turn 2, no column-25 technology yet: pulse calls 0 (want 0), 'HzGrandeur:' lines 0
+21:08:18 +0.0 LOG T 2 1.389 players=8 cities=4 units=14 pop=12 gold=307 score=144
+21:08:18 +0.0 LOG R11 OK G2 turn 3, no column-25 technology yet: pulse calls 0 (want 0), 'HzGrandeur:' lines 0
+21:08:18 +0.0 LOG T 3 3.215 players=8 cities=4 units=20 pop=12 gold=289 score=144
+21:08:18 +0.0 LOG R11 OK G2 turn 4, no column-25 technology yet: pulse calls 0 (want 0), 'HzGrandeur:' lines 0
+21:08:18 +0.0 LOG T 4 1.493 players=8 cities=4 units=26 pop=12 gold=271 score=145
+21:08:18 +0.0 LOG R11 G3 turn 5: TECH_TRADE (column 25) given to team 0
+21:08:18 +0.0 LOG T 5 3.985 players=8 cities=4 units=32 pop=12 gold=251 score=146
+21:08:18 +0.0 LOG R11 AGE turn 6: BUILDING_HZ_CAPSTONE_KILN put into Rome of player 0 (golden-age turns now 0, length 4, n 4)
+21:08:18 +0.0 LOG T 6 3.641 players=8 cities=4 units=39 pop=12 gold=231 score=147
+21:08:18 +0.0 LOG R11 FAIL G3 the pulse runs (2 calls); the prospectors looked at 14 resources on this NEW map, missing ['BONUS_HZ_TAMARIND', 'BONUS_HZ_CARNAUBA'], deposits 0 (want 14 / [] / 0)
+21:08:18 +0.0 LOG R11 OK G4 Age of the Kiln for player 0: ageLog [(7, 0, 'BUILDING_HZ_CAPSTONE_KILN', 4, False)], golden-age turns now 4 (n 4, length 4)
+21:08:18 +0.0 LOG R11 OK G4 agesReport(0) KILN: [('BUILDING_HZ_CAPSTONE_KILN', 1, 7)]
+21:08:18 +0.0 LOG T 7 2.365 players=8 cities=4 units=42 pop=13 gold=260 score=159
+21:08:18 +0.0 LOG T 8 2.095 players=8 cities=4 units=49 pop=13 gold=239 score=159
+21:08:18 +0.0 LOG R11 AGE turn 9: BUILDING_HZ_CAPSTONE_GUILD put into Rome of player 0 (golden-age turns now 2, length 4, n 4)
+21:08:18 +0.0 LOG T 9 1.438 players=8 cities=4 units=54 pop=13 gold=269 score=160
+21:08:18 +0.0 LOG R11 OK G5 Age of the Guild during the golden age: ageLog [(10, 0, 'BUILDING_HZ_CAPSTONE_GUILD', 4, True)]; golden-age turns 2 before, 5 now (want about 5 = remaining + n)
+21:08:18 +0.0 LOG T 10 3.185 players=8 cities=4 units=59 pop=13 gold=249 score=161
+21:08:18 +0.0 LOG T 11 2.288 players=8 cities=4 units=62 pop=13 gold=239 score=162
+21:08:18 +0.0 LOG R11 AGE turn 12: BUILDING_HZ_CAPSTONE_TOMB put into Rome of player 0 (golden-age turns now 3, length 4, n 4)
+21:08:18 +0.0 LOG R11 AGE turn 12: BUILDING_HZ_CAPSTONE_FEAST put into Rome of player 0 (golden-age turns now 3, length 4, n 4)
+21:08:18 +0.0 LOG R11 AGE turn 12: BUILDING_HZ_CAPSTONE_NET put into Rome of player 0 (golden-age turns now 3, length 4, n 4)
+21:08:18 +0.0 LOG T 12 3.540 players=8 cities=4 units=70 pop=13 gold=349 score=163
+21:08:18 +0.0 LOG T 13 3.997 players=8 cities=4 units=69 pop=13 gold=385 score=164
+21:08:18 +0.0 LOG T 14 2.116 players=8 cities=4 units=72 pop=13 gold=417 score=165
+21:08:18 +0.0 LOG T 15 2.694 players=8 cities=4 units=73 pop=13 gold=450 score=165
+21:08:18 +0.0 LOG R11 OK G6 three capstones in one turn: Ages so far after turns 13-16 [3, 4, 5, 5] (want 3 4 5 5), turns of the three Ages [13, 14, 15] (consecutive)
+21:08:18 +0.0 LOG T 16 3.075 players=8 cities=4 units=74 pop=13 gold=418 score=165
+21:08:18 +0.0 LOG R11 G8 new player 2: CIVILIZATION_ABORIGINES / LEADER_YAGAN, alive True
+21:08:18 +0.0 LOG R11 AGE turn 17: BUILDING_HZ_CAPSTONE_KILN put into Uppsalir of player 1 (golden-age turns now 0, length 4, n 4)
+21:08:18 +0.0 LOG R11 AGE turn 17: BUILDING_HZ_CAPSTONE_KILN put into Pitjantjatjara of player 2 (golden-age turns now 0, length 4, n 4)
+21:08:18 +0.0 LOG R11 G8 team 0 met team 1: True; team 2 met: True
+21:08:18 +0.0 LOG T 17 4.759 players=9 cities=5 units=80 pop=18 gold=449 score=227
+21:08:18 +0.0 LOG T 18 2.934 players=9 cities=5 units=86 pop=18 gold=481 score=227
+21:08:18 +0.0 LOG R11 FAIL G8 capstones of two AIs: player 1: Ages 0, golden-age turns 0 -> 0; player 2: Ages 0, golden-age turns 0 -> 0
+21:08:18 +0.0 LOG R11 FAIL G8 player 0 told of the met civilization's Age once, without an arrow (x []); of the unmet one 0 times: []
+21:08:18 +0.0 LOG T 19 1.860 players=9 cities=5 units=87 pop=18 gold=513 score=242
+21:08:18 +0.0 LOG T 20 1.513 players=9 cities=5 units=89 pop=18 gold=475 score=243
+21:08:18 +0.0 LOG T 21 2.131 players=9 cities=5 units=98 pop=18 gold=456 score=245
+21:08:18 +0.0 LOG R11 OK POPUP no LG event on record for any player (a fired trigger would be a popup for a human): []
+21:08:18 +0.0 LOG R11 MSG 5 messages of HzGrandeur, 5 to player 0: The Age of the Kiln has begun in Rome. A golden age of 4 turns begins. | The Age of the Guild has begun in Rome. Our golden age is lengthened by 4 turn
+21:08:18 +0.0 LOG R11 COST pulse time per game turn (all players): mean 4.34 ms, max 14.97 ms over 17 turns
+21:08:18 +0.0 LOG R11 G7 saved at turn 22 to C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\cb4473c3-3690-4ff2-91bc-4f570f7faf1c\scratchpad\r11bench\saves\b3_newgame.CivBeyondSwordSave (890750 bytes): player
+21:08:18 +0.0 LOG R11 OK END PythonErr.log of the running game is empty (0 lines) []
+21:08:18 +0.0 LOG R11 per test (ok/all): END 1/1, G1 3/3, G2 5/5, G3 0/1, G4 2/2, G5 1/1, G6 1/1, G8 0/2, POPUP 1/1
+21:08:18 +0.0 LOG R11 SUMMARY ok=14 fail=3
+21:08:18 +0.0 LOG R11 LG DONE
+21:08:18 +0.0 LOG DONE grandeur_lg newgame
+21:08:39 +18.1 game pid 23812 (handle True)
+# priority AboveNormal: True
+21:08:39 +18.1 ws 33 private 21 virtual 179 largest-free 2046 free 3916
+21:08:41 +22.6 ws 33 private 21 virtual 179 largest-free 2046 free 3916
+21:08:43 +24.6 ws 34 private 20 virtual 179 largest-free 2046 free 3916
+21:08:45 +26.6 ws 32 private 21 virtual 175 largest-free 2046 free 3920
+21:08:47 +28.6 ws 33 private 21 virtual 175 largest-free 2046 free 3920
+21:08:49 +30.7 ws 33 private 21 virtual 177 largest-free 2046 free 3918
+21:08:51 +32.8 ws 33 private 21 virtual 177 largest-free 2046 free 3918
+21:08:53 +35.3 ws 33 private 22 virtual 177 largest-free 2046 free 3918
+21:08:55 +37.3 ws 33 private 22 virtual 177 largest-free 2046 free 3918
+21:08:57 +39.3 ws 34 private 22 virtual 177 largest-free 2046 free 3918
+21:08:59 +41.4 ws 34 private 23 virtual 181 largest-free 2046 free 3914
+21:09:01 +43.4 ws 34 private 23 virtual 181 largest-free 2046 free 3914
+21:09:03 +45.4 ws 33 private 22 virtual 181 largest-free 2046 free 3914
+21:09:05 +47.4 ws 34 private 22 virtual 181 largest-free 2046 free 3914
+21:09:07 +49.4 ws 34 private 23 virtual 183 largest-free 2046 free 3912
+21:09:10 +51.5 ws 34 private 23 virtual 183 largest-free 2046 free 3912
+21:09:12 +53.5 ws 35 private 24 virtual 183 largest-free 2046 free 3912
+21:09:14 +55.5 ws 35 private 24 virtual 183 largest-free 2046 free 3912
+21:09:16 +57.5 ws 35 private 24 virtual 183 largest-free 2046 free 3912
+21:09:18 +59.5 ws 36 private 24 virtual 183 largest-free 2046 free 3912
+21:09:20 +61.6 ws 36 private 25 virtual 183 largest-free 2046 free 3912
+21:09:22 +63.6 ws 36 private 24 virtual 183 largest-free 2046 free 3912
+21:09:24 +65.6 ws 36 private 24 virtual 192 largest-free 2046 free 3903
+21:09:26 +67.6 ws 36 private 25 virtual 191 largest-free 2046 free 3904
+21:09:28 +69.7 ws 36 private 25 virtual 192 largest-free 2046 free 3903
+21:09:30 +71.7 ws 36 private 25 virtual 192 largest-free 2046 free 3903
+21:09:32 +73.7 ws 36 private 24 virtual 194 largest-free 2046 free 3901
+21:09:34 +75.7 ws 42 private 32 virtual 205 largest-free 2046 free 3890
+21:09:36 +77.7 ws 44 private 33 virtual 521 largest-free 2046 free 3573
+21:09:38 +79.8 ws 45 private 34 virtual 521 largest-free 2046 free 3573
+21:09:40 +81.8 ws 45 private 34 virtual 521 largest-free 2046 free 3573
+21:09:42 +83.8 ws 46 private 36 virtual 521 largest-free 2046 free 3573
+21:09:44 +85.8 ws 46 private 36 virtual 521 largest-free 2046 free 3573
+21:09:46 +87.8 ws 57 private 41 virtual 1452 largest-free 1790 free 2643
+21:09:48 +89.9 ws 59 private 42 virtual 1456 largest-free 1790 free 2639
+21:09:50 +91.9 ws 59 private 42 virtual 1456 largest-free 1790 free 2639
+21:09:52 +93.9 ws 87 private 49 virtual 1494 largest-free 1790 free 2601
+21:09:54 +95.9 ws 89 private 51 virtual 1495 largest-free 1790 free 2600
+21:09:56 +98.0 ws 105 private 64 virtual 1516 largest-free 1790 free 2579
+21:09:58 +100.0 ws 109 private 68 virtual 1517 largest-free 1790 free 2578
+21:10:00 +102.0 ws 115 private 74 virtual 1519 largest-free 1790 free 2576
+21:10:02 +104.1 ws 160 private 124 virtual 1568 largest-free 1790 free 2527
+21:10:04 +106.1 ws 251 private 223 virtual 1676 largest-free 1790 free 2419
+21:10:06 +108.1 ws 342 private 321 virtual 1771 largest-free 1790 free 2324
+21:10:08 +110.2 ws 346 private 323 virtual 1807 largest-free 1790 free 2288
+21:10:10 +112.3 ws 266 private 230 virtual 1783 largest-free 1790 free 2312
+21:10:12 +114.4 ws 256 private 219 virtual 1772 largest-free 1790 free 2323
+21:10:15 +116.4 ws 375 private 341 virtual 1822 largest-free 1790 free 2273
+21:10:17 +118.5 ws 402 private 369 virtual 1851 largest-free 1790 free 2244
+21:10:19 +120.6 ws 426 private 393 virtual 1862 largest-free 1790 free 2233
+21:10:21 +122.7 ws 457 private 427 virtual 1893 largest-free 1790 free 2202
+21:10:23 +124.7 ws 490 private 468 virtual 1925 largest-free 1790 free 2170
+21:10:25 +126.8 ws 421 private 385 virtual 1879 largest-free 1790 free 2216
+21:10:27 +128.8 ws 465 private 432 virtual 1919 largest-free 1790 free 2176
+21:10:29 +131.0 ws 488 private 458 virtual 1928 largest-free 1790 free 2167
+21:10:31 +133.1 ws 453 private 419 virtual 1886 largest-free 1790 free 2209
+21:10:33 +135.1 ws 449 private 415 virtual 1881 largest-free 1790 free 2214
+21:10:35 +137.2 ws 449 private 414 virtual 1878 largest-free 1790 free 2217
+21:10:37 +139.3 ws 474 private 439 virtual 1899 largest-free 1790 free 2196
+21:10:39 +141.4 ws 555 private 522 virtual 1975 largest-free 1790 free 2120
+21:10:42 +143.5 ws 556 private 524 virtual 1975 largest-free 1790 free 2120
+21:10:44 +145.6 ws 557 private 525 virtual 1975 largest-free 1790 free 2120
+21:10:46 +147.6 ws 557 private 525 virtual 1975 largest-free 1790 free 2120
+21:10:48 +149.8 ws 558 private 542 virtual 2043 largest-free 1790 free 2052
+21:10:50 +151.9 ws 566 private 575 virtual 2120 largest-free 1703 free 1975
+21:10:52 +154.0 ws 564 private 574 virtual 2072 largest-free 1705 free 2023
+21:10:54 +156.1 ws 561 private 526 virtual 1987 largest-free 1790 free 2108
+21:10:56 +158.2 ws 560 private 526 virtual 1986 largest-free 1790 free 2109
+21:10:58 +160.3 ws 563 private 574 virtual 2073 largest-free 1705 free 2022
+21:11:00 +162.3 ws 576 private 615 virtual 2258 largest-free 1614 free 1837
+21:11:03 +164.4 ws 600 private 660 virtual 2354 largest-free 1540 free 1741
+21:11:05 +166.5 ws 615 private 677 virtual 2365 largest-free 1540 free 1730
+21:11:07 +168.6 ws 615 private 677 virtual 2365 largest-free 1540 free 1730
+21:11:09 +170.7 ws 624 private 684 virtual 2372 largest-free 1540 free 1723
+21:11:11 +172.8 ws 636 private 689 virtual 2380 largest-free 1540 free 1715
+21:11:13 +175.0 ws 639 private 694 virtual 2403 largest-free 1540 free 1692
+21:11:15 +177.2 ws 637 private 691 virtual 2399 largest-free 1540 free 1696
+21:11:17 +179.3 ws 637 private 691 virtual 2399 largest-free 1540 free 1696
+21:11:20 +181.4 ws 637 private 691 virtual 2399 largest-free 1540 free 1696
+21:11:22 +183.7 ws 637 private 691 virtual 2399 largest-free 1540 free 1696
+21:11:24 +185.8 ws 637 private 691 virtual 2399 largest-free 1540 free 1696
+21:11:26 +188.0 ws 637 private 691 virtual 2399 largest-free 1540 free 1696
+21:11:28 +190.1 ws 637 private 691 virtual 2399 largest-free 1540 free 1696
+21:11:30 +192.2 ws 637 private 691 virtual 2399 largest-free 1540 free 1696
+21:11:33 +194.3 ws 728 private 783 virtual 2495 largest-free 1461 free 1600
+21:11:35 +196.7 ws 765 private 821 virtual 2511 largest-free 1445 free 1584
+21:11:37 +199.2 ws 775 private 831 virtual 2531 largest-free 1429 free 1564
+21:11:39 +201.3 ws 775 private 831 virtual 2531 largest-free 1429 free 1564
+21:11:42 +203.4 ws 776 private 832 virtual 2531 largest-free 1429 free 1564
+21:11:44 +205.5 ws 776 private 832 virtual 2531 largest-free 1429 free 1564
+21:11:46 +207.6 ws 776 private 832 virtual 2531 largest-free 1429 free 1564
+21:11:48 +209.7 ws 776 private 832 virtual 2531 largest-free 1429 free 1564
+21:11:50 +212.0 ws 776 private 832 virtual 2531 largest-free 1429 free 1564
+21:11:52 +214.1 ws 776 private 832 virtual 2531 largest-free 1429 free 1564
+21:11:54 +216.3 ws 776 private 832 virtual 2531 largest-free 1429 free 1564
+21:11:57 +218.5 ws 776 private 832 virtual 2530 largest-free 1429 free 1565
+21:11:59 +220.6 ws 776 private 832 virtual 2530 largest-free 1429 free 1565
+21:12:01 +222.7 ws 776 private 832 virtual 2530 largest-free 1429 free 1565
+21:12:03 +224.9 ws 776 private 832 virtual 2530 largest-free 1429 free 1565
+21:12:05 +227.0 ws 776 private 832 virtual 2526 largest-free 1429 free 1569
+21:12:08 +229.4 ws 776 private 832 virtual 2526 largest-free 1429 free 1569
+21:12:10 +231.5 ws 776 private 832 virtual 2526 largest-free 1429 free 1569
+21:12:12 +233.7 ws 776 private 832 virtual 2526 largest-free 1429 free 1569
+21:12:14 +235.8 ws 776 private 832 virtual 2526 largest-free 1429 free 1569
+21:12:16 +237.9 ws 776 private 832 virtual 2526 largest-free 1429 free 1569
+21:12:18 +240.0 ws 776 private 832 virtual 2526 largest-free 1429 free 1569
+21:12:20 +242.1 ws 776 private 832 virtual 2526 largest-free 1429 free 1569
+21:12:22 +244.2 ws 864 private 881 virtual 2594 largest-free 1413 free 1501
+21:12:25 +246.4 ws 953 private 942 virtual 2627 largest-free 1397 free 1468
+21:12:27 +248.5 LOG START NEW turn=0 map=C2C_Sol 88x88 plots=7744 world=WORLDSIZE_DUEL speed=GAMESPEED_NORMAL era=C2C_ERA_PREHISTORIC players=8 cities=0 units=4 buildings=7760 unitTypes=2415
+21:12:27 +248.5 LOG SCENARIO loaded C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\bench\scenarios\grandeur_lg.py
+21:12:27 +248.5 LOG R11 OK G1 HzGrandeur.selfCheck(): 0 problems []
+21:12:27 +248.5 LOG R11 OK G1 HzGrandeurData: 69 capstones (want 69), 60 stories (want 60), 14 prospect resources (want 14)
+21:12:27 +248.5 LOG R11 OK G1 PythonErr.log of the running game is empty (0 lines) []
+21:12:27 +248.5 LOG R11 INSTR HzGrandeur.pulse / storyTurn / canAsk wrapped (count + time); HzGrandeur.CyInterface records addMessage
+21:12:27 +248.5 LOG SCENARIO onStart done in 0.24 s
+21:12:27 +248.5 ws 963 private 952 virtual 2629 largest-free 1397 free 1466
+21:12:29 +250.6 ws 962 private 951 virtual 2629 largest-free 1397 free 1466
+21:12:31 +252.8 ws 975 private 960 virtual 2647 largest-free 1381 free 1448
+21:12:33 +254.9 LOG R11 OK G2 turn 0, no column-25 technology yet: pulse calls 0 (want 0), 'HzGrandeur:' lines 0
+21:12:33 +254.9 ws 1057 private 1038 virtual 2696 largest-free 1334 free 1399
+21:12:35 +257.0 ws 1059 private 1041 virtual 2695 largest-free 1334 free 1400
+21:12:38 +259.2 ws 1060 private 1041 virtual 2695 largest-free 1334 free 1400
+21:12:40 +261.5 LOG T 0 6.270 players=8 cities=2 units=4 pop=10 gold=259 score=120
+21:12:40 +261.5 LOG R11 OK G2 turn 1, no column-25 technology yet: pulse calls 0 (want 0), 'HzGrandeur:' lines 0
+21:12:40 +261.5 ws 1072 private 1050 virtual 2714 largest-free 1318 free 1381
+21:12:42 +263.7 LOG T 1 1.793 players=8 cities=2 units=8 pop=10 gold=308 score=120
+21:12:42 +263.7 LOG R11 OK G2 turn 2, no column-25 technology yet: pulse calls 0 (want 0), 'HzGrandeur:' lines 0
+21:12:42 +263.7 ws 1072 private 1049 virtual 2714 largest-free 1318 free 1381
+21:12:44 +265.8 LOG T 2 1.952 players=8 cities=4 units=14 pop=12 gold=307 score=144
+21:12:44 +265.8 LOG R11 OK G2 turn 3, no column-25 technology yet: pulse calls 0 (want 0), 'HzGrandeur:' lines 0
+21:12:44 +265.8 ws 1079 private 1054 virtual 2714 largest-free 1318 free 1381
+21:12:46 +268.0 ws 1074 private 1044 virtual 2714 largest-free 1318 free 1381
+21:12:48 +270.1 LOG T 3 4.772 players=8 cities=4 units=20 pop=12 gold=289 score=144
+21:12:48 +270.1 LOG R11 OK G2 turn 4, no column-25 technology yet: pulse calls 0 (want 0), 'HzGrandeur:' lines 0
+21:12:48 +270.1 ws 1076 private 1047 virtual 2714 largest-free 1318 free 1381
+21:12:50 +272.3 LOG T 4 2.261 players=8 cities=4 units=26 pop=12 gold=271 score=145
+21:12:50 +272.3 LOG R11 G3 turn 5: TECH_TRADE (column 25) given to team 0
+21:12:51 +272.3 ws 1075 private 1046 virtual 2718 largest-free 1318 free 1377
+21:12:53 +274.5 ws 1074 private 1044 virtual 2714 largest-free 1318 free 1381
+21:12:55 +276.7 ws 1080 private 1048 virtual 2730 largest-free 1302 free 1365
+21:12:57 +278.9 LOG T 5 5.387 players=8 cities=4 units=32 pop=12 gold=251 score=146
+21:12:57 +278.9 LOG R11 AGE turn 6: BUILDING_HZ_CAPSTONE_KILN put into Rome of player 0 (golden-age turns now 0, length 4, n 4)
+21:12:57 +278.9 ws 1081 private 1049 virtual 2730 largest-free 1302 free 1365
+21:12:59 +281.1 ws 1095 private 1058 virtual 2730 largest-free 1302 free 1365
+21:13:01 +283.2 LOG T 6 4.295 players=8 cities=4 units=39 pop=12 gold=231 score=147
+21:13:01 +283.2 LOG R11 OK G3 the pulse runs (2 calls); the prospectors looked at 14 resources on this NEW map, missing ['BONUS_HZ_TAMARIND', 'BONUS_HZ_CARNAUBA'], ask None, deposits 0
+21:13:01 +283.2 LOG R11 OK G4 Age of the Kiln for player 0: ageLog [(7, 0, 'BUILDING_HZ_CAPSTONE_KILN', 4, False)], golden-age turns now 4 (n 4, length 4)
+21:13:01 +283.2 LOG R11 OK G4 agesReport(0) KILN: [('BUILDING_HZ_CAPSTONE_KILN', 1, 7)]
+21:13:01 +283.2 ws 1096 private 1059 virtual 2730 largest-free 1302 free 1365
+21:13:03 +285.4 LOG T 7 3.232 players=8 cities=4 units=42 pop=13 gold=260 score=159
+21:13:04 +285.4 ws 1100 private 1063 virtual 2746 largest-free 1287 free 1349
+21:13:06 +287.6 ws 1104 private 1066 virtual 2759 largest-free 1271 free 1336
+21:13:08 +289.7 LOG T 8 3.345 players=8 cities=4 units=49 pop=13 gold=239 score=159
+21:13:08 +289.7 LOG R11 AGE turn 9: BUILDING_HZ_CAPSTONE_GUILD put into Rome of player 0 (golden-age turns now 2, length 4, n 4)
+21:13:08 +289.7 ws 1108 private 1069 virtual 2759 largest-free 1271 free 1336
+21:13:10 +291.8 LOG T 9 2.097 players=8 cities=4 units=54 pop=13 gold=269 score=160
+21:13:10 +291.8 LOG R11 OK G5 Age of the Guild during the golden age: ageLog [(10, 0, 'BUILDING_HZ_CAPSTONE_GUILD', 4, True)]; golden-age turns 2 before, 5 now (want about 5 = remaining + n)
+21:13:10 +291.8 ws 1111 private 1070 virtual 2758 largest-free 1271 free 1337
+21:13:12 +294.0 ws 1113 private 1072 virtual 2758 largest-free 1271 free 1337
+21:13:14 +296.1 LOG T 10 4.538 players=8 cities=4 units=59 pop=13 gold=249 score=161
+21:13:14 +296.1 ws 1117 private 1075 virtual 2758 largest-free 1271 free 1337
+21:13:16 +298.4 LOG T 11 3.129 players=8 cities=4 units=62 pop=13 gold=239 score=162
+21:13:16 +298.4 LOG R11 AGE turn 12: BUILDING_HZ_CAPSTONE_TOMB put into Rome of player 0 (golden-age turns now 3, length 4, n 4)
+21:13:16 +298.4 LOG R11 AGE turn 12: BUILDING_HZ_CAPSTONE_FEAST put into Rome of player 0 (golden-age turns now 3, length 4, n 4)
+21:13:16 +298.4 LOG R11 AGE turn 12: BUILDING_HZ_CAPSTONE_NET put into Rome of player 0 (golden-age turns now 3, length 4, n 4)
+21:13:17 +298.4 ws 1121 private 1079 virtual 2758 largest-free 1271 free 1337
+21:13:19 +300.5 ws 1122 private 1079 virtual 2758 largest-free 1271 free 1337
+21:13:21 +302.7 LOG T 12 3.269 players=8 cities=4 units=70 pop=13 gold=349 score=163
+21:13:21 +302.7 ws 1122 private 1079 virtual 2758 largest-free 1271 free 1337
+21:13:23 +304.9 ws 1129 private 1085 virtual 2758 largest-free 1271 free 1337
+21:13:25 +307.1 LOG T 13 5.013 players=8 cities=4 units=69 pop=13 gold=385 score=164
+21:13:25 +307.1 ws 1130 private 1086 virtual 2758 largest-free 1271 free 1337
+21:13:27 +309.2 LOG T 14 2.268 players=8 cities=4 units=72 pop=13 gold=417 score=165
+21:13:27 +309.2 ws 1133 private 1089 virtual 2758 largest-free 1271 free 1337
+21:13:29 +311.3 ws 1134 private 1089 virtual 2773 largest-free 1255 free 1321
+21:13:32 +313.5 LOG T 15 3.083 players=8 cities=4 units=73 pop=13 gold=450 score=165
+21:13:32 +313.5 LOG R11 OK G6 three capstones in one turn: Ages so far after turns 13-16 [3, 4, 5, 5] (want 3 4 5 5), turns of the three Ages [13, 14, 15] (consecutive)
+21:13:32 +313.5 ws 1135 private 1090 virtual 2773 largest-free 1255 free 1321
+21:13:34 +315.6 LOG T 16 2.870 players=8 cities=4 units=74 pop=13 gold=418 score=165
+21:13:34 +315.6 LOG R11 G8 new player 2: CIVILIZATION_ABORIGINES / LEADER_YAGAN, alive True
+21:13:34 +315.6 LOG R11 G8 the new civilization's city at (26, 43), 28 plots from player 0's capital
+21:13:34 +315.6 LOG R11 AGE turn 17: BUILDING_HZ_CAPSTONE_KILN put into Uppsalir of player 1 (golden-age turns now 0, length 4, n 4)
+21:13:34 +315.6 LOG R11 AGE turn 17: BUILDING_HZ_CAPSTONE_KILN put into Pitjantjatjara of player 2 (golden-age turns now 0, length 4, n 4)
+21:13:34 +315.6 LOG R11 G8 team 0 met team 1: True; team 2 met: False
+21:13:34 +315.6 ws 1138 private 1093 virtual 2773 largest-free 1255 free 1321
+21:13:36 +317.7 ws 1150 private 1102 virtual 2773 largest-free 1255 free 1321
+21:13:38 +319.9 LOG T 17 3.564 players=9 cities=5 units=79 pop=16 gold=457 score=204
+21:13:38 +319.9 ws 1152 private 1104 virtual 2773 largest-free 1255 free 1321
+21:13:40 +322.0 LOG T 18 1.899 players=9 cities=5 units=83 pop=17 gold=435 score=216
+21:13:40 +322.0 LOG R11 OK G8 capstones of two AIs: player 1: Ages 1, golden-age turns 0 -> 3; player 2: Ages 1, golden-age turns 0 -> 3
+21:13:40 +322.0 LOG R11 OK G8 player 0 told of the met civilization's Age once, without an arrow (x -1); of the unmet one 0 times: ['The Age of the Kiln has begun in Scandinavia.']
+21:13:40 +322.0 ws 1153 private 1105 virtual 2773 largest-free 1255 free 1321
+21:13:42 +324.1 LOG T 19 3.877 players=9 cities=5 units=90 pop=17 gold=399 score=233
+21:13:42 +324.1 ws 1157 private 1108 virtual 2775 largest-free 1255 free 1320
+21:13:44 +326.3 LOG T 20 2.000 players=9 cities=5 units=93 pop=17 gold=430 score=233
+21:13:45 +326.3 ws 1158 private 1110 virtual 2776 largest-free 1255 free 1319
+21:13:47 +328.5 ws 1158 private 1109 virtual 2773 largest-free 1255 free 1321
+21:13:49 +330.7 LOG T 21 4.054 players=9 cities=5 units=93 pop=17 gold=407 score=234
+21:13:49 +330.7 LOG R11 G3 turn 22 (all-AI game): record ask 2, deposits [(13, 'BONUS_HZ_CARNAUBA', 34, 50, 'area', -1)], map counts [('CEDAR', 2), ('BITUMEN', 5), ('CARDAMOM', 2), ('SHEA', 2), ('ALFALFA', 2), ('COWRIE',
+21:13:49 +330.7 LOG R11 OK POPUP no LG event on record for any player (a fired trigger would be a popup for a human): []
+21:13:49 +330.7 LOG R11 MSG 10 messages of HzGrandeur, 6 to player 0: The Age of the Kiln has begun in Rome. A golden age of 4 turns begins. | The Age of the Guild has begun in Rome. Our golden age is lengthened by 4 tur
+21:13:49 +330.7 LOG R11 COST pulse time per game turn (all players): mean 5.58 ms, max 19.93 ms over 17 turns
+21:13:49 +330.7 LOG R11 G7 saved at turn 22 to C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\cb4473c3-3690-4ff2-91bc-4f570f7faf1c\scratchpad\r11bench\saves\b3_newgame.CivBeyondSwordSave (890750 bytes): player
+21:13:49 +330.7 LOG R11 OK END PythonErr.log of the running game is empty (0 lines) []
+21:13:49 +330.7 LOG R11 per test (ok/all): END 1/1, G1 3/3, G2 5/5, G3 1/1, G4 2/2, G5 1/1, G6 1/1, G8 2/2, POPUP 1/1
+21:13:49 +330.7 LOG R11 SUMMARY ok=17 fail=0
+21:13:49 +330.7 LOG R11 LG DONE
+21:13:49 +330.7 LOG DONE grandeur_lg newgame
+21:13:49 +330.7 ws 1159 private 1110 virtual 2776 largest-free 1255 free 1319
+21:13:51 +332.8 ws 1161 private 1112 virtual 2776 largest-free 1255 free 1319
+21:13:53 +335.0 game process ended
+SUMMARY run r11b3_lg
+SUMMARY markers (s after watcher start): INIT 0, START NEW 0, DONE 0, game process 18
+SUMMARY watcher start -> INIT (main menu: XML + Python loaded): 0 s
+SUMMARY INIT -> START NEW: 0 s; LOADFILE request -> START LOAD (save load): -; START LOAD -> LOADED: -
+SUMMARY memory at the last sample (+333 s): working set 1161 MB, private 1112 MB, VIRTUAL 2776 MB, largest free 1255 MB, free 1319 MB
+SUMMARY peak virtual 2776 MB (+326 s); smallest largest-free block 1255 MB (+311 s); 149 samples

@@ -1,0 +1,12 @@
+# memwatch11 r12_D3_newmap_d start 2026-12-02 04:46:02
+04:46:21 +18.0 game pid 53984 (handle True)
+04:46:21 +18.0 ws 33 private 20 virtual 179 largest-free 2046 free 3916
+04:46:23 +21.0 ws 33 private 21 virtual 178 largest-free 2046 free 3917
+04:46:25 +23.0 ws 33 private 21 virtual 175 largest-free 2046 free 3920
+04:46:27 +25.0 game process ended
+SUMMARY run r12_D3_newmap_d
+SUMMARY markers (s after watcher start): game process 18
+SUMMARY watcher start -> INIT (main menu: XML + Python loaded): -
+SUMMARY INIT -> START NEW: -; LOADFILE request -> START LOAD (save load): -; START LOAD -> LOADED: -
+SUMMARY memory at the last sample (+23 s): working set 33 MB, private 21 MB, VIRTUAL 175 MB, largest free 2046 MB, free 3920 MB
+SUMMARY peak virtual 179 MB (+18 s); smallest largest-free block 2046 MB (+18 s); 3 samples

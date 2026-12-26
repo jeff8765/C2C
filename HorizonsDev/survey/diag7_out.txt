@@ -1,0 +1,82 @@
+﻿=== FutureBuildings wonders ===
+  BUILDING_FB10_CISLUNAR_APPROACH_CONTROL      NW  TECH_ADVANCED_COMPUTERS        x=105  cost=20255   ratio=5.10   maps=CISLUNAR|SOLAR_SYSTEM        movie=-  [FutureBuildings10]
+  BUILDING_FB10_SKYHOOK_TERMINUS               WW  TECH_SUPERSTRONG_ALLOYS        x=106  cost=27255   ratio=6.58   maps=CISLUNAR                     movie=-  [FutureBuildings10]
+  BUILDING_FB10_HALO_ORBIT_OBSERVATORY         NW  TECH_SUPERCHARGED_CRYSTALLOGRAPHY x=109  cost=21255   ratio=4.57   maps=CISLUNAR                     movie=-  [FutureBuildings10]
+  BUILDING_FB10_LAGRANGE_CONCORD               WW  TECH_BINARY_LEGISLATION        x=111  cost=32255   ratio=6.38   maps=CISLUNAR|SOLAR_SYSTEM        movie=-  [FutureBuildings10]
+  BUILDING_FB10_SOLAR_POLAR_SENTINELS          WW  TECH_FROST_BEAMS               x=112  cost=28255   ratio=5.38   maps=SOLAR_SYSTEM                 movie=-  [FutureBuildings10]
+  BUILDING_FB10_FREE_FALL_OLYMPIAD             WW  TECH_ARTIFICIAL_EVOLUTION      x=113  cost=29255   ratio=5.36   maps=CISLUNAR|LUNAR|MARTIAN|VENUS movie=-  [FutureBuildings10]
+  BUILDING_FB10_INTERPLANETARY_CLEARING_HOUSE  WW  TECH_BINARY_SEMIOTICS          x=113  cost=31255   ratio=5.73   maps=CISLUNAR|LUNAR|MARTIAN|VENUS movie=-  [FutureBuildings10]
+  BUILDING_FB10_CLARKE_ORBITAL_RING            WW  TECH_ANTI_GRAVITY_FIELDS       x=114  cost=36255   ratio=6.41   maps=CISLUNAR                     movie=-  [FutureBuildings10]
+  BUILDING_FB10_VAN_ALLEN_SANCTUARY            NW  TECH_SHIELDING                 x=115  cost=22255   ratio=3.77   maps=CISLUNAR                     movie=-  [FutureBuildings10]
+  BUILDING_FB10_KESSLER_RECLAMATION            WW  TECH_NANOTROIDS                x=122  cost=30255   ratio=3.88   maps=CISLUNAR|SOLAR_SYSTEM        movie=-  [FutureBuildings10]
+  BUILDING_FB10_SHIPWRIGHTS_CROWN              WW  TECH_NUCLEAR_PULSE_PROPULSION  x=122  cost=34255   ratio=4.39   maps=CISLUNAR                     movie=-  [FutureBuildings10]
+  BUILDING_FB6_MARTIAN_ECOPOIESIS_BUREAU       NW  TECH_PLANETARY_TERRAFORMING    x=125  cost=23755   ratio=2.71   maps=MARTIAN                      movie=-  [FutureBuildings6]
+  BUILDING_SOL_RESERVE_EXCHANGE                NW  TECH_CLOSED_ECONOMIES          x=126  cost=21255   ratio=2.33   maps=EARTH                        movie=-  [FutureBuildings3]
+  BUILDING_FB6_LUNAR_MASS_DRIVER_GRID          NW  TECH_LUNAR_TERRAFORMING        x=127  cost=25255   ratio=2.67   maps=LUNAR                        movie=-  [FutureBuildings6]
+  BUILDING_FB6_VENUSIAN_AEROSTAT_CAPITOL       NW  TECH_PRECISION_SOCIAL_ENGINEERING x=127  cost=21255   ratio=2.25   maps=VENUSIAN                     movie=-  [FutureBuildings6]
+  BUILDING_SOL_ASSEMBLY                        NW  TECH_COLONY_GOVERNANCE         x=127  cost=20255   ratio=2.14   maps=EARTH                        movie=-  [FutureBuildings3]
+  BUILDING_FB6_TITAN_CRYOCHEMICAL_CONSERVATORY NW  TECH_MOLECULAR_ASSEMBLY        x=129  cost=22255   ratio=2.19   maps=TITANIC                      movie=-  [FutureBuildings6]
+  BUILDING_FB6_BELT_LOGISTICS_DIRECTORATE      NW  TECH_ACNP_PROPULSION           x=131  cost=24255   ratio=2.21   maps=SOLAR_SYSTEM                 movie=-  [FutureBuildings6]
+  BUILDING_FB10_HELIOPAUSE_BEACON              WW  TECH_PLANET_SCANNING           x=132  cost=38255   ratio=3.37   maps=SOLAR_SYSTEM                 movie=-  [FutureBuildings10]
+  BUILDING_FB10_SOL_BORN_REGISTRY              NW  TECH_ASTROANTHROPOLOGY         x=132  cost=25255   ratio=2.22   maps=CISLUNAR|SOLAR_SYSTEM        movie=-  [FutureBuildings10]
+  BUILDING_GAIA_MEMORIAL_GARDENS               NW  TECH_ECOSYNTHESIS              x=132  cost=23255   ratio=2.05   maps=EARTH                        movie=-  [FutureBuildings3]
+  BUILDING_SOL_DEFENSE_COMMAND                 NW  TECH_WEAPONIZED_GRAVITY_FIELDS x=132  cost=24255   ratio=2.14   maps=EARTH                        movie=-  [FutureBuildings3]
+  BUILDING_FB6_CISLUNAR_SHIPWRIGHT_ASSEMBLY    NW  TECH_ORBITAL_ENGINEERING       x=133  cost=25755   ratio=2.19   maps=CISLUNAR                     movie=-  [FutureBuildings6]
+  BUILDING_FB6_JOVIAN_VOLATILES_CONSORTIUM     NW  TECH_JOVIAN_TERRAFORMING       x=133  cost=26255   ratio=2.23   maps=JOVIAN                       movie=-  [FutureBuildings6]
+  BUILDING_FB10_TROJAN_DEEP_TIME_VAULT         NW  TECH_MEGASTRONG_ALLOYS         x=134  cost=26255   ratio=2.16   maps=SOLAR_SYSTEM                 movie=-  [FutureBuildings10]
+  BUILDING_NOOSPHERE_ARCHIVE                   NW  TECH_STELLAR_COMPUTING         x=134  cost=26255   ratio=2.16   maps=EARTH                        movie=-  [FutureBuildings3]
+
+=== wonders without MovieDefineTag by source/class (buildable, non-culture) ===
+     5 ('FutureBuildings10', 'NW')
+     9 ('FutureBuildings10', 'WW')
+     5 ('FutureBuildings3', 'NW')
+     7 ('FutureBuildings6', 'NW')
+     2 ('GreatWonders', 'WW')
+    15 ('NationalWonders', 'NW')
+    40 ('P2K', 'NW')
+     1 ('P2K', 'WW')
+buildable non-culture WW: with movie 549 / without 12
+buildable NW: with movie 161 / without 72
+
+=== Earth buildable great WW + NW in Nanotech / Transhuman / Stellar (by PrereqTech) ===
+NANOTECH WW (22): Aeropolis 2001[x100]; Bionic Tower[x100]; Crystal Island[x100]; Dubai City Tower[x100]; Future Venice[x100]; StarTram[x101]; Global Stock Exchange[x102]; Pleistocene Park[x102]; Plymouth Arcology[x103]; NEOM[x104]; Sedna Probe[x104]; Cure for Alzheimers[x105]; ET Discovery[x106]; Hyperloop[x106]; Mission to Callisto[x106]; Space Elevator[x106]; Transatlantic Tunnel[x106]; Great Green Wall[x107]; Global Rail Network[x108]; Hunger Games[x108]; World Electric Grid[x108]; Zurich-Orbital[x108]
+NANOTECH NW (11): Life - Structural Bacteria[x100]; Human Mod (Gene Editing)[x101]; Skyhook[x101]; Holographic Gaming League[x102]; Human Mod (Designer Babies)[x102]; Semantic Web[x103]; Computer Center[x105]; Research Hospital[x106]; Advanced METI[x108]; Cislunar Economy[x109]; Life - Nonphotosynthetic Plants[x109]
+TRANSHUMAN WW (20): Arconic Tower[x112]; Paleo Park[x112]; Venus Project[x112]; Boston Arcology[x113]; Nanite Defuser[x113]; Shimizu Mega-City Pyramid[x113]; Solar Updraft Tower[x113]; Ultima Tower[x113]; X-Seed 4000[x113]; Interstellar Probe[x114]; AI Singleton[x115]; Darco[x115]; Lean Linear City[x115]; Nudging Space Arcology[x115]; Eye in the Sky[x117]; National Shield[x117]; Technological Capital[x117]; Friedlander SkyShade[x119]; Mission to Earth's Core[x119]; Ecumenopolis Earth[x122]
+TRANSHUMAN NW (28): Human Mod (Cognitive Enhancement)[x111]; Human Mod (Novel Senses)[x111]; Mars Cycler[x111]; Human Mod (Enlightened)[x112]; Human Mod (Lunaris)[x113]; Human Mod (Martian)[x113]; Mind Storage[x114]; Advanced Neuroimplant Exporter[x115]; Anima Gaming League[x115]; Human Mod (Robotic Body)[x115]; Hieracosphinx Breeder[x116]; Human Mod (Indefinite Lifespan)[x116]; Human Mod (Zero G Adaptation)[x116]; Jackalope Breeder[x116]; Noblegarden[x116]; Pegasus Breeder[x116]; Phoenix Breeder[x116]; Qilin Breeder[x116]; Quetzalcoatl Breeder[x116]; Rainbow Serpent Breeder[x116]; Human Mod (Gills)[x117]; Human Mod (Wings)[x117]; Human Mod (Cold Tolerance)[x118]; Human Mod (Heat Tolerance)[x118]; Gravity Train Network[x119]; Human Mod (Collective Consciousness)[x119]; Human Mod (Radiation Tolerance)[x119]; Solar Economy[x122]
+GALACTIC WW (17): Atlantis[x124]; Tall Tower[x124]; Orbital Ring[x126]; 10,000 Year Clock[x128]; Exodus[x128]; Encyclopedia Galactica[x129]; Starfleet Academy[x129]; Grand Spacescraper[x131]; Time Ship[x133]; United Federation of Planets[x133]; Deep Thought[x134*]; Dinosaur Park[x134]; Mithril Importer[x134]; Orichalcum Forge[x134]; Bizarro World[x135*]; Flatland[x135]; Ascension Gate[x137*]
+GALACTIC NW (21): Sol Reserve Exchange[x126]; Universal Economy[x126*]; The Sol Assembly[x127]; Human Mod (Nanomorphism)[x128]; Human Mod (Information-Based)[x131]; Human Mod (Metaphysical)[x131]; Gaia Memorial Gardens[x132]; Prime Directive[x132]; Sol Defense Command[x132]; Section 31[x133]; Human Mod (Alien Hybrid)[x134]; Human Mod (Archailect)[x134]; Human Mod (Pure Energy)[x134]; Human Mod (Transapient)[x134]; Interplanetary Rail[x134]; The Noosphere[x134]; Solar Nova Survival Plan[x134*]; Human Mod (Atemporal)[x135]; Human Mod (High-Dimensional)[x135]; Human Mod (Immortal)[x135]; Human Mod (Non-spatial)[x135]
+
+=== cost outliers vs house rule among Earth great WW (ratio != 6) ===
+  BUILDING_ATLANTIS                        TECH_GEOSCULPTING              x=124  cost=141330  expected=50430   ratio=16.81  GreatWonders
+  BUILDING_EXODUS                          TECH_COSMIC_PERSPECTIVE        x=128  cost=60930   expected=58830   ratio=6.21  P2K
+  BUILDING_ENCYCLOPEDIA_GALACTICA          TECH_DATA_ARCHIVAL             x=129  cost=75930   expected=60930   ratio=7.48  GreatWonders
+  BUILDING_TIME_SHIP                       TECH_SINGULARITY_STABILIZATION x=133  cost=161730  expected=70530   ratio=13.76  GreatWonders
+  BUILDING_UNITED_FEDERATION_OF_PLANETS    TECH_SINGULARITY_STABILIZATION x=133  cost=75930   expected=70530   ratio=6.46  P2K
+  BUILDING_DEEP_THOUGHT                    TECH_STELLAR_COMPUTING         x=134  cost=118530  expected=72930   ratio=9.75  P2K
+  BUILDING_DINOSAUR_PARK                   TECH_ARTIFICIAL_STARS          x=134  cost=84930   expected=72930   ratio=6.99  GreatWonders
+  BUILDING_MITHRIL_IMPORTER                TECH_MEGASTRONG_ALLOYS         x=134  cost=118530  expected=72930   ratio=9.75  P2K
+  BUILDING_ORICHALCUM_FORGE                TECH_MEGASTRONG_ALLOYS         x=134  cost=118530  expected=72930   ratio=9.75  GreatWonders
+  BUILDING_BIZARRO_WORLD                   TECH_PHASING                   x=135  cost=172530  expected=75930   ratio=13.63  GreatWonders
+  BUILDING_FLATLAND                        TECH_PHASING                   x=135  cost=141330  expected=75930   ratio=11.17  P2K
+  BUILDING_ASCENSION_GATE                  TECH_KARDASHEV_ASCENSION       x=137  cost=177930  expected=81930   ratio=13.03  P2K
+  BUILDING_NEO_PYRAMID                                                    x=137  cost=110130  expected=81930   ratio=8.07  P2K
+
+=== cost outliers among Earth NW (ratio != 2) ===
+  BUILDING_SOL_RESERVE_EXCHANGE            TECH_CLOSED_ECONOMIES          x=126  cost=21255   expected=18210   ratio=2.33  FutureBuildings3
+  BUILDING_UNIVERSAL_ECONOMY               TECH_CLOSED_ECONOMIES          x=126  cost=39510   expected=18210   ratio=4.34  P2K
+  BUILDING_SOL_ASSEMBLY                    TECH_COLONY_GOVERNANCE         x=127  cost=20255   expected=18910   ratio=2.14  FutureBuildings3
+  BUILDING_HUMAN_MOD_METAPHYSICAL          TECH_POSTHUMANISM              x=131  cost=57510   expected=21910   ratio=5.25  P2K
+  BUILDING_GAIA_MEMORIAL_GARDENS           TECH_ECOSYNTHESIS              x=132  cost=23255   expected=22710   ratio=2.05  FutureBuildings3
+  BUILDING_PRIME_DIRECTIVE                 TECH_ECOSYNTHESIS              x=132  cost=23510   expected=22710   ratio=2.07  P2K
+  BUILDING_SOL_DEFENSE_COMMAND             TECH_WEAPONIZED_GRAVITY_FIELDS x=132  cost=24255   expected=22710   ratio=2.14  FutureBuildings3
+  BUILDING_SECTION_31                      TECH_SINGULARITY_STABILIZATION x=133  cost=25310   expected=23510   ratio=2.15  P2K
+  BUILDING_HUMAN_MOD_ALIEN_HYBRID          TECH_MEGASTRONG_ALLOYS         x=134  cost=26310   expected=24310   ratio=2.16  P2K
+  BUILDING_HUMAN_MOD_ARCHAILECT            TECH_STELLAR_COMPUTING         x=134  cost=48710   expected=24310   ratio=4.01  P2K
+  BUILDING_HUMAN_MOD_PURE_ENERGY           TECH_ARTIFICIAL_STARS          x=134  cost=39510   expected=24310   ratio=3.25  P2K
+  BUILDING_INTERPLANETARY_RAIL             TECH_ARTIFICIAL_STARS          x=134  cost=28310   expected=24310   ratio=2.33  P2K
+  BUILDING_NOOSPHERE_ARCHIVE               TECH_STELLAR_COMPUTING         x=134  cost=26255   expected=24310   ratio=2.16  FutureBuildings3
+  BUILDING_SOLAR_NOVA_SURVIVAL_PLAN        TECH_ARTIFICIAL_STARS          x=134  cost=29310   expected=24310   ratio=2.41  P2K
+  BUILDING_HUMAN_MOD_ATEMPORAL             TECH_PHASING                   x=135  cost=53910   expected=25310   ratio=4.26  P2K
+  BUILDING_HUMAN_MOD_HIGH_DIMENSIONAL      TECH_PHASING                   x=135  cost=43910   expected=25310   ratio=3.47  P2K
+  BUILDING_HUMAN_MOD_IMMORTAL              TECH_STELLAR_ENGINE            x=135  cost=31710   expected=25310   ratio=2.51  P2K
+  BUILDING_HUMAN_MOD_NON_SPATIAL           TECH_PHASING                   x=135  cost=52110   expected=25310   ratio=4.12  P2K

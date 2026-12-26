@@ -1,0 +1,28 @@
+﻿scale x4   options [0, 1, 2]   seeds [1]
+size      grid      opt seed | URANUS gas+Umbriel NEPTUNE gas+Triton | U from O/T   N from O/T   | gapOther  gapEdge  | checks
+DUEL      144x144   0   1    | 15 + 3 = 18        16 + 4 = 20        | 13/5         6/14         | 30.4      5        | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+TINY      168x168   0   1    | 22 + 4 = 26        21 + 5 = 26        | 18/8         9/17         | 35.4      6        | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+SMALL     192x192   0   1    | 26 + 6 = 32        30 + 7 = 37        | 23/9         12/25        | 40.3      7        | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+STANDARD  224x224   0   1    | 40 + 7 = 47        32 + 15 = 47       | 29/18        12/35        | 47.0      8        | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+LARGE     256x256   0   1    | 50 + 10 = 60       46 + 12 = 58       | 42/18        18/40        | 53.7      10       | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+HUGE      288x288   0   1    | 61 + 14 = 75       55 + 20 = 75       | 50/25        24/51        | 60.4      11       | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+GIANT     320x320   0   1    | 75 + 19 = 94       74 + 21 = 95       | 61/33        28/67        | 67.1      12       | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+GIGANTIC  352x352   0   1    | 87 + 26 = 113      93 + 23 = 116      | 82/31        39/77        | 73.8      13       | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+DUEL      144x144   1   1    | 15 + 3 = 18        14 + 6 = 20        | 13/5         6/14         | 30.4      5        | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+TINY      168x168   1   1    | 22 + 4 = 26        19 + 7 = 26        | 18/8         9/17         | 35.4      6        | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+SMALL     192x192   1   1    | 26 + 6 = 32        28 + 9 = 37        | 23/9         12/25        | 40.3      7        | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+STANDARD  224x224   1   1    | 40 + 7 = 47        37 + 10 = 47       | 29/18        12/35        | 47.0      8        | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+LARGE     256x256   1   1    | 50 + 10 = 60       43 + 15 = 58       | 42/18        18/40        | 53.7      10       | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+HUGE      288x288   1   1    | 61 + 14 = 75       58 + 17 = 75       | 50/25        24/51        | 60.4      11       | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+GIANT     320x320   1   1    | 75 + 19 = 94       80 + 15 = 95       | 61/33        28/67        | 67.1      12       | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+GIGANTIC  352x352   1   1    | 87 + 26 = 113      87 + 29 = 116      | 82/31        39/77        | 73.8      13       | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+DUEL      144x144   2   1    | 15 + 3 = 18        16 + 4 = 20        | 13/5         6/14         | 30.4      5        | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+TINY      168x168   2   1    | 22 + 4 = 26        22 + 4 = 26        | 18/8         9/17         | 35.4      6        | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+SMALL     192x192   2   1    | 26 + 6 = 32        27 + 10 = 37       | 23/9         12/25        | 40.3      7        | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+STANDARD  224x224   2   1    | 40 + 7 = 47        35 + 12 = 47       | 29/18        12/35        | 47.0      8        | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+LARGE     256x256   2   1    | 50 + 10 = 60       47 + 11 = 58       | 42/18        18/40        | 53.7      10       | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+HUGE      288x288   2   1    | 61 + 14 = 75       59 + 16 = 75       | 50/25        24/51        | 60.4      11       | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+GIANT     320x320   2   1    | 75 + 19 = 94       75 + 20 = 95       | 61/33        28/67        | 67.1      12       | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+GIGANTIC  352x352   2   1    | 87 + 26 = 113      90 + 26 = 116      | 82/31        39/77        | 73.8      13       | PASS  (Earth terrain differs plot-wise: RNG stream shift)
+
+OVERALL: ALL CHECKS PASS

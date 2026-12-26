@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../../../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_PROPERTY_HZ_PREPAREDNESS</Tag>
+		<English>Preparedness</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROPERTY_HZ_PREPAREDNESS_DISPLAY</Tag>
+		<English>Preparedness: %D1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROPERTY_HZ_PREPAREDNESS_CHANGE</Tag>
+		<English>[ICON_BULLET]Changes Preparedness by %D1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROPERTY_HZ_PREPAREDNESS_CHANGE_ALL_CITIES</Tag>
+		<English>[ICON_BULLET]Changes Preparedness in all cities by %D1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROPERTY_HZ_PREPAREDNESS_PREREQ_MIN</Tag>
+		<English>[COLOR_WARNING_TEXT]Needs a Preparedness of at least %D1[COLOR_REVERT]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROPERTY_HZ_PREPAREDNESS_PREREQ_MAX</Tag>
+		<English>[COLOR_WARNING_TEXT]Needs a Preparedness of at most %D1[COLOR_REVERT]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_PEDIA</Tag>
+		<English>Preparedness measures how ready a city is for fire, flood, storm, epidemic and attack: how many people keep watch, how well its houses are built, how quickly a warning reaches the streets and where people can take shelter. The idea is old. In AD 6 the emperor Augustus set up the vigiles of Rome, seven cohorts who fought fires and kept watch at night. After the Great Fire of London of 1666, the Rebuilding Act of 1667 laid down rules for the new houses and favoured brick and stone over timber. In March 2015 the member states of the United Nations, meeting at Sendai in Japan, adopted the Sendai Framework for Disaster Risk Reduction 2015-2030, whose four priorities run from understanding the risks a place faces to being ready to respond and to build back better.[NEWLINE][NEWLINE]Preparedness rises with fire stations, levees, warning services, shelters and similar buildings and with Civil Wardens, and it falls as a city grows: every ten citizens cost one point a turn, and three percent of the value fades every turn, so a city settles at about 33 times what its sources give less what its size takes. A city holds one level at a time. Exposed (-900 or less) and Unready (-899 to -400) make the people of a city on Earth unhappy (a city in space can sink as low but suffers no penalty for it); Watchful (100 or more), Prepared (300), Resilient (700), Steadfast (1,300) and Unshakable (2,200) bring health, a lower risk of fire, a little more production and, at the top, less war weariness.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_EXPOSED</Tag>
+		<English>Preparedness (Exposed)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_EXPOSED_STRATEGY</Tag>
+		<English>A city whose Preparedness is -900 or less is Exposed: 2 more unhappy citizens plus one more for every 100 citizens. Only cities on Earth suffer it. Build fire stations, levees, warning services and shelters, or hire Civil Wardens, to climb out of it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_UNREADY</Tag>
+		<English>Preparedness (Unready)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_UNREADY_STRATEGY</Tag>
+		<English>A city whose Preparedness is -899 to -400 is Unready: 1 more unhappy citizen. Only cities on Earth suffer it. Build fire stations, levees, warning services and shelters, or hire Civil Wardens, to climb out of it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_WATCHFUL</Tag>
+		<English>Preparedness (Watchful)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_WATCHFUL_STRATEGY</Tag>
+		<English>A city whose Preparedness is 100 to 299 is Watchful: +1 health. The city keeps it while its Preparedness stays in that range.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_PREPARED</Tag>
+		<English>Preparedness (Prepared)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_PREPARED_STRATEGY</Tag>
+		<English>A city whose Preparedness is 300 to 699 is Prepared: +1 health plus one for every 100 citizens, flammability -10. The city keeps it while its Preparedness stays in that range.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_RESILIENT</Tag>
+		<English>Preparedness (Resilient)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_RESILIENT_STRATEGY</Tag>
+		<English>A city whose Preparedness is 700 to 1,299 is Resilient: +2 health plus one for every 100 citizens, flammability -20, +2 percent production. The city keeps it while its Preparedness stays in that range.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_STEADFAST</Tag>
+		<English>Preparedness (Steadfast)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_STEADFAST_STRATEGY</Tag>
+		<English>A city whose Preparedness is 1,300 to 2,199 is Steadfast: +2 health plus one for every 50 citizens, flammability -30, +3 percent production, 10 percent less war weariness. The city keeps it while its Preparedness stays in that range.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_UNSHAKABLE</Tag>
+		<English>Preparedness (Unshakable)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREPAREDNESS_UNSHAKABLE_STRATEGY</Tag>
+		<English>A city whose Preparedness is 2,200 or more is Unshakable: +3 health plus one for every 50 citizens, flammability -40, +5 percent production, 20 percent less war weariness. The city keeps it while its Preparedness stays in that range.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_LIFEBOAT_MOORINGS</Tag>
+		<English>Lifeboat Moorings</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_LIFEBOAT_MOORINGS_PEDIA</Tag>
+		<English>Docking ports on the habitat's hub where small return craft wait, fuelled and stocked, with a seat for every person aboard. The rule is old at sea: the first International Convention for the Safety of Life at Sea, agreed in 1914 after the Titanic sank, prescribed the lifeboats a ship must carry. In space it was learned on Apollo 13 in April 1970, when an oxygen tank exploded and the crew lived in the lunar module Aquarius, used as a lifeboat, until shortly before re-entry. When a micrometeoroid holed the radiator of the Soyuz MS-22 docked at the International Space Station in December 2022, one seat liner was moved to a Crew Dragon so that every crew member kept a way home, and an empty Soyuz was sent up in February 2023 to replace the damaged ship.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_LIFEBOAT_MOORINGS_STRATEGY</Tag>
+		<English>Only in cislunar cities. Raises Preparedness by one point a turn for every 8 citizens - more than the city's size takes away (one for every 10) - so on its own it lifts a big habitat out of the red; other sources and Civil Wardens let it climb further. Also +2 happiness.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_BULKHEAD_COMPARTMENTS</Tag>
+		<English>Bulkhead Compartment Grid</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_BULKHEAD_COMPARTMENTS_PEDIA</Tag>
+		<English>Pressure bulkheads divide a deep-space habitat into sections whose hatches close by themselves when the pressure on one side begins to fall, so that a breach empties one compartment instead of the whole hull. Ships work the same way: the Safety of Life at Sea convention of 1974 still sets rules for dividing passenger ships into watertight compartments. So does the International Space Station. From September 2019 air leaked slowly through tiny cracks in the transfer tunnel of its Zvezda module. For years the tunnel's hatch was kept shut except when a crew needed to pass, and while it was open the hatch to the American segment was closed, so that a failure would have stayed sealed off in one part of the station - until the cracks were sealed; in January 2026 NASA reported that the tunnel was holding its pressure.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_BULKHEAD_COMPARTMENTS_STRATEGY</Tag>
+		<English>Only in deep-space cities. Raises Preparedness by one point a turn for every 8 citizens - more than the city's size takes away (one for every 10) - so on its own it lifts a big habitat out of the red; other sources and Civil Wardens let it climb further. Also +3 health.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_DISTRICT_AIR_RESERVES</Tag>
+		<English>District Air Reserves</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_DISTRICT_AIR_RESERVES_PEDIA</Tag>
+		<English>Every district of a surface colony keeps its own store of breathable air, sealed safe rooms and the machines to refill them from what the world around offers: oxygen split from water ice on the Moon and Mars, from the carbon dioxide of Mars and Venus, from frozen water on Titan. If a dome is breached or a plant fails, people walk to the nearest reserve instead of waiting for rescue. The first step has been taken: the MOXIE experiment aboard NASA's Perseverance rover made oxygen from the air of Mars for the first time on 20 April 2021 and had made 122 grams of it by its last run in August 2023.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_DISTRICT_AIR_RESERVES_STRATEGY</Tag>
+		<English>Only in planetary-surface cities. Raises Preparedness by one point a turn for every 8 citizens - more than the city's size takes away (one for every 10) - so on its own it lifts a big habitat out of the red; other sources and Civil Wardens let it climb further. Also +3 health.</English>
+	</TEXT>
+</Civ4GameText>

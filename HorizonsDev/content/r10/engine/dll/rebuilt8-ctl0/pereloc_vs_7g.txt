@@ -1,0 +1,5 @@
+relocated slots: A 227392, B 227392, same set: False
+.text   reloc-pointer slots 1247 (address moves: -4 x658, +4 x588, +1 x1), path-string bytes 0, OTHER 0 
+.rdata  reloc-pointer slots 221 (address moves: +572352 x9, -4057056 x6, -480 x6, +304 x6, -464 x6, +288 x6), path-string bytes 160, OTHER 769 ; rva 00769654 A c8 B 4d; rva 00769655 A 7a B 29; rva 00769656 A f9 B fc; rva 007b0bd8 A 45 B 4b; rva 007b0bd9 A 58 B 45; rva 007b0bda A 50 B 59; rva 007b0bdb A 52 B 5f; rva 007b0bdc A 5f B 45
+.data   reloc-pointer slots 0 (address moves: ), path-string bytes 0, OTHER 39 ; rva 008fd693 A 66 B 37; rva 008fd694 A 35 B 39; rva 008fd695 A 30 B 66; rva 008fd696 A 61 B 36; rva 008fd697 A 65 B 63; rva 008fd699 A 38 B 61; rva 008fd69a A 36 B 39; rva 0091227a A 39 B 33
+.reloc  reloc-pointer slots 0 (address moves: ), path-string bytes 0, OTHER 252 ; rva 009a7348 A 20 B 1c; rva 009a749a A 70 B 74; rva 009a749c A 74 B 78; rva 009a749e A 78 B 7c; rva 009a74a0 A 7c B 80; rva 009a74a2 A 80 B 84; rva 009a74a4 A 84 B 88; rva 009a74a6 A 88 B 8c

@@ -1,0 +1,17 @@
+﻿  tech unit: revert the core patch (the weave's script)
+    core tech file reverted by apply_core_patch_techs.py: its original, 1106602 bytes, sha256 009688077074; backup removed
+  core patch tools\apply_core_patch_lv.py: revert
+    mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+    Assets/Python/EntryPoints/CvRandomEventInterface.py: LV blocks removed
+        backup kept (it differs from the reverted file: other patches of the pack)
+    Assets/Config/init.xml: LV blocks removed
+        backup kept (it differs from the reverted file: other patches of the pack)
+    Assets/Python/Contrib/HzHistory.py: nothing to revert
+  Assets\Config\init.xml: byte-identical to before the test install
+  Assets\Python\EntryPoints\CvRandomEventInterface.py: byte-identical to before the test install
+  Assets\XML\Technologies\CIV4TechInfos.xml: the revert left differences - RESTORED from the copy taken at install (now byte-identical)
+  Assets\XML\Technologies\CIV4TechInfos.xml.pre-horizons.bak: the revert left differences - RESTORED from the copy taken at install (now byte-identical)
+  tech unit: the round-14 module tech file is back (VERIFIED byte-identical)
+  tech unit: = the archived round-14 unit in tools/tech_units/r14 (module and core file): VERIFIED
+  core tech file: VERIFIED byte-identical to before the test install (1138059 bytes, sha256 8b3a1a795875dfb8)
+test install removed: 82 files, 2 empty art folders, 4 changed mod files checked

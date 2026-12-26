@@ -1,0 +1,68 @@
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+== Modules\Horizons\Horizons_RW_CIV4BuildInfos.xml
+  WARN  R11-K1 TECH_HZ_R11FIX_DRAFTED is only in TECH_DRAFT_R11.tsv (used 1 time(s); no TECH_PLAN_R11.tsv row yet): accepted, its column and cost are not checked until the plan holds it
+
+== Modules\Horizons\Horizons_RW_CIV4CivicInfos.xml
+  WARN  [CIVIC_HZ_R11FIX_DOCTRINE] R11-C1 a civic outside the civics batches IA IB IC ID IE of BATCHES_R11.tsv: say why in notes
+
+== XML\GameText\Modules\Horizons\Horizons_RW_CIV4GameText.xml
+  WARN  [TXT_KEY_BUILDING_HZ_R11FIX_ORBITAL_DRILL_PEDIA] R11-WORDS building space pedia has 115 words; PRIMER 5 wants 60-110
+
+---- summary ----
+files: 12  (BuildInfo x1, BuildingInfo x1, CivicInfo x1, EventInfo x1, EventTriggerInfo x1, ImprovementArtInfo x1, ImprovementInfo x1, ProjectInfo x1, PromotionInfo x1, TEXT x1, UnitArtInfo x1, UnitInfo x1)
+new buildings: 3 (WW 1, NW 0, regular 2); events: 3; triggers: 1; text keys: 28
+other staged batches read for cross-batch references: 216 (1275 Types, 17464 text keys)
+round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 1 (+0 options); technologies in this run: 0
+round 7 note: round 8: 175 technologies from TECH_PLAN_R8.tsv (cost_col; pos = cost_col + 0.5)
+round 11: judged against the installed game (R11-BASE, hz_refs_r11_installed.json); 1 round-11 technologies (TECH_DRAFT_R11.tsv (draft)); batches RW; cut-off live column 24; 24 rules (validate_r11.py --rules)
+part A: ERRORS 0, WARNINGS 3
+
+== part B: tools/validate_r10_layers.py (C1-C4) on RW
+validate_r10: RW
+INFO  C2 CN: ARCHEOLOGICAL_SITE (dig) + FOSSIL_DIG_SITE (dig2): RARE, only where BONUS_ANCIENT_RELICS/flat, BONUS_ANCIENT_RELICS/hills, FEATURE_ARCOLOGY_RUINS/flat, FEATURE_ARCOLOGY_RUINS/hills  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: ARCHEOLOGICAL_SITE (dig) + HYDRO_DAM (waterpower): RARE, only where BONUS_ANCIENT_RELICS/flat, FEATURE_ARCOLOGY_RUINS/flat, FEATURE_CITY_RUINS/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: ARCHEOLOGICAL_SITE (dig) + HZ_WAYSIDE_SHRINE (shrine): RARE, only where BONUS_ANCIENT_RELICS/flat, BONUS_ANCIENT_RELICS/hills, FEATURE_ARCOLOGY_RUINS/flat, FEATURE_ARCOLOGY_RUINS/hills  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: ARCHEOLOGICAL_SITE (dig) + WATERMILL (waterpower): RARE, only where BONUS_ANCIENT_RELICS/flat, FEATURE_ARCOLOGY_RUINS/flat, FEATURE_CITY_RUINS/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: FOSSIL_DIG_SITE (dig2) + HYDRO_DAM (waterpower): RARE, only where BONUS_FOSSIL_BEDS/flat, FEATURE_TAR_PIT/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: FOSSIL_DIG_SITE (dig2) + HZ_WAYSIDE_SHRINE (shrine): RARE, only where BONUS_FOSSIL_BEDS/flat, BONUS_FOSSIL_BEDS/hills, FEATURE_TAR_PIT/flat, FEATURE_TAR_PIT/hills  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: FOSSIL_DIG_SITE (dig2) + WATERMILL (waterpower): RARE, only where BONUS_FOSSIL_BEDS/flat, FEATURE_TAR_PIT/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CW: GROUNDWATER_WELL (well) + HZ_QANAT (qanat): 12 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 CN: HYDRO_DAM (waterpower) + HZ_WAYSIDE_SHRINE (shrine): RARE, only where river/fresh water/flat  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + HZ_WAYSIDE_INN (inn): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + RADAR_TOWER (lookout): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + STEEL_WATCHTOWER (lookout): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + STONE_WATCHTOWER (lookout): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + WOODEN_WATCHTOWER (lookout): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 CE: HZ_APIARY (apiary) + HZ_PROPELLANT_DEPOT (depot): RARE, only where FEATURE_BAMBOO/flat, FEATURE_FOREST/flat, FEATURE_FOREST_ANCIENT/flat, FEATURE_JUNGLE/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CE: HZ_APIARY (apiary) + HZ_SEISMIC_SURVEY (prospect): 14 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_BROADCAST_MAST (broadcast) + RADAR_TOWER (lookout): 17 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_BROADCAST_MAST (broadcast) + STEEL_WATCHTOWER (lookout): 17 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_BROADCAST_MAST (broadcast) + STONE_WATCHTOWER (lookout): 17 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_BROADCAST_MAST (broadcast) + WOODEN_WATCHTOWER (lookout): 17 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 CE: HZ_CARBON_CAPTURE (capture) + HZ_PUMPJACK (prospect): RARE, only where BONUS_NATURAL_GAS/flat, BONUS_NATURAL_GAS/hills, BONUS_OIL/flat, BONUS_OIL/hills  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CW: HZ_CENTRE_PIVOT (pivot) + HZ_QANAT (qanat): 4 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 CE: HZ_PROPELLANT_DEPOT (depot) + HZ_PUMPJACK (prospect): RARE, only where BONUS_NATURAL_GAS/flat, BONUS_OIL/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: HZ_WAYSIDE_SHRINE (shrine) + WATERMILL (waterpower): RARE, only where river/fresh water/flat  (accepted in plan section 2)
+INFO  C4 BUILD_HZ_R11FIX_PASTURE builds IMPROVEMENT_HZ_R11FIX_PASTURE: a new improvement of a round-11 batch, not in CONTENT_R10.tsv (round 10's table) - not judged here
+WARN  C2 CW: GROUNDWATER_WELL (well) + HZ_CENTRE_PIVOT (pivot): 2 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_BROADCAST_MAST (broadcast) + HZ_WAYSIDE_INN (inn): 17 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 CE: HZ_CARBON_CAPTURE (capture) + HZ_SEISMIC_SURVEY (prospect): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_WAYSIDE_INN (inn) + RADAR_TOWER (lookout): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_WAYSIDE_INN (inn) + STEEL_WATCHTOWER (lookout): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_WAYSIDE_INN (inn) + STONE_WATCHTOWER (lookout): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_WAYSIDE_INN (inn) + WOODEN_WATCHTOWER (lookout): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+complementary Types in the model: 45 (0 staged as new); legal same-home pairs: 31 (14 accepted in plan section 2)
+ERRORS: 0, WARNINGS: 7
+
+== part C: R11-ART (primary improvements, art defines copied from a live donor) on RW
+  ok    [IMPROVEMENT_HZ_R11FIX_PASTURE] ART_DEF_IMPROVEMENT_HZ_R11FIX_PASTURE = ART_DEF_IMPROVEMENT_HUNTING_CAMP tag for tag (Type and Button aside; Assets\XML\Art\CIV4ArtDefines_Improvement.xml); the same define as ART_DEF_IMPROVEMENT_NOMADIC_HERD, ART_DEF_IMPROVEMENT_SCAVENGING_CAMP
+part C (R11-ART): ERRORS 0
+
+== part C: R10-K1 the KFM rule of decision 40 (the plot-art file generated now, the art-define overrides applied)
+plot-art file generated from Assets/XML/Buildings/CIV4PlotLSystem.xml.pre-horizons.bak (sha256 e18e3b563e17): 1060044 bytes, 45 complementary Types drawn, 0 skipped; 42 models named
+art-define overrides: 5 from C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r10\engine\gfx\artdefine_overrides.tsv
+part C: 45 ArtRefs checked, ERRORS 0
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+ERRORS: 0  WARNINGS: 10

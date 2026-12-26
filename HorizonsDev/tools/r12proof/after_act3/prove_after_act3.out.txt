@@ -1,0 +1,150 @@
+    |   + 18 round-10 core / engine / civic files
+    |   engine record (rebuilt14 in use) and its variant rebuilt14 in the sandbox's variants home
+    |   backups/r7_state -> backups_r7_state
+    |   backups/r8_state -> backups_r8_state
+    |   backups/r9_state -> backups_r9_state
+    |   backups/r10_state -> backups_r10_state
+    |   backups/r11_state -> backups_r11_state
+    |   + 40 round-12 files (Config, the build schema); the governor installer in C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\aa3\sbx\HorizonsDev\governor
+PASS  sandbox made
+PASS  the sandbox's DLL is rebuilt14 (the round-10 record; a copy made while the bench ran another DLL is useless)
+PASS  the sandbox holds Act III as installed in the game (4 + 1 JK blocks, 3 History modules)
+PASS  the sandbox has the round-11 state archive (backups_r11_state)
+PASS  integrate on the sandbox: round-12 installed = JK
+    round-11 final: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\final_r11_0038; held models: ['BUILDING_HZ_LALIBELA_CHURCHES']
+    === round 7 re-homes (tools/rehome_apply.py apply)
+    files: 3  (FeatureArtInfo x1, FeatureInfo x1, TEXT x1)
+    files: 3  (FeatureArtInfo x1, FeatureInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 7  (CivilizationArtInfo x1, CivilizationInfo x1, ColorVal x1, LeaderHeadInfo x1, LeaderheadArtInfo x1, PlayerColorInfo x1, TEXT x1)
+    files: 7  (CivilizationArtInfo x1, CivilizationInfo x1, ColorVal x1, LeaderHeadInfo x1, LeaderheadArtInfo x1, PlayerColorInfo x1, TEXT x1)
+    files: 4  (BuildingInfo x1, EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 4  (BuildingInfo x1, EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 8  (BuildingInfo x1, EventInfo x1, EventTriggerInfo x1, MissionInfo x1, OutcomeInfo x1, TEXT x1, UnitArtInfo x1, UnitInfo x1)
+    files: 4  (HintInfo x1, NewConceptInfo x1, TEXT x1, UnitInfo x1)
+    files: 6  (BonusInfo x1, BuildingInfo x1, EventInfo x1, EventTriggerInfo x1, TEXT x1, UnitInfo x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 3  (CivicInfo x1, CivicOptionInfo x1, TEXT x1)
+    files: 3  (CivicInfo x1, CivicOptionInfo x1, TEXT x1)
+    files: 5  (BonusArtInfo x1, BonusInfo x1, BuildingInfo x1, ImprovementInfo x1, TEXT x1)
+    files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 4  (HintInfo x1, NewConceptInfo x1, TEXT x1, UnitInfo x1)
+    files: 199  (BonusArtInfo x1, BonusInfo x1, BuildInfo x2, BuildingInfo x35, CivicInfo x3, CivicOptionInfo x1, CorporationInfo x1, EspionageMissionInfo x1, EventInfo x11, EventTriggerInfo x11, Heritage
+    files: 6422  {'same': 6387, 'CHANGE': 1, 'new': 34}  (same = size and time stamp of final's copy; check --deep compares every byte, as the end of an install does)
+    === staging put back to the state before the assembly (end of the assembly): 0 paths (none)
+PASS  [1] assemble --r12-acts=II,III exit 0 ("assembly complete", the round-7 re-home step passes)
+    against the round-11 final: added 39 (models 34), removed 0, changed ['Modules/Horizons/Horizons_CIV4ArtDefines_Building.xml', 'XML/GameText/Modules/Horizons/Horizons_QG_CIV4GameText.xml']
+PASS  [1] = the 2a list for II,III minus Lalibela: 5 History files + 34 model files, changed = art define + QG
+PASS  [1] its check against the sandbox (Act III in): "files: ... CHANGE 1, new 34"
+    |     AP LEADER_HZ_AMANIRENAS               in block
+    |     AQ LEADER_HZ_TAMAR                    in block
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135164 bytes, sha256 6c693afdeff9; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6422 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 518 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  [2] install Act II (final carries VK VL JK) exit 0
+      round 12 Act I: final/ carries -; installed -
+      round 12 Act II: final/ carries VK VL; installed VK VL
+      round 12 Act III: final/ carries JK; installed JK
+PASS  [2] check --deep: exit 0, no "!!!", Act II installed VK VL, Act III installed JK
+PASS  [2] a second install: installed 0 files
+PASS  [2] JK untouched by the Act II install (blocks, modules)
+    |   skyline: Horizons_CIV4ArtDefines_Building.xml: 17 wonder models taken out of their art defines (VK VL)
+    |   removed 34 art files shipped by the batches (Assets/art)
+    | removed 0 files of batches VK VL (start a new game afterwards)
+PASS  [2] remove VK VL exit 0
+PASS  [2] JK untouched by the Act II removal
+PASS  [2] round-12 installed afterwards = JK
+    fingerprint: added 0, removed 0, changed 0, unchanged 6703, touched (same bytes, other time) 3
+PASS  [2] fingerprint 0 / 0 / 0 against the start (Act III game)
+    files: 3  (FeatureArtInfo x1, FeatureInfo x1, TEXT x1)
+    files: 3  (FeatureArtInfo x1, FeatureInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 7  (CivilizationArtInfo x1, CivilizationInfo x1, ColorVal x1, LeaderHeadInfo x1, LeaderheadArtInfo x1, PlayerColorInfo x1, TEXT x1)
+    files: 7  (CivilizationArtInfo x1, CivilizationInfo x1, ColorVal x1, LeaderHeadInfo x1, LeaderheadArtInfo x1, PlayerColorInfo x1, TEXT x1)
+    files: 4  (BuildingInfo x1, EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 4  (BuildingInfo x1, EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 8  (BuildingInfo x1, EventInfo x1, EventTriggerInfo x1, MissionInfo x1, OutcomeInfo x1, TEXT x1, UnitArtInfo x1, UnitInfo x1)
+    files: 4  (HintInfo x1, NewConceptInfo x1, TEXT x1, UnitInfo x1)
+    files: 6  (BonusInfo x1, BuildingInfo x1, EventInfo x1, EventTriggerInfo x1, TEXT x1, UnitInfo x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 2  (BuildingInfo x1, TEXT x1)
+    files: 3  (CivicInfo x1, CivicOptionInfo x1, TEXT x1)
+    files: 3  (CivicInfo x1, CivicOptionInfo x1, TEXT x1)
+    files: 5  (BonusArtInfo x1, BonusInfo x1, BuildingInfo x1, ImprovementInfo x1, TEXT x1)
+    files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+    files: 4  (HintInfo x1, NewConceptInfo x1, TEXT x1, UnitInfo x1)
+    files: 199  (BonusArtInfo x1, BonusInfo x1, BuildInfo x2, BuildingInfo x35, CivicInfo x3, CivicOptionInfo x1, CorporationInfo x1, EspionageMissionInfo x1, EventInfo x11, EventTriggerInfo x11, Heritage
+    files: 26  (BuildInfo x2, BuildingInfo x1, EventInfo x1, EventTriggerInfo x1, FeatureArtInfo x1, FeatureInfo x1, HintInfo x1, ImprovementArtInfo x1, ImprovementInfo x3, InterfaceArtInfo x1, NewConcept
+    files: 6646  {'same': 6381, 'CHANGE': 7, 'new': 258}  (same = size and time stamp of final's copy; check --deep compares every byte, as the end of an install does)
+    round 12 Act I: final/ carries KA KB KT KS KE KP KX; installed -
+    round 12 Act II: final/ carries VK VL; installed -
+    round 12 Act III: final/ carries JK; installed JK
+    === staging put back to the state before the assembly (end of the assembly): 5 paths (restored KZ\notes_KZ.md, restored KZ\XML\GameText\Modules\Horizons\Horizons_KZ_CIV4GameText.xml, restored PH\Modul
+PASS  [3] assemble --r12-acts=I,II,III --dll rebuilt15-rc2 exit 0
+    |   core patch tools\apply_core_patch_kp.py: apply
+    |     mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\aa3\sbx
+    |     Assets/Python/EntryPoints/CvRandomEventInterface.py: patched (existing backup kept)
+    |     Assets/Config/init.xml: patched (existing backup kept)
+    |   tech unit: core patch (apply_core_patch_techs.py apply)
+    |     core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | test install: 261 files (164 pictures: 164 painted, 0 stand-ins copied from existing pictures; generated art defines: 47 buildings, 0 resources, 38 splashes - 85 of them with their painted picture); 6 mod files changed (copies kept)
+    |   tech unit: installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  [4] test_stage install KA KB KT KS KE KP KX VK VL --dll rebuilt15-rc2 (JK installed, not staged) exit 0
+PASS  [4] init.xml: JK's line and KP's line both in; JK's 4 CvMainInterface blocks stay; KP wrapper in
+PASS  [4] status lists the nine batches
+    |   tech unit: the round-11 module tech file is back (VERIFIED byte-identical)
+    |   tech unit: = the archived round-11 unit in tools/tech_units/r11 (module and core file): VERIFIED
+    |   core tech file: VERIFIED byte-identical to before the test install (1135164 bytes, sha256 6c693afdeff9139e)
+    | test install removed: 260 files, 22 empty art folders, 7 changed mod files checked
+PASS  [4] remove exit 0
+PASS  [4] JK's blocks and modules as installed
+    fingerprint: added 0, removed 0, changed 0, unchanged 6703, touched (same bytes, other time) 3
+PASS  [4] fingerprint 0 / 0 / 0 against the start
+
+ALL PASS

@@ -1,0 +1,14 @@
+PASS  the copy starts as the installed v1 (decision 1)
+  --check: v1 applied already: nothing to do
+  --v2: v2 applied: 10 numbers changed, 183 civics in the file
+PASS  --v2 = decision 22 for all eight core rungs (Codified 34/35)
+PASS  --v2 changed nothing outside the CommerceModifiers numbers
+  --undo: undone: 16 numbers changed, 183 civics in the file
+PASS  --undo returns the pre-ladder backup byte for byte
+  v1: v1 applied: 16 numbers changed, 183 civics in the file
+PASS  v1 again returns the installed bytes
+  --v2 again: v2 applied: 10 numbers changed, 183 civics in the file
+  --undo from v2: undone: 16 numbers changed, 183 civics in the file
+PASS  --undo straight from v2 returns the backup byte for byte
+PASS  the installed file was not touched
+RESULT: 7 checks, 0 failed

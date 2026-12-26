@@ -1,0 +1,9 @@
+staged: option file c78c36d07ae2, text file 362f69e44e30
+det1       FAIL  not all of 15 turns identical - first difference: T 380 players=14 cities=6 units=46 pop=6 gold=909 score=728 fp=06fef205 | T 380 players=14 cities=6 units=46 pop=6 gold=959 score=728 fp=08d0e5d6
+det2       FAIL  not all of 15 turns identical - first difference: T 740 players=14 cities=7 units=186 pop=16 gold=80099 score=2917 fp=1a3422dd | T 740 players=14 cities=7 units=203 pop=16 gold=80684 score=2917 fp=04566143
+NOT ALL PASS
+already in use: rebuilt7g
+in use now: rebuilt7g  (10326016 bytes, sha1 e8f88e9b500d)
+restored: option file f9b43978349b (live backup f9b43978349b), text file present: no
+state {'dirty': False, 'last': 'e1b_det2_rebuilt8-e1'} running [] control file False
+RUNB1 END

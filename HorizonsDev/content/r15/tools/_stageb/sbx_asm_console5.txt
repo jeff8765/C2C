@@ -1,0 +1,102 @@
+=== B5 assemble: exit 1, 451.1 s
+  |   WARN  [SPECIALIST_HZ_WARDEN] R8-YS4 PropertyManipulators on a specialist (the guide wants the Warden to add Preparedness: keep the amount small) (ENGINE_FACTS_R8_SOCIETY 2.3, 3.2)
+  | 
+  | == ZG\Modules\Horizons\Horizons_ZG_CIV4EventTriggerInfos.xml
+  |   WARN  R8-S1 thread CN (the Mind) has 6 stories; the guide asks for 3
+  | 
+  | ---- summary ----
+  | files: 199  (BonusArtInfo x1, BonusInfo x1, BuildInfo x2, BuildingInfo x35, CivicInfo x3, CivicOptionInfo x1, CorporationInfo x1, EspionageMissionInfo x1, EventInfo x11, EventTriggerInfo x11, HeritageInfo x1, HintInfo x1
+  | new buildings: 570 (WW 151, NW 41, regular 378); events: 341; triggers: 124; text keys: 4540
+  | other staged batches read for cross-batch references: 222 (6339 Types, 16621 text keys)
+  | ERRORS: 0   WARNINGS: 71
+  | round 8: 175 plan technologies known (from the plan); 117 rules (validate_r8.py --rules)
+  | round 8 note: name index not available: No module named 'names_r8'
+  | 
+  | === validate round 9: every staged round-9 file (39) is byte-identical to the installed game's - validated at its own install; validate_r9.py's base now holds round 9 itself (not run again)
+  | 
+  | === validate round 10: every staged round-10 file (30) is byte-identical to the installed game's - validated at its own install (not run again)
+  | 
+  | === round 11 guide pages
+  | unchanged staging\KZ\Modules\Horizons\Horizons_KZ_CIV4NewConceptInfos.xml
+  | unchanged staging\KZ\Modules\Horizons\Horizons_KZ_CIV4Hints.xml
+  | wrote staging\KZ\XML\GameText\Modules\Horizons\Horizons_KZ_CIV4GameText.xml
+  | wrote staging\KZ\notes_KZ.md
+  | unchanged staging\KZ\art_KZ.tsv
+  | 10 pages (threads 4, ages 1, civics 2, more 2), 63 hints; 57 staged round-11 batches read; plan final
+  | 
+  | === validate round 11: every staged round-11 file (183) is byte-identical to the installed game's - validated at its own install (not run again)
+  | 
+  | === round 12 guide pages
+  | unchanged staging\KX\Modules\Horizons\Horizons_KX_CIV4NewConceptInfos.xml
+  | unchanged staging\KX\Modules\Horizons\Horizons_KX_CIV4Hints.xml
+  | wrote staging\KX\XML\GameText\Modules\Horizons\Horizons_KX_CIV4GameText.xml
+  | wrote staging\KX\notes_KX.md
+  | unchanged staging\KX\art_KX.tsv
+  | 10 pages, 13 hints; 9 staged round-12 batches read
+  | 
+  | === validate round 12: every staged round-12 file (27) is byte-identical to the installed game's - validated at its own install (not run again)
+  | 
+  | === round 13 guide pages
+  | unchanged staging\DX\Modules\Horizons\Horizons_DX_CIV4NewConceptInfos.xml
+  | unchanged staging\DX\Modules\Horizons\Horizons_DX_CIV4Hints.xml
+  | unchanged staging\DX\XML\GameText\Modules\Horizons\Horizons_DX_CIV4GameText.xml
+  | unchanged staging\DX\notes_DX.md
+  | unchanged staging\DX\art_DX.tsv
+  | 2 pages, 8 hints
+  | 
+  | === validate round 13: every staged round-13 file (19) is byte-identical to the installed game's - validated at its own install (not run again)
+  | 
+  | === validate the round-14 unit (content/r14/tools/validate_r14.py, 41 batches)
+  | Traceback (most recent call last):
+  |   File "C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\HorizonsDev\content\r14\tools\validat
+  |     import names_r11    # noqa: E402
+  |     ^^^^^^^^^^^^^^^^
+  |   File "C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\HorizonsDev\tools\names_r11.py", line
+  |     import names_r8 as N  # noqa: E402   (round 8's search; imports tools\hz_r8.py, which only reads)
+  |     ^^^^^^^^^^^^^^^^^^^^
+  | ModuleNotFoundError: No module named 'names_r8'
+  | 
+  | === staging put back to the state before the assembly (end of the assembly): 8 paths (restored KX\notes_KX.md, restored KX\XML\GameText\Modules\Horizons\Horizons_KX_CIV4GameText.xml, restored KZ\notes_KZ.md, restored KZ\
+  |     list: backups\assemble_staging_restore.log - the assembly's generated and re-homed files live only in final/
+  | FAILED: validate the round-14 unit (content/r14/tools/validate_r14.py, 41 batches) (exit 1)
+=== B6 integrate check: exit 1, 5.8 s
+  |   TX (apply_core_patch_tx.py): staged, but final/ does not carry batch TX - not applied by install
+  |   DA (apply_core_patch_da.py): staged, but final/ does not carry batch DA - not applied by install
+  |   BA (apply_core_patch_ba.py): staged, but final/ does not carry batch BA - not applied by install
+  |   GX (apply_core_patch_gx.py): staged, but final/ does not carry batch GX - not applied by install
+  |   GX (apply_core_patch_r10.py): staged, but final/ does not carry batch GX - not applied by install
+  |   GU (apply_core_patch_gu.py): staged, but final/ does not carry batch GU - not applied by install
+  |   LG (apply_core_patch_lg.py): staged, but final/ does not carry batch LG - not applied by install
+  |   KA (apply_core_patch_r12.py): staged, but final/ does not carry batch KA - not applied by install
+  |   KA (apply_core_patch_r12defs.py): staged, but final/ does not carry batch KA - not applied by install
+  |   KP (apply_core_patch_kp.py): staged, but final/ does not carry batch KP - not applied by install
+  |   JK (apply_core_patch_jk.py): staged, but final/ does not carry batch JK - not applied by install
+  |   DT (apply_core_patch_dt.py): staged, but final/ does not carry batch DT - not applied by install
+  |   LV (apply_core_patch_lv.py): staged, but final/ does not carry batch LV - not applied by install
+  |   core_patch.py check (no batch with a table in final/): ok
+  | tech unit (module tech file + patch of the core tech file):
+  |   installed: 944 core technologies + 652 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+  | round 9: final/ carries 0 batches (-); installed 15 (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); round-8 state archive: 6 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the S
+  | round 10: final/ carries 0 batches (-); installed 8 (GX GW GS GL GO GE GU GK); round-9 state archive: 71 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Swor
+  |   engine unit: in use rebuilt16 (sha1 dfdc436ff5e3); record before round 10 rebuilt7g, round 10 uses rebuilt16 (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\
+  |   !!! round 10 is installed only in part (installed: GX GW GS GL GO GE GU GK; final/ carries: none) - an install or a removal was interrupted: run "python tools/integrate.py install --dll rebuilt16" again to complete it,
+  |   !!! round 10: GX apply_core_patch_r10.py: not (all) applied - lsystem PROBLEM no generated plot-art file in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mo
+  | round 11: final/ carries 0 batches (-); installed 58 (RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC EA EB EC WM W
+  |   technology plan: final; archived round-8 unit (tools/tech_units/r8): ok; fingerprint of the round-10 game (tools/fingerprint_before_install_r11.json): present
+  |   note: installed round-11 batches differ from final/ (installed: RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC E
+  | round 12 Act I: final/ carries -; installed KA KB KT KS KE KP KX
+  | round 12 Act II: final/ carries -; installed VK VL
+  | round 12 Act III: final/ carries -; installed JK
+  |   round-11 state archive: 27 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\backups
+  |   note: installed round-12 batches that final/ does not carry: KA KB KT KS KE KP KX VK VL JK - install refuses; remove them first
+  |   generation installed: r14; final/ carries: none (round-7 archive ok)
+  |   final/ carries no module tech file: install would take the core patch off and remove the module tech file
+  | great-person names (installed): 750 unique names; each with its name text and its _PEDIA text
+  | game fonts (resource glyph cells):
+  |   GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak)
+  |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak)
+  | victories (installed):
+  |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+  |   VICTORY_HZ_GARDEN: 5 threshold buildings
+  |   VICTORY_HZ_CONCORD: 5 threshold buildings
+  |   VICTORY_HZ_CHRONICLE: 4 threshold buildings

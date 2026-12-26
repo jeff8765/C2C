@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- validator fixture, round 9 -->
+<Civ4BuildingInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4BuildingsSchema.xml"><BuildingInfos>
+<BuildingInfo>
+<Type>BUILDING_HZ_FIXTURE_BR_01</Type>
+<Description>TXT_KEY_BUILDING_HZ_FIXTURE_BR_01</Description>
+<Civilopedia>TXT_KEY_BUILDING_HZ_FIXTURE_BR_01_PEDIA</Civilopedia>
+<Strategy>TXT_KEY_BUILDING_HZ_FIXTURE_BR_01_STRATEGY</Strategy>
+<Advisor>ADVISOR_SCIENCE</Advisor>
+<ArtDefineTag>ART_DEF_BUILDING_HZ_FIXTURE_BR_01</ArtDefineTag>
+<PrereqTech>TECH_BIOMETRIC_WARFARE</PrereqTech>
+<iCost>3245</iCost>
+<iCostSizeModifier>1</iCostSizeModifier>
+<iCostCountModifier>1</iCostCountModifier>
+<iCostMaterialsModifier>1</iCostMaterialsModifier>
+<iCostComplexityModifier>1</iCostComplexityModifier>
+<iHurryCostModifier>10000</iHurryCostModifier>
+<iConquestProb>66</iConquestProb>
+<MapCategoryTypes><MapCategoryType>MAPCATEGORY_CISLUNAR</MapCategoryType><MapCategoryType>MAPCATEGORY_SOLAR_SYSTEM</MapCategoryType></MapCategoryTypes>
+<PrereqVicinityBonuses><VicinityBonus>BONUS_HZ_FIXTURE_LODE</VicinityBonus></PrereqVicinityBonuses>
+<CommerceChanges><iCommerce>0</iCommerce><iCommerce>10</iCommerce><iCommerce>0</iCommerce><iCommerce>0</iCommerce></CommerceChanges>
+<Flavors><Flavor><FlavorType>FLAVOR_SCIENCE</FlavorType><iFlavor>10</iFlavor></Flavor></Flavors>
+</BuildingInfo>
+<BuildingInfo>
+<Type>BUILDING_HZ_FIXTURE_BR_02</Type>
+<Description>TXT_KEY_BUILDING_HZ_FIXTURE_BR_02</Description>
+<Civilopedia>TXT_KEY_BUILDING_HZ_FIXTURE_BR_02_PEDIA</Civilopedia>
+<Strategy>TXT_KEY_BUILDING_HZ_FIXTURE_BR_02_STRATEGY</Strategy>
+<Advisor>ADVISOR_SCIENCE</Advisor>
+<ArtDefineTag>ART_DEF_BUILDING_HZ_FIXTURE_BR_02</ArtDefineTag>
+<PrereqTech>TECH_BIOMETRIC_WARFARE</PrereqTech>
+<iCost>3245</iCost>
+<iCostSizeModifier>1</iCostSizeModifier>
+<iCostCountModifier>1</iCostCountModifier>
+<iCostMaterialsModifier>1</iCostMaterialsModifier>
+<iCostComplexityModifier>1</iCostComplexityModifier>
+<iHurryCostModifier>10000</iHurryCostModifier>
+<iConquestProb>66</iConquestProb>
+<MapCategoryTypes><MapCategoryType>MAPCATEGORY_CISLUNAR</MapCategoryType><MapCategoryType>MAPCATEGORY_SOLAR_SYSTEM</MapCategoryType></MapCategoryTypes>
+<PrereqVicinityBonuses><VicinityBonus>BONUS_HZ_FIXTURE_DRIFT</VicinityBonus></PrereqVicinityBonuses>
+<CommerceChanges><iCommerce>0</iCommerce><iCommerce>10</iCommerce><iCommerce>0</iCommerce><iCommerce>0</iCommerce></CommerceChanges>
+<Flavors><Flavor><FlavorType>FLAVOR_SCIENCE</FlavorType><iFlavor>10</iFlavor></Flavor></Flavors>
+</BuildingInfo>
+</BuildingInfos></Civ4BuildingInfos>

@@ -1,0 +1,2697 @@
+== IMPROVEMENT_SANITIZE_WATER [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bWaterImprovement bOutsideBorders bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains INFECTED_WATER PLAGUED_WATER
+   mapcat [] prereqtech TECH_AQUACULTURE culture  health 
+   build ('BUILD_SANITIZE_WATER', 'TECH_AQUACULTURE', '', '600', '200')
+== IMPROVEMENT_WILDLIFE_SANCTUARY [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '3'] river [] irrig []
+   tech TECH_ECOLOGY ['0', '0', '1']
+   tech TECH_ECOLOGICAL_ENGINEERING ['0', '0', '1']
+   tech TECH_ENVIRONMENTAL_ECONOMICS ['0', '0', '1']
+   tech TECH_ARTIFICIAL_EVOLUTION ['2']
+   flags 
+   upgrade  time  pillage IMPROVEMENT_HUNTING_PRESERVE alt []
+   terrains 
+   mapcat [] prereqtech TECH_TOURISM culture  health 
+   build ('BUILD_WILDLIFE_SANCTUARY', 'TECH_TOURISM', '', '500', '20')
+== IMPROVEMENT_HUNTING_PRESERVE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '0'] river [] irrig []
+   tech TECH_MATCHLOCK ['0', '0', '1']
+   tech TECH_SEMI_AUTOMATIC_WEAPONS ['0', '0', '1']
+   flags 
+   upgrade IMPROVEMENT_WILDLIFE_SANCTUARY time 10 pillage IMPROVEMENT_HUNTING_CAMP alt []
+   terrains 
+   mapcat [] prereqtech TECH_MONARCHY culture  health 
+   build ('BUILD_HUNTING_PRESERVE', 'TECH_MONARCHY', 'TECH_INFORMATION_LIFESTYLE', '400', '10')
+== IMPROVEMENT_HUNTING_CAMP [CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '0'] river [] irrig []
+   flags 
+   upgrade IMPROVEMENT_HUNTING_PRESERVE time 10 pillage IMPROVEMENT_SCAVENGING_CAMP alt []
+   terrains 
+   mapcat [] prereqtech TECH_SEDENTARY_LIFESTYLE culture  health 
+   build ('BUILD_HUNTING_CAMP', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_CLASSICAL_LIFESTYLE', '300', '3')
+== IMPROVEMENT_PASTURE [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   tech TECH_REFRIGERATION ['0', '0', '1']
+   tech TECH_GENE_MANIPULATION ['1', '0', '1']
+   tech TECH_BARBED_WIRE ['0', '1', '1']
+   flags 
+   upgrade IMPROVEMENT_VERTICAL_FARM time 10 pillage IMPROVEMENT_NOMADIC_HERD alt []
+   terrains 
+   mapcat [] prereqtech TECH_SEDENTARY_LIFESTYLE culture  health 
+   build ('BUILD_PASTURE', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_VERTICAL_FARMING', '400', '5')
+== IMPROVEMENT_NOMADIC_HERD [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade IMPROVEMENT_PASTURE time 10 pillage IMPROVEMENT_SCAVENGING_CAMP alt []
+   terrains 
+   mapcat [] prereqtech TECH_CANINE_DOMESTICATION culture  health 
+   build ('BUILD_NOMADIC_HERD_KILL', 'TECH_CANINE_DOMESTICATION', '', '300', '1')
+== IMPROVEMENT_SCAVENGING_CAMP [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade IMPROVEMENT_NOMADIC_HERD time 5 pillage  alt ['IMPROVEMENT_HUNTING_CAMP']
+   terrains 
+   mapcat [] prereqtech TECH_SCAVENGING culture  health 
+   build ('BUILD_SCAVENGING_CAMP_KILL', 'TECH_SCAVENGING', 'TECH_CLASSICAL_LIFESTYLE', '200', '1')
+== IMPROVEMENT_WINERY [CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '1'] river [] irrig []
+   tech TECH_TRADE ['0', '0', '1']
+   tech TECH_CURRENCY ['0', '0', '1']
+   tech TECH_AGRICULTURAL_ENGINEERING ['1', '0', '1']
+   tech TECH_GLOBALIZATION ['0', '0', '1']
+   tech TECH_GENE_MANIPULATION ['0', '0', '1']
+   flags 
+   upgrade IMPROVEMENT_VERTICAL_FARM time 15 pillage IMPROVEMENT_GRAPE_PICKING_CAMP alt []
+   terrains 
+   mapcat [] prereqtech TECH_FERMENTATION culture  health 
+   build ('BUILD_WINERY', 'TECH_FERMENTATION', 'TECH_VERTICAL_FARMING', '500', '20')
+== IMPROVEMENT_FRUIT_PICKING_CAMP [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '1'] river [] irrig []
+   flags 
+   upgrade IMPROVEMENT_ORCHARD time 10 pillage IMPROVEMENT_FRUIT_GATHERING_CAMP alt ['IMPROVEMENT_LUMBERJACK']
+   terrains 
+   mapcat [] prereqtech TECH_SEDENTARY_LIFESTYLE culture  health 
+   build ('BUILD_FRUIT_PICKING_CAMP', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_ORCHARDS', '200', '3')
+== IMPROVEMENT_FRUIT_GATHERING_CAMP [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   tech TECH_BARTER ['0', '0', '1']
+   flags 
+   upgrade IMPROVEMENT_FRUIT_PICKING_CAMP time 5 pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_GATHERING culture  health 
+   build ('BUILD_FRUIT_GATHERING_CAMP_KILL', 'TECH_GATHERING', 'TECH_CLASSICAL_LIFESTYLE', '200', '1')
+== IMPROVEMENT_ORCHARD [CIV4ImprovementInfos.xml]
+   yields F/P/C ['2', '0', '1'] river [] irrig []
+   tech TECH_TRADE ['0', '0', '1']
+   tech TECH_CURRENCY ['0', '0', '1']
+   tech TECH_AGRICULTURAL_ENGINEERING ['1', '0', '1']
+   tech TECH_GLOBALIZATION ['0', '0', '1']
+   tech TECH_GENE_MANIPULATION ['1']
+   flags 
+   upgrade IMPROVEMENT_VERTICAL_FARM time 15 pillage IMPROVEMENT_FRUIT_PICKING_CAMP alt []
+   terrains 
+   mapcat [] prereqtech TECH_ORCHARDS culture  health 
+   build ('BUILD_ORCHARD', 'TECH_ORCHARDS', 'TECH_VERTICAL_FARMING', '500', '15')
+== IMPROVEMENT_GRAPE_PICKING_CAMP [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '1'] river [] irrig []
+   tech TECH_AGRICULTURE ['1']
+   flags 
+   upgrade IMPROVEMENT_WINERY time 10 pillage IMPROVEMENT_GRAPE_GATHERING_CAMP alt []
+   terrains 
+   mapcat [] prereqtech TECH_SEDENTARY_LIFESTYLE culture  health 
+   build ('BUILD_GRAPE_PICKING_CAMP', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_FERMENTATION', '200', '3')
+== IMPROVEMENT_GRAPE_GATHERING_CAMP [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   tech TECH_BARTER ['0', '0', '1']
+   flags 
+   upgrade IMPROVEMENT_GRAPE_PICKING_CAMP time 5 pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_GATHERING culture  health 
+   build ('BUILD_GRAPE_GATHERING_CAMP_KILL', 'TECH_GATHERING', 'TECH_CLASSICAL_LIFESTYLE', '200', '1')
+== IMPROVEMENT_PLANTATION [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '4'] river [] irrig []
+   tech TECH_SPICE_TRADE ['0', '0', '1']
+   tech TECH_DRUG_TRADE ['0', '0', '1']
+   tech TECH_AGRICULTURAL_ENGINEERING ['0', '0', '1']
+   tech TECH_GENE_MANIPULATION ['0', '0', '1']
+   tech TECH_DERIVATIVES ['0', '0', '1']
+   flags 
+   upgrade IMPROVEMENT_VERTICAL_FARM time 15 pillage IMPROVEMENT_PLANT_PICKING_CAMP alt []
+   terrains 
+   mapcat [] prereqtech TECH_CALENDAR culture  health 
+   build ('BUILD_PLANTATION', 'TECH_CALENDAR', 'TECH_VERTICAL_FARMING', '500', '15')
+== IMPROVEMENT_PLANT_PICKING_CAMP [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '1'] river [] irrig []
+   flags 
+   upgrade IMPROVEMENT_PLANTATION time 10 pillage IMPROVEMENT_PLANT_GATHERING_CAMP alt ['IMPROVEMENT_LUMBERJACK', 'IMPROVEMENT_SILK_FARM']
+   terrains 
+   mapcat [] prereqtech TECH_SEDENTARY_LIFESTYLE culture  health 
+   build ('BUILD_PLANT_PICKING_CAMP', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_CALENDAR', '200', '3')
+== IMPROVEMENT_PLANT_GATHERING_CAMP [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   tech TECH_BARTER ['0', '0', '1']
+   flags 
+   upgrade IMPROVEMENT_PLANT_PICKING_CAMP time 5 pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_GATHERING culture  health 
+   build ('BUILD_PLANT_GATHERING_CAMP_KILL', 'TECH_GATHERING', 'TECH_CLASSICAL_LIFESTYLE', '200', '1')
+== IMPROVEMENT_MUSHROOM_GATHERER [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   tech TECH_BARTER ['0', '0', '1']
+   tech TECH_AGRICULTURE ['1']
+   tech TECH_TRADE ['0', '0', '1']
+   tech TECH_FUNGICULTURE ['1']
+   flags 
+   upgrade IMPROVEMENT_VERTICAL_FARM time 20 pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_GATHERING culture  health 
+   build ('BUILD_MUSHROOM_GATHERER', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_VERTICAL_FARMING', '200', '3')
+   build ('BUILD_MUSHROOM_GATHERER_KILL', 'TECH_GATHERING', 'TECH_SEDENTARY_LIFESTYLE', '200', '1')
+== IMPROVEMENT_SILK_FARM [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '1'] river [] irrig []
+   tech TECH_CURRENCY ['0', '0', '1']
+   tech TECH_MERCANTILISM ['0', '0', '1']
+   tech TECH_ZOOLOGY ['0', '0', '1']
+   tech TECH_GLOBALIZATION ['0', '0', '1']
+   tech TECH_GENE_MANIPULATION ['0', '0', '1']
+   tech TECH_PLASTIC_ELECTRONICS ['0', '0', '1']
+   flags 
+   upgrade IMPROVEMENT_VERTICAL_FARM time 10 pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_SERICULTURE culture  health 
+   build ('BUILD_SILK_FARM', 'TECH_SERICULTURE', 'TECH_VERTICAL_FARMING', '500', '15')
+== IMPROVEMENT_GEOTHERMAL_FACTORY [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '10'] river [] irrig []
+   tech TECH_PLANETARY_ECONOMICS ['0', '0', '2']
+   tech TECH_TELEPORTATION ['0', '1']
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_VOLCANOLOGY culture  health 
+   build ('BUILD_GEOTHERMAL_FACTORY', 'TECH_VOLCANOLOGY', '', '2000', '150')
+== IMPROVEMENT_ARCHEOLOGICAL_SITE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '2'] river [] irrig []
+   tech TECH_TOURISM ['0', '0', '2']
+   flags bOutsideBorders
+   upgrade  time  pillage  alt []
+   terrains 
+   features CITY_RUINS ARCOLOGY_RUINS
+   mapcat [] prereqtech TECH_SCIENTIFIC_METHOD culture  health 
+   build ('BUILD_ARCHEOLOGICAL_SITE', 'TECH_SCIENTIFIC_METHOD', '', '500', '30')
+== IMPROVEMENT_HYDROCARBON_WELL [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '5', '2'] river [] irrig []
+   tech TECH_PLASTICS ['0', '0', '1']
+   tech TECH_MODERN_SEISMOLOGY ['0', '1', '1']
+   tech TECH_NANOMINING ['0', '1', '1']
+   tech TECH_DERIVATIVES ['0', '0', '1']
+   flags 
+   upgrade  time  pillage IMPROVEMENT_TAR_GATHERER alt []
+   terrains 
+   features TAR_PIT
+   mapcat [] prereqtech TECH_REFINING culture  health 
+   build ('BUILD_HYDROCARBON_WELL', 'TECH_REFINING', '', '1000', '50')
+== IMPROVEMENT_TAR_GATHERER [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '2'] river [] irrig []
+   tech TECH_SHIP_BUILDING ['0', '1']
+   tech TECH_GEOLOGY ['0', '1']
+   tech TECH_PALEONTOLOGY ['0', '0', '1']
+   flags bRequiresFeature
+   upgrade IMPROVEMENT_HYDROCARBON_WELL time 30 pillage  alt []
+   terrains 
+   features TAR_PIT
+   mapcat [] prereqtech TECH_ADHESIVES culture  health 
+   build ('BUILD_TAR_GATHERER', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_REFINING', '200', '3')
+   build ('BUILD_TAR_GATHERER_KILL', 'TECH_ADHESIVES', 'TECH_SEDENTARY_LIFESTYLE', '200', '1')
+== IMPROVEMENT_NATURE_PRESERVE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '4'] river [] irrig []
+   tech TECH_ECOLOGY ['0', '0', '1']
+   tech TECH_ECOLOGICAL_ENGINEERING ['0', '0', '1']
+   tech TECH_ENVIRONMENTAL_ECONOMICS ['0', '0', '1']
+   tech TECH_PLANETARY_ECONOMICS ['0', '0', '1']
+   tech TECH_SENTIENT_EARTH ['0', '0', '1']
+   flags bRequiresFeature
+   upgrade  time  pillage  alt []
+   terrains 
+   features CRATER TAR_PIT POLAR_ROCK_ARCH POLAR_ROCK_ARCH2 POLAR_ROCK_FORM1 POLAR_ROCK_FORM2 POLAR_ROCK_FORM3 POLAR_ROCK_FORM4 DARK_ROCK_ARCH DARK_ROCK_ARCH2 DARK_ROCK_FORM1 DARK_ROCK_FORM2 DARK_ROCK_FORM3 DARK_ROCK_FORM4 ROCK_ARCH ROCK_ARCH2 ROCK_FORM1 ROCK_FORM2 ROCK_FORM3 ROCK_FORM4 PLATY_EVEREST PLATY_FUJI PLATY_BAIKAL PLATY_BARRINGER_CRATER PLATY_BASALT_ORGAN PLATY_DEVILS_TABLE PLATY_SOPKA PLATY_NGORONGORO_CRATER PLATY_NUKUORO PLATY_PAMUKKALE PLATY_PRAVCICKA_BRANA PLATY_SINAI PLATY_ULURU PLATY_VICTORIA_FALLS
+   mapcat [] prereqtech TECH_TOURISM culture  health 
+   build ('BUILD_NATURE_PRESERVE', 'TECH_TOURISM', '', '800', '30')
+== IMPROVEMENT_FOSSIL_DIG_SITE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '2'] river [] irrig []
+   tech TECH_TOURISM ['0', '0', '2']
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   features TAR_PIT
+   mapcat [] prereqtech TECH_PALEONTOLOGY culture  health 
+   build ('BUILD_FOSSIL_DIG_SITE', 'TECH_PALEONTOLOGY', '', '800', '30')
+== IMPROVEMENT_SALT_GATHERER [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1', '1'] river [] irrig []
+   flags 
+   upgrade IMPROVEMENT_QUARRY time 5 pillage  alt []
+   terrains SALT_FLATS
+   mapcat [] prereqtech TECH_HARD_HAMMER_PERCUSSION culture  health 
+   build ('BUILD_SALT_GATHERER', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_INFORMATION_LIFESTYLE', '200', '3')
+   build ('BUILD_SALT_GATHERER_KILL', 'TECH_HARD_HAMMER_PERCUSSION', 'TECH_SEDENTARY_LIFESTYLE', '200', '1')
+== IMPROVEMENT_VERTICAL_FARM [CIV4ImprovementInfos.xml]
+   yields F/P/C ['15', '1', '10'] river [] irrig []
+   tech TECH_ARTIFICIAL_EVOLUTION ['3', '0', '1']
+   tech TECH_ORGANIC_CITIES ['3', '0', '1']
+   flags bFreshWaterMakesValid bRequiresFlatlands bCarriesIrrigation
+   upgrade  time  pillage IMPROVEMENT_FARM alt []
+   terrains GRASSLAND PLAINS MARSH LUSH SCRUB MUDDY TAIGA
+   mapcat [] prereqtech TECH_VERTICAL_FARMING culture  health 
+   build ('BUILD_VERTICAL_FARM', 'TECH_VERTICAL_FARMING', '', '1000', '50')
+== IMPROVEMENT_FARM [CIV4ImprovementInfos.xml]
+   yields F/P/C ['2'] river [] irrig ['1']
+   tech TECH_CROP_ROTATION ['1']
+   tech TECH_BIOLOGY ['1']
+   tech TECH_AGRICULTURAL_ENGINEERING ['1']
+   tech TECH_MACHINE_TOOLS ['1']
+   tech TECH_GENE_MANIPULATION ['1']
+   tech TECH_BIOMATERIALS ['0', '0', '1']
+   tech TECH_DERIVATIVES ['0', '0', '1']
+   tech TECH_CLOUD_PATTERNS ['1']
+   tech TECH_IRRIGATION ['1']
+   tech TECH_PLOUGH ['1']
+   flags bFreshWaterMakesValid bRequiresFlatlands bRequiresIrrigation bCarriesIrrigation
+   upgrade IMPROVEMENT_VERTICAL_FARM time 10 pillage IMPROVEMENT_SEED_CAMP alt []
+   terrains GRASSLAND PLAINS MARSH LUSH SCRUB MUDDY
+   mapcat [] prereqtech TECH_AGRICULTURE culture  health 
+   build ('BUILD_FARM', 'TECH_AGRICULTURE', 'TECH_TRANSHUMAN_LIFESTYLE', '500', '5')
+== IMPROVEMENT_SEED_CAMP [CIV4ImprovementInfos.xml]
+   yields F/P/C ['1'] river [] irrig []
+   flags bFreshWaterMakesValid bRequiresFlatlands
+   upgrade IMPROVEMENT_FARM time 5 pillage  alt ['IMPROVEMENT_THATCH_CUTTER', 'IMPROVEMENT_JUNGLE_CAMP', 'IMPROVEMENT_WETLANDS_CAMP', 'IMPROVEMENT_DESERT_CAMP']
+   terrains GRASSLAND PLAINS LUSH SCRUB MUDDY DESERT
+   mapcat [] prereqtech TECH_GATHERING culture  health 
+   build ('BUILD_SEED_CAMP', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_CLASSICAL_LIFESTYLE', '200', '3')
+   build ('BUILD_SEED_CAMP_KILL', 'TECH_GATHERING', 'TECH_SEDENTARY_LIFESTYLE', '202', '1')
+== IMPROVEMENT_MOUNTAIN_MINE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '6'] river [] irrig []
+   tech TECH_EXPLOSIVES ['0', '1']
+   tech TECH_STEAM_POWER ['0', '1']
+   tech TECH_GAS_LIGHTING ['0', '1']
+   tech TECH_NITROGLYCERIN ['0', '1']
+   tech TECH_MODERN_SEISMOLOGY ['0', '1']
+   tech TECH_ROBOTICS ['0', '1']
+   tech TECH_NANOMINING ['0', '1']
+   flags bPeakMakesValid bPeakImprovement
+   upgrade  time  pillage IMPROVEMENT_EARLY_MOUNTAIN_MINE alt []
+   terrains 
+   mapcat [] prereqtech TECH_MOUNTAINEERING culture  health -100
+   build ('BUILD_MOUNTAIN_MINE', 'TECH_MOUNTAINEERING', '', '1000', '30')
+== IMPROVEMENT_EARLY_MOUNTAIN_MINE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '2'] river [] irrig []
+   tech TECH_IRON_WORKING ['0', '1']
+   flags bPeakImprovement
+   upgrade IMPROVEMENT_MOUNTAIN_MINE time 10 pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_MINING culture  health 
+   build ('BUILD_EARLY_MOUNTAIN_MINE', 'TECH_MINING', 'TECH_MOUNTAINEERING', '300', '15')
+== IMPROVEMENT_CORE_MINE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '15', '2'] river [] irrig []
+   flags bHillsMakesValid
+   upgrade  time  pillage IMPROVEMENT_MODERN_MINE alt []
+   terrains 
+   mapcat [] prereqtech TECH_NANOMINING culture  health -100
+   build ('BUILD_CORE_MINE', 'TECH_NANOMINING', '', '1600', '300')
+== IMPROVEMENT_MODERN_MINE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '13', '1'] river [] irrig []
+   tech TECH_ROBOTICS ['0', '1']
+   flags bHillsMakesValid
+   upgrade IMPROVEMENT_CORE_MINE time 40 pillage IMPROVEMENT_SHAFT_MINE alt []
+   terrains ROCKY BADLAND JAGGED
+   mapcat [] prereqtech TECH_MODERN_SEISMOLOGY culture  health -100
+   build ('BUILD_MODERN_MINE', 'TECH_MODERN_SEISMOLOGY', 'TECH_GALACTIC_LIFESTYLE', '1200', '40')
+== IMPROVEMENT_SHAFT_MINE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '8'] river [] irrig []
+   tech TECH_GEOLOGY ['0', '1']
+   tech TECH_STEAM_POWER ['0', '1']
+   tech TECH_GAS_LIGHTING ['0', '1']
+   tech TECH_NITROGLYCERIN ['0', '1']
+   flags bHillsMakesValid
+   upgrade IMPROVEMENT_MODERN_MINE time 30 pillage IMPROVEMENT_MINE alt []
+   terrains ROCKY BADLAND JAGGED
+   mapcat [] prereqtech TECH_EXPLOSIVES culture  health -100
+   build ('BUILD_SHAFT_MINE', 'TECH_EXPLOSIVES', 'TECH_INFORMATION_LIFESTYLE', '800', '20')
+== IMPROVEMENT_MINE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '4'] river [] irrig []
+   tech TECH_HYDRAULIC_MINING ['0', '1']
+   tech TECH_IRON_WORKING ['0', '1']
+   tech TECH_COAL_MINING ['0', '1']
+   flags bHillsMakesValid
+   upgrade IMPROVEMENT_SHAFT_MINE time 20 pillage IMPROVEMENT_STONE_TOOLS_WORKSHOP alt []
+   terrains ROCKY BADLAND JAGGED
+   mapcat [] prereqtech TECH_MINING culture  health -50
+   build ('BUILD_MINE', 'TECH_MINING', 'TECH_INDUSTRIAL_LIFESTYLE', '400', '5')
+== IMPROVEMENT_QUARRY [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '5', '1'] river [] irrig []
+   tech TECH_HYDRAULIC_MINING ['0', '1']
+   tech TECH_GEOLOGY ['0', '1']
+   tech TECH_EXPLOSIVES ['0', '1']
+   tech TECH_NITROGLYCERIN ['0', '1']
+   tech TECH_CIVIL_ENGINEERING ['0', '0', '1']
+   tech TECH_ANDROIDS ['0', '1']
+   flags 
+   upgrade IMPROVEMENT_CORE_MINE time 40 pillage IMPROVEMENT_EARLY_QUARRY alt []
+   terrains ROCKY BADLAND JAGGED
+   features POLAR_ROCK_ARCH POLAR_ROCK_ARCH2 POLAR_ROCK_FORM1 POLAR_ROCK_FORM2 POLAR_ROCK_FORM3 POLAR_ROCK_FORM4 DARK_ROCK_ARCH DARK_ROCK_ARCH2 DARK_ROCK_FORM1 DARK_ROCK_FORM2 DARK_ROCK_FORM3 DARK_ROCK_FORM4 ROCK_ARCH ROCK_ARCH2 ROCK_FORM1 ROCK_FORM2 ROCK_FORM3 ROCK_FORM4
+   mapcat [] prereqtech TECH_MASONRY culture  health 
+   build ('BUILD_QUARRY', 'TECH_MASONRY', 'TECH_GALACTIC_LIFESTYLE', '600', '15')
+== IMPROVEMENT_EARLY_QUARRY [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '4'] river [] irrig []
+   flags bHillsMakesValid
+   upgrade IMPROVEMENT_QUARRY time 10 pillage IMPROVEMENT_STONE_TOOLS_WORKSHOP alt []
+   terrains ROCKY BADLAND JAGGED
+   mapcat [] prereqtech TECH_MINING culture  health 
+   build ('BUILD_EARLY_QUARRY', 'TECH_MINING', 'TECH_MASONRY', '200', '5')
+== IMPROVEMENT_STONE_TOOLS_WORKSHOP [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1'] river [] irrig []
+   tech TECH_MICROLITH ['0', '1']
+   tech TECH_TRIBALISM ['0', '1']
+   flags bHillsMakesValid
+   upgrade IMPROVEMENT_MINE time 10 pillage  alt ['IMPROVEMENT_EARLY_QUARRY']
+   terrains ROCKY BADLAND JAGGED
+   mapcat [] prereqtech TECH_TOOL_MAKING culture  health 
+   build ('BUILD_STONE_TOOLS_WORKSHOP', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_CLASSICAL_LIFESTYLE', '200', '5')
+   build ('BUILD_STONE_TOOLS_WORKSHOP_KILL', 'TECH_TOOL_MAKING', 'TECH_SEDENTARY_LIFESTYLE', '200', '1')
+== IMPROVEMENT_HYBRID_FOREST [CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '12', '6'] river ['0', '0', '1'] irrig []
+   tech TECH_SENTIENT_EARTH ['1']
+   flags bRequiresFeature
+   upgrade  time  pillage IMPROVEMENT_TREEFARM alt []
+   terrains 
+   features FOREST FOREST_ANCIENT BAMBOO SAVANNA JUNGLE MANGROVE
+   mapcat [] prereqtech TECH_PLANETARY_ECONOMICS culture  health 100
+   build ('BUILD_HYBRID_FOREST', 'TECH_PLANETARY_ECONOMICS', '', '3000', '50')
+== IMPROVEMENT_TREEFARM [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '10', '4'] river ['0', '0', '1'] irrig []
+   tech TECH_ECOLOGICAL_ENGINEERING ['0', '1', '1']
+   flags bRequiresFeature
+   upgrade IMPROVEMENT_HYBRID_FOREST time 20 pillage IMPROVEMENT_LUMBERMILL alt []
+   terrains 
+   features FOREST FOREST_ANCIENT BAMBOO JUNGLE MANGROVE
+   mapcat [] prereqtech TECH_ECOLOGY culture  health 50
+   build ('BUILD_TREEFARM', 'TECH_ECOLOGY', 'TECH_TRANSHUMAN_LIFESTYLE', '2000', '30')
+== IMPROVEMENT_LUMBERMILL [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '6', '4'] river ['0', '0', '1'] irrig []
+   tech TECH_GUILDS ['0', '1']
+   tech TECH_STEAM_POWER ['0', '1']
+   tech TECH_INDUSTRIALISM ['0', '1']
+   flags bRequiresFeature
+   upgrade IMPROVEMENT_TREEFARM time 15 pillage IMPROVEMENT_LUMBERJACK alt []
+   terrains 
+   features FOREST FOREST_ANCIENT BAMBOO MANGROVE JUNGLE
+   mapcat [] prereqtech TECH_MACHINERY culture  health 
+   build ('BUILD_LUMBERMILL', 'TECH_MACHINERY', 'TECH_INFORMATION_LIFESTYLE', '600', '5')
+== IMPROVEMENT_LUMBERJACK [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '3', '1'] river [] irrig []
+   tech TECH_TRADE ['0', '0', '1']
+   tech TECH_THE_WHEEL ['0', '1']
+   tech TECH_MATHEMATICS ['0', '0', '1']
+   tech TECH_CONSTRUCTION ['0', '1']
+   flags bRequiresFeature
+   upgrade IMPROVEMENT_LUMBERMILL time 10 pillage IMPROVEMENT_WOOD_GATHERER alt []
+   terrains 
+   features FOREST FOREST_ANCIENT BAMBOO JUNGLE MANGROVE
+   mapcat [] prereqtech TECH_SEDENTARY_LIFESTYLE culture  health 
+   build ('BUILD_LUMBERJACK', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_MEDIEVAL_LIFESTYLE', '200', '1')
+== IMPROVEMENT_WOOD_GATHERER [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1'] river [] irrig []
+   tech TECH_CARPENTRY ['0', '1']
+   flags bRequiresFeature
+   upgrade IMPROVEMENT_LUMBERJACK time 5 pillage  alt []
+   terrains 
+   features FOREST FOREST_ANCIENT BAMBOO JUNGLE MANGROVE
+   mapcat [] prereqtech TECH_SIMPLE_WOOD_WORKING culture  health 
+   build ('BUILD_WOOD_GATHERER_KILL', 'TECH_SIMPLE_WOOD_WORKING', 'TECH_CLASSICAL_LIFESTYLE', '200', '1')
+== IMPROVEMENT_SUBURBS [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '4', '13'] river [] irrig []
+   tech TECH_CIVIL_ENGINEERING ['0', '1']
+   tech TECH_MASS_TRANSIT ['0', '0', '1']
+   tech TECH_CONSUMERISM ['0', '0', '1']
+   tech TECH_3D_PRINTING ['0', '0', '1']
+   tech TECH_ORGANIC_CITIES ['1']
+   tech TECH_MEGASTRUCTURE_ENGINEERING ['0', '1']
+   flags bFreshWaterMakesValid
+   upgrade  time  pillage IMPROVEMENT_TOWN alt []
+   terrains GRASSLAND PLAINS LUSH SCRUB MUDDY
+   mapcat [] prereqtech TECH_GAS_LIGHTING culture 40 health -100
+   build ('BUILD_SUBURBS', 'TECH_GAS_LIGHTING', '', '1200', '250')
+== IMPROVEMENT_TOWN [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '4', '10'] river [] irrig []
+   tech TECH_PRINTING_PRESS ['0', '0', '1']
+   tech TECH_SOCIAL_CONTRACT ['0', '0', '1']
+   tech TECH_ECONOMICS ['0', '0', '1']
+   flags bFreshWaterMakesValid
+   upgrade IMPROVEMENT_SUBURBS time 40 pillage IMPROVEMENT_VILLAGE alt []
+   terrains GRASSLAND PLAINS LUSH SCRUB MUDDY
+   mapcat [] prereqtech TECH_GUILDS culture 20 health -100
+   build ('BUILD_TOWN', 'TECH_GUILDS', 'TECH_ATOMIC_LIFESTYLE', '1000', '150')
+== IMPROVEMENT_VILLAGE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '3', '8'] river [] irrig []
+   tech TECH_CIVIL_SERVICE ['0', '0', '1']
+   tech TECH_ENGINEERING ['0', '1']
+   flags bFreshWaterMakesValid
+   upgrade IMPROVEMENT_TOWN time 30 pillage IMPROVEMENT_HAMLET alt []
+   terrains GRASSLAND PLAINS LUSH SCRUB MUDDY
+   mapcat [] prereqtech TECH_CITY_PLANNING culture 10 health -50
+   build ('BUILD_VILLAGE', 'TECH_CITY_PLANNING', 'TECH_INDUSTRIAL_LIFESTYLE', '800', '50')
+== IMPROVEMENT_HAMLET [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1', '6'] river [] irrig []
+   tech TECH_TRADE ['0', '0', '1']
+   flags bFreshWaterMakesValid
+   upgrade IMPROVEMENT_VILLAGE time 20 pillage IMPROVEMENT_COTTAGE alt []
+   terrains GRASSLAND PLAINS LUSH SCRUB MUDDY
+   mapcat [] prereqtech TECH_MASONRY culture 5 health 
+   build ('BUILD_HAMLET', 'TECH_MASONRY', 'TECH_RENAISSANCE_LIFESTYLE', '600', '30')
+== IMPROVEMENT_COTTAGE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '2'] river [] irrig []
+   flags bFreshWaterMakesValid
+   upgrade IMPROVEMENT_HAMLET time 10 pillage  alt []
+   terrains GRASSLAND PLAINS LUSH SCRUB MUDDY
+   mapcat [] prereqtech TECH_CARPENTRY culture 2 health 
+   build ('BUILD_COTTAGE_KILL', 'TECH_CARPENTRY', 'TECH_SEDENTARY_LIFESTYLE', '401', '20')
+   build ('BUILD_COTTAGE', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_MEDIEVAL_LIFESTYLE', '400', '20')
+== IMPROVEMENT_MANUFACTURING_COMPLEX [CIV4ImprovementInfos.xml]
+   yields F/P/C ['-3', '11', '4'] river [] irrig []
+   tech TECH_ROBOTICS ['0', '1']
+   tech TECH_3D_PRINTING ['0', '0', '1']
+   tech TECH_RAPID_PROTOTYPING ['0', '1', '1']
+   tech TECH_PLANETARY_MANUFACTURING ['0', '1']
+   flags bRequiresFlatlands
+   upgrade  time  pillage IMPROVEMENT_FACTORY alt []
+   terrains BARREN DESERT GRASSLAND ICE LUSH PLAINS MUDDY PERMAFROST ROCKY BADLAND JAGGED SCRUB TAIGA TUNDRA
+   mapcat [] prereqtech TECH_MANUFACTURING culture  health -200
+   build ('BUILD_MANUFACTURING_COMPLEX', 'TECH_MANUFACTURING', '', '1800', '100')
+== IMPROVEMENT_FACTORY [CIV4ImprovementInfos.xml]
+   yields F/P/C ['-2', '9', '2'] river [] irrig []
+   tech TECH_INDUSTRIALISM ['0', '1']
+   tech TECH_CONSUMERISM ['0', '0', '1']
+   flags bRequiresFlatlands
+   upgrade IMPROVEMENT_MANUFACTURING_COMPLEX time 35 pillage IMPROVEMENT_WORKSHOP alt []
+   terrains GRASSLAND PLAINS BARREN LUSH SCRUB MUDDY ROCKY BADLAND JAGGED TAIGA DESERT ICE PERMAFROST TUNDRA
+   mapcat [] prereqtech TECH_ASSEMBLY_LINE culture  health -100
+   build ('BUILD_FACTORY', 'TECH_ASSEMBLY_LINE', 'TECH_INFORMATION_LIFESTYLE', '1000', '30')
+== IMPROVEMENT_WORKSHOP [CIV4ImprovementInfos.xml]
+   yields F/P/C ['-1', '4'] river [] irrig []
+   tech TECH_GUILDS ['0', '1', '1']
+   tech TECH_CHEMISTRY ['0', '1']
+   tech TECH_REPLACEABLE_PARTS ['0', '1']
+   flags bFreshWaterMakesValid bRequiresFlatlands
+   upgrade IMPROVEMENT_FACTORY time 20 pillage  alt []
+   terrains GRASSLAND PLAINS LUSH SCRUB MUDDY BARREN ROCKY BADLAND JAGGED TAIGA
+   mapcat [] prereqtech TECH_MACHINERY culture  health 
+   build ('BUILD_WORKSHOP', 'TECH_MACHINERY', 'TECH_ATOMIC_LIFESTYLE', '600', '20')
+== IMPROVEMENT_HYDRO_DAM [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '9', '4'] river [] irrig []
+   tech TECH_WIRELESS_ELECTRICITY ['0', '0', '1']
+   tech TECH_ENVIRONMENTAL_ECONOMICS ['0', '1', '2']
+   flags bRiverSideMakesValid bRequiresFlatlands bRequiresRiverSide
+   upgrade  time  pillage IMPROVEMENT_WATERMILL alt []
+   terrains 
+   mapcat [] prereqtech TECH_HYDROELECTRICITY culture  health 
+   build ('BUILD_HYDRO_DAM', 'TECH_HYDROELECTRICITY', '', '1200', '50')
+== IMPROVEMENT_WATERMILL [CIV4ImprovementInfos.xml]
+   yields F/P/C ['2', '3', '1'] river [] irrig []
+   tech TECH_AGRICULTURAL_TOOLS ['1']
+   tech TECH_REPLACEABLE_PARTS ['0', '1']
+   tech TECH_ELECTRICITY ['0', '1', '2']
+   flags bRiverSideMakesValid bRequiresFlatlands bRequiresRiverSide
+   upgrade IMPROVEMENT_HYDRO_DAM time 15 pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_WATERWHEELS culture  health 
+   build ('BUILD_WATERMILL', 'TECH_WATERWHEELS', 'TECH_ATOMIC_LIFESTYLE', '800', '30')
+== IMPROVEMENT_MODERN_WINDMILL [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '7', '6'] river [] irrig []
+   tech TECH_WIRELESS_ELECTRICITY ['0', '1', '1']
+   tech TECH_WEATHER_CONTROL ['0', '1', '2']
+   flags 
+   upgrade  time  pillage IMPROVEMENT_WINDMILL alt []
+   terrains BARREN DESERT DUNES GRASSLAND ICE PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA
+   mapcat [] prereqtech TECH_ECOLOGY culture  health 
+   build ('BUILD_MODERN_WINDMILL', 'TECH_ECOLOGY', '', '1000', '30')
+== IMPROVEMENT_WINDMILL [CIV4ImprovementInfos.xml]
+   yields F/P/C ['2', '1', '3'] river [] irrig []
+   tech TECH_AGRICULTURAL_TOOLS ['1']
+   tech TECH_REPLACEABLE_PARTS ['0', '1']
+   tech TECH_ELECTRICITY ['0', '1', '2']
+   flags bHillsMakesValid
+   upgrade IMPROVEMENT_MODERN_WINDMILL time 15 pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_WINDMILLS culture  health 
+   build ('BUILD_WINDMILL', 'TECH_WINDMILLS', 'TECH_INFORMATION_LIFESTYLE', '500', '20')
+== IMPROVEMENT_RADIO_TOWER [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '2', '3'] river [] irrig []
+   tech TECH_WIRELESS_ELECTRICITY ['0', '0', '1']
+   flags bPeakMakesValid bPeakImprovement bOutsideBorders
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_RADIO culture 30 health 
+   build ('BUILD_RADIO_TOWER', 'TECH_RADIO', '', '600', '50')
+== IMPROVEMENT_SOLAR_PANELS [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '3', '3'] river [] irrig []
+   tech TECH_NANOTECHNOLOGY ['0', '0', '1']
+   tech TECH_MICROMECHANICS ['0', '0', '1']
+   tech TECH_WIRELESS_ELECTRICITY ['0', '1']
+   tech TECH_FUEL_CELLS ['0', '0', '1']
+   tech TECH_RAPID_PROTOTYPING ['0', '0', '1']
+   tech TECH_ENVIRONMENTAL_ECONOMICS ['0', '1', '1']
+   flags bRequiresFlatlands
+   upgrade  time  pillage  alt []
+   terrains DESERT BARREN SCRUB DUNES SALT_FLATS
+   mapcat [] prereqtech TECH_SOLAR_POWER culture  health 
+   build ('BUILD_SOLAR_PANELS', 'TECH_SOLAR_POWER', '', '800', '30')
+== IMPROVEMENT_FOREST_PRESERVE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '1'] river ['0', '0', '1'] irrig []
+   tech TECH_ECOLOGY ['0', '0', '1']
+   flags bRequiresFeature
+   upgrade  time  pillage  alt []
+   terrains 
+   features FOREST FOREST_ANCIENT BAMBOO SAVANNA JUNGLE
+   mapcat [] prereqtech TECH_WILDLIFE_CONSERVATION culture  health 25
+   build ('BUILD_FOREST_PRESERVE', 'TECH_WILDLIFE_CONSERVATION', '', '800', '30')
+== IMPROVEMENT_GROUNDWATER_WELL [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bCarriesIrrigation
+   upgrade  time  pillage  alt []
+   terrains BARREN DESERT DUNES ROCKY BADLAND JAGGED
+   mapcat [] prereqtech TECH_MODERN_SEISMOLOGY culture  health 
+   build ('BUILD_GROUNDWATER_WELL', 'TECH_MODERN_SEISMOLOGY', '', '1000', '15')
+== IMPROVEMENT_PEAT_CUTTER [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '3', '1'] river [] irrig []
+   flags bRequiresFeature
+   upgrade  time  pillage  alt []
+   terrains 
+   features PEAT_BOG
+   mapcat [] prereqtech TECH_IRON_WORKING culture  health 
+   build ('BUILD_PEAT_CUTTER', 'TECH_IRON_WORKING', 'TECH_INFORMATION_LIFESTYLE', '200', '3')
+== IMPROVEMENT_THATCH_CUTTER [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1', '1'] river [] irrig []
+   tech TECH_COPPER_WORKING ['0', '1', '0']
+   tech TECH_CONSTRUCTION ['0', '1', '1']
+   tech TECH_ASSEMBLY_LINE ['0', '-2', '2']
+   tech TECH_MANUFACTURING ['0', '-1', '1']
+   tech TECH_TOURISM ['0', '0', '1']
+   flags bRequiresFeature
+   upgrade  time  pillage IMPROVEMENT_SEED_CAMP alt []
+   terrains 
+   features VERY_TALL_GRASS
+   mapcat [] prereqtech TECH_SEDENTARY_LIFESTYLE culture  health 
+   build ('BUILD_THATCH_CUTTER', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_INFORMATION_LIFESTYLE', '200', '3')
+== IMPROVEMENT_GEOGLYPH [CIV4ImprovementInfos.xml]
+   yields F/P/C ['-1', '0', '1'] river [] irrig []
+   tech TECH_MATHEMATICS ['0', '0', '1']
+   tech TECH_SCULPTURE ['0', '0', '1']
+   tech TECH_AESTHETICS ['0', '0', '1']
+   tech TECH_GEOMETRY ['0', '0', '2']
+   tech TECH_ARCHEOLOGY ['0', '0', '2']
+   tech TECH_TOURISM ['0', '0', '2']
+   flags bRequiresFlatlands
+   upgrade  time  pillage  alt []
+   terrains BARREN DESERT SALT_FLATS SCRUB ROCKY BADLAND JAGGED
+   mapcat [] prereqtech TECH_STARGAZING culture  health 
+   build ('BUILD_GEOGLYPH', 'TECH_STARGAZING', '', '400', '5')
+== IMPROVEMENT_MACHU_PICCHU [CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '6'] river [] irrig []
+   flags bPeakMakesValid bPeakImprovement
+   upgrade  time  pillage  alt []
+   terrains PEAK
+   mapcat [] prereqtech TECH_MOUNTAINEERING culture  health 
+   build ('BUILD_MACHU_PICCHU', 'TECH_MOUNTAINEERING', '', '400', '0')
+== IMPROVEMENT_JUNGLE_CAMP [CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '1'] river ['0', '0', '1'] irrig []
+   tech TECH_SEDENTARY_LIFESTYLE ['1']
+   tech TECH_MEDICINE ['0', '0', '1']
+   tech TECH_TOURISM ['0', '0', '1']
+   tech TECH_HUNTING ['1']
+   tech TECH_WILDLIFE_CONSERVATION ['0', '0', '1']
+   flags bRequiresFeature
+   upgrade  time  pillage IMPROVEMENT_SEED_CAMP alt []
+   terrains 
+   features JUNGLE
+   mapcat [] prereqtech TECH_NATUROPATHY culture  health 
+   build ('BUILD_JUNGLE_CAMP', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_INFORMATION_LIFESTYLE', '400', '5')
+   build ('BUILD_JUNGLE_CAMP_KILL', 'TECH_NATUROPATHY', 'TECH_SEDENTARY_LIFESTYLE', '405', '1')
+== IMPROVEMENT_DESERT_CAMP [CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '1'] river [] irrig []
+   tech TECH_SEDENTARY_LIFESTYLE ['0', '0', '1']
+   tech TECH_MEDICINE ['0', '0', '1']
+   tech TECH_TOURISM ['0', '0', '1']
+   tech TECH_HUNTING ['1']
+   tech TECH_WILDLIFE_CONSERVATION ['0', '0', '1']
+   flags bRequiresIrrigation
+   upgrade  time  pillage IMPROVEMENT_SEED_CAMP alt []
+   terrains DESERT DUNES SCRUB
+   features CACTUS OASIS
+   mapcat [] prereqtech TECH_NATUROPATHY culture  health 
+   build ('BUILD_DESERT_CAMP', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_INFORMATION_LIFESTYLE', '400', '5')
+   build ('BUILD_DESERT_CAMP_KILL', 'TECH_NATUROPATHY', 'TECH_SEDENTARY_LIFESTYLE', '405', '1')
+== IMPROVEMENT_WETLANDS_CAMP [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1', '1'] river [] irrig []
+   tech TECH_SEDENTARY_LIFESTYLE ['0', '1']
+   tech TECH_MEDICINE ['0', '0', '1']
+   tech TECH_TOURISM ['0', '0', '1']
+   tech TECH_HUNTING ['1']
+   tech TECH_WILDLIFE_CONSERVATION ['0', '0', '1']
+   flags 
+   upgrade  time  pillage IMPROVEMENT_SEED_CAMP alt []
+   terrains MARSH MUDDY
+   features SWAMP FLOOD_PLAINS
+   mapcat [] prereqtech TECH_NATUROPATHY culture  health 
+   build ('BUILD_WETLANDS_CAMP', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_INFORMATION_LIFESTYLE', '400', '5')
+   build ('BUILD_WETLANDS_CAMP_KILL', 'TECH_NATUROPATHY', 'TECH_SEDENTARY_LIFESTYLE', '405', '1')
+== IMPROVEMENT_RADAR_TOWER [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bOutsideBorders bMilitaryStructure bBombardable
+   upgrade  time  pillage IMPROVEMENT_STEEL_WATCHTOWER alt []
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA
+   mapcat [] prereqtech TECH_RADAR culture 20 health 
+   build ('BUILD_RADAR_TOWER', 'TECH_RADAR', '', '800', '50')
+== IMPROVEMENT_STEEL_WATCHTOWER [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify
+   upgrade IMPROVEMENT_RADAR_TOWER time 15 pillage IMPROVEMENT_STONE_WATCHTOWER alt []
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA
+   mapcat [] prereqtech TECH_STEEL culture 10 health 
+   build ('BUILD_STEEL_WATCHTOWER', 'TECH_STEEL', 'TECH_RADAR', '600', '30')
+== IMPROVEMENT_STONE_WATCHTOWER [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify
+   upgrade IMPROVEMENT_STEEL_WATCHTOWER time 10 pillage IMPROVEMENT_WOODEN_WATCHTOWER alt []
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA
+   mapcat [] prereqtech TECH_MASONRY culture 4 health 
+   build ('BUILD_STONE_WATCHTOWER', 'TECH_MASONRY', 'TECH_STEEL', '400', '5')
+== IMPROVEMENT_WOODEN_WATCHTOWER [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify
+   upgrade IMPROVEMENT_STONE_WATCHTOWER time 5 pillage  alt []
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA
+   mapcat [] prereqtech TECH_CARPENTRY culture 2 health 
+   build ('BUILD_WOODEN_WATCHTOWER', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_MASONRY', '200', '1')
+   build ('BUILD_WOODEN_WATCHTOWER_KILL', 'TECH_CARPENTRY', 'TECH_SEDENTARY_LIFESTYLE', '205', '5')
+== IMPROVEMENT_COMMAND_CENTER [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bActsAsCity bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify bIsUniversalTradeBonusProvider bIsZOCSource
+   upgrade  time  pillage IMPROVEMENT_COMMAND_BUNKER alt []
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA
+   mapcat [] prereqtech TECH_METAMATERIALS culture 20 health 
+   build ('BUILD_COMMAND_CENTER', 'TECH_METAMATERIALS', '', '2000', '700')
+== IMPROVEMENT_COMMAND_BUNKER [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bActsAsCity bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify bIsUniversalTradeBonusProvider bIsZOCSource
+   upgrade IMPROVEMENT_COMMAND_CENTER time 10 pillage IMPROVEMENT_FORT alt []
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA
+   mapcat [] prereqtech TECH_ELECTRICITY culture 10 health 
+   build ('BUILD_COMMAND_BUNKER', 'TECH_ELECTRICITY', 'TECH_METAMATERIALS', '1200', '300')
+== IMPROVEMENT_FORT [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bActsAsCity bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify bIsUniversalTradeBonusProvider bIsZOCSource
+   upgrade IMPROVEMENT_COMMAND_BUNKER time 10 pillage IMPROVEMENT_WOODEN_PALISADE alt []
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA
+   mapcat [] prereqtech TECH_MATHEMATICS culture 5 health 
+   build ('BUILD_FORT', 'TECH_MATHEMATICS', 'TECH_ELECTRICITY', '1000', '50')
+== IMPROVEMENT_FORTIFIED_CAVE_WITH_CACHE [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bActsAsCity bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify bIsUniversalTradeBonusProvider
+   upgrade IMPROVEMENT_FORT time 10 pillage IMPROVEMENT_FORTIFIED_CAVE alt []
+   terrains 
+   features CAVES
+   mapcat [] prereqtech TECH_POTTERY culture 3 health 
+   build ('BUILD_FORTIFIED_CAVE_WITH_CACHE', 'TECH_POTTERY', 'TECH_MATHEMATICS', '300', '20')
+== IMPROVEMENT_FORTIFIED_CAVE [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bActsAsCity bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify bIsUniversalTradeBonusProvider
+   upgrade IMPROVEMENT_FORTIFIED_CAVE_WITH_CACHE time 10 pillage  alt []
+   terrains 
+   features CAVES
+   mapcat [] prereqtech TECH_SHELTER_BUILDING culture 2 health 
+   build ('BUILD_FORTIFIED_CAVE', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_POTTERY', '200', '15')
+   build ('BUILD_FORTIFIED_CAVE_KILL', 'TECH_SHELTER_BUILDING', 'TECH_SEDENTARY_LIFESTYLE', '200', '5')
+== IMPROVEMENT_WOODEN_PALISADE [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bActsAsCity bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify bIsUniversalTradeBonusProvider
+   upgrade IMPROVEMENT_FORT time 10 pillage IMPROVEMENT_ABATIS_THORN_HEDGE alt []
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA
+   mapcat [] prereqtech TECH_CARPENTRY culture 2 health 
+   build ('BUILD_WOODEN_PALISADE', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_MATHEMATICS', '400', '15')
+   build ('BUILD_WOODEN_PALISADE_KILL', 'TECH_CARPENTRY', 'TECH_SEDENTARY_LIFESTYLE', '400', '10')
+== IMPROVEMENT_ABATIS_THORN_HEDGE [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bActsAsCity bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify
+   upgrade IMPROVEMENT_WOODEN_PALISADE time 5 pillage  alt []
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA
+   mapcat [] prereqtech TECH_SHELTER_BUILDING culture 1 health 
+   build ('BUILD_ABATIS_THORN_HEDGE_KILL', 'TECH_SHELTER_BUILDING', 'TECH_CARPENTRY', '200', '5')
+== IMPROVEMENT_YOUNG_FOREST [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesFeature bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains GRASSLAND PLAINS TAIGA SCRUB ROCKY LUSH MUDDY MARSH
+   mapcat [] prereqtech TECH_GUILDS culture  health 
+   build ('BUILD_YOUNG_FOREST', 'TECH_GUILDS', '', '1000', '30')
+== IMPROVEMENT_GROW_FOREST [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1', '0'] river [] irrig []
+   flags bPlacesFeature
+   upgrade  time  pillage  alt []
+   terrains 
+   features FOREST_YOUNG
+   mapcat [] prereqtech TECH_ECOLOGY culture  health 
+   build ('BUILD_GROW_FOREST', 'TECH_ECOLOGY', '', '1000', '20')
+== IMPROVEMENT_PLANT_BAMBOO [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesFeature bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains GRASSLAND PLAINS SCRUB ROCKY LUSH MUDDY MARSH
+   mapcat [] prereqtech TECH_ECOLOGY culture  health 
+   build ('BUILD_PLANT_BAMBOO', 'TECH_ECOLOGY', '', '2000', '30')
+== IMPROVEMENT_PLANT_SAVANNA [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesFeature bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains GRASSLAND PLAINS SCRUB ROCKY LUSH MUDDY MARSH
+   mapcat [] prereqtech TECH_ECOLOGY culture  health 
+   build ('BUILD_PLANT_SAVANNA', 'TECH_ECOLOGY', '', '2000', '30')
+== IMPROVEMENT_PLANT_JUNGLE [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesFeature bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains GRASSLAND MARSH SCRUB ROCKY LUSH MUDDY
+   mapcat [] prereqtech TECH_ECOLOGY culture  health 
+   build ('BUILD_PLANT_JUNGLE', 'TECH_ECOLOGY', '', '3000', '30')
+== IMPROVEMENT_TERRAFORM_LUSH [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains GRASSLAND MUDDY
+   mapcat [] prereqtech TECH_WEATHER_CONTROL culture  health 
+   build ('BUILD_TERRAFORM_LUSH', 'TECH_WEATHER_CONTROL', '', '2500', '700')
+== IMPROVEMENT_TERRAFORM_GRASS [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains PLAINS
+   mapcat [] prereqtech TECH_WEATHER_CONTROL culture  health 
+   build ('BUILD_TERRAFORM_GRASS', 'TECH_WEATHER_CONTROL', '', '2500', '700')
+== IMPROVEMENT_TERRAFORM_PLAINS [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains LUSH GRASSLAND SCRUB TAIGA ROCKY
+   mapcat [] prereqtech TECH_WEATHER_CONTROL culture  health 
+   build ('BUILD_TERRAFORM_PLAINS', 'TECH_WEATHER_CONTROL', '', '2500', '700')
+== IMPROVEMENT_TERRAFORM_ROCKY [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains PLAINS BARREN JAGGED
+   mapcat [] prereqtech TECH_WEATHER_CONTROL culture  health 
+   build ('BUILD_TERRAFORM_ROCKY', 'TECH_WEATHER_CONTROL', '', '3000', '700')
+== IMPROVEMENT_TERRAFORM_MUDDY [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains MARSH
+   mapcat [] prereqtech TECH_WEATHER_CONTROL culture  health 
+   build ('BUILD_TERRAFORM_MUDDY', 'TECH_WEATHER_CONTROL', '', '2500', '700')
+== IMPROVEMENT_TERRAFORM_TAIGA [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains TUNDRA
+   mapcat [] prereqtech TECH_WEATHER_CONTROL culture  health 
+   build ('BUILD_TERRAFORM_TAIGA', 'TECH_WEATHER_CONTROL', '', '3000', '700')
+== IMPROVEMENT_TERRAFORM_TUNDRA [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains PERMAFROST
+   mapcat [] prereqtech TECH_WEATHER_CONTROL culture  health 
+   build ('BUILD_TERRAFORM_TUNDRA', 'TECH_WEATHER_CONTROL', '', '3000', '700')
+== IMPROVEMENT_TERRAFORM_PERMAFROST [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains ICE
+   mapcat [] prereqtech TECH_WEATHER_CONTROL culture  health 
+   build ('BUILD_TERRAFORM_PERMAFROST', 'TECH_WEATHER_CONTROL', '', '3000', '700')
+== IMPROVEMENT_TERRAFORM_SCRUB [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains DESERT BADLAND
+   mapcat [] prereqtech TECH_WEATHER_CONTROL culture  health 
+   build ('BUILD_TERRAFORM_SCRUB', 'TECH_WEATHER_CONTROL', '', '3000', '700')
+== IMPROVEMENT_TERRAFORM_DESERT [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains DUNES
+   mapcat [] prereqtech TECH_WEATHER_CONTROL culture  health 
+   build ('BUILD_TERRAFORM_DESERT', 'TECH_WEATHER_CONTROL', '', '3000', '700')
+== IMPROVEMENT_TERRAFORM_DUNES [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains SALT_FLATS
+   mapcat [] prereqtech TECH_WEATHER_CONTROL culture  health 
+   build ('BUILD_TERRAFORM_DUNES', 'TECH_WEATHER_CONTROL', '', '3000', '700')
+== IMPROVEMENT_WHALING_SHIPS [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '3'] river [] irrig []
+   tech TECH_WEATHER_FORECASTING ['1', '0', '1']
+   tech TECH_NAVAL_CANNON ['0', '1', '1']
+   tech TECH_CORPORATION ['0', '0', '1']
+   tech TECH_SCREW_PROPELLER ['1', '1', '1']
+   tech TECH_MARINE_BIOLOGY ['1']
+   flags bWaterImprovement
+   upgrade  time  pillage IMPROVEMENT_WHALING_BOATS alt []
+   terrains 
+   mapcat [] prereqtech TECH_COMMERCIAL_WHALING culture  health 
+   build ('BUILD_WHALING_SHIPS', 'TECH_COMMERCIAL_WHALING', '', '100', '20')
+== IMPROVEMENT_WHALING_BOATS [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '1'] river [] irrig []
+   tech TECH_WEATHER_LORE ['0', '0', '1']
+   flags bWaterImprovement
+   upgrade IMPROVEMENT_WHALING_SHIPS time 5 pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_HARPOON_MAKING culture  health 
+   build ('BUILD_WHALING_BOATS', 'TECH_HARPOON_MAKING', 'TECH_COMMERCIAL_WHALING', '100', '10')
+== IMPROVEMENT_FISHING_BOATS [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '1'] river [] irrig []
+   tech TECH_WEATHER_LORE ['0', '0', '1']
+   tech TECH_WEATHER_FORECASTING ['1', '0', '1']
+   tech TECH_SONAR ['1', '0', '1']
+   tech TECH_AQUACULTURE ['1', '0', '1']
+   tech TECH_ARTIFICIAL_EVOLUTION ['1']
+   tech TECH_MARINE_BIOLOGY ['1']
+   flags bWaterImprovement
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_FISHING culture  health 
+   build ('BUILD_FISHING_BOATS', 'TECH_FISHING', '', '100', '5')
+== IMPROVEMENT_HARVEST_KELP [CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '1'] river [] irrig []
+   tech TECH_AQUACULTURE ['1', '0', '1']
+   tech TECH_ARTIFICIAL_EVOLUTION ['1']
+   flags bRequiresFeature bWaterImprovement
+   upgrade  time  pillage  alt []
+   terrains 
+   features KELP SEA_GRASS
+   mapcat [] prereqtech TECH_FISHING culture  health 
+   build ('BUILD_HARVEST_KELP', 'TECH_SAILING', '', '200', '3')
+   build ('BUILD_HARVEST_KELP_KILL', 'TECH_FISHING', 'TECH_SAILING', '250', '3')
+== IMPROVEMENT_LIGHTHOUSE_CORAL [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bWaterImprovement bOutsideBorders bPlacesFeature bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   features CORAL_REEF CORAL_REEF_BEACON
+   mapcat [] prereqtech TECH_ENGINEERING culture  health 
+   build ('BUILD_LIGHTHOUSE_CORAL', 'TECH_ENGINEERING', '', '200', '20')
+== IMPROVEMENT_LIGHTHOUSE_REEF [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bWaterImprovement bOutsideBorders bPlacesFeature bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   features REEF REEF_BEACON
+   mapcat [] prereqtech TECH_ENGINEERING culture  health 
+   build ('BUILD_LIGHTHOUSE_REEF', 'TECH_ENGINEERING', '', '200', '20')
+== IMPROVEMENT_LIGHTHOUSE_GREAT_BARRIER_REEF [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bWaterImprovement bOutsideBorders bPlacesFeature bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   features PLATY_GREAT_BARRIER GREAT_BARRIER_REEF_BEACON
+   mapcat [] prereqtech TECH_ENGINEERING culture  health 
+   build ('BUILD_LIGHTHOUSE_GREAT_BARRIER_REEF', 'TECH_ENGINEERING', '', '200', '25')
+== IMPROVEMENT_BEACON_CORAL [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bWaterImprovement bOutsideBorders bPlacesFeature bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   features CORAL_REEF
+   mapcat [] prereqtech TECH_SAILING culture  health 
+   build ('BUILD_BEACON_CORAL', 'TECH_SAILING', 'TECH_ENGINEERING', '600', '10')
+== IMPROVEMENT_BEACON_REEF [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bWaterImprovement bOutsideBorders bPlacesFeature bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   features REEF
+   mapcat [] prereqtech TECH_SAILING culture  health 
+   build ('BUILD_BEACON_REEF', 'TECH_SAILING', 'TECH_ENGINEERING', '600', '10')
+== IMPROVEMENT_BEACON_GREAT_BARRIER_REEF [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bWaterImprovement bOutsideBorders bPlacesFeature bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   features PLATY_GREAT_BARRIER
+   mapcat [] prereqtech TECH_SAILING culture  health 
+   build ('BUILD_BEACON_GREAT_BARRIER_REEF', 'TECH_SAILING', '', '600', '15')
+== IMPROVEMENT_MARINE_PRESERVE [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '3'] river [] irrig []
+   flags bRequiresFeature bWaterImprovement
+   upgrade  time  pillage  alt []
+   terrains 
+   features CORAL_REEF_LIGHTHOUSE REEF_LIGHTHOUSE PLATY_GREAT_BARRIER PLATY_NUKUORO PLATY_SHARK_BAY PLATY_SUGARLOAF
+   mapcat [] prereqtech TECH_TOURISM culture  health 
+   build ('BUILD_MARINE_PRESERVE', 'TECH_TOURISM', '', '800', '50')
+== IMPROVEMENT_TIDAL_HARNESS [CIV4ImprovementInfos.xml]
+   yields F/P/C ['-2', '3', '2'] river [] irrig []
+   tech TECH_WIRELESS_ELECTRICITY ['0', '1', '1']
+   tech TECH_WEATHER_CONTROL ['0', '1', '1']
+   flags bWaterImprovement
+   upgrade  time  pillage  alt []
+   terrains COAST COAST_POLAR COAST_TROPICAL
+   mapcat [] prereqtech TECH_ECOLOGY culture  health 
+   build ('BUILD_TIDAL_HARNESS', 'TECH_ECOLOGY', '', '1000', '30')
+== IMPROVEMENT_SEA_MILL [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '4'] river [] irrig []
+   tech TECH_WIRELESS_ELECTRICITY ['0', '0', '2']
+   tech TECH_WEATHER_CONTROL ['0', '0', '2']
+   flags bWaterImprovement
+   upgrade  time  pillage  alt []
+   terrains COAST COAST_POLAR COAST_TROPICAL COAST_DEEP COAST_DEEP_POLAR COAST_DEEP_TROPICAL LAKE_SHORE SEA SEA_POLAR SEA_TROPICAL SEA_DEEP SEA_DEEP_POLAR SEA_DEEP_TROPICAL LAKE
+   mapcat [] prereqtech TECH_ECOLOGY culture  health 
+   build ('BUILD_SEA_MILL', 'TECH_ECOLOGY', '', '1000', '30')
+== IMPROVEMENT_EXTRACTION_FACILITY [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '5', '5'] river [] irrig []
+   tech TECH_NANOMINING ['0', '1', '1']
+   tech TECH_TELEPORTATION ['0', '1']
+   flags bWaterImprovement
+   upgrade  time  pillage IMPROVEMENT_OFFSHORE_PLATFORM alt []
+   terrains 
+   mapcat [] prereqtech TECH_SUPERSTRONG_ALLOYS culture  health 
+   build ('BUILD_EXTRACTION_FACILITY', 'TECH_SUPERSTRONG_ALLOYS', '', '300', '30')
+== IMPROVEMENT_OFFSHORE_PLATFORM [CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '1'] river [] irrig []
+   tech TECH_GLOBALIZATION ['0', '0', '1']
+   tech TECH_DEEP_SEA_EXPLORATION ['0', '1']
+   tech TECH_MODERN_SEISMOLOGY ['0', '1', '1']
+   flags bWaterImprovement
+   upgrade IMPROVEMENT_EXTRACTION_FACILITY time 15 pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_PLASTICS culture  health 
+   build ('BUILD_OFFSHORE_PLATFORM', 'TECH_PLASTICS', '', '300', '15')
+== IMPROVEMENT_SUBMERGED_TOWN [CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '1', '1'] river [] irrig []
+   tech TECH_DNA_COMPUTING ['0', '0', '1']
+   tech TECH_TELEPORTATION ['0', '1', '1']
+   flags bWaterImprovement
+   upgrade  time  pillage  alt []
+   terrains COAST COAST_POLAR COAST_TROPICAL OCEAN OCEAN_POLAR OCEAN_TROPICAL SEA SEA_POLAR SEA_TROPICAL COAST_DEEP COAST_DEEP_POLAR COAST_DEEP_TROPICAL SEA_DEEP SEA_DEEP_POLAR SEA_DEEP_TROPICAL TRENCH TRENCH_POLAR TRENCH_TROPICAL LAKE_SHORE LAKE
+   mapcat [] prereqtech TECH_MARINE_ARCHITECTURE culture  health 
+   build ('BUILD_SUBMERGED_TOWN', 'TECH_MARINE_ARCHITECTURE', '', '300', '50')
+== IMPROVEMENT_AQUATIC_ANTI_AIR_DEFENSE [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bWaterImprovement bOutsideBorders bMilitaryStructure bBombardable
+   upgrade  time  pillage  alt []
+   terrains COAST COAST_POLAR COAST_TROPICAL OCEAN OCEAN_POLAR OCEAN_TROPICAL SEA SEA_POLAR SEA_TROPICAL COAST_DEEP COAST_DEEP_POLAR COAST_DEEP_TROPICAL SEA_DEEP SEA_DEEP_POLAR SEA_DEEP_TROPICAL TRENCH TRENCH_POLAR TRENCH_TROPICAL LAKE_SHORE LAKE
+   mapcat [] prereqtech TECH_ORBITAL_FLIGHT culture 5 health 
+   build ('BUILD_AQUATIC_ANTI_AIR_DEFENSE', 'TECH_ORBITAL_FLIGHT', '', '2000', '300')
+== IMPROVEMENT_AQUATIC_FORCEFIELD [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bActsAsCity bWaterImprovement bOutsideBorders bMilitaryStructure bBombardable bIsUniversalTradeBonusProvider bIsZOCSource
+   upgrade  time  pillage  alt []
+   terrains COAST COAST_POLAR COAST_TROPICAL OCEAN OCEAN_POLAR OCEAN_TROPICAL SEA SEA_POLAR SEA_TROPICAL COAST_DEEP COAST_DEEP_POLAR COAST_DEEP_TROPICAL SEA_DEEP SEA_DEEP_POLAR SEA_DEEP_TROPICAL TRENCH TRENCH_POLAR TRENCH_TROPICAL LAKE_SHORE LAKE
+   mapcat [] prereqtech TECH_SHIELDING culture 10 health 
+   build ('BUILD_AQUATIC_FORCEFIELD', 'TECH_SHIELDING', '', '2000', '500')
+== IMPROVEMENT_LAND_WORKED [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+== IMPROVEMENT_WATER_WORKED [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+== IMPROVEMENT_CITY_RUINS [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+== IMPROVEMENT_CITY_RUINS_ARCOLOGY [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+== IMPROVEMENT_GOODY_HUT [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bGoody
+   upgrade  time  pillage  alt []
+   terrains GRASSLAND PLAINS DESERT TAIGA MARSH LUSH SCRUB MUDDY
+   features JUNGLE FOREST FOREST_ANCIENT SWAMP
+   mapcat [] prereqtech  culture  health 
+== IMPROVEMENT_GOODY_ISLAND [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bWaterImprovement bGoody
+   upgrade  time  pillage  alt []
+   terrains COAST LAKE_SHORE
+   mapcat [] prereqtech  culture  health 
+== IMPROVEMENT_CITY [CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bActsAsCity bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_DUMMY culture  health 
+== IMPROVEMENT_MOAI [Cultures_CIV4ImprovementInfos.xml]
+   yields F/P/C ['-1', '0', '1'] river [] irrig []
+   tech TECH_MASONRY ['0', '0', '1']
+   tech TECH_SCULPTURE ['0', '0', '1']
+   tech TECH_AESTHETICS ['0', '0', '1']
+   tech TECH_ANCESTOR_WORSHIP ['0', '0', '1']
+   tech TECH_ARCHEOLOGY ['0', '0', '2']
+   tech TECH_TOURISM ['0', '0', '2']
+   flags bNoFreshWater
+   upgrade  time  pillage  alt []
+   terrains BARREN DESERT LUSH GRASSLAND PLAINS
+   mapcat [] prereqtech TECH_MEGALITH_CONSTRUCTION culture  health 
+   build ('BUILD_MOAI_STATUES', 'TECH_MEGALITH_CONSTRUCTION', '', '200', '5')
+== IMPROVEMENT_HZ_GEOSTATIONARY_PLATFORM [Horizons_BR_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '3', '5'] river [] irrig []
+   tech TECH_ORBITAL_MEGASTRUCTURES ['0', '3', '4']
+   tech TECH_COLONY_ARCOLOGY ['1', '3', '3']
+   tech TECH_STAR_LIFTING ['1', '4', '4']
+   tech TECH_STELLAR_ENGINE ['0', '5', '5']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_HZ_ORBITAL_SOLAR_POWER culture  health 
+   build ('BUILD_HZ_GEOSTATIONARY_PLATFORM', 'TECH_HZ_ORBITAL_SOLAR_POWER', '', '3000', '500')
+== IMPROVEMENT_HZ_LAGRANGE_DEPOT [Horizons_BR_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '3', '4'] river [] irrig []
+   tech TECH_ARTIFICIAL_PHOTOSYNTHESIS ['1', '0', '0']
+   tech TECH_ORBITAL_MEGASTRUCTURES ['0', '7', '7']
+   tech TECH_SOLAR_ORDNANCE ['0', '1', '1']
+   tech TECH_STAR_LIFTING ['0', '5', '4']
+   tech TECH_ARTIFICIAL_STARS ['0', '4', '4']
+   tech TECH_STELLAR_ENGINE ['1', '10', '10']
+   tech TECH_KARDASHEV_ASCENSION ['0', '13', '14']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_MASS_DRIVER culture  health 
+   build ('BUILD_HZ_LAGRANGE_DEPOT', 'TECH_MASS_DRIVER', '', '2500', '400')
+== IMPROVEMENT_HZ_CAPTURE_RIG [Horizons_BR_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '4', '3'] river [] irrig []
+   tech TECH_ARTIFICIAL_PHOTOSYNTHESIS ['1', '0', '0']
+   tech TECH_ORBITAL_MEGASTRUCTURES ['0', '8', '7']
+   tech TECH_SOLAR_ORDNANCE ['0', '1', '1']
+   tech TECH_STAR_LIFTING ['0', '5', '4']
+   tech TECH_ARTIFICIAL_STARS ['0', '4', '4']
+   tech TECH_STELLAR_ENGINE ['1', '10', '10']
+   tech TECH_KARDASHEV_ASCENSION ['0', '14', '13']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_HZ_IN_SITU_RESOURCES culture  health 
+   build ('BUILD_HZ_CAPTURE_RIG', 'TECH_HZ_IN_SITU_RESOURCES', '', '2500', '400')
+== IMPROVEMENT_HZ_SALVAGE_TENDER [Horizons_BR_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '11', '11'] river [] irrig []
+   tech TECH_SOLAR_ORDNANCE ['0', '1', '1']
+   tech TECH_STAR_LIFTING ['0', '5', '4']
+   tech TECH_ARTIFICIAL_STARS ['0', '4', '4']
+   tech TECH_STELLAR_ENGINE ['1', '10', '10']
+   tech TECH_KARDASHEV_ASCENSION ['0', '13', '14']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_HZ_ORBITAL_DEBRIS_REMEDIATION culture  health 
+   build ('BUILD_HZ_SALVAGE_TENDER', 'TECH_HZ_ORBITAL_DEBRIS_REMEDIATION', '', '3000', '500')
+== IMPROVEMENT_HZ_CORRIDOR_BEACON [Horizons_BR_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1', '6'] river [] irrig []
+   tech TECH_SOLAR_ORDNANCE ['0', '3', '5']
+   tech TECH_PLANETARY_MEGASTRUCTURES ['0', '2', '3']
+   tech TECH_MOLECULAR_ASSEMBLY ['0', '1', '3']
+   tech TECH_STAR_LIFTING ['0', '2', '4']
+   tech TECH_ARTIFICIAL_PLANETS ['0', '3', '7']
+   tech TECH_ARTIFICIAL_STARS ['0', '4', '6']
+   tech TECH_STELLAR_ENGINE ['1', '4', '6']
+   tech TECH_KARDASHEV_ASCENSION ['0', '1', '2']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_ASTROGATION_CONSTELLATION culture  health 
+   build ('BUILD_HZ_CORRIDOR_BEACON', 'TECH_ASTROGATION_CONSTELLATION', '', '2500', '400')
+== IMPROVEMENT_HZ_ASTEROID_PROCESSING_RIG [Horizons_BR_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '3', '3'] river [] irrig []
+   tech TECH_PHOTONIC_SATELLITES ['0', '6', '2']
+   tech TECH_SOLAR_ORDNANCE ['0', '2', '2']
+   tech TECH_PLANETARY_MEGASTRUCTURES ['0', '2', '2']
+   tech TECH_MOLECULAR_ASSEMBLY ['1', '3', '2']
+   tech TECH_STAR_LIFTING ['0', '3', '3']
+   tech TECH_ARTIFICIAL_STARS ['0', '6', '5']
+   tech TECH_STELLAR_ENGINE ['1', '6', '6']
+   tech TECH_KARDASHEV_ASCENSION ['0', '2', '2']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_NANOMINING culture  health 
+   build ('BUILD_HZ_ASTEROID_PROCESSING_RIG', 'TECH_NANOMINING', '', '3000', '500')
+== IMPROVEMENT_HZ_VOLATILE_EXTRACTION_RIG [Horizons_BR_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '2', '2'] river [] irrig []
+   tech TECH_SOLAR_ORDNANCE ['0', '5', '2']
+   tech TECH_PLANETARY_MEGASTRUCTURES ['0', '2', '2']
+   tech TECH_MOLECULAR_ASSEMBLY ['0', '2', '2']
+   tech TECH_STAR_LIFTING ['0', '3', '3']
+   tech TECH_ARTIFICIAL_PLANETS ['0', '5', '5']
+   tech TECH_ARTIFICIAL_STARS ['0', '5', '4']
+   tech TECH_STELLAR_ENGINE ['1', '5', '5']
+   tech TECH_KARDASHEV_ASCENSION ['0', '1', '1']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_KUIPER_BELT_EXPLORATION culture  health 
+   build ('BUILD_HZ_VOLATILE_EXTRACTION_RIG', 'TECH_KUIPER_BELT_EXPLORATION', '', '3000', '500')
+== IMPROVEMENT_HZ_TROJAN_MINING_STATION [Horizons_BR_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '8', '3'] river [] irrig []
+   tech TECH_PLANETARY_MEGASTRUCTURES ['0', '2', '2']
+   tech TECH_MOLECULAR_ASSEMBLY ['0', '2', '2']
+   tech TECH_STAR_LIFTING ['0', '4', '2']
+   tech TECH_ARTIFICIAL_PLANETS ['1', '5', '4']
+   tech TECH_ARTIFICIAL_STARS ['0', '6', '4']
+   tech TECH_STELLAR_ENGINE ['1', '6', '4']
+   tech TECH_KARDASHEV_ASCENSION ['0', '1', '1']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_HZ_SELF_REPLICATING_MACHINES culture  health 
+   build ('BUILD_HZ_TROJAN_MINING_STATION', 'TECH_HZ_SELF_REPLICATING_MACHINES', '', '3500', '600')
+== IMPROVEMENT_HZ_ICE_DWARF_STATION [Horizons_BR_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '11', '7'] river [] irrig []
+   tech TECH_STAR_LIFTING ['0', '3', '3']
+   tech TECH_ARTIFICIAL_PLANETS ['0', '5', '4']
+   tech TECH_ARTIFICIAL_STARS ['0', '5', '5']
+   tech TECH_STELLAR_ENGINE ['1', '5', '4']
+   tech TECH_KARDASHEV_ASCENSION ['0', '2', '1']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_PLANET_SCOUTING culture  health 
+   build ('BUILD_HZ_ICE_DWARF_STATION', 'TECH_PLANET_SCOUTING', '', '4000', '700')
+== IMPROVEMENT_HZ_FOCAL_STATION [Horizons_BR_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '8', '13'] river [] irrig []
+   tech TECH_STAR_LIFTING ['0', '3', '3']
+   tech TECH_ARTIFICIAL_PLANETS ['0', '4', '5']
+   tech TECH_ARTIFICIAL_STARS ['0', '5', '5']
+   tech TECH_STELLAR_ENGINE ['1', '4', '5']
+   tech TECH_KARDASHEV_ASCENSION ['0', '2', '2']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_HZ_GRAVITATIONAL_LENSING culture  health 
+   build ('BUILD_HZ_FOCAL_STATION', 'TECH_HZ_GRAVITATIONAL_LENSING', '', '4000', '800')
+== IMPROVEMENT_HZ_HELIOPAUSE_STATION [Horizons_BR_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '2', '5'] river [] irrig []
+   tech TECH_SOLAR_ORDNANCE ['0', '3', '5']
+   tech TECH_PLANETARY_MEGASTRUCTURES ['0', '2', '2']
+   tech TECH_MOLECULAR_ASSEMBLY ['0', '2', '2']
+   tech TECH_STAR_LIFTING ['0', '3', '3']
+   tech TECH_ARTIFICIAL_PLANETS ['0', '4', '6']
+   tech TECH_ARTIFICIAL_STARS ['0', '5', '5']
+   tech TECH_STELLAR_ENGINE ['1', '4', '5']
+   tech TECH_KARDASHEV_ASCENSION ['0', '1', '2']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech TECH_HZ_INTERSTELLAR_PRECURSORS culture  health 
+   build ('BUILD_HZ_HELIOPAUSE_STATION', 'TECH_HZ_INTERSTELLAR_PRECURSORS', '', '4000', '700')
+== IMPROVEMENT_HZ_HABITAT_OUTPOST [Horizons_OT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '3'] river [] irrig []
+   tech TECH_ARTIFICIAL_PHOTOSYNTHESIS ['1', '0', '0']
+   tech TECH_EXTRATERRESTRIAL_AGRICULTURE ['1', '0', '1']
+   tech TECH_STAR_LIFTING ['1', '0', '1']
+   tech TECH_KARDASHEV_ASCENSION ['2', '1', '2']
+   flags bExtraterresial
+   upgrade IMPROVEMENT_HZ_HABITAT_CLUSTER time 15 pillage  alt []
+   terrains CISLUNAR_SPACE INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE
+   mapcat [] prereqtech TECH_ORBITAL_FLIGHT culture  health 
+   build ('BUILD_HZ_HABITAT_OUTPOST', 'TECH_ORBITAL_FLIGHT', '', '2000', '200')
+== IMPROVEMENT_HZ_HABITAT_CLUSTER [Horizons_OT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['3', '0', '5'] river [] irrig []
+   tech TECH_EXTRATERRESTRIAL_AGRICULTURE ['1', '0', '1']
+   tech TECH_MOLECULAR_ASSEMBLY ['1', '1', '1']
+   tech TECH_STAR_LIFTING ['2', '0', '1']
+   tech TECH_ARTIFICIAL_STARS ['1', '0', '1']
+   tech TECH_STELLAR_ENGINE ['2', '0', '2']
+   tech TECH_KARDASHEV_ASCENSION ['4', '1', '3']
+   flags bExtraterresial
+   upgrade IMPROVEMENT_HZ_HABITAT_ARCHIPELAGO time 30 pillage IMPROVEMENT_HZ_HABITAT_OUTPOST alt []
+   terrains CISLUNAR_SPACE INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE
+   mapcat [] prereqtech TECH_ORBITAL_MEGASTRUCTURES culture  health 
+   build ('BUILD_HZ_HABITAT_CLUSTER', 'TECH_ORBITAL_MEGASTRUCTURES', '', '4500', '500')
+== IMPROVEMENT_HZ_HABITAT_ARCHIPELAGO [Horizons_OT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['6', '1', '8'] river [] irrig []
+   tech TECH_MOLECULAR_ASSEMBLY ['1', '0', '2']
+   tech TECH_ECOSYNTHESIS ['1', '0', '0']
+   tech TECH_STAR_LIFTING ['3', '0', '1']
+   tech TECH_ARTIFICIAL_STARS ['3', '1', '3']
+   tech TECH_STELLAR_ENGINE ['5', '1', '3']
+   tech TECH_KARDASHEV_ASCENSION ['7', '1', '7']
+   flags bExtraterresial
+   upgrade  time  pillage IMPROVEMENT_HZ_HABITAT_CLUSTER alt []
+   terrains CISLUNAR_SPACE INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE
+   mapcat [] prereqtech TECH_COLONY_ARCOLOGY culture  health 
+   build ('BUILD_HZ_HABITAT_ARCHIPELAGO', 'TECH_COLONY_ARCOLOGY', '', '8000', '900')
+== IMPROVEMENT_HZ_MIRROR_SWARM [Horizons_OT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '11', '4'] river [] irrig []
+   tech TECH_SOLAR_ORDNANCE ['0', '2', '2']
+   tech TECH_PLANETARY_MEGASTRUCTURES ['0', '2', '1']
+   tech TECH_MOLECULAR_ASSEMBLY ['0', '4', '1']
+   tech TECH_STAR_LIFTING ['0', '3', '2']
+   tech TECH_ASTROENGINEERING ['0', '1', '0']
+   tech TECH_STELLAR_ENGINE ['0', '6', '4']
+   tech TECH_KARDASHEV_ASCENSION ['0', '5', '6']
+   flags bExtraterresial bOutsideBorders
+   upgrade  time  pillage  alt []
+   terrains INNER_SOLAR_SYSTEM
+   mapcat [] prereqtech TECH_PHOTONIC_SATELLITES culture  health 
+   build ('BUILD_HZ_MIRROR_SWARM', 'TECH_PHOTONIC_SATELLITES', '', '3000', '500')
+== IMPROVEMENT_PLANT_GATHERING_CAMP [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_PLANT_GATHERING_CAMP_KILL', 'TECH_GATHERING', 'TECH_CLASSICAL_LIFESTYLE', '200', '1')
+== IMPROVEMENT_PLANT_PICKING_CAMP [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_PLANT_PICKING_CAMP', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_CALENDAR', '200', '3')
+== IMPROVEMENT_PLANTATION [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_PLANTATION', 'TECH_CALENDAR', 'TECH_VERTICAL_FARMING', '500', '15')
+== IMPROVEMENT_VERTICAL_FARM [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_VERTICAL_FARM', 'TECH_VERTICAL_FARMING', '', '1000', '50')
+== IMPROVEMENT_STONE_TOOLS_WORKSHOP [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_STONE_TOOLS_WORKSHOP', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_CLASSICAL_LIFESTYLE', '200', '5')
+   build ('BUILD_STONE_TOOLS_WORKSHOP_KILL', 'TECH_TOOL_MAKING', 'TECH_SEDENTARY_LIFESTYLE', '200', '1')
+== IMPROVEMENT_MINE [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_MINE', 'TECH_MINING', 'TECH_INDUSTRIAL_LIFESTYLE', '400', '5')
+== IMPROVEMENT_SHAFT_MINE [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_SHAFT_MINE', 'TECH_EXPLOSIVES', 'TECH_INFORMATION_LIFESTYLE', '800', '20')
+== IMPROVEMENT_MODERN_MINE [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_MODERN_MINE', 'TECH_MODERN_SEISMOLOGY', 'TECH_GALACTIC_LIFESTYLE', '1200', '40')
+== IMPROVEMENT_CORE_MINE [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_CORE_MINE', 'TECH_NANOMINING', '', '1600', '300')
+== IMPROVEMENT_EARLY_QUARRY [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_EARLY_QUARRY', 'TECH_MINING', 'TECH_MASONRY', '200', '5')
+== IMPROVEMENT_QUARRY [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_QUARRY', 'TECH_MASONRY', 'TECH_GALACTIC_LIFESTYLE', '600', '15')
+== IMPROVEMENT_SALT_GATHERER [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_SALT_GATHERER', 'TECH_SEDENTARY_LIFESTYLE', 'TECH_INFORMATION_LIFESTYLE', '200', '3')
+   build ('BUILD_SALT_GATHERER_KILL', 'TECH_HARD_HAMMER_PERCUSSION', 'TECH_SEDENTARY_LIFESTYLE', '200', '1')
+== IMPROVEMENT_FISHING_BOATS [Horizons_TR_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags 
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_FISHING_BOATS', 'TECH_FISHING', '', '100', '5')
+== IMPROVEMENT_HZ_FISH_WEIR [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '0'] river [] irrig []
+   flags bWaterImprovement
+   upgrade  time  pillage  alt []
+   terrains LAKE_SHORE LAKE COAST
+   mapcat [] prereqtech TECH_CONSTRUCTION culture  health 
+   build ('BUILD_HZ_FISH_WEIR', 'TECH_CONSTRUCTION', '', '500', '10')
+== IMPROVEMENT_HZ_SALT_PANS [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1', '2'] river [] irrig []
+   tech TECH_WIRELESS_ELECTRICITY ['0', '0', '1']
+   tech TECH_WEATHER_CONTROL ['0', '1', '0']
+   flags bWaterImprovement
+   upgrade  time  pillage  alt []
+   terrains COAST_TROPICAL
+   mapcat [] prereqtech TECH_CANAL_SYSTEMS culture  health 
+   build ('BUILD_HZ_SALT_PANS', 'TECH_CANAL_SYSTEMS', '', '600', '30')
+== IMPROVEMENT_HZ_TIDE_MILL [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1', '0'] river [] irrig []
+   tech TECH_HYDROELECTRICITY ['0', '1', '0']
+   flags bWaterImprovement
+   upgrade  time  pillage  alt []
+   terrains COAST COAST_POLAR
+   mapcat [] prereqtech TECH_ENGINEERING culture  health 
+   build ('BUILD_HZ_TIDE_MILL', 'TECH_ENGINEERING', '', '700', '25')
+== IMPROVEMENT_HZ_MUSSEL_BOUCHOTS [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '1'] river [] irrig []
+   flags bWaterImprovement
+   upgrade IMPROVEMENT_HZ_SHELLFISH_PARKS time 20 pillage  alt []
+   terrains COAST COAST_TROPICAL
+   mapcat [] prereqtech TECH_AGRICULTURAL_TOOLS culture  health 
+   build ('BUILD_HZ_MUSSEL_BOUCHOTS', 'TECH_AGRICULTURAL_TOOLS', '', '600', '20')
+== IMPROVEMENT_HZ_SHELLFISH_PARKS [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '2'] river [] irrig []
+   tech TECH_WIRELESS_ELECTRICITY ['1', '0', '0']
+   tech TECH_WEATHER_CONTROL ['1', '0', '0']
+   flags bWaterImprovement
+   upgrade  time  pillage IMPROVEMENT_HZ_MUSSEL_BOUCHOTS alt []
+   terrains COAST COAST_TROPICAL
+   mapcat [] prereqtech TECH_MARINE_BIOLOGY culture  health 
+   build ('BUILD_HZ_SHELLFISH_PARKS', 'TECH_MARINE_BIOLOGY', '', '1200', '60')
+== IMPROVEMENT_HZ_NORI_FARM [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '1'] river [] irrig []
+   tech TECH_FOOD_PRESERVATION ['0', '0', '1']
+   tech TECH_WEATHER_CONTROL ['0', '0', '1']
+   flags bWaterImprovement
+   upgrade IMPROVEMENT_HZ_KELP_FARM time 30 pillage  alt []
+   terrains COAST_DEEP COAST_DEEP_POLAR
+   mapcat [] prereqtech TECH_BOTANY culture  health 
+   build ('BUILD_HZ_NORI_FARM', 'TECH_BOTANY', '', '800', '25')
+== IMPROVEMENT_HZ_KELP_FARM [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['2', '0', '2'] river [] irrig []
+   tech TECH_WEATHER_CONTROL ['0', '1', '1']
+   flags bWaterImprovement
+   upgrade  time  pillage  alt []
+   terrains COAST COAST_DEEP COAST_DEEP_POLAR SEA SEA_POLAR
+   mapcat [] prereqtech TECH_GAIA_ECOLOGY culture  health 
+   build ('BUILD_HZ_KELP_FARM', 'TECH_GAIA_ECOLOGY', '', '2000', '150')
+== IMPROVEMENT_HZ_REINDEER_CAMP [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '1'] river [] irrig []
+   tech TECH_REFRIGERATION ['1', '0', '0']
+   flags 
+   upgrade  time  pillage  alt []
+   terrains TUNDRA PERMAFROST TAIGA
+   mapcat [] prereqtech TECH_HZ_HORSE_COLLAR culture  health 
+   build ('BUILD_HZ_REINDEER_CAMP', 'TECH_HZ_HORSE_COLLAR', '', '500', '10')
+== IMPROVEMENT_HZ_SEAL_CAMP [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '0', '0'] river [] irrig []
+   tech TECH_COMMERCIAL_WHALING ['0', '0', '1']
+   flags 
+   upgrade  time  pillage  alt []
+   terrains ICE
+   mapcat [] prereqtech TECH_SPEARFISHING culture  health 
+   build ('BUILD_HZ_SEAL_CAMP', 'TECH_SPEARFISHING', '', '300', '5')
+== IMPROVEMENT_HZ_POLAR_STATION [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1', '7'] river [] irrig []
+   tech TECH_ECOLOGY ['0', '0', '2']
+   tech TECH_WEATHER_CONTROL ['0', '0', '2']
+   flags 
+   upgrade  time  pillage  alt []
+   terrains ICE
+   mapcat [] prereqtech TECH_HZ_SCIENTIFIC_EXPEDITIONS culture  health 
+   build ('BUILD_HZ_POLAR_STATION', 'TECH_HZ_SCIENTIFIC_EXPEDITIONS', '', '1000', '60')
+== IMPROVEMENT_HZ_SOLAR_FUEL_ARRAY [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '11', '2'] river [] irrig []
+   tech TECH_WEATHER_CONTROL ['0', '1', '1']
+   flags 
+   upgrade  time  pillage  alt []
+   terrains DESERT DUNES SALT_FLATS BARREN
+   mapcat [] prereqtech TECH_ARTIFICIAL_PHOTOSYNTHESIS culture  health 
+   build ('BUILD_HZ_SOLAR_FUEL_ARRAY', 'TECH_ARTIFICIAL_PHOTOSYNTHESIS', '', '2500', '250')
+== IMPROVEMENT_HZ_REGOLITH_BRICKWORKS [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '17', '0'] river [] irrig []
+   tech TECH_STELLAR_ENGINE ['0', '10', '4']
+   tech TECH_KARDASHEV_ASCENSION ['0', '14', '6']
+   flags bExtraterresial bRequiresFlatlands
+   upgrade  time  pillage  alt []
+   terrains MARTIAN_DESERT MARTIAN_DUNES
+   mapcat [] prereqtech TECH_GEOSCULPTING culture  health 
+   build ('BUILD_HZ_REGOLITH_BRICKWORKS', 'TECH_GEOSCULPTING', '', '3000', '400')
+== IMPROVEMENT_HZ_AEROSTAT_HABITAT [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['4', '0', '12'] river [] irrig []
+   tech TECH_ECOSYNTHESIS ['1', '0', '2']
+   tech TECH_STELLAR_ENGINE ['3', '0', '8']
+   tech TECH_KARDASHEV_ASCENSION ['4', '0', '12']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains VENUS VENUS_LOWLANDS VENUS_HIGHLANDS
+   mapcat [] prereqtech TECH_COLONY_ARCOLOGY culture  health 
+   build ('BUILD_HZ_AEROSTAT_HABITAT', 'TECH_COLONY_ARCOLOGY', '', '3500', '500')
+== IMPROVEMENT_HZ_REPLICATOR_MINE [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '20', '0'] river [] irrig []
+   tech TECH_STELLAR_ENGINE ['0', '16', '4']
+   tech TECH_KARDASHEV_ASCENSION ['0', '22', '8']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains MERCURY
+   mapcat [] prereqtech TECH_PLANET_CRACKING culture  health 
+   build ('BUILD_HZ_REPLICATOR_MINE', 'TECH_PLANET_CRACKING', '', '3500', '700')
+== IMPROVEMENT_HZ_ICE_BOREHOLE [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['6', '1', '4'] river [] irrig []
+   tech TECH_ARTIFICIAL_STARS ['8', '4', '8']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains EUROPA GANYMEDE CALLISTO ENCELADUS TRITON
+   mapcat [] prereqtech TECH_ASTROECOLOGY culture  health 
+   build ('BUILD_HZ_ICE_BOREHOLE', 'TECH_ASTROECOLOGY', '', '3500', '500')
+== IMPROVEMENT_HZ_DUNE_QUARRY [Horizons_WI_CIV4ImprovementInfos.xml]
+   yields F/P/C ['2', '18', '6'] river [] irrig []
+   tech TECH_ARTIFICIAL_STARS ['4', '8', '8']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains TITAN
+   mapcat [] prereqtech TECH_CLOSED_ECONOMIES culture  health 
+   build ('BUILD_HZ_DUNE_QUARRY', 'TECH_CLOSED_ECONOMIES', '', '3500', '500')
+== IMPROVEMENT_HZ_PIONEER_CRUST [Horizons_WT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['2', '0', '3'] river [] irrig []
+   flags bExtraterresial
+   upgrade IMPROVEMENT_HZ_TUNDRA_MEADOW time 20 pillage  alt []
+   terrains GREEN_MARS GREEN_MOON
+   mapcat [] prereqtech TECH_PLANETARY_TERRAFORMING culture  health 25
+   build ('BUILD_HZ_PIONEER_CRUST', 'TECH_PLANETARY_TERRAFORMING', '', '1500', '100')
+== IMPROVEMENT_HZ_TUNDRA_MEADOW [Horizons_WT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['10', '1', '5'] river [] irrig []
+   tech TECH_ECOSYNTHESIS ['1', '0', '1']
+   tech TECH_STELLAR_ENGINE ['2', '0', '1']
+   flags bExtraterresial
+   upgrade IMPROVEMENT_HZ_BOREAL_WOODLAND time 30 pillage IMPROVEMENT_HZ_PIONEER_CRUST alt []
+   terrains GREEN_MARS GREEN_MOON
+   mapcat [] prereqtech TECH_HZ_GUIDED_SUCCESSION culture  health 50
+   build ('BUILD_HZ_TUNDRA_MEADOW', 'TECH_HZ_GUIDED_SUCCESSION', '', '3000', '200')
+== IMPROVEMENT_HZ_BOREAL_WOODLAND [Horizons_WT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['6', '14', '4'] river [] irrig []
+   tech TECH_STELLAR_ENGINE ['0', '3', '1']
+   tech TECH_KARDASHEV_ASCENSION ['0', '5', '2']
+   flags bExtraterresial
+   upgrade  time  pillage IMPROVEMENT_HZ_TUNDRA_MEADOW alt []
+   terrains GREEN_MARS GREEN_MOON
+   mapcat [] prereqtech TECH_ECOSYNTHESIS culture  health 100
+   build ('BUILD_HZ_BOREAL_WOODLAND', 'TECH_ECOSYNTHESIS', '', '6000', '400')
+== IMPROVEMENT_HZ_CRATER_LAKE [Horizons_WT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['12', '0', '10'] river [] irrig []
+   tech TECH_STELLAR_ENGINE ['2', '0', '2']
+   tech TECH_KARDASHEV_ASCENSION ['3', '0', '3']
+   flags bExtraterresial bRequiresFlatlands
+   upgrade  time  pillage  alt []
+   terrains GREEN_MARS GREEN_MOON
+   mapcat [] prereqtech TECH_ECOSYNTHESIS culture  health 50
+   build ('BUILD_HZ_CRATER_LAKE', 'TECH_ECOSYNTHESIS', '', '6000', '500')
+== IMPROVEMENT_HZ_OPEN_AIR_TOWNSHIP [Horizons_WT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '2', '16'] river [] irrig []
+   tech TECH_ECOSYNTHESIS ['0', '0', '2']
+   tech TECH_STELLAR_ENGINE ['0', '1', '3']
+   tech TECH_KARDASHEV_ASCENSION ['0', '1', '4']
+   flags bExtraterresial bRequiresFlatlands
+   upgrade  time  pillage  alt []
+   terrains GREEN_MARS GREEN_MOON
+   mapcat [] prereqtech TECH_ADAPTIVE_RADIATION culture  health 
+   build ('BUILD_HZ_OPEN_AIR_TOWNSHIP', 'TECH_ADAPTIVE_RADIATION', '', '4000', '300')
+== IMPROVEMENT_HZ_FROST_HARDY_ORCHARD [Horizons_WT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['9', '1', '10'] river [] irrig []
+   tech TECH_ECOSYNTHESIS ['1', '0', '1']
+   tech TECH_STELLAR_ENGINE ['1', '0', '2']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains GREEN_MARS GREEN_MOON
+   mapcat [] prereqtech TECH_ADAPTIVE_RADIATION culture  health 25
+   build ('BUILD_HZ_FROST_HARDY_ORCHARD', 'TECH_ADAPTIVE_RADIATION', '', '4000', '250')
+== IMPROVEMENT_HZ_OPEN_SKY_FIELDS [Horizons_WT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['19', '1', '4'] river [] irrig []
+   tech TECH_ECOSYNTHESIS ['4']
+   tech TECH_STELLAR_ENGINE ['5']
+   tech TECH_KARDASHEV_ASCENSION ['8']
+   flags bExtraterresial bRequiresFlatlands
+   upgrade IMPROVEMENT_HZ_STEPPE_FARMSTEAD time 30 pillage  alt []
+   terrains GREEN_MARS
+   mapcat [] prereqtech TECH_HZ_GUIDED_SUCCESSION culture  health 
+   build ('BUILD_HZ_OPEN_SKY_FIELDS', 'TECH_HZ_GUIDED_SUCCESSION', '', '3000', '250')
+== IMPROVEMENT_HZ_STEPPE_FARMSTEAD [Horizons_WT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['21', '3', '5'] river [] irrig []
+   tech TECH_ECOSYNTHESIS ['4']
+   tech TECH_STELLAR_ENGINE ['5']
+   tech TECH_KARDASHEV_ASCENSION ['10', '0', '2']
+   flags bExtraterresial bRequiresFlatlands
+   upgrade  time  pillage IMPROVEMENT_HZ_OPEN_SKY_FIELDS alt []
+   terrains GREEN_MARS
+   mapcat [] prereqtech TECH_ADAPTIVE_RADIATION culture  health 
+   build ('BUILD_HZ_STEPPE_FARMSTEAD', 'TECH_ADAPTIVE_RADIATION', '', '5000', '400')
+== IMPROVEMENT_HZ_REGOLITH_GARDENS [Horizons_WT_CIV4ImprovementInfos.xml]
+   yields F/P/C ['11', '0', '4'] river [] irrig []
+   tech TECH_ADAPTIVE_RADIATION ['3', '0', '1']
+   tech TECH_ECOSYNTHESIS ['2', '0', '1']
+   flags bExtraterresial bRequiresFlatlands
+   upgrade  time  pillage  alt []
+   terrains GREEN_MOON
+   mapcat [] prereqtech TECH_LUNAR_TERRAFORMING culture  health 25
+   build ('BUILD_HZ_REGOLITH_GARDENS', 'TECH_LUNAR_TERRAFORMING', '', '3000', '250')
+== IMPROVEMENT_BONUS_DONKEY [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_DONKEY', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_HORSE [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_HORSE', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_ELEPHANTS [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_ELEPHANTS', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_BISON [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_BISON', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_CAMEL [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_CAMEL', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_COW [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_COW', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_DEER [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_DEER', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_BEAVERS [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_BEAVERS', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_KANGAROO [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_KANGAROO', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_LLAMA [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_LLAMA', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_MAMMOTH [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_MAMMOTH', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_PIG [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_PIG', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_POULTRY [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_POULTRY', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_RABBIT [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_RABBIT', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_SEA_LION_AND_SEAL [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_SEA_LION_AND_SEAL', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_SHEEP [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_SHEEP', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_WALRUS [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_WALRUS', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_GUINEA_PIGS [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_GUINEA_PIGS', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_PARROTS [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_PARROTS', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_BARLEY [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_BARLEY', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_CORN [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_CORN', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_FLAX [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_FLAX', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_POMEGRANATE [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_POMEGRANATE', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_KAVA [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_KAVA', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_GUAVAS [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_GUAVAS', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_MELONS [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_MELONS', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_POTATOES [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_POTATOES', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_PUMPKIN [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_PUMPKIN', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_RICE [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_RICE', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_SQUASH [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_SQUASH', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_WHEAT [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_WHEAT', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_ALMONDS [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_ALMONDS', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_APPLE [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_APPLE', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_BANANA [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_BANANA', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_COCONUT [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_COCONUT', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_DATES [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_DATES', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_FIG [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_FIG', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_LEMONS [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_LEMONS', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_MANGO [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_MANGO', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_OLIVES [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_OLIVES', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_PAPAYA [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_PAPAYA', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_PISTACHIO [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_PISTACHIO', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_GRAPES [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_GRAPES', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_HENNA [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_HENNA', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_INDIGO [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_INDIGO', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_RUBBER [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_RUBBER', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_PRIME_TIMBER [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_PRIME_TIMBER', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_HEMP [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_HEMP', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_COCA [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_COCA', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_COCOA [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_COCOA', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_COFFEE [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_COFFEE', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_COTTON [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_COTTON', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_INCENSE [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_INCENSE', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_MUSHROOMS [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_MUSHROOMS', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_OPIUM [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_OPIUM', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_PAPYRUS [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_PAPYRUS', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_PEYOTE [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_PEYOTE', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_PRICKLY_PEAR [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_PRICKLY_PEAR', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_RESIN [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_RESIN', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_SILK [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_SILK', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_SPICES [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_SPICES', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_SUGAR [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_SUGAR', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_TEA [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_TEA', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_TOBACCO [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_TOBACCO', 'NONE', '', '200', '30')
+== IMPROVEMENT_BONUS_VANILLA [AnimalPlacing_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bPlacesBonus bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains 
+   mapcat [] prereqtech  culture  health 
+   build ('BUILD_BONUS_VANILLA', 'NONE', '', '200', '30')
+== IMPROVEMENT_SPACE_STATION_LV1 [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '1', '1'] river [] irrig []
+   flags bExtraterresial bOutsideBorders
+   upgrade IMPROVEMENT_SPACE_STATION_LV2 time 20 pillage  alt []
+   terrains ORBIT
+   mapcat [] prereqtech TECH_SPACE_STATIONS culture  health 
+   build ('BUILD_SPACE_STATION_LV1', 'TECH_SPACE_STATIONS', 'TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS', '6000', '250')
+== IMPROVEMENT_SPACE_STATION_LV2 [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['2', '2', '2'] river [] irrig []
+   flags bExtraterresial bOutsideBorders
+   upgrade IMPROVEMENT_SPACE_STATION_LV3 time 20 pillage IMPROVEMENT_SPACE_STATION_LV1 alt []
+   terrains ORBIT
+   mapcat [] prereqtech TECH_SPACE_TOURISM culture  health 
+   build ('BUILD_SPACE_STATION_LV2', 'TECH_SPACE_TOURISM', 'TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS', '9000', '500')
+== IMPROVEMENT_SPACE_STATION_LV3 [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['3', '3', '3'] river [] irrig []
+   tech TECH_ORBITAL_MEGASTRUCTURES ['1', '3', '2']
+   tech TECH_COLONY_ARCOLOGY ['1', '3', '3']
+   tech TECH_STAR_LIFTING ['1', '4', '3']
+   tech TECH_STELLAR_ENGINE ['1', '4', '3']
+   flags bExtraterresial bOutsideBorders
+   upgrade  time  pillage IMPROVEMENT_SPACE_STATION_LV2 alt []
+   terrains ORBIT
+   mapcat [] prereqtech TECH_ASTEROID_MINING culture  health 
+   build ('BUILD_SPACE_STATION_LV3', 'TECH_ASTEROID_MINING', '', '12000', '800')
+== IMPROVEMENT_LUNAR_ARCOLOGY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['5', '5', '12'] river [] irrig []
+   tech TECH_PARATERRAFORMING ['1', '0', '0']
+   tech TECH_ORGANIC_CITIES ['4', '4']
+   tech TECH_COLONY_ARCOLOGY ['6', '6']
+   tech TECH_STELLAR_ENGINE ['8', '8']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON
+   mapcat [] prereqtech TECH_LUNAR_MEGASTRUCTURES culture  health 
+   build ('BUILD_LUNAR_ARCOLOGY', 'TECH_LUNAR_MEGASTRUCTURES', '', '3000', '1500')
+== IMPROVEMENT_VENUS_SURFACE_MINE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '10', '0'] river [] irrig []
+   tech TECH_NANOMINING ['0', '3', '0']
+   tech TECH_PLANETARY_TRADE ['0', '0', '2']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains VENUS VENUS_HIGHLANDS VENUS_LOWLANDS
+   mapcat [] prereqtech TECH_ABYSS_COLONIZATION culture  health 
+   build ('BUILD_VENUS_SURFACE_MINE', 'TECH_ABYSS_COLONIZATION', '', '2500', '250')
+== IMPROVEMENT_VENUS_AERIAL_FARM [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['5', '0', '0'] river [] irrig []
+   tech TECH_ARTIFICIAL_PHOTOSYNTHESIS ['3']
+   tech TECH_EXTRATERRESTRIAL_AGRICULTURE ['4']
+   tech TECH_ECOSYNTHESIS ['5']
+   tech TECH_STELLAR_ENGINE ['5']
+   tech TECH_KARDASHEV_ASCENSION ['8']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains VENUS VENUS_HIGHLANDS VENUS_LOWLANDS
+   mapcat [] prereqtech TECH_BOTANICAL_ALCHEMY culture  health 
+   build ('BUILD_VENUS_AERIAL_FARM', 'TECH_BOTANICAL_ALCHEMY', '', '4000', '250')
+== IMPROVEMENT_MARTIAN_MINE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '4', '0'] river [] irrig []
+   tech TECH_NANOMINING ['0', '5', '0']
+   tech TECH_PLANETARY_TRADE ['0', '0', '2']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS MARTIAN_ROCKY GREEN_MARS
+   mapcat [] prereqtech TECH_PLANETARY_EXTRACTION culture  health 
+   build ('BUILD_MARTIAN_MINE', 'TECH_PLANETARY_EXTRACTION', '', '4000', '250')
+== IMPROVEMENT_MARTIAN_FARM [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['15', '1', '3'] river [] irrig []
+   tech TECH_PLANETARY_TERRAFORMING ['3']
+   tech TECH_ECOSYNTHESIS ['4']
+   tech TECH_STELLAR_ENGINE ['5']
+   tech TECH_KARDASHEV_ASCENSION ['8']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_BARREN MARTIAN_PLAINS GREEN_MARS
+   mapcat [] prereqtech TECH_EXTRATERRESTRIAL_AGRICULTURE culture  health 
+   build ('BUILD_MARTIAN_FARM', 'TECH_EXTRATERRESTRIAL_AGRICULTURE', '', '4000', '250')
+== IMPROVEMENT_TERRAFORM_MOON [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE
+   mapcat [] prereqtech TECH_LUNAR_TERRAFORMING culture  health 
+   build ('BUILD_TERRAFORM_MOON', 'TECH_LUNAR_TERRAFORMING', '', '2500', '30')
+== IMPROVEMENT_TERRAFORM_MARS [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS MARTIAN_ROCKY
+   mapcat [] prereqtech TECH_PLANETARY_TERRAFORMING culture  health 
+   build ('BUILD_TERRAFORM_MARS', 'TECH_PLANETARY_TERRAFORMING', '', '2500', '30')
+== IMPROVEMENT_TERRAFORM_NEUTRON_STAR [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains STAR_CLUSTER
+   features BLUE_SUPERGIANT
+   mapcat [] prereqtech TECH_INDUCED_SUPERNOVA culture  health 
+   build ('BUILD_TERRAFORM_NEUTRON_STAR', 'TECH_INDUCED_SUPERNOVA', '', '2500', '30')
+== IMPROVEMENT_TERRAFORM_HYPERSPACE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains OBSERVABLE_UNIVERSE INTERGALACTIC_VOID DISTANT_COSMOS
+   mapcat [] prereqtech TECH_DUALFLUX_QUANTUM_TEMPORAL_RIFT culture  health 
+   build ('BUILD_TERRAFORM_HYPERSPACE', 'TECH_DUALFLUX_QUANTUM_TEMPORAL_RIFT', '', '2500', '30')
+== IMPROVEMENT_TERRAFORM_PAST [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains HYPERSPACE DISTANT_FUTURE BRANESPACE
+   mapcat [] prereqtech TECH_TIME_REVERSAL culture  health 
+   build ('BUILD_TERRAFORM_PAST', 'TECH_TIME_REVERSAL', '', '2500', '30')
+== IMPROVEMENT_TERRAFORM_FUTURE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains HYPERSPACE DISTANT_PAST BRANESPACE
+   mapcat [] prereqtech TECH_TIME_REVERSAL culture  health 
+   build ('BUILD_TERRAFORM_FUTURE', 'TECH_TIME_REVERSAL', '', '2500', '30')
+== IMPROVEMENT_TERRAFORM_BRANESPACE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains HYPERSPACE DISTANT_FUTURE DISTANT_PAST
+   mapcat [] prereqtech TECH_STRING_MANIPULATION culture  health 
+   build ('BUILD_TERRAFORM_BRANESPACE', 'TECH_STRING_MANIPULATION', '', '2500', '30')
+== IMPROVEMENT_PLACE_ASTEROID [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bPlacesFeature bChangeRemove bOutsideBorders bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains CISLUNAR_SPACE INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE
+   mapcat [] prereqtech TECH_ASTEROID_BELT_PROBES culture  health 
+   build ('BUILD_PLACE_ASTEROID', 'TECH_ASTEROID_BELT_PROBES', '', '2500', '30')
+== IMPROVEMENT_PLACE_GALAXY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bPlacesFeature bChangeRemove bOutsideBorders bGraphicalOnly
+   upgrade  time  pillage  alt []
+   terrains LOCAL_GROUP VIRGO_SUPERCLUSTER
+   mapcat [] prereqtech TECH_GALACTIFORMING culture  health 
+   build ('BUILD_PLACE_GALAXY', 'TECH_GALACTIFORMING', '', '2500', '30')
+== IMPROVEMENT_SPACE_SOLAR_ARRAY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '5', '5'] river [] irrig []
+   tech TECH_ARTIFICIAL_PHOTOSYNTHESIS ['1', '0', '0']
+   tech TECH_PHOTONIC_SATELLITES ['0', '0', '1']
+   tech TECH_SOLAR_ORDNANCE ['0', '1', '1']
+   tech TECH_ORBITAL_MEGASTRUCTURES ['4', '4', '4']
+   tech TECH_STELLAR_ENGINE ['6', '6', '6']
+   tech TECH_KARDASHEV_ASCENSION ['8', '8', '8']
+   tech TECH_STAR_LIFTING ['1', '4', '3']
+   tech TECH_ARTIFICIAL_STARS ['1', '3', '3']
+   flags bExtraterresial bOutsideBorders
+   upgrade  time  pillage  alt []
+   terrains CISLUNAR_SPACE
+   mapcat [] prereqtech TECH_SOLAR_PROPULSION culture  health 
+   build ('BUILD_SPACE_SOLAR_ARRAY', 'TECH_SOLAR_PROPULSION', '', '2500', '250')
+== IMPROVEMENT_SOLAR_CONCENTRATOR [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '10', '5'] river [] irrig []
+   tech TECH_FUSION_SPACECRAFT ['0', '0', '1']
+   tech TECH_PLANETARY_MEGASTRUCTURES ['0', '2', '1']
+   tech TECH_MOLECULAR_ASSEMBLY ['0', '2', '1']
+   tech TECH_STAR_LIFTING ['0', '3', '2']
+   tech TECH_ARTIFICIAL_STARS ['0', '3', '2']
+   flags bExtraterresial bOutsideBorders
+   upgrade  time  pillage  alt []
+   terrains INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE
+   mapcat [] prereqtech TECH_SOLAR_ORDNANCE culture  health 
+   build ('BUILD_SOLAR_CONCENTRATOR', 'TECH_SOLAR_ORDNANCE', '', '2500', '400')
+== IMPROVEMENT_MERCURY_SOLAR_ARRAY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '8', '0'] river [] irrig []
+   tech TECH_SOLAR_ORDNANCE ['0', '8', '8']
+   tech TECH_STELLAR_ENGINE ['0', '12', '12']
+   tech TECH_KARDASHEV_ASCENSION ['0', '16', '16']
+   flags bExtraterresial bOutsideBorders
+   upgrade  time  pillage  alt []
+   terrains MERCURY
+   mapcat [] prereqtech TECH_DEEP_SPACE_COLONIES culture  health 
+   build ('BUILD_MERCURY_SOLAR_ARRAY', 'TECH_DEEP_SPACE_COLONIES', '', '2500', '700')
+== IMPROVEMENT_MERCURY_COLONY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['2', '0', '7'] river [] irrig []
+   tech TECH_COLONY_ARCOLOGY ['4', '0', '6']
+   flags bExtraterresial bOutsideBorders
+   upgrade  time  pillage  alt []
+   terrains MERCURY
+   mapcat [] prereqtech TECH_THERMAL_NEGATION culture  health 
+   build ('BUILD_MERCURY_COLONY', 'TECH_THERMAL_NEGATION', '', '2500', '700')
+== IMPROVEMENT_ASTEROID_MINE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['3', '3', '0'] river [] irrig []
+   tech TECH_ACOUSTOPHORESIS ['0', '1', '0']
+   tech TECH_NANOMINING ['0', '2', '0']
+   tech TECH_ASTEROID_EXTRACTION ['3', '0', '0']
+   flags bExtraterresial bOutsideBorders
+   upgrade  time  pillage  alt []
+   terrains 
+   features ASTEROIDS
+   mapcat [] prereqtech TECH_ASTEROID_MINING culture  health 
+   build ('BUILD_ASTEROID_MINE', 'TECH_ASTEROID_MINING', '', '2500', '250')
+== IMPROVEMENT_BLUE_SUPERGIANT_COLONY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '10', '20'] river [] irrig []
+   flags bExtraterresial bOutsideBorders
+   upgrade  time  pillage  alt []
+   terrains 
+   features BLUE_SUPERGIANT
+   mapcat [] prereqtech TECH_ARTIFICIAL_STARS culture  health 
+   build ('BUILD_BLUE_SUPERGIANT_COLONY', 'TECH_ARTIFICIAL_STARS', '', '2500', '700')
+== IMPROVEMENT_NEUTRON_STAR_COLONY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '10', '20'] river [] irrig []
+   flags bExtraterresial bOutsideBorders
+   upgrade  time  pillage  alt []
+   terrains NEUTRON_STAR
+   mapcat [] prereqtech TECH_NEUTRONIUM culture  health 
+   build ('BUILD_NEUTRON_STAR_COLONY', 'TECH_NEUTRONIUM', '', '2500', '700')
+== IMPROVEMENT_BIOTIC_NEUTRON_STAR [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['20', '10', '0'] river [] irrig []
+   flags bExtraterresial bOutsideBorders
+   upgrade  time  pillage  alt []
+   terrains NEUTRON_STAR
+   mapcat [] prereqtech TECH_GRAND_UNIFICATION_BIOLOGY culture  health 
+   build ('BUILD_BIOTIC_NEUTRON_STAR', 'TECH_GRAND_UNIFICATION_BIOLOGY', '', '2500', '700')
+== IMPROVEMENT_SOLAR_TRADING_POST [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '8'] river [] irrig []
+   tech TECH_PLANETARY_TRADE ['0', '0', '1']
+   tech TECH_CLOSED_ECONOMIES ['0', '0', '3']
+   tech TECH_STAR_LIFTING ['0', '1', '4']
+   tech TECH_STELLAR_ENGINE ['0', '1', '4']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE
+   mapcat [] prereqtech TECH_MAGNETIC_SAILS culture  health 
+   build ('BUILD_SOLAR_TRADING_POST', 'TECH_MAGNETIC_SAILS', '', '2500', '500')
+== IMPROVEMENT_SUN_SCOOP [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '25', '1'] river [] irrig []
+   tech TECH_STELLAR_ENGINE ['0', '20', '10']
+   tech TECH_KARDASHEV_ASCENSION ['0', '30', '20']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains SUN
+   mapcat [] prereqtech TECH_STAR_LIFTING culture  health 
+   build ('BUILD_SUN_SCOOP', 'TECH_STAR_LIFTING', '', '2500', '500')
+== IMPROVEMENT_JOVIAN_SCOOP [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '15', '0'] river [] irrig []
+   tech TECH_FUSION_SPACECRAFT ['0', '10', '6']
+   tech TECH_ARTIFICIAL_STARS ['0', '20', '10']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains JUPITER SATURN URANUS NEPTUNE
+   mapcat [] prereqtech TECH_COLONY_ARCOLOGY culture  health 
+   build ('BUILD_JOVIAN_SCOOP', 'TECH_COLONY_ARCOLOGY', '', '2500', '500')
+== IMPROVEMENT_JOVIAN_FLOATING_CITY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '12'] river [] irrig []
+   tech TECH_COLONY_ARCOLOGY ['6', '0', '6']
+   tech TECH_ARTIFICIAL_STARS ['10', '10', '10']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains JUPITER SATURN URANUS NEPTUNE
+   mapcat [] prereqtech TECH_COLONY_ARCOLOGY culture  health 
+   build ('BUILD_JOVIAN_FLOATING_CITY', 'TECH_COLONY_ARCOLOGY', '', '2500', '500')
+== IMPROVEMENT_JOVIAN_LUNAR_BASE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '3', '3'] river [] irrig []
+   flags bExtraterresial
+   upgrade IMPROVEMENT_JOVIAN_LUNAR_ARCOLOGY time 40 pillage  alt []
+   terrains IO GANYMEDE EUROPA CALLISTO TITAN ENCELADUS UMBRIEL TRITON
+   features SMALL_MOON
+   mapcat [] prereqtech TECH_KUIPER_BELT_EXPLORATION culture  health 
+   build ('BUILD_JOVIAN_LUNAR_BASE', 'TECH_KUIPER_BELT_EXPLORATION', 'TECH_LUNAR_MEGASTRUCTURES', '2500', '500')
+== IMPROVEMENT_JOVIAN_LUNAR_ARCOLOGY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['2', '5', '7'] river [] irrig []
+   tech TECH_COLONY_ARCOLOGY ['6', '6', '6']
+   tech TECH_ARTIFICIAL_STARS ['8', '8', '8']
+   flags bExtraterresial
+   upgrade  time  pillage IMPROVEMENT_JOVIAN_LUNAR_BASE alt []
+   terrains IO GANYMEDE EUROPA CALLISTO TITAN ENCELADUS UMBRIEL TRITON
+   features SMALL_MOON
+   mapcat [] prereqtech TECH_LUNAR_MEGASTRUCTURES culture  health 
+   build ('BUILD_JOVIAN_LUNAR_ARCOLOGY', 'TECH_LUNAR_MEGASTRUCTURES', '', '2500', '500')
+== IMPROVEMENT_DISTANT_PAST_CITY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['10', '0', '30'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains DISTANT_PAST
+   mapcat [] prereqtech TECH_TIME_REVERSAL culture  health 
+   build ('BUILD_DISTANT_PAST_CITY', 'TECH_TIME_REVERSAL', '', '2500', '400')
+== IMPROVEMENT_DISTANT_FUTURE_CITY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '10', '30'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains DISTANT_FUTURE
+   mapcat [] prereqtech TECH_TIME_REVERSAL culture  health 
+   build ('BUILD_DISTANT_FUTURE_CITY', 'TECH_TIME_REVERSAL', '', '2500', '400')
+== IMPROVEMENT_PARATERRAFORMED_ASTEROID [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['10', '3', '3'] river [] irrig []
+   tech TECH_ECOSYNTHESIS ['1', '0', '0']
+   tech TECH_STELLAR_ENGINE ['10']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains ASTEROID_SURFACE KUIPER_BELT_OBJECT
+   features SEDNOID PLANETARY_RING OORT_CLOUD ASTEROIDS
+   mapcat [] prereqtech TECH_PARATERRAFORMING culture  health 
+   build ('BUILD_PARATERRAFORMED_ASTEROID', 'TECH_PARATERRAFORMING', '', '2500', '500')
+== IMPROVEMENT_BRANE_FACTORY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '25', '5'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains BRANESPACE
+   mapcat [] prereqtech TECH_BRANE_CONSTRUCTION culture  health 
+   build ('BUILD_BRANE_FACTORY', 'TECH_BRANE_CONSTRUCTION', '', '2500', '250')
+== IMPROVEMENT_BRANE_FARM [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['15', '0', '5'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains BRANESPACE
+   mapcat [] prereqtech TECH_BRANE_CONSTRUCTION culture  health 
+   build ('BUILD_BRANE_FARM', 'TECH_BRANE_CONSTRUCTION', '', '2500', '250')
+== IMPROVEMENT_SPIRITUAL_REALM [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['5', '5', '30'] river [] irrig []
+   tech TECH_ARCHETYPAL_VECTOR_SPACES ['0', '0', '3']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains BRANESPACE
+   mapcat [] prereqtech TECH_SPIRITUAL_REALMS culture  health 
+   build ('BUILD_SPIRITUAL_REALM', 'TECH_SPIRITUAL_REALMS', '', '2500', '250')
+== IMPROVEMENT_INTERSTELLAR_TRADING_POST [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '10'] river [] irrig []
+   tech TECH_ARTIFICIAL_STARS ['1', '0', '0']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains TRANSTELLAR_SPACE ORION_ARM
+   mapcat [] prereqtech TECH_INTERSTELLAR_TRADE culture  health 
+   build ('BUILD_INTERSTELLAR_TRADING_POST', 'TECH_INTERSTELLAR_TRADE', '', '2500', '500')
+== IMPROVEMENT_SUPERNOVA_MINE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '25', '1'] river [] irrig []
+   tech TECH_ZEPTOTECHNOLOGY ['0', '5', '0']
+   tech TECH_OMEGA_MINUS_ENGINEERING ['0', '5', '0']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains NEUTRON_STAR
+   mapcat [] prereqtech TECH_INDUCED_SUPERNOVA culture  health 
+   build ('BUILD_SUPERNOVA_MINE', 'TECH_INDUCED_SUPERNOVA', '', '2500', '700')
+== IMPROVEMENT_INTERGALACTIC_RESEARCH_BASE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1', '10'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains LOCAL_GROUP VIRGO_SUPERCLUSTER OBSERVABLE_UNIVERSE INTERGALACTIC_VOID
+   mapcat [] prereqtech TECH_INTERGALACTIC_COLONIZATION culture  health 
+   build ('BUILD_INTERGALACTIC_RESEARCH_BASE', 'TECH_INTERGALACTIC_COLONIZATION', '', '2500', '700')
+== IMPROVEMENT_COSMIC_EXPANSION_NODE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '40', '1'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains INTERGALACTIC_VOID
+   mapcat [] prereqtech TECH_DARK_ENERGY_HARVESTING culture  health 
+   build ('BUILD_COSMIC_EXPANSION_NODE', 'TECH_DARK_ENERGY_HARVESTING', '', '3000', '1500')
+== IMPROVEMENT_TRUE_VACUUM [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['25', '5', '1'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains INTERGALACTIC_VOID
+   mapcat [] prereqtech TECH_CONTROLLED_VACUUM_COLLAPSE culture  health 
+   build ('BUILD_TRUE_VACUUM', 'TECH_CONTROLLED_VACUUM_COLLAPSE', '', '3000', '1500')
+== IMPROVEMENT_DYSON_SPHERE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['5', '10', '0'] river [] irrig []
+   tech TECH_STELLAR_COMPUTING ['0', '0', '3']
+   tech TECH_STELLAR_ENGINE ['0', '0', '3']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains MILKY_WAY GALACTIC_CORE ORION_ARM STAR_CLUSTER NEBULA RED_GIANT SUN_LIKE_STAR RED_DWARF
+   mapcat [] prereqtech TECH_ASTROENGINEERING culture  health 
+   build ('BUILD_DYSON_SPHERE', 'TECH_ASTROENGINEERING', '', '4000', '400')
+== IMPROVEMENT_INTERSTELLAR_RESEARCH_BASE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1', '10'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains MILKY_WAY GALACTIC_CORE ORION_ARM STAR_CLUSTER NEBULA RED_GIANT SUN_LIKE_STAR RED_DWARF TRANSTELLAR_SPACE
+   mapcat [] prereqtech TECH_PLANET_SCOUTING culture  health 
+   build ('BUILD_INTERSTELLAR_RESEARCH_BASE', 'TECH_PLANET_SCOUTING', '', '2500', '700')
+== IMPROVEMENT_TERRAFORMED_PLANET [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['20', '0', '1'] river [] irrig []
+   tech TECH_ECOSYNTHESIS ['0', '5', '0']
+   tech TECH_SINGULARITY_STABILIZATION ['0', '0', '3']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   features CARBON_PLANET CHTHONIAN_PLANET DESERT_PLANET ROGUE_PLANET SUPER_EARTH OCEAN_PLANET HOT_JUPITER MINI_NEPTUNE
+   mapcat [] prereqtech TECH_ECOSYNTHESIS culture  health 
+   build ('BUILD_TERRAFORMED_PLANET', 'TECH_ECOSYNTHESIS', '', '2500', '700')
+== IMPROVEMENT_ARTIFICIAL_PLANET [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['20', '5', '3'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains MILKY_WAY GALACTIC_CORE ORION_ARM TRANSTELLAR_SPACE
+   mapcat [] prereqtech TECH_ARTIFICIAL_PLANETS culture  health 
+   build ('BUILD_ARTIFICIAL_PLANET', 'TECH_ARTIFICIAL_PLANETS', '', '2500', '700')
+== IMPROVEMENT_STAR_SCOOP [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '25', '0'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains MILKY_WAY GALACTIC_CORE ORION_ARM RED_GIANT SUN_LIKE_STAR RED_DWARF
+   mapcat [] prereqtech TECH_STAR_LIFTING culture  health 
+   build ('BUILD_STAR_SCOOP', 'TECH_STAR_LIFTING', '', '2500', '700')
+== IMPROVEMENT_BIOTIC_GALAXY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['25', '0', '1'] river [] irrig []
+   tech TECH_COMPUTRONIUM_UNIVERSE ['0', '5', '0']
+   tech TECH_GALACTIFORMING ['0', '0', '3']
+   tech TECH_NOOGENESIS ['0', '0', '3']
+   tech TECH_GRAND_UNIFICATION_BIOLOGY ['3', '0', '0']
+   tech TECH_PANPSYCHISM ['0', '0', '3']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains LOCAL_GROUP VIRGO_SUPERCLUSTER OBSERVABLE_UNIVERSE DISTANT_COSMOS
+   mapcat [] prereqtech TECH_GALACTIC_ECOLOGY culture  health 
+   build ('BUILD_BIOTIC_GALAXY', 'TECH_GALACTIC_ECOLOGY', '', '2500', '700')
+== IMPROVEMENT_HELIOFORMED_BROWN_DWARF [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['7', '7', '7'] river [] irrig []
+   tech TECH_STELLAR_ENGINE ['0', '0', '3']
+   tech TECH_ARTIFICIAL_STARS ['0', '3', '0']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains 
+   features BROWN_DWARF
+   mapcat [] prereqtech TECH_ARTIFICIAL_STARS culture  health 
+   build ('BUILD_HELIOFORMED_BROWN_DWARF', 'TECH_ARTIFICIAL_STARS', '', '2500', '700')
+== IMPROVEMENT_DISTANT_RESEARCH_BASE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1', '15'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains DISTANT_COSMOS
+   mapcat [] prereqtech TECH_ENDLESS_EXPLORATION culture  health 
+   build ('BUILD_DISTANT_RESEARCH_BASE', 'TECH_ENDLESS_EXPLORATION', '', '2500', '700')
+== IMPROVEMENT_CISLUNAR_EXPANSION_MODULE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '1', '6'] river [] irrig []
+   tech TECH_MOLECULAR_ASSEMBLY ['1', '1', '0']
+   tech TECH_STAR_LIFTING ['1', '2', '4']
+   tech TECH_STELLAR_ENGINE ['1', '2', '4']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains CISLUNAR_SPACE
+   mapcat [] prereqtech TECH_ORBITAL_MEGASTRUCTURES culture  health 
+   build ('BUILD_CISLUNAR_EXPANSION_MODULE', 'TECH_ORBITAL_MEGASTRUCTURES', '', '2500', '700')
+== IMPROVEMENT_SATELLITE_STATION [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '1', '8'] river [] irrig []
+   tech TECH_MOLECULAR_ASSEMBLY ['1', '1', '0']
+   tech TECH_STAR_LIFTING ['1', '2', '4']
+   tech TECH_STELLAR_ENGINE ['1', '2', '4']
+   flags bExtraterresial
+   upgrade IMPROVEMENT_ARCOLOGY_MOON time 10 pillage  alt []
+   terrains INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE
+   mapcat [] prereqtech TECH_COLONY_ARCOLOGY culture  health 
+   build ('BUILD_SATELLITE_STATION', 'TECH_COLONY_ARCOLOGY', 'TECH_PLANET_ENGINEERING', '2500', '700')
+== IMPROVEMENT_ARCOLOGY_MOON [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['4', '11', '10'] river [] irrig []
+   tech TECH_ARTIFICIAL_PLANETS ['2', '4', '3']
+   tech TECH_MEGASTRONG_ALLOYS ['2', '4', '3']
+   tech TECH_STELLAR_ENGINE ['2', '4', '4']
+   flags bExtraterresial
+   upgrade  time  pillage IMPROVEMENT_SATELLITE_STATION alt []
+   terrains INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE
+   mapcat [] prereqtech TECH_PLANET_ENGINEERING culture  health 
+   build ('BUILD_ARCOLOGY_MOON', 'TECH_PLANET_ENGINEERING', '', '3000', '800')
+== IMPROVEMENT_INTERSTELLAR_COLONY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '1', '12'] river [] irrig []
+   tech TECH_FEMTOTECHNOLOGY ['1', '1', '0']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains ORION_ARM MILKY_WAY GALACTIC_CORE NEBULA STAR_CLUSTER
+   mapcat [] prereqtech TECH_ADVANCED_SEEDSHIPS culture  health 
+   build ('BUILD_INTERSTELLAR_COLONY', 'TECH_ADVANCED_SEEDSHIPS', '', '2500', '700')
+== IMPROVEMENT_INTERGALACTIC_COLONY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '1', '20'] river [] irrig []
+   tech TECH_DARK_ENERGY_HARVESTING ['1', '1', '0']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains VIRGO_SUPERCLUSTER
+   features DWARF_GALAXY GALAXY
+   mapcat [] prereqtech TECH_INTERGALACTIC_COLONIZATION culture  health 
+   build ('BUILD_INTERGALACTIC_COLONY', 'TECH_INTERGALACTIC_COLONIZATION', '', '2500', '700')
+== IMPROVEMENT_SUPERCLUSTER_COLONY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '1', '25'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains OBSERVABLE_UNIVERSE
+   mapcat [] prereqtech TECH_COSMIC_ENGINEERING culture  health 
+   build ('BUILD_SUPERCLUSTER_COLONY', 'TECH_COSMIC_ENGINEERING', '', '2500', '700')
+== IMPROVEMENT_OBSERVABLE_UNIVERSE_COLONY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['2', '2', '30'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains DISTANT_COSMOS
+   mapcat [] prereqtech TECH_CONTROLLED_INFLATION culture  health 
+   build ('BUILD_OBSERVABLE_UNIVERSE_COLONY', 'TECH_CONTROLLED_INFLATION', '', '2500', '700')
+== IMPROVEMENT_PARALLEL_UNIVERSE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['3', '3', '35'] river [] irrig []
+   tech TECH_REALITY_REPROGRAMMING ['1', '1', '0']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains OBSERVABLE_UNIVERSE DISTANT_COSMOS INTERGALACTIC_VOID HYPERSPACE
+   mapcat [] prereqtech TECH_EXPERIMENTAL_COSMOLOGY culture  health 
+   build ('BUILD_PARALLEL_UNIVERSE', 'TECH_EXPERIMENTAL_COSMOLOGY', '', '2500', '700')
+== IMPROVEMENT_TIME_MANIFOLD [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['5', '5', '30'] river [] irrig []
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains DISTANT_PAST DISTANT_FUTURE
+   mapcat [] prereqtech TECH_MULTIDIMENSIONAL_TIME culture  health 
+   build ('BUILD_TIME_MANIFOLD', 'TECH_MULTIDIMENSIONAL_TIME', '', '2500', '700')
+== IMPROVEMENT_CISLUNAR_BASE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bActsAsCity bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify bIsUniversalTradeBonusProvider bIsZOCSource
+   upgrade  time  pillage  alt []
+   terrains CISLUNAR_SPACE
+   mapcat [] prereqtech TECH_ION_BEAMS culture 10 health 
+   build ('BUILD_CISLUNAR_BASE', 'TECH_ION_BEAMS', '', '2000', '150')
+== IMPROVEMENT_SOLAR_SYSTEM_BASE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bActsAsCity bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify bIsUniversalTradeBonusProvider bIsZOCSource
+   upgrade  time  pillage  alt []
+   terrains INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE
+   mapcat [] prereqtech TECH_SOLAR_ORDNANCE culture 10 health 
+   build ('BUILD_SOLAR_SYSTEM_BASE', 'TECH_SOLAR_ORDNANCE', '', '4000', '250')
+== IMPROVEMENT_INTERSTELLAR_BASE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bActsAsCity bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify bIsUniversalTradeBonusProvider bIsZOCSource
+   upgrade  time  pillage  alt []
+   terrains ORION_ARM TRANSTELLAR_SPACE MILKY_WAY GALACTIC_CORE
+   mapcat [] prereqtech TECH_WEAPONIZED_GRAVITY_FIELDS culture 10 health 
+   build ('BUILD_INTERSTELLAR_BASE', 'TECH_WEAPONIZED_GRAVITY_FIELDS', '', '3000', '400')
+== IMPROVEMENT_INTERGALACTIC_BASE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bActsAsCity bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify bIsUniversalTradeBonusProvider bIsZOCSource
+   upgrade  time  pillage  alt []
+   terrains LOCAL_GROUP VIRGO_SUPERCLUSTER INTERGALACTIC_VOID OBSERVABLE_UNIVERSE DISTANT_COSMOS
+   mapcat [] prereqtech TECH_EXTREME_ENERGY_WEAPONS culture 10 health 
+   build ('BUILD_INTERGALACTIC_BASE', 'TECH_EXTREME_ENERGY_WEAPONS', '', '3000', '400')
+== IMPROVEMENT_HYPERSPACE_BUNKER [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bActsAsCity bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify bIsUniversalTradeBonusProvider bIsZOCSource
+   upgrade  time  pillage  alt []
+   terrains HYPERSPACE DISTANT_PAST DISTANT_FUTURE BRANESPACE
+   mapcat [] prereqtech TECH_COSMIC_WARFARE culture 10 health 
+   build ('BUILD_HYPERSPACE_BUNKER', 'TECH_COSMIC_WARFARE', '', '3000', '400')
+== IMPROVEMENT_LUNAR_BASE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '2'] river [] irrig []
+   flags bExtraterresial bOutsideBorders
+   upgrade IMPROVEMENT_LUNAR_OUTPOST time 25 pillage  alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON
+   mapcat [] prereqtech TECH_LUNAR_COLONIZATION culture  health 
+   build ('BUILD_LUNAR_BASE', 'TECH_LUNAR_COLONIZATION', 'TECH_PLANETARY_MANUFACTURING', '1000', '700')
+== IMPROVEMENT_LUNAR_OUTPOST [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '4'] river [] irrig []
+   flags bExtraterresial bOutsideBorders
+   upgrade IMPROVEMENT_LUNAR_HABITATION_COMPLEX time 50 pillage IMPROVEMENT_LUNAR_BASE alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON
+   mapcat [] prereqtech TECH_LUNAR_MANUFACTURING culture  health 
+   build ('BUILD_LUNAR_OUTPOST', 'TECH_LUNAR_MANUFACTURING', 'TECH_PLANETARY_MANUFACTURING', '1000', '1500')
+== IMPROVEMENT_LUNAR_HABITATION_COMPLEX [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '10'] river [] irrig []
+   flags bExtraterresial bOutsideBorders
+   upgrade  time  pillage IMPROVEMENT_LUNAR_OUTPOST alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON
+   mapcat [] prereqtech TECH_PLANETARY_MANUFACTURING culture  health 
+   build ('BUILD_LUNAR_HABITATION_COMPLEX', 'TECH_PLANETARY_MANUFACTURING', '', '1000', '3000')
+== IMPROVEMENT_LUNAR_MINE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '5'] river [] irrig []
+   tech TECH_NANOMINING ['0', '5']
+   tech TECH_LUNAR_TRADE ['0', '0', '2']
+   flags bExtraterresial bOutsideBorders
+   upgrade  time  pillage IMPROVEMENT_LUNAR_MINING_OUTPOST alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON
+   mapcat [] prereqtech TECH_LUNAR_MANUFACTURING culture  health 
+   build ('BUILD_LUNAR_MINE', 'TECH_LUNAR_MANUFACTURING', '', '2000', '700')
+== IMPROVEMENT_LUNAR_MINING_OUTPOST [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '1'] river [] irrig []
+   flags bExtraterresial bOutsideBorders
+   upgrade IMPROVEMENT_LUNAR_MINE time 15 pillage  alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON
+   mapcat [] prereqtech TECH_LUNAR_COLONIZATION culture  health 
+   build ('BUILD_LUNAR_MINING_OUTPOST', 'TECH_LUNAR_COLONIZATION', 'TECH_LUNAR_MANUFACTURING', '2000', '700')
+== IMPROVEMENT_COLONY_HABITAT_SMALL [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '2'] river [] irrig []
+   flags bExtraterresial bRequiresFlatlands
+   upgrade IMPROVEMENT_COLONY_HABITAT_MEDIUM time 10 pillage  alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS GREEN_MARS
+   mapcat [] prereqtech TECH_LUNAR_COLONIZATION culture  health 
+   build ('BUILD_COLONY_HABITAT_SMALL', 'TECH_LUNAR_COLONIZATION', 'TECH_LUNAR_TRADE', '1000', '300')
+== IMPROVEMENT_COLONY_HABITAT_MEDIUM [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '0', '5'] river [] irrig []
+   tech TECH_LUNAR_TOURISM ['0', '0', '1']
+   flags bExtraterresial bRequiresFlatlands
+   upgrade IMPROVEMENT_COLONY_HABITAT_LARGE time 20 pillage IMPROVEMENT_COLONY_HABITAT_SMALL alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS GREEN_MARS
+   mapcat [] prereqtech TECH_LUNAR_MANUFACTURING culture  health 
+   build ('BUILD_COLONY_HABITAT_MEDIUM', 'TECH_LUNAR_MANUFACTURING', 'TECH_LUNAR_TRADE', '1500', '700')
+== IMPROVEMENT_COLONY_HABITAT_LARGE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '1', '8'] river [] irrig []
+   tech TECH_ORBITAL_FLIGHT ['0', '0', '1']
+   flags bExtraterresial bRequiresFlatlands
+   upgrade IMPROVEMENT_COLONY_HABITAT_HUGE time 40 pillage IMPROVEMENT_COLONY_HABITAT_MEDIUM alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS GREEN_MARS
+   mapcat [] prereqtech TECH_PLANETARY_MANUFACTURING culture  health 
+   build ('BUILD_COLONY_HABITAT_LARGE', 'TECH_PLANETARY_MANUFACTURING', 'TECH_LUNAR_TRADE', '2000', '1000')
+== IMPROVEMENT_COLONY_HABITAT_HUGE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['1', '2', '10'] river [] irrig []
+   tech TECH_ORGANIC_CITIES ['1']
+   tech TECH_LUNAR_MEGASTRUCTURES ['0', '0', '1']
+   tech TECH_PLANETARY_TRADE ['0', '0', '1']
+   tech TECH_PLANETARY_MEGASTRUCTURES ['0', '0', '1']
+   tech TECH_DATA_ARCHIVAL ['0', '0', '1']
+   tech TECH_COLONY_ARCOLOGY ['0', '0', '1']
+   flags bExtraterresial bRequiresFlatlands
+   upgrade  time  pillage IMPROVEMENT_COLONY_HABITAT_LARGE alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS GREEN_MARS
+   mapcat [] prereqtech TECH_LUNAR_TRADE culture  health 
+   build ('BUILD_COLONY_HABITAT_HUGE', 'TECH_LUNAR_TRADE', '', '3000', '1500')
+== IMPROVEMENT_COLONY_HYDROPONICS [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['3'] river [] irrig []
+   tech TECH_AUGMENTED_CONSUMABLES ['1']
+   tech TECH_VERTICAL_FARMING ['1']
+   tech TECH_ACCELERATED_GERMINATION ['1']
+   tech TECH_ENVIRONMENTAL_ECONOMICS ['1', '0', '1']
+   tech TECH_PLANETARY_ECONOMICS ['1', '0', '1']
+   tech TECH_BOTANICAL_ALCHEMY ['1']
+   tech TECH_ARTIFICIAL_EVOLUTION ['2']
+   tech TECH_EXTRATERRESTRIAL_AGRICULTURE ['2']
+   tech TECH_PARATERRAFORMING ['3']
+   tech TECH_ECOSYNTHESIS ['4']
+   tech TECH_STELLAR_ENGINE ['5']
+   tech TECH_KARDASHEV_ASCENSION ['10']
+   flags bExtraterresial bRequiresFlatlands
+   upgrade  time  pillage  alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS GREEN_MARS
+   mapcat [] prereqtech TECH_LUNAR_MANUFACTURING culture  health 
+   build ('BUILD_COLONY_HYDROPONICS', 'TECH_LUNAR_MANUFACTURING', '', '800', '250')
+== IMPROVEMENT_COLONY_MANUFACTORY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '5'] river [] irrig []
+   tech TECH_SUPERSTRONG_ALLOYS ['0', '1']
+   tech TECH_LUNAR_MEGASTRUCTURES ['0', '1']
+   tech TECH_MEGASTRUCTURE_ENGINEERING ['0', '1']
+   tech TECH_PLANETARY_MANUFACTURING ['0', '1']
+   tech TECH_PLANETARY_MEGASTRUCTURES ['0', '1']
+   flags bExtraterresial bRequiresFlatlands
+   upgrade  time  pillage  alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS GREEN_MARS
+   mapcat [] prereqtech TECH_LUNAR_MANUFACTURING culture  health 
+   build ('BUILD_COLONY_MANUFACTORY', 'TECH_LUNAR_MANUFACTURING', '', '1500', '800')
+== IMPROVEMENT_COLONY_EXTRACTION_FACILITY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '6'] river [] irrig []
+   tech TECH_LUNAR_TRADE ['0', '0', '5']
+   tech TECH_PLANETARY_MANUFACTURING ['0', '1']
+   tech TECH_SUPERSTRONG_ALLOYS ['0', '1']
+   tech TECH_NANOMINING ['0', '2']
+   tech TECH_MEGASTRONG_ALLOYS ['0', '1']
+   tech TECH_TELEPORTATION ['0', '1']
+   flags bExtraterresial bHillsMakesValid bOutsideBorders
+   upgrade  time  pillage  alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON
+   mapcat [] prereqtech TECH_LUNAR_MANUFACTURING culture  health 
+   build ('BUILD_COLONY_EXTRACTION_FACILITY', 'TECH_LUNAR_MANUFACTURING', '', '1200', '500')
+== IMPROVEMENT_COLONY_SOLAR_ARRAY [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C ['0', '5', '5'] river [] irrig []
+   tech TECH_ENVIRONMENTAL_ECONOMICS ['0', '1', '1']
+   tech TECH_PLANETARY_ECONOMICS ['0', '1', '1']
+   tech TECH_SOLAR_ORDNANCE ['0', '6', '6']
+   tech TECH_STELLAR_ENGINE ['0', '8', '8']
+   tech TECH_KARDASHEV_ASCENSION ['0', '10', '10']
+   flags bExtraterresial
+   upgrade  time  pillage  alt []
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS GREEN_MARS VENUS VENUS_HIGHLANDS VENUS_LOWLANDS
+   mapcat [] prereqtech TECH_LUNAR_MANUFACTURING culture  health 
+   build ('BUILD_COLONY_SOLAR_ARRAY', 'TECH_LUNAR_MANUFACTURING', '', '1000', '300')
+== IMPROVEMENT_LISTENING_NODE [P2K_CIV4ImprovementInfos.xml]
+   yields F/P/C [] river [] irrig []
+   flags bExtraterresial bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequiresFortify
+   upgrade  time  pillage  alt []
+   terrains CISLUNAR_SPACE ORBIT
+   mapcat [] prereqtech TECH_PLANETARY_DEFENSES culture  health 
+   build ('BUILD_LISTENING_NODE', 'TECH_PLANETARY_DEFENSES', '', '1000', '200')
+total improvements 314

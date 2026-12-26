@@ -1,0 +1,91 @@
+plan: 518 new techs, 44 inserted columns
+--- per era ---
+era            cols before  cols after  techs before  new  techs after
+PREHISTORIC             18          18            98    7          105
+ANCIENT                 13          16            94   36          130
+CLASSICAL                9          12            59   34           93
+MEDIEVAL                 9          14            54   58          112
+RENAISSANCE             11          17            59   78          137
+INDUSTRIAL              10          18            67   80          147
+ATOMIC                  15          24           102   78          180
+INFORMATION             13          18            79   47          126
+NANOTECH                11          14            85   35          120
+TRANSHUMAN              13          15            76   37          113
+STELLAR                 15          15            51   28           79
+--- information ---
+amendments (installed pack techs whose AND list gains a round-12 tech): 0
+hidden (disabled) techs that share a cell with a visible tech: 1 in the live tree, 96 after the weave (they keep their iGridX; a hidden tech takes no cell)
+largest iGridX of any tech: 160 in the live tree, 181 after the weave (enabled tree: 137 -> 181)
+replacement through an existing tech: in TECH_PLAGUE_MEDICINE, TECH_THEOLOGY is replaced by TECH_HZ_INFIRMARIES, which needs TECH_THEOLOGY through existing techs
+AND icons implied by another prerequisite of the same tech: 2 in the live tree; after the weave 0 existing icons become implied as a side effect (they stay); the new techs carry 175 AND icons, 0 of them implied
+AND icons of the INSTALLED tree that the round-12 rows make implied (side effects; they stay): 47
+     TECH_SERICULTURE: icon TECH_APICULTURE now implied by TECH_HZ_DYEING
+     TECH_HORSE_BREEDING: icon TECH_ANIMAL_RIDING now implied by TECH_HZ_PASTORAL_NOMADISM
+     TECH_BUDDHISM: icon TECH_REINCARNATION now implied by TECH_MEDITATION
+     TECH_SPICE_TRADE: icon TECH_HZ_CARAVAN_TRADE now implied by TECH_CALENDAR
+     TECH_WEATHER_LORE: icon TECH_CLOUD_PATTERNS now implied by TECH_HZ_WIND_ROSE
+     TECH_WEATHER_LORE: icon TECH_CALENDAR now implied by TECH_HZ_WIND_ROSE
+     TECH_CHIVALRY: icon TECH_POETRY now implied by TECH_ARMORED_CAVALRY
+     TECH_EDUCATION: icon TECH_PAPER now implied by TECH_HZ_WOODBLOCK_PRINTING
+     TECH_PARLIAMENTS: icon TECH_HZ_COMMON_LAW now implied by TECH_CHARTERS
+     TECH_DIVINE_RIGHT: icon TECH_PAPACY now implied by TECH_POLITICAL_PHILOSOPHY
+     TECH_MERCANTILISM: icon TECH_COLONIALISM now implied by TECH_HZ_SILVER_AMALGAMATION
+     TECH_CAVALRY_TACTICS: icon TECH_CAMELID_DOMESTICATION now implied by TECH_FLINTLOCK
+     TECH_SCIENTIFIC_METHOD: icon TECH_PRINTING_PRESS now implied by TECH_CRITICAL_THOUGHT
+     TECH_MILITARY_TRADITION: icon TECH_CAVALRY_TACTICS now implied by TECH_HZ_MILITARY_DRILL
+     TECH_PHOTOGRAPHY: icon TECH_CHEMISTRY now implied by TECH_HZ_LITHOGRAPHY
+     TECH_MARINE_BIOLOGY: icon TECH_ZOOLOGY now implied by TECH_HZ_ZOOLOGICAL_GARDENS
+     TECH_FOOD_PRESERVATION: icon TECH_CHEMISTRY now implied by TECH_STEAM_POWER
+     TECH_GAS_LIGHTING: icon TECH_CHEMISTRY now implied by TECH_HZ_JACQUARD_LOOM
+     TECH_NITROGLYCERIN: icon TECH_GEOLOGY now implied by TECH_ASSEMBLY_LINE
+     TECH_REFRIGERATION: icon TECH_FOOD_PRESERVATION now implied by TECH_MEDICINE
+     TECH_PROPAGANDA: icon TECH_MOTION_PICTURES now implied by TECH_HZ_DOCUMENTARY_FILM
+     TECH_MODERN_ART: icon TECH_EXPRESSIONISM now implied by TECH_CONSUMERISM
+     TECH_GLOBALIZATION: icon TECH_FOREIGN_POLICY now implied by TECH_HZ_INTERNATIONAL_ORGANIZATIONS
+     TECH_MODERN_SPORTS: icon TECH_LAWN_SPORTS now implied by TECH_HZ_SPORTS_FEDERATIONS
+     TECH_LASER: icon TECH_HZ_SYNTHETIC_GEMS now implied by TECH_SOLAR_POWER
+     TECH_EXTREME_SPORTS: icon TECH_MOTORSPORTS now implied by TECH_COUNTERCULTURE
+     TECH_GENE_MANIPULATION: icon TECH_GENETICS now implied by TECH_HZ_BIOETHICS
+     TECH_PLANETARY_EXPLORATION: icon TECH_ASTROGEOLOGY now implied by TECH_HZ_STRATOSPHERIC_BALLOONING
+     TECH_FIBER_OPTICS: icon TECH_LASER now implied by TECH_HZ_LASER_MACHINING
+     TECH_NEURAL_NETWORKS: icon TECH_KNOWLEDGE_MANAGEMENT now implied by TECH_HZ_GAME_PLAYING_MACHINES
+     TECH_MEDIA_PSYCHOLOGY: icon TECH_KNOWLEDGE_MANAGEMENT now implied by TECH_DIGITIZATION
+     TECH_ORGANIC_PHOTONICS: icon TECH_BIOMATERIALS now implied by TECH_WEARABLE_COMPUTERS
+     TECH_LUNAR_BASES: icon TECH_AQUACULTURE now implied by TECH_COMMERCIAL_SPACEFLIGHT
+     TECH_AUGMENTED_REALITY: icon TECH_NEURAL_NETWORKS now implied by TECH_HZ_GENERATIVE_ART
+     TECH_POWERED_EXOSKELETON: icon TECH_MACHINE_LEARNING now implied by TECH_MICROGENERATORS
+     TECH_DEEP_SPACE_COLONIES: icon TECH_LUNAR_TRADE now implied by TECH_HZ_PRESSURIZED_ROVERS
+     TECH_ARTIFICIAL_PHOTOSYNTHESIS: icon TECH_HYPOTHETICAL_BIOCHEMISTRY now implied by TECH_HZ_COMMONS_GOVERNANCE
+     TECH_PLANETARY_TRADE: icon TECH_PLANETARY_COLONIZATION now implied by TECH_LUNAR_TRADE
+     TECH_WEIGHTLESS_FLIGHT: icon TECH_PLANETARY_TRADE now implied by TECH_HZ_CYCLER_ORBITS
+     TECH_PLANETARY_DEFENSES: icon TECH_PHOTONIC_SATELLITES now implied by TECH_HZ_DIRECTED_ENERGY_DEFLECTION
+     TECH_SENTIENT_EARTH: icon TECH_HUMAN_TRANSMUTATION now implied by TECH_HZ_VALUE_ALIGNMENT
+     TECH_ASTROECOLOGY: icon TECH_SUBTERRANEAN_EXPLORATION now implied by TECH_GALACTIC_LIFESTYLE
+     TECH_GEOSCULPTING: icon TECH_SUBTERRANEAN_EXPLORATION now implied by TECH_GALACTIC_LIFESTYLE
+     TECH_CULTURAL_EVOLUTION: icon TECH_PLANETARY_TERRAFORMING now implied by TECH_HZ_ASTROETHICS
+     TECH_PLANET_SCANNING: icon TECH_PLANET_SCOUTING now implied by TECH_HZ_HYPERTELESCOPES
+     TECH_KARDASHEV_ASCENSION: icon TECH_STAR_LIFTING now implied by TECH_STELLAR_ENGINE
+     TECH_KARDASHEV_ASCENSION: icon TECH_ASTROENGINEERING now implied by TECH_STELLAR_ENGINE
+mandatory for TECH_KARDASHEV_ASCENSION: 776 of 824 enabled techs before, 1288 of 1342 after; new techs on the mandatory path: 512 of 518
+back-fill: 278 of the 518 new techs have no new tech among their prerequisites (all open at once in a game that owns every old tech); longest chain of new techs: 7; per era: PREHISTORIC 7, ANCIENT 28, CLASSICAL 23, MEDIEVAL 26, RENAISSANCE 39, INDUSTRIAL 30, ATOMIC 29, INFORMATION 31, NANOTECH 24, TRANSHUMAN 22, STELLAR 19
+baseline: TECH_ATOMIC_LIFESTYLE has 5 AND prerequisites in the live tree
+arrow lengths before: [(1, 732), (2, 90), (3, 8), (4, 1)]
+arrow lengths after : [(1, 1176), (2, 128), (3, 34), (4, 6), (5, 2), (7, 1), (8, 2)]
+existing arrow lengthened by inserted columns: TECH_RENAISSANCE_LIFESTYLE <- TECH_ANATOMY spans 5 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_INDUSTRIAL_LIFESTYLE <- TECH_REPRESENTATIVE_DEMOCRACY spans 5 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_ATOMIC_LIFESTYLE <- TECH_RADIO spans 8 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_ADVANCED_AVIATION <- TECH_MECHANIZED_WARFARE spans 4 columns (was 3)
+existing arrow lengthened by inserted columns: TECH_EXTREME_SPORTS <- TECH_COUNTERCULTURE spans 4 columns (was 3)
+existing arrow lengthened by inserted columns: TECH_GENETICS <- TECH_MOLECULAR_BIOLOGY spans 4 columns (was 3)
+existing arrow lengthened by inserted columns: TECH_INFORMATION_LIFESTYLE <- TECH_COMPOSITES spans 8 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_PERSONALIZED_HEALTH <- TECH_BIOMATHEMATICS spans 4 columns (was 3)
+long arrow: TECH_BRAIN_MACHINE_INTERFACE <- TECH_AUGMENTED_REALITY spans 4 columns (was 4)
+columns with enabled techs: 137 before, 181 after (44 inserted)
+NOTE: 44 inserted columns is outside the 10-20 the brief calls moderate
+arrows passing through an occupied cell: 7 before, 7 after
+  arrows into / out of new techs that cross a cell: 0
+  existing arrows that cross a NEW tech's cell: 0
+  existing arrows that newly cross an existing cell (because of the shift): 0
+  crossings of the live tree that the weave removes: 0
+overlapping vertical runs of arrows with different ends ("tangles"): 0 before, 0 after, 0 of them new
+--- violations: 0 ---

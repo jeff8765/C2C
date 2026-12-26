@@ -1,0 +1,22 @@
+# memwatch start 14:15:18, debug True
+# game pid 27872 handle True
+# DebugActiveProcess: True (error 0)
+14:21:44 T - ws 289 MB private 262 MB virtual 1707 MB largest-free 1790 MB free 2388 MB
+14:21:54 T - ws 426 MB private 390 MB virtual 1839 MB largest-free 1790 MB free 2256 MB
+14:22:05 T - ws 550 MB private 609 MB virtual 2294 MB largest-free 1631 MB free 1801 MB
+14:22:15 T - ws 722 MB private 778 MB virtual 2457 MB largest-free 1520 MB free 1638 MB
+14:22:25 T - ws 909 MB private 875 MB virtual 2571 MB largest-free 1425 MB free 1524 MB
+14:22:36 T - ws 1025 MB private 994 MB virtual 2659 MB largest-free 1389 MB free 1436 MB
+14:22:38 EXIT_PROCESS (debug event) code 0x00000001
+14:22:38 process ended / watch over: exit code 0x00000001 (259 = still running)
+# memwatch start 14:24:25, debug True
+# game pid 55232 handle True
+# DebugActiveProcess: True (error 0)
+14:30:11 T - ws 283 MB private 248 MB virtual 1715 MB largest-free 1790 MB free 2380 MB
+14:30:21 T - ws 523 MB private 490 MB virtual 1935 MB largest-free 1790 MB free 2160 MB
+14:30:30 first-chance exception 0x406d1388 at 0x7570d444 thread 48220
+14:30:31 T - ws 603 MB private 658 MB virtual 2342 MB largest-free 1631 MB free 1753 MB
+14:30:42 T - ws 884 MB private 874 MB virtual 2565 MB largest-free 1488 MB free 1530 MB
+14:30:52 T - ws 878 MB private 844 MB virtual 2573 MB largest-free 1438 MB free 1522 MB
+14:31:01 EXIT_PROCESS (debug event) code 0x00000001
+14:31:01 process ended / watch over: exit code 0x00000001 (259 = still running)

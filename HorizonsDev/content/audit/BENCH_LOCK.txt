@@ -1,0 +1,5 @@
+﻿FREE since 2026-12-20 01:55 (round 17 "Mosaic" INSTALLED LIVE 01:50 and load-proven; content\r17\INSTALL_R17.md section 8, content\r17\BENCH_R17.md section L)
+(before: r17-bench live load proof 01:50 - 01:55; coordinator live install 01:35 - 01:50; r17-bench bench 2026-12-19 22:20 - 2026-12-20 01:28; r17-tools Stage B 2026-12-19 20:35 - 22:20)
+
+Rule: only the OWNER may run assemble.py, integrate.py install/remove, dllswap.py use, or start the game / bench.
+The coordinator (main session) changes this file when the owner is done; the next line will then read FREE.

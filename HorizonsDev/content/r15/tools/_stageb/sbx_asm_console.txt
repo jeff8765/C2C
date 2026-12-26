@@ -1,0 +1,102 @@
+=== B5 assemble: exit 1, 66.1 s
+  | +
+  | +def hzVoyagesPulse(argsList):
+  | +	try:
+  | +		import HzVoyages
+  | +		return HzVoyages.pulse(argsList)
+  | +	except:
+  | +		_hzVoyagesFail("hzVoyagesPulse")
+  | +		return False
+  | +
+  | +def hzVoyagesStory(argsList):
+  | +	try:
+  | +		import HzVoyages
+  | +		return HzVoyages.storyCanDo(argsList)
+  | +	except:
+  | +		_hzVoyagesFail("hzVoyagesStory")
+  | +		return False
+  | +# horizons-voyages end
+  | +
+  |  # horizons-tapestry begin - the Old Books, the story pacer, the Prospectors (Contrib\HzTapestry.py)
+  |  ######## HORIZONS TAPESTRY: THE OLD BOOKS, THE STORY PACER, THE PROSPECTORS ########
+  |     backup: exists (kept as it is)
+  | Assets/Config/init.xml
+  |     init.xml line (after WoodlandCycle and any other horizons block)   pending
+  | --- a/Assets/Config/init.xml
+  | +++ b/Assets/Config/init.xml
+  | @@ -117,4 +117,7 @@
+  |  	<events module="HzDeepTime"/>
+  |  	<!-- horizons-deeptime end -->
+  | +	<!-- horizons-voyages begin - round 15 "The Long Voyages": load / game-start handlers, the Landfall rule, the Book facts, the Voyages tab -->
+  | +	<events module="HzVoyages"/>
+  | +	<!-- horizons-voyages end -->
+  |  	<!-- Horizons: test / benchmark hook; does nothing unless HorizonsDev/bench/control.txt exists -->
+  |  	<init module="HorizonsBench"/>
+  |     backup: exists (kept as it is)
+  | 
+  | === staging snapshot taken (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\HorizonsDev\backu
+  | 
+  | === legacy anchors
+  | BUILDING_HZ_LAETOLI_FOOTPRINTS: already permanent
+  | TXT_KEY_BUILDING_HZ_LAETOLI_FOOTPRINTS_STRATEGY: text already updated
+  | BUILDING_HZ_NABTA_PLAYA: already permanent
+  | TXT_KEY_BUILDING_HZ_NABTA_PLAYA_STRATEGY: text already updated
+  | BUILDING_HZ_BROOKLYN_BRIDGE: already permanent
+  | 
+  | === Sol 12 page
+  | Sol 12: the staged page already describes the new map (left as written by the PD author)
+  | 
+  | === round 7 re-homes (tools/rehome_apply.py apply)
+  | Traceback (most recent call last):
+  |   File "C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\HorizonsDev\tools\rehome_apply.py", l
+  |     import rehome_model    # noqa: E402
+  |     ^^^^^^^^^^^^^^^^^^^
+  |   File "C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\HorizonsDev\tools\rehome_model.py", l
+  |     import c2c_model as M   # noqa: E402
+  |     ^^^^^^^^^^^^^^^^^^^^^
+  | ModuleNotFoundError: No module named 'c2c_model'
+  | 
+  | === staging put back to the state before the assembly (end of the assembly): 0 paths (none)
+  |     list: backups\assemble_staging_restore.log - the assembly's generated and re-homed files live only in final/
+  | FAILED: round 7 re-homes (tools/rehome_apply.py apply) (exit 1) - batch TX
+=== B6 integrate check: exit 1, 5.4 s
+  |   TX (apply_core_patch_tx.py): staged, but final/ does not carry batch TX - not applied by install
+  |   DA (apply_core_patch_da.py): staged, but final/ does not carry batch DA - not applied by install
+  |   BA (apply_core_patch_ba.py): staged, but final/ does not carry batch BA - not applied by install
+  |   GX (apply_core_patch_gx.py): staged, but final/ does not carry batch GX - not applied by install
+  |   GX (apply_core_patch_r10.py): staged, but final/ does not carry batch GX - not applied by install
+  |   GU (apply_core_patch_gu.py): staged, but final/ does not carry batch GU - not applied by install
+  |   LG (apply_core_patch_lg.py): staged, but final/ does not carry batch LG - not applied by install
+  |   KA (apply_core_patch_r12.py): staged, but final/ does not carry batch KA - not applied by install
+  |   KA (apply_core_patch_r12defs.py): staged, but final/ does not carry batch KA - not applied by install
+  |   KP (apply_core_patch_kp.py): staged, but final/ does not carry batch KP - not applied by install
+  |   JK (apply_core_patch_jk.py): staged, but final/ does not carry batch JK - not applied by install
+  |   DT (apply_core_patch_dt.py): staged, but final/ does not carry batch DT - not applied by install
+  |   LV (apply_core_patch_lv.py): staged, but final/ does not carry batch LV - not applied by install
+  |   core_patch.py check (no batch with a table in final/): ok
+  | tech unit (module tech file + patch of the core tech file):
+  |   installed: 944 core technologies + 652 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+  | round 9: final/ carries 0 batches (-); installed 15 (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); round-8 state archive: 6 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the S
+  | round 10: final/ carries 0 batches (-); installed 8 (GX GW GS GL GO GE GU GK); round-9 state archive: 71 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Swor
+  |   engine unit: in use rebuilt16 (sha1 dfdc436ff5e3); record before round 10 rebuilt7g, round 10 uses rebuilt16 (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\
+  |   !!! round 10 is installed only in part (installed: GX GW GS GL GO GE GU GK; final/ carries: none) - an install or a removal was interrupted: run "python tools/integrate.py install --dll rebuilt16" again to complete it,
+  |   !!! round 10: GX apply_core_patch_r10.py: not (all) applied - lsystem PROBLEM no generated plot-art file in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mo
+  | round 11: final/ carries 0 batches (-); installed 58 (RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC EA EB EC WM W
+  |   technology plan: final; archived round-8 unit (tools/tech_units/r8): ok; fingerprint of the round-10 game (tools/fingerprint_before_install_r11.json): present
+  |   note: installed round-11 batches differ from final/ (installed: RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC E
+  | round 12 Act I: final/ carries -; installed KA KB KT KS KE KP KX
+  | round 12 Act II: final/ carries -; installed VK VL
+  | round 12 Act III: final/ carries -; installed JK
+  |   round-11 state archive: 27 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\backups
+  |   note: installed round-12 batches that final/ does not carry: KA KB KT KS KE KP KX VK VL JK - install refuses; remove them first
+  |   generation installed: r14; final/ carries: none (round-7 archive ok)
+  |   final/ carries no module tech file: install would take the core patch off and remove the module tech file
+  | great-person names (installed): 750 unique names; each with its name text and its _PEDIA text
+  | game fonts (resource glyph cells):
+  |   GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak)
+  |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak)
+  | victories (installed):
+  |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+  |   VICTORY_HZ_GARDEN: 5 threshold buildings
+  |   VICTORY_HZ_CONCORD: 5 threshold buildings
+  |   VICTORY_HZ_CHRONICLE: 4 threshold buildings

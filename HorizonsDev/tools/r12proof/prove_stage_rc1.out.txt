@@ -1,0 +1,65 @@
+    sandbox C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\pa1\sbx, engine rebuilt15-rc1
+== 0. refusal without --dll
+    | REFUSED: round-12 Act I batches (KA KB KT KS KE KP KX) need a rebuilt15 DLL: add --dll <name> (e.g. rebuilt15-rc1; content/r12/engine/ENGINE_BUILD_R15.md). Nothing was changed.
+PASS  install of Act I without --dll refused (exit != 0, "REFUSED")
+PASS  nothing changed (no manifest, DLL / schema same bytes)
+== 1. KA KB KT KS KE KP KX, defines switch OFF
+    |     Assets/Python/EntryPoints/CvRandomEventInterface.py: patched (existing backup kept)
+    |     Assets/Config/init.xml: patched (backup init.xml.pre-horizons.bak created)
+    |   tech unit: core patch (apply_core_patch_techs.py apply)
+    |     core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | test install: 228 files (164 pictures: 164 painted, 0 stand-ins copied from existing pictures; generated art defines: 47 buildings, 0 resources, 38 splashes - 85 of them with their painted picture); 6 mod files changed (copies kept)
+    |   tech unit: installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  [1] install exit 0
+PASS  [1] DLL = rebuilt15-rc1, schema patched, tech unit r12
+PASS  [1] GlobalDefinesAlt.xml: untouched
+PASS  [1] KP wrapper in CvRandomEventInterface.py
+PASS  [1] status exit 0 and lists the batches
+    |   tech unit: the round-11 module tech file is back (VERIFIED byte-identical)
+    |   tech unit: = the archived round-11 unit in tools/tech_units/r11 (module and core file): VERIFIED
+    |   core tech file: VERIFIED byte-identical to before the test install (1135164 bytes, sha256 6c693afdeff9139e)
+    | test install removed: 226 files, 5 empty art folders, 7 changed mod files checked
+PASS  [1] remove exit 0
+PASS  [1] DLL, schema, GlobalDefinesAlt, art define, CvMainInterface, CvRandomEventInterface: start bytes
+    fingerprint: added 0, removed 0, changed 0, unchanged 6699
+PASS  [1] fingerprint 0 / 0 / 0
+== 2. KA KB KT KS KE KP KX, defines switch ON
+    |     Assets/Python/EntryPoints/CvRandomEventInterface.py: patched (existing backup kept)
+    |     Assets/Config/init.xml: patched (backup init.xml.pre-horizons.bak created)
+    |   tech unit: core patch (apply_core_patch_techs.py apply)
+    |     core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | test install: 229 files (164 pictures: 164 painted, 0 stand-ins copied from existing pictures; generated art defines: 47 buildings, 0 resources, 38 splashes - 85 of them with their painted picture); 7 mod files changed (copies kept)
+    |   tech unit: installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  [2] install exit 0
+PASS  [2] DLL = rebuilt15-rc1, schema patched, tech unit r12
+PASS  [2] GlobalDefinesAlt.xml: the KA block present
+PASS  [2] KP wrapper in CvRandomEventInterface.py
+PASS  [2] status exit 0 and lists the batches
+    |   tech unit: the round-11 module tech file is back (VERIFIED byte-identical)
+    |   tech unit: = the archived round-11 unit in tools/tech_units/r11 (module and core file): VERIFIED
+    |   core tech file: VERIFIED byte-identical to before the test install (1135164 bytes, sha256 6c693afdeff9139e)
+    | test install removed: 226 files, 5 empty art folders, 8 changed mod files checked
+PASS  [2] remove exit 0
+PASS  [2] DLL, schema, GlobalDefinesAlt, art define, CvMainInterface, CvRandomEventInterface: start bytes
+    fingerprint: added 0, removed 0, changed 0, unchanged 6699
+PASS  [2] fingerprint 0 / 0 / 0
+== 3. the whole round on one stage
+    |     Assets/Python/Screens/CvMainInterface.py: patched (backup CvMainInterface.py.pre-horizons.bak created)
+    |     Assets/Config/init.xml: patched (existing backup kept)
+    |   tech unit: core patch (apply_core_patch_techs.py apply)
+    |     core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | test install: 270 files (165 pictures: 165 painted, 0 stand-ins copied from existing pictures; generated art defines: 47 buildings, 0 resources, 38 splashes - 85 of them with their painted picture); 7 mod files changed (copies kept)
+    |   tech unit: installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  [3] install exit 0
+PASS  [3] JK blocks in CvMainInterface.py (4), KP wrapper, VK / VL models in the shared art define
+PASS  [3] status lists all ten batches
+    |   tech unit: the round-11 module tech file is back (VERIFIED byte-identical)
+    |   tech unit: = the archived round-11 unit in tools/tech_units/r11 (module and core file): VERIFIED
+    |   core tech file: VERIFIED byte-identical to before the test install (1135164 bytes, sha256 6c693afdeff9139e)
+    | test install removed: 267 files, 23 empty art folders, 8 changed mod files checked
+PASS  [3] remove exit 0
+    fingerprint: added 0, removed 0, changed 0, unchanged 6699
+PASS  [3] fingerprint 0 / 0 / 0
+PASS  [3] DLL, schema, GlobalDefinesAlt, art define, Python: start bytes
+
+ALL PASS

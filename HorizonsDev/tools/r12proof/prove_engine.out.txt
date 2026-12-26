@@ -1,0 +1,42 @@
+﻿    |   engine unit: rebuilt14 in use (sha1 dcd90ab698c5); the stage uses rebuilt15-proof (present)
+    |   engine unit: variant rebuilt15-proof: present in C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\eng\sbx\HorizonsDev\engine\dll\rebuilt15-proof
+    |     in use now: rebuilt15-proof  (10407936 bytes, sha1 3c89eaca6ca3)
+    |   painted pictures of the staged round-8 / round-9 batches: 0 packed as the art build packs them (stand-ins only where none is painted yet)
+    |   Python/Contrib/HzHistory.py copied
+    |   Python/Contrib/HzHistoryData.py copied
+    |   Python/Contrib/HzHistoryText.py copied
+    |   core patch tools\apply_core_patch_jk.py: apply
+    |     mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\eng\sbx
+    |     Assets/Python/Screens/CvMainInterface.py: patched (backup CvMainInterface.py.pre-horizons.bak created)
+    |     Assets/Config/init.xml: patched (backup init.xml.pre-horizons.bak created)
+    | test install: 5 files (0 pictures: 0 painted, 0 stand-ins copied from existing pictures; generated art defines: 0 buildings, 0 resources, 0 splashes - 0 of them with their painted picture); 4 mod files changed (copies kept)
+PASS  install JK --dll rebuilt15-proof exit 0
+PASS  the stand-in DLL is in use
+    | changed: Assets\CvGameCoreDLL.dll (as installed)
+    | changed: Assets\CvGameCoreDLL.pdb (as installed)
+    | changed: Assets\Python\Screens\CvMainInterface.py (as installed)
+    | engine unit: rebuilt15-proof in use (sha1 3c89eaca6ca3); the stage asked for rebuilt15-proof; before the stage: rebuilt14
+PASS  status names the engine unit
+    |     in use now: rebuilt14  (10407936 bytes, sha1 dcd90ab698c5)
+    |   core patch tools\apply_core_patch_jk.py: revert
+    |     mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\eng\sbx
+    |     Assets/Python/Screens/CvMainInterface.py: JK blocks removed
+    |         backup identical to the reverted file: removed
+    |     Assets/Config/init.xml: JK blocks removed
+    |         backup identical to the reverted file: removed
+    |   Assets\Config\init.xml: byte-identical to before the test install
+    |   Assets\CvGameCoreDLL.dll: byte-identical to before the test install
+    |   Assets\CvGameCoreDLL.pdb: byte-identical to before the test install
+    |   Assets\Python\Screens\CvMainInterface.py: byte-identical to before the test install
+    | test install removed: 3 files, 0 empty art folders, 4 changed mod files checked
+PASS  remove exit 0
+PASS  the DLL and its symbols are the ones from before, byte for byte
+    fingerprint: added 0, removed 0, changed 0, unchanged 1263
+PASS  fingerprint 0 / 0 / 0
+    | REFUSED: round-12 Act I batches (KA) need a rebuilt15 DLL: add --dll <name> (e.g. rebuilt15-rc1; content/r12/engine/ENGINE_BUILD_R15.md). Nothing was changed.
+PASS  an Act I batch (KA) without --dll is REFUSED, nothing changed
+    | REFUSED: round-12 Act I batches (KA) need a rebuilt15 DLL: add --dll <name> (e.g. rebuilt15-rc1; content/r12/engine/ENGINE_BUILD_R15.md). Nothing was changed.
+PASS  an Act I batch with --dll rebuilt14 is REFUSED, nothing changed
+PASS  the variant search covers content/r12/engine/dll
+
+ALL PASS

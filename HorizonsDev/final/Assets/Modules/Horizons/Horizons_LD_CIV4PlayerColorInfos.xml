@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!-- Horizons module, batch LD: player colours of the four new civilizations -->
+<Civ4PlayerColorInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4InterfaceSchema.xml">
+	<PlayerColorInfos>
+		<PlayerColorInfo>
+			<Type>PLAYERCOLOR_HZ_SCYTHIA</Type>
+			<ColorTypePrimary>COLOR_HZ_SCYTHIA</ColorTypePrimary>
+			<ColorTypeSecondary>COLOR_PLAYER_MIDDLE_CYAN</ColorTypeSecondary>
+			<TextColorType>COLOR_HZ_SCYTHIA</TextColorType>
+		</PlayerColorInfo>
+		<PlayerColorInfo>
+			<Type>PLAYERCOLOR_HZ_TIBET</Type>
+			<ColorTypePrimary>COLOR_HZ_TIBET</ColorTypePrimary>
+			<ColorTypeSecondary>COLOR_PLAYER_MAROON</ColorTypeSecondary>
+			<TextColorType>COLOR_HZ_TIBET</TextColorType>
+		</PlayerColorInfo>
+		<PlayerColorInfo>
+			<Type>PLAYERCOLOR_HZ_POLAND</Type>
+			<ColorTypePrimary>COLOR_HZ_POLAND</ColorTypePrimary>
+			<ColorTypeSecondary>COLOR_PLAYER_WHITE</ColorTypeSecondary>
+			<TextColorType>COLOR_HZ_POLAND</TextColorType>
+		</PlayerColorInfo>
+		<PlayerColorInfo>
+			<Type>PLAYERCOLOR_HZ_BENIN</Type>
+			<ColorTypePrimary>COLOR_HZ_BENIN</ColorTypePrimary>
+			<ColorTypeSecondary>COLOR_GOLDENROD_1</ColorTypeSecondary>
+			<TextColorType>COLOR_HZ_BENIN</TextColorType>
+		</PlayerColorInfo>
+	</PlayerColorInfos>
+</Civ4PlayerColorInfos>

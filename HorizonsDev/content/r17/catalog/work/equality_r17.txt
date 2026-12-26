@@ -1,0 +1,49 @@
+Rounds 1-16 of the round-17 data (content\r17\catalog\work\data.json) against round 16's page
+(content\r16\catalog\work\data.json), key by key. Round-17 parts are taken out first: entries with r 17 in
+buildings, the new key mosaic, the new picture cells and sheets, the new icon atlas.
+
+eras         EQUAL
+buildings    EQUAL (2877 entries of rounds 1-16 equal, in the same order; 326 round-17 entries added)
+sets         EQUAL
+bonuses      EQUAL
+units        EQUAL
+events       EQUAL
+projects     EQUAL
+people       EQUAL
+leaders      EQUAL
+civs         EQUAL
+merges       EQUAL
+improvements EQUAL
+builds       EQUAL
+workers      EQUAL
+startBuild   EQUAL
+orbital      EQUAL
+epics        EQUAL
+pages        EQUAL
+hints        EQUAL
+fb           EQUAL
+map          EQUAL
+atlas        EQUAL
+sheets       EQUAL (85 keys of rounds 1-16 equal; 4 new keys: sp53, sp54, sp55, sp56)
+pics         EQUAL (2058 keys of rounds 1-16 equal; 96 new keys: p:hz_alpine_architecture, p:hz_artisans_village, p:hz_asilomar_conference, p:hz_assembly_of_chiefs, p:hz_astrogeology_centre, p:hz_barber_surgeons_hall, p:hz_beast_masters_lodge, p:hz_ben_nevis_observatory, p:hz_bertha_benz_drive, p:hz_biological_parts_registry, p:hz_biological_weapons_convention, p)
+mapv3        EQUAL
+tapestry     EQUAL
+crescendo    EQUAL
+firmament    EQUAL
+grandeur     EQUAL
+worldwright  EQUAL
+deeptime     EQUAL
+strata       EQUAL
+stage        EQUAL
+installed    EQUAL
+icons        EQUAL (atlases of rounds 1-16 unchanged; added ['img/ic/7.webp'] with 326 icons)
+art          EQUAL
+textKeys     EQUAL
+dump         EQUAL
+balance      EQUAL
+cavalcade    EQUAL
+voyages      EQUAL
+sunward      EQUAL
+mosaic       new key (round 17)
+
+RESULT: rounds 1-16 EQUAL to round 16's data

@@ -1,0 +1,72 @@
+solar_fuel         IMPROVEMENT_SOLAR_FUEL_ARRAY not live
+desert_windmill    IMPROVEMENT_DESERT_WINDMILL not live
+windmill           IMPROVEMENT_WINDMILL               scale 0.66  Art/Structures/Improvements/WindMill/WindMill.nif  bytes 42104  tris 383  kfm Art/Structures/Improvements/WindMill/WindMill.kfm
+    world x -42..43  y -55..29  z -43..42  (84 x 84)  above-z3 x -14..20 y -22..11  shapes 3 ['Plane01', 'TreeCut01', 'windmill'] skipped []
+wind_turbine       IMPROVEMENT_MODERN_WINDMILL        scale 1.30  Art/Structures/Improvements/WindMill/windmill_mod.nif  bytes 19081  tris 204  kfm Art/Structures/Improvements/WindMill/windmill_mod.kfm
+    world x -42..32  y -30..74  z -37..126  (74 x 104)  above-z3 x -42..30 y -30..17  shapes 2 ['Editable Poly', 'shadow'] skipped []
+watermill          IMPROVEMENT_WATERMILL              scale 1.00  Art/Structures/Improvements/WaterMill/WaterMill.nif  bytes 69974  tris 560  kfm Art/Structures/Improvements/WaterMill/WaterMill.kfm
+    world x -74..18  y -52..62  z -6..38  (92 x 115)  above-z3 x -55..13 y -35..45  shapes 3 ['Editable Poly', 'GROUND', 'watermill'] skipped []
+hydro_dam          IMPROVEMENT_HYDRO_DAM              scale 1.20  Art/Structures/Improvements/HydroPlant/watermill.nif  bytes 84245  tris 265  kfm Art/Structures/Improvements/HydroPlant/watermill.kfm
+    world x -89..120  y -63..75  z -11..42  (209 x 138)  above-z3 x -57..120 y -42..54  shapes 3 ['Editable Poly', 'GROUND', 'watermill'] skipped []
+wooden_watchtower  IMPROVEMENT_WOODEN_WATCHTOWER      scale 2.00  Art/Structures/Improvements/Woodentower/wooden_tower.blend.nif  bytes 16612  tris 334  kfm -
+    world x -12..12  y -12..13  z -20..85  (24 x 24)  above-z3 x -12..12 y -12..13  shapes 1 ['Cube'] skipped []
+stone_watchtower   IMPROVEMENT_STONE_WATCHTOWER       scale 1.20  Art/Structures/Improvements/stone_tower/watchtower_eu.blend.nif  bytes 8091  tris 204  kfm -
+    world x -16..17  y -16..17  z -35..110  (33 x 33)  above-z3 x -16..17 y -16..17  shapes 1 ['Tube'] skipped []
+steel_watchtower   IMPROVEMENT_STEEL_WATCHTOWER       scale 1.20  Art/Structures/Improvements/stone_tower/watchtower_eu.blend.nif  bytes 8091  tris 204  kfm -
+    world x -16..17  y -16..17  z -35..110  (33 x 33)  above-z3 x -16..17 y -16..17  shapes 1 ['Tube'] skipped []
+radar_tower        IMPROVEMENT_RADAR_TOWER            scale 0.60  Art/Structures/Improvements/radar/Radar.nif  bytes 20392  tris 166  kfm -
+    world x -43..43  y -24..56  z -11..81  (86 x 80)  above-z3 x -43..43 y -18..19  shapes 2 ['Editable Mesh', 'Radar_Shadow'] skipped []
+radio_tower        IMPROVEMENT_RADIO_TOWER            scale 1.50  Art/terrain/Improvements/RadioTower/RadioTower.nif  bytes 11856  tris 180  kfm -
+    world x -17..3  y -29..-8  z -1..66  (20 x 20)  above-z3 x -17..3 y -29..-8  shapes 1 ['RadioTower'] skipped []
+well               IMPROVEMENT_GROUNDWATER_WELL       scale 1.00  Art/Structures/Improvements/OilWell/OilWell.nif  bytes 42315  tris 358  kfm Art/Structures/Improvements/OilWell/OilWell.kfm
+    world x 31..92  y 26..97  z -24..48  (60 x 71)  above-z3 x 38..88 y 39..90  shapes 2 ['Editable Poly', 'Shadow'] skipped []
+solar              IMPROVEMENT_SOLAR_PANELS           scale 1.00  Art/Structures/Improvements/Solar/soltown.nif  bytes 35531  tris 600  kfm -
+    world x -63..64  y -35..36  z -1..32  (127 x 71)  above-z3 x -63..64 y -35..36  shapes 3 ['BombShelter', 'Box01', 'Doorway'] skipped []
+vertical_farm      IMPROVEMENT_VERTICAL_FARM          scale 0.15  Art/Structures/Improvements/Condenser/condenser.nif  bytes 19154  tris 369  kfm -
+    world x -49..49  y -40..43  z -15..49  (98 x 82)  above-z3 x -35..38 y -34..30  shapes 2 ['Cylinder01', 'Plane01'] skipped []
+fort               IMPROVEMENT_FORT                   scale 0.50  Art/Structures/Improvements/Fort/eu_med_fort.nif  bytes 20220  tris 290  kfm -
+    world x -26..15  y -14..34  z -10..20  (40 x 48)  above-z3 x -17..14 y -13..18  shapes 3 ['Sphere', 'building', 'shadow'] skipped []
+mine               IMPROVEMENT_MINE                   scale 1.00  Art/Structures/Improvements/Mine/Mine.nif  bytes 48551  tris 424  kfm Art/Structures/Improvements/Mine/Mine.kfm
+    world x -65..55  y -76..52  z -21..26  (120 x 127)  above-z3 x -65..55 y -76..52  shapes 3 ['Ground Plane', 'Mine:0', 'Mine:1'] skipped []
+farm               IMPROVEMENT_FARM                   scale 1.00  Art/Structures/Improvements/Farm/an_eu_farm01.nif  bytes 14317  tris 227  kfm Art/Structures/Improvements/Farm/an_eu_farm01.kfm
+    world x -21..16  y -24..39  z -17..23  (37 x 63)  above-z3 x -12..11 y -19..19  shapes 4 ['Editable Mesh', 'Sphere', 'building', 'shadow'] skipped []
+town               IMPROVEMENT_TOWN                   scale 1.00  Art/Structures/Improvements/Town/Town.nif  bytes 71534  tris 650  kfm Art/Structures/Improvements/Town/Town.kfm
+    world x -74..78  y -98..53  z -77..75  (152 x 152)  above-z3 x -28..36 y -25..27  shapes 26 ['Box01:0', 'Box01:1', 'Editable Mesh', 'Editable Mesh@#0', 'Editable Mesh@#1', 'Editable Mesh@#2', 'Editable Mesh@#3', 'Editable Mesh@#4'] skipped []
+cottage            IMPROVEMENT_COTTAGE                scale 1.00  Art/Structures/Improvements/Cottage/Cottage.nif  bytes 27294  tris 224  kfm Art/Structures/Improvements/Cottage/Cottage.kfm
+    world x -67..52  y -72..46  z -61..58  (119 x 119)  above-z3 x -18..7 y -15..27  shapes 6 ['Editable Mesh', 'Object02', 'Plane07', 'PolyMesh', 'Sphere', 'town'] skipped []
+quarry             IMPROVEMENT_QUARRY                 scale 1.00  Art/Structures/Improvements/Quarry/Quarry.nif  bytes 33371  tris 396  kfm Art/Structures/Improvements/Quarry/Quarry.kfm
+    world x -43..116  y -63..90  z -50..63  (159 x 152)  above-z3 x 14..74 y 8..58  shapes 4 ['Editable Mesh', 'Editable Poly', 'Quarry_GroundPlane', 'Sphere01'] skipped []
+pasture            IMPROVEMENT_PASTURE                scale 1.00  Art/Structures/Improvements/Pasture/Pasture.nif  bytes 53864  tris 801  kfm Art/Structures/Improvements/Pasture/Pasture.kfm
+    world x -90..90  y -90..90  z -25..32  (180 x 180)  above-z3 x -27..81 y -54..69  shapes 3 ['Pasture_Buildings', 'Pasture_Ground', 'PolyMesh'] skipped []
+workshop           IMPROVEMENT_WORKSHOP               scale 1.00  Art/Structures/Improvements/Workshop/Workshop.nif  bytes 74764  tris 764  kfm Art/Structures/Improvements/Workshop/Workshop.kfm
+    world x -45..24  y -45..26  z -2..36  (69 x 71)  above-z3 x -40..22 y -45..22  shapes 2 ['ground', 'workshop'] skipped []
+sea_mill           IMPROVEMENT_SEA_MILL               scale 0.75  Art/Structures/Improvements/WindMill/windmill_mod.nif  bytes 19081  tris 204  kfm Art/Structures/Improvements/WindMill/windmill_mod.kfm
+    world x -24..18  y -18..43  z -21..73  (42 x 60)  above-z3 x -24..17 y -18..10  shapes 2 ['Editable Poly', 'shadow'] skipped []
+tidal              IMPROVEMENT_TIDAL_HARNESS          scale 1.00  Art/Structures/Improvements/Tidal Harness/Tidal.nif  bytes 23075  tris 448  kfm -
+    world x -72..35  y -44..63  z -15..15  (107 x 107)  above-z3 x -71..35 y -44..63  shapes 1 ['Box01'] skipped []
+fishing_boats      IMPROVEMENT_FISHING_BOATS          scale 1.00  Art/Structures/Improvements/Nets/Nets.nif  bytes 39155  tris 366  kfm Art/Structures/Improvements/Nets/Nets.kfm
+    world x -79..70  y -95..67  z -17..38  (149 x 161)  above-z3 x -72..67 y -85..51  shapes 5 ['Boat_Geometry', 'Buoys', 'Editable Poly', 'Editable Poly@#0', 'waves'] skipped []
+lumbermill         IMPROVEMENT_LUMBERMILL             scale 1.00  Art/Structures/Improvements/Lumbermill/Lumbermill.nif  bytes 31778  tris 559  kfm Art/Structures/Improvements/Lumbermill/Lumbermill.kfm
+    world x -62..43  y -59..46  z -7..31  (105 x 106)  above-z3 x -39..21 y -34..25  shapes 10 ['Editable Mesh', 'Editable Mesh@#0', 'Editable Mesh@#1', 'Editable Mesh@#2', 'Editable Mesh@#3', 'Editable Mesh@#4', 'Sphere', 'building'] skipped []
+plantation         IMPROVEMENT_PLANTATION             scale 1.00  Art/Structures/Improvements/Plantation/Plantation.nif  bytes 75005  tris 968  kfm Art/Structures/Improvements/Plantation/Plantation.kfm
+    world x -67..52  y -82..69  z -27..36  (119 x 151)  above-z3 x -44..30 y -29..54  shapes 5 ['Editable Mesh', 'Editable Poly', 'Plane01', 'PlantationHouse', 'TreeCut01'] skipped []
+command_bunker     IMPROVEMENT_COMMAND_BUNKER         scale 1.00  Art/Structures/Improvements/Bunker/Bunker.nif  bytes 11742  tris 209  kfm -
+    world x -38..34  y -38..44  z -7..17  (72 x 82)  above-z3 x -22..20 y -18..31  shapes 2 ['Bunker', 'BunkerShadow'] skipped []
+archaeological     IMPROVEMENT_ARCHEOLOGICAL_SITE     scale 1.00  Art/Structures/Improvements/ForestPreserve/ForestPreserve.nif  bytes 57038  tris 661  kfm Art/Structures/Improvements/ForestPreserve/ForestPreserve.kfm
+    world x -111..59  y -58..86  z -38..35  (170 x 143)  above-z3 x -64..59 y -58..75  shapes 5 ['Plane01', 'Sphere', 'cabin:0', 'cabin:1', 'fence'] skipped []
+core_mine          IMPROVEMENT_CORE_MINE              scale 1.20  Art/Structures/Improvements/Core_Mine/coremine.nif  bytes 16198  tris 265  kfm Art/Structures/Improvements/Mine/Mine_Modern.kfm
+    world x -43..44  y -43..43  z -16..32  (87 x 86)  above-z3 x -38..44 y -42..38  shapes 1 ['Mine'] skipped []
+shaft_mine         IMPROVEMENT_SHAFT_MINE             scale 1.00  Art/Structures/Improvements/Mine/Mine.nif  bytes 48551  tris 424  kfm Art/Structures/Improvements/Mine/Mine.kfm
+    world x -65..55  y -76..52  z -21..26  (120 x 127)  above-z3 x -65..55 y -76..52  shapes 3 ['Ground Plane', 'Mine:0', 'Mine:1'] skipped []
+modern_mine        IMPROVEMENT_MODERN_MINE            scale 1.00  Art/Structures/Improvements/Mine/mine_modern.nif  bytes 37723  tris 374  kfm Art/Structures/Improvements/Mine/Mine.kfm
+    world x -52..40  y -56..36  z -21..22  (92 x 92)  above-z3 x -49..33 y -46..25  shapes 1 ['Mine_Modern'] skipped []
+geothermal         IMPROVEMENT_GEOTHERMAL_FACTORY     scale 0.50  Art/Structures/Improvements/geothermal/geothermal.nif  bytes 38326  tris 1411  kfm -
+    world x -24..39  y -15..45  z -2..80  (63 x 60)  above-z3 x -24..39 y -15..45  shapes 27 ['Box01', 'Box03', 'Box05', 'Box07', 'Box08', 'Box09', 'Box10', 'Box11'] skipped []
+ls_mine_modern     (lsystem)                          scale 1.00  Art/Structures/Improvements/Mine/Mine_Modern.nif  bytes 37723  tris 374  kfm -
+    world x -52..40  y -56..36  z -21..22  (92 x 92)  above-z3 x -49..33 y -46..25  shapes 1 ['Mine_Modern'] skipped []
+ls_mine            (lsystem)                          scale 1.00  Art/Structures/Improvements/Mine/Mine.nif  bytes 48551  tris 424  kfm -
+    world x -65..55  y -76..52  z -21..26  (120 x 127)  above-z3 x -65..55 y -76..52  shapes 3 ['Ground Plane', 'Mine:0', 'Mine:1'] skipped []
+ls_fort            (lsystem)                          scale 1.00  Art/Structures/Improvements/Fort/eu_an_fort.nif  bytes 19220  tris 307  kfm -
+    world x -55..29  y -30..71  z -22..36  (84 x 101)  above-z3 x -44..26 y -27..46  shapes 3 ['Sphere', 'building', 'shadow'] skipped []
+ls_crops_4x4       (lsystem)                          scale 1.00  Art/Structures/Improvements/Farm/crops_w.nif  bytes 5760  tris 106  kfm -
+    world x -67..67  y -67..757  z -0..-0  (133 x 824)  above-z3 flat  shapes 7 ['ground'] skipped []

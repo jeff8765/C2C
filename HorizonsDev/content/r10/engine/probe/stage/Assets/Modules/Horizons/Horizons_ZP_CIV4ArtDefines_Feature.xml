@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Horizons round 10 probe (rebuilt8-gfxprobe), check (g) ONLY: art of the dummy feature FEATURE_HZ_PROBE_WATCHTOWER =
+     the stone watchtower model of ART_DEF_IMPROVEMENT_STONE_WATCHTOWER (fScale 1.2 there). Header and element order as
+     Modules\Horizons\Horizons_AN_CIV4ArtDefines_Feature.xml. STAGED FOR THE PROBE RUN ONLY - delete after the run. -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<FeatureArtInfos>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_HZ_PROBE_WATCHTOWER</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.2</fScale>
+			<fInterfaceScale>0.7</fInterfaceScale>
+			<Button>Art/tower/art/stone_tower.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Structures/Improvements/stone_tower/watchtower_eu.blend.nif</ModelFile>
+						<Connections />
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes />
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/tower/art/stone_tower.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+	</FeatureArtInfos>
+</Civ4ArtDefines>

@@ -1,0 +1,119 @@
+
+# SCAPA_FLOW [WW x68 IMPERIALISM cost 4800 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; Advisor=MILITARY ; ObsoleteTech=T_FUSION ; PrereqTech=T_IMPERIALISM ; GreatPeopleUnitType=UNIT_GREAT_SPY ; iGreatPeopleRateChange=2 ; bWater=1 ; iMinAreaSize=10 ; bNukeImmune=1 ; 
+  iHurryCostModifier=100 ; iConquestProb=100 ; iAirModifier=-25 ; iGlobalWarWearinessModifier=-20 ; HealUnitCombatTypes=((UC_HEALS_AS_NAVAL 10) (UC_HEALS_AS_AIRCRAFT 10)) ; iAllCityDefense=25 ; iAsset=10 ; 
+  CommerceChanges=(0 0 2) ; CommerceChangeDoubleTimes=(0 0 1000) ; PrereqOrBuildings=(DRYDOCK NAVAL_YARD) ; iPrereqPopulation=3 ; PrereqNotInCityBuildings=(PEARL_HARBOR) ; PropertyManipulators=(( P_TOURISM 2)) ; 
+  costmods=3/0/1/1 ; 
+
+# VENETIAN_ARSENAL [WW x51 GUNPOWDER cost 2460 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; Advisor=MILITARY ; PrereqTech=T_GUNPOWDER ; bWater=1 ; iMinAreaSize=10 ; PrereqOrBuildings=(SHIPYARD DRYDOCK NAVAL_YARD) ; ObsoleteTech=T_SCREW_PROPELLER ; GreatPeopleUnitType=UNIT_MERCHANT ; 
+  iGreatPeopleRateChange=2 ; DomainFreeExperiences=((D_SEA 4)) ; FreePromoTypes=((PR_COMBAT1)) ; DomainProductionModifiers=((D_SEA 10)) ; iTradeRouteModifier=50 ; iAsset=13 ; Flavors=((F_GOLD 8) (F_GROWTH 8)) ; 
+  iConquestProb=100 ; iHurryCostModifier=100 ; bNukeImmune=1 ; costmods=3/0/1/1 ; 
+
+# BELL_ROCK_LIGHTHOUSE [WW x58 SEXTANT cost 3210 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; Advisor=CULTURE ; bCenterInCity=1 ; PrereqTech=T_SEXTANT ; iPrereqPopulation=3 ; PrereqOrBuildings=(LIGHTHOUSE OCEAN_ADMINISTRATION) ; iHappiness=1 ; CommerceChanges=(0 0 3) ; 
+  SpecialistCounts=((SP_MERCHANT 1)) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=1 ; iCoastalTradeRoutes=1 ; FreeBuilding=LIGHTHOUSE ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; 
+  PropertyManipulators=(( P_TOURISM 3)) ; bWater=1 ; costmods=2/0/1/1 ; 
+
+# 221B_BAKER_STREET [WW x68 CRIMINOLOGY cost 4800 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; Advisor=ECONOMY ; ObsoleteTech=T_HOMO_SUPERIOR ; PrereqTech=T_CRIMINOLOGY ; FreePromoTypes=((PR_SECURITY2)) ; GreatPeopleUnitType=UNIT_GREAT_DETECTIVE ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; 
+  iHurryCostModifier=100 ; iConquestProb=100 ; iEspionageDefense=25 ; iAsset=10 ; CommerceChanges=(0 0 10 10) ; CommerceChangeDoubleTimes=(0 0 1000) ; CommerceModifiers=(0 0 0 15) ; 
+  PropertyManipulators=(( P_CRIME -100) ( P_TOURISM 4)) ; PrereqOrBuildings=(POLICE_STATION POLICE_PRECINCT SCOTLAND_YARD) ; costmods=0/0/0/1 ; 
+
+# PROPAGANDA_NET [NW x72 PROPAGANDA cost 1900 live=True EARTH] NationalWonders
+  iMaxPlayerInstances=1 ; PrereqTech=T_PROPAGANDA ; PrereqOrBuildings=(MODERN_OFFICES TRADING_POST SHOPPING_DISTRICT) ; PrereqAndCivics=((CIVIC_PROPAGANDA 1)) ; bRequiresActiveCivics=1 ; iHurryCostModifier=100 ; 
+  Advisor=CULTURE ; CommerceChanges=(0 0 0 2) ; iMilitaryProductionModifier=25 ; GreatPeopleUnitType=UNIT_GREAT_SPY ; iGreatPeopleRateChange=2 ; bTeamShare=1 ; GlobalCommerceModifiers=(0 0 0 10) ; 
+  iGlobalWarWearinessModifier=-20 ; iGreatGeneralRateModifier=20 ; iAsset=10 ; Flavors=((F_CULTURE 10)) ; bNukeImmune=1 ; bNeverCapture=1 ; costmods=0/2/0/2 ; 
+
+# HOMELAND_SECURITY_AGENCY [NW x73 FASCISM cost 1980 live=True EARTH] NationalWonders
+  iMaxPlayerInstances=1 ; PrereqTech=T_FASCISM ; PrereqAmountBuildings=((SECURITY_BUREAU 3)) ; PrereqInCityBuildings=(PALACE) ; iHurryCostModifier=100 ; Advisor=MILITARY ; CommerceChanges=(0 0 0 8) ; 
+  CommerceModifiers=(0 0 0 50) ; GlobalCommerceModifiers=(0 0 0 15) ; GreatPeopleUnitType=UNIT_GREAT_SPY ; iGreatPeopleRateChange=2 ; UnitCombatFreeExperiences=((UC_SPY 4)) ; iAsset=5 ; Flavors=((F_ESPIONAGE 10)) ; 
+  bNeverCapture=1 ; bNukeImmune=1 ; bPrereqPower=1 ; costmods=3/0/2/2 ; 
+
+# SECRET_ARMY_BASE [NW x77 BIOLOGICAL_WARFARE cost 2360 live=True EARTH] NationalWonders
+  iMaxPlayerInstances=1 ; PrereqTech=T_BIOLOGICAL_WARFARE ; iPrereqPopulation=3 ; iHurryCostModifier=100 ; Advisor=MILITARY ; CommerceModifiers=(0 0 0 100) ; SpecialistCounts=((SP_SPY 1)) ; 
+  Properties=((P_FLAMMABILITY 20)) ; PropertyManipulators=(( P_CRIME 10)) ; iExperience=2 ; iMilitaryProductionModifier=100 ; iAsset=5 ; Flavors=((F_MILITARY 8) (F_ESPIONAGE 8)) ; bNeverCapture=1 ; costmods=3/1/2/2 ; 
+
+# FORT_KNOX [WW x60 MILITARY_TRADITION cost 3480 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; Advisor=CULTURE ; PrereqTech=T_MILITARY_TRADITION ; iPrereqPopulation=7 ; Bonus=B_GOLD_INGOTS ; PrereqAmountBuildings=((BANK 3)) ; PrereqInCityBuildings=(BANK) ; CommerceChanges=(0 0 2) ; 
+  CommerceChangeDoubleTimes=(0 0 1000) ; GlobalCommerceModifiers=(5) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; iGlobalHurryModifier=-25 ; iAsset=8 ; Flavors=((F_GOLD 10)) ; iConquestProb=100 ; 
+  iHurryCostModifier=50 ; bNukeImmune=1 ; PropertyManipulators=(( P_TOURISM 3)) ; costmods=3/0/1/2 ; 
+
+# ORIENT_EXPRESS [WW x63 RAILROAD cost 3930 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; Advisor=CULTURE ; ObsoleteTech=T_MAGNETIC_LEVITATION ; PrereqTech=T_RAILROAD ; GreatPeopleUnitType=UNIT_GREAT_SPY ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; 
+  iConquestProb=100 ; iForeignTradeRouteModifier=50 ; iAsset=10 ; CommerceChanges=(0 0 8) ; CommerceChangeDoubleTimes=(0 0 1000) ; BuildingHappinessChanges=((RAILROAD_STATION 2) (TELEPORT_BOOTH 2)) ; 
+  PrereqOrBuildings=(RAILROAD_STATION TELEPORT_BOOTH) ; iPrereqPopulation=7 ; GlobalBuildingExtraCommerces=((RAILROAD_STATION (0 0 0 2)) (TELEPORT_BOOTH (0 0 0 2))) ; costmods=3/0/1/1 ; 
+
+# TSUKIJI_FISH_MARKET [WW x68 REFRIGERATION cost 4800 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; Advisor=ECONOMY ; PrereqTech=T_REFRIGERATION ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; bWater=1 ; iMinAreaSize=10 ; bNukeImmune=1 ; iHurryCostModifier=100 ; 
+  iConquestProb=100 ; iForeignTradeRouteModifier=50 ; iAsset=10 ; CommerceChanges=(0 0 4) ; CommerceChangeDoubleTimes=(0 0 1000) ; CommerceModifiers=(12) ; PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT) ; 
+  PropertyManipulators=(( P_TOURISM 4)) ; costmods=2/0/1/1 ; 
+
+# BOMB_SHELTERS [REG x75 FISSION cost 1080 live=True EARTH] Regular
+  Advisor=MILITARY ; PrereqTech=T_FISSION ; Bonus=B_CEMENT ; PrereqBonuses=(B_IRON_WARES B_STEEL_WARES B_TITANIUM_WARES) ; iNukeModifier=-50 ; iAirModifier=-30 ; iAsset=1 ; Flavors=((F_MILITARY 10)) ; iConquestProb=75 ; 
+  bNukeImmune=1 ; costmods=2/1/2/2 ; 
+
+# BUNKER [REG x67 ELECTRICITY cost 770 live=True EARTH] Regular
+  Advisor=MILITARY ; PrereqTech=T_ELECTRICITY ; ObsoleteTech=T_SUPERSTRONG_ALLOYS ; ObsoletesToBuilding=BOMB_SHELTERS ; ReplacementBuildings=(BOMB_SHELTERS) ; Bonus=B_CEMENT ; 
+  PrereqBonuses=(B_IRON_WARES B_STEEL_WARES B_TITANIUM_WARES) ; iAirModifier=-20 ; iAsset=1 ; Flavors=((F_MILITARY 10)) ; iConquestProb=75 ; bNukeImmune=1 ; costmods=1/2/2/2 ; 
+
+# ARTILLERY_BATTERY [REG x69 ARTILLERY cost 830 live=True EARTH] Regular
+  Advisor=MILITARY ; PrereqTech=T_ARTILLERY ; Bonus=B_AMMUNITION ; PrereqBonuses=(B_BRICKS B_CEMENT) ; ObsoleteTech=T_ADVANCED_ROCKETRY ; ObsoletesToBuilding=AUTO_CANNON_BATTERY ; 
+  ReplacementBuildings=(AUTO_CANNON_BATTERY MISSILE_BATTERY RAILGUN_BATTERY LASER_BATTERY ANTI_MATTER_BATTERY) ; CommerceChanges=(-1 0 0 2) ; iDefense=40 ; iBombardDefense=20 ; iDCMAirbombMission=2 ; 
+  iAdjacentDamagePercent=35 ; iLineOfSight=2 ; iLocalDynamicDefense=50 ; iAsset=8 ; iPower=8 ; Flavors=((F_MILITARY 10)) ; iHurryCostModifier=100 ; Properties=((P_FLAMMABILITY 10)) ; PropertyManipulators=(( P_CRIME -7)) ; 
+  costmods=3/1/2/2 ; 
+
+# SIGNALS_INTELLIGENCE_RECEIVERS [REG x90 WAR_SIMULATIONS cost 2105 live=True EARTH] Regular
+  Advisor=MILITARY ; PrereqTech=T_WAR_SIMULATIONS ; TechTypes=(T_CYBERWARFARE) ; bPrereqPower=1 ; Bonus=B_COMPUTERS ; PrereqInCityBuildings=(INTELLIGENCE_AGENCY SECURITY_CENTER) ; 
+  PrereqOrBuildings=(COMMUNICATION_TOWER NETWORK_NODE) ; CommerceChanges=(-10 0 0 5) ; SpecialistCounts=((SP_SPY 1)) ; UnitCombatFreeExperiences=((UC_SPY 1) (UC_LAW_ENFORCEMENT 1)) ; iEspionageDefense=2 ; 
+  iHurryCostModifier=100 ; PropertyManipulators=(( P_CRIME -10)) ; costmods=3/0/2/2 ; 
+
+# INFO_NET [REG x89 KNOWLEDGE_MANAGEMENT cost 2005 live=True EARTH] Regular
+  Advisor=SCIENCE ; PrereqTech=T_KNOWLEDGE_MANAGEMENT ; bPrereqPower=1 ; PrereqAmountBuildings=((COMPUTER_NETWORK 3)) ; PrereqInCityBuildings=(COMPUTER_NETWORK) ; CommerceModifiers=(0 1) ; 
+  SpecialistCounts=((SP_SCIENTIST 1)) ; iExperience=1 ; iAsset=6 ; Flavors=((F_SCIENCE 10) (F_MILITARY 7)) ; iConquestProb=75 ; PropertyManipulators=(( P_EDUCATION 15)) ; costmods=0/0/0/2 ; 
+
+# NATIONAL_WEATHER_SERVICE [NW x70 RADIO cost 1740 live=True EARTH] NationalWonders
+  iMaxPlayerInstances=1 ; PrereqTech=T_RADIO ; TechTypes=(T_METEOROLOGY T_CIVIL_ENGINEERING) ; iPrereqPopulation=7 ; PrereqInCityBuildings=(MODERN_OFFICES) ; 
+  PrereqOrBuildings=(BROADCAST_TOWER COMMUNICATION_TOWER NETWORK_NODE) ; ObsoleteTech=T_WEATHER_CONTROL ; iHurryCostModifier=100 ; Advisor=SCIENCE ; CommerceModifiers=(0 7) ; SpecialistCounts=((SP_SCIENTIST 4)) ; 
+  FreeSpecialistCounts=((SP_SCIENTIST 2)) ; GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=2 ; iAsset=8 ; iPower=10 ; Flavors=((F_SCIENCE 10)) ; bNeverCapture=1 ; bPrereqPower=1 ; costmods=2/0/1/2 ; 
+
+# PRESS_AGENCY [REG x63 JOURNALISM cost 655 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_JOURNALISM ; PrereqOrBuildings=(OFFICIUM MODERN_OFFICES) ; CommerceModifiers=(1 1 1 1) ; iEspionageDefense=2 ; iDCMAirbombMission=2 ; iWarWearinessModifier=-10 ; iAsset=7 ; 
+  Flavors=((F_GOLD 10)) ; iConquestProb=75 ; costmods=2/1/1/1 ; 
+
+# INDUSTRIAL_PARK [REG x68 CIVIL_ENGINEERING cost 800 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_CIVIL_ENGINEERING ; PrereqInCityBuildings=(FACTORY) ; iHealth=-2 ; BonusHealthChanges=((B_OIL -1) (B_COAL -1)) ; SpecialistCounts=((SP_ENGINEER 2)) ; 
+  FreeSpecialistCounts=((SP_ENGINEER 1)) ; iDCMAirbombMission=3 ; iAsset=6 ; iPower=35 ; Flavors=((F_PRODUCTION 10)) ; iConquestProb=75 ; Properties=((P_FLAMMABILITY 20)) ; 
+  PropertyManipulators=(( P_CRIME 5) ( P_AIR_POLLUTION 5) ( P_WATER_POLLUTION 5)) ; costmods=3/0/1/1 ; 
+
+# MODERN_GRANARY [REG x66 AGRICULTURAL_ENGINEERING cost 740 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_AGRICULTURAL_ENGINEERING ; Bonus=B_STEEL_WARES ; PrereqBonuses=(B_CEMENT) ; BonusHealthChanges=((B_CORN 1) (B_RICE 1) (B_WHEAT 1) (B_POTATOES 1) (B_BARLEY 1)) ; 
+  BonusCommercePercentChanges=((B_ALCOHOL (100)) (B_CHEESE (100))) ; iDCMAirbombMission=2 ; iFoodKept=20 ; iAsset=3 ; Flavors=((F_GROWTH 10)) ; iConquestProb=75 ; costmods=2/1/1/1 ; 
+
+# FARM_SUPPLY [REG x56 CHEMISTRY cost 495 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_CHEMISTRY ; ObsoleteTech=T_GAIA_ECOLOGY ; ReplacementBuildings=(FARMSCRAPER_I) ; ObsoletesToBuilding=FARMSCRAPER_I ; PrereqOrImprovement=(IMPROVEMENT_FARM IMPROVEMENT_VERTICAL_FARM) ; 
+  PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT) ; iHealth=1 ; YieldChanges=(3) ; CommerceChanges=(1) ; TechYieldChanges=((T_REFRIGERATION (0 600)) (T_GENE_MANIPULATION (0 800)) (T_LONG_RANGE_FORECASTING (0 700))) ; 
+  BonusHealthChanges=((B_CHEMICALS -1) (B_FERTILIZERS -1)) ; iAsset=6 ; iPower=3 ; Flavors=((F_GOLD 5)) ; PropertyManipulators=(( P_AIR_POLLUTION 1)) ; costmods=2/1/1/1 ; 
+
+# INDUSTRIAL_FARMS [REG x68 ANTIBIOTICS cost 800 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_ANTIBIOTICS ; ObsoleteTech=T_PLANETARY_ECONOMICS ; PrereqInCityBuildings=(FACTORY) ; ReplacementBuildings=(MEAT_INDUSTRY_CONGLOMERATE) ; ObsoletesToBuilding=MEAT_INDUSTRY_CONGLOMERATE ; 
+  ExtraFreeBonuses=((B_BISON 1) (B_BONE 1) (B_CAMEL 1) (B_CARCASS 1) (B_COW 1) (B_DEER 1) (B_DONKEY 1) (B_EGGS 1) (B_ELEPHANTS 1) (B_FEATHERS 1) (B_FISH_OIL 1) (B_FUR 1) (B_HIDE 1) (B_HORSE 1) (B_IVORY 1) (B_KANGAROO 1) (B_LLAMA 1) (B_MAMMOTH 1) (B_MILK 1) (B_OSTRICH_FEATHERS 1) (B_PELTS 1) (B_PIG 1) (B_POULTRY 1) (B_SHEEP 1) (B_WHALE_OIL 1) (B_WOOL 1)) ; 
+  iHappiness=10 ; iHealth=10 ; iStateReligionHappiness=1 ; YieldChanges=(55 50 10) ; CommerceChanges=(85 2 2) ; BonusHealthChanges=((B_GLASSWARE 1)) ; 
+  BonusYieldModifiers=((B_FISH (10)) (B_GRAINS (15)) (B_GRASS (10)) (B_STRAW (10))) ; BonusCommercePercentChanges=((B_COW (100)) (B_HORSE (100)) (B_PIG (100)) (B_SHEEP (100)) (B_WHALE (100))) ; 
+  TechCommerceChanges=((T_TOURISM (5600))) ; costmods=3/2/1/2 ; 
+
+# SUPERMARKET [REG x74 CONSUMERISM cost 1030 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_CONSUMERISM ; ObsoleteTech=T_SMART_DUST ; PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT) ; ReplacementBuildings=(HYPERMARKET) ; ObsoletesToBuilding=HYPERMARKET ; 
+  CommerceChanges=(4 0 4) ; 
+  BonusCommercePercentChanges=((B_FRUIT (100)) (B_VEGETABLES (100)) (B_NUTS (100)) (B_BERRIES (100)) (B_FLOWERS (100)) (B_RAW_FISH (100)) (B_RAW_MEAT (100)) (B_SHELLFISH (100)) (B_BREAD (100)) (B_EGGS (100)) (B_CHEESE (100)) (B_HONEY (100)) (B_ALCOHOL (100)) (B_OLIVE_OIL (100)) (B_DRIED_FRUIT (100)) (B_DRIED_FISH (100)) (B_DRIED_MEAT (100)) (B_LARD (100)) (B_CANDY (100)) (B_ENERGY_DRINK (100)) (B_SODA_POP (100)) (B_POTATO_CHIPS (100)) (B_NUTELLA (100)) (B_CANNED_FOOD (100)) (B_MILK (100))) ; 
+  SpecialistCounts=((SP_MERCHANT 2)) ; iHealth=2 ; iDCMAirbombMission=2 ; iAsset=6 ; Flavors=((F_GROWTH 10)) ; iConquestProb=75 ; costmods=2/1/1/1 ; 
+
+# BROADCAST_TOWER [REG x70 RADIO cost 870 live=True EARTH] Regular
+  Advisor=CULTURE ; PrereqTech=T_RADIO ; ObsoleteTech=T_TERRA_COMPUTER ; ObsoletesToBuilding=COMMUNICATION_TOWER ; Bonus=B_STEEL_WARES ; PrereqBonuses=(B_COPPER_WIRES B_FIBER_OPTIC_CABLES) ; 
+  ReplacementBuildings=(COMMUNICATION_TOWER NETWORK_NODE) ; iHappiness=3 ; CommerceModifiers=(0 0 1) ; BonusHappinessChanges=((B_HIT_MUSICALS 1) (B_HIT_SINGLES 1) (B_HIT_MOVIES 1)) ; SpecialistCounts=((SP_ARTIST 2)) ; 
+  iDCMAirbombMission=2 ; iAsset=5 ; Flavors=((F_CULTURE 10)) ; iConquestProb=75 ; costmods=3/0/2/1 ; 
+
+# LOCAL_RADIO_STATION [REG x70 RADIO cost 870 live=True EARTH] Regular
+  Advisor=CULTURE ; PrereqTech=T_RADIO ; ObsoleteTech=T_CULTURAL_EVOLUTION ; ObsoletesToBuilding=HIGH_T_CULTURAL_ENRICHMENT ; ReplacementBuildings=(HIGH_T_CULTURAL_ENRICHMENT) ; Bonus=B_RADIOS ; 
+  PrereqOrBuildings=(BROADCAST_TOWER COMMUNICATION_TOWER NETWORK_NODE) ; CommerceChanges=(0 0 4) ; BonusCommercePercentChanges=((B_PHONOGRAPHS (0 0 100))) ; BonusHappinessChanges=((B_HIT_SINGLES 1)) ; 
+  SpecialistCounts=((SP_ARTIST 1)) ; iAsset=4 ; Flavors=((F_CULTURE 10) (F_GROWTH 4)) ; iConquestProb=35 ; PropertyManipulators=(( P_EDUCATION 5)) ; costmods=1/2/1/1 ; 

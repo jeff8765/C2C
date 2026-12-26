@@ -1,0 +1,7 @@
+check: rc 0
+apply: rc 0
+placement: python after voyages yes, xml after voyages yes
+apply again: rc 0, unchanged True
+revert: rc 0
+after revert: byte-equal to the copies True; backups left none
+BLOCKS: PASS

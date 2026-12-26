@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, round 11, batch RU: unit art defines. Every model, animation and shadow is a live one; new are the Type and the Button -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- Company Courier: clone of ART_DEF_UNIT_HORSEMAN (model Art/Units/Horseman_Eurasian/Horseman_Eurasian.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_COMPANY_COURIER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_company_courier.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/Units/Horseman_Eurasian/Horseman_Eurasian.nif</NIF>
+			<KFM>Art/Units/Horseman_Eurasian/Horseman_Eurasian.kfm</KFM>
+			<SHADERNIF>Art/Units/Horseman_Eurasian/Horseman_Eurasian_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>HorseBip Spine1</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Propellant Tender: clone of ART_DEF_UNIT_HZ_REPAIR_TENDER (model Art/Units/FinalFrontier_ConstructionShip/ConstructionShip.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_PROPELLANT_TENDER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_propellant_tender.dds</Button>
+			<fScale>0.5</fScale>
+			<fInterfaceScale>0.7</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_ConstructionShip/ConstructionShip.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_ConstructionShip/ConstructionShip.kfm</KFM>
+			<SHADERNIF>Art/Units/FinalFrontier_ConstructionShip/ConstructionShip_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/WorkboatShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>0.2</fBankRate>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_SPACESHIP_FORTIFY</SelectionSound>
+			<ActionSound>AS3D_UN_SPACESHIP_FORTIFY</ActionSound>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

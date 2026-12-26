@@ -1,0 +1,41 @@
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+== Modules\Horizons\Horizons_ZV_CIV4CivicInfos.xml
+  WARN  [CIVIC_HZ_FUNCTIONAL_CITY] iAIWeight 1: use 2 to 10 (it is multiplied by the number of cities)
+  WARN  [CIVIC_HZ_FLEXIBLE_RESPONSE] iAIWeight 1: use 2 to 10 (it is multiplied by the number of cities)
+  WARN  [CIVIC_HZ_LANGUAGE_REVITALIZATION] <CommerceModifiers> value 56 (position 1) is above the sane 10 for a late civic
+  WARN  [CIVIC_HZ_LANGUAGE_REVITALIZATION] <CommerceModifiers> value 57 (position 2) is above the sane 10 for a late civic
+
+---- summary ----
+files: 2  (CivicInfo x1, TEXT x1)
+new buildings: 0 (WW 0, NW 0, regular 0); events: 0; triggers: 0; text keys: 39
+other staged batches read for cross-batch references: 269 (660 Types, 20569 text keys)
+round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 13 (+0 options); technologies in this run: 0
+round 7 note: 224 round-11 technologies from content\r11\TECH_PLAN_R11.tsv
+round 7 note: round 8: 175 technologies from TECH_PLAN_R8.tsv (cost_col; pos = cost_col + 0.5)
+round 14 (round 11 base): judged against the installed game (R11-BASE, hz_refs_r14.json); 112 round-14 planned technologies (techs_r14.tsv); batches ZV; cut-off live column 39; 48 rules (validate_r11.py --rules)
+round 11 note: R11-LANG the ladder after the install (civic@new column=gold/research): NONVERBAL@-1=0/0 NATIVE_LANGUAGE@1=6/6 TRADE_LANGUAGE@25=13/13 INTERPRETERS@29=19/19 HZ_SACRED_LANGUAGE@40=22/23 HZ_VERNACULAR@54=25/26 HZ_STANDARD_TONGUE@69=28/29 HZ_LANGUAGE_ACADEMIES@70=31/32 CODIFIED@88=34/35 HZ_AUXILIARY_LANGUAGE@94=38/38 WORLD_LANGUAGE@103=44/44 HZ_MULTILINGUALISM@109=47/47 HZ_MACHINE_AIDED_TRANSLATION@116=50/50 HZ_PLAIN_LANGUAGE@127=53/53 HZ_LANGUAGE_REVITALIZATION@137=56/57 UNIVERSAL_TRANSLATOR@148=61/61 TELEPATHIC@156=70/70 HZ_HABITAT_CREOLES@170=76/80 XENOSEMIOTIC@176=82/90
+round 11 note: R11-LANG the new grid orders the ladder otherwise than decision 6.4 reads it - values follow positions (SWAP): CIVIC_CODIFIED 34/35, CIVIC_HZ_AUXILIARY_LANGUAGE 38/38
+part A: ERRORS 0, WARNINGS 4
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+round 14 note: R14-RUNGS CIVICOPTION_AGRICULTURE: live 18 + round 14 3 (ZW 1 ZX 2) = 21 of 21
+round 14 note: R14-RUNGS CIVICOPTION_CURRENCY: live 19 + round 14 2 (ZW 1 ZX 1) = 21 of 21
+round 14 note: R14-RUNGS CIVICOPTION_EDUCATION: live 20 + round 14 1 (ZW 1) = 21 of 21
+round 14 note: R14-RUNGS CIVICOPTION_GARBAGE: live 17 + round 14 4 (ZW 2 ZX 2) = 21 of 21
+round 14 note: R14-RUNGS CIVICOPTION_HZ_CITIES: live 11 + round 14 4 (ZV 4) = 15 of 21
+round 14 note: R14-RUNGS CIVICOPTION_HZ_DOCTRINE: live 11 + round 14 4 (ZV 4) = 15 of 21
+round 14 note: R14-RUNGS CIVICOPTION_HZ_FAMILY: live 11 + round 14 4 (ZV 4) = 15 of 21
+round 14 note: R14-RUNGS CIVICOPTION_HZ_FOREIGN: live 14 + round 14 6 (ZW 4 ZX 2) = 20 of 21
+round 14 note: R14-RUNGS CIVICOPTION_HZ_JUSTICE: live 14 + round 14 6 (ZW 3 ZX 3) = 20 of 21
+round 14 note: R14-RUNGS CIVICOPTION_HZ_PURPOSE: live 15 + round 14 5 (ZW 2 ZX 3) = 20 of 21
+round 14 note: R14-RUNGS CIVICOPTION_IMMIGRATION: live 16 + round 14 4 (ZW 2 ZX 2) = 20 of 21
+round 14 note: R14-RUNGS CIVICOPTION_LANGUAGE: live 18 + round 14 1 (ZV 1) = 19 of 21
+round 14 note: R14-RUNGS CIVICOPTION_RELIGION: live 19 + round 14 2 (ZW 1 ZX 1) = 21 of 21
+round 14 note: R14-RUNGS CIVICOPTION_WELFARE: live 19 + round 14 2 (ZW 2) = 21 of 21
+round 14 note: R14-RUNGS CIVICOPTION_WORKFORCE: live 18 + round 14 3 (ZW 2 ZX 1) = 21 of 21
+ERRORS: 0  WARNINGS: 4

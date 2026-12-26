@@ -1,0 +1,312 @@
+kind	type	src	hits	name	tech	weight	events	file
+trigger	EVENTTRIGGER_INDUSTRIAL_ACTION	core	DUST			60	EVENT_INDUSTRIAL_ACTION_1 EVENT_INDUSTRIAL_ACTION_2 EVENT_INDUSTRIAL_ACTION_3	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SILVER_RAIN	core	RAIN			1	EVENT_SILVER_RAIN_1 EVENT_SILVER_RAIN_2 EVENT_SILVER_RAIN_3	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_INDUSTRIAL_ACHIEVEMENT	core	DUST			5000	EVENT_ACHIEVEMENT	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_FOREST_FIRE	core	FOREST_FIRE			8	EVENT_FOREST_FIRE_1 EVENT_FOREST_FIRE_2 EVENT_FOREST_FIRE_3	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_MASSIVE_FOREST_WILDFIRE	core	WILDFIRE			4	EVENT_FOREST_MASSIVE_WILDFIRE_1 EVENT_FOREST_MASSIVE_WILDFIRE_2 EVENT_FOREST_MASSIVE_WILDFIRE_3	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_FAMINE	core	FAMINE			8	EVENT_FAMINE_1 EVENT_FAMINE_2 EVENT_FAMINE_3	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HURRICANE	core	HURRICANE			3	EVENT_HURRICANE_1 EVENT_HURRICANE_2	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_CYCLONE	core	CYCLONE			3	EVENT_CYCLONE_1 EVENT_CYCLONE_2	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_TSUNAMI	core	TSUNAMI			1	EVENT_TSUNAMI_1 EVENT_TSUNAMI_2	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_MONSOON	core	MONSOON			4	EVENT_MONSOON_1 EVENT_MONSOON_2	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SANDSTORM_IMPROVEMENT	core	STORM			30	EVENT_SANDSTORM_11 EVENT_SANDSTORM_12	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_BLIZZARD_IMPROVEMENT	core	BLIZZARD			30	EVENT_BLIZZARD_2 EVENT_BLIZZARD_12	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_BLIZZARD_TRAIL	core	BLIZZARD			30	EVENT_BLIZZARD_1 EVENT_BLIZZARD_3	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_BLIZZARD_PATH	core	BLIZZARD			30	EVENT_BLIZZARD_1 EVENT_BLIZZARD_4	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_BLIZZARD_ROAD	core	BLIZZARD			30	EVENT_BLIZZARD_1 EVENT_BLIZZARD_5	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_BLIZZARD_PAVED_ROAD	core	BLIZZARD			30	EVENT_BLIZZARD_1 EVENT_BLIZZARD_6	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_BLIZZARD_HIGHWAY	core	BLIZZARD			30	EVENT_BLIZZARD_1 EVENT_BLIZZARD_7	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_BLIZZARD_RAILROAD	core	BLIZZARD			30	EVENT_BLIZZARD_1 EVENT_BLIZZARD_8	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_BLIZZARD_ELECTRIC_RAILROAD	core	BLIZZARD			30	EVENT_BLIZZARD_1 EVENT_BLIZZARD_9	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_BLIZZARD_MAGLEV	core	BLIZZARD			30	EVENT_BLIZZARD_1 EVENT_BLIZZARD_10	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_BLIZZARD_JUMPLANE	core	BLIZZARD			30	EVENT_BLIZZARD_1 EVENT_BLIZZARD_11	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_DUSTBOWL	core	DUST			12	EVENT_DUSTBOWL_1 EVENT_DUSTBOWL_2	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_DUSTBOWL_CONT	core	DUST			20	EVENT_DUSTBOWL_1 EVENT_DUSTBOWL_2	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SPOILED_GRAIN	core	RAIN			25	EVENT_SPOILED_GRAIN_1 EVENT_SPOILED_GRAIN_2 EVENT_SPOILED_GRAIN_3	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_INDUSTRIAL_FIRE	core	DUST			5	EVENT_INDUSTRIAL_FIRE_1 EVENT_INDUSTRIAL_FIRE_2	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SANDSTORM_TRAIL	core	STORM			35	EVENT_SANDSTORM_1 EVENT_SANDSTORM_2	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SANDSTORM_PATH	core	STORM			35	EVENT_SANDSTORM_1 EVENT_SANDSTORM_3	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SANDSTORM_ROAD	core	STORM			35	EVENT_SANDSTORM_1 EVENT_SANDSTORM_4	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SANDSTORM_PAVED_ROAD	core	STORM			35	EVENT_SANDSTORM_1 EVENT_SANDSTORM_5	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SANDSTORM_HIGHWAY	core	STORM			35	EVENT_SANDSTORM_1 EVENT_SANDSTORM_6	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SANDSTORM_RAILROAD	core	STORM			35	EVENT_SANDSTORM_1 EVENT_SANDSTORM_7	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SANDSTORM_ELECTRIC_RAILROAD	core	STORM			35	EVENT_SANDSTORM_1 EVENT_SANDSTORM_8	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SANDSTORM_MAGLEV	core	STORM			35	EVENT_SANDSTORM_1 EVENT_SANDSTORM_9	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SANDSTORM_JUMPLANE	core	STORM			35	EVENT_SANDSTORM_1 EVENT_SANDSTORM_10	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_EARTHQUAKE	core	EARTHQUAKE			10	EVENT_EARTHQUAKE_1	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_MAMMOTH_MIGRATION	core	MAMMOTH			1	EVENT_MAMMOTH_MIGRATION_1	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_VOLCANO_ERUPTION_EXTINCT	core	ERUPT VOLCAN			1	EVENT_VOLCANO_ERUPTION	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_VOLCANO_ERUPTION_NEW	core	ERUPT VOLCAN			1	EVENT_VOLCANO_ERUPTION	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_VOLCANO_GOES_EXTINCT	core	VOLCAN			2	EVENT_VOLCANO_EXTINCTION	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_VOLCANO_ERUPTION_DORMANT	core	ERUPT VOLCAN			5	EVENT_VOLCANO_ERUPTION	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_VOLCANO_ERUPTION_ACTIVE	core	ERUPT VOLCAN			10	EVENT_VOLCANO_ERUPTION	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_VOLCANO_GOES_DORMANT	core	VOLCAN			10	EVENT_VOLCANO_SLEEP	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_GLOBALWARMING	core	WARMING			20	EVENT_GLOBALWARMING_1 EVENT_GLOBALWARMING_2	CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_SANDSTORM	core	STORM					CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_BLIZZARD	core	BLIZZARD					CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_AGE_INDUSTRIAL	pack	DUST			-1	EVENT_HZ_AGE_INDUSTRIAL_1 EVENT_HZ_AGE_INDUSTRIAL_2 EVENT_HZ_AGE_INDUSTRIAL_3	Horizons_AA_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_DF_WARN_STORM	pack	STORM			-1	EVENT_HZ_DF_WARN_STORM_1	Horizons_DF_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_DF_TRIAL_STORM	pack	STORM			-1	EVENT_HZ_DF_TRIAL_STORM_1 EVENT_HZ_DF_TRIAL_STORM_2 EVENT_HZ_DF_TRIAL_STORM_3	Horizons_DF_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_DG_MAMMOTH	pack	MAMMOTH			-1	EVENT_HZ_DG_MAMMOTH_1 EVENT_HZ_DG_MAMMOTH_2 EVENT_HZ_DG_MAMMOTH_3	Horizons_DG_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_EA_E01_GOLD_LIKE_DUST	pack	DUST			-1	EVENT_HZ_EA_E01_GOLD_LIKE_DUST_1	Horizons_EA_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_EB_E09_MIDWINTER_GREETINGS	pack	WINTER			-1	EVENT_HZ_EB_E09_MIDWINTER_GREETINGS_1	Horizons_EB_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_EC_E01_ICE_HOUSE_OF_TERQA	pack	ICE_HOUSE			-1	EVENT_HZ_EC_E01_ICE_HOUSE_OF_TERQA_1	Horizons_EC_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_LONG_WINTER	pack	WINTER			20	EVENT_HZ_LONG_WINTER_1 EVENT_HZ_LONG_WINTER_2 EVENT_HZ_LONG_WINTER_3	Horizons_EE_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_CARAVAN_WINTERS	pack	WINTER			10	EVENT_HZ_CARAVAN_WINTERS_1 EVENT_HZ_CARAVAN_WINTERS_2 EVENT_HZ_CARAVAN_WINTERS_3	Horizons_EE_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_EL_DUST_BOWL	pack	DUST			35	EVENT_HZ_EL_DUST_BOWL_1 EVENT_HZ_EL_DUST_BOWL_2 EVENT_HZ_EL_DUST_BOWL_3	Horizons_EL_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_EL_SOUND_BARRIER	pack	BARRIER			35	EVENT_HZ_EL_SOUND_BARRIER_1 EVENT_HZ_EL_SOUND_BARRIER_2 EVENT_HZ_EL_SOUND_BARRIER_3	Horizons_EL_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_MATRIOSHKA_BRAIN	pack	RAIN			-1	EVENT_HZ_MATRIOSHKA_BRAIN_1 EVENT_HZ_MATRIOSHKA_BRAIN_2 EVENT_HZ_MATRIOSHKA_BRAIN_3	Horizons_EV_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_SOLAR_STORM	pack	STORM			75	EVENT_HZ_SOLAR_STORM_1 EVENT_HZ_SOLAR_STORM_2 EVENT_HZ_SOLAR_STORM_3	Horizons_EV_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_MICROMETEOROID_BREACH	pack	METEOR			60	EVENT_HZ_MICROMETEOROID_BREACH_1 EVENT_HZ_MICROMETEOROID_BREACH_2 EVENT_HZ_MICROMETEOROID_BREACH_3	Horizons_EV_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_REGOLITH_DUST	pack	DUST			200	EVENT_HZ_REGOLITH_DUST_1 EVENT_HZ_REGOLITH_DUST_2 EVENT_HZ_REGOLITH_DUST_3	Horizons_EV_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_VENUS_STORM	pack	STORM			50	EVENT_HZ_VENUS_STORM_1 EVENT_HZ_VENUS_STORM_2 EVENT_HZ_VENUS_STORM_3	Horizons_EV_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_TITAN_MONSOON	pack	MONSOON			45	EVENT_HZ_TITAN_MONSOON_1 EVENT_HZ_TITAN_MONSOON_2 EVENT_HZ_TITAN_MONSOON_3	Horizons_EV_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_KE_E01_LAW_OF_THE_DIKE	pack	DIKE			-1	EVENT_HZ_KE_E01_LAW_OF_THE_DIKE_1 EVENT_HZ_KE_E01_LAW_OF_THE_DIKE_2	Horizons_KE_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_KE_E01_HEIGHT_OF_THE_FLOOD	pack	FLOOD			-1	EVENT_HZ_KE_E01_HEIGHT_OF_THE_FLOOD_1 EVENT_HZ_KE_E01_HEIGHT_OF_THE_FLOOD_2	Horizons_KE_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_KE_E02_EMPEROR_DRAINS_A_LAKE	pack	RAIN			-1	EVENT_HZ_KE_E02_EMPEROR_DRAINS_A_LAKE_1 EVENT_HZ_KE_E02_EMPEROR_DRAINS_A_LAKE_2	Horizons_KE_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_KE_E03_ST_ELIZABETHS_FLOOD	pack	FLOOD			-1	EVENT_HZ_KE_E03_ST_ELIZABETHS_FLOOD_1 EVENT_HZ_KE_E03_ST_ELIZABETHS_FLOOD_2	Horizons_KE_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_KE_E06_LEVEES_ONLY	pack	LEVEE			-1	EVENT_HZ_KE_E06_LEVEES_ONLY_1 EVENT_HZ_KE_E06_LEVEES_ONLY_2	Horizons_KE_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_KE_E06_SHIP_IN_THE_DIKE	pack	DIKE			-1	EVENT_HZ_KE_E06_SHIP_IN_THE_DIKE_1 EVENT_HZ_KE_E06_SHIP_IN_THE_DIKE_2	Horizons_KE_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_FIRST_RAIN	pack	RAIN			150	EVENT_HZ_FIRST_RAIN_1 EVENT_HZ_FIRST_RAIN_2 EVENT_HZ_FIRST_RAIN_3	Horizons_OE_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_CISTERN_SCANDAL	pack	CISTERN			150	EVENT_HZ_CISTERN_SCANDAL_1 EVENT_HZ_CISTERN_SCANDAL_2 EVENT_HZ_CISTERN_SCANDAL_3	Horizons_OE_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_ZC_E08_MOONDUST	pack	DUST			-1	EVENT_HZ_ZC_E08_MOONDUST_1 EVENT_HZ_ZC_E08_MOONDUST_2 EVENT_HZ_ZC_E08_MOONDUST_3	Horizons_ZC_CIV4EventTriggerInfos.xml
+trigger	EVENTTRIGGER_HZ_ZG_E03_RAIN_VESSEL	pack	RAIN			-1	EVENT_HZ_ZG_E03_RAIN_VESSEL_1 EVENT_HZ_ZG_E03_RAIN_VESSEL_2 EVENT_HZ_ZG_E03_RAIN_VESSEL_3	Horizons_ZG_CIV4EventTriggerInfos.xml
+event	EVENT_FOREST_FIRE_1	core	FOREST_FIRE	Organize a replanting effort.				CIV4EventInfos.xml
+event	EVENT_FOREST_FIRE_2	core	FOREST_FIRE	Send emissaries to assist the bereaved.				CIV4EventInfos.xml
+event	EVENT_FOREST_FIRE_3	core	FOREST_FIRE	We are too pressed to spare any aid.				CIV4EventInfos.xml
+event	EVENT_FOREST_FIRE_END	core	FOREST_FIRE					CIV4EventInfos.xml
+event	EVENT_FOREST_MASSIVE_WILDFIRE_1	core	WILDFIRE	Do everything we can to stop the wildfire and save the forest.				CIV4EventInfos.xml
+event	EVENT_FOREST_MASSIVE_WILDFIRE_2	core	WILDFIRE	Protect what is most important and let's hope the fire burns itself out.				CIV4EventInfos.xml
+event	EVENT_FOREST_MASSIVE_WILDFIRE_3	core	WILDFIRE	We are too pressed to spare any aid.				CIV4EventInfos.xml
+event	EVENT_FOREST_WILDFIRE_SAVED	core	WILDFIRE	We managed to save the forest.				CIV4EventInfos.xml
+event	EVENT_WILDFIRE_CATCHES_CITY	core	WILDFIRE	Wildfire caught our city.				CIV4EventInfos.xml
+event	EVENT_FAMINE_1	core	FAMINE	We are unable to assist at this time. Send our condolences to their leaders.				CIV4EventInfos.xml
+event	EVENT_FAMINE_2	core	FAMINE	Open the city granaries and send half the stores to our troubled neighbors.				CIV4EventInfos.xml
+event	EVENT_FAMINE_3	core	FAMINE	Send all of the food stores! Spare no expense to aid our friends!				CIV4EventInfos.xml
+event	EVENT_BROTHERS_IN_NEED_4	core	RAIN	Send large herds of war-trained Horses to our brothers.				CIV4EventInfos.xml
+event	EVENT_HURRICANE_1	core	HURRICANE	Buildings have been destroyed.				CIV4EventInfos.xml
+event	EVENT_HURRICANE_2	core	HURRICANE	Citizens have been killed.				CIV4EventInfos.xml
+event	EVENT_CYCLONE_1	core	CYCLONE	Buildings have been destroyed.				CIV4EventInfos.xml
+event	EVENT_CYCLONE_2	core	CYCLONE	Citizens have been killed.				CIV4EventInfos.xml
+event	EVENT_TSUNAMI_1	core	TSUNAMI	The city now lies in ruins. All life has been lost, all property obliterated. Gather the s				CIV4EventInfos.xml
+event	EVENT_TSUNAMI_2	core	TSUNAMI	The city has suffered massive loss of life and property. Recovery will take decades.				CIV4EventInfos.xml
+event	EVENT_MONSOON_1	core	MONSOON	Buildings have been destroyed.				CIV4EventInfos.xml
+event	EVENT_MONSOON_2	core	MONSOON	Citizens have been killed.				CIV4EventInfos.xml
+event	EVENT_BLIZZARD_1	core	BLIZZARD	The rescue and recovery efforts are best handled by the locals.				CIV4EventInfos.xml
+event	EVENT_BLIZZARD_2	core	BLIZZARD	The rescue and recovery efforts are best handled by the locals.				CIV4EventInfos.xml
+event	EVENT_BLIZZARD_3	core	BLIZZARD	Organize and send assistance to help them dig out and to preserve threatened facilities.				CIV4EventInfos.xml
+event	EVENT_BLIZZARD_4	core	BLIZZARD	Organize and send assistance to help them dig out and to preserve threatened facilities.				CIV4EventInfos.xml
+event	EVENT_BLIZZARD_5	core	BLIZZARD	Organize and send assistance to help them dig out and to preserve threatened facilities.				CIV4EventInfos.xml
+event	EVENT_BLIZZARD_6	core	BLIZZARD	Organize and send assistance to help them dig out and to preserve threatened facilities.				CIV4EventInfos.xml
+event	EVENT_BLIZZARD_7	core	BLIZZARD	Organize and send assistance to help them dig out and to preserve threatened facilities.				CIV4EventInfos.xml
+event	EVENT_BLIZZARD_8	core	BLIZZARD	Organize and send assistance to help them dig out and to preserve threatened facilities.				CIV4EventInfos.xml
+event	EVENT_BLIZZARD_9	core	BLIZZARD	Organize and send assistance to help them dig out and to preserve threatened facilities.				CIV4EventInfos.xml
+event	EVENT_BLIZZARD_10	core	BLIZZARD	Organize and send assistance to help them dig out and to preserve threatened facilities.				CIV4EventInfos.xml
+event	EVENT_BLIZZARD_11	core	BLIZZARD	Organize and send assistance to help them dig out and to preserve threatened facilities.				CIV4EventInfos.xml
+event	EVENT_BLIZZARD_12	core	BLIZZARD	Organize and send assistance to help them dig out and to preserve threatened facilities.				CIV4EventInfos.xml
+event	EVENT_DUSTBOWL_1	core	DUST STORM	We need that food. Do whatever it takes to figure out how to mitigate the erosion of the s				CIV4EventInfos.xml
+event	EVENT_DUSTBOWL_2	core	DUST	We cannot afford to spend gold on this problem. Leave the matter to the local authorities.				CIV4EventInfos.xml
+event	EVENT_LEAD_1	core	DUST	This is great. This ore will boost our industry.				CIV4EventInfos.xml
+event	EVENT_TITANIUM_1	core	DUST	This is great. This ore will boost our industry.				CIV4EventInfos.xml
+event	EVENT_IRON_1	core	DUST	This is great. This ore will boost our industry.				CIV4EventInfos.xml
+event	EVENT_BAUXITE_1	core	DUST	This is great. This ore will boost our industry.				CIV4EventInfos.xml
+event	EVENT_COAL_1	core	DUST	This is great. This ore will boost our industry.				CIV4EventInfos.xml
+event	EVENT_STONE_1	core	DUST	This is great. This will boost our industry.				CIV4EventInfos.xml
+event	EVENT_OIL_1	core	DUST	This is great. This will boost our industry.				CIV4EventInfos.xml
+event	EVENT_HORSE_WHISPERING_1	core	RAIN	Horse Whispering[PARAGRAPH:1]You are tasked by your elite trainers to build enough stables				CIV4EventInfos.xml
+event	EVENT_HORSE_WHISPERING_DONE_1	core	RAIN	Use our advantage to immediately train Horse Archers.				CIV4EventInfos.xml
+event	EVENT_HORSE_WHISPERING_DONE_3	core	RAIN	Our horses are trained to be more productive on the farm.				CIV4EventInfos.xml
+event	EVENT_HARBORMASTER_1	core	DUST	The Harbormaster[PARAGRAPH:1]You are tasked by your merchant marine industry to build enou				CIV4EventInfos.xml
+event	EVENT_BEST_DEFENSE_DONE_1	core	RAIN	Use our advantage to help better train our forces.				CIV4EventInfos.xml
+event	EVENT_CRUSADE_DONE_1	core	RAIN	The Holy City needs more protection. Recruit and train capable units from among the faithf				CIV4EventInfos.xml
+event	EVENT_MIRACLE_2	core	RAIN	We should hire and train some of the pilgrims as missionaries.				CIV4EventInfos.xml
+event	EVENT_HIGH_WARLORD_2	core	RAIN	Excellent! Have him train Pikeman units for us.				CIV4EventInfos.xml
+event	EVENT_HIGH_WARLORD_3	core	RAIN	Superb! Have all our military recruits in that city undergo a training regimen at the new 				CIV4EventInfos.xml
+event	EVENT_SPOILED_GRAIN_1	core	RAIN	That sounds like bad news, but what can we do? Nothing.				CIV4EventInfos.xml
+event	EVENT_SPOILED_GRAIN_2	core	RAIN	Pay to have the lost grain replaced.				CIV4EventInfos.xml
+event	EVENT_SPOILED_GRAIN_3	core	RAIN	Buy some food just to make sure people don't starve.				CIV4EventInfos.xml
+event	EVENT_INDUSTRIAL_FIRE_1	core	DUST	Emphasize improved safety so that this particular type of accident should never happen aga				CIV4EventInfos.xml
+event	EVENT_INDUSTRIAL_FIRE_2	core	DUST	Fund an emergency rebuilding effort.				CIV4EventInfos.xml
+event	EVENT_GREED_DONE_1	core	RAIN	Recruit and train units that take advantage of our new resources.				CIV4EventInfos.xml
+event	EVENT_WAR_CHARIOTS_1	core	RAIN	War Chariots[PARAGRAPH:1]You are tasked by your military leaders to train a sizable force 				CIV4EventInfos.xml
+event	EVENT_WAR_CHARIOTS_DONE_1	core	RAIN	With such a large force of chariots working together, additional training for these units 				CIV4EventInfos.xml
+event	EVENT_ELITE_SWORDS_1	core	RAIN	Elite Swordsmen[PARAGRAPH:1]You are tasked by your military leaders to train a sizable for				CIV4EventInfos.xml
+event	EVENT_ELITE_SWORDS_DONE_1	core	RAIN	With such a large force of Swordsmen working together, additional training for these units				CIV4EventInfos.xml
+event	EVENT_ELITE_SWORDS_DONE_2	core	RAIN	Our monarch will establish an institution that will enable current and future troops to ob				CIV4EventInfos.xml
+event	EVENT_WARSHIPS_DONE_1	core	RAIN	With such a large fleet of warships, additional training for the crews can be achieved.				CIV4EventInfos.xml
+event	EVENT_GUNS_BUTTER_1	core	RAIN	Guns Not Butter[PARAGRAPH:1]You are tasked by your military leaders to train a sizable for				CIV4EventInfos.xml
+event	EVENT_GUNS_BUTTER_DONE_1	core	RAIN	With such a large force of musketmen working together, additional training for these units				CIV4EventInfos.xml
+event	EVENT_NOBLE_KNIGHTS_1	core	RAIN	Noble Knights[PARAGRAPH:1]You are tasked by the mandate of your people to train a sizable 				CIV4EventInfos.xml
+event	EVENT_NOBLE_KNIGHTS_DONE_1	core	RAIN	With such a large force of Knights working together, additional training for these units c				CIV4EventInfos.xml
+event	EVENT_OVERWHELM_DONE_1	core	RAIN	Take advantage of our momentum to provide additional training for these crews. Prepare the				CIV4EventInfos.xml
+event	EVENT_ROGUE_STATION_1	core	DUST	Send a black op's group to destroy the radio tower, we can blame it on an industrial accid				CIV4EventInfos.xml
+event	EVENT_INDUSTRIAL_ACTION_1	core	DUST	Arrest the labor agitators and order the workers to return to their jobs. Use force if nec				CIV4EventInfos.xml
+event	EVENT_INDUSTRIAL_ACTION_2	core	DUST	Appoint a mediator to assist the two sides in coming to an agreement, but otherwise stay o				CIV4EventInfos.xml
+event	EVENT_INDUSTRIAL_ACTION_3	core	DUST	The workers' demands are just. Agree to shorter hours and a pay increase if they will retu				CIV4EventInfos.xml
+event	EVENT_INDUSTRIAL_ACTION_4	core	DUST	%s1_civ_adjective Army opens fire on strikers in %s2_city! Factory destroyed in pitched ba				CIV4EventInfos.xml
+event	EVENT_INDUSTRIAL_ACTION_5	core	DUST	Labor negotiations in %s2_city drag on. Union leaders vow to continue strike "for as long 				CIV4EventInfos.xml
+event	EVENT_SANDSTORM_1	core	STORM	We will have to send workers to repair them at a later time.				CIV4EventInfos.xml
+event	EVENT_SANDSTORM_2	core	STORM	Dispatch emergency crews to repair the damage, without heed to cost.				CIV4EventInfos.xml
+event	EVENT_SANDSTORM_3	core	STORM	Dispatch emergency crews to repair the damage, without heed to cost.				CIV4EventInfos.xml
+event	EVENT_SANDSTORM_4	core	STORM	Dispatch emergency crews to repair the damage, without heed to cost.				CIV4EventInfos.xml
+event	EVENT_SANDSTORM_5	core	STORM	Dispatch emergency crews to repair the damage, without heed to cost.				CIV4EventInfos.xml
+event	EVENT_SANDSTORM_6	core	STORM	Dispatch emergency crews to repair the damage, without heed to cost.				CIV4EventInfos.xml
+event	EVENT_SANDSTORM_7	core	STORM	Dispatch emergency crews to repair the damage, without heed to cost.				CIV4EventInfos.xml
+event	EVENT_SANDSTORM_8	core	STORM	Dispatch emergency crews to repair the damage, without heed to cost.				CIV4EventInfos.xml
+event	EVENT_SANDSTORM_9	core	STORM	Dispatch emergency crews to repair the damage, without heed to cost.				CIV4EventInfos.xml
+event	EVENT_SANDSTORM_10	core	STORM	Dispatch emergency crews to repair the damage, without heed to cost.				CIV4EventInfos.xml
+event	EVENT_SANDSTORM_11	core	STORM	We will have to send workers to repair them at a later time.				CIV4EventInfos.xml
+event	EVENT_SANDSTORM_12	core	STORM	Dispatch emergency crews to repair the damage, without heed to cost.				CIV4EventInfos.xml
+event	EVENT_EARTHQUAKE_1	core	EARTHQUAKE	Send what aid we can to the survivors.				CIV4EventInfos.xml
+event	EVENT_SILVER_RAIN_1	core	RAIN	We need to deploy military forces to this area immediately!				CIV4EventInfos.xml
+event	EVENT_SILVER_RAIN_2	core	RAIN	Use any resources available and upgrade the nanites' software so that we gain control back				CIV4EventInfos.xml
+event	EVENT_SILVER_RAIN_3	core	RAIN	We could try nuking those clouds. Electromagnetic pulse should shut down the nanobots.				CIV4EventInfos.xml
+event	EVENT_MAMMOTH_MIGRATION_1	core	MAMMOTH	Excellent, our hunters will be overjoyed!				CIV4EventInfos.xml
+event	EVENT_VOLCANO_EXTINCTION	core	VOLCAN	At long last this volcano seems to have become extinct.				CIV4EventInfos.xml
+event	EVENT_VOLCANO_ERUPTION	core	ERUPT VOLCAN	A volcano eruption has destroyed much of its vicinity!				CIV4EventInfos.xml
+event	EVENT_VOLCANO_SLEEP	core	VOLCAN	This volcano has quieted down.				CIV4EventInfos.xml
+event	EVENT_GLOBALWARMING_1	core	WARMING	Ice caps are melting, deserts are spreading. We need to reign in our pollution!				CIV4EventInfos.xml
+event	EVENT_GLOBALWARMING_2	core	WARMING	Invest tons of money to reverse this at any cost.				CIV4EventInfos.xml
+event	EVENT_DINO_ATTACK_1	core	ARK	Offer compensation to the affected families and conduct a safety audit of the park.				CIV4EventInfos.xml
+event	EVENT_HZ_AGE_INDUSTRIAL_1	pack	DUST	Fire the boilers: +10 percent production in every city.				Horizons_AA_CIV4EventInfos.xml
+event	EVENT_HZ_AGE_INDUSTRIAL_2	pack	DUST	Clean the water and the streets: +2 health in every city.				Horizons_AA_CIV4EventInfos.xml
+event	EVENT_HZ_AGE_INDUSTRIAL_3	pack	DUST	Open the exchange and the banks: +10 percent gold in every city.				Horizons_AA_CIV4EventInfos.xml
+event	EVENT_HZ_AO_SEEDS_RETURNED_2	pack	RAIN	Grow a second copy of every strain before sending.				Horizons_AO_CIV4EventInfos.xml
+event	EVENT_HZ_AO_SEEDS_RETURNED_3	pack	_ARK	Make the young seed-keeper who found them master of the ark.				Horizons_AO_CIV4EventInfos.xml
+event	EVENT_HZ_AV_EREBUS_3	pack	SNOW VOLCAN	Leave the volcano to the instruments and the snow.				Horizons_AV_CIV4EventInfos.xml
+event	EVENT_HZ_AV_MAXWELL_MONTES_1	pack	FROST	Leave the summit frost undisturbed and simply watch it.				Horizons_AW_CIV4EventInfos.xml
+event	EVENT_HZ_AV_MAXWELL_MONTES_2	pack	FROST	Send hardened landers up the slopes to sample the metal frost.				Horizons_AW_CIV4EventInfos.xml
+event	EVENT_HZ_AV_OLYMPUS_MONS_1	pack	ARK	Make the whole mountain a park, with one trail to the caldera.				Horizons_AW_CIV4EventInfos.xml
+event	EVENT_HZ_AV_TIGER_STRIPES_3	pack	SNOW	Gather the fresh snow that falls back from the jets.				Horizons_AW_CIV4EventInfos.xml
+event	EVENT_HZ_AV_GREAT_DARK_SPOT_1	pack	STORM	Keep a quiet watch, and let a child name the next storm.				Horizons_AW_CIV4EventInfos.xml
+event	EVENT_HZ_AV_GREAT_DARK_SPOT_3	pack	STORM	Sell storm-watching voyages along the dark ovals.				Horizons_AW_CIV4EventInfos.xml
+event	EVENT_HZ_AV_TRITON_GEYSERS_2	pack	ERUPT	Plant instruments beside every vent and time each eruption.				Horizons_AW_CIV4EventInfos.xml
+event	EVENT_HZ_AV_ARROKOTH_2	pack	RAIN	Study it grain by grain. It remembers how worlds are born.				Horizons_AW_CIV4EventInfos.xml
+event	EVENT_HZ_DC_CHARTER_RATIFIED_3	pack	RAIN	Train the first judges of the Charter.				Horizons_DC_CIV4EventInfos.xml
+event	EVENT_HZ_DF_WARN_STORM_1	pack	STORM	Ready the spare transformers, and watch the Sun.				Horizons_DF_CIV4EventInfos.xml
+event	EVENT_HZ_DF_TRIAL_STORM_1	pack	STORM	We were ready - the forecast came in time, and the grid was shut down safely.				Horizons_DF_CIV4EventInfos.xml
+event	EVENT_HZ_DF_TRIAL_STORM_2	pack	STORM	Whatever it takes - spare transformers and crews from every province.				Horizons_DF_CIV4EventInfos.xml
+event	EVENT_HZ_DF_TRIAL_STORM_3	pack	STORM	Endure it - sit out the blackout and rebuild.				Horizons_DF_CIV4EventInfos.xml
+event	EVENT_HZ_DF_TRIAL_TIPPING_1	pack	WARMING	We were ready - the granaries were full, and the brakes on warming already applied.				Horizons_DF_CIV4EventInfos.xml
+event	EVENT_HZ_DF_TRIAL_REPLICATOR_1	pack	RAIN	We were ready - the safeguards held, and the strain dies when its signal stops.				Horizons_DF_CIV4EventInfos.xml
+event	EVENT_HZ_DG_LIVING_WORLDS_2	pack	RAIN	Train a new generation of planetary gardeners.				Horizons_DG_CIV4EventInfos.xml
+event	EVENT_HZ_DG_MAMMOTH_1	pack	MAMMOTH	Keep the herds' paths secret and leave them in peace.				Horizons_DG_CIV4EventInfos.xml
+event	EVENT_HZ_DG_MAMMOTH_2	pack	MAMMOTH	Open the reserve to visitors for one summer each year.				Horizons_DG_CIV4EventInfos.xml
+event	EVENT_HZ_DG_MAMMOTH_3	pack	MAMMOTH	Let the children name the first calf born in the reserve.				Horizons_DG_CIV4EventInfos.xml
+event	EVENT_HZ_DK_ALL_WHO_LIVED_2	pack	RAIN	Train more readers to fill the empty pages.				Horizons_DK_CIV4EventInfos.xml
+event	EVENT_HZ_DS_POWER_GRID_3	pack	RAIN	Train a corps of beam engineers.				Horizons_DS_CIV4EventInfos.xml
+event	EVENT_HZ_EA_E01_GOLD_LIKE_DUST_1	pack	DUST	Answer him politely, and keep the solid gold at home.				Horizons_EA_CIV4EventInfos.xml
+event	EVENT_HZ_EA_E08_SHIFT_ON_THE_MOON_1	pack	RAIN	Train the operators in patience.				Horizons_EA_CIV4EventInfos.xml
+event	EVENT_HZ_EB_E06_HALIBUT_TREATY_1	pack	WINTER	Close the grounds in winter, and let the stock grow back.				Horizons_EB_CIV4EventInfos.xml
+event	EVENT_HZ_EB_E07_NEUTRINO_ALERT_1	pack	RAIN	Train our astronomers to answer every alert.				Horizons_EB_CIV4EventInfos.xml
+event	EVENT_HZ_EB_E09_MIDWINTER_GREETINGS_1	pack	WINTER	Send the greetings and hold the midwinter feast.				Horizons_EB_CIV4EventInfos.xml
+event	EVENT_HZ_EC_E01_ICE_HOUSE_OF_TERQA_1	pack	ICE_HOUSE	Serve the court cool drinks all summer.				Horizons_EC_CIV4EventInfos.xml
+event	EVENT_HZ_LONG_WINTER_1	pack	WINTER	Drive the whole herd into the ravine.				Horizons_EE_CIV4EventInfos.xml
+event	EVENT_HZ_LONG_WINTER_2	pack	WINTER	Take only the old and the lame, as Ama teaches.				Horizons_EE_CIV4EventInfos.xml
+event	EVENT_HZ_LONG_WINTER_3	pack	WINTER	Follow the herd when the thaw comes, and learn its paths.				Horizons_EE_CIV4EventInfos.xml
+event	EVENT_HZ_CHRONICLE_STANDING_STONE_1	pack	WINTER	Gather every band at the stone for midwinter.				Horizons_EE_CIV4EventInfos.xml
+event	EVENT_HZ_CARAVAN_WINTERS_1	pack	WINTER	Let them stay, at a price.				Horizons_EE_CIV4EventInfos.xml
+event	EVENT_HZ_CARAVAN_WINTERS_2	pack	WINTER	Feast them as guests, and hear their stories.				Horizons_EE_CIV4EventInfos.xml
+event	EVENT_HZ_CARAVAN_WINTERS_3	pack	WINTER	Buy their donkeys and hire their guide.				Horizons_EE_CIV4EventInfos.xml
+event	EVENT_HZ_PLAGUE_SHIP_2	pack	RAIN	Let them land. We need the grain.				Horizons_EE_CIV4EventInfos.xml
+event	EVENT_HZ_PLAGUE_SHIP_3	pack	RAIN	Hold the ship offshore and buy the grain by boat.				Horizons_EE_CIV4EventInfos.xml
+event	EVENT_HZ_EL_DUST_BOWL_1	pack	DUST	Plant shelterbelts and pay farmers to rest the land.				Horizons_EL_CIV4EventInfos.xml
+event	EVENT_HZ_EL_DUST_BOWL_2	pack	DUST	Keep ploughing. Wheat has never sold higher.				Horizons_EL_CIV4EventInfos.xml
+event	EVENT_HZ_EL_DUST_BOWL_3	pack	DUST	Let the worst fields go back to grass.				Horizons_EL_CIV4EventInfos.xml
+event	EVENT_HZ_EL_DUST_BOWL_4	pack	BLIZZARD DUST	A black blizzard buries the farms.				Horizons_EL_CIV4EventInfos.xml
+event	EVENT_HZ_EL_SOUND_BARRIER_1	pack	BARRIER	Fly it in public and let the nation watch.				Horizons_EL_CIV4EventInfos.xml
+event	EVENT_HZ_EL_SOUND_BARRIER_2	pack	BARRIER	Fly it in secret for the general staff.				Horizons_EL_CIV4EventInfos.xml
+event	EVENT_HZ_EL_SOUND_BARRIER_3	pack	BARRIER	Sell the flight data to the aircraft makers.				Horizons_EL_CIV4EventInfos.xml
+event	EVENT_HZ_EL_BOOK_OF_LIFE_3	pack	DUST	License the data to the medical industry.				Horizons_EL_CIV4EventInfos.xml
+event	EVENT_HZ_FIRST_TITAN_COLONY_3	pack	CARBON	Sign the first hydrocarbon contracts.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_MATRIOSHKA_BRAIN_1	pack	RAIN	Ask it the questions we never could answer.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_MATRIOSHKA_BRAIN_2	pack	RAIN	Let it dream, and publish what it dreams.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_MATRIOSHKA_BRAIN_3	pack	RAIN	Invite our finest minds to work beside it.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_SOLAR_STORM_1	pack	STORM	Everyone to the shelters. The work can wait.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_SOLAR_STORM_2	pack	STORM	Keep working. These forecasts are wrong as often as right.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_SOLAR_STORM_3	pack	STORM	Raise the magnetic shields and let the people watch the aurora.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_SOLAR_STORM_4	pack	STORM	The storm strikes the unsheltered crews.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_MICROMETEOROID_BREACH_1	pack	METEOR	Seal the doors now. We cannot lose the whole section.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_MICROMETEOROID_BREACH_2	pack	METEOR	Send the repair crews in at once, whatever it costs.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_MICROMETEOROID_BREACH_3	pack	METEOR	Clear the section and mend it properly.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_HYDROPONICS_BLIGHT_3	pack	RAIN	Let the gene laboratory release its untested resistant strain.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_HYDROPONICS_BLIGHT_4	pack	RAIN	The resistant strain fails.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_REGOLITH_DUST_1	pack	DUST	Build electrostatic airlocks and a proper dust clinic.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_REGOLITH_DUST_2	pack	DUST	Send the worst cases home to Earth and work short-handed.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_REGOLITH_DUST_3	pack	DUST	Dust is the price of the Moon. Carry on.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_PLUME_SAMPLES_3	pack	DUST	License the new chemistry to our industries.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_VENUS_STORM_1	pack	STORM WEATHER	Vent ballast and climb above the weather.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_VENUS_STORM_2	pack	STORM	Hold station and pay the riggers to keep the envelope whole.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_VENUS_STORM_3	pack	STORM	Stay low and run every wind turbine at full power.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_VENUS_STORM_4	pack	STORM	The storm tears the envelope.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_TITAN_MONSOON_1	pack	MONSOON	Wait for clear air and live on short rations.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_TITAN_MONSOON_2	pack	FLOOD MONSOON	Raise the pads above the flood, whatever it costs.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_TITAN_MONSOON_3	pack	MONSOON	All hands to the pumps. Fill every tank we own.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_JOVIAN_RADIATION_1	pack	STORM	Everyone under cover until the storm has passed.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_JOVIAN_RADIATION_3	pack	STORM	Trust the nanoshields, run out the tethers and drink the storm.				Horizons_EV_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E01_DAM_THAT_DID_NOT_HOLD_2	pack	FLOOD	Leave the wadi its floods, and dig basins below it.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E01_LAW_OF_THE_DIKE_1	pack	DIKE	Carve the law in stone at the head of the canal.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E01_LAW_OF_THE_DIKE_2	pack	DIKE	Fine the careless, and keep the canals full.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E01_HEIGHT_OF_THE_FLOOD_1	pack	FLOOD	Set the tax by the mark the water reached.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E01_HEIGHT_OF_THE_FLOOD_2	pack	FLOOD	Open the granaries in a year of a low flood.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E02_EMPEROR_DRAINS_A_LAKE_1	pack	RAIN	Deepen the tunnel, and open it again.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E02_EMPEROR_DRAINS_A_LAKE_2	pack	RAIN	Farm the shore the water has already left.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E03_ST_ELIZABETHS_FLOOD_1	pack	DIKE FLOOD STORM	Rebuild the broken dikes before the next storm.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E03_ST_ELIZABETHS_FLOOD_2	pack	DIKE FLOOD	Let every landholder pay his share to a dike board.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E04_CONFINE_THE_CURRENT_1	pack	DIKE	Narrow the dikes, and let the current dig.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E04_FEN_TIGERS_2	pack	RAIN	Guard the drains, and let the Adventurers sell the land.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E04_SEVEN_LOCKS_OF_ROGNY_2	pack	RAIN	Charge the grain barges a toll for the locks.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E05_POST_AT_HOLME_FEN_1	pack	RAIN	Keep draining; the land is good while it lasts.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E06_LEVEES_ONLY_1	pack	FLOOD LEVEE	Give the river room: floodways and spillways.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E06_LEVEES_ONLY_2	pack	LEVEE	Raise the levees once more, and save the rest.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E06_SHIP_IN_THE_DIKE_1	pack	DIKE	Close the sea arms, and shorten the coast.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E06_SHIP_IN_THE_DIKE_2	pack	DIKE	Honour the crew of the ship and the volunteers on the dike.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E07_ROOM_FOR_THE_RIVER_1	pack	DIKE FLOOD	Move the dike back, and give the river its floodplain.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_KE_E07_ROOM_FOR_THE_RIVER_2	pack	DIKE	Raise the dike once more.				Horizons_KE_CIV4EventInfos.xml
+event	EVENT_HZ_FIRST_RAIN_1	pack	RAIN	Let it rain. Declare a holiday and let the people stand in it.				Horizons_OE_CIV4EventInfos.xml
+event	EVENT_HZ_FIRST_RAIN_2	pack	CLIMATE RAIN	Teach the climate engineers to schedule rain for the farms.				Horizons_OE_CIV4EventInfos.xml
+event	EVENT_HZ_FIRST_RAIN_3	pack	RAIN	Sell rain-day passages to tourists from Earth.				Horizons_OE_CIV4EventInfos.xml
+event	EVENT_HZ_CISTERN_SCANDAL_1	pack	CISTERN	Hold a public trial and print every name.				Horizons_OE_CIV4EventInfos.xml
+event	EVENT_HZ_CISTERN_SCANDAL_2	pack	CISTERN	Repay every ward in water, out of the treasury.				Horizons_OE_CIV4EventInfos.xml
+event	EVENT_HZ_CISTERN_SCANDAL_3	pack	CISTERN	Hush it up, and quietly sell the spare rights to the hotels.				Horizons_OE_CIV4EventInfos.xml
+event	EVENT_HZ_FLAWLESS_FIBER_3	pack	DUST	Sell the first spools to the industrial houses.				Horizons_OE_CIV4EventInfos.xml
+event	EVENT_HZ_QA_STOMACH_BAG_3	pack	WINTER	Make more on purpose and keep it for the winter.				Horizons_QA_CIV4EventInfos.xml
+event	EVENT_HZ_SA_LIBRARY_C1_1	pack	FLOOD	Keep the tablet of the great flood in the archive, for all to read.				Horizons_SA_CIV4EventInfos.xml
+event	EVENT_HZ_SA_FLIGHT_C6_2	pack	RAIN	Train two great engineers to design the wings of the future.				Horizons_SA_CIV4EventInfos.xml
+event	EVENT_HZ_SB_SILK_C5_3	pack	RAIN	Retrain the dockers to run the cranes.				Horizons_SB_CIV4EventInfos.xml
+event	EVENT_HZ_SB_MAP_Q5	pack	CLIMATE	The Map (5 of 6): The Whole Earth From Orbit[PARAGRAPH:1]Know Satellites, and own at least				Horizons_SB_CIV4EventInfos.xml
+event	EVENT_HZ_SB_MAP_C5_1	pack	RAIN	Train a new generation of map-makers to read the images.				Horizons_SB_CIV4EventInfos.xml
+event	EVENT_HZ_SB_MAP_Q6	pack	CLIMATE DUST	The Map (6 of 6): Every World Mapped[PARAGRAPH:1]Know Kuiper Belt Exploration, and have a 				Horizons_SB_CIV4EventInfos.xml
+event	EVENT_HZ_SB_HEAL_C1_2	pack	RAIN	Train a physician to serve the whole kingdom.				Horizons_SB_CIV4EventInfos.xml
+event	EVENT_HZ_SB_HEAL_C1_3	pack	RAIN	Dig clean wells and drains in every quarter of the city.				Horizons_SB_CIV4EventInfos.xml
+event	EVENT_HZ_SB_HEAL_C3_3	pack	RAIN	Send for a physician trained in the Canon.				Horizons_SB_CIV4EventInfos.xml
+event	EVENT_HZ_SB_HEAL_C4_2	pack	RAIN	Train vaccinators, and send them across the ocean with the vaccine.				Horizons_SB_CIV4EventInfos.xml
+event	EVENT_HZ_SR_AROUND_THE_WORLD_QUEST	pack	CLIMATE	Around the World against the Clock[PARAGRAPH:1]Be the first civilization that knows Railro				Horizons_SR_CIV4EventInfos.xml
+event	EVENT_HZ_SR_SOUTH_POLE_OPEN	pack	RAIN	Train the dogs, wax the skis, and sail for the ice.				Horizons_SR_CIV4EventInfos.xml
+event	EVENT_HZ_SR_SOUTH_POLE_QUEST	pack	RAIN	The Race to the Pole[PARAGRAPH:1]Be the first civilization to have an explorer stand on ic				Horizons_SR_CIV4EventInfos.xml
+event	EVENT_HZ_SR_EVEREST_QUEST	pack	PERMAFROST RAIN TUNDRA	The Summit of the World[PARAGRAPH:1]Be the first civilization to put a climber on a summit				Horizons_SR_CIV4EventInfos.xml
+event	EVENT_HZ_SR_TITAN_SEAS_QUEST	pack	_ARK	The Seas of Titan[PARAGRAPH:1]Space maps only: the race opens for a civilization when it o				Horizons_SR_CIV4EventInfos.xml
+event	EVENT_HZ_SR_OORT_CLOUD_QUEST	pack	_ARK	To the Oort Cloud[PARAGRAPH:1]Space maps only: the race opens for a civilization when it o				Horizons_SR_CIV4EventInfos.xml
+event	EVENT_HZ_ZA_E08_CUBIC_MILLIMETRE_1	pack	RAIN	Fund the mapping of a whole brain.				Horizons_ZA_CIV4EventInfos.xml
+event	EVENT_HZ_ZB_E02_CITIZENS_ALL_3	pack	RAIN	Train advocates to explain the law to the new citizens.				Horizons_ZB_CIV4EventInfos.xml
+event	EVENT_HZ_ZB_E06_AFTER_SCHOOL_HOURS_2	pack	RAIN	Pass the law, and train inspectors to enforce it.				Horizons_ZB_CIV4EventInfos.xml
+event	EVENT_HZ_ZB_E06_SEED_CONVOY_2	pack	RAIN	Sow test plots first, and train the farmers.				Horizons_ZB_CIV4EventInfos.xml
+event	EVENT_HZ_ZC_E08_STONE_FROM_AIR_2	pack	CARBON	Sell the buried carbon as credits.				Horizons_ZC_CIV4EventInfos.xml
+event	EVENT_HZ_ZC_E08_MOONDUST_1	pack	DUST	Build suit-ports, so the suits never come inside.				Horizons_ZC_CIV4EventInfos.xml
+event	EVENT_HZ_ZC_E08_MOONDUST_2	pack	DUST	Melt the paths and landing pads into glass.				Horizons_ZC_CIV4EventInfos.xml
+event	EVENT_HZ_ZC_E08_MOONDUST_3	pack	DUST	Sell the oxygen to every ship that fuels here.				Horizons_ZC_CIV4EventInfos.xml
+event	EVENT_HZ_ZC_E09_COMET_PERFUME_1	pack	RESERVOIR	Scrub out the poisons and fill the reservoirs.				Horizons_ZC_CIV4EventInfos.xml
+event	EVENT_HZ_ZC_E09_COMET_PERFUME_2	pack	CARBON	Sell the ammonia and the carbon to the farms sunward.				Horizons_ZC_CIV4EventInfos.xml
+event	EVENT_HZ_ZD_E01_GAMES_AGAINST_HUNGER_2	pack	RAIN	Sell balls and dice to the neighbours for grain.				Horizons_ZD_CIV4EventInfos.xml
+event	EVENT_HZ_ZE_E06_NOT_AT_OPENING_1	pack	RAIN	Put both their names on the first train.				Horizons_ZE_CIV4EventInfos.xml
+event	EVENT_HZ_ZE_E06_NOT_AT_OPENING_2	pack	RAIN	Run extra trains for the crowds.				Horizons_ZE_CIV4EventInfos.xml
+event	EVENT_HZ_ZE_E06_NOT_AT_OPENING_3	pack	RAIN	Invite the two old men to ride the train tomorrow.				Horizons_ZE_CIV4EventInfos.xml
+event	EVENT_HZ_ZE_E06_AIRBOAT_TICKET_3	pack	RAIN	Train young mechanics to keep the flying boats running.				Horizons_ZE_CIV4EventInfos.xml
+event	EVENT_HZ_ZE_E08_NEVER_EMPTY_2	pack	RAIN	Train more builders for the next station.				Horizons_ZE_CIV4EventInfos.xml
+event	EVENT_HZ_ZF_E10_LIFE_ON_MARS_1	pack	WARMING	Halt the warming until we know what it is.				Horizons_ZF_CIV4EventInfos.xml
+event	EVENT_HZ_ZG_E03_RAIN_VESSEL_1	pack	RAIN	Send a gauge to every district, and keep the records.				Horizons_ZG_CIV4EventInfos.xml
+event	EVENT_HZ_ZG_E03_RAIN_VESSEL_2	pack	RAIN	Assess each district's harvest tax by the rain it had.				Horizons_ZG_CIV4EventInfos.xml
+event	EVENT_HZ_ZG_E03_RAIN_VESSEL_3	pack	RAIN	Give thanks for the rain at the altar of the land.				Horizons_ZG_CIV4EventInfos.xml
+event	EVENT_HZ_ZG_E05_TALKING_CURE_2	pack	RAIN	Train doctors who will listen as he did.				Horizons_ZG_CIV4EventInfos.xml
+event	EVENT_HZ_ZG_E06_FROZEN_STALLION_1	pack	FREEZ	Freeze cells of every rare beast in the land.				Horizons_ZG_CIV4EventInfos.xml
+event	EVENT_HZ_ZG_E08_BALLOON_GROUNDED_2	pack	WARMING	Fly it anyway. The warming will not wait.				Horizons_ZG_CIV4EventInfos.xml

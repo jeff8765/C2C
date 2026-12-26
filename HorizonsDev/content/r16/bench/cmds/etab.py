@@ -1,0 +1,5 @@
+do(clean)
+do(tabTimed, TAG)
+wait(3)
+shot(TAG, False)
+do(tabClose)

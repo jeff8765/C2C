@@ -1,0 +1,222 @@
+interpreter: Python 2.4.1
+head-start table: shift
+
+== HzSeedHabitat (seed ship: 20 population, 4 buildings)
+  ok    HzSeedHabitat: isPossible, getDisplay, getAIValue defined
+  ok    HzSeedHabitat: doOutcome defined
+  ok    HzSeedHabitat: getDisplay returns a unicode string: an orbital city with 20 population and four habitat buildings
+  ok    HzSeedHabitat: getAIValue returns a positive int: 1
+  ok    HzSeedHabitat: isPossible on an object without any API returns False instead of raising
+  ok    HzSeedHabitat: isPossible on TERRAIN_GRASS with canFound true -> False
+  ok    HzSeedHabitat isPossible TERRAIN_GRASS: only API names of the fakes were used
+  ok    HzSeedHabitat: isPossible on TERRAIN_CISLUNAR_SPACE with canFound true -> True
+  ok    HzSeedHabitat isPossible TERRAIN_CISLUNAR_SPACE: only API names of the fakes were used
+  ok    HzSeedHabitat: isPossible on TERRAIN_INNER_SOLAR_SYSTEM with canFound true -> True
+  ok    HzSeedHabitat isPossible TERRAIN_INNER_SOLAR_SYSTEM: only API names of the fakes were used
+  ok    HzSeedHabitat: isPossible on TERRAIN_OUTER_SOLAR_SYSTEM with canFound true -> True
+  ok    HzSeedHabitat isPossible TERRAIN_OUTER_SOLAR_SYSTEM: only API names of the fakes were used
+  ok    HzSeedHabitat: isPossible on TERRAIN_TRANSNEPTUNIAN_SPACE with canFound true -> False
+  ok    HzSeedHabitat isPossible TERRAIN_TRANSNEPTUNIAN_SPACE: only API names of the fakes were used
+  ok    HzSeedHabitat: isPossible on TERRAIN_LUNAR_MARE with canFound true -> False
+  ok    HzSeedHabitat isPossible TERRAIN_LUNAR_MARE: only API names of the fakes were used
+  ok    HzSeedHabitat: isPossible on TERRAIN_MARTIAN_PLAINS with canFound true -> False
+  ok    HzSeedHabitat isPossible TERRAIN_MARTIAN_PLAINS: only API names of the fakes were used
+  ok    HzSeedHabitat: isPossible on TERRAIN_MERCURY with canFound true -> False
+  ok    HzSeedHabitat isPossible TERRAIN_MERCURY: only API names of the fakes were used
+  ok    HzSeedHabitat: isPossible on TERRAIN_ASTEROID_SURFACE with canFound true -> False
+  ok    HzSeedHabitat isPossible TERRAIN_ASTEROID_SURFACE: only API names of the fakes were used
+  ok    HzSeedHabitat: isPossible on TERRAIN_TITAN with canFound true -> False
+  ok    HzSeedHabitat isPossible TERRAIN_TITAN: only API names of the fakes were used
+  ok    HzSeedHabitat: isPossible on TERRAIN_ORBIT with canFound true -> False
+  ok    HzSeedHabitat isPossible TERRAIN_ORBIT: only API names of the fakes were used
+  ok    HzSeedHabitat: isPossible on TERRAIN_SUN with canFound true -> False
+  ok    HzSeedHabitat isPossible TERRAIN_SUN: only API names of the fakes were used
+  ok    HzSeedHabitat: isPossible false where the player cannot found
+  ok    HzSeedHabitat: isPossible false for terrain -1
+  ok    HzSeedHabitat: isPossible false when the space terrains do not exist
+  ok    HzSeedHabitat: doOutcome founds, population 20, buildings in order
+  ok    HzSeedHabitat: no exception inside doOutcome
+  ok    HzSeedHabitat doOutcome: only API names of the fakes were used
+  ok    HzSeedHabitat: all buildings missing -> city of 20, no building, no error
+  ok    HzSeedHabitat: last building missing -> the other 3 are added
+  ok    HzSeedHabitat: a building the city already has is not added again (3 calls)
+  ok    HzSeedHabitat: a larger start population is not reduced
+  ok    HzSeedHabitat: found refuses, no city -> nothing else is called, no error
+  ok    HzSeedHabitat: found refuses on an existing own city -> that city is not touched
+  ok    HzSeedHabitat: a failing API call is caught and logged once, nothing propagates
+
+== HzSeedArk (seed ship: 50 population, 8 buildings)
+  ok    HzSeedArk: isPossible, getDisplay, getAIValue defined
+  ok    HzSeedArk: doOutcome defined
+  ok    HzSeedArk: getDisplay returns a unicode string: an orbital city with 50 population and eight habitat buildings
+  ok    HzSeedArk: getAIValue returns a positive int: 1
+  ok    HzSeedArk: isPossible on an object without any API returns False instead of raising
+  ok    HzSeedArk: isPossible on TERRAIN_GRASS with canFound true -> False
+  ok    HzSeedArk isPossible TERRAIN_GRASS: only API names of the fakes were used
+  ok    HzSeedArk: isPossible on TERRAIN_CISLUNAR_SPACE with canFound true -> True
+  ok    HzSeedArk isPossible TERRAIN_CISLUNAR_SPACE: only API names of the fakes were used
+  ok    HzSeedArk: isPossible on TERRAIN_INNER_SOLAR_SYSTEM with canFound true -> True
+  ok    HzSeedArk isPossible TERRAIN_INNER_SOLAR_SYSTEM: only API names of the fakes were used
+  ok    HzSeedArk: isPossible on TERRAIN_OUTER_SOLAR_SYSTEM with canFound true -> True
+  ok    HzSeedArk isPossible TERRAIN_OUTER_SOLAR_SYSTEM: only API names of the fakes were used
+  ok    HzSeedArk: isPossible on TERRAIN_TRANSNEPTUNIAN_SPACE with canFound true -> True
+  ok    HzSeedArk isPossible TERRAIN_TRANSNEPTUNIAN_SPACE: only API names of the fakes were used
+  ok    HzSeedArk: isPossible on TERRAIN_LUNAR_MARE with canFound true -> False
+  ok    HzSeedArk isPossible TERRAIN_LUNAR_MARE: only API names of the fakes were used
+  ok    HzSeedArk: isPossible on TERRAIN_MARTIAN_PLAINS with canFound true -> False
+  ok    HzSeedArk isPossible TERRAIN_MARTIAN_PLAINS: only API names of the fakes were used
+  ok    HzSeedArk: isPossible on TERRAIN_MERCURY with canFound true -> False
+  ok    HzSeedArk isPossible TERRAIN_MERCURY: only API names of the fakes were used
+  ok    HzSeedArk: isPossible on TERRAIN_ASTEROID_SURFACE with canFound true -> False
+  ok    HzSeedArk isPossible TERRAIN_ASTEROID_SURFACE: only API names of the fakes were used
+  ok    HzSeedArk: isPossible on TERRAIN_TITAN with canFound true -> False
+  ok    HzSeedArk isPossible TERRAIN_TITAN: only API names of the fakes were used
+  ok    HzSeedArk: isPossible on TERRAIN_ORBIT with canFound true -> False
+  ok    HzSeedArk isPossible TERRAIN_ORBIT: only API names of the fakes were used
+  ok    HzSeedArk: isPossible on TERRAIN_SUN with canFound true -> False
+  ok    HzSeedArk isPossible TERRAIN_SUN: only API names of the fakes were used
+  ok    HzSeedArk: isPossible false where the player cannot found
+  ok    HzSeedArk: isPossible false for terrain -1
+  ok    HzSeedArk: isPossible false when the space terrains do not exist
+  ok    HzSeedArk: doOutcome founds, population 50, buildings in order
+  ok    HzSeedArk: no exception inside doOutcome
+  ok    HzSeedArk doOutcome: only API names of the fakes were used
+  ok    HzSeedArk: all buildings missing -> city of 50, no building, no error
+  ok    HzSeedArk: last building missing -> the other 7 are added
+  ok    HzSeedArk: a building the city already has is not added again (7 calls)
+  ok    HzSeedArk: a larger start population is not reduced
+  ok    HzSeedArk: found refuses, no city -> nothing else is called, no error
+  ok    HzSeedArk: found refuses on an existing own city -> that city is not touched
+  ok    HzSeedArk: a failing API call is caught and logged once, nothing propagates
+
+== HzSeedSwarm (seed ship: 100 population, 12 buildings)
+  ok    HzSeedSwarm: isPossible, getDisplay, getAIValue defined
+  ok    HzSeedSwarm: doOutcome defined
+  ok    HzSeedSwarm: getDisplay returns a unicode string: an orbital city with 100 population and twelve habitat buildings
+  ok    HzSeedSwarm: getAIValue returns a positive int: 1
+  ok    HzSeedSwarm: isPossible on an object without any API returns False instead of raising
+  ok    HzSeedSwarm: isPossible on TERRAIN_GRASS with canFound true -> False
+  ok    HzSeedSwarm isPossible TERRAIN_GRASS: only API names of the fakes were used
+  ok    HzSeedSwarm: isPossible on TERRAIN_CISLUNAR_SPACE with canFound true -> True
+  ok    HzSeedSwarm isPossible TERRAIN_CISLUNAR_SPACE: only API names of the fakes were used
+  ok    HzSeedSwarm: isPossible on TERRAIN_INNER_SOLAR_SYSTEM with canFound true -> True
+  ok    HzSeedSwarm isPossible TERRAIN_INNER_SOLAR_SYSTEM: only API names of the fakes were used
+  ok    HzSeedSwarm: isPossible on TERRAIN_OUTER_SOLAR_SYSTEM with canFound true -> True
+  ok    HzSeedSwarm isPossible TERRAIN_OUTER_SOLAR_SYSTEM: only API names of the fakes were used
+  ok    HzSeedSwarm: isPossible on TERRAIN_TRANSNEPTUNIAN_SPACE with canFound true -> True
+  ok    HzSeedSwarm isPossible TERRAIN_TRANSNEPTUNIAN_SPACE: only API names of the fakes were used
+  ok    HzSeedSwarm: isPossible on TERRAIN_LUNAR_MARE with canFound true -> False
+  ok    HzSeedSwarm isPossible TERRAIN_LUNAR_MARE: only API names of the fakes were used
+  ok    HzSeedSwarm: isPossible on TERRAIN_MARTIAN_PLAINS with canFound true -> False
+  ok    HzSeedSwarm isPossible TERRAIN_MARTIAN_PLAINS: only API names of the fakes were used
+  ok    HzSeedSwarm: isPossible on TERRAIN_MERCURY with canFound true -> False
+  ok    HzSeedSwarm isPossible TERRAIN_MERCURY: only API names of the fakes were used
+  ok    HzSeedSwarm: isPossible on TERRAIN_ASTEROID_SURFACE with canFound true -> False
+  ok    HzSeedSwarm isPossible TERRAIN_ASTEROID_SURFACE: only API names of the fakes were used
+  ok    HzSeedSwarm: isPossible on TERRAIN_TITAN with canFound true -> False
+  ok    HzSeedSwarm isPossible TERRAIN_TITAN: only API names of the fakes were used
+  ok    HzSeedSwarm: isPossible on TERRAIN_ORBIT with canFound true -> False
+  ok    HzSeedSwarm isPossible TERRAIN_ORBIT: only API names of the fakes were used
+  ok    HzSeedSwarm: isPossible on TERRAIN_SUN with canFound true -> False
+  ok    HzSeedSwarm isPossible TERRAIN_SUN: only API names of the fakes were used
+  ok    HzSeedSwarm: isPossible false where the player cannot found
+  ok    HzSeedSwarm: isPossible false for terrain -1
+  ok    HzSeedSwarm: isPossible false when the space terrains do not exist
+  ok    HzSeedSwarm: doOutcome founds, population 100, buildings in order
+  ok    HzSeedSwarm: no exception inside doOutcome
+  ok    HzSeedSwarm doOutcome: only API names of the fakes were used
+  ok    HzSeedSwarm: all buildings missing -> city of 100, no building, no error
+  ok    HzSeedSwarm: last building missing -> the other 11 are added
+  ok    HzSeedSwarm: a building the city already has is not added again (11 calls)
+  ok    HzSeedSwarm: a larger start population is not reduced
+  ok    HzSeedSwarm: found refuses, no city -> nothing else is called, no error
+  ok    HzSeedSwarm: found refuses on an existing own city -> that city is not touched
+  ok    HzSeedSwarm: a failing API call is caught and logged once, nothing propagates
+
+== HzLinerEmigrant (liner: +3 population by iPopulationBoost)
+  ok    HzLinerEmigrant: isPossible, getDisplay, getAIValue defined
+  ok    HzLinerEmigrant: doOutcome absent (the effect is the XML iPopulationBoost)
+  ok    HzLinerEmigrant: getDisplay returns a unicode string: 3 population settle in this orbital city
+  ok    HzLinerEmigrant: getAIValue returns a positive int: 150
+  ok    HzLinerEmigrant: isPossible on an object without any API returns False instead of raising
+  ok    HzLinerEmigrant: no city on the plot -> False
+  ok    HzLinerEmigrant no city: only API names of the fakes were used
+  ok    HzLinerEmigrant: own city on TERRAIN_GRASS -> False
+  ok    HzLinerEmigrant TERRAIN_GRASS: only API names of the fakes were used
+  ok    HzLinerEmigrant: own city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzLinerEmigrant TERRAIN_CISLUNAR_SPACE: only API names of the fakes were used
+  ok    HzLinerEmigrant: own city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzLinerEmigrant TERRAIN_INNER_SOLAR_SYSTEM: only API names of the fakes were used
+  ok    HzLinerEmigrant: own city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzLinerEmigrant TERRAIN_OUTER_SOLAR_SYSTEM: only API names of the fakes were used
+  ok    HzLinerEmigrant: own city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzLinerEmigrant TERRAIN_TRANSNEPTUNIAN_SPACE: only API names of the fakes were used
+  ok    HzLinerEmigrant: own city on TERRAIN_LUNAR_MARE -> False
+  ok    HzLinerEmigrant TERRAIN_LUNAR_MARE: only API names of the fakes were used
+  ok    HzLinerEmigrant: own city on TERRAIN_MARTIAN_PLAINS -> False
+  ok    HzLinerEmigrant TERRAIN_MARTIAN_PLAINS: only API names of the fakes were used
+  ok    HzLinerEmigrant: own city on TERRAIN_MERCURY -> False
+  ok    HzLinerEmigrant TERRAIN_MERCURY: only API names of the fakes were used
+  ok    HzLinerEmigrant: own city on TERRAIN_ASTEROID_SURFACE -> False
+  ok    HzLinerEmigrant TERRAIN_ASTEROID_SURFACE: only API names of the fakes were used
+  ok    HzLinerEmigrant: own city on TERRAIN_TITAN -> False
+  ok    HzLinerEmigrant TERRAIN_TITAN: only API names of the fakes were used
+  ok    HzLinerEmigrant: own city on TERRAIN_ORBIT -> False
+  ok    HzLinerEmigrant TERRAIN_ORBIT: only API names of the fakes were used
+  ok    HzLinerEmigrant: own city on TERRAIN_SUN -> False
+  ok    HzLinerEmigrant TERRAIN_SUN: only API names of the fakes were used
+  ok    HzLinerEmigrant: another player's city -> False
+  ok    HzLinerEmigrant: own city in disorder -> False
+  ok    HzLinerEmigrant: own city under occupation -> False
+  ok    HzLinerEmigrant: city with exactly the food for 3 more -> True; asked foodConsumption(False, 3) and getYieldRate(0)
+  ok    HzLinerEmigrant food test: only API names of the fakes were used
+  ok    HzLinerEmigrant: city one food short of feeding 3 more -> False
+  ok    HzLinerEmigrant: of a stack of five, exactly two unload in a city with food for two loads
+  ok    HzLinerEmigrant: terrain -1 -> False
+  ok    HzLinerEmigrant: space terrains missing from the game -> False
+  ok    HzLinerEmigrant: display text names 3 population
+
+== HzLinerExodus (liner: +10 population by iPopulationBoost)
+  ok    HzLinerExodus: isPossible, getDisplay, getAIValue defined
+  ok    HzLinerExodus: doOutcome absent (the effect is the XML iPopulationBoost)
+  ok    HzLinerExodus: getDisplay returns a unicode string: 10 population settle in this orbital city
+  ok    HzLinerExodus: getAIValue returns a positive int: 500
+  ok    HzLinerExodus: isPossible on an object without any API returns False instead of raising
+  ok    HzLinerExodus: no city on the plot -> False
+  ok    HzLinerExodus no city: only API names of the fakes were used
+  ok    HzLinerExodus: own city on TERRAIN_GRASS -> False
+  ok    HzLinerExodus TERRAIN_GRASS: only API names of the fakes were used
+  ok    HzLinerExodus: own city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzLinerExodus TERRAIN_CISLUNAR_SPACE: only API names of the fakes were used
+  ok    HzLinerExodus: own city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzLinerExodus TERRAIN_INNER_SOLAR_SYSTEM: only API names of the fakes were used
+  ok    HzLinerExodus: own city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzLinerExodus TERRAIN_OUTER_SOLAR_SYSTEM: only API names of the fakes were used
+  ok    HzLinerExodus: own city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzLinerExodus TERRAIN_TRANSNEPTUNIAN_SPACE: only API names of the fakes were used
+  ok    HzLinerExodus: own city on TERRAIN_LUNAR_MARE -> False
+  ok    HzLinerExodus TERRAIN_LUNAR_MARE: only API names of the fakes were used
+  ok    HzLinerExodus: own city on TERRAIN_MARTIAN_PLAINS -> False
+  ok    HzLinerExodus TERRAIN_MARTIAN_PLAINS: only API names of the fakes were used
+  ok    HzLinerExodus: own city on TERRAIN_MERCURY -> False
+  ok    HzLinerExodus TERRAIN_MERCURY: only API names of the fakes were used
+  ok    HzLinerExodus: own city on TERRAIN_ASTEROID_SURFACE -> False
+  ok    HzLinerExodus TERRAIN_ASTEROID_SURFACE: only API names of the fakes were used
+  ok    HzLinerExodus: own city on TERRAIN_TITAN -> False
+  ok    HzLinerExodus TERRAIN_TITAN: only API names of the fakes were used
+  ok    HzLinerExodus: own city on TERRAIN_ORBIT -> False
+  ok    HzLinerExodus TERRAIN_ORBIT: only API names of the fakes were used
+  ok    HzLinerExodus: own city on TERRAIN_SUN -> False
+  ok    HzLinerExodus TERRAIN_SUN: only API names of the fakes were used
+  ok    HzLinerExodus: another player's city -> False
+  ok    HzLinerExodus: own city in disorder -> False
+  ok    HzLinerExodus: own city under occupation -> False
+  ok    HzLinerExodus: city with exactly the food for 10 more -> True; asked foodConsumption(False, 10) and getYieldRate(0)
+  ok    HzLinerExodus food test: only API names of the fakes were used
+  ok    HzLinerExodus: city one food short of feeding 10 more -> False
+  ok    HzLinerExodus: of a stack of five, exactly two unload in a city with food for two loads
+  ok    HzLinerExodus: terrain -1 -> False
+  ok    HzLinerExodus: space terrains missing from the game -> False
+  ok    HzLinerExodus: display text names 10 population
+
+RESULT: all 208 checks ok

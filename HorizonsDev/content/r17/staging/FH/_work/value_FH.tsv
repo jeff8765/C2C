@@ -1,0 +1,25 @@
+type	batch	class	era	tech	col	icost	value_per_turn	value_per_1000	peer_p25	peer_median	peer_p75	peer_p95	pct	production	flags	related	parts
+BUILDING_HZ_TALLOW_RENDERING_HOUSE	FH	REG	ANC	TECH_CANDLE_MAKING	28	168	3.90	23.21	9.41	20.01	32.51	79.03	60	yes			CommerceChanges 1.60; BonusYieldChanges 1.20; YieldChanges 1.10
+BUILDING_HZ_ORACLE_BONE_WORKSHOP	FH	REG	ANC	TECH_DIVINATION	28	168	4.95	29.46	9.41	20.01	32.51	79.03	68	no			CommerceChanges 3.20; iHappiness 1.75
+BUILDING_HZ_BANQUET_HALL	FH	REG	ANC	TECH_LEISURE	28	168	5.38	31.99	9.41	20.01	32.51	79.03	74	no			iHappiness 3.50; iGreatPeopleRateChange 1.25; SpecialistCounts 0.62
+BUILDING_HZ_MOTHERS_CLAN_HOUSE	FH	REG	ANC	TECH_MATRIARCHY	29	176	4.35	24.72	9.41	20.01	32.51	79.03	62	no			YieldChanges 2.00; iHappiness 1.75; CommerceChanges 0.60
+BUILDING_HZ_LADY_PHYSICIANS_HALL	FH	REG	ANC	TECH_MATRIARCHY	29	176	4.79	27.21	9.41	20.01	32.51	79.03	65	no			iHealth 2.50; PropertyManipulators 2.29
+BUILDING_HZ_OSIREION	FH	WW	ANC	TECH_RESURRECTION	29	1056	19.24	18.22	9.30	14.69	23.74	62.09	62	no			CommerceChanges 5.40; iHappiness 3.50; PropertyManipulators 3.37; iHealth 2.50; iGreatPeopleRateChange 2.50; CommerceChangeDoubleTimes 1.35; SpecialistCounts 0.62
+BUILDING_HZ_FUNERARY_PAPYRUS_WORKSHOP	FH	REG	ANC	TECH_RESURRECTION	29	176	4.95	28.12	9.41	20.01	32.51	79.03	66	no			CommerceChanges 2.80; iHappiness 1.75; BonusYieldChanges 0.40
+BUILDING_HZ_CRAFTSMENS_QUARTER	FH	REG	ANC	TECH_SPECIALIZATION	29	176	4.01	22.78	9.41	20.01	32.51	79.03	59	yes			YieldChanges 2.20; CommerceChanges 0.80; SpecialistCounts 0.62; YieldModifiers 0.39
+BUILDING_HZ_SAQIYAH	FH	REG	ANC	TECH_GEARS	30	184	5.35	29.08	9.41	20.01	32.51	79.03	67	yes			YieldChanges 3.10; iHealth 1.25; BonusYieldChanges 1.00
+BUILDING_HZ_STRONG_ROOM	FH	REG	ANC	TECH_LOCKS	30	184	4.69	25.51	9.41	20.01	32.51	79.03	62	no			CommerceChanges 2.40; PropertyManipulators 1.90; CommerceModifiers 0.39
+BUILDING_HZ_EXORCISTS_HOUSE	FH	REG	ANC	TECH_MAGIC	30	184	5.91	32.14	9.41	20.01	32.51	79.03	75	no			PropertyManipulators 2.29; iHappiness 1.75; iHealth 1.25; SpecialistCounts 0.62
+BUILDING_HZ_GREAT_TEMPLE_OF_THE_ATEN	FH	WW	ANC	TECH_MONOTHEISM	30	1104	21.12	19.13	9.30	14.69	23.74	62.09	68	no			CommerceChanges 5.40; iHappiness 5.25; PropertyManipulators 3.37; iGreatPeopleRateChange 2.50; YieldChanges 2.00; CommerceChangeDoubleTimes 1.35; SpecialistCounts 1.25
+BUILDING_HZ_TREASURY_OF_ATREUS	FH	WW	ANC	TECH_PATRIARCHY	30	1104	18.32	16.59	9.30	14.69	23.74	62.09	52	yes			CommerceChanges 5.40; iHappiness 3.50; PropertyManipulators 3.37; iGreatPeopleRateChange 2.50; YieldChanges 2.20; CommerceChangeDoubleTimes 1.35
+BUILDING_HZ_MEGARON	FH	REG	ANC	TECH_PATRIARCHY	30	184	4.25	23.10	9.41	20.01	32.51	79.03	59	yes			iHappiness 1.75; CommerceChanges 1.40; YieldChanges 1.10
+BUILDING_HZ_ONDOL	FH	REG	ANC	TECH_CENTRAL_HEATING	31	192	4.15	21.61	9.41	20.01	32.51	79.03	56	yes			YieldChanges 2.10; iHealth 1.25; CommerceChanges 0.80
+BUILDING_HZ_HUSHING_TANK	FH	REG	ANC	TECH_HYDRAULIC_MINING	31	192	4.73	24.64	9.41	20.01	32.51	79.03	62	yes			YieldChanges 2.20; CommerceChanges 1.60; BonusYieldChanges 1.35; PropertyManipulators -0.42
+BUILDING_HZ_BRIHADARANYAKA_UPANISHAD	FH	WW	ANC	TECH_KARMA	31	1152	17.92	15.56	9.30	14.69	23.74	62.09	52	no			CommerceChanges 8.00; iHappiness 3.50; iGreatPeopleRateChange 2.50; CommerceChangeDoubleTimes 2.00; SpecialistCounts 1.25; PropertyManipulators 0.67
+BUILDING_HZ_FOREST_HERMITAGE	FH	REG	ANC	TECH_KARMA	31	192	4.28	22.32	9.41	20.01	32.51	79.03	58	no			CommerceChanges 2.20; iHappiness 1.75; PropertyManipulators 0.33
+BUILDING_HZ_WEATHER_LOOKOUT	FH	REG	ANC	TECH_CLOUD_PATTERNS	32	200	5.45	27.25	9.41	20.01	32.51	79.03	65	yes			iHappiness 1.75; CommerceChanges 1.60; YieldChanges 1.10; BonusYieldChanges 1.00
+BUILDING_HZ_ROYAL_ARCHIVES_OF_EBLA	FH	WW	ANC	TECH_LINGUISTICS	32	1200	18.67	15.56	9.30	14.69	23.74	62.09	52	no			CommerceChanges 10.00; iGreatPeopleRateChange 2.50; CommerceChangeDoubleTimes 2.50; iHappiness 1.75; SpecialistCounts 1.25; PropertyManipulators 0.67
+BUILDING_HZ_GRAMMARIANS_SCHOOL	FH	REG	ANC	TECH_LINGUISTICS	32	200	4.27	21.35	9.41	20.01	32.51	79.03	54	no			CommerceChanges 3.60; PropertyManipulators 0.67
+BUILDING_HZ_ORPHIC_INITIATION_HALL	FH	REG	ANC	TECH_REINCARNATION	32	200	5.33	26.62	9.41	20.01	32.51	79.03	64	no			iHappiness 3.50; CommerceChanges 1.20; SpecialistCounts 0.62
+BUILDING_HZ_PYTHAGOREAN_MEETING_HOUSE	FH	REG	ANC	TECH_REINCARNATION	32	200	5.60	28.00	9.41	20.01	32.51	79.03	66	no			CommerceChanges 2.60; iHappiness 1.75; iHealth 1.25
+BUILDING_HZ_JAWA_DAM	FH	WW	ANC	TECH_HZ_EARTHEN_DAMS	34	1200	18.45	15.38	9.30	14.69	23.74	62.09	52	yes			YieldChanges 7.20; iHealth 3.75; iHappiness 3.50; iGreatPeopleRateChange 2.50; CommerceChanges 1.20; CommerceChangeDoubleTimes 0.30

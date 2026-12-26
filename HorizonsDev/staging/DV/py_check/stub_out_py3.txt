@@ -1,0 +1,314 @@
+interpreter: Python 3.11.7
+
+== HzDvDepartLalande21185 (Seedship Lalande 21185: 10 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_LALANDE_21185)
+  ok    HzDvDepartLalande21185: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzDvDepartLalande21185: getAIValue returns the int 0 (the AI never trains or uses a seedship)
+  ok    HzDvDepartLalande21185: no city on the plot -> False
+  ok    HzDvDepartLalande21185: own city with the yard and exactly 110 citizens -> True (100 would stay)
+  ok    HzDvDepartLalande21185 isPossible: only API names of the fakes were used
+  ok    HzDvDepartLalande21185: own city with the yard and 109 citizens -> False (one short)
+  ok    HzDvDepartLalande21185: own city with the yard and 1 citizens -> False
+  ok    HzDvDepartLalande21185: own city with the yard and 50 citizens -> False
+  ok    HzDvDepartLalande21185: own city with the yard and 10 citizens -> False
+  ok    HzDvDepartLalande21185: own city with the yard and 100 citizens -> False
+  ok    HzDvDepartLalande21185: own megacity of 450 with the yard -> True
+  ok    HzDvDepartLalande21185: another player's city with a yard and 450 citizens -> False
+  ok    HzDvDepartLalande21185: own orbital city of 450 without the Worldship Yard -> False
+  ok    HzDvDepartLalande21185: own surface city (TERRAIN_LUNAR_MARE, no yard can stand there) -> False
+  ok    HzDvDepartLalande21185: own surface city (TERRAIN_MARTIAN_PLAINS, no yard can stand there) -> False
+  ok    HzDvDepartLalande21185: own city in disorder (or its owner in anarchy) -> False
+  ok    HzDvDepartLalande21185: own city under occupation -> False
+  ok    HzDvDepartLalande21185: Worldship Yard missing from the game (type -1) -> False
+  ok    HzDvDepartLalande21185: plot object without any API -> False, no exception
+  ok    HzDvDepartLalande21185: isPossible does not depend on game-speed lookups
+  ok    HzDvDepartLalande21185: depart at speed 100 percent -> population 300 -> 290, hall built, happy timer 20, small food store untouched
+  ok    HzDvDepartLalande21185: depart at speed 300 percent -> population 300 -> 290, hall built, happy timer 60, small food store untouched
+  ok    HzDvDepartLalande21185: depart at speed 1000 percent -> population 300 -> 290, hall built, happy timer 200, small food store untouched
+  ok    HzDvDepartLalande21185: depart at speed 50 percent -> population 300 -> 290, hall built, happy timer 10, small food store untouched
+  ok    HzDvDepartLalande21185: depart at speed 5 percent -> population 300 -> 290, hall built, happy timer 2, small food store untouched
+  ok    HzDvDepartLalande21185 doOutcome: only API names of the fakes were used
+  ok    HzDvDepartLalande21185: a full food store (9000) is cut to half of the NEW growth threshold (3674), right after the population change
+  ok    HzDvDepartLalande21185: message to players 1, 2 and 4 (alive, not the owner; player 3 is dead): [1, 2, 4]
+  ok    HzDvDepartLalande21185: message text: The Lunarian Seedship Lalande 21185 has departed from Lagrange Harbour with 10 wardens and a cargo of frozen embryos aboard, bound for Lalande 21185, 8.3 light-years away. It will not arrive for about 200 years.
+  ok    HzDvDepartLalande21185: from exactly 110 citizens the city keeps 100
+  ok    HzDvDepartLalande21185: doOutcome in a city of 109 changes nothing
+  ok    HzDvDepartLalande21185: doOutcome in a city of 10 changes nothing
+  ok    HzDvDepartLalande21185: doOutcome in a city of 1 changes nothing
+  ok    HzDvDepartLalande21185: doOutcome in another player's city changes nothing
+  ok    HzDvDepartLalande21185: doOutcome on a plot without a city changes nothing
+  ok    HzDvDepartLalande21185: hall already in the city -> not added twice, the rest happens
+  ok    HzDvDepartLalande21185: hall Type missing from the game -> no building call, no error, the rest happens
+  ok    HzDvDepartLalande21185: a failing changePopulation is caught and logged once, nothing propagates
+  ok    HzDvDepartLalande21185: a failing changeHasBuilding is caught and logged once, nothing propagates
+  ok    HzDvDepartLalande21185: a failing changeHappinessTimer is caught and logged once, nothing propagates
+  ok    HzDvDepartLalande21185: a failing addMessage is caught and logged once, nothing propagates
+  ok    HzDvDepartLalande21185: a failing getSpeedPercent is caught and logged once, nothing propagates
+  ok    HzDvDepartLalande21185: a failing getText is caught and logged once, nothing propagates
+  ok    HzDvDepartLalande21185: doOutcome on a plot object without any API raises nothing and logs once
+  ok    HzDvDepartLalande21185: display: 10 citizens leave for Lalande 21185 for good (100 must stay); the Lalande 21185 Departure Hall rises here; +1 happiness for 20 turns; every civilization hears the news
+  ok    HzDvDepartLalande21185: display at speed 300 names 60 turns
+  ok    HzDvDepartLalande21185: display falls back to a unicode text when a lookup fails: 10 citizens leave for Lalande 21185 for good
+  ok    HzDvDepartLalande21185: display with a plot object without any API is still unicode
+  ok    HzDvDepartLalande21185 getDisplay: only API names of the fakes were used
+
+== HzDvDepartGliese1061 (Seedship Gliese 1061: 12 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_GLIESE_1061)
+  ok    HzDvDepartGliese1061: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzDvDepartGliese1061: getAIValue returns the int 0 (the AI never trains or uses a seedship)
+  ok    HzDvDepartGliese1061: no city on the plot -> False
+  ok    HzDvDepartGliese1061: own city with the yard and exactly 112 citizens -> True (100 would stay)
+  ok    HzDvDepartGliese1061 isPossible: only API names of the fakes were used
+  ok    HzDvDepartGliese1061: own city with the yard and 111 citizens -> False (one short)
+  ok    HzDvDepartGliese1061: own city with the yard and 1 citizens -> False
+  ok    HzDvDepartGliese1061: own city with the yard and 50 citizens -> False
+  ok    HzDvDepartGliese1061: own city with the yard and 12 citizens -> False
+  ok    HzDvDepartGliese1061: own city with the yard and 100 citizens -> False
+  ok    HzDvDepartGliese1061: own megacity of 450 with the yard -> True
+  ok    HzDvDepartGliese1061: another player's city with a yard and 450 citizens -> False
+  ok    HzDvDepartGliese1061: own orbital city of 450 without the Worldship Yard -> False
+  ok    HzDvDepartGliese1061: own surface city (TERRAIN_LUNAR_MARE, no yard can stand there) -> False
+  ok    HzDvDepartGliese1061: own surface city (TERRAIN_MARTIAN_PLAINS, no yard can stand there) -> False
+  ok    HzDvDepartGliese1061: own city in disorder (or its owner in anarchy) -> False
+  ok    HzDvDepartGliese1061: own city under occupation -> False
+  ok    HzDvDepartGliese1061: Worldship Yard missing from the game (type -1) -> False
+  ok    HzDvDepartGliese1061: plot object without any API -> False, no exception
+  ok    HzDvDepartGliese1061: isPossible does not depend on game-speed lookups
+  ok    HzDvDepartGliese1061: depart at speed 100 percent -> population 300 -> 288, hall built, happy timer 20, small food store untouched
+  ok    HzDvDepartGliese1061: depart at speed 300 percent -> population 300 -> 288, hall built, happy timer 60, small food store untouched
+  ok    HzDvDepartGliese1061: depart at speed 1000 percent -> population 300 -> 288, hall built, happy timer 200, small food store untouched
+  ok    HzDvDepartGliese1061: depart at speed 50 percent -> population 300 -> 288, hall built, happy timer 10, small food store untouched
+  ok    HzDvDepartGliese1061: depart at speed 5 percent -> population 300 -> 288, hall built, happy timer 2, small food store untouched
+  ok    HzDvDepartGliese1061 doOutcome: only API names of the fakes were used
+  ok    HzDvDepartGliese1061: a full food store (9000) is cut to half of the NEW growth threshold (3649), right after the population change
+  ok    HzDvDepartGliese1061: message to players 1, 2 and 4 (alive, not the owner; player 3 is dead): [1, 2, 4]
+  ok    HzDvDepartGliese1061: message text: The Lunarian Seedship Gliese 1061 has departed from Lagrange Harbour with 12 wardens and a cargo of frozen embryos aboard, bound for Gliese 1061, 12.0 light-years away. It will not arrive for about 280 years.
+  ok    HzDvDepartGliese1061: from exactly 112 citizens the city keeps 100
+  ok    HzDvDepartGliese1061: doOutcome in a city of 111 changes nothing
+  ok    HzDvDepartGliese1061: doOutcome in a city of 12 changes nothing
+  ok    HzDvDepartGliese1061: doOutcome in a city of 1 changes nothing
+  ok    HzDvDepartGliese1061: doOutcome in another player's city changes nothing
+  ok    HzDvDepartGliese1061: doOutcome on a plot without a city changes nothing
+  ok    HzDvDepartGliese1061: hall already in the city -> not added twice, the rest happens
+  ok    HzDvDepartGliese1061: hall Type missing from the game -> no building call, no error, the rest happens
+  ok    HzDvDepartGliese1061: a failing changePopulation is caught and logged once, nothing propagates
+  ok    HzDvDepartGliese1061: a failing changeHasBuilding is caught and logged once, nothing propagates
+  ok    HzDvDepartGliese1061: a failing changeHappinessTimer is caught and logged once, nothing propagates
+  ok    HzDvDepartGliese1061: a failing addMessage is caught and logged once, nothing propagates
+  ok    HzDvDepartGliese1061: a failing getSpeedPercent is caught and logged once, nothing propagates
+  ok    HzDvDepartGliese1061: a failing getText is caught and logged once, nothing propagates
+  ok    HzDvDepartGliese1061: doOutcome on a plot object without any API raises nothing and logs once
+  ok    HzDvDepartGliese1061: display: 12 citizens leave for Gliese 1061 for good (100 must stay); the Gliese 1061 Departure Hall rises here; +1 happiness for 20 turns; every civilization hears the news
+  ok    HzDvDepartGliese1061: display at speed 300 names 60 turns
+  ok    HzDvDepartGliese1061: display falls back to a unicode text when a lookup fails: 12 citizens leave for Gliese 1061 for good
+  ok    HzDvDepartGliese1061: display with a plot object without any API is still unicode
+  ok    HzDvDepartGliese1061 getDisplay: only API names of the fakes were used
+
+== HzDvDepartLuytensStar (Seedship Luyten's Star: 12 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_LUYTENS_STAR)
+  ok    HzDvDepartLuytensStar: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzDvDepartLuytensStar: getAIValue returns the int 0 (the AI never trains or uses a seedship)
+  ok    HzDvDepartLuytensStar: no city on the plot -> False
+  ok    HzDvDepartLuytensStar: own city with the yard and exactly 112 citizens -> True (100 would stay)
+  ok    HzDvDepartLuytensStar isPossible: only API names of the fakes were used
+  ok    HzDvDepartLuytensStar: own city with the yard and 111 citizens -> False (one short)
+  ok    HzDvDepartLuytensStar: own city with the yard and 1 citizens -> False
+  ok    HzDvDepartLuytensStar: own city with the yard and 50 citizens -> False
+  ok    HzDvDepartLuytensStar: own city with the yard and 12 citizens -> False
+  ok    HzDvDepartLuytensStar: own city with the yard and 100 citizens -> False
+  ok    HzDvDepartLuytensStar: own megacity of 450 with the yard -> True
+  ok    HzDvDepartLuytensStar: another player's city with a yard and 450 citizens -> False
+  ok    HzDvDepartLuytensStar: own orbital city of 450 without the Worldship Yard -> False
+  ok    HzDvDepartLuytensStar: own surface city (TERRAIN_LUNAR_MARE, no yard can stand there) -> False
+  ok    HzDvDepartLuytensStar: own surface city (TERRAIN_MARTIAN_PLAINS, no yard can stand there) -> False
+  ok    HzDvDepartLuytensStar: own city in disorder (or its owner in anarchy) -> False
+  ok    HzDvDepartLuytensStar: own city under occupation -> False
+  ok    HzDvDepartLuytensStar: Worldship Yard missing from the game (type -1) -> False
+  ok    HzDvDepartLuytensStar: plot object without any API -> False, no exception
+  ok    HzDvDepartLuytensStar: isPossible does not depend on game-speed lookups
+  ok    HzDvDepartLuytensStar: depart at speed 100 percent -> population 300 -> 288, hall built, happy timer 20, small food store untouched
+  ok    HzDvDepartLuytensStar: depart at speed 300 percent -> population 300 -> 288, hall built, happy timer 60, small food store untouched
+  ok    HzDvDepartLuytensStar: depart at speed 1000 percent -> population 300 -> 288, hall built, happy timer 200, small food store untouched
+  ok    HzDvDepartLuytensStar: depart at speed 50 percent -> population 300 -> 288, hall built, happy timer 10, small food store untouched
+  ok    HzDvDepartLuytensStar: depart at speed 5 percent -> population 300 -> 288, hall built, happy timer 2, small food store untouched
+  ok    HzDvDepartLuytensStar doOutcome: only API names of the fakes were used
+  ok    HzDvDepartLuytensStar: a full food store (9000) is cut to half of the NEW growth threshold (3649), right after the population change
+  ok    HzDvDepartLuytensStar: message to players 1, 2 and 4 (alive, not the owner; player 3 is dead): [1, 2, 4]
+  ok    HzDvDepartLuytensStar: message text: The Lunarian Seedship Luyten's Star has departed from Lagrange Harbour with 12 wardens and a cargo of frozen embryos aboard, bound for Luyten's Star, 12.3 light-years away. It will not arrive for about 290 years.
+  ok    HzDvDepartLuytensStar: from exactly 112 citizens the city keeps 100
+  ok    HzDvDepartLuytensStar: doOutcome in a city of 111 changes nothing
+  ok    HzDvDepartLuytensStar: doOutcome in a city of 12 changes nothing
+  ok    HzDvDepartLuytensStar: doOutcome in a city of 1 changes nothing
+  ok    HzDvDepartLuytensStar: doOutcome in another player's city changes nothing
+  ok    HzDvDepartLuytensStar: doOutcome on a plot without a city changes nothing
+  ok    HzDvDepartLuytensStar: hall already in the city -> not added twice, the rest happens
+  ok    HzDvDepartLuytensStar: hall Type missing from the game -> no building call, no error, the rest happens
+  ok    HzDvDepartLuytensStar: a failing changePopulation is caught and logged once, nothing propagates
+  ok    HzDvDepartLuytensStar: a failing changeHasBuilding is caught and logged once, nothing propagates
+  ok    HzDvDepartLuytensStar: a failing changeHappinessTimer is caught and logged once, nothing propagates
+  ok    HzDvDepartLuytensStar: a failing addMessage is caught and logged once, nothing propagates
+  ok    HzDvDepartLuytensStar: a failing getSpeedPercent is caught and logged once, nothing propagates
+  ok    HzDvDepartLuytensStar: a failing getText is caught and logged once, nothing propagates
+  ok    HzDvDepartLuytensStar: doOutcome on a plot object without any API raises nothing and logs once
+  ok    HzDvDepartLuytensStar: display: 12 citizens leave for Luyten's Star for good (100 must stay); the Luyten's Star Departure Hall rises here; +1 happiness for 20 turns; every civilization hears the news
+  ok    HzDvDepartLuytensStar: display at speed 300 names 60 turns
+  ok    HzDvDepartLuytensStar: display falls back to a unicode text when a lookup fails: 12 citizens leave for Luyten's Star for good
+  ok    HzDvDepartLuytensStar: display with a plot object without any API is still unicode
+  ok    HzDvDepartLuytensStar getDisplay: only API names of the fakes were used
+
+== HzDvDepartWolf1061 (Seedship Wolf 1061: 14 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_WOLF_1061)
+  ok    HzDvDepartWolf1061: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzDvDepartWolf1061: getAIValue returns the int 0 (the AI never trains or uses a seedship)
+  ok    HzDvDepartWolf1061: no city on the plot -> False
+  ok    HzDvDepartWolf1061: own city with the yard and exactly 114 citizens -> True (100 would stay)
+  ok    HzDvDepartWolf1061 isPossible: only API names of the fakes were used
+  ok    HzDvDepartWolf1061: own city with the yard and 113 citizens -> False (one short)
+  ok    HzDvDepartWolf1061: own city with the yard and 1 citizens -> False
+  ok    HzDvDepartWolf1061: own city with the yard and 50 citizens -> False
+  ok    HzDvDepartWolf1061: own city with the yard and 14 citizens -> False
+  ok    HzDvDepartWolf1061: own city with the yard and 100 citizens -> False
+  ok    HzDvDepartWolf1061: own megacity of 450 with the yard -> True
+  ok    HzDvDepartWolf1061: another player's city with a yard and 450 citizens -> False
+  ok    HzDvDepartWolf1061: own orbital city of 450 without the Worldship Yard -> False
+  ok    HzDvDepartWolf1061: own surface city (TERRAIN_LUNAR_MARE, no yard can stand there) -> False
+  ok    HzDvDepartWolf1061: own surface city (TERRAIN_MARTIAN_PLAINS, no yard can stand there) -> False
+  ok    HzDvDepartWolf1061: own city in disorder (or its owner in anarchy) -> False
+  ok    HzDvDepartWolf1061: own city under occupation -> False
+  ok    HzDvDepartWolf1061: Worldship Yard missing from the game (type -1) -> False
+  ok    HzDvDepartWolf1061: plot object without any API -> False, no exception
+  ok    HzDvDepartWolf1061: isPossible does not depend on game-speed lookups
+  ok    HzDvDepartWolf1061: depart at speed 100 percent -> population 300 -> 286, hall built, happy timer 20, small food store untouched
+  ok    HzDvDepartWolf1061: depart at speed 300 percent -> population 300 -> 286, hall built, happy timer 60, small food store untouched
+  ok    HzDvDepartWolf1061: depart at speed 1000 percent -> population 300 -> 286, hall built, happy timer 200, small food store untouched
+  ok    HzDvDepartWolf1061: depart at speed 50 percent -> population 300 -> 286, hall built, happy timer 10, small food store untouched
+  ok    HzDvDepartWolf1061: depart at speed 5 percent -> population 300 -> 286, hall built, happy timer 2, small food store untouched
+  ok    HzDvDepartWolf1061 doOutcome: only API names of the fakes were used
+  ok    HzDvDepartWolf1061: a full food store (9000) is cut to half of the NEW growth threshold (3624), right after the population change
+  ok    HzDvDepartWolf1061: message to players 1, 2 and 4 (alive, not the owner; player 3 is dead): [1, 2, 4]
+  ok    HzDvDepartWolf1061: message text: The Lunarian Seedship Wolf 1061 has departed from Lagrange Harbour with 14 wardens and a cargo of frozen embryos aboard, bound for Wolf 1061, 14.1 light-years away. It will not arrive for about 340 years.
+  ok    HzDvDepartWolf1061: from exactly 114 citizens the city keeps 100
+  ok    HzDvDepartWolf1061: doOutcome in a city of 113 changes nothing
+  ok    HzDvDepartWolf1061: doOutcome in a city of 14 changes nothing
+  ok    HzDvDepartWolf1061: doOutcome in a city of 1 changes nothing
+  ok    HzDvDepartWolf1061: doOutcome in another player's city changes nothing
+  ok    HzDvDepartWolf1061: doOutcome on a plot without a city changes nothing
+  ok    HzDvDepartWolf1061: hall already in the city -> not added twice, the rest happens
+  ok    HzDvDepartWolf1061: hall Type missing from the game -> no building call, no error, the rest happens
+  ok    HzDvDepartWolf1061: a failing changePopulation is caught and logged once, nothing propagates
+  ok    HzDvDepartWolf1061: a failing changeHasBuilding is caught and logged once, nothing propagates
+  ok    HzDvDepartWolf1061: a failing changeHappinessTimer is caught and logged once, nothing propagates
+  ok    HzDvDepartWolf1061: a failing addMessage is caught and logged once, nothing propagates
+  ok    HzDvDepartWolf1061: a failing getSpeedPercent is caught and logged once, nothing propagates
+  ok    HzDvDepartWolf1061: a failing getText is caught and logged once, nothing propagates
+  ok    HzDvDepartWolf1061: doOutcome on a plot object without any API raises nothing and logs once
+  ok    HzDvDepartWolf1061: display: 14 citizens leave for Wolf 1061 for good (100 must stay); the Wolf 1061 Departure Hall rises here; +1 happiness for 20 turns; every civilization hears the news
+  ok    HzDvDepartWolf1061: display at speed 300 names 60 turns
+  ok    HzDvDepartWolf1061: display falls back to a unicode text when a lookup fails: 14 citizens leave for Wolf 1061 for good
+  ok    HzDvDepartWolf1061: display with a plot object without any API is still unicode
+  ok    HzDvDepartWolf1061 getDisplay: only API names of the fakes were used
+
+== HzDvDepartGliese1002 (Seedship Gliese 1002: 16 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_GLIESE_1002)
+  ok    HzDvDepartGliese1002: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzDvDepartGliese1002: getAIValue returns the int 0 (the AI never trains or uses a seedship)
+  ok    HzDvDepartGliese1002: no city on the plot -> False
+  ok    HzDvDepartGliese1002: own city with the yard and exactly 116 citizens -> True (100 would stay)
+  ok    HzDvDepartGliese1002 isPossible: only API names of the fakes were used
+  ok    HzDvDepartGliese1002: own city with the yard and 115 citizens -> False (one short)
+  ok    HzDvDepartGliese1002: own city with the yard and 1 citizens -> False
+  ok    HzDvDepartGliese1002: own city with the yard and 50 citizens -> False
+  ok    HzDvDepartGliese1002: own city with the yard and 16 citizens -> False
+  ok    HzDvDepartGliese1002: own city with the yard and 100 citizens -> False
+  ok    HzDvDepartGliese1002: own megacity of 450 with the yard -> True
+  ok    HzDvDepartGliese1002: another player's city with a yard and 450 citizens -> False
+  ok    HzDvDepartGliese1002: own orbital city of 450 without the Worldship Yard -> False
+  ok    HzDvDepartGliese1002: own surface city (TERRAIN_LUNAR_MARE, no yard can stand there) -> False
+  ok    HzDvDepartGliese1002: own surface city (TERRAIN_MARTIAN_PLAINS, no yard can stand there) -> False
+  ok    HzDvDepartGliese1002: own city in disorder (or its owner in anarchy) -> False
+  ok    HzDvDepartGliese1002: own city under occupation -> False
+  ok    HzDvDepartGliese1002: Worldship Yard missing from the game (type -1) -> False
+  ok    HzDvDepartGliese1002: plot object without any API -> False, no exception
+  ok    HzDvDepartGliese1002: isPossible does not depend on game-speed lookups
+  ok    HzDvDepartGliese1002: depart at speed 100 percent -> population 300 -> 284, hall built, happy timer 20, small food store untouched
+  ok    HzDvDepartGliese1002: depart at speed 300 percent -> population 300 -> 284, hall built, happy timer 60, small food store untouched
+  ok    HzDvDepartGliese1002: depart at speed 1000 percent -> population 300 -> 284, hall built, happy timer 200, small food store untouched
+  ok    HzDvDepartGliese1002: depart at speed 50 percent -> population 300 -> 284, hall built, happy timer 10, small food store untouched
+  ok    HzDvDepartGliese1002: depart at speed 5 percent -> population 300 -> 284, hall built, happy timer 2, small food store untouched
+  ok    HzDvDepartGliese1002 doOutcome: only API names of the fakes were used
+  ok    HzDvDepartGliese1002: a full food store (9000) is cut to half of the NEW growth threshold (3599), right after the population change
+  ok    HzDvDepartGliese1002: message to players 1, 2 and 4 (alive, not the owner; player 3 is dead): [1, 2, 4]
+  ok    HzDvDepartGliese1002: message text: The Lunarian Seedship Gliese 1002 has departed from Lagrange Harbour with 16 wardens and a cargo of frozen embryos aboard, bound for Gliese 1002, 15.8 light-years away. It will not arrive for about 380 years.
+  ok    HzDvDepartGliese1002: from exactly 116 citizens the city keeps 100
+  ok    HzDvDepartGliese1002: doOutcome in a city of 115 changes nothing
+  ok    HzDvDepartGliese1002: doOutcome in a city of 16 changes nothing
+  ok    HzDvDepartGliese1002: doOutcome in a city of 1 changes nothing
+  ok    HzDvDepartGliese1002: doOutcome in another player's city changes nothing
+  ok    HzDvDepartGliese1002: doOutcome on a plot without a city changes nothing
+  ok    HzDvDepartGliese1002: hall already in the city -> not added twice, the rest happens
+  ok    HzDvDepartGliese1002: hall Type missing from the game -> no building call, no error, the rest happens
+  ok    HzDvDepartGliese1002: a failing changePopulation is caught and logged once, nothing propagates
+  ok    HzDvDepartGliese1002: a failing changeHasBuilding is caught and logged once, nothing propagates
+  ok    HzDvDepartGliese1002: a failing changeHappinessTimer is caught and logged once, nothing propagates
+  ok    HzDvDepartGliese1002: a failing addMessage is caught and logged once, nothing propagates
+  ok    HzDvDepartGliese1002: a failing getSpeedPercent is caught and logged once, nothing propagates
+  ok    HzDvDepartGliese1002: a failing getText is caught and logged once, nothing propagates
+  ok    HzDvDepartGliese1002: doOutcome on a plot object without any API raises nothing and logs once
+  ok    HzDvDepartGliese1002: display: 16 citizens leave for Gliese 1002 for good (100 must stay); the Gliese 1002 Departure Hall rises here; +1 happiness for 20 turns; every civilization hears the news
+  ok    HzDvDepartGliese1002: display at speed 300 names 60 turns
+  ok    HzDvDepartGliese1002: display falls back to a unicode text when a lookup fails: 16 citizens leave for Gliese 1002 for good
+  ok    HzDvDepartGliese1002: display with a plot object without any API is still unicode
+  ok    HzDvDepartGliese1002 getDisplay: only API names of the fakes were used
+
+== HzDvDepartTrappist1 (Seedship TRAPPIST-1: 18 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_TRAPPIST_1)
+  ok    HzDvDepartTrappist1: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzDvDepartTrappist1: getAIValue returns the int 0 (the AI never trains or uses a seedship)
+  ok    HzDvDepartTrappist1: no city on the plot -> False
+  ok    HzDvDepartTrappist1: own city with the yard and exactly 118 citizens -> True (100 would stay)
+  ok    HzDvDepartTrappist1 isPossible: only API names of the fakes were used
+  ok    HzDvDepartTrappist1: own city with the yard and 117 citizens -> False (one short)
+  ok    HzDvDepartTrappist1: own city with the yard and 1 citizens -> False
+  ok    HzDvDepartTrappist1: own city with the yard and 50 citizens -> False
+  ok    HzDvDepartTrappist1: own city with the yard and 18 citizens -> False
+  ok    HzDvDepartTrappist1: own city with the yard and 100 citizens -> False
+  ok    HzDvDepartTrappist1: own megacity of 450 with the yard -> True
+  ok    HzDvDepartTrappist1: another player's city with a yard and 450 citizens -> False
+  ok    HzDvDepartTrappist1: own orbital city of 450 without the Worldship Yard -> False
+  ok    HzDvDepartTrappist1: own surface city (TERRAIN_LUNAR_MARE, no yard can stand there) -> False
+  ok    HzDvDepartTrappist1: own surface city (TERRAIN_MARTIAN_PLAINS, no yard can stand there) -> False
+  ok    HzDvDepartTrappist1: own city in disorder (or its owner in anarchy) -> False
+  ok    HzDvDepartTrappist1: own city under occupation -> False
+  ok    HzDvDepartTrappist1: Worldship Yard missing from the game (type -1) -> False
+  ok    HzDvDepartTrappist1: plot object without any API -> False, no exception
+  ok    HzDvDepartTrappist1: isPossible does not depend on game-speed lookups
+  ok    HzDvDepartTrappist1: depart at speed 100 percent -> population 300 -> 282, hall built, happy timer 20, small food store untouched
+  ok    HzDvDepartTrappist1: depart at speed 300 percent -> population 300 -> 282, hall built, happy timer 60, small food store untouched
+  ok    HzDvDepartTrappist1: depart at speed 1000 percent -> population 300 -> 282, hall built, happy timer 200, small food store untouched
+  ok    HzDvDepartTrappist1: depart at speed 50 percent -> population 300 -> 282, hall built, happy timer 10, small food store untouched
+  ok    HzDvDepartTrappist1: depart at speed 5 percent -> population 300 -> 282, hall built, happy timer 2, small food store untouched
+  ok    HzDvDepartTrappist1 doOutcome: only API names of the fakes were used
+  ok    HzDvDepartTrappist1: a full food store (9000) is cut to half of the NEW growth threshold (3574), right after the population change
+  ok    HzDvDepartTrappist1: message to players 1, 2 and 4 (alive, not the owner; player 3 is dead): [1, 2, 4]
+  ok    HzDvDepartTrappist1: message text: The Lunarian Seedship TRAPPIST-1 has departed from Lagrange Harbour with 18 wardens and a cargo of frozen embryos aboard, bound for TRAPPIST-1, 40.7 light-years away. It will not arrive for about 970 years.
+  ok    HzDvDepartTrappist1: from exactly 118 citizens the city keeps 100
+  ok    HzDvDepartTrappist1: doOutcome in a city of 117 changes nothing
+  ok    HzDvDepartTrappist1: doOutcome in a city of 18 changes nothing
+  ok    HzDvDepartTrappist1: doOutcome in a city of 1 changes nothing
+  ok    HzDvDepartTrappist1: doOutcome in another player's city changes nothing
+  ok    HzDvDepartTrappist1: doOutcome on a plot without a city changes nothing
+  ok    HzDvDepartTrappist1: hall already in the city -> not added twice, the rest happens
+  ok    HzDvDepartTrappist1: hall Type missing from the game -> no building call, no error, the rest happens
+  ok    HzDvDepartTrappist1: a failing changePopulation is caught and logged once, nothing propagates
+  ok    HzDvDepartTrappist1: a failing changeHasBuilding is caught and logged once, nothing propagates
+  ok    HzDvDepartTrappist1: a failing changeHappinessTimer is caught and logged once, nothing propagates
+  ok    HzDvDepartTrappist1: a failing addMessage is caught and logged once, nothing propagates
+  ok    HzDvDepartTrappist1: a failing getSpeedPercent is caught and logged once, nothing propagates
+  ok    HzDvDepartTrappist1: a failing getText is caught and logged once, nothing propagates
+  ok    HzDvDepartTrappist1: doOutcome on a plot object without any API raises nothing and logs once
+  ok    HzDvDepartTrappist1: display: 18 citizens leave for TRAPPIST-1 for good (100 must stay); the TRAPPIST-1 Departure Hall rises here; +1 happiness for 20 turns; every civilization hears the news
+  ok    HzDvDepartTrappist1: display at speed 300 names 60 turns
+  ok    HzDvDepartTrappist1: display falls back to a unicode text when a lookup fails: 18 citizens leave for TRAPPIST-1 for good
+  ok    HzDvDepartTrappist1: display with a plot object without any API is still unicode
+  ok    HzDvDepartTrappist1 getDisplay: only API names of the fakes were used
+
+== all six seedships in one city of 170 (the DLL re-runs isPossible for every unit before it executes)
+  ok    stack of six in a city of 170: Lalande 21185 (170 -> 160), Gliese 1061 (-> 148), Luyten's Star (-> 136), Wolf 1061 (-> 122) and Gliese 1002 (-> 106) depart, TRAPPIST-1 is refused (106 is less than 118): Lalande 21185, Gliese 1061, Luyten's Star, Wolf 1061, Gliese 1002, population 106
+  ok    stack of six in a city of 450: all depart (82 citizens), 368 stay
+  ok    and the city holds all six halls
+
+RESULT: all 297 checks ok

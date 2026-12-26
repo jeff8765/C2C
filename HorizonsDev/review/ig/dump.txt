@@ -1,0 +1,472 @@
+===== BUILDING_HZ_URANIAN_METHANOTROPH_VATS | Methanotroph Protein Vats
+   Advisor=ADVISOR_GROWTH
+   PrereqTech=TECH_DESIGNER_MICROBIOLOGY
+   iCost=5255
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_URANUS
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iHealth=2
+   iAsset=6
+   YieldChanges=18,0,0
+   ConstructSound=AS2D_BUILD_GRANARY
+   Flavors/Flavor/FlavorType=FLAVOR_GROWTH
+   Flavors/Flavor/iFlavor=8
+  STRAT: A cheap early source of food and a little health for a city at Uranus. Build it soon after the colony is founded.
+===== BUILDING_HZ_RECONNECTION_OBSERVATORY | Reconnection Observatory
+   Advisor=ADVISOR_SCIENCE
+   PrereqTech=TECH_HYPERMAGNETICS
+   iCost=6555
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_URANUS
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iAsset=6
+   CommerceChanges=0,30,0,0
+   CommerceModifiers=0,15,0,0
+   SpecialistCounts/SpecialistCount/SpecialistType=SPECIALIST_SCIENTIST
+   SpecialistCounts/SpecialistCount/iSpecialistCount=2
+   ConstructSound=AS2D_BUILD_OBSERVATORY
+   Flavors/Flavor/FlavorType=FLAVOR_SCIENCE
+   Flavors/Flavor/iFlavor=9
+  STRAT: A research station for a city at Uranus, with flat research, a research multiplier and room for scientists. It pays best where other research buildings already stand.
+===== BUILDING_HZ_TROPOPAUSE_SUPERCONDUCTOR_LOOP | Tropopause Superconductor Loop
+   Advisor=ADVISOR_ECONOMY
+   PrereqTech=TECH_THERMAL_NEGATION
+   iCost=7455
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_URANUS
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iMaintenanceModifier=-20
+   iAsset=6
+   CommerceChanges=15,20,0,0
+   ConstructSound=AS2D_BUILD_ACCELERATOR
+   Flavors/Flavor/FlavorType=FLAVOR_GOLD
+   Flavors/Flavor/iFlavor=8
+  STRAT: Cuts city maintenance sharply and adds some research and gold. Build it once a city at Uranus has grown large enough for upkeep to hurt.
+===== BUILDING_HZ_RING_SHEPHERD_STATION | Ring Shepherd Station
+   Advisor=ADVISOR_ECONOMY
+   PrereqTech=TECH_ASTEROID_EXTRACTION
+   iCost=7155
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_URANUS
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iHealth=2
+   iAsset=6
+   YieldChanges=0,25,0
+   CommerceChanges=15,0,0,0
+   ConstructSound=AS2D_BUILD_HARBOR
+   Flavors/Flavor/FlavorType=FLAVOR_PRODUCTION
+   Flavors/Flavor/iFlavor=7
+  STRAT: Gives a city at Uranus production, a little gold and some health from ring ice and carbon that would otherwise have to be shipped in.
+===== BUILDING_HZ_URANIAN_DEUTERIUM_TOWER | Deuterium Fractionation Tower
+   Advisor=ADVISOR_ECONOMY
+   PrereqTech=TECH_FUSION_SPACECRAFT
+   iCost=12955
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_URANUS
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE,BUILDING_FB5_HELIUM_THREE_SCOOP
+   iTradeRoutes=1
+   iAsset=6
+   CommerceChanges=40,0,0,0
+   CommerceModifiers=15,0,0,0
+   ConstructSound=AS2D_BUILD_OIL_REFINERY
+   Flavors/Flavor/FlavorType=FLAVOR_GOLD
+   Flavors/Flavor/iFlavor=9
+  STRAT: A late commerce building for a city at Uranus: gold, a gold multiplier and an extra trade route. Requires a Helium-3 Scoop Fleet in the city.
+===== BUILDING_HZ_OBERON_CRATER_DEPOT | Oberon Crater-Floor Depot
+   Advisor=ADVISOR_ECONOMY
+   PrereqTech=TECH_LUNAR_TRADE
+   iCost=4955
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_UMBRIEL
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iMaintenanceModifier=-10
+   iTradeRoutes=1
+   iAsset=6
+   YieldChanges=0,12,0
+   CommerceChanges=20,0,0,0
+   ConstructSound=AS2D_BUILD_AIRPORT
+   Flavors/Flavor/FlavorType=FLAVOR_GOLD
+   Flavors/Flavor/iFlavor=7
+  STRAT: An early logistics base for a city on the moons of Uranus: an extra trade route, lower maintenance and a little production and gold.
+===== BUILDING_HZ_UMBRIEL_CARBON_WORKS | Umbriel Carbon Works
+   Advisor=ADVISOR_ECONOMY
+   PrereqTech=TECH_NANOMINING
+   iCost=6955
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_UMBRIEL
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE,BUILDING_UMBRIEL_COLONY
+   iAsset=6
+   YieldChanges=0,30,0
+   YieldModifiers=0,10,0
+   CommerceChanges=15,0,0,0
+   ExtraFreeBonuses/ExtraFreeBonus/FreeBonus=BONUS_NANOTUBES
+   ExtraFreeBonuses/ExtraFreeBonus/iNumFreeBonuses=1
+   ConstructSound=AS2D_BUILD_FACTORY
+   Flavors/Flavor/FlavorType=FLAVOR_PRODUCTION
+   Flavors/Flavor/iFlavor=9
+  STRAT: The industrial building of the Uranian moons: production, a small production multiplier and a supply of nanotubes. Requires an Umbriel Colony in the city.
+===== BUILDING_HZ_MESSINA_CHASMATA_REDOUBT | Messina Chasmata Redoubt
+   Advisor=ADVISOR_MILITARY
+   PrereqTech=TECH_ADVANCED_SHIELDING
+   iCost=7255
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_UMBRIEL
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iNukeModifier=-25
+   iDefense=35
+   iBombardDefense=30
+   iAsset=8
+   ConstructSound=AS2D_BUILD_WALLS
+   Flavors/Flavor/FlavorType=FLAVOR_MILITARY
+   Flavors/Flavor/iFlavor=9
+  STRAT: A fortress for a city on the moons of Uranus. It adds strong defence and bombardment resistance and blunts nuclear attack, so build it in an exposed frontier colony.
+===== BUILDING_HZ_ARIEL_CHASMA_CANOPY | Ariel Chasma Canopy
+   Advisor=ADVISOR_GROWTH
+   PrereqTech=TECH_PARATERRAFORMING
+   iCost=12255
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_UMBRIEL
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iHealth=3
+   iHappiness=3
+   iAsset=6
+   YieldChanges=15,0,0
+   CommerceChanges=0,0,15,0
+   ConstructSound=AS2D_BUILD_ARBORETUM
+   Flavors/Flavor/FlavorType=FLAVOR_GROWTH
+   Flavors/Flavor/iFlavor=9
+  STRAT: The showpiece habitat of the Uranian moons, giving happiness, health, food and a little culture. Build it when the colony needs room to grow.
+===== BUILDING_HZ_MIRANDA_CORONA_INSTITUTE | Miranda Corona Institute
+   Advisor=ADVISOR_SCIENCE
+   PrereqTech=TECH_GEOSCULPTING
+   iCost=12455
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_UMBRIEL
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   GreatPeopleUnitType=UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange=2
+   iAsset=6
+   CommerceChanges=0,50,0,0
+   CommerceModifiers=0,15,0,0
+   SpecialistCounts/SpecialistCount/SpecialistType=SPECIALIST_ENGINEER
+   SpecialistCounts/SpecialistCount/iSpecialistCount=2
+   ConstructSound=AS2D_BUILD_UNIVERSITY
+   Flavors/Flavor/FlavorType=FLAVOR_SCIENCE
+   Flavors/Flavor/iFlavor=9
+  STRAT: A late research building for the moons of Uranus that also has room for engineers and produces great engineer points.
+===== BUILDING_HZ_WINTER_SOLETTA | The Winter Soletta
+   iMaxPlayerInstances=1
+   Advisor=ADVISOR_GROWTH
+   PrereqTech=TECH_ORBITAL_MEGASTRUCTURES
+   bNeverCapture=1
+   iCost=22755
+   iHurryCostModifier=10000
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_URANUS
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE,BUILDING_FB5_CLOUD_DECK_HABITAT
+   iGlobalHealth=1
+   iHealth=3
+   iHappiness=3
+   iAsset=10
+   YieldChanges=20,0,0
+   CommerceChanges=0,0,20,0
+   ConstructSound=AS2D_BUILD_SPACEWAY
+   Flavors/Flavor/FlavorType=FLAVOR_GROWTH
+   Flavors/Flavor/iFlavor=10
+   Flavors/Flavor/FlavorType=FLAVOR_CULTURE
+   Flavors/Flavor/iFlavor=5
+  STRAT: National Wonder for a city at Uranus that already has a Cloud Deck Habitat. It gives the city food, health, happiness and culture, and its surplus harvest adds a little health in every one of your cities.
+===== BUILDING_HZ_GLOBE_OF_MIRANDA | The Globe of Miranda
+   iMaxGlobalInstances=1
+   Advisor=ADVISOR_CULTURE
+   PrereqTech=TECH_CULTURAL_EVOLUTION
+   iCost=35255
+   iHurryCostModifier=10000
+   iConquestProb=100
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_UMBRIEL
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE,BUILDING_UMBRIEL_COLONY
+   GreatPeopleUnitType=UNIT_ARTIST
+   iGreatPeopleRateChange=4
+   iGlobalHappiness=2
+   iAsset=20
+   CommerceChanges=0,0,60,0
+   CommerceModifiers=0,0,20,0
+   SpecialistCounts/SpecialistCount/SpecialistType=SPECIALIST_ARTIST
+   SpecialistCounts/SpecialistCount/iSpecialistCount=2
+   PropertyManipulators/PropertySource/PropertySourceType=PROPERTYSOURCE_CONSTANT
+   PropertyManipulators/PropertySource/PropertyType=PROPERTY_TOURISM
+   PropertyManipulators/PropertySource/iAmountPerTurn=15
+   ConstructSound=AS2D_BUILD_THEATRE
+   Flavors/Flavor/FlavorType=FLAVOR_CULTURE
+   Flavors/Flavor/iFlavor=10
+  STRAT: World Wonder for a city on the moons of Uranus that has an Umbriel Colony. It is a very large source of culture with room for artists, great artist points and tourism, and it makes every one of your cities a little happier.
+===== BUILDING_HZ_SHEARWATER_GLIDER_ROOST | Shearwater Glider Roost
+   Advisor=ADVISOR_ECONOMY
+   PrereqTech=TECH_LEVITATION
+   iCost=4755
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_NEPTUNE
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iMaintenanceModifier=-10
+   iTradeRoutes=1
+   iAsset=6
+   CommerceChanges=15,0,0,0
+   ConstructSound=AS2D_BUILD_AIRPORT
+   Flavors/Flavor/FlavorType=FLAVOR_GOLD
+   Flavors/Flavor/iFlavor=7
+  STRAT: An early trade building for a city at Neptune: an extra trade route, lower maintenance and some gold. Cheap enough to build on arrival.
+===== BUILDING_HZ_NEPTUNIAN_DIAMOND_WORKS | Neptunian Diamond Works
+   Advisor=ADVISOR_ECONOMY
+   PrereqTech=TECH_SUPERCHARGED_CRYSTALLOGRAPHY
+   iCost=5455
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_NEPTUNE
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iAsset=6
+   YieldChanges=0,20,0
+   CommerceChanges=25,0,0,0
+   ExtraFreeBonuses/ExtraFreeBonus/FreeBonus=BONUS_SYNTHETIC_DIAMOND
+   ExtraFreeBonuses/ExtraFreeBonus/iNumFreeBonuses=1
+   ConstructSound=AS2D_BUILD_FACTORY
+   Flavors/Flavor/FlavorType=FLAVOR_PRODUCTION
+   Flavors/Flavor/iFlavor=8
+  STRAT: An early industrial building for a city at Neptune, giving production and gold and a supply of synthetic diamond.
+===== BUILDING_HZ_KUIPER_CHANDLERY | Kuiper Chandlery
+   Advisor=ADVISOR_ECONOMY
+   PrereqTech=TECH_KUIPER_BELT_EXPLORATION
+   iCost=6355
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_NEPTUNE
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iTradeRouteModifier=15
+   iAsset=6
+   CommerceChanges=30,0,0,0
+   CommerceModifiers=10,0,0,0
+   ConstructSound=AS2D_BUILD_MARKETPLACE
+   Flavors/Flavor/FlavorType=FLAVOR_GOLD
+   Flavors/Flavor/iFlavor=9
+  STRAT: A commerce building for a city at Neptune: gold, a gold multiplier and more valuable trade routes. It is required for The Kuiper Gate.
+===== BUILDING_HZ_DARK_VORTEX_SONDE_FLEET | Dark Vortex Sonde Fleet
+   Advisor=ADVISOR_SCIENCE
+   PrereqTech=TECH_SMART_DUST
+   iCost=6755
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_NEPTUNE
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iAsset=6
+   CommerceChanges=0,60,0,0
+   SpecialistCounts/SpecialistCount/SpecialistType=SPECIALIST_SCIENTIST
+   SpecialistCounts/SpecialistCount/iSpecialistCount=1
+   ConstructSound=AS2D_BUILD_LABORATORY
+   Flavors/Flavor/FlavorType=FLAVOR_SCIENCE
+   Flavors/Flavor/iFlavor=8
+  STRAT: A research building for a city at Neptune, with a large amount of flat research and room for a scientist.
+===== BUILDING_HZ_ADAMS_ARC_CONSERVANCY | Adams Arc Conservancy
+   Advisor=ADVISOR_CULTURE
+   PrereqTech=TECH_GRAVITY_CONTROL
+   iCost=13455
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_NEPTUNE
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iHappiness=3
+   iAsset=8
+   CommerceChanges=0,0,35,0
+   SpecialistCounts/SpecialistCount/SpecialistType=SPECIALIST_ARTIST
+   SpecialistCounts/SpecialistCount/iSpecialistCount=1
+   PropertyManipulators/PropertySource/PropertySourceType=PROPERTYSOURCE_CONSTANT
+   PropertyManipulators/PropertySource/PropertyType=PROPERTY_TOURISM
+   PropertyManipulators/PropertySource/iAmountPerTurn=15
+   ConstructSound=AS2D_BUILD_MUSEUM
+   Flavors/Flavor/FlavorType=FLAVOR_CULTURE
+   Flavors/Flavor/iFlavor=9
+  STRAT: A late culture building for a city at Neptune: culture, happiness, tourism and room for an artist.
+===== BUILDING_HZ_TRITON_CRYOSTASIS_VAULTS | Triton Cryostasis Vaults
+   Advisor=ADVISOR_GROWTH
+   PrereqTech=TECH_CRYONICS
+   iCost=6455
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_TRITON
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE,BUILDING_TRITON_COLONY
+   iHealth=4
+   iAsset=6
+   SpecialistCounts/SpecialistCount/SpecialistType=SPECIALIST_DOCTOR
+   SpecialistCounts/SpecialistCount/iSpecialistCount=2
+   PropertyManipulators/PropertySource/PropertySourceType=PROPERTYSOURCE_CONSTANT
+   PropertyManipulators/PropertySource/PropertyType=PROPERTY_DISEASE
+   PropertyManipulators/PropertySource/iAmountPerTurn=-20
+   ConstructSound=AS2D_BUILD_HOSPITAL
+   Flavors/Flavor/FlavorType=FLAVOR_GROWTH
+   Flavors/Flavor/iFlavor=8
+  STRAT: The hospital of a Triton colony: plenty of health, room for doctors and less disease. Requires a Triton Colony in the city.
+===== BUILDING_HZ_PHAROS_CRATER_BEACON | Pharos Crater Beacon
+   Advisor=ADVISOR_ECONOMY
+   PrereqTech=TECH_PHOTONIC_SATELLITES
+   iCost=7055
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_TRITON
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iTradeRoutes=1
+   iTradeRouteModifier=20
+   iLineOfSight=1
+   iAsset=6
+   CommerceChanges=20,0,0,0
+   ConstructSound=AS2D_BUILD_BROADCASTTOWER
+   Flavors/Flavor/FlavorType=FLAVOR_GOLD
+   Flavors/Flavor/iFlavor=8
+  STRAT: A navigation beacon for a city near Triton. It makes the city's trade routes more valuable, adds another route and some gold, and extends the city's sight.
+===== BUILDING_HZ_NEREID_PICKET_STATION | Nereid Picket Station
+   Advisor=ADVISOR_MILITARY
+   PrereqTech=TECH_PLANETARY_DEFENSES
+   iCost=7355
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_TRITON
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   iDefense=25
+   iBombardDefense=20
+   iEspionageDefense=10
+   iLineOfSight=2
+   iAsset=8
+   CommerceChanges=0,0,0,15
+   ConstructSound=AS2D_BUILD_COMMAND_BUNKER
+   Flavors/Flavor/FlavorType=FLAVOR_MILITARY
+   Flavors/Flavor/iFlavor=8
+  STRAT: An early-warning post for a city near Triton: longer sight, protection against spies, some espionage and a moderate boost to the city's defences.
+===== BUILDING_HZ_CANTALOUPE_TERRAIN_FARMS | Cantaloupe Terrain Farms
+   Advisor=ADVISOR_GROWTH
+   PrereqTech=TECH_EXTRATERRESTRIAL_AGRICULTURE
+   iCost=7655
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_TRITON
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE,BUILDING_FB5_NITROGEN_GEYSER_STATION
+   iHealth=2
+   iAsset=6
+   YieldChanges=25,0,0
+   ConstructSound=AS2D_BUILD_GREENHOUSE
+   Flavors/Flavor/FlavorType=FLAVOR_GROWTH
+   Flavors/Flavor/iFlavor=9
+  STRAT: The main farm of a Triton colony, giving plenty of food and some health. Requires a Nitrogen Geyser Station in the city.
+===== BUILDING_HZ_TRITON_PLUME_TERRACES | Triton Plume Terraces
+   Advisor=ADVISOR_CULTURE
+   PrereqTech=TECH_COSMIC_PERSPECTIVE
+   iCost=12855
+   iHurryCostModifier=10000
+   iConquestProb=66
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_TRITON
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE,BUILDING_FB5_NITROGEN_GEYSER_STATION
+   iHappiness=4
+   iAsset=8
+   CommerceChanges=15,0,30,0
+   PropertyManipulators/PropertySource/PropertySourceType=PROPERTYSOURCE_CONSTANT
+   PropertyManipulators/PropertySource/PropertyType=PROPERTY_TOURISM
+   PropertyManipulators/PropertySource/iAmountPerTurn=12
+   ConstructSound=AS2D_BUILD_PARK
+   Flavors/Flavor/FlavorType=FLAVOR_CULTURE
+   Flavors/Flavor/iFlavor=8
+  STRAT: A late happiness and culture building for a Triton colony that also brings in gold and tourism. Requires a Nitrogen Geyser Station in the city.
+===== BUILDING_HZ_LE_VERRIER_INSTITUTE | Le Verrier Institute
+   iMaxPlayerInstances=1
+   Advisor=ADVISOR_SCIENCE
+   PrereqTech=TECH_ASTROGATION_CONSTELLATION
+   bNeverCapture=1
+   iCost=22255
+   iHurryCostModifier=10000
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_NEPTUNE
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE
+   GreatPeopleUnitType=UNIT_SCIENTIST
+   iGreatPeopleRateChange=3
+   iAsset=10
+   CommerceChanges=0,50,0,0
+   CommerceModifiers=0,15,0,0
+   SpecialistCounts/SpecialistCount/SpecialistType=SPECIALIST_SCIENTIST
+   SpecialistCounts/SpecialistCount/iSpecialistCount=2
+   ConstructSound=AS2D_BUILD_OBSERVATORY
+   Flavors/Flavor/FlavorType=FLAVOR_SCIENCE
+   Flavors/Flavor/iFlavor=10
+  STRAT: National Wonder for a city at Neptune. It adds a great deal of research, a research multiplier, room for scientists and great scientist points, so build it in your best outer-system research city.
+===== BUILDING_HZ_KUIPER_GATE | The Kuiper Gate
+   iMaxGlobalInstances=1
+   Advisor=ADVISOR_ECONOMY
+   PrereqTech=TECH_PLANET_SCOUTING
+   iCost=37255
+   iHurryCostModifier=10000
+   iConquestProb=100
+   MapCategoryTypes=MAPCATEGORY_JOVIAN,MAPCATEGORY_SOLAR_SYSTEM
+   PrereqOrTerrain/PrereqTerrain/TerrainType=TERRAIN_NEPTUNE
+   PrereqOrTerrain/PrereqTerrain/bPrereqTerrain=1
+   PrereqInCityBuildings=BUILDING_SPACE_COLONY_DEEP_SPACE,BUILDING_HZ_KUIPER_CHANDLERY
+   iGlobalHealth=2
+   iTradeRoutes=2
+   iGlobalTradeRoutes=1
+   iTradeRouteModifier=25
+   iAsset=20
+   CommerceChanges=50,0,30,0
+   ConstructSound=AS2D_BUILD_SPACEWAY
+   Flavors/Flavor/FlavorType=FLAVOR_GOLD
+   Flavors/Flavor/iFlavor=10
+   Flavors/Flavor/FlavorType=FLAVOR_GROWTH
+   Flavors/Flavor/iFlavor=6
+  STRAT: World Wonder for a city at Neptune that has a Kuiper Chandlery. It adds trade routes in the city and another in every one of your cities, makes the city's routes more valuable, and improves health everywhere with volatiles from the belt.

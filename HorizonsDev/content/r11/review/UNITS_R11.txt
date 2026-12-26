@@ -1,0 +1,567 @@
+# round 11 - one role scan + window check over every round-11 unit (units_r11.py)
+
+== edges
+merge:UB   UNIT_HUNTER                              x13   -> UNIT_HZ_FALCONERS                        x27   ok
+merge:UR   UNIT_OUTRIGGER                           x14   -> UNIT_HZ_PENTEKONTER                      x31   ok | target gates the source lacks: building BUILDING_SHIPWRIGHT
+merge:UB   UNIT_HZ_HOUNDSMAN                        x16   -> UNIT_HZ_FALCONERS                        x27   ok
+merge:UB   UNIT_WORKER                              x19   -> UNIT_HZ_CORVEE_LABOURERS                 x33   ok
+merge:UR   UNIT_HZ_LAPITA_CANOE                     x22   -> UNIT_HZ_WAA_KAULUA                       x39   ok
+merge:RN   UNIT_WORKBOAT_CLASSIC                    x22   -> UNIT_HZ_GADITAN_HIPPOS                   x33   ok
+merge:UR   UNIT_WORKBOAT_CLASSIC                    x22   -> UNIT_HZ_URINATORES                       x41   ok
+merge:UB   UNIT_JAVELINEER                          x24   -> UNIT_HZ_VELITES                          x33   ok | target gates the source lacks: one of BONUS_COPPER_WARES/BONUS_IRON_WARES
+merge:UB   UNIT_ARSONIST                            x25   -> UNIT_HZ_FIRE_POT_THROWERS                x51   ok | target gates the source lacks: bonus BONUS_SULPHUR
+merge:UB   UNIT_PACKMULE                            x25   -> UNIT_HZ_KHABIR_GUIDES                    x43   ok
+own:UB     UNIT_HZ_FALCONERS                        x27   -> UNIT_HZ_VENATOR                          x38   ok
+own:UB     UNIT_HZ_MIDWIVES                         x28   -> UNIT_APOTHECARY                          x39   ok | target gates the source lacks: bonus BONUS_SOAP; one building of BUILDING_APOTHECARY_SHOP/BUILDING_HEALTHCARE_MEGACOMPLEX/BUILDING_PHARMACY; one of BONUS_SCROLLS
+merge:UB   UNIT_SPY                                 x29   -> UNIT_HZ_FRUMENTARII                      x42   ok
+merge:UB   UNIT_BANDIT_RIDER                        x30   -> UNIT_HZ_BORDER_REIVERS                   x49   ok
+merge:UB   UNIT_EARLY_MACEMAN                       x30   -> UNIT_HZ_KORYNEPHOROI                     x36   ok | target gates the source lacks: one of BONUS_BRONZE_WARES/BONUS_IRON_WARES
+merge:UB   UNIT_VET                                 x30   -> UNIT_HZ_HIPPIATROI                       x39   ok
+own:UR     UNIT_HZ_PENTEKONTER                      x31   -> UNIT_HZ_LONGSHIP                         x49   ok
+own:UB     UNIT_HZ_CORVEE_LABOURERS                 x33   -> UNIT_WORKER_INDUSTRIAL                   x83   ok
+own:RN     UNIT_HZ_GADITAN_HIPPOS                   x33   -> UNIT_WORKBOAT_MIDDLE                     x49   ok
+own:UB     UNIT_HZ_VELITES                          x33   -> UNIT_SKIRMISHER                          x41   ok (inherited from the live line: UnitAIs lost COUNTER)
+own:RM     UNIT_HZ_OIKISTES                         x34   -> UNIT_COLONIST                            x64   ok
+merge:UR   UNIT_DRAGON_SHIP_PIRATE                  x36   -> UNIT_HZ_WOKOU_RAIDERS                    x49   ok
+own:UB     UNIT_HZ_EPIBATAI                         x36   -> UNIT_HZ_SEA_SOLDIERS                     x67   ok | target gates the source lacks: bonus BONUS_SULPHUR; one of BONUS_FIREARMS
+own:UB     UNIT_HZ_KORYNEPHOROI                     x36   -> UNIT_MACEMAN                             x48   ok (inherited from the live line: UnitAIs lost CITY_DEFENSE)
+merge:UB   UNIT_LIGHT_SWORDSMAN                     x36   -> UNIT_HZ_LEGIONARY                        x38   ok | target gates the source lacks: bonus BONUS_IRON_WARES
+merge:UB   UNIT_EXPLORER                            x37   -> UNIT_HZ_KHABIR_GUIDES                    x43   ok
+merge:UB   UNIT_SIEGE_ENGINEER                      x37   -> UNIT_HZ_INGENIATORS                      x43   ok
+merge:UB   UNIT_HORSE_ARCHER                        x38   -> UNIT_HZ_GHULAMS                          x48   ok | target gates the source lacks: one of BONUS_IRON_WARES
+own:UB     UNIT_HZ_LEGIONARY                        x38   -> UNIT_SWORDSMAN                           x48   ok
+merge:UB   UNIT_PATROLS                             x38   -> UNIT_HZ_VIGILES                          x43   ok
+merge:UB   UNIT_HORSE_CROSSBOWMAN                   x39   -> UNIT_HZ_GHULAMS                          x48   ok
+merge:UB   UNIT_HZ_BEMATIST                         x39   -> UNIT_HZ_KHABIR_GUIDES                    x43   ok
+own:UB     UNIT_HZ_HIPPIATROI                       x39   -> UNIT_HZ_HORSE_LEECHES                    x49   ok
+own:UR     UNIT_HZ_WAA_KAULUA                       x39   -> UNIT_CARAVEL                             x56   ok (inherited from the live line: UnitAIs lost ASSAULT_SEA,SETTLER_SEA) | target gates the source lacks: building BUILDING_SHIPWRIGHT
+merge:UB   UNIT_ANCIENT_ROCKETEER                   x41   -> UNIT_HZ_FIRE_LANCERS                     x51   ok
+merge:UB   UNIT_HZ_HUNNIC_SIEGE_TOWER               x41   -> UNIT_HZ_THUNDERCLAP_TREBUCHET            x51   ok | target gates the source lacks: bonus BONUS_SULPHUR
+own:UR     UNIT_HZ_URINATORES                       x41   -> UNIT_WORKBOAT_MIDDLE                     x49   ok
+merge:UB   UNIT_SIEGE_RAM                           x41   -> UNIT_HZ_THUNDERCLAP_TREBUCHET            x51   ok | target gates the source lacks: bonus BONUS_SULPHUR
+merge:UB   UNIT_SIEGE_TOWER                         x41   -> UNIT_HZ_THUNDERCLAP_TREBUCHET            x51   ok | target gates the source lacks: bonus BONUS_SULPHUR
+merge:UB   UNIT_SKIRMISHER                          x41   -> UNIT_HZ_ALMOGAVARS                       x49   ok | target gates the source lacks: one of BONUS_IRON_WARES
+own:UB     UNIT_HZ_FRUMENTARII                      x42   -> UNIT_HZ_BARID_OFFICERS                   x52   ok
+own:UB     UNIT_HZ_INGENIATORS                      x43   -> UNIT_GEAR_MECHANIC                       x54   ok | target gates the source lacks: bonus BONUS_STEEL_WARES; one building of BUILDING_HYPERMARKET/BUILDING_WATCHMAKERS_SHOP; one of BONUS_TOOLS
+own:UB     UNIT_HZ_KHABIR_GUIDES                    x43   -> UNIT_ADVENTURER                          x56   ok | target gates the source lacks: bonus BONUS_HORSE; building BUILDING_ANIMAL_TRAINER_HORSE
+own:UB     UNIT_HZ_VIGILES                          x43   -> UNIT_GUARD                               x55   ok | target gates the source lacks: one building of BUILDING_GUARDHOUSE/BUILDING_GUARD_STATION/BUILDING_POLICE_PRECINCT/BUILDING_POLICE_STATION/BUILDING_SHERIFFS_OFFICE
+own:RG     UNIT_HZ_FABRI                            x45   -> UNIT_WORKER_INDUSTRIAL                   x83   ok
+own:RB     UNIT_HZ_MARKET_INSPECTORS                x46   -> UNIT_GUARD                               x55   ok | target gates the source lacks: one building of BUILDING_GUARDHOUSE/BUILDING_GUARD_STATION/BUILDING_POLICE_PRECINCT/BUILDING_POLICE_STATION/BUILDING_SHERIFFS_OFFICE
+own:UB     UNIT_HZ_GHULAMS                          x48   -> UNIT_CUIRASSIER                          x63   ok (inherited from the live line: UnitAIs lost COUNTER) | target gates the source lacks: bonus BONUS_FIREARMS; bonus BONUS_SULPHUR
+merge:UB   UNIT_TREBUCHET                           x48   -> UNIT_HZ_THUNDERCLAP_TREBUCHET            x51   ok | target gates the source lacks: bonus BONUS_SULPHUR
+own:UB     UNIT_HZ_ALMOGAVARS                       x49   -> UNIT_MUSKETMAN                           x66   ok (inherited from the live line: UnitAIs lost ATTACK_CITY) | target gates the source lacks: bonus BONUS_SULPHUR; one of BONUS_FIREARMS
+own:UB     UNIT_HZ_BORDER_REIVERS                   x49   -> UNIT_HIGHWAYMAN                          x63   ok | target gates the source lacks: building BUILDING_HIGHWAYMANS_HIDEOUT; one of BONUS_FIREARMS
+own:UB     UNIT_HZ_HORSE_LEECHES                    x49   -> UNIT_FIELD_VET                           x64   ok | target gates the source lacks: bonus BONUS_DRUGS; building BUILDING_ANIMAL_TRAINER_HORSE; one building of BUILDING_FIELD_HOSPITAL/BUILDING_HEALTHCARE_MEGACOMPLEX
+merge:UC   UNIT_HZ_SIEGE_MINERS                     x49   -> UNIT_HZ_PETARDIERS                       x62   ok | target gates the source lacks: bonus BONUS_SULPHUR
+own:UR     UNIT_HZ_WOKOU_RAIDERS                    x49   -> UNIT_BARBARY_CORSAIR                     x62   ok
+merge:UC   UNIT_ANCIENT_FLAMETHROWER                x50   -> UNIT_HZ_PETARDIERS                       x62   ok | target gates the source lacks: bonus BONUS_SULPHUR
+merge:UC   UNIT_ENTERTAINER                         x51   -> UNIT_HZ_OPERA_COMPANY                    x63   ok
+own:UB     UNIT_HZ_FIRE_LANCERS                     x51   -> UNIT_ARQUEBUSIER                         x63   ok (inherited from the live line: UnitAIs lost ATTACK_CITY) | target gates the source lacks: one of BONUS_FIREARMS
+own:UB     UNIT_HZ_FIRE_POT_THROWERS                x51   -> UNIT_GRENADIER                           x69   ok
+merge:UC   UNIT_HZ_KUBA_MASK_DANCERS                x51   -> UNIT_HZ_OPERA_COMPANY                    x63   ok
+own:UB     UNIT_HZ_THUNDERCLAP_TREBUCHET            x51   -> UNIT_BOMBARD                             x62   ok | target gates the source lacks: bonus BONUS_IRON_WARES; building BUILDING_CANNON_FORGE; one of BONUS_SULPHUR
+own:UB     UNIT_HZ_BARID_OFFICERS                   x52   -> UNIT_HZ_INTELLIGENCER                    x63   ok
+merge:UC   UNIT_GEAR_MECHANIC                       x54   -> UNIT_HZ_MILLWRIGHTS                      x71   ok
+own:RW     UNIT_HZ_CONDOTTIERI                      x55   -> UNIT_CUIRASSIER                          x63   ok | target gates the source lacks: bonus BONUS_FIREARMS; bonus BONUS_SULPHUR
+merge:RL   UNIT_ADVENTURER                          x56   -> UNIT_HZ_EPIGRAPHIC_EXPEDITION            x75   ok
+own:RC     UNIT_HZ_YEOMEN_OF_THE_GUARD              x57   -> UNIT_REN_IMP_GUARD                       x66   ok | target gates the source lacks: one of BONUS_SULPHUR
+own:RU     UNIT_HZ_COMPANY_COURIER                  x58   -> UNIT_FREIGHT                             x87   ok
+own:RB     UNIT_HZ_FAIR_CONVOY                      x59   -> UNIT_FREIGHT                             x87   ok
+own:RD     UNIT_HZ_ACCOUCHEURS                      x60   -> UNIT_HZ_HEALTH_VISITORS                  x95   ok | target gates the source lacks: one building of BUILDING_DOCTORS_OFFICE/BUILDING_HEALTHCARE_MEGACOMPLEX/BUILDING_HOSPITAL/BUILDING_MEDICAL_CLINIC/BUILDING_SURGEONS_OFFICE
+own:RM     UNIT_HZ_JULFAN_MERCHANTS                 x60   -> UNIT_FREIGHT                             x87   ok
+own:UC     UNIT_HZ_PETARDIERS                       x62   -> UNIT_HZ_SAPPERS                          x70   ok (inherited from the live line: UnitAIs lost COLLATERAL) | target gates the source lacks: bonus BONUS_IRON_WARES; one of BONUS_SULPHUR
+own:UC     UNIT_HZ_PETARDIERS                       x62   -> UNIT_HZ_FLAME_PIONEERS                   x82   ok (inherited from the live line: bombard 18 -> 0) | target gates the source lacks: bonus BONUS_CHEMICALS; one of BONUS_PETROLEUM_PRODUCTS
+own:UC     UNIT_HZ_OPERA_COMPANY                    x63   -> UNIT_HZ_VAUDEVILLE_TROUPE                x89   ok
+merge:UC   UNIT_FIELD_VET                           x64   -> UNIT_HZ_VETERINARY_SURGEONS              x76   ok | target gates the source lacks: one building of BUILDING_FIELD_HOSPITAL/BUILDING_HEALTHCARE_MEGACOMPLEX/BUILDING_VETERINARIAN
+merge:UR   UNIT_FRIGATE                             x64   -> UNIT_HZ_HEAVY_FRIGATE                    x71   ok
+merge:UR   UNIT_PRIVATEER                           x66   -> UNIT_HZ_COMMERCE_RAIDER                  x79   ok | target gates the source lacks: bonus BONUS_COAL; one of BONUS_IRON_WARES/BONUS_STEEL_WARES
+merge:UC   UNIT_REN_IMP_GUARD                       x66   -> UNIT_HZ_PALACE_GUARD                     x85   ok | target gates the source lacks: one of BONUS_AMMUNITION
+own:UC     UNIT_HZ_SEA_SOLDIERS                     x67   -> UNIT_HZ_NAVAL_BRIGADE                    x80   ok | target gates the source lacks: bonus BONUS_AMMUNITION
+merge:UR   UNIT_SHIP_OF_THE_LINE                    x67   -> UNIT_HZ_SCREW_SHIP_OF_THE_LINE           x79   ok | target gates the source lacks: bonus BONUS_COAL; one of BONUS_IRON_WARES/BONUS_STEEL_WARES
+merge:UC   UNIT_GRENADIER                           x69   -> UNIT_HZ_RIFLE_GRENADIERS                 x83   ok | target gates the source lacks: bonus BONUS_AMMUNITION
+merge:RL   UNIT_HZ_SURVEY_PARTY                     x70   -> UNIT_HZ_EPIGRAPHIC_EXPEDITION            x75   ok
+own:UR     UNIT_HZ_HEAVY_FRIGATE                    x71   -> UNIT_IRON_FRIGATE                        x83   ok (inherited from the live line: UnitAIs lost EXPLORE_SEA) | target gates the source lacks: bonus BONUS_SULPHUR; one of BONUS_IRON_WARES
+own:UC     UNIT_HZ_MILLWRIGHTS                      x71   -> UNIT_MACHINIST                           x81   ok | target gates the source lacks: bonus BONUS_PARTS; bonus BONUS_TOOLS; one building of BUILDING_3D_PRINTING_MILL/BUILDING_ATOMIC_ASSEMBLER/BUILDING_MATERIALIZER/BUILDING_MOLECULAR_ASSEMBLER/BUILDING_NANOBOTIC_PRINTING_MILL/BUILDING_PARTS_MAKER/BUILDING_PARTS_PLANT/BUILDING_QUANTUM_ASSEMBLER; one of BONUS_FIREARMS
+own:RL     UNIT_HZ_EPIGRAPHIC_EXPEDITION            x75   -> UNIT_MOTORCYCLE                          x87   ok | target gates the source lacks: bonus BONUS_TIRES; one of BONUS_BIOFUEL/BONUS_PETROLEUM_PRODUCTS
+own:RL     UNIT_HZ_EPIGRAPHIC_EXPEDITION            x75   -> UNIT_HZ_LONG_RANGE_PATROL                x101  ok | target gates the source lacks: bonus BONUS_AUTOMOBILES; one of BONUS_BIOFUEL/BONUS_PETROLEUM_PRODUCTS
+own:RP     UNIT_HZ_HOWITZER                         x75   -> UNIT_LIGHT_ARTILLERY                     x87   ok | target gates the source lacks: bonus BONUS_AMMUNITION; one building of BUILDING_AMMUNITIONS_WORKSHOP/BUILDING_FACTORY_AMMUNITION/BUILDING_MILITARY_INDUSTRIAL_COMPLEX
+own:RP     UNIT_HZ_MITRAILLEUSE                     x75   -> UNIT_GATLING_GUN                         x84   ok | target gates the source lacks: one of BONUS_AMMUNITION
+own:RC     UNIT_HZ_MUSKETEERS_OF_THE_GUARD          x75   -> UNIT_MODERN_IMP_GUARD                    x98   ok | target gates the source lacks: one of BONUS_AMMUNITION
+own:RO     UNIT_HZ_REVENUE_CUTTER                   x75   -> UNIT_CG_CUTTER                           x99   ROLE LOST: UnitAIs lost ASSAULT_SEA,SETTLER_SEA | target gates the source lacks: bonus BONUS_STEEL_WARES; one of BONUS_PETROLEUM_PRODUCTS
+own:UC     UNIT_HZ_ROCKET_TROOP                     x76   -> UNIT_LIGHT_ARTILLERY                     x87   ok | target gates the source lacks: bonus BONUS_AMMUNITION; one building of BUILDING_AMMUNITIONS_WORKSHOP/BUILDING_FACTORY_AMMUNITION/BUILDING_MILITARY_INDUSTRIAL_COMPLEX
+own:UC     UNIT_HZ_VETERINARY_SURGEONS              x76   -> UNIT_MEDICAL_VET                         x84   ok | target gates the source lacks: bonus BONUS_PHARMACEUTICALS; one building of BUILDING_HEALTHCARE_MEGACOMPLEX/BUILDING_VETERINARIAN; one of BONUS_FIREARMS/BONUS_HORSE
+merge:UC   UNIT_AGENT                               x79   -> UNIT_HZ_SECRET_SERVICE_AGENTS            x88   ok
+own:UR     UNIT_HZ_COMMERCE_RAIDER                  x79   -> UNIT_ASSAULT_SHIP                        x99   ok
+own:UR     UNIT_HZ_SCREW_SHIP_OF_THE_LINE           x79   -> UNIT_PRE_DREADNOUGHT                     x87   ok (inherited from the live line: UnitAIs lost SETTLER_SEA)
+merge:UC   UNIT_HZ_MARKET_HUNTERS                   x80   -> UNIT_HZ_SAFARI_OUTFIT                    x89   ok
+own:UC     UNIT_HZ_NAVAL_BRIGADE                    x80   -> UNIT_MARINE                              x100  ok | target gates the source lacks: bonus BONUS_FIREARMS; one of BONUS_AMMUNITION
+merge:UR   UNIT_HZ_SURVEY_SHIP                      x80   -> UNIT_HZ_OCEANOGRAPHIC_RESEARCH_SHIP      x108  ok | target gates the source lacks: bonus BONUS_STEEL_WARES; one of BONUS_PETROLEUM_PRODUCTS
+merge:RN   UNIT_WORKBOAT_MODERN                     x80   -> UNIT_HZ_STEAM_TRAWLER                    x94   ok
+merge:UR   UNIT_WORKBOAT_MODERN                     x80   -> UNIT_HZ_BUCKET_DREDGER                   x85   ok
+merge:UR   UNIT_TORPEDO_BOAT                        x82   -> UNIT_HZ_MISSILE_BOAT                     x111  ok (optional upgrade, source not hidden earlier; would lose: UnitAIs lost ASSAULT_SEA)
+own:UC     UNIT_HZ_RIFLE_GRENADIERS                 x83   -> UNIT_MODERN_GRENADIER                    x98   ok
+merge:UC   UNIT_WORKER_INDUSTRIAL                   x83   -> UNIT_HZ_STEAM_SHOVEL_CREW                x91   ok
+merge:UC   UNIT_GATLING_GUN                         x84   -> UNIT_HZ_MAXIM_GUN_SECTION                x85   ok
+own:UR     UNIT_HZ_BUCKET_DREDGER                   x85   -> UNIT_HZ_PLATFORM_SUPPLY_VESSEL           x115  ok
+own:UC     UNIT_HZ_MAXIM_GUN_SECTION                x85   -> UNIT_TRENCH_MACHINE_GUN                  x97   ok (inherited from the live line: UnitAIs lost ATTACK_CITY,COLLATERAL) | target gates the source lacks: bonus BONUS_AMMUNITION
+own:UC     UNIT_HZ_PALACE_GUARD                     x85   -> UNIT_MODERN_IMP_GUARD                    x98   ok
+merge:UD   UNIT_BULLDOZER                           x87   -> UNIT_HZ_COMBAT_ENGINEER_VEHICLE          x108  ok
+merge:UD   UNIT_MOTORCYCLE                          x87   -> UNIT_HZ_DRONE_RECON_TEAM                 x123  ok | target gates the source lacks: bonus BONUS_AUTOMOBILES
+own:UC     UNIT_HZ_SECRET_SERVICE_AGENTS            x88   -> UNIT_SPECIAL_AGENT                       x100  ok | target gates the source lacks: building BUILDING_INTELLIGENCE_AGENCY
+own:UC     UNIT_HZ_SAFARI_OUTFIT                    x89   -> UNIT_HZ_WILDLIFE_CAPTURE_TEAM            x106  ok | target gates the source lacks: one of BONUS_PHARMACEUTICALS
+own:UC     UNIT_HZ_STEAM_SHOVEL_CREW                x91   -> UNIT_WORKER_MODERN                       x101  ok
+own:RZ     UNIT_HZ_ECLIPSE_EXPEDITION               x93   -> UNIT_HZ_LONG_RANGE_PATROL                x101  ok | target gates the source lacks: bonus BONUS_AUTOMOBILES; one of BONUS_BIOFUEL/BONUS_PETROLEUM_PRODUCTS
+own:RN     UNIT_HZ_STEAM_TRAWLER                    x94   -> UNIT_CONSTRUCT_SHIP                      x128  ok
+own:RD     UNIT_HZ_HEALTH_VISITORS                  x95   -> UNIT_MEDICAL_LAB_TECH                    x139  ok | target gates the source lacks: bonus BONUS_BIOPOLYMERS; bonus BONUS_PERSONAL_ELECTRONICS; bonus BONUS_PHARMACEUTICALS; one building of BUILDING_HEALTHCARE_MEGACOMPLEX/BUILDING_MEGATOWER_MEDICAL_LEVEL
+merge:UD   UNIT_MODERN_IMP_GUARD                    x98   -> UNIT_HZ_CLOSE_PROTECTION_DETAIL          x111  ok
+merge:UR   UNIT_CG_CUTTER                           x99   -> UNIT_HZ_OFFSHORE_PATROL_VESSEL           x121  ok
+merge:UR   UNIT_HZ_MOTOR_TORPEDO_BOAT               x99   -> UNIT_HZ_MISSILE_BOAT                     x111  ok
+merge:UD   UNIT_HZ_MOUNTAIN_INFANTRY                x99   -> UNIT_HZ_BODY_ARMORED_INFANTRY            x112  ok
+merge:UD   UNIT_ROBBER                              x99   -> UNIT_HZ_RACKETEERS                       x125  ok | target gates the source lacks: one building of BUILDING_MATERIALS_CONGLOMERATE/BUILDING_METH_LAB/BUILDING_MOTORCYCLE_CLUB/BUILDING_PAWN_SHOP
+merge:UD   UNIT_SPECIAL_AGENT                       x100  -> UNIT_HZ_CASE_OFFICERS                    x110  ok
+merge:UD   UNIT_AMBULANCE_II                        x101  -> UNIT_HZ_MOBILE_SURGICAL_HOSPITAL         x105  ok
+own:UR     UNIT_HZ_DESTROYER_TENDER                 x101  -> UNIT_HZ_FLEET_REPLENISHMENT_SHIP         x121  ok
+merge:UD   UNIT_HZ_LONG_RANGE_PATROL                x101  -> UNIT_HZ_DRONE_RECON_TEAM                 x123  ok
+merge:UD   UNIT_WORKER_MODERN                       x101  -> UNIT_HZ_TUNNEL_BORING_CREW               x112  ok
+merge:UD   UNIT_BIKER_GANG                          x103  -> UNIT_HZ_RACKETEERS                       x125  ok | target gates the source lacks: one building of BUILDING_MATERIALS_CONGLOMERATE/BUILDING_METH_LAB/BUILDING_MOTORCYCLE_CLUB/BUILDING_PAWN_SHOP
+merge:UR   UNIT_LANDING_SHIP                        x103  -> UNIT_HZ_LANDING_HELICOPTER_DOCK          x112  ok
+merge:UD   UNIT_MODERN_INFANTRY                     x103  -> UNIT_HZ_BODY_ARMORED_INFANTRY            x112  ok
+merge:UD   UNIT_MODERN_MACHINE_GUN                  x103  -> UNIT_HZ_GRENADE_LAUNCHER_TEAM            x109  ok
+merge:UR   UNIT_BATTLESHIP                          x105  -> UNIT_HZ_MISSILE_BATTLECRUISER            x112  ok
+own:UD     UNIT_HZ_MOBILE_SURGICAL_HOSPITAL         x105  -> UNIT_HZ_FORWARD_SURGICAL_TEAM            x124  ok
+merge:UD   UNIT_POLICE_HELICOPTER                   x105  -> UNIT_HZ_POLICE_AIR_SUPPORT_UNIT          x124  ok
+merge:UD   UNIT_HZ_WILDLIFE_CAPTURE_TEAM            x106  -> UNIT_HZ_ANTI_POACHING_RANGERS            x123  ok
+merge:UD   UNIT_MSNIPER                             x107  -> UNIT_HZ_ANTI_MATERIEL_SNIPERS            x121  ok
+merge:UD   UNIT_SPECIAL_FORCES                      x107  -> UNIT_HZ_COMBAT_CONTROLLERS               x121  ok
+own:UD     UNIT_HZ_COMBAT_ENGINEER_VEHICLE          x108  -> UNIT_HZ_ROBOTIC_WORK_CREW                x131  ok
+own:UR     UNIT_HZ_OCEANOGRAPHIC_RESEARCH_SHIP      x108  -> UNIT_HZ_UNCREWED_SURVEY_VESSEL           x124  ok
+merge:UD   UNIT_ASTRONAUTIC_TECHNICIAN              x109  -> UNIT_HZ_AVIONICS_TECHNICIANS             x125  ok
+own:UD     UNIT_HZ_GRENADE_LAUNCHER_TEAM            x109  -> UNIT_UNMANNED_MACHINE_GUN                x134  ok | target gates the source lacks: one of BONUS_COMPUTERS
+merge:UD   UNIT_MODERN_HOVERCRAFT                   x109  -> UNIT_HZ_AIR_CUSHION_ASSAULT_CRAFT        x126  ok
+merge:UD   UNIT_MODERN_PARATROOPER                  x109  -> UNIT_HZ_TILTROTOR_ASSAULT_INFANTRY       x128  ok
+merge:UR   UNIT_NUCLEAR_CARRIER                     x109  -> UNIT_HZ_EM_LAUNCH_CARRIER                x123  ok
+own:UD     UNIT_HZ_CASE_OFFICERS                    x110  -> UNIT_HZ_CYBER_OPERATIVE                  x124  ok
+merge:UD   UNIT_MODERN_FLAMETHROWER                 x110  -> UNIT_HZ_THERMOBARIC_ROCKET_TEAM          x120  ok
+merge:UD   UNIT_SOFTWARE_DEVELOPER                  x110  -> UNIT_HZ_INCIDENT_RESPONSE_TEAM           x124  ok
+merge:UR   UNIT_GUIDED_MISSILE                      x111  -> UNIT_HZ_CRUISE_MISSILE                   x121  ok
+own:UD     UNIT_HZ_CLOSE_PROTECTION_DETAIL          x111  -> UNIT_HZ_EXOSKELETON_GUARD                x133  ok | target gates the source lacks: bonus BONUS_EXOSKELETONS
+own:UR     UNIT_HZ_MISSILE_BOAT                     x111  -> UNIT_STEALTH_DESTROYER                   x121  ok (inherited from the live line: UnitAIs lost PIRATE_SEA) | target gates the source lacks: one of BONUS_PETROLEUM_PRODUCTS/BONUS_URANIUM
+merge:UD   UNIT_MOBILE_SAM                          x111  -> UNIT_HZ_MOBILE_POINT_DEFENCE             x126  ok
+merge:UR   UNIT_NUCLEAR_SUBMARINE                   x111  -> UNIT_HZ_CRUISE_MISSILE_SUBMARINE         x124  ok
+merge:UD   UNIT_AT_INFANTRY                         x112  -> UNIT_HZ_LOITERING_MUNITION_TEAM          x123  ok
+own:UD     UNIT_HZ_BODY_ARMORED_INFANTRY            x112  -> UNIT_HZ_NETWORKED_INFANTRY               x123  ok | target gates the source lacks: bonus BONUS_COMPUTERS; bonus BONUS_FIREARMS
+own:UR     UNIT_HZ_LANDING_HELICOPTER_DOCK          x112  -> UNIT_FUSION_TRANSPORT                    x139  ok
+own:UR     UNIT_HZ_MISSILE_BATTLECRUISER            x112  -> UNIT_HZ_RAILGUN_BATTLESHIP               x140  ok
+own:UD     UNIT_HZ_TUNNEL_BORING_CREW               x112  -> UNIT_HZ_ROBOTIC_WORK_CREW                x131  ok
+merge:UD   UNIT_MECHANIZED_INFANTRY                 x112  -> UNIT_HZ_MINE_PROTECTED_VEHICLE           x123  ok
+merge:UD   UNIT_MODERN_MARINE                       x112  -> UNIT_HZ_EXPEDITIONARY_MARINES            x123  ok
+merge:UD   UNIT_ROCKET_ARTILLERY                    x112  -> UNIT_HZ_AUTOLOADING_HOWITZER             x125  ok
+merge:UD   UNIT_STREET_GANG                         x112  -> UNIT_HZ_RACKETEERS                       x125  ok | target gates the source lacks: one building of BUILDING_MATERIALS_CONGLOMERATE/BUILDING_METH_LAB/BUILDING_MOTORCYCLE_CLUB/BUILDING_PAWN_SHOP
+own:UR     UNIT_HZ_PLATFORM_SUPPLY_VESSEL           x115  -> UNIT_CONSTRUCT_SHIP                      x128  ok
+own:RQ     UNIT_HZ_STRATOSPHERIC_BALLOON            x115  -> UNIT_DRONE                               x123  ok | target gates the source lacks: bonus BONUS_ALUMINUM_WARES; bonus BONUS_UNMANNED_AIRCRAFTS; building BUILDING_SECRET_ARMY_BASE; one of BONUS_BIOFUEL/BONUS_PETROLEUM_PRODUCTS
+own:RR     UNIT_HZ_MOBILE_MACHINE_SHOP              x116  -> UNIT_REPLICATION_MECHANIC                x127  ok | target gates the source lacks: bonus BONUS_HELICOPTERS; bonus BONUS_PERSONAL_ELECTRONICS; one building of BUILDING_3D_PRINTING_MILL/BUILDING_ATOMIC_ASSEMBLER/BUILDING_MATERIALIZER/BUILDING_MOLECULAR_ASSEMBLER/BUILDING_NANOBOTIC_PRINTING_MILL/BUILDING_QUANTUM_ASSEMBLER
+own:RY     UNIT_HZ_CANDANGOS                        x117  -> UNIT_HZ_ROBOTIC_WORK_CREW                x131  ok
+own:UD     UNIT_HZ_THERMOBARIC_ROCKET_TEAM          x120  -> UNIT_PLASMA_THROWER                      x140  ok | target gates the source lacks: bonus BONUS_PLASMA_GENERATORS
+own:UD     UNIT_HZ_ANTI_MATERIEL_SNIPERS            x121  -> UNIT_HTSNIPER                            x145  ok | target gates the source lacks: bonus BONUS_BIONIC_SUITS; building BUILDING_ORBITAL_TARGETS
+own:UD     UNIT_HZ_COMBAT_CONTROLLERS               x121  -> UNIT_SPECIAL_INFANTRY                    x139  ok
+own:UD     UNIT_HZ_COMBAT_CONTROLLERS               x121  -> UNIT_HTSNIPER                            x145  ok | target gates the source lacks: bonus BONUS_BIONIC_SUITS; building BUILDING_ORBITAL_TARGETS
+own:UR     UNIT_HZ_CRUISE_MISSILE                   x121  -> UNIT_PRECISION_ATTACK_MISSILE            x134  ok
+merge:UR   UNIT_MODERN_FIGHTER                      x121  -> UNIT_HZ_LOYAL_WINGMAN                    x131  ok
+merge:UR   UNIT_STEALTH_SUBMARINE                   x121  -> UNIT_HZ_CRUISE_MISSILE_SUBMARINE         x124  ok | target gates the source lacks: one of BONUS_URANIUM
+merge:UR   UNIT_DRONE                               x123  -> UNIT_HZ_HIGH_ALTITUDE_PSEUDO_SATELLITE   x131  ok
+own:UD     UNIT_HZ_DRONE_RECON_TEAM                 x123  -> UNIT_UNMANNED_TRIKE                      x134  ok | target gates the source lacks: bonus BONUS_TIRES
+own:UR     UNIT_HZ_EM_LAUNCH_CARRIER                x123  -> UNIT_HZ_DRONE_CARRIER                    x141  ok
+own:UD     UNIT_HZ_EXPEDITIONARY_MARINES            x123  -> UNIT_HITECH_MARINE                       x133  ok | target gates the source lacks: bonus BONUS_AMMUNITION; bonus BONUS_NANOTUBES
+own:UD     UNIT_HZ_LOITERING_MUNITION_TEAM          x123  -> UNIT_SPECIAL_INFANTRY                    x139  ok
+own:UD     UNIT_HZ_MINE_PROTECTED_VEHICLE           x123  -> UNIT_FUTURE_APC                          x134  ok | target gates the source lacks: bonus BONUS_AUTOMOBILES; one of BONUS_BIOFUEL/BONUS_PETROLEUM_PRODUCTS
+merge:UR   UNIT_STEALTH_BOMBER                      x123  -> UNIT_HZ_LONG_RANGE_STRIKE_BOMBER         x131  ok
+merge:UR   UNIT_UAV                                 x123  -> UNIT_HZ_COMBAT_DRONE                     x134  ok
+own:UR     UNIT_HZ_CRUISE_MISSILE_SUBMARINE         x124  -> UNIT_FUSION_SUBMARINE                    x143  ok
+own:UD     UNIT_HZ_FORWARD_SURGICAL_TEAM            x124  -> UNIT_MEDEVAC_DROPSHIP                    x147  ok | target gates the source lacks: bonus BONUS_BIOFUEL; bonus BONUS_FLASH_MEMORY_DEVICES; bonus BONUS_HELICOPTERS; bonus BONUS_HYPOSPRAYS; bonus BONUS_IMMUNITY_DRUGS; bonus BONUS_MEDICAL_TRICORDERS; bonus BONUS_SHOCKWAVE_ENGINES; bonus BONUS_SMART_MEDICINE; bonus BONUS_STIM_PACKS; building BUILDING_REJUVENATION_TANK; building BUILDING_SKYROAD_STATION; one building of BUILDING_HEALTHCARE_MEGACOMPLEX/BUILDING_MEGATOWER_MEDICAL_LEVEL; one of BONUS_PHARMACEUTICALS
+own:UD     UNIT_HZ_FORWARD_SURGICAL_TEAM            x124  -> UNIT_MEDICAL_LAB_TECH                    x139  ok (kept by a sibling target: cargo 2) | target gates the source lacks: bonus BONUS_BIOPOLYMERS; bonus BONUS_PERSONAL_ELECTRONICS; one building of BUILDING_HEALTHCARE_MEGACOMPLEX/BUILDING_MEGATOWER_MEDICAL_LEVEL
+own:UD     UNIT_HZ_INCIDENT_RESPONSE_TEAM           x124  -> UNIT_SYSTEMS_ANALYST                     x147  ok | target gates the source lacks: bonus BONUS_NEUROIMPLANTS; building BUILDING_ARTIFICIAL_INTELLIGENCE_CORE; one of BONUS_FLASH_MEMORY_DEVICES
+own:UD     UNIT_HZ_POLICE_AIR_SUPPORT_UNIT          x124  -> UNIT_POLICE_MECH                         x135  ok | target gates the source lacks: bonus BONUS_MECHS; building BUILDING_POLICE_PRECINCT
+merge:UR   UNIT_F22_RAPTOR                          x125  -> UNIT_HZ_LOYAL_WINGMAN                    x131  ok | target gates the source lacks: bonus BONUS_ALUMINUM_WARES
+own:UD     UNIT_HZ_AUTOLOADING_HOWITZER             x125  -> UNIT_NLOS_CANNON                         x133  ok
+own:UD     UNIT_HZ_AVIONICS_TECHNICIANS             x125  -> UNIT_SERVICE_DROID                       x147  ok | target gates the source lacks: bonus BONUS_HELICOPTERS; bonus BONUS_PERSONAL_ELECTRONICS; bonus BONUS_SERVICE_BOTS; building BUILDING_ARTIFICIAL_INTELLIGENCE_CORE; one of BONUS_BIOFUEL/BONUS_FLASH_MEMORY_DEVICES/BONUS_REPLICATORS
+own:UD     UNIT_HZ_RACKETEERS                       x125  -> UNIT_HZ_DARKNET_SYNDICATE                x139  ok (inherited from the live line: cargo 2; special cargo SPECIALUNIT_PEOPLE -> -) | target gates the source lacks: bonus BONUS_CELLPHONES; bonus BONUS_PERSONAL_ELECTRONICS; building BUILDING_BLACK_HAT_HIDEOUT; one of BONUS_DISKETTES/BONUS_FLASH_MEMORY_DEVICES
+own:UD     UNIT_HZ_RACKETEERS                       x125  -> UNIT_TECHNARCHIST                        x157  ok (inherited from the live line: cargo 2; special cargo SPECIALUNIT_PEOPLE -> -) | target gates the source lacks: bonus BONUS_ORGANIC_COMPUTERS
+own:UD     UNIT_HZ_AIR_CUSHION_ASSAULT_CRAFT        x126  -> UNIT_HITECH_HOVERCRAFT                   x147  ok | target gates the source lacks: bonus BONUS_TITANIUM_WARES
+own:UD     UNIT_HZ_MOBILE_POINT_DEFENCE             x126  -> UNIT_ACVSAM                              x134  ok | target gates the source lacks: one building of BUILDING_AMMUNITIONS_WORKSHOP/BUILDING_FACTORY_AMMUNITION/BUILDING_MILITARY_INDUSTRIAL_COMPLEX
+own:UD     UNIT_HZ_TILTROTOR_ASSAULT_INFANTRY       x128  -> UNIT_DROPSHIP                            x147  ok | target gates the source lacks: bonus BONUS_HELICOPTERS; one of BONUS_PETROLEUM_PRODUCTS
+own:UR     UNIT_HZ_HIGH_ALTITUDE_PSEUDO_SATELLITE   x131  -> UNIT_HZ_SCRAMJET_RECON_DRONE             x140  ok | target gates the source lacks: bonus BONUS_AIRCRAFT; bonus BONUS_MICROCHIPS; bonus BONUS_PETROLEUM_PRODUCTS; one of BONUS_ALUMINUM_WARES
+own:UR     UNIT_HZ_LONG_RANGE_STRIKE_BOMBER         x131  -> UNIT_ORBITAL_BOMBER                      x148  ok | target gates the source lacks: bonus BONUS_ALUMINUM_WARES
+own:UR     UNIT_HZ_LOYAL_WINGMAN                    x131  -> UNIT_SCRAMJET                            x140  ok (inherited from the live line: UnitAIs lost ATTACK_AIR) | target gates the source lacks: one of BONUS_AMMUNITION
+merge:UE   UNIT_HZ_ROBOTIC_WORK_CREW                x131  -> UNIT_HZ_SWARM_BUILDERS                   x141  ok
+own:UD     UNIT_HZ_EXOSKELETON_GUARD                x133  -> UNIT_ROBOT_IMP_GUARD                     x147  ok | target gates the source lacks: one of BONUS_NANOTUBES
+own:UR     UNIT_HZ_COMBAT_DRONE                     x134  -> UNIT_HZ_BOOST_GLIDE_BOMBER               x157  ok | target gates the source lacks: bonus BONUS_AIRCRAFT; bonus BONUS_COMPUTERS
+merge:UE   UNIT_PLASMA_ARMOR                        x134  -> UNIT_DREADNOUGHT                         x159  ok
+merge:UR   UNIT_UNMANNED_DESTROYER                  x135  -> UNIT_HZ_DIRECTED_ENERGY_DESTROYER        x156  ok
+merge:UR   UNIT_FF_DESTROYER_I                      x139  -> UNIT_HZ_DIRECTED_ENERGY_DESTROYER        x156  ok
+merge:UR   UNIT_FUSION_TRANSPORT                    x139  -> UNIT_HZ_MOBILE_OFFSHORE_BASE             x155  ok
+merge:UE   UNIT_MEDICAL_LAB_TECH                    x139  -> UNIT_HZ_NANOMEDIC_TEAM                   x146  ok
+merge:UE   UNIT_CISLUNAR_INFANTRY                   x140  -> UNIT_HZ_STATION_DEFENCE_TROOPS           x153  ok | target gates the source lacks: one building of BUILDING_CISLUNAR_FACTORY/BUILDING_DEEP_SPACE_MAGLEV
+own:UR     UNIT_HZ_RAILGUN_BATTLESHIP               x140  -> UNIT_FUSION_BATTLESHIP                   x159  ok (inherited from the live line: UnitAIs lost MISSILE_CARRIER_SEA)
+own:UR     UNIT_HZ_DRONE_CARRIER                    x141  -> UNIT_FUSION_CARRIER                      x155  ok
+own:UE     UNIT_HZ_SWARM_BUILDERS                   x141  -> UNIT_WORKER_ANDROID                      x149  ok | target gates the source lacks: one building of BUILDING_FACTORY_ANDROIDS/BUILDING_NANOTECH_COMPLEX
+merge:UE   UNIT_LUNAR_INFANTRY                      x141  -> UNIT_HZ_HABITAT_DEFENCE_CORPS            x168  ok
+merge:UE   UNIT_SHOCKWAVE_APC                       x142  -> UNIT_HZ_AUTONOMOUS_INFANTRY_CARRIER      x161  ok
+merge:UR   UNIT_FUSION_SUBMARINE                    x143  -> UNIT_HZ_ABYSSAL_SUBMARINE                x157  ok
+merge:UE   UNIT_HZ_QUADRUPED_SCOUT                  x143  -> UNIT_HZ_SMART_DUST_CLOUD                 x155  ok | target gates the source lacks: bonus BONUS_MICROCHIPS
+merge:UE   UNIT_STEALTH_ARMOR                       x143  -> UNIT_DREADNOUGHT                         x159  ok
+merge:UE   UNIT_CISLUNAR_INVADER                    x144  -> UNIT_HZ_SPACE_GUARD_CUTTER               x148  ok | target gates the source lacks: one building of BUILDING_CISLUNAR_DRYDOCK/BUILDING_DEEP_SPACE_DOCKING_BAY
+merge:UE   UNIT_HTSNIPER                            x145  -> UNIT_HZ_COILGUN_MARKSMEN                 x154  ok
+merge:UE   UNIT_SPACE_SAM_INFANTRY                  x145  -> UNIT_HZ_LASER_POINT_DEFENCE              x156  ok
+merge:UE   UNIT_WALKER_ARTILLERY                    x145  -> UNIT_HZ_COILGUN_BATTERY                  x154  ok | target gates the source lacks: bonus BONUS_TITANIUM_WARES
+own:UE     UNIT_HZ_NANOMEDIC_TEAM                   x146  -> UNIT_HZ_SUSPENDED_ANIMATION_TEAM         x155  ok
+merge:UE   UNIT_DROID_HELICOPTER                    x147  -> UNIT_HZ_ASSAULT_DRONE_SWARM              x159  ok
+merge:UE   UNIT_DROID_TANK                          x147  -> UNIT_DREADNOUGHT                         x159  ok (optional upgrade, source not hidden earlier; would lose: UnitAIs lost COUNTER) | target gates the source lacks: bonus BONUS_ALUMINUM_WARES
+merge:UE   UNIT_MARTIAN_INFANTRY                    x147  -> UNIT_HZ_HABITAT_DEFENCE_CORPS            x168  ok
+merge:UE   UNIT_VENUS_INFANTRY                      x147  -> UNIT_HZ_HABITAT_DEFENCE_CORPS            x168  ok
+merge:UE   UNIT_FUTURE_ARMOR                        x148  -> UNIT_DREADNOUGHT                         x159  ok
+own:UE     UNIT_HZ_SPACE_GUARD_CUTTER               x148  -> UNIT_HZ_PATROL_CORVETTE                  x161  ok
+merge:UE   UNIT_WORKER_ANDROID                      x149  -> UNIT_HZ_UTILITY_FOG_CREW                 x158  ok
+own:RU     UNIT_HZ_PROPELLANT_TENDER                x150  -> UNIT_HZ_REPAIR_TENDER                    x160  ok
+own:UE     UNIT_HZ_VACUUM_ASSAULT_INFANTRY          x151  -> UNIT_HZ_BOARDING_MARINES                 x161  ok
+own:UE     UNIT_HZ_STATION_DEFENCE_TROOPS           x153  -> UNIT_HZ_SWARM_GUARDIAN                   x172  ok
+own:UE     UNIT_HZ_COILGUN_BATTERY                  x154  -> UNIT_HZ_FREE_ELECTRON_LASER_BATTERY      x169  ok
+merge:UE   UNIT_PLANETARY_INFANTRY                  x154  -> UNIT_HZ_HABITAT_DEFENCE_CORPS            x168  ok
+merge:UE   UNIT_NANITE_SPY                          x155  -> UNIT_HZ_VERIFICATION_INSPECTORS          x169  ok
+merge:UE   UNIT_HZ_ORBITAL_SURVEYOR                 x156  -> UNIT_HZ_OUTER_PLANET_EXPEDITION_SHIP     x162  ok
+merge:UR   UNIT_HZ_BOOST_GLIDE_BOMBER               x157  -> UNIT_HZ_TRANSATMOSPHERIC_STRIKE_CRAFT    x168  ok
+merge:UE   UNIT_HZ_TITAN_INFANTRY                   x157  -> UNIT_HZ_HABITAT_DEFENCE_CORPS            x168  ok
+own:UE     UNIT_HZ_UTILITY_FOG_CREW                 x158  -> UNIT_HZ_NANOFACTORY_CREW                 x173  ok
+merge:UE   UNIT_SENTINEL                            x159  -> UNIT_HZ_PLANETARY_CONSTABULARY           x171  ok
+own:LA     UNIT_HZ_TITAN_SUBMARINE                  x161  -> UNIT_HZ_RECON_PROBE                      x174  ok
+own:UE     UNIT_HZ_OUTER_PLANET_EXPEDITION_SHIP     x162  -> UNIT_HZ_RECON_PROBE                      x174  ok
+
+== hiding and windows
+LIVE UNIT_ADVENTURER                          x56   EARTH        hidden from x87 before, x87 after: same
+LIVE UNIT_AGENT                               x79   EARTH        hidden from x100 before, x100 after: same
+LIVE UNIT_AMBULANCE_II                        x101  EARTH        hidden from x147 before, x147 after: same
+LIVE UNIT_ANCIENT_FLAMETHROWER                x50   EARTH        hidden from x98 before, x98 after: same
+LIVE UNIT_ANCIENT_ROCKETEER                   x41   EARTH        hidden from x50 before, x51 after: later (a second target)
+LIVE UNIT_ARSONIST                            x25   EARTH        hidden from x69 before, x69 after: same
+LIVE UNIT_ASTRONAUTIC_TECHNICIAN              x109  EARTH        hidden from xNone before, x125 after: newly hidden (line end gets its first target)
+LIVE UNIT_AT_INFANTRY                         x112  EARTH        hidden from x139 before, x139 after: same
+LIVE UNIT_BANDIT_RIDER                        x30   EARTH        hidden from x63 before, x63 after: same
+LIVE UNIT_BATTLESHIP                          x105  EARTH        hidden from x159 before, x159 after: same
+LIVE UNIT_BIKER_GANG                          x103  EARTH        hidden from x157 before, x157 after: same
+LIVE UNIT_BULLDOZER                           x87   EARTH        hidden from x141 before, x141 after: same
+LIVE UNIT_CG_CUTTER                           x99   EARTH        hidden from xNone before, x121 after: newly hidden (line end gets its first target)
+LIVE UNIT_CISLUNAR_INFANTRY                   x140  CISLUNAR     hidden from x172 before, x172 after: same
+LIVE UNIT_CISLUNAR_INVADER                    x144  CISLUNAR     hidden from x161 before, x161 after: same
+LIVE UNIT_DRAGON_SHIP_PIRATE                  x36   EARTH        hidden from x62 before, x62 after: same
+LIVE UNIT_DROID_HELICOPTER                    x147  EARTH        hidden from xNone before, x159 after: newly hidden (line end gets its first target)
+LIVE UNIT_DROID_TANK                          x147  EARTH        hidden from x170 before, x170 after: same
+LIVE UNIT_DRONE                               x123  EARTH        hidden from xNone before, x131 after: newly hidden (line end gets its first target)
+LIVE UNIT_EARLY_MACEMAN                       x30   EARTH        hidden from x48 before, x48 after: same
+LIVE UNIT_ENTERTAINER                         x51   EARTH        hidden from x103 before, x103 after: same
+LIVE UNIT_EXPLORER                            x37   EARTH        hidden from x56 before, x56 after: same
+LIVE UNIT_F22_RAPTOR                          x125  EARTH        hidden from x140 before, x140 after: same
+LIVE UNIT_FF_DESTROYER_I                      x139  EARTH        hidden from xNone before, x156 after: newly hidden (line end gets its first target)
+LIVE UNIT_FIELD_VET                           x64   EARTH        hidden from x84 before, x84 after: same
+LIVE UNIT_FRIGATE                             x64   EARTH        hidden from x83 before, x83 after: same
+LIVE UNIT_FUSION_SUBMARINE                    x143  EARTH        hidden from xNone before, x157 after: newly hidden (line end gets its first target)
+LIVE UNIT_FUSION_TRANSPORT                    x139  EARTH        hidden from xNone before, x155 after: newly hidden (line end gets its first target)
+LIVE UNIT_FUTURE_ARMOR                        x148  EARTH        hidden from x170 before, x170 after: same
+LIVE UNIT_GATLING_GUN                         x84   EARTH        hidden from x97 before, x97 after: same
+LIVE UNIT_GEAR_MECHANIC                       x54   EARTH        hidden from x81 before, x81 after: same
+LIVE UNIT_GRENADIER                           x69   EARTH        hidden from x98 before, x98 after: same
+LIVE UNIT_GUIDED_MISSILE                      x111  EARTH        hidden from x134 before, x134 after: same
+LIVE UNIT_HORSE_ARCHER                        x38   EARTH        hidden from x63 before, x63 after: same
+LIVE UNIT_HORSE_CROSSBOWMAN                   x39   EARTH        hidden from x63 before, x63 after: same
+LIVE UNIT_HTSNIPER                            x145  EARTH        hidden from xNone before, x154 after: newly hidden (line end gets its first target)
+LIVE UNIT_HUNTER                              x13   EARTH        hidden from x30 before, x30 after: same
+LIVE UNIT_HZ_BEMATIST                         x39   EARTH        hidden from x56 before, x56 after: same
+LIVE UNIT_HZ_BOOST_GLIDE_BOMBER               x157  EARTH        hidden from xNone before, x168 after: newly hidden (line end gets its first target)
+LIVE UNIT_HZ_HOUNDSMAN                        x16   EARTH        hidden from x30 before, x30 after: same
+LIVE UNIT_HZ_HUNNIC_SIEGE_TOWER               x41   EARTH        hidden from x62 before, x62 after: same
+LIVE UNIT_HZ_KUBA_MASK_DANCERS                x51   EARTH        hidden from x103 before, x103 after: same
+LIVE UNIT_HZ_LAPITA_CANOE                     x22   EARTH        hidden from x56 before, x56 after: same
+LIVE UNIT_HZ_LONG_RANGE_PATROL                x101  EARTH        hidden from x134 before, x134 after: same
+LIVE UNIT_HZ_MARKET_HUNTERS                   x80   EARTH        hidden from x106 before, x106 after: same
+LIVE UNIT_HZ_MOTOR_TORPEDO_BOAT               x99   EARTH        hidden from x121 before, x121 after: same
+LIVE UNIT_HZ_MOUNTAIN_INFANTRY                x99   EARTH        hidden from x103 before, x112 after: later (a second target)
+LIVE UNIT_HZ_ORBITAL_SURVEYOR                 x156  CISLUNAR     hidden from x174 before, x174 after: same
+LIVE UNIT_HZ_ORBITAL_SURVEYOR                 x156  LUNAR        hidden from x174 before, x174 after: same
+LIVE UNIT_HZ_ORBITAL_SURVEYOR                 x156  MARTIAN      hidden from x174 before, x174 after: same
+LIVE UNIT_HZ_ORBITAL_SURVEYOR                 x156  VENUSIAN     hidden from x174 before, x174 after: same
+LIVE UNIT_HZ_ORBITAL_SURVEYOR                 x156  JOVIAN       hidden from x174 before, x174 after: same
+LIVE UNIT_HZ_ORBITAL_SURVEYOR                 x156  SOLAR_SYSTEM hidden from x174 before, x174 after: same
+LIVE UNIT_HZ_ORBITAL_SURVEYOR                 x156  TITANIC      hidden from x174 before, x174 after: same
+LIVE UNIT_HZ_QUADRUPED_SCOUT                  x143  EARTH        hidden from xNone before, x155 after: newly hidden (line end gets its first target)
+LIVE UNIT_HZ_ROBOTIC_WORK_CREW                x131  EARTH        hidden from x149 before, x149 after: same
+LIVE UNIT_HZ_SIEGE_MINERS                     x49   EARTH        hidden from x70 before, x70 after: same
+LIVE UNIT_HZ_SURVEY_PARTY                     x70   EARTH        hidden from x87 before, x87 after: same
+LIVE UNIT_HZ_SURVEY_SHIP                      x80   EARTH        hidden from x99 before, x108 after: later (a second target)
+LIVE UNIT_HZ_TITAN_INFANTRY                   x157  TITANIC      hidden from xNone before, x168 after: newly hidden (line end gets its first target)
+LIVE UNIT_HZ_WILDLIFE_CAPTURE_TEAM            x106  EARTH        hidden from xNone before, x123 after: newly hidden (line end gets its first target)
+LIVE UNIT_JAVELINEER                          x24   EARTH        hidden from x41 before, x41 after: same
+LIVE UNIT_LANDING_SHIP                        x103  EARTH        hidden from x139 before, x139 after: same
+LIVE UNIT_LIGHT_SWORDSMAN                     x36   EARTH        hidden from x48 before, x48 after: same
+LIVE UNIT_LUNAR_INFANTRY                      x141  LUNAR        hidden from xNone before, x168 after: newly hidden (line end gets its first target)
+LIVE UNIT_MARTIAN_INFANTRY                    x147  MARTIAN      hidden from xNone before, x168 after: newly hidden (line end gets its first target)
+LIVE UNIT_MECHANIZED_INFANTRY                 x112  EARTH        hidden from x134 before, x134 after: same
+LIVE UNIT_MEDICAL_LAB_TECH                    x139  EARTH        hidden from x155 before, x155 after: same
+LIVE UNIT_MOBILE_SAM                          x111  EARTH        hidden from x134 before, x134 after: same
+LIVE UNIT_MODERN_FIGHTER                      x121  EARTH        hidden from x140 before, x140 after: same
+LIVE UNIT_MODERN_FLAMETHROWER                 x110  EARTH        hidden from x140 before, x140 after: same
+LIVE UNIT_MODERN_HOVERCRAFT                   x109  EARTH        hidden from x147 before, x147 after: same
+LIVE UNIT_MODERN_IMP_GUARD                    x98   EARTH        hidden from x147 before, x147 after: same
+LIVE UNIT_MODERN_INFANTRY                     x103  EARTH        hidden from x144 before, x144 after: same
+LIVE UNIT_MODERN_MACHINE_GUN                  x103  EARTH        hidden from x134 before, x134 after: same
+LIVE UNIT_MODERN_MARINE                       x112  EARTH        hidden from x133 before, x133 after: same
+LIVE UNIT_MODERN_PARATROOPER                  x109  EARTH        hidden from x147 before, x147 after: same
+LIVE UNIT_MOTORCYCLE                          x87   EARTH        hidden from x134 before, x134 after: same
+LIVE UNIT_MSNIPER                             x107  EARTH        hidden from x145 before, x145 after: same
+LIVE UNIT_NANITE_SPY                          x155  EARTH        hidden from xNone before, x169 after: newly hidden (line end gets its first target)
+LIVE UNIT_NUCLEAR_CARRIER                     x109  EARTH        hidden from x155 before, x155 after: same
+LIVE UNIT_NUCLEAR_SUBMARINE                   x111  EARTH        hidden from x143 before, x143 after: same
+LIVE UNIT_OUTRIGGER                           x14   EARTH        hidden from x56 before, x56 after: same
+LIVE UNIT_PACKMULE                            x25   EARTH        hidden from x56 before, x56 after: same
+LIVE UNIT_PATROLS                             x38   EARTH        hidden from x55 before, x55 after: same
+LIVE UNIT_PLANETARY_INFANTRY                  x154  SOLAR_SYSTEM hidden from xNone before, x168 after: newly hidden (line end gets its first target)
+LIVE UNIT_PLASMA_ARMOR                        x134  EARTH        hidden from x170 before, x170 after: same
+LIVE UNIT_POLICE_HELICOPTER                   x105  EARTH        hidden from x135 before, x135 after: same
+LIVE UNIT_PRIVATEER                           x66   EARTH        hidden from x99 before, x99 after: same
+LIVE UNIT_REN_IMP_GUARD                       x66   EARTH        hidden from x98 before, x98 after: same
+LIVE UNIT_ROBBER                              x99   EARTH        hidden from x157 before, x157 after: same
+LIVE UNIT_ROCKET_ARTILLERY                    x112  EARTH        hidden from x139 before, x139 after: same
+LIVE UNIT_SENTINEL                            x159  EARTH        hidden from xNone before, x171 after: newly hidden (line end gets its first target)
+LIVE UNIT_SHIP_OF_THE_LINE                    x67   EARTH        hidden from x87 before, x87 after: same
+LIVE UNIT_SHOCKWAVE_APC                       x142  EARTH        hidden from xNone before, x161 after: newly hidden (line end gets its first target)
+LIVE UNIT_SIEGE_ENGINEER                      x37   EARTH        hidden from x54 before, x54 after: same
+LIVE UNIT_SIEGE_RAM                           x41   EARTH        hidden from x62 before, x62 after: same
+LIVE UNIT_SIEGE_TOWER                         x41   EARTH        hidden from x62 before, x62 after: same
+LIVE UNIT_SKIRMISHER                          x41   EARTH        hidden from x66 before, x66 after: same
+LIVE UNIT_SOFTWARE_DEVELOPER                  x110  EARTH        hidden from x124 before, x124 after: same
+LIVE UNIT_SPACE_SAM_INFANTRY                  x145  EARTH        hidden from xNone before, x156 after: newly hidden (line end gets its first target)
+LIVE UNIT_SPECIAL_AGENT                       x100  EARTH        hidden from x124 before, x124 after: same
+LIVE UNIT_SPECIAL_FORCES                      x107  EARTH        hidden from x145 before, x145 after: same
+LIVE UNIT_SPY                                 x29   EARTH        hidden from x79 before, x79 after: same
+LIVE UNIT_STEALTH_ARMOR                       x143  EARTH        hidden from x170 before, x170 after: same
+LIVE UNIT_STEALTH_BOMBER                      x123  EARTH        hidden from x148 before, x148 after: same
+LIVE UNIT_STEALTH_SUBMARINE                   x121  EARTH        hidden from x143 before, x143 after: same
+LIVE UNIT_STREET_GANG                         x112  EARTH        hidden from x157 before, x157 after: same
+LIVE UNIT_TORPEDO_BOAT                        x82   EARTH        hidden from x121 before, x121 after: same
+LIVE UNIT_TREBUCHET                           x48   EARTH        hidden from x62 before, x62 after: same
+LIVE UNIT_UAV                                 x123  EARTH        hidden from xNone before, x134 after: newly hidden (line end gets its first target)
+LIVE UNIT_UNMANNED_DESTROYER                  x135  EARTH        hidden from xNone before, x156 after: newly hidden (line end gets its first target)
+LIVE UNIT_VENUS_INFANTRY                      x147  VENUSIAN     hidden from xNone before, x168 after: newly hidden (line end gets its first target)
+LIVE UNIT_VET                                 x30   EARTH        hidden from x64 before, x64 after: same
+LIVE UNIT_WALKER_ARTILLERY                    x145  EARTH        hidden from xNone before, x154 after: newly hidden (line end gets its first target)
+LIVE UNIT_WORKBOAT_CLASSIC                    x22   EARTH        hidden from x49 before, x49 after: same
+LIVE UNIT_WORKBOAT_MODERN                     x80   EARTH        hidden from x128 before, x128 after: same
+LIVE UNIT_WORKER                              x19   EARTH        hidden from x50 before, x50 after: same
+LIVE UNIT_WORKER_ANDROID                      x149  EARTH        hidden from xNone before, x158 after: newly hidden (line end gets its first target)
+LIVE UNIT_WORKER_INDUSTRIAL                   x83   EARTH        hidden from x101 before, x101 after: same
+LIVE UNIT_WORKER_MODERN                       x101  EARTH        hidden from x141 before, x141 after: same
+NEW  UNIT_HZ_ASTEROID_PROSPECTOR              JC x0    hidden from xNone: no upgrade target
+NEW  UNIT_HZ_COMMISSIONER_OF_POWDERS          JC x0    hidden from xNone: no upgrade target
+NEW  UNIT_HZ_CYCLER_LINES_AGENT               JC x0    hidden from xNone: no upgrade target
+NEW  UNIT_HZ_HONG_MERCHANT                    JC x0    hidden from xNone: no upgrade target
+NEW  UNIT_HZ_LEVANT_FACTOR                    JC x0    hidden from xNone: no upgrade target
+NEW  UNIT_HZ_PERUZZI_FACTOR                   JC x0    hidden from xNone: no upgrade target
+NEW  UNIT_HZ_PONY_EXPRESS_RIDER               JC x0    hidden from xNone: no upgrade target
+NEW  UNIT_HZ_RELAY_COMPANY_AGENT              JC x0    hidden from xNone: no upgrade target
+NEW  UNIT_HZ_TELEGRAPH_COMPANY_AGENT          JC x0    hidden from xNone: no upgrade target
+NEW  UNIT_HZ_TITAN_SUBMARINE                  LA x161  hidden from x174: window 13
+NEW  UNIT_HZ_FAIR_CONVOY                      RB x59   hidden from x87: window 28
+NEW  UNIT_HZ_MARKET_INSPECTORS                RB x46   hidden from x55: window 9
+NEW  UNIT_HZ_MUSKETEERS_OF_THE_GUARD          RC x75   hidden from x98: window 23
+NEW  UNIT_HZ_YEOMEN_OF_THE_GUARD              RC x57   hidden from x66: window 9
+NEW  UNIT_HZ_ACCOUCHEURS                      RD x60   hidden from x95: window 35
+NEW  UNIT_HZ_HEALTH_VISITORS                  RD x95   hidden from x139: window 44
+NEW  UNIT_HZ_FABRI                            RG x45   hidden from x83: window 38
+NEW  UNIT_HZ_TELEROBOTIC_ROVER                RG x151  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_CATTLE_DRIVE_OUTFIT              RH x94   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_LAVA_TUBE_WALKER                 RH x157  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_ROBOT_MULE                       RH x157  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_DRAGOMANS                        RL x69   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_EPIGRAPHIC_EXPEDITION            RL x75   hidden from x101: window 26
+NEW  UNIT_HZ_JULFAN_MERCHANTS                 RM x60   hidden from x87: window 27
+NEW  UNIT_HZ_OIKISTES                         RM x34   hidden from x64: window 30
+NEW  UNIT_HZ_GADITAN_HIPPOS                   RN x33   hidden from x49: window 16
+NEW  UNIT_HZ_STEAM_TRAWLER                    RN x94   hidden from x128: window 34
+NEW  UNIT_HZ_REVENUE_CUTTER                   RO x75   hidden from x99: window 24
+NEW  UNIT_HZ_STEAM_TUG                        RO x95   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_HOWITZER                         RP x75   hidden from x87: window 12
+NEW  UNIT_HZ_MITRAILLEUSE                     RP x75   hidden from x84: window 9
+NEW  UNIT_HZ_RESEARCH_SUBMERSIBLE             RQ x116  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_STRATOSPHERIC_BALLOON            RQ x115  hidden from x123: window 8
+NEW  UNIT_HZ_MOBILE_MACHINE_SHOP              RR x116  hidden from x127: window 11
+NEW  UNIT_HZ_ORBITAL_ASSEMBLY_SWARM           RR x162  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_COMPANY_COURIER                  RU x58   hidden from x87: window 29
+NEW  UNIT_HZ_PROPELLANT_TENDER                RU x150  hidden from x160: window 10
+NEW  UNIT_HZ_CONDOTTIERI                      RW x55   hidden from x63: window 8
+NEW  UNIT_HZ_CANDANGOS                        RY x117  hidden from x131: window 14
+NEW  UNIT_HZ_ECLIPSE_EXPEDITION               RZ x93   hidden from x101: window 8
+NEW  UNIT_HZ_ALMOGAVARS                       UB x49   hidden from x66: window 17
+NEW  UNIT_HZ_BARID_OFFICERS                   UB x52   hidden from x63: window 11
+NEW  UNIT_HZ_BORDER_REIVERS                   UB x49   hidden from x63: window 14
+NEW  UNIT_HZ_CORVEE_LABOURERS                 UB x33   hidden from x83: window 50
+NEW  UNIT_HZ_EPIBATAI                         UB x36   hidden from x67: window 31
+NEW  UNIT_HZ_FALCONERS                        UB x27   hidden from x38: window 11
+NEW  UNIT_HZ_FIRE_LANCERS                     UB x51   hidden from x63: window 12
+NEW  UNIT_HZ_FIRE_POT_THROWERS                UB x51   hidden from x69: window 18
+NEW  UNIT_HZ_FRUMENTARII                      UB x42   hidden from x52: window 10
+NEW  UNIT_HZ_GHULAMS                          UB x48   hidden from x63: window 15
+NEW  UNIT_HZ_HIPPIATROI                       UB x39   hidden from x49: window 10
+NEW  UNIT_HZ_HORSE_LEECHES                    UB x49   hidden from x64: window 15
+NEW  UNIT_HZ_INGENIATORS                      UB x43   hidden from x54: window 11
+NEW  UNIT_HZ_KHABIR_GUIDES                    UB x43   hidden from x56: window 13
+NEW  UNIT_HZ_KORYNEPHOROI                     UB x36   hidden from x48: window 12
+NEW  UNIT_HZ_LEGIONARY                        UB x38   hidden from x48: window 10
+NEW  UNIT_HZ_MIDWIVES                         UB x28   hidden from x39: window 11
+NEW  UNIT_HZ_THUNDERCLAP_TREBUCHET            UB x51   hidden from x62: window 11
+NEW  UNIT_HZ_VELITES                          UB x33   hidden from x41: window 8
+NEW  UNIT_HZ_VIGILES                          UB x43   hidden from x55: window 12
+NEW  UNIT_HZ_MAXIM_GUN_SECTION                UC x85   hidden from x97: window 12
+NEW  UNIT_HZ_MILLWRIGHTS                      UC x71   hidden from x81: window 10
+NEW  UNIT_HZ_NAVAL_BRIGADE                    UC x80   hidden from x100: window 20
+NEW  UNIT_HZ_OPERA_COMPANY                    UC x63   hidden from x89: window 26
+NEW  UNIT_HZ_PALACE_GUARD                     UC x85   hidden from x98: window 13
+NEW  UNIT_HZ_PETARDIERS                       UC x62   hidden from x82: window 20
+NEW  UNIT_HZ_RIFLE_GRENADIERS                 UC x83   hidden from x98: window 15
+NEW  UNIT_HZ_ROCKET_TROOP                     UC x76   hidden from x87: window 11
+NEW  UNIT_HZ_SAFARI_OUTFIT                    UC x89   hidden from x106: window 17
+NEW  UNIT_HZ_SEA_SOLDIERS                     UC x67   hidden from x80: window 13
+NEW  UNIT_HZ_SECRET_SERVICE_AGENTS            UC x88   hidden from x100: window 12
+NEW  UNIT_HZ_STEAM_SHOVEL_CREW                UC x91   hidden from x101: window 10
+NEW  UNIT_HZ_VETERINARY_SURGEONS              UC x76   hidden from x84: window 8
+NEW  UNIT_HZ_AIR_CUSHION_ASSAULT_CRAFT        UD x126  hidden from x147: window 21
+NEW  UNIT_HZ_ANTI_MATERIEL_SNIPERS            UD x121  hidden from x145: window 24
+NEW  UNIT_HZ_ANTI_POACHING_RANGERS            UD x123  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_AUTOLOADING_HOWITZER             UD x125  hidden from x133: window 8
+NEW  UNIT_HZ_AVIONICS_TECHNICIANS             UD x125  hidden from x147: window 22
+NEW  UNIT_HZ_BODY_ARMORED_INFANTRY            UD x112  hidden from x123: window 11
+NEW  UNIT_HZ_CASE_OFFICERS                    UD x110  hidden from x124: window 14
+NEW  UNIT_HZ_CLOSE_PROTECTION_DETAIL          UD x111  hidden from x133: window 22
+NEW  UNIT_HZ_COMBAT_CONTROLLERS               UD x121  hidden from x145: window 24
+NEW  UNIT_HZ_COMBAT_ENGINEER_VEHICLE          UD x108  hidden from x131: window 23
+NEW  UNIT_HZ_DRONE_RECON_TEAM                 UD x123  hidden from x134: window 11
+NEW  UNIT_HZ_EXOSKELETON_GUARD                UD x133  hidden from x147: window 14
+NEW  UNIT_HZ_EXPEDITIONARY_MARINES            UD x123  hidden from x133: window 10
+NEW  UNIT_HZ_FORWARD_SURGICAL_TEAM            UD x124  hidden from x147: window 23
+NEW  UNIT_HZ_GRENADE_LAUNCHER_TEAM            UD x109  hidden from x134: window 25
+NEW  UNIT_HZ_INCIDENT_RESPONSE_TEAM           UD x124  hidden from x147: window 23
+NEW  UNIT_HZ_LOITERING_MUNITION_TEAM          UD x123  hidden from x139: window 16
+NEW  UNIT_HZ_MINE_PROTECTED_VEHICLE           UD x123  hidden from x134: window 11
+NEW  UNIT_HZ_MOBILE_POINT_DEFENCE             UD x126  hidden from x134: window 8
+NEW  UNIT_HZ_MOBILE_SURGICAL_HOSPITAL         UD x105  hidden from x124: window 19
+NEW  UNIT_HZ_POLICE_AIR_SUPPORT_UNIT          UD x124  hidden from x135: window 11
+NEW  UNIT_HZ_RACKETEERS                       UD x125  hidden from x157: window 32
+NEW  UNIT_HZ_THERMOBARIC_ROCKET_TEAM          UD x120  hidden from x140: window 20
+NEW  UNIT_HZ_TILTROTOR_ASSAULT_INFANTRY       UD x128  hidden from x147: window 19
+NEW  UNIT_HZ_TUNNEL_BORING_CREW               UD x112  hidden from x131: window 19
+NEW  UNIT_HZ_ASSAULT_DRONE_SWARM              UE x159  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_AUTONOMOUS_INFANTRY_CARRIER      UE x161  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_COILGUN_BATTERY                  UE x154  hidden from x169: window 15
+NEW  UNIT_HZ_COILGUN_MARKSMEN                 UE x154  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_FREE_ELECTRON_LASER_BATTERY      UE x169  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_HABITAT_DEFENCE_CORPS            UE x168  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_LASER_POINT_DEFENCE              UE x156  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_NANOFACTORY_CREW                 UE x173  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_NANOMEDIC_TEAM                   UE x146  hidden from x155: window 9
+NEW  UNIT_HZ_OUTER_PLANET_EXPEDITION_SHIP     UE x162  hidden from x174: window 12
+NEW  UNIT_HZ_PLANETARY_CONSTABULARY           UE x171  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_SMART_DUST_CLOUD                 UE x155  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_SPACE_GUARD_CUTTER               UE x148  hidden from x161: window 13
+NEW  UNIT_HZ_STATION_DEFENCE_TROOPS           UE x153  hidden from x172: window 19
+NEW  UNIT_HZ_SWARM_BUILDERS                   UE x141  hidden from x149: window 8
+NEW  UNIT_HZ_UTILITY_FOG_CREW                 UE x158  hidden from x173: window 15
+NEW  UNIT_HZ_VACUUM_ASSAULT_INFANTRY          UE x151  hidden from x161: window 10
+NEW  UNIT_HZ_VERIFICATION_INSPECTORS          UE x169  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_BERDANS_SHARPSHOOTERS            UM x79   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_BLACK_BANDS                      UM x63   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_BOW_STREET_RUNNERS               UM x64   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_BUFFALO_SOLDIERS                 UM x80   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_CATALAN_COMPANY                  UM x51   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_CHINDITS                         UM x99   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_COMPANION_CAVALRY                UM x37   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_DESERT_RATS                      UM x100  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_FLYING_TIGERS                    UM x99   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_HAKKAPELIITTA                    UM x67   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_HARLEM_HELLFIGHTERS              UM x97   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_INTERNATIONAL_BRIGADES           UM x98   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_IRONSIDES                        UM x63   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_KNIGHTS_TEMPLAR                  UM x55   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_LAFAYETTE_ESCADRILLE             UM x97   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_MYSORE_ROCKET_CORPS              UM x69   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_NIGHT_WITCHES                    UM x99   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_NO_303_SQUADRON                  UM x103  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_OLD_GUARD                        UM x73   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_ROGERS_RANGERS                   UM x64   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_ROUGH_RIDERS                     UM x85   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_SCOTS_GREYS                      UM x72   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_SHERDEN_GUARD                    UM x30   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_STRELTSY                         UM x62   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_TENTH_LEGION                     UM x42   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_TEN_THOUSAND                     UM x36   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_THE_THOUSAND                     UM x70   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_TUSKEGEE_AIRMEN                  UM x104  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_VARANGIAN_GUARD                  UM x48   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_WHITE_COMPANY                    UM x53   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_WILD_GEESE                       UM x66   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_ZOUAVES                          UM x71   hidden from xNone: no upgrade target
+NEW  UNIT_HZ_ABYSSAL_SUBMARINE                UR x157  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_BUCKET_DREDGER                   UR x85   hidden from x115: window 30
+NEW  UNIT_HZ_COMBAT_DRONE                     UR x134  hidden from x157: window 23
+NEW  UNIT_HZ_COMMERCE_RAIDER                  UR x79   hidden from x99: window 20
+NEW  UNIT_HZ_CRUISE_MISSILE                   UR x121  hidden from x134: window 13
+NEW  UNIT_HZ_CRUISE_MISSILE_SUBMARINE         UR x124  hidden from x143: window 19
+NEW  UNIT_HZ_DESTROYER_TENDER                 UR x101  hidden from x121: window 20
+NEW  UNIT_HZ_DIRECTED_ENERGY_DESTROYER        UR x156  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_DRONE_CARRIER                    UR x141  hidden from x155: window 14
+NEW  UNIT_HZ_EM_LAUNCH_CARRIER                UR x123  hidden from x141: window 18
+NEW  UNIT_HZ_FLEET_REPLENISHMENT_SHIP         UR x121  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_HEAVY_FRIGATE                    UR x71   hidden from x83: window 12
+NEW  UNIT_HZ_HIGH_ALTITUDE_PSEUDO_SATELLITE   UR x131  hidden from x140: window 9
+NEW  UNIT_HZ_HYPERSONIC_GLIDE_MISSILE         UR x140  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_LANDING_HELICOPTER_DOCK          UR x112  hidden from x139: window 27
+NEW  UNIT_HZ_LONG_RANGE_STRIKE_BOMBER         UR x131  hidden from x148: window 17
+NEW  UNIT_HZ_LOYAL_WINGMAN                    UR x131  hidden from x140: window 9
+NEW  UNIT_HZ_MISSILE_BATTLECRUISER            UR x112  hidden from x140: window 28
+NEW  UNIT_HZ_MISSILE_BOAT                     UR x111  hidden from x121: window 10
+NEW  UNIT_HZ_MOBILE_OFFSHORE_BASE             UR x155  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_OCEANOGRAPHIC_RESEARCH_SHIP      UR x108  hidden from x124: window 16
+NEW  UNIT_HZ_OFFSHORE_PATROL_VESSEL           UR x121  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_PENTEKONTER                      UR x31   hidden from x49: window 18
+NEW  UNIT_HZ_PLATFORM_SUPPLY_VESSEL           UR x115  hidden from x128: window 13
+NEW  UNIT_HZ_RAILGUN_BATTLESHIP               UR x140  hidden from x159: window 19
+NEW  UNIT_HZ_SCRAMJET_RECON_DRONE             UR x140  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_SCREW_SHIP_OF_THE_LINE           UR x79   hidden from x87: window 8
+NEW  UNIT_HZ_TRANSATMOSPHERIC_STRIKE_CRAFT    UR x168  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_UNCREWED_SURVEY_VESSEL           UR x124  hidden from xNone: no upgrade target
+NEW  UNIT_HZ_URINATORES                       UR x41   hidden from x49: window 8
+NEW  UNIT_HZ_WAA_KAULUA                       UR x39   hidden from x56: window 17
+NEW  UNIT_HZ_WOKOU_RAIDERS                    UR x49   hidden from x62: window 13
+
+== duplicate copies (same clone, column, default AI)
+(none)
+
+units whose clone comment was not found: UNIT_HZ_ASTEROID_PROSPECTOR UNIT_HZ_COMBAT_DRONE UNIT_HZ_COMMISSIONER_OF_POWDERS UNIT_HZ_CYCLER_LINES_AGENT UNIT_HZ_DRONE_RECON_TEAM UNIT_HZ_EM_LAUNCH_CARRIER UNIT_HZ_HONG_MERCHANT UNIT_HZ_KHABIR_GUIDES UNIT_HZ_LASER_POINT_DEFENCE UNIT_HZ_LEVANT_FACTOR UNIT_HZ_PERUZZI_FACTOR UNIT_HZ_PONY_EXPRESS_RIDER UNIT_HZ_RELAY_COMPANY_AGENT UNIT_HZ_SCRAMJET_RECON_DRONE UNIT_HZ_SMART_DUST_CLOUD UNIT_HZ_TELEGRAPH_COMPANY_AGENT UNIT_HZ_TEN_THOUSAND UNIT_HZ_THE_THOUSAND
+
+== unknown edge ends
+(none)
+
+units without a technology (column 0; great people / executives): UNIT_HZ_PERUZZI_FACTOR (JC) UNIT_HZ_LEVANT_FACTOR (JC) UNIT_HZ_HONG_MERCHANT (JC) UNIT_HZ_COMMISSIONER_OF_POWDERS (JC) UNIT_HZ_PONY_EXPRESS_RIDER (JC) UNIT_HZ_TELEGRAPH_COMPANY_AGENT (JC) UNIT_HZ_RELAY_COMPANY_AGENT (JC) UNIT_HZ_ASTEROID_PROSPECTOR (JC) UNIT_HZ_CYCLER_LINES_AGENT (JC)
+
+== WN builds (decision 15)
+UNIT_HZ_TUNNEL_BORING_CREW           UD x112-130 carries 6 of 6 reachable WN builds
+UNIT_HZ_FABRI                        RG x45-82 carries 4 of 4 reachable WN builds; out of reach: BUILD_HZ_CATTLE_RANCH(x94) BUILD_HZ_POLDER(x116)
+UNIT_HZ_CANDANGOS                    RY x117-130 carries 6 of 6 reachable WN builds
+UNIT_HZ_CORVEE_LABOURERS             UB x33-82 carries 4 of 4 reachable WN builds; out of reach: BUILD_HZ_CATTLE_RANCH(x94) BUILD_HZ_POLDER(x116)
+UNIT_HZ_STEAM_SHOVEL_CREW            UC x91-100 carries 5 of 5 reachable WN builds; out of reach: BUILD_HZ_POLDER(x116)
+UNIT_HZ_SWARM_BUILDERS               UE x141-148 carries 6 of 6 reachable WN builds
+UNIT_HZ_UTILITY_FOG_CREW             UE x158-172 carries 6 of 6 reachable WN builds
+UNIT_HZ_NANOFACTORY_CREW             UE x173-end carries 6 of 6 reachable WN builds
+UNIT_HZ_GADITAN_HIPPOS               RN x33-48 carries 1 of 1 reachable WN builds; out of reach: BUILD_HZ_HYDROPHONE_ARRAY(x137)
+UNIT_HZ_STEAM_TRAWLER                RN x94-127 carries 1 of 1 reachable WN builds; out of reach: BUILD_HZ_HYDROPHONE_ARRAY(x137)
+UNIT_HZ_URINATORES                   UR x41-48 carries 1 of 1 reachable WN builds; out of reach: BUILD_HZ_HYDROPHONE_ARRAY(x137)
+UNIT_HZ_BUCKET_DREDGER               UR x85-114 carries 1 of 1 reachable WN builds; out of reach: BUILD_HZ_HYDROPHONE_ARRAY(x137)
+UNIT_HZ_PLATFORM_SUPPLY_VESSEL       UR x115-127 carries 1 of 1 reachable WN builds; out of reach: BUILD_HZ_HYDROPHONE_ARRAY(x137)
+UNIT_HZ_COMBAT_ENGINEER_VEHICLE      UD x108-130 carries 0 of 0 reachable WN builds
+
+RESULT: 180 round-11 units, 233 edges (117 merge), 1 with a role lost, 0 with a target not later, 0 hidden-line faults (EARLIER / NEVER TRAINABLE), 0 windows under 8 columns, 0 duplicate copies, 0 unknown edge ends, 0 WN build faults; 17 losses excused (inherited / sibling), 93 edges with target gates (listed)

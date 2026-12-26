@@ -1,0 +1,13 @@
+===== TJ
+-- gen rc=0
+     REG HZ_LAUNCH_LICENSING_OFFICE     TECH_HZ_SPACE_LAW              2505  pedia 127 w
+     REG HZ_ORBITAL_ARBITRATION_COURT   TECH_HZ_SPACE_LAW              4555  pedia 108 w
+     REG HZ_PERSONHOOD_TRIBUNAL         TECH_HZ_SYNTHETIC_PERSONHOOD   4145  pedia  92 w
+   written: techs_TJ.tsv, building XML, game text, art_TJ.tsv (33 rows), rehome_TJ.tsv, gp_names_TJ.tsv, hints_TJ.json
+-- verify rc=0
+   verify_tj: 9 technologies, 18 buildings (REG 12, WW 5, NW 1), 90 text keys -- ERRORS: 0  WARNINGS: 0
+-- validate rc=0
+   new buildings: 18 (WW 5, NW 1, regular 12); events: 0; triggers: 0; text keys: 90
+   other staged batches read for cross-batch references: 77 (2804 Types, 6968 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

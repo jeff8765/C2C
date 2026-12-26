@@ -1,0 +1,28 @@
+# Batch DS - what the generator wrote (table)
+
+| Type | name | class | technology | cost | effect |
+|---|---|---|---|---|---|
+| BUILDING_HZ_FILM_DEPOSITION_MILL | Thin-Film Deposition Mill | REG | TECH_HZ_GOSSAMER_STRUCTURES | 7205 | +40 production; the swarm ladder (7 live buildings) +25 percent production in this city |
+| BUILDING_HZ_GOSSAMER_RADIATOR_ARRAY | Gossamer Radiator Array | REG | TECH_HZ_GOSSAMER_STRUCTURES | 7205 | +10 percent research, +5 percent production |
+| BUILDING_HZ_SWARM_FOUNDRY | Foundry of the Swarm | NW | TECH_HZ_GOSSAMER_STRUCTURES | 14410 | helper of the Swarm: the 7 live swarm-ladder buildings and the 3 DS wonders +25 percent production in every city; +60 production, Great Engineer points; needs the capstones of the Flask and the Mine and a Thin-Film Deposition Mill |
+| BUILDING_HZ_SUNWARD_BEAM_STATION | Sunward Beam Station | REG | TECH_HZ_INTERPLANETARY_POWER_BEAMING | 8755 | +40 production, +40 gold, 1 Beamed Power; every Far-Orbit Beam Terminal you own +5 gold +5 research; needs the Sun, Mercury or the inner system in reach |
+| BUILDING_HZ_FAR_ORBIT_BEAM_TERMINAL | Far-Orbit Beam Terminal | REG | TECH_HZ_INTERPLANETARY_POWER_BEAMING | 8755 | +1 production per citizen, +10 percent production; needs outer space, a giant planet or an outer moon in reach |
+| BUILDING_HZ_HELIOCENTRIC_POWER_GRID | The Heliocentric Power Grid | WW | TECH_HZ_INTERPLANETARY_POWER_BEAMING | 52530 | +1 production per citizen, +40 culture, 4 Beamed Power; every Far-Orbit Beam Terminal +20 gold +20 research, every Sunward Beam Station +20 gold, every Phased-Array Power Transmitter +10 research; Great Engineer points; needs a Sunward Beam Station |
+| BUILDING_HZ_CONJUNCTION_ASSESSMENT_CENTER | Conjunction Assessment Center | REG | TECH_HZ_SWARM_ORCHESTRATION | 9105 | -10 percent maintenance, +50 research |
+| BUILDING_HZ_COLLECTOR_TENDING_YARD | Collector Tending Yard | REG | TECH_HZ_SWARM_ORCHESTRATION | 9105 | +50 production, 2 Engineer slots, damaged spacecraft heal faster here |
+| BUILDING_HZ_SWARM_ORBIT_DIRECTORATE | Swarm Orbit Directorate | WW | TECH_HZ_SWARM_ORCHESTRATION | 54630 | +200 research, +40 culture; every Swarm Collector Station and Swarm Computation Relay +250 research, every Conjunction Assessment Center +25 research; Great Scientist points; needs a Conjunction Assessment Center |
+| BUILDING_HZ_LIFTED_HYDROGEN_DEPOT | Lifted Hydrogen Depot | REG | TECH_HZ_STELLAR_HUSBANDRY | 12155 | +1.5 production per citizen, +60 gold, +10 percent production while the city has Lifted Solar Plasma |
+| BUILDING_HZ_HELIOSEISMOLOGY_STATION | Helioseismology Station | REG | TECH_HZ_STELLAR_HUSBANDRY | 12155 | +120 research, +10 percent research, Great Scientist points |
+| BUILDING_HZ_GREAT_STAR_LIFT | The Great Star Lift | WW | TECH_HZ_STELLAR_HUSBANDRY | 72930 | +3 production per citizen, +60 culture, +2 happiness in every city, 4 Lifted Solar Plasma, Great Engineer points; needs a Lifted Hydrogen Depot and the Sun in reach |
+| BUILDING_HZ_KEPT_SUN | The Kept Sun | EVT | - | -1 | event-only (Epilogue of the Swarm): +3 happiness in every city, +10 percent production, gold, research and culture in every city, +200 culture here |
+| PROJECT_HZ_DS_PATHFINDER_FLIGHT | Swarm Pathfinder Flight | team project | TECH_HZ_GOSSAMER_STRUCTURES | 57640 | +10 percent research in every city; Lightsail Film +50 percent build speed |
+| PROJECT_HZ_DS_INNER_SWARM | The Inner Swarm | team project | TECH_HZ_SWARM_ORCHESTRATION | 72840 | +10 percent gold and research, -10 percent maintenance in every city; needs the Swarm Pathfinder Flight |
+| PROJECT_HZ_DS_LONG_SUN | The Long Sun | team project | TECH_HZ_STELLAR_HUSBANDRY | 97240 | +2 happiness in every city of the empire, +1 happiness in every city of the world; needs The Inner Swarm |
+| UNIT_HZ_SWARM_RIGGER | Swarm Rigger | unit (clone of UNIT_NANOWORKER) | TECH_HZ_SWARM_ORCHESTRATION | 7500 | space worker: builds space solar arrays, solar concentrators, Mercury solar arrays, sun scoops and Statite Mirror Swarms at work rate 1000 (live Nanoworker 700); needs a docking bay |
+| UNIT_HZ_COLLECTOR_KIT_FREIGHTER | Collector Kit Freighter | unit (clone of UNIT_HZ_VOLATILES_TANKER) | TECH_HZ_SWARM_ORCHESTRATION | 16000 | carries one Swarm Collector Station: Construct in an own space city that could build it - the station stands at once, the freighter is used up; needs Astroengineering too; human-only |
+| EVENTTRIGGER_HZ_DS_FOUNDRY | - | chronicle event | (needs BUILDING_HZ_SWARM_FOUNDRY) | - | Run the mills day and night. / Found a guild of swarm engineers. / Sell shares in the swarm. |
+| EVENTTRIGGER_HZ_DS_FIRST_FILM | - | chronicle event | (needs BUILDING_HZ_FILM_DEPOSITION_MILL) | - | Show the film to every world. / Put it straight to work. / Sell the first rolls. |
+| EVENTTRIGGER_HZ_DS_POWER_GRID | - | chronicle event | (needs BUILDING_HZ_HELIOCENTRIC_POWER_GRID) | - | Sell power to all comers. / Light up the outer moons. / Train a corps of beam engineers. |
+| EVENTTRIGGER_HZ_DS_ORBIT_DIRECTORATE | - | chronicle event | (needs BUILDING_HZ_SWARM_ORBIT_DIRECTORATE) | - | Open the register to every scientist. / Publish the first map of the swarm. / Endow a chair of orbital mechanics. |
+| EVENTTRIGGER_HZ_DS_STAR_LIFT | - | chronicle event | (needs BUILDING_HZ_GREAT_STAR_LIFT) | - | Feed the foundries first. / Hold the festival of the Long Sun. / Sell the first lifted hydrogen. |
+| EVENTTRIGGER_HZ_DS_EPILOGUE | - | chronicle event | (needs BUILDING_DYSON_SWARM_COORDINATOR) | - | Declare the Sun kept for all generations. / Write the trust into the founding law. / Teach every child to read the swarm. |

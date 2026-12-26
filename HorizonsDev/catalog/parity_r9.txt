@@ -1,0 +1,112 @@
+# Round 9 - the whole round (slots_check_r9.py)
+
+Staged batches: BS BL BM BI BE BH BC BG BZ BR BX BY BQ (of BS BL BM BI BE BH BC BG BZ BR BX BY BQ)
+
+## 1. Per batch
+
+| batch | kind | owed | staged | moves | NW N/T/S | WW | REG |
+|---|---|---|---|---|---|---|---|
+| BS Instruments | slots | 33 | 33 | 1 | 2/1/2 | 0 | 28 |
+| BL Laboratories | slots | 34 | 34 | 0 | 2/2/1 | 0 | 29 |
+| BM Wardens | slots | 33 | 33 | 2 | 2/1/2 | 0 | 28 |
+| BI Foundries | slots | 33 | 33 | 0 | 1/2/2 | 0 | 28 |
+| BE Harbours | slots | 33 | 33 | 0 | 2/1/2 | 0 | 28 |
+| BH Commons | slots | 33 | 33 | 0 | 2/2/1 | 0 | 28 |
+| BC Agora | slots | 34 | 34 | 0 | 2/1/2 | 0 | 29 |
+| BG Charters | slots | 40 | 40 | 0 | 0/0/0 | 0 | 40 |
+| BZ Reaches | slots | 32 | 32 | 0 | 1/1/3 | 0 | 27 |
+| BR Lodes | lodes | 14 | 14 | - | 0/0/0 | 0 | 14 |
+| BX Wonders I | wonders | 16 | 16 | - | 0/0/0 | 16 | 0 |
+| BY Wonders II | wonders | 18 | 18 | - | 0/0/0 | 18 | 0 |
+| BQ Wonders III | wonders | 21 | 21 | - | 0/0/0 | 21 | 0 |
+
+"moves" = buildings standing on a technology beyond the batch's slots there (each must be a legal slot move, validate_r9.py R9-L1 judges them).
+
+## 2. Per technology: slots owed and filled (rows with a difference)
+
+| technology | era | cost_col | owed | staged | difference |
+|---|---|---|---|---|---|
+| TECH_HZ_MACHINE_ETHICS Machine Ethics | Nanotech | 106 | BC | BC BM | BM +1 |
+| TECH_HZ_SOLAR_GEOENGINEERING Solar Geoengineering | Nanotech | 107 | BH BZ | BH BS BZ | BS +1 |
+| TECH_ION_BEAMS Ion Beams | Nanotech | 107 | BM | - | BM -1 |
+| TECH_BATTLEFIELD_SPORTS Battlefield Sports | Nanotech | 108 | BH BS | BH | BS -1 |
+| TECH_ANTIMATTER_ROCKETS Antimatter Rockets | Stellar | 132 | BE | BE BM | BM +1 |
+| TECH_PHASING Phasing | Stellar | 135 | BM | - | BM -1 |
+
+Slots in the plan: 305; slot-batch buildings staged: 305; technologies with a difference: 6.
+
+World Wonders staged: 55 on 55 technologies.
+
+## 3. Staged buildings by era and class
+
+| era | REG | NW | WW | total |
+|---|---|---|---|---|
+| Nanotech | 124 | 14 | 16 | 154 |
+| Transhuman | 91 | 11 | 18 | 120 |
+| Stellar | 64 | 15 | 21 | 100 |
+| all | 279 | 40 | 55 | 374 |
+
+## 4. What a city can build, per era, after round 9 (player-built buildings unlocked in the era)
+
+| era | Earth city: live / +r9 / after | cislunar orbital city: live / +r9 / after | deep-space city (open space): live / +r9 / after |
+|---|---|---|---|
+| Nanotech | 290 / +0 / 290 | 144 / +148 / 292 | 64 / +138 / 202 |
+| Transhuman | 212 / +0 / 212 | 122 / +97 / 219 | 131 / +115 / 246 |
+| Stellar | 208 / +0 / 208 | 107 / +84 / 191 | 130 / +95 / 225 |
+| all three | 710 / +0 / 710 | 373 / +329 / 702 | 325 / +348 / 673 |
+
+Of the three eras, National / World Wonders (live -> after):
+* Earth city: NW 76 -> 76, WW 101 -> 101
+* cislunar orbital city: NW 19 -> 56, WW 35 -> 77
+* deep-space city (open space): NW 15 -> 53, WW 43 -> 86
+
+Staged buildings that NO orbital city can build by these rules (cislunar, open space, or a deep-space city with any body in reach): 1 - BUILDING_HZ_VENUS_SPIN_WORKS
+
+## 5. The deciding test (guide 5): staged round 9 against the live late buildings of the same city
+
+Live = player-built buildings of Nanotech-Stellar the city can hold today (as live_sums_r9.py, all classes); r9 = the staged round-9 buildings it can hold. Budget (guide 5): research, gold, production at most half of live; culture, happiness, health about as much as live; food: at most 15 citizens on the ceiling. A value at 340 citizens adds the per-citizen hundredths x 3.4.
+
+### cislunar orbital city (live 373 buildings, round 9 329)
+
+| effect | live | r9 | r9 / live | at 340 citizens: live / r9 | budget |
+|---|---|---|---|---|---|
+| research | +13280 | +4726 | 0.30 | +16425 / +4879 | half |
+| gold | +18298 | +4155 | 0.21 | +21222 / +4512 | half |
+| production | +2556 | +1437 | 0.24 | +7044 / +1675 | half |
+| culture | +4050 | +3500 | 0.59 | +7093 / +4163 | about equal |
+| espionage | +505 | +885 | 1.23 | +845 / +1038 | - |
+| commerce | +316 | +0 | 0.00 | +316 / +0 | - |
+| food | +12188 | +215 | 0.01 | +14534 / +215 | 15 citizens |
+| happiness | +205 | +238 | 1.16 | +205 / +238 | about equal |
+| health | +213 | +141 | 0.66 | +213 / +141 | about equal |
+| defense | +700 | +226 | 0.32 | +700 / +226 | - |
+| research percent | +290 | +85 | 0.29 | | |
+| gold percent | +155 | +34 | 0.22 | | |
+| culture percent | +15 | +61 | 4.07 | | |
+| espionage percent | +0 | +20 | - | | |
+| production percent | +740 | +53 | 0.07 | | |
+| food percent | +50 | +0 | 0.00 | | |
+
+### deep-space city (open space) (live 325 buildings, round 9 348)
+
+| effect | live | r9 | r9 / live | at 340 citizens: live / r9 | budget |
+|---|---|---|---|---|---|
+| research | +89389 | +5147 | 0.06 | +92874 / +5300 | half |
+| gold | +7071 | +4345 | 0.47 | +9995 / +4702 | half |
+| production | +3717 | +1912 | 0.21 | +10177 / +2150 | half |
+| culture | +4094 | +3755 | 0.62 | +7137 / +4418 | about equal |
+| espionage | +425 | +820 | 0.88 | +1105 / +973 | - |
+| commerce | +231 | +0 | 0.00 | +1081 / +0 | - |
+| food | +16251 | +226 | 0.01 | +19617 / +226 | 15 citizens |
+| happiness | +164 | +247 | 1.51 | +164 / +247 | about equal |
+| health | +149 | +157 | 1.05 | +149 / +157 | about equal |
+| defense | +255 | +226 | 0.89 | +255 / +226 | - |
+| research percent | +310 | +87 | 0.28 | | |
+| gold percent | +115 | +34 | 0.30 | | |
+| culture percent | +15 | +56 | 3.73 | | |
+| espionage percent | +0 | +5 | - | | |
+| production percent | +750 | +68 | 0.09 | | |
+
+Food: every food of round 9 is judged by validate_r9.py R9-E8; the ceiling (+15 citizens at most) is by review in the game test.
+
+

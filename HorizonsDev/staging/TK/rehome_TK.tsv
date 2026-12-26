@@ -1,0 +1,4 @@
+type	kind	old_tech	new_tech	why
+BUILDING_WATERCLOCK	building	TECH_WATERWHEELS	TECH_HZ_WATER_CLOCKS	The Waterclock IS the water clock of the technology. rehome_check.py: VERDICT: SAFE-EARLIER (column 40 -> 31; its AND tech Calendar keeps it at column 35; nothing stranded; it still waits for an Aqueduct)
+BUILDING_TIME_ZONES	building	TECH_MANAGEMENT	TECH_HZ_STANDARD_TIME	Time Zones is the subject of Standard Time (railway time, zones, 1883-84). rehome_check.py: VERDICT: SAFE-EARLIER (column 69 -> 68.5; nothing stranded)
+BUILDING_ATOMIC_CLOCK	building	TECH_MODERN_PHYSICS	TECH_HZ_ATOMIC_TIMEKEEPING	The Atomic Clock is the subject of Atomic Timekeeping. rehome_check.py: VERDICT: SAFE-LATER (nothing stranded) (column 76 -> 79)

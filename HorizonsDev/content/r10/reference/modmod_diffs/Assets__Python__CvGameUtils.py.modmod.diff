@@ -1,0 +1,9 @@
+--- base/Assets/Python/CvGameUtils.py
++++ pkg/Assets/Python/CvGameUtils.py
+@@ -170,5 +170,5 @@
+ 			return 0
+ 
+-		iTemp = GC.getImprovementInfo(CyPlot.getImprovementType()).getPillageGold()
++		iTemp = GC.getImprovementInfo(CyPlot.getPillageImprovementType()).getPillageGold()
+ 		gold = GAME.getSorenRandNum(iTemp, "Pillage Gold 1")
+ 		gold += GAME.getSorenRandNum(iTemp, "Pillage Gold 2")

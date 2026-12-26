@@ -1,0 +1,15 @@
+1. NOT ON PAGE - Alfalfa, Ferghana_horse - "lucerne seed was brought back to China" after Han expedition to Ferghana - Emperor Wu / Sima Qian palace planting of alfalfa+grapes not on either page (partial support only)
+2. NOT ON PAGE - Ibn_Battuta, History_of_the_Maldives - "In exchange for cowry shells, the Maldives received rice" - Ibn Battuta quoted only re coir; Bengal and attribution not on page (first 100k chars of Ibn_Battuta read)
+3. NOT ON PAGE - Red_herring, Great_Yarmouth - Red herring = "a particularly strong kipper"; Yarmouth page: "Bloaters", herring smokery, 100 herrings in 24 pasties - no "red herrings" or herring fair found
+4. CONFIRMED - Kipper - "John Woodger of Seahouses in Northumberland" (1843 legend) - page notes exact origin unknown
+5. CONFIRMED - Scania_Market - "cornerstone of the Hanseatic League's wealth"; annual herring fair in the Middle Ages (Skanor/Falsterbo names not checked)
+6. PARTLY - Herring_buss - gutting/salting/barrelling at sea confirmed ("crews of 18 to 30 men would start the gibbing, salting and barrelling immediately"); "mother trade" phrase NOT ON PAGE; page ties herring fisheries to the Dutch Golden Age
+7. CONFIRMED (with correction) - Copernicia_prunifera - "tree of life"; states "Ceara, Piaui, Maranhao, Rio Grande do Norte and Bahia"; wax used in candles - states list is wider than claimed
+8. NOT ON PAGE / PARTLY WRONG - Agave_sisalana - only "Hindorf, a German botanist", no 1893, no Tanganyika/German East Africa; Tanzania is 2nd producer (Brazil 1st in 2020, 86,061 t vs 36,379 t) - page says "came to Africa from Florida"
+9. NOT ON PAGE - Eiderdown disambig (404 on Eider_down), Common_eider - "one of the first-ever bird protection laws" claim, no year, "not likely to be true"; no Iceland share figure
+10. PARTLY - Chavara (no monazite history), Monazite - Brazil: "Von Welsbach was looking for thorium for his newly invented incandescent mantles" (1880s) CONFIRMED; Travancore/early 20th century NOT ON PAGE (says Indian and Brazilian monazite dominated pre-WWII)
+11. PARTLY CONFIRMED - Guaiacum, Ulrich_von_Hutten - Guaiacum "quickly acquired a reputation as a cure for syphilis" (16th c.); Hutten wrote "De morbo Gallico" in 1519 on syphilis "and its treatment with Guaiacum"
+12. WRONG (translation differs) - Sneferu - Palermo Stone: "bringing 40 ships laden? (with) pine-wood" (Wilkinson); cedar appears only in a separate clause (boats of cedar); no "meru" on page - correct: 40 ships with wood (pine/meru, uncertain), cedar boats built separately
+13. NOT ON PAGE - Hit,_Iraq - "Herodotus used the name Is for the city"; "bitumen from the wells was used in the construction of Babylon" with no author attributed - Herodotus-bitumen-Babylon link not on page
+14. PARTLY - Shea_butter, Vitellaria_paradoxa - Ibn Battuta not on either; Mungo Park only as namesake: "species name parkii honors Scottish explorer Mungo Park" - no description of butter on page
+15. NOT ON PAGE - Shea_butter, Vitellaria_paradoxa - only captions ("Wala women selling shea butter in Ghana"); "traditionally extracted ... by roasting and pressing"; women's work not stated

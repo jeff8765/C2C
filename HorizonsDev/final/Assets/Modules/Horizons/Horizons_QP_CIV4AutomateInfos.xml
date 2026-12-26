@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!-- Horizons module, batch QP: "Automate Tour" for the travelling players. Engine side: AUTOMATE_PERFORM in the Horizons game DLL (rebuilt6). Must stay the only module AutomateInfo: its position (after the 19 core entries) is its number. -->
+<Civ4AutomateInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4UnitSchema.xml">
+	<AutomateInfos>
+		<AutomateInfo>
+			<Description>TXT_KEY_ACTION_HZ_AUTOMATE_PERFORM</Description>
+			<Help>TXT_KEY_ACTION_HZ_AUTOMATE_PERFORM_HELP</Help>
+			<HotKey>KB_A</HotKey>
+			<bAltDown>0</bAltDown>
+			<bShiftDown>0</bShiftDown>
+			<bCtrlDown>0</bCtrlDown>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<HotKeyAlt/>
+			<bAltDownAlt>0</bAltDownAlt>
+			<bShiftDownAlt>0</bShiftDownAlt>
+			<bCtrlDownAlt>0</bCtrlDownAlt>
+			<iHotKeyPriorityAlt>0</iHotKeyPriorityAlt>
+			<Command>COMMAND_AUTOMATE</Command>
+			<Automate>AUTOMATE_PERFORM</Automate>
+			<bVisible>1</bVisible>
+			<Button>Art/Interface/Buttons/Horizons/hz_perform_auto.dds</Button>
+		</AutomateInfo>
+	</AutomateInfos>
+</Civ4AutomateInfos>

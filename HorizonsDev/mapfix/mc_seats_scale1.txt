@@ -1,0 +1,23 @@
+﻿PATCHED script, scale x1, 2000 seeds per size (min/mean/max plots over seeds)
+size      grid      | Udisc  TERRAIN_URANUS   TERRAIN_UMBRIEL  dice0moon  | Ndisc  TERRAIN_NEPTUNE  TERRAIN_TRITON   dice0moon 
+DUEL      36x36     | 4      3 / 3.0 / 3      1 / 1.0 / 1      70.0%      | 4      3 / 3.0 / 3      1 / 1.0 / 1      100.0%    
+TINY      42x42     | 5      1 / 3.1 / 4      1 / 1.9 / 4      25.4%      | 6      1 / 3.8 / 5      1 / 2.2 / 5      17.1%     
+SMALL     48x48     | 4      3 / 3.0 / 3      1 / 1.0 / 1      100.0%     | 6      1 / 3.8 / 5      1 / 2.2 / 5      17.1%     
+STANDARD  56x56     | 5      1 / 3.1 / 4      1 / 1.9 / 4      24.5%      | 4      3 / 3.0 / 3      1 / 1.0 / 1      69.5%     
+LARGE     64x64     | 4      3 / 3.0 / 3      1 / 1.0 / 1      70.6%      | 5      1 / 3.1 / 4      1 / 1.9 / 4      24.2%     
+HUGE      72x72     | 5      1 / 3.1 / 4      1 / 1.9 / 4      22.9%      | 4      3 / 3.0 / 3      1 / 1.0 / 1      69.2%     
+GIANT     80x80     | 4      3 / 3.0 / 3      1 / 1.0 / 1      100.0%     | 6      1 / 3.8 / 5      1 / 2.2 / 5      16.5%     
+GIGANTIC  88x88     | 8      3 / 5.8 / 7      1 / 2.2 / 5      17.4%      | 8      3 / 5.8 / 7      1 / 2.2 / 5      17.4%     
+worst case over all sizes and seeds: {'TERRAIN_URANUS': 1, 'TERRAIN_UMBRIEL': 1, 'TERRAIN_NEPTUNE': 1, 'TERRAIN_TRITON': 1}
+GUARANTEE (>=1 of each on every map): HOLDS
+
+ORIGINAL script, scale x1, 2000 seeds per size: share of maps where a listed moon gets ZERO plots (pre-existing, untouched by the fix)
+size      | Jdisc    Jupiter: any of Io/Eur/Gan/Cal missing | Sdisc    no Titan   no Encel. 
+DUEL      | 3        100.0%                             | 3        71.5%      72.8%     
+TINY      | 5        100.0%                             | 4        63.1%      62.8%     
+SMALL     | 4        100.0%                             | 4        71.1%      72.7%     
+STANDARD  | 8        100.0%                             | 6        63.3%      62.2%     
+LARGE     | 9        99.2%                              | 9        39.7%      37.5%     
+HUGE      | 9        100.0%                             | 10       40.2%      37.7%     
+GIANT     | 17       91.0%                              | 13       27.9%      25.9%     
+GIGANTIC  | 18       93.2%                              | 16       25.2%      23.1%     

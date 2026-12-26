@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4BuildingInfos>
+  <BuildingInfos>
+    <BuildingInfo>
+      <Type>BUILDING_HZ_FIX_CHANCERY</Type>
+      <MapCategoryTypes>
+        <MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+      </MapCategoryTypes>
+      <Description>TXT_KEY_BUILDING_HZ_FIX_CHANCERY</Description>
+      <Civilopedia>TXT_KEY_BUILDING_HZ_FIX_CHANCERY_PEDIA</Civilopedia>
+      <ArtDefineTag>ART_DEF_BUILDING_HZ_FIX_CHANCERY</ArtDefineTag>
+      <PrereqTech>TECH_HZ_CENSUS</PrereqTech>
+      <SpecialistCounts>
+        <SpecialistCount>
+          <SpecialistType>SPECIALIST_HZ_ENVOY</SpecialistType>
+          <iSpecialistCount>1</iSpecialistCount>
+        </SpecialistCount>
+      </SpecialistCounts>
+      <iCost>118</iCost>
+    </BuildingInfo>
+  </BuildingInfos>
+</Civ4BuildingInfos>

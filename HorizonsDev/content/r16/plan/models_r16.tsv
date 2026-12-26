@@ -1,0 +1,12 @@
+batch	piece	for	files	tris_each	material	size	notes
+MF	hz_sw_berth	FEATURE_HZ_SW_BERTH	1	12	cutout_nb, emissive 0.5	6 small lights on a 60-unit circle, z 2-6	faint on purpose: it marks, it must not read as a field
+MF	hz_sw_films_new	FEATURE_HZ_SW_FILMS_NEW	1	24	cutout_nb, emissive 0.7	a tight cluster of 12 films, 60 units across	no bearing: also the lasting look of a field beside a city
+MF	hz_sw_films_a_o0..o7	FEATURE_HZ_SW_FILMS_A, varieties 0-7	8	20	cutout_nb, silver / gold faces, emissive 0.7	10 films of 25-35 units scattered along the tangent	ONE piece built facing east, the other seven are rotations by 45 degrees written by the script
+MF	hz_sw_films_b_o0..o7	FEATURE_HZ_SW_FILMS_B, varieties 0-7	8	56	as A	28 films in two arcs bowed round the Sun, plot-wide	arcs of neighbouring plots must meet: ends at the plot edge at mid height
+MF	hz_sw_films_c_o0..o7	FEATURE_HZ_SW_FILMS_C, varieties 0-7	8	110	as A, plus one small blended glow	5 rows of films, plot-wide	the probe's band, brighter and larger (LOOK_R16 recommendation i)
+MF	hz_sw_veil_a_v0..v2	FEATURE_HZ_SW_VEIL_A, varieties 0-2	3	72	blend (translucent, proven on the Sun at every zoom: picture E1)	dark hex lattice sheet over one plot, z 4, tileable	opacity about 0.35; variety = plot index mod 3
+MF	hz_sw_veil_b_v0..v2	FEATURE_HZ_SW_VEIL_B, varieties 0-2	3	72	blend	as A	opacity about 0.7, gold glints at the lattice nodes
+MF	hz_sw_cut_a_v0..v1	FEATURE_HZ_SW_CUT_A, varieties 0-1	2	80	cutout_nb or opaque, dark	low terraces and one rail, under 12 units high	no straight-edged slab on Mercury's bright ground (LOOK_R16 iii)
+MF	hz_sw_cut_b_v0..v1	FEATURE_HZ_SW_CUT_B, varieties 0-1	2	120	as CUT_A	a stepped pit, two rails	
+MF	hz_sw_cut_c_v0..v1	FEATURE_HZ_SW_CUT_C, varieties 0-1	2	160	as CUT_A	the pit broken through to a dark hollow, spoil fans	
+MF	(optional) hz_sw_great_ring	not a game item	1	240	cutout_nb	one ring of radius 4.2 plots	NOT PLANNED: decision 8.4 allows it as polish for the close view; no stage depends on it; only if usage is left after the picture run

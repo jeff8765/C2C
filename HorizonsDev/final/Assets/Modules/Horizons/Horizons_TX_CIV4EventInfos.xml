@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons module, batch TX (round 7 Tapestry): the choices of the Old Books and of the Prospectors. OLD BOOKS: choice 1 has no condition and no cost (always possible) and grants the missing technologies in Python; choice 2 has no effect at all and is offered to human players only, so an AI always takes choice 1; its help text says what a player who declines gets later. No AI player enters its books while a human player who has gaps has not chosen (HzTapestry._humanToBeAsked). PROSPECTORS (global: the answer holds for every civilization): choice 1 places the missing map resources in Python and is greyed when this map has no ground for any of them; choice 2 has no condition and no effect (always possible). Python: Contrib/HzTapestry.py via the hzTapestry* wrappers in CvRandomEventInterface.py. -->
+<Civ4EventInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4EventSchema.xml">
+	<EventInfos>
+		<EventInfo>
+			<Type>EVENT_HZ_OLD_BOOKS_1</Type>
+			<Description>TXT_KEY_EVENT_HZ_OLD_BOOKS_1</Description>
+			<PythonCallback>hzTapestryDoOldBooks</PythonCallback>
+			<PythonHelp>hzTapestryOldBooksHelp</PythonHelp>
+			<Button>,Art/Interface/Buttons/Process/Blank.dds,Art/Interface/Buttons/Beyond_the_Sword_Atlas.dds,8,5</Button>
+			<iAIValue>1</iAIValue>
+		</EventInfo>
+		<EventInfo>
+			<Type>EVENT_HZ_OLD_BOOKS_2</Type>
+			<Description>TXT_KEY_EVENT_HZ_OLD_BOOKS_2</Description>
+			<PythonCanDo>hzTapestryCanDefer</PythonCanDo>
+			<PythonHelp>hzTapestryOldBooksHelp</PythonHelp>
+			<Button>,Art/Interface/Buttons/Process/Blank.dds,Art/Interface/Buttons/Beyond_the_Sword_Atlas.dds,8,5</Button>
+			<iAIValue>1</iAIValue>
+		</EventInfo>
+		<EventInfo>
+			<Type>EVENT_HZ_PROSPECTORS_1</Type>
+			<Description>TXT_KEY_EVENT_HZ_PROSPECTORS_1</Description>
+			<bGlobal>1</bGlobal>
+			<PythonCallback>hzTapestryDoProspect</PythonCallback>
+			<PythonCanDo>hzTapestryCanSend</PythonCanDo>
+			<PythonHelp>hzTapestryProspectHelp</PythonHelp>
+			<Button>,Art/Interface/Buttons/Process/Blank.dds,Art/Interface/Buttons/Beyond_the_Sword_Atlas.dds,8,5</Button>
+			<iAIValue>1</iAIValue>
+		</EventInfo>
+		<EventInfo>
+			<Type>EVENT_HZ_PROSPECTORS_2</Type>
+			<Description>TXT_KEY_EVENT_HZ_PROSPECTORS_2</Description>
+			<bGlobal>1</bGlobal>
+			<Button>,Art/Interface/Buttons/Process/Blank.dds,Art/Interface/Buttons/Beyond_the_Sword_Atlas.dds,8,5</Button>
+			<iAIValue>1</iAIValue>
+		</EventInfo>
+	</EventInfos>
+</Civ4EventInfos>

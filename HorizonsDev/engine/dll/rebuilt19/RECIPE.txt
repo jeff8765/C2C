@@ -1,0 +1,32 @@
+rebuilt19 recipe (2026-12-08, engineer r16-eng): rebuilt18 + items G1 + V1 (round 16 "Sun Room"; content/r16/GROW_PLAN_R16.md
+part F, DECISIONS_R16 26-30; contract content/r16/grow/INTERFACE_GROW.md sections 1-2; paper content/r16/grow/eng/ENGINE_R19.md)
+  G1  the Earth map of an old save grows EAST while it is read, by k = global define HZ_SUNROOM_COLUMNS, iff: grid 164 x 164,
+      k in 1..36, the save's map script (CvInitCore, save head) is C2C_Sol, the save stores < 3 custom map options. Old plots keep
+      (x, y); new plots = init + plot type / terrain of the row's old edge plot; after the load (onFinalInitialized) they get the
+      edge plot's area, the land count and path distances are updated. = spike19's S1 with the marker file replaced by the rule.
+      Log HorizonsGrow.log (game Logs folder, only with LoggingEnabled = 1). Define absent / 0: rebuilt18's read, no log.
+  V1  fog export: CyPlot.changeVisibilityCount(iTeam, iChange, iSeeInvisible, bUpdatePlotGroups) (raw, range-checked);
+      persistent extra sight CyPlot.hzSetExtraSight / hzHasExtraSight, CyMap.hzClearExtraSight / hzNumExtraSight - flags in a
+      CvPlot.cpp file static, re-applied by CvMap::updateSight(bIncrement), forgotten by CvMap::reset, not saved.
+base: C:/Users/jeffr/HorizonsStore/engine/c2cbuild18/Sources (read-only rebuilt18 source, DLL sha1 436ee9b6258d)
+then: python apply_patches19sunroom.py --src=<copy>/Sources   (copies in scripts/, with r19patch.py and build19.sh)
+proof: fresh copy of c2cbuild18/Sources + the script = c2cbuild19/Sources (diff -rq: 0 differing); 11 files changed
+       (CvMap.cpp/.h, CvPlot.cpp/.h, CvGame.cpp, CyPlot.cpp/.h, CyMap.cpp/.h, CvPythonPlotLoader.cpp, CyMapInterface.cpp;
+       rebuilt19.patch against rebuilt18: +318 / -2 lines); no new virtual function, no new data member, no save-format change
+tree: robocopy c2cbuild18 -> C:/Users/jeffr/HorizonsStore/engine/c2cbuild19 (*.log excluded), Build/unity/Unity*.cpp deleted,
+      the copied DLL / PDB renamed *.old; clean build
+build: bash build19.sh 19, 11:30:47-12:08:50 (38 min, clean; the link alone ~35 min), exit=0; the only compiler warning is
+       rebuilt18's C4244 in CvPlayer.cpp(7229); LNK4089 as rebuilt18
+code check (PDB, content/r16/grow/engine/offline/symsize.ps1): CvMap::read 1242 -> 1795, CvGame::onFinalInitialized 944 -> 992,
+       CvMap::reset 1341 -> 1389 (hzForgetExtraSight inlined), CvGame::doTurn 2228 -> 2244, CvPlot::changeVisibilityCount 590 -> 606
+       (source unchanged; code placement); new CvMap::hzGrowFinish 817, CvPlot::hzGrowInit 111, hzSetExtraSight 197,
+       hzHasExtraSight 111, hzApplyExtraSight 93, hzClearExtraSight 300, CyPlot::changeVisibilityCount 72; CvMap::updateSight
+       now inlined everywhere: hzApplyExtraSight has 7 direct call sites = the 7 source callers of CvMap::updateSight
+       (content/r16/grow/eng/callsites.py); CvPlot::read 9852, CvPlot::write 11651, CvMap::write 1264, CvUnit::read 30750,
+       CvPlot::setArea 89, CvPlot::recalculateBaseYield 286 = rebuilt18
+interface: engine/pecompare.py vs rebuilt18 -> exports 1302 = 1302, ordinals equal; imports equal but one new msvcp71 import
+       (std::wstring::find); "compatible at the interface level". verify_dll.py NOT run (it closes Steam; the bench owns the game)
+python API: + CyPlot.changeVisibilityCount, CyPlot.hzSetExtraSight, CyPlot.hzHasExtraSight, CyMap.hzClearExtraSight,
+       CyMap.hzNumExtraSight (additions only)
+result: sha1.txt. NOT installed (in use: rebuilt18). Not run in the game. integrate.py accepts the name only after the Stage B
+       patch content/r16/grow/eng/integrate_name_rebuilt19.py.

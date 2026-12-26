@@ -1,0 +1,59 @@
+RTTI only in modmod:
+   .?AU?$IntWrapper@_N@CvInfoUtil@@
+   .?AU?$caller_py_function_impl@U?$caller@P8CyPlot@@AE_NH@ZUdefault_call_policies@python@boost@@U?$vector3@_NAAVCyPlot@@H@mpl@
+   .?AV?$bind_t@HP6AHABV?$vector@UPropertyAmount@?A0x16a60cfa@@V?$allocator@UPropertyAmount@?A0x16a60cfa@@@std@@@std@@PBVCvUnit
+   .?AV?$bind_t@U?$item_score@V?$optional@UUnitAndUpgrade@?A0x16bb77d4@@@boost155@@@scoring@@P6A?AU12@PAVCvUnit@@H@ZV?$list2@V?
+   .?AVBuildingFilterIsYieldAndCommerce@@
+   .?AVCvNetMergeAll@@
+
+plot / improvement strings only in modmod:
+       Plot at index %d: NULL
+   ...plot is dangerous - seeking safety
+   ...second try, move to plot mission !
+   .?AU?$caller_py_function_impl@U?$caller@P8CyPlot@@AE_NH@ZUdefault_call_policies@python@boost@@U?$vector3@_NAAVCyPlot@@H@mpl@4@@detail@python@boost@@@objects@python@boost@@
+   ACvPlot::m_aExtraYield.c_array()
+   AI_getPlotDanger for (%d,%d) at range %d (bTestMoves=%d)
+   Attempting to bombard tough plot
+   Build improvement
+   C:\civ4-dev\Caveman2Cosmos\Build\MultipleImprovements\Sources\CvAllocator.cpp
+   Construct improvements
+   CvAdditionalImprovements::&revealed
+   CvAdditionalImprovements::m_revealed
+   CvAdditionalImprovements::progress
+   CvAdditionalImprovements::revealed
+   CvAdditionalImprovements::types
+   CvMap::&m_bAdditionalImprovementsMigrated
+   CvMap::m_bAdditionalImprovementsMigrated
+   CvPlayer::CommodoreFieldPlotX
+   CvPlayer::CommodoreFieldPlotY
+   CvPlayer::numCommodoreFieldPlots
+   CvPlot::iCommodoreCountCount
+   CvPlot::iCommodoreCountPlayer
+   CvPlot::iCommodoreCountSize
+   GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS
+   IMPROVEMENT_FISHING_BOATS
+   IMPROVEMENT_FISHING_BOATS_ABOVE_REEF
+   Pillage enemy improvements
+   Player %S Unit %S of type %S - Moving to Plot near %S to perform Build there %S
+   Player %S Unit %S of type %S - Want to Move to Plot near %S to perform Build there %S, but Pathing error
+   Player %d Estimation of Target City %S, Final Value %d, Population %d, Defense Unit : %d, Fortifications : %d, Defense Dmg : %d, Wonders : %d, Religion : %d, Plots : %d, Special : %d, Random : %d,...
+   Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Consider Attacking City from plot (%d,%d), with Odds %d...
+   Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], join Plot at (%d,%d)...
+   Python Extension Module - CyPlotPythonInterface1
+   Rand Plot Height
+   Rand Plot Width
+   TXT_KEY_ACTION_COMPLEMENTARY_IMPROVEMENT
+   TXT_KEY_ACTION_COMPLEMENTARY_IMPROVEMENT_OVER
+   TXT_KEY_ACTION_COMPLEMENTARY_IMPROVEMENT_REPLACES
+   TXT_KEY_POPUP_MULTIPLE_IMPROVEMENTS_MIGRATION
+   TXT_KEY_POPUP_MULTIPLE_IMPROVEMENTS_MIGRATION_BODY
+   addFeaturesAtPlot
+   exe is cycling units on plot ctrl+MouseWheelRoll
+   getAdditionalImprovementType
+   getNumAdditionalImprovements
+   getPillageImprovementType
+   getRevealedAdditionalImprovementType
+   getRevealedPrimaryImprovementType
+   hasImprovement
+   removeAdditionalImprovementType
+   setAdditionalImprovementType

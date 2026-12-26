@@ -1,0 +1,22 @@
+OK   T-CELL engine cells = weave grid_after for 1596 of 1596 technologies; differ 0 []; not in engine 0 []
+OK   T-PLAN 112 round-14 technologies: cell = plan for 112, prerequisites = plan for 112; [] []
+OK   T-EDGE required_by edges of the plan in the engine: 155 of 155 (AND / OR swap as written) []
+OK   T-REACH enabled technologies 1476, reached by the info-level fixpoint 1476; round-14 reached 112 of 112; unreached []
+OK   T-NAME round-14 technologies with a raw TXT_KEY name: 0 []; descriptions with a colon: 0
+OK   B-TYPE round-14 buildings resolvable by Type: 510 of 510 []
+OK   B-BUTTON round-14 buildings whose button file exists under <mod>/Assets: 510 of 510; missing []; shared button paths 0
+OK   B-TECH prereq tech as written: 0 differ []
+OK   B-GATE capstone gates (PrereqAmountBuildings -> getPrereqNumOfBuildings) as written: 26 of 26 []
+OK   B-TERRAIN PrereqOrTerrain as written: 16 of 16 buildings (JP: 7: ['ROAD_CUTTING_GANG=TERRAIN_HILL TERRAIN_PEAK', 'SUMMIT_SHRINE=TERRAIN_HILL TERRAIN_PEAK', 'MANSIO_OF_THE_PASS=TERRAIN_HILL TERRAIN_PEAK', 'PASS_HOSPICE=TERRAIN_HILL TERRAIN_PEAK', 'COACHING_INN_OF_THE_PASS=TERRAIN_HILL TERRAIN_PEAK', 'MOUNTAIN_ROAD_DEPOT=TERRAIN_HILL TERRAIN_PEAK']) []
+OK   B-ZKZL Film Archive -> Television Archive: obsoletes to BUILDING_HZ_TELEVISION_ARCHIVE, replacements BUILDING_HZ_TELEVISION_ARCHIVE
+OK   B-OBS ObsoletesToBuilding as written for 26 buildings; differ []
+OK   B-NAME round-14 buildings with a raw TXT_KEY name: 0 []
+INFO movies: 126 buildings with a MovieDefineTag; engine getMovie() non-empty for 126 (example [('BUILDING_HZ_CADASTRE_OF_ORANGE', 'Art/Movies/Horizons/hz_cadastre_of_orange.dds'), ('BUILDING_HZ_NAPOLEONIC_CADASTRE', 'Art/Movies/Horizons/hz_napoleonic_cadastre.dds')])
+OK   C-TYPE round-14 civics resolvable: 51 of 51 []
+OK   C-BUTTON round-14 civic button files exist: 51 of 51 []
+OK   C-PLACE option + tech as written: differ []
+OK   C-21 civics per category: max 21; at 21: ['CIVICOPTION_AGRICULTURE', 'CIVICOPTION_CURRENCY', 'CIVICOPTION_ECONOMY', 'CIVICOPTION_EDUCATION', 'CIVICOPTION_GARBAGE', 'CIVICOPTION_GOVERNMENT', 'CIVICOPTION_MILITARY', 'CIVICOPTION_POWER', 'CIVICOPTION_RELIGION', 'CIVICOPTION_RULE', 'CIVICOPTION_SOCIETY', 'CIVICOPTION_WELFARE', 'CIVICOPTION_WORKFORCE']
+INFO round-14 buildings on technologies at columns 40-45: [('TECH_HZ_ACADEMIES', '40'), ('TECH_HZ_AUTOMATA', '45'), ('TECH_HZ_COURT_CEREMONIAL', '45'), ('TECH_HZ_HISTORIOGRAPHY', '40'), ('TECH_HZ_MILITARY_TREATISES', '44'), ('TECH_HZ_STAR_CATALOGUES', '40'), ('TECH_PHILOSOPHY', '41')]
+INFO round-14 civics on technologies below column 46: [('CIVIC_HZ_CLIENT_KINGDOMS', 'TECH_HZ_PROVINCIAL_ADMINISTRATION', '42')]
+OK   CUTOFF round-14 buildings / civics on a technology before column 40 (decision 7): 0 [] / 0 []
+FAILS: none

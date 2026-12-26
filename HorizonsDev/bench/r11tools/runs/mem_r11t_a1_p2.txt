@@ -1,0 +1,163 @@
+# memwatch11 r11t_a1_p2 start 2026-11-29 09:50:48
+09:51:02 +14.0 game pid 40504 (handle True)
+09:51:02 +14.0 ws 33 private 20 virtual 178 largest-free 2046 free 3917
+09:51:05 +16.0 ws 32 private 20 virtual 175 largest-free 2046 free 3920
+09:51:07 +18.0 ws 34 private 22 virtual 177 largest-free 2046 free 3918
+09:51:09 +20.0 ws 33 private 22 virtual 177 largest-free 2046 free 3918
+09:51:11 +22.0 ws 35 private 23 virtual 181 largest-free 2046 free 3914
+09:51:13 +24.0 ws 36 private 24 virtual 181 largest-free 2046 free 3914
+09:51:15 +26.0 ws 36 private 24 virtual 181 largest-free 2046 free 3914
+09:51:17 +28.1 ws 42 private 32 virtual 202 largest-free 2046 free 3893
+09:51:19 +30.1 ws 44 private 34 virtual 519 largest-free 2046 free 3576
+09:51:21 +32.1 ws 59 private 42 virtual 1453 largest-free 1790 free 2642
+09:51:23 +34.1 ws 89 private 50 virtual 1492 largest-free 1790 free 2602
+09:51:25 +36.1 ws 159 private 122 virtual 1566 largest-free 1790 free 2529
+09:51:27 +38.1 ws 398 private 373 virtual 1822 largest-free 1790 free 2272
+09:51:29 +40.1 ws 354 private 322 virtual 1804 largest-free 1790 free 2291
+09:51:31 +42.1 ws 464 private 435 virtual 1891 largest-free 1790 free 2204
+09:51:33 +44.1 ws 474 private 441 virtual 1938 largest-free 1790 free 2157
+09:51:35 +46.2 ws 453 private 418 virtual 1897 largest-free 1790 free 2198
+09:51:37 +48.2 ws 558 private 525 virtual 1978 largest-free 1790 free 2117
+09:51:39 +50.2 ws 560 private 527 virtual 1994 largest-free 1790 free 2101
+09:51:41 +52.3 ws 563 private 528 virtual 2062 largest-free 1790 free 2033
+09:51:43 +54.3 ws 572 private 596 virtual 2198 largest-free 1673 free 1897
+09:51:45 +56.3 ws 618 private 679 virtual 2382 largest-free 1540 free 1713
+09:51:47 +58.4 ws 639 private 694 virtual 2397 largest-free 1540 free 1698
+09:51:49 +60.4 ws 639 private 694 virtual 2397 largest-free 1540 free 1698
+09:51:51 +62.4 ws 644 private 698 virtual 2399 largest-free 1540 free 1696
+09:51:53 +64.5 LOG INIT 2026-11-29 09:51:52
+09:51:53 +64.5 ws 777 private 834 virtual 2532 largest-free 1429 free 1563
+09:51:55 +66.5 ws 779 private 835 virtual 2532 largest-free 1429 free 1563
+09:51:57 +68.5 ws 779 private 835 virtual 2532 largest-free 1429 free 1563
+09:51:59 +70.6 ws 779 private 835 virtual 2532 largest-free 1429 free 1563
+09:52:01 +72.6 ws 779 private 835 virtual 2532 largest-free 1429 free 1563
+09:52:03 +74.7 ws 777 private 835 virtual 2524 largest-free 1429 free 1571
+09:52:05 +76.7 ws 957 private 949 virtual 2631 largest-free 1397 free 1464
+09:52:07 +78.7 LOG START NEW turn=0 map=C2C_Sol 88x88 plots=7744 world=WORLDSIZE_DUEL speed=GAMESPEED_NORMAL era=C2C_ERA_PREHISTORIC players=8 cities=0 units=4 buildings=7760 unitTypes=2415
+09:52:07 +78.7 ws 981 private 968 virtual 2677 largest-free 1350 free 1418
+09:52:09 +80.8 ws 1080 private 1055 virtual 2712 largest-free 1318 free 1383
+09:52:11 +82.8 LOG LOADFILE request 1 (interface focused: True): C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\cb4473c3-3690-4ff2-91bc-4f570f7faf1c\scratchpad\r11bench\saves\t_r11t_a1_p2.CivBeyondSwordSave
+09:52:11 +82.8 ws 991 private 962 virtual 2668 largest-free 1303 free 1427
+09:52:13 +84.9 LOG START LOAD turn=1500 map=C2C_Sol 164x164 plots=26896 world=WORLDSIZE_GIANT speed=GAMESPEED_SNAIL era=C2C_ERA_PREHISTORIC players=24 cities=35 units=1939 buildings=7760 unitTypes=2415
+09:52:13 +84.9 LOG AUTOPLAY set for player 0
+09:52:13 +84.9 LOG LOADED @19.43
+09:52:13 +84.9 LOG SCENARIO loaded C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\bench\scenarios\timing_r11.py
+09:52:13 +84.9 LOG R11T START turn 1500 techs 1462 buildings 7760 unit-types 2415 civics 366; scn_turns 12 keepauto 1 hold - play 0
+09:52:13 +84.9 LOG R11T STATE start turn 1500 players 24 cities 35 units 1939 buildings 3086 pop 136
+09:52:13 +84.9 LOG R11T PLAYER start 0 jeffr cities 16 units 51 buildings 1317 pop 59 techs 136 gold 37061
+09:52:13 +84.9 LOG R11T PLAYER start 1 Pacal II cities 1 units 8 buildings 36 pop 2 techs 48 gold 0
+09:52:13 +84.9 LOG R11T PLAYER start 2 Huayna Capac cities 1 units 17 buildings 132 pop 6 techs 75 gold 1317
+09:52:13 +84.9 LOG R11T PLAYER start 3 Wilhelmina cities 1 units 14 buildings 19 pop 2 techs 45 gold 3
+09:52:13 +84.9 LOG R11T PLAYER start 4 Hirohito cities 1 units 8 buildings 143 pop 5 techs 66 gold 170
+09:52:13 +84.9 LOG R11T PLAYER start 5 Joan of Arc cities 1 units 12 buildings 80 pop 3 techs 65 gold 138
+09:52:13 +84.9 LOG R11T PLAYER start 6 Chief Head Hunter cities 1 units 34 buildings 135 pop 6 techs 80 gold 87
+09:52:13 +84.9 LOG R11T PLAYER start 8 Brennus cities 1 units 40 buildings 150 pop 6 techs 74 gold 2952
+09:52:13 +84.9 LOG R11T PLAYER start 9 Shaka cities 1 units 21 buildings 166 pop 7 techs 79 gold 3957
+09:52:13 +84.9 LOG R11T PLAYER start 10 Suleiman cities 1 units 10 buildings 84 pop 4 techs 55 gold 57
+09:52:13 +84.9 LOG R11T PLAYER start 11 Ramkhamhaeng cities 1 units 15 buildings 112 pop 6 techs 67 gold 59
+09:52:13 +84.9 LOG R11T PLAYER start 13 Hatshepsut cities 1 units 34 buildings 142 pop 7 techs 78 gold 3794
+09:52:13 +84.9 LOG R11T PLAYER start 14 Amanirenas cities 1 units 8 buildings 34 pop 2 techs 51 gold 0
+09:52:13 +84.9 LOG R11T PLAYER start 15 Matthias Corvinus cities 1 units 15 buildings 131 pop 5 techs 74 gold 746
+09:52:13 +84.9 LOG R11T PLAYER start 16 Bolivar cities 1 units 17 buildings 111 pop 5 techs 62 gold 2720
+09:52:13 +84.9 LOG R11T PLAYER start 17 Dido cities 3 units 38 buildings 122 pop 5 techs 60 gold 3148
+09:52:13 +84.9 LOG R11T PLAYER start 18 Songtsen Gampo cities 1 units 19 buildings 93 pop 3 techs 57 gold 754
+09:52:13 +84.9 LOG R11T PLAYER start 19 Kublai Khan cities 1 units 13 buildings 79 pop 3 techs 55 gold 45
+09:52:13 +84.9 LOG SCENARIO onStart done in 0.03 s
+09:52:13 +84.9 ws 1330 private 1343 virtual 3042 largest-free 983 free 1053
+09:52:15 +86.9 ws 1172 private 1146 virtual 2817 largest-free 1223 free 1278
+09:52:18 +89.0 ws 1282 private 1254 virtual 2913 largest-free 1128 free 1182
+09:52:20 +91.0 ws 1285 private 1257 virtual 2913 largest-free 1128 free 1182
+09:52:22 +93.1 ws 1308 private 1278 virtual 2948 largest-free 1096 free 1147
+09:52:24 +95.1 ws 1310 private 1280 virtual 2948 largest-free 1096 free 1147
+09:52:26 +97.2 ws 1329 private 1300 virtual 2965 largest-free 1064 free 1130
+09:52:28 +99.3 ws 1352 private 1315 virtual 2980 largest-free 1064 free 1115
+09:52:30 +101.3 ws 1368 private 1328 virtual 2980 largest-free 1064 free 1115
+09:52:32 +103.4 ws 1368 private 1327 virtual 2976 largest-free 1064 free 1119
+09:52:34 +105.4 LOG T 1500 8.321 players=24 cities=35 units=1930 pop=136 gold=55204 score=890
+09:52:34 +105.4 ws 1389 private 1347 virtual 2992 largest-free 1048 free 1103
+09:52:36 +107.5 ws 1406 private 1359 virtual 3024 largest-free 1016 free 1071
+09:52:38 +109.5 ws 1418 private 1370 virtual 3024 largest-free 1016 free 1071
+09:52:40 +111.6 ws 1418 private 1370 virtual 3024 largest-free 1016 free 1071
+09:52:42 +113.7 LOG T 1501 9.214 players=24 cities=35 units=1925 pop=136 gold=54936 score=891
+09:52:42 +113.7 ws 1428 private 1385 virtual 3033 largest-free 997 free 1062
+09:52:44 +115.7 ws 1449 private 1395 virtual 3040 largest-free 1001 free 1055
+09:52:46 +117.8 ws 1464 private 1410 virtual 3056 largest-free 985 free 1039
+09:52:48 +119.8 LOG T 1502 6.297 players=24 cities=35 units=1924 pop=136 gold=54934 score=893
+09:52:48 +119.8 ws 1469 private 1417 virtual 3059 largest-free 979 free 1035
+09:52:50 +121.9 ws 1473 private 1420 virtual 3072 largest-free 969 free 1023
+09:52:53 +124.0 ws 1485 private 1431 virtual 3088 largest-free 953 free 1007
+09:52:55 +126.0 LOG T 1503 6.175 players=24 cities=35 units=1919 pop=136 gold=54878 score=893
+09:52:55 +126.0 ws 1488 private 1435 virtual 3091 largest-free 947 free 1004
+09:52:57 +128.1 ws 1504 private 1449 virtual 3088 largest-free 953 free 1007
+09:52:59 +130.2 ws 1506 private 1452 virtual 3103 largest-free 937 free 992
+09:53:01 +132.2 ws 1524 private 1471 virtual 3103 largest-free 937 free 992
+09:53:03 +134.3 ws 1525 private 1471 virtual 3103 largest-free 937 free 992
+09:53:05 +136.4 LOG T 1504 9.968 players=24 cities=35 units=1917 pop=136 gold=54643 score=893
+09:53:05 +136.4 ws 1537 private 1486 virtual 3128 largest-free 905 free 967
+09:53:07 +138.4 ws 1533 private 1479 virtual 3119 largest-free 921 free 976
+09:53:09 +140.5 ws 1538 private 1484 virtual 3119 largest-free 921 free 976
+09:53:11 +142.6 ws 1542 private 1489 virtual 3135 largest-free 906 free 960
+09:53:13 +144.6 ws 1543 private 1489 virtual 3135 largest-free 906 free 960
+09:53:15 +146.7 LOG T 1505 9.476 players=24 cities=35 units=1930 pop=136 gold=54568 score=895
+09:53:15 +146.7 ws 1546 private 1492 virtual 3135 largest-free 906 free 960
+09:53:17 +148.8 ws 1548 private 1495 virtual 3134 largest-free 906 free 961
+09:53:19 +150.8 ws 1551 private 1497 virtual 3134 largest-free 906 free 961
+09:53:21 +152.9 ws 1551 private 1497 virtual 3134 largest-free 906 free 961
+09:53:24 +155.0 ws 1551 private 1497 virtual 3134 largest-free 906 free 961
+09:53:26 +157.0 LOG T 1506 11.142 players=24 cities=35 units=1928 pop=136 gold=55802 score=896
+09:53:26 +157.0 ws 1563 private 1512 virtual 3135 largest-free 906 free 960
+09:53:28 +159.1 ws 1581 private 1528 virtual 3165 largest-free 874 free 930
+09:53:30 +161.2 ws 1581 private 1528 virtual 3165 largest-free 874 free 930
+09:53:32 +163.3 ws 1581 private 1528 virtual 3165 largest-free 874 free 930
+09:53:34 +165.3 LOG T 1507 8.316 players=24 cities=35 units=1923 pop=136 gold=56111 score=896
+09:53:34 +165.3 ws 1589 private 1538 virtual 3167 largest-free 874 free 928
+09:53:36 +167.4 ws 1582 private 1529 virtual 3164 largest-free 874 free 931
+09:53:38 +169.5 ws 1582 private 1529 virtual 3164 largest-free 874 free 931
+09:53:40 +171.5 LOG T 1508 5.948 players=24 cities=35 units=1922 pop=136 gold=56414 score=897
+09:53:40 +171.5 ws 1582 private 1529 virtual 3164 largest-free 874 free 931
+09:53:42 +173.6 ws 1582 private 1529 virtual 3164 largest-free 874 free 931
+09:53:44 +175.7 ws 1584 private 1531 virtual 3164 largest-free 874 free 931
+09:53:46 +177.7 ws 1584 private 1531 virtual 3164 largest-free 874 free 931
+09:53:48 +179.8 LOG T 1509 7.804 players=24 cities=35 units=1923 pop=136 gold=56602 score=898
+09:53:48 +179.8 ws 1584 private 1531 virtual 3164 largest-free 874 free 931
+09:53:50 +181.9 ws 1585 private 1532 virtual 3164 largest-free 874 free 931
+09:53:52 +183.9 ws 1585 private 1532 virtual 3164 largest-free 874 free 931
+09:53:55 +186.0 ws 1585 private 1532 virtual 3164 largest-free 874 free 931
+09:53:57 +188.1 ws 1585 private 1532 virtual 3164 largest-free 874 free 931
+09:53:59 +190.1 LOG T 1510 9.923 players=24 cities=35 units=1927 pop=137 gold=56913 score=900
+09:53:59 +190.1 ws 1585 private 1532 virtual 3180 largest-free 858 free 915
+09:54:01 +192.2 ws 1586 private 1532 virtual 3180 largest-free 858 free 915
+09:54:03 +194.3 ws 1586 private 1533 virtual 3180 largest-free 858 free 915
+09:54:05 +196.4 ws 1586 private 1533 virtual 3180 largest-free 858 free 915
+09:54:07 +198.4 ws 1586 private 1533 virtual 3180 largest-free 858 free 915
+09:54:09 +200.5 LOG T 1511 10.751 players=24 cities=35 units=1930 pop=137 gold=57223 score=900
+09:54:09 +200.5 LOG R11T STATE end turn 1512 players 24 cities 35 units 1930 buildings 3133 pop 137
+09:54:09 +200.5 LOG R11T PLAYER end 0 jeffr cities 16 units 52 buildings 1322 pop 59 techs 137 gold 35968
+09:54:09 +200.5 LOG R11T PLAYER end 1 Pacal II cities 1 units 8 buildings 36 pop 2 techs 49 gold 3
+09:54:09 +200.5 LOG R11T PLAYER end 2 Huayna Capac cities 1 units 16 buildings 134 pop 6 techs 76 gold 40
+09:54:09 +200.5 LOG R11T PLAYER end 3 Wilhelmina cities 1 units 14 buildings 19 pop 2 techs 46 gold 3
+09:54:09 +200.5 LOG R11T PLAYER end 4 Hirohito cities 1 units 8 buildings 146 pop 5 techs 67 gold 323
+09:54:09 +200.5 LOG R11T PLAYER end 5 Joan of Arc cities 1 units 11 buildings 82 pop 3 techs 66 gold 15
+09:54:09 +200.5 LOG R11T PLAYER end 6 Chief Head Hunter cities 1 units 38 buildings 135 pop 6 techs 81 gold 95
+09:54:09 +200.5 LOG R11T PLAYER end 8 Brennus cities 1 units 40 buildings 154 pop 7 techs 75 gold 3086
+09:54:09 +200.5 LOG R11T PLAYER end 9 Shaka cities 1 units 22 buildings 167 pop 7 techs 80 gold 4230
+09:54:09 +200.5 LOG R11T PLAYER end 10 Suleiman cities 1 units 8 buildings 92 pop 4 techs 56 gold 116
+09:54:09 +200.5 LOG R11T PLAYER end 11 Ramkhamhaeng cities 1 units 15 buildings 116 pop 6 techs 67 gold 102
+09:54:09 +200.5 LOG R11T PLAYER end 13 Hatshepsut cities 1 units 34 buildings 146 pop 7 techs 79 gold 3963
+09:54:09 +200.5 LOG R11T PLAYER end 14 Amanirenas cities 1 units 8 buildings 36 pop 2 techs 52 gold 0
+09:54:09 +200.5 LOG R11T PLAYER end 15 Matthias Corvinus cities 1 units 17 buildings 132 pop 5 techs 74 gold 885
+09:54:09 +200.5 LOG R11T PLAYER end 16 Bolivar cities 1 units 17 buildings 114 pop 5 techs 62 gold 2821
+09:54:09 +200.5 LOG R11T PLAYER end 17 Dido cities 3 units 41 buildings 124 pop 5 techs 61 gold 3450
+09:54:09 +200.5 LOG R11T PLAYER end 18 Songtsen Gampo cities 1 units 21 buildings 97 pop 3 techs 58 gold 2065
+09:54:09 +200.5 LOG R11T PLAYER end 19 Kublai Khan cities 1 units 12 buildings 81 pop 3 techs 56 gold 58
+09:54:09 +200.5 LOG R11T DONE 12 turns (turn 1500 -> 1512)
+09:54:09 +200.5 LOG DONE timing_r11
+09:54:09 +200.5 ws 1586 private 1533 virtual 3180 largest-free 858 free 915
+09:54:11 +202.6 ws 1588 private 1535 virtual 3180 largest-free 858 free 915
+09:54:13 +204.6 game process ended
+SUMMARY run r11t_a1_p2
+SUMMARY markers (s after watcher start): game process 14, INIT 64, START NEW 79, LOADFILE 83, START LOAD 85, LOADED 85, DONE 201
+SUMMARY watcher start -> INIT (main menu: XML + Python loaded): 64 s
+SUMMARY INIT -> START NEW: 14 s; LOADFILE request -> START LOAD (save load): 2 s; START LOAD -> LOADED: 0 s
+SUMMARY memory at the last sample (+203 s): working set 1588 MB, private 1535 MB, VIRTUAL 3180 MB, largest free 858 MB, free 915 MB
+SUMMARY peak virtual 3180 MB (+190 s); smallest largest-free block 858 MB (+190 s); 93 samples

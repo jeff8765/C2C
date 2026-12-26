@@ -1,0 +1,10 @@
+===== TE
+-- gen rc=0
+   gen_te: 7 technologies, 14 buildings, 4 re-homes, 12 great-person names, 2 hints written
+-- verify rc=0
+   verify_te: 7 technologies, 14 buildings (NW 1, REG 9, WW 4) - 0 FAIL
+-- validate rc=0
+   new buildings: 14 (WW 4, NW 1, regular 9); events: 0; triggers: 0; text keys: 70
+   other staged batches read for cross-batch references: 77 (2808 Types, 6988 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

@@ -1,0 +1,8 @@
+# r16_T11s/recalc1 vs r17_T11s/recalc1: players 24/24, cities 59/59, city-buildings 6797/6797
+cities only in A 0, only in B 0; buildings only in A 0, only in B 0
+differing: players 1, cities 25, city-buildings 63
+  P 0: ['3188 3059 3628 292', 'gold 245156'] | ['3167 3059 3565 292', 'gold 245156']
+B rows explained as doubled shares removed (0 < A - B <= O, a sum of per-source shares, same active flag): 63 of 63
+differences by (building, commerce, A - B): [(('BUILDING_STELE', 2, 2), 22), (('BUILDING_APIARY', 0, 1), 16), (('BUILDING_MONUMENT', 2, 2), 3)]
+C rows whose base commerce difference = the sum of their B-row differences and whose modifiers / yields / happy / health are equal: 25 of 25
+players differing (commerce rates follow the cities): 1

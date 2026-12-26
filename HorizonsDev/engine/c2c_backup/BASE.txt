@@ -1,0 +1,4 @@
+Base commit: a08cb8cc67b509a897408a6435780fb7ddaaf4e1
+Remote: https://github.com/caveman2cosmos/Caveman2Cosmos.git
+Restore: git clone <remote> c2c; git -C c2c checkout a08cb8cc67b509a897408a6435780fb7ddaaf4e1; git -C c2c apply --binary worktree.patch;
+         then copy untracked\* over c2c\ (paths kept).

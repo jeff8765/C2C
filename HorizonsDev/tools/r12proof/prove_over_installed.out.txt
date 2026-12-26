@@ -1,0 +1,25 @@
+﻿PASS  setup: the two altered models differ from staging
+PASS  A: without the switch REFUSED as before (exit 1, "exist in the game already")
+    fingerprint A: added 0, removed 0, changed 0, unchanged 6965
+PASS  A: no manifest, sandbox unchanged
+PASS  B: a KS file missing from the install record -> REFUSED (--over-installed), names it
+    fingerprint B: added 0, removed 0, changed 0, unchanged 6965
+PASS  B: no manifest, sandbox unchanged
+PASS  C: --over-installed install exit 0
+PASS  C: the two altered models now carry the staged bytes
+PASS  C: status lists the swapped files (31) with "staged bytes in place"
+PASS  D: remove exit 0, "VERIFIED byte-identical"
+PASS  D: the altered models back
+    fingerprint D: added 0, removed 0, changed 0, unchanged 6965
+PASS  D: sandbox fingerprint 0 / 0 / 0 against the start
+PASS  E: install killed after the 10th copy (exit 9), manifest left
+PASS  E: remove after the killed install exit 0
+    fingerprint E: added 0, removed 0, changed 0, unchanged 6965
+PASS  E: sandbox fingerprint 0 / 0 / 0
+PASS  F: install exit 0
+PASS  F: remove killed after the first put-back (exit 9), manifest left
+PASS  F: status after the killed remove shows one back, one still staged
+PASS  F: remove again exit 0
+    fingerprint F: added 0, removed 0, changed 0, unchanged 6965
+PASS  F: sandbox fingerprint 0 / 0 / 0
+ALL PASS

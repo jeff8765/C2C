@@ -1,0 +1,1878 @@
+exports: modmod 1301, ours 1302
+CvPlot exports: modmod 105, ours 105
+only in modmod: []
+only in ours  : []
+all exports only in modmod: []
+all exports only in ours  : ['?setMinimizePopupHelp@CvGameTextMgr@@QAEXAAVCvWString@@ABVCvPopupInfo@@@Z']
+
+CvPlot exports (modmod):
+   ??0CyPlot@@QAE@PAVCvPlot@@@Z
+   ?atPlot@CvUnit@@QBE_NPBVCvPlot@@@Z
+   ?canDoInterfaceModeAt@CvSelectionGroup@@QAE_NW4InterfaceModeTypes@@PAVCvPlot@@@Z
+   ?canDoPing@CvGame@@QBE_NPAVCvPlot@@W4PlayerTypes@@@Z
+   ?canHandleAction@CvGame@@QBE_NHPAVCvPlot@@_N1@Z
+   ?canMoveInto@CvSelectionGroup@@QAE_NPAVCvPlot@@_N@Z
+   ?canMoveOrAttackInto@CvSelectionGroup@@QAE_NPAVCvPlot@@_N@Z
+   ?checkLateEra@CvPlot@@QBE_NXZ
+   ?currCombatStrFloat@CvUnit@@QBEMPBVCvPlot@@PBV1@@Z
+   ?cyclePlotUnits@CvGame@@QBE_NPAVCvPlot@@_N1H@Z
+   ?cyclePlotUnits@CvGame@@QBE_NPBVCvPlot@@_N1H@Z
+   ?estimateDirection@@YA?AW4DirectionTypes@@PBVCvPlot@@0@Z
+   ?get3DAudioScriptFootstepIndex@CvPlot@@QBEHH@Z
+   ?getAqueductSourceWeight@CvPlot@@QBEMXZ
+   ?getAreaIdForGreatWall@CvPlot@@QBEHXZ
+   ?getBestDefender@CvPlot@@QBEPAVCvUnit@@W4PlayerTypes@@0PBV2@_N22@Z
+   ?getBestDefenderExternal@CvPlot@@QBEPAVCvUnit@@W4PlayerTypes@@0PBV2@_N22@Z
+   ?getBonusType@CvPlot@@QBE?AW4BonusTypes@@W4TeamTypes@@@Z
+   ?getCenterUnit@CvPlot@@QBEPAVCvUnit@@XZ
+   ?getDebugCenterUnit@CvPlot@@QBEPAVCvUnit@@XZ
+   ?getFeatureType@CvPlot@@QBE?AW4FeatureTypes@@XZ
+   ?getFeatureTypeExternal@CvPlot@@QBE?AW4FeatureTypes@@XZ
+   ?getFeatureVariety@CvPlot@@QBEHXZ
+   ?getFlagSymbol@CvPlot@@QBEPAVCvFlagEntity@@XZ
+   ?getImprovementType@CvPlot@@QBE?AW4ImprovementTypes@@XZ
+   ?getNewHighlightPlot@CvGame@@QBEPAVCvPlot@@XZ
+   ?getNumVisibleUnits@CvPlot@@QBEHW4PlayerTypes@@@Z
+   ?getOwner@CvPlot@@QBE?AW4PlayerTypes@@XZ
+   ?getPlot@CvMissionDefinition@@QBEPBVCvPlot@@XZ
+   ?getPlotCity@CvPlot@@QBEPAVCvCity@@XZ
+   ?getPlotHelp@CvGameTextMgr@@QAEXPAVCvPlot@@PAVCvCity@@0_NAAVCvWStringBuffer@@@Z
+   ?getPlotHighlightColor@CvGame@@QBE?AW4ColorTypes@@PAVCvPlot@@@Z
+   ?getPlotUnit@CvGame@@QBEPAVCvUnit@@PBVCvPlot@@H@Z
+   ?getPlotUnits@CvGame@@QBEXPBVCvPlot@@AAV?$vector@PAVCvUnit@@V?$allocator@PAVCvUnit@@@std@@@std@@@Z
+   ?getPoint@CvPlot@@QBE?AVNiPoint3@@XZ
+   ?getPointX@CvPlot@@QBEMXZ
+   ?getPointY@CvPlot@@QBEMXZ
+   ?getRevealedOwner@CvPlot@@QBE?AW4PlayerTypes@@W4TeamTypes@@_N@Z
+   ?getRiverNSDirection@CvPlot@@QBE?AW4CardinalDirectionTypes@@XZ
+   ?getRiverSymbol@CvPlot@@QBEPAVCvRiver@@XZ
+   ?getRiverWEDirection@CvPlot@@QBE?AW4CardinalDirectionTypes@@XZ
+   ?getRouteSymbol@CvPlot@@QBEPAVCvRoute@@XZ
+   ?getSoundScriptId@CvPlot@@QBEHXZ
+   ?getSymbolOffsetX@CvPlot@@QBEMH@Z
+   ?getSymbolOffsetY@CvPlot@@QBEMH@Z
+   ?getTerrainType@CvPlot@@QBE?AW4TerrainTypes@@XZ
+   ?getTerrainTypeExternal@CvPlot@@QBE?AW4TerrainTypes@@XZ
+   ?getViewportX@CvPlot@@QBEHXZ
+   ?getViewportY@CvPlot@@QBEHXZ
+   ?getVisibleBonusState@CvPlot@@QAEXAAW4BonusTypes@@AA_N1@Z
+   ?getVisibleBonusState@CvPlot@@QBEXAAW4BonusTypes@@AA_N1@Z
+   ?getVisibleImprovementState@CvPlot@@QAEXAAW4ImprovementTypes@@AA_N@Z
+   ?getVisibleImprovementState@CvPlot@@QBEXAAW4ImprovementTypes@@AA_N@Z
+   ?getX@CvPlot@@QBEHXZ
+   ?getY@CvPlot@@QBEHXZ
+   ?getYield@CvPlot@@QBEHW4YieldTypes@@@Z
+   ?gotoPlotSet@CvEventReporter@@QAEXPAVCvPlot@@W4PlayerTypes@@@Z
+   ?handleCityPlotRightPicked@CvGame@@QBEXPAVCvCity@@PAVCvPlot@@_N22@Z
+   ?handleCityScreenPlotDoublePicked@CvGame@@QBEXPAVCvCity@@PAVCvPlot@@_N22@Z
+   ?handleCityScreenPlotPicked@CvGame@@QBEXPAVCvCity@@PAVCvPlot@@_N22@Z
+   ?handleCityScreenPlotRightPicked@CvGame@@QBEXPAVCvCity@@PAVCvPlot@@_N22@Z
+   ?headUnitNode@CvPlot@@QBEPAV?$CLLNode@UIDInfo@@@@XZ
+   ?isActiveVisible@CvPlot@@QBE_N_N@Z
+   ?isCity@CvPlot@@QBE_N_NW4TeamTypes@@@Z
+   ?isFighting@CvPlot@@QBE_NXZ
+   ?isGoody@CvPlot@@QBE_NW4TeamTypes@@@Z
+   ?isHills@CvPlot@@QBE_NXZ
+   ?isIrrigationAvailable@CvPlot@@QBE_N_N@Z
+   ?isLake@CvPlot@@QBE_NXZ
+   ?isLayoutDirty@CvPlot@@QBE_NXZ
+   ?isLayoutStateDifferent@CvPlot@@QBE_NXZ
+   ?isNOfRiver@CvPlot@@QBE_NXZ
+   ?isPeak@CvPlot@@QBE_NXZ
+   ?isRevealed@CvPlot@@QBE_NW4TeamTypes@@_N@Z
+   ?isRiverCrossing@CvPlot@@QBE_NW4DirectionTypes@@@Z
+   ?isRiverCrossingFlowClockwise@CvPlot@@QBE_NW4DirectionTypes@@@Z
+   ?isRoute@CvPlot@@QBE_NXZ
+   ?isVisibleEnemyUnit@CvPlot@@QBE_NW4PlayerTypes@@@Z
+   ?isWOfRiver@CvPlot@@QBE_NXZ
+   ?isWater@CvPlot@@QBE_NXZ
+   ?isWaterExternal@CvPlot@@QBE_NXZ
+   ?lastMissionPlot@CvSelectionGroup@@QAEPAVCvPlot@@XZ
+   ?lastMissionPlot@CvSelectionGroup@@QBEPAVCvPlot@@XZ
+   ?maxCombatStrFloat@CvUnit@@QBEMPBVCvPlot@@PBV1@@Z
+   ?nextUnitNode@CvPlot@@QBEPAV?$CLLNode@UIDInfo@@@@PAV2@@Z
+   ?plot@CvCity@@QBEPAVCvPlot@@XZ
+   ?plot@CvMap@@QBEPAVCvPlot@@HH@Z
+   ?plot@CvMapExternal@@QBEPAVCvPlot@@HH@Z
+   ?plot@CvSelectionGroup@@QBEPAVCvPlot@@XZ
+   ?plot@CvUnit@@QBEPAVCvPlot@@XZ
+   ?plotByIndex@CvMap@@QBEPAVCvPlot@@H@Z
+   ?plotByIndex@CvMapExternal@@QBEPAVCvPlot@@H@Z
+   ?plotExternal@CvCity@@QBEPAVCvPlot@@XZ
+   ?plotExternal@CvSelectionGroup@@QBEPAVCvPlot@@XZ
+   ?plotExternal@CvUnit@@QBEPAVCvPlot@@XZ
+   ?plotPicked@CvEventReporter@@QAEXPAVCvPlot@@@Z
+   ?pointToPlot@CvMap@@QAEPAVCvPlot@@MM@Z
+   ?pointToPlot@CvMapExternal@@QAEPAVCvPlot@@MM@Z
+   ?selectAll@CvGame@@QBEXPAVCvPlot@@@Z
+   ?selectionListMove@CvGame@@QBEXPAVCvPlot@@_N11@Z
+   ?setLayoutDirty@CvPlot@@QAEX_N@Z
+   ?setLayoutStateToCurrent@CvPlot@@QAEXXZ
+   ?shouldDisplayBridge@CvPlot@@QBE_NPAV1@W4PlayerTypes@@@Z
+   ?startFlyoutMenu@CvGame@@QBEXPBVCvPlot@@AAV?$vector@UCvFlyoutMenuData@@V?$allocator@UCvFlyoutMenuData@@@std@@@std@@@Z
+   ?updateFlagSymbol@CvPlot@@QAEXXZ
+
+strings of interest (modmod):
+  0x0074d8d8 int (int (PlayerTypes) iPlayer, int (YieldTypes) iIndex2 - Returns ?
+  0x0074d978 int (int (PlayerTypes) iIndex) - Returns the best found value for a plot in this area
+  0x0074d9e0 int (int (PlayerTypes) iIndex) - Returns power of this area for this player
+  0x0074da44 int (int (PlayerTypes) iIndex) - Returns ?
+  0x0074da70 getCitiesPerPlayer
+  0x0074da88 int (int (PlayerTypes) iIndex) - Returns the number of cities in this area for this player
+  0x0074dae4 getUnitsPerPlayer
+  0x0074daf8 int (int (PlayerTypes) iIndex) - Returns the number of units in this area for this player
+  0x0074dba8 int () - total number of players that are starting on this area
+  0x0074dc00 int () - Returns the total population for all players in this area
+  0x0074dc50 int () - Returns the total number of units for all players in this area
+  0x0074dca8 int () - Returns the total number of cities for all players in this area
+  0x007509d0 GAMEMESSAGE_PLAYER_OPTION
+  0x00750a3c GAMEMESSAGE_INIT_PLAYERS
+  0x00750aa8 GAMEMESSAGE_REASSIGN_PLAYER
+  0x00750adc GAMEMESSAGE_PLAYER_INFO
+  0x00750b14 GAMEMESSAGE_PLAYER_ID
+  0x00751cb0 WBPOPUP_PLAYER
+  0x00753098 TRADE_SURRENDER
+  0x00753b74 CONTROL_GLOBELAYER
+  0x00754724 MISSION_SURRENDER
+  0x007556b0 NO_PLAYER_VOTE
+  0x007556c0 PLAYER_VOTE_YES
+  0x007556d0 PLAYER_VOTE_NO
+  0x007556e0 PLAYER_VOTE_ABSTAIN
+  0x007556f4 PLAYER_VOTE_NEVER
+  0x00755708 NO_PLAYER_VOTE_CHECKED
+  0x00755720 PlayerVoteTypes
+  0x007559c0 NO_PLAYER
+  0x007559cc PlayerTypes
+  0x00756238 NUM_PLAYEROPTION_TYPES
+  0x00756250 PLAYEROPTION_MODDER_3
+  0x00756268 PLAYEROPTION_MODDER_2
+  0x00756280 PLAYEROPTION_MODDER_1
+  0x00756298 PLAYEROPTION_MISSIONARIES_AUTOMATED
+  0x007562bc PLAYEROPTION_LEAVE_FORESTS
+  0x007562d8 PLAYEROPTION_RIGHT_CLICK_MENU
+  0x007562f8 PLAYEROPTION_NO_UNIT_RECOMMENDATIONS
+  0x00756320 PLAYEROPTION_NO_UNIT_CYCLING
+  0x00756340 PLAYEROPTION_NUMPAD_HELP
+  0x0075635c PLAYEROPTION_SAFE_AUTOMATION
+  0x0075637c PLAYEROPTION_START_AUTOMATED
+  0x0075639c PLAYEROPTION_AUTO_PROMOTION
+  0x007563b8 PLAYEROPTION_STACK_ATTACK
+  0x007563d4 PLAYEROPTION_QUICK_DEFENSE
+  0x007563f0 PLAYEROPTION_QUICK_ATTACK
+  0x0075640c PLAYEROPTION_QUICK_MOVES
+  0x00756428 PLAYEROPTION_SHOW_ENEMY_MOVES
+  0x00756448 PLAYEROPTION_SHOW_FRIENDLY_MOVES
+  0x0075646c PLAYEROPTION_MINIMIZE_POP_UPS
+  0x0075648c PLAYEROPTION_WAIT_END_TURN
+  0x007564a8 PLAYEROPTION_ADVISOR_HELP
+  0x007564c4 PLAYEROPTION_ADVISOR_POPUPS
+  0x007564e0 NO_PLAYEROPTION
+  0x007564f0 PlayerOptionTypes
+  0x007565f4 MultiplayerOptionTypes
+  0x00757bd0 WIDGET_GLOBELAYER_TOGGLE
+  0x00757bec WIDGET_GLOBELAYER_OPTION
+  0x00757c08 WIDGET_GLOBELAYER
+  0x007587f8 WIDGET_WB_NORMAL_PLAYER_TAB_MODE_BUTTON
+  0x00758f90 GlobeLayer_DIRTY_BIT
+  0x00759430 INTERFACEMODE_GLOBELAYER_INPUT
+  0x007594cc NUM_AREA_BORDER_LAYERS
+  0x007594e4 AREA_BORDER_LAYER_COMMAND_FIELD
+  0x00759504 AREA_BORDER_LAYER_BLOCKADED
+  0x00759520 AREA_BORDER_LAYER_BLOCKADING
+  0x00759540 AREA_BORDER_LAYER_HIGHLIGHT_PLOT
+  0x00759564 AREA_BORDER_LAYER_RANGED
+  0x00759580 AREA_BORDER_LAYER_CITY_RADIUS
+  0x007595a0 AREA_BORDER_LAYER_FOUNDING_BORDER
+  0x007595c4 AREA_BORDER_LAYER_WORLD_BUILDER
+  0x007595e4 AREA_BORDER_LAYER_REVEALED_PLOTS
+  0x00759608 AreaBorderLayers
+  0x0075961c PLOT_LANDSCAPE_LAYER_REVEALED_PLOTS
+  0x00759640 PLOT_LANDSCAPE_LAYER_NUMPAD_HELP
+  0x00759664 PLOT_LANDSCAPE_LAYER_WORLD_BUILDER
+  0x00759688 PLOT_LANDSCAPE_LAYER_RECOMMENDED_PLOTS
+  0x007596b0 PLOT_LANDSCAPE_LAYER_BASE
+  0x007596cc PLOT_LANDSCAPE_LAYER_ALL
+  0x007596e8 PlotLandscapeLayers
+  0x00759984 NO_PLAYERCOLOR
+  0x00759994 PlayerColorTypes
+  0x0075b3c8 int turnsToCancel(int /*PlayerTypes*/ eByPlayer)
+  0x0075b414 string getCannotCancelReason(int /*PlayerTypes*/ eByPlayer)
+  0x0075b460 bool isCancelable(int /*PlayerTypes*/ eByPlayer, bool bIgnoreWaitingPeriod)
+  0x0075b4f0 getFirstPlayer
+  0x0075b500 getSecondPlayer
+  0x0075b888 void (int /*ReplayMessageTypes*/ eType, int /*PlayerTypes*/ ePlayer, std::wstring pszText, int iPlotX, int iPlotY, int /*ColorTypes*/ eColor)
+  0x0075b918 changeHumanPlayer
+  0x0075b930 void ( int /*PlayerTypes*/ eOldHuman, int /*PlayerTypes*/ eNewHuman )
+  0x0075b978 addPlayer
+  0x0075b984 void (int eNewPlayer, int eLeader, int eCiv)
+  0x0075bad8 getReplayMessagePlayer
+  0x0075bc48 getPlayerVote
+  0x0075c408 getRankPlayer
+  0x0075c418 getPlayerRank
+  0x0075c428 getPlayerScore
+  0x0075c56c getPausePlayer
+  0x0075c59c setActivePlayer
+  0x0075c5ac void (int /*PlayerTypes*/ eNewValue, bool bForceHotSeat)
+  0x0075c5e8 getActivePlayer
+  0x0075c5f8 returns index of the active player
+  0x0075c8bc void (int iPlayer, int iValue, bool bForced)
+  0x0075c914 bool (int iPlayer)
+  0x0075c938 void (int iPlayer, int iValue)
+  0x0075c968 int (int iPlayer)
+  0x0075cec4 getNumHumanPlayers
+  0x0075ced8 int () - # of human players in-game
+  0x0075cf08 isGameMultiPlayer
+  0x0075cf1c bool () - GameMultiplayer()? 
+  0x0075cf3c isNetworkMultiPlayer
+  0x0075cf54 bool () - NetworkMultiplayer()? 
+  0x0075d1b8 countCivPlayersEverAlive
+  0x0075d1d4 countCivPlayersAlive
+  0x0075d5c4 isMultiplayer
+  0x0075d874 wstring (CyDeal* pDeal, int iPlayerPerspective)
+  0x0075d8bc wstring (int iThisPlayer, int iOtherPlayer)
+  0x0075d934 wstring (int iPlayer)
+  0x0075d95c wstring (int iPlayer, int iReligion)
+  0x0075d998 wstring (int iPlayer, int iTargetPlayer)
+  0x0075da2c wstring (TradeData* pTradeData, int iPlayer1, int iPlayer2)
+  0x0075dc78 wstring (int /*CivicTypes*/ iCivicType, bool bCivilopediaText, bool bPlayerContext, bool bSkipName)
+  0x0075e1d8 wstring (int iTech, bool bCivilopediaText, bool bPlayerContext, bool bStrategyText, bool bTreeInfo, int iFromTech)
+  0x0075e278 wstring (int /*PlayerTypes*/ iPlayer)
+  0x0075e5fc int (int iPlayer, int iTurn)
+  0x0075e61c getNumPlayers
+  0x00760da4 getMaxPlayerInstances
+  0x00761ebc getPercentPerPlayer
+  0x00762260 isSecondaryLayer
+  0x007632f0 CvPlayerColorInfo
+  0x00763808 getDefaultPlayers
+  0x00764304 CvPlayerOptionInfo
+  0x0076587c void (int /*PlayerTypes*/ ePlayer, int iAreaId)
+  0x007658c0 void (int iData1, int iData2, int iData3, int iData4, int iData5) - This is a NetMessage designed specifically for modders to use to make their mods Multiplayer friendly, eliminating Out-of-Sync error
+  0x007659e8 void (int /*AdvancedStartActionTypes*/ eAction, int /*PlayerTypes*/ ePlayer, int iX, int iY, int iData, bool bAdd)
+  0x00765ab4 sendPlayerOption
+  0x00765ac8 void (int /*PlayerOptionTypes*/ eOption, bool bValue)
+  0x0076643c int (PlayerTypes) () - ID for owner of the group
+  0x007672d4 eVisualOwner
+  0x0076768c PBPlayerAdminData
+  0x007676dc PBPlayerSetupData
+  0x0076780c iOtherPlayerCityId
+  0x00767820 eOtherPlayer
+  0x00767850 ePlayer
+  0x00768028 void (TechID, bNewValue, iPlayer, bFirst, bAnnounce)
+  0x00768158 void (TechID, iChange, iPlayer ) - edits progress towards TechID
+  0x007681b0 void (TechID, iNewValue, iPlayer ) - sets progress towards TechID
+  0x00768c2c int (PlayerTypes) ()
+  0x0076991c CvAdditionalImprovements::m_revealed
+  0x00769944 CvAdditionalImprovements::revealed
+  0x00769968 CvAdditionalImprovements::progress
+  0x0076998c CvAdditionalImprovements::types
+  0x00769b1c CvAdditionalImprovements::&revealed
+  0x0076a028 CvArea::m_aiPopulationPerPlayer
+  0x0076a048 CvArea::m_aiCitiesPerPlayer
+  0x0076a064 CvArea::m_aiAnimalsPerPlayer
+  0x0076a084 CvArea::m_aiUnitsPerPlayer
+  0x0076a188 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], is new Leader of Army %d...
+  0x0076a230 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Army %d is Ready and follow leader to Attack at (%d,%d)...
+  0x0076a2c0 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Army %d is Ready will Command Attack at (%d,%d) distance %d...
+  0x0076a350 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Army %d is forced incorporation to Attack at (%d,%d) distance %d...
+  0x0076a3e8 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Army %d, is joining its leader at (%d,%d), distance %d...
+  0x0076ca74 CvCity::m_iFireEffectTurns
+  0x00771460 CvCity::&m_iFireEffectTurns
+  0x00772a74 Player %d City %d built at %d:%d
+  0x00772cf8 CvCityAI::m_aiPlayerCloseness
+  0x00772d18 CvCityAI::&m_iCachePlayerClosenessDistance
+  0x00772d44 CvCityAI::&m_iCachePlayerClosenessTurn
+  0x00773100 CvCityAI::m_iCachePlayerClosenessDistance
+  0x0077312c CvCityAI::m_iCachePlayerClosenessTurn
+  0x007732f8 CvDeal::m_eSecondPlayer
+  0x00773310 CvDeal::m_eFirstPlayer
+  0x007734a4 CvDeal::(int*)&m_eSecondPlayer
+  0x007734c4 CvDeal::(int*)&m_eFirstPlayer
+  0x00774b40 Player %d, city: %S, workers have: %d, workers needed: %d
+  0x00775a70     Player %d (%S) signs peace treaty due to TRADE_PEACE_TREATY with player %d (%S)
+  0x00775ac8     Player %d (%S) signs defensive pact due to TRADE_DEFENSIVE_PACT with player %d (%S)
+  0x00775b58     Player %d (%S) switched religions due to TRADE_RELIGION with player %d (%S)
+  0x00775ba8     Player %d (%S) switched civics due to TRADE_CIVICS with player %d (%S)
+  0x00775bf8     Player %d (%S) signs embargo against team %d due to TRADE_EMBARGO with player %d (%S)
+  0x00775cd8     Player %d (%S) trades themselves as vassal due to TRADE_VASSAL with player %d (%S)
+  0x00775d30     Player %d (%S) trades themselves as vassal due to TRADE_SURRENDER with player %d (%S)
+  0x00775d90     Player %d (%S) trades maps due to TRADE_MAPS with player %d (%S)
+  0x00775dd8     Player %d (%S) trades gold per turn %d due to TRADE_GOLD_PER_TURN with player %d (%S)
+  0x00775e38     Player %d (%S) trades gold %d due to TRADE_GOLD with player %d (%S)
+  0x00775e80     Player %d (%S) gives a city due to TRADE_CITIES with %d (%S)
+  0x00775ec8     Player %d (%S) trades bonus type %S due to TRADE_RESOURCES with %d (%S)
+  0x00775f18     Player %d (%S) trades tech %S due to TRADE_TECHNOLOGIES with player %d (%S)
+  0x00777474 secondary worker
+  0x00777cb1 Player %d (%S) - %S (pop %d):
+  0x00778b94 MiscHover__BuildingAdditionalHealth
+  0x00778bb8 BUG_BUILDING_ADDITIONAL_HEALTH_HOVER
+  0x00778e6c TXT_KEY_PLAYER_HAS_NOT_FIXED_BORDERS
+  0x00778e94 TXT_KEY_PLAYER_HAS_FIXED_BORDERS
+  0x00779a7c TXT_KEY_SETTINGS_DIFFICULTY_PLAYER
+  0x0077ae90 numplayers
+  0x0077b49c TXT_KEY_ACTION_COMPLEMENTARY_IMPROVEMENT_REPLACES
+  0x0077b4d0 TXT_KEY_ACTION_COMPLEMENTARY_IMPROVEMENT
+  0x0077b4fc TXT_KEY_ACTION_COMPLEMENTARY_IMPROVEMENT_OVER
+  0x0077c1e0 BeginPlayerTurn
+  0x0077c1f0 EndPlayerTurn
+  0x0077c270 iPlayer
+  0x0077c3f0 setPlayerAlive
+  0x0077c400 ePlayerID
+  0x0077c418 playerChangeStateReligion
+  0x0077c454 playerGoldTrade
+  0x0077c464 eFromPlayer
+  0x0077c470 eToPlayer
+  0x0077c8a4 eGiftingPlayer
+  0x0077ca1c CyPlayer
+  0x0077f614 Pitboss Multiplayer Game Log.log
+  0x0077f638 Player %d - Multiplayer Game Log.log
+  0x007801cc setAutoPlay called for player %d - set to: %d
+  0x0078029c "players":
+  0x00780358 "playerId":
+  0x00780364 "playerCiv":"
+  0x00780b00 CvGame::m_aiPlayerScore
+  0x00780b18 CvGame::m_aiPlayerRank
+  0x00780b30 CvGame::m_aiRankPlayer
+  0x00780bb8 CvGame::m_ePausePlayer
+  0x00781112 @?COLOR_PLAYER_DARK_CYAN
+  0x00781524 TXT_KEY_GLOBELAYER_RELIGION
+  0x00781568 TXT_KEY_GLOBELAYER_TRADE
+  0x007815ac TXT_KEY_GLOBELAYER_CULTURE
+  0x007815f0 TXT_KEY_GLOBELAYER_RESOURCES
+  0x00781638 TXT_KEY_GLOBELAYER_UNITS
+  0x00781a10 TXT_KEY_LOW_PLAYER_DROPPED
+  0x00781a5c TXT_KEY_PLAYER_REASSIGNED
+  0x00781b1c TXT_KEY_DIFFICULTY_DECREASED_FOR_PLAYER
+  0x00781b44 TXT_KEY_DIFFICULTY_INCREASED_FOR_PLAYER
+  0x00781b70 [Flexible Difficulty] Player: %S, New Handicap: %d, Current Difficult: %S, Min Handicap: %d, Max Handicap: %d
+  0x00781be0 [Flexible Difficulty] Player: %S difficulty is decreasing from %S to %S
+  0x00781c30 [Flexible Difficulty] Player: %S score is > 1 std dev below average.
+  0x00781c78 [Flexible Difficulty] Player: %S difficulty is increasing from %S to %S
+  0x00781cc8 [Flexible Difficulty] Player: %S score is > 1 std dev above average.
+  0x00781d10 [Flexible Difficulty DEBUG DATA] Player: %S, Score: %d, Total Score: %d, Alive Count: %d, iVariance: %d, Avg Score: %d, Handicap Bias: %d, atanh2: %f,Std Dev: %d
+  0x00781de7 ?[Flexible Difficulty] Player: %S, Score: %d, Difficulty: %S, Avg Score: %d, Std Dev: %d/100
+  0x00781e48 [Flexible Difficulty] Adding score for player %S, score: %d
+  0x00781e88 [Flexible Difficulty] Player: %S has Flexible Difficulty Enabled
+  0x00781ed0 [Flexible Difficulty] Player: %S, Checking Flexible Difficulty
+  0x00781f10 [Flexible Difficulty] (%d / %d) turns until next flexible difficulty check for Player: %S
+  0x007822f4 CvGame::(int*)&m_ePausePlayer
+  0x007826e4 RandomLogger - Player %d - Set %d.log
+  0x007829b4 MINIMUM_PLAYERS_WITH_TECH_FOR_AUTO_CORPORATION_FOUNDING
+  0x00782c5c Found Corporation (Player)
+  0x00782fec Autolog__LogLevelPlayerBBAI
+  0x00783a74 CvInitCore::m_bWBMapNoPlayers
+  0x00783c24 Reseting Players: End
+  0x00783c3c Reseting Players: Start
+  0x007844c8 PLAYER_ALWAYS_RAZES_CITIES
+  0x0078a808 CvInitCore::&m_bWBMapNoPlayers
+  0x0078b094 AISCALE_PLAYER
+  0x0078b104 GAMEOBJECT_PLAYER
+  0x0078b288 ATTRIBUTE_PLAYERS
+  0x0078b63c BARBARIAN_PLAYER
+  0x0078b650 NEANDERTHAL_PLAYER
+  0x0078b664 NPC0_PLAYER
+  0x0078b670 NPC1_PLAYER
+  0x0078b67c NPC2_PLAYER
+  0x0078b688 NPC3_PLAYER
+  0x0078b694 NPC4_PLAYER
+  0x0078b6a0 INSECT_PLAYER
+  0x0078b6b0 PREY_PLAYER
+  0x0078b6bc PREDATOR_PLAYER
+  0x0078b6cc BEAST_PLAYER
+  0x00793d50 Update Civics, ePlayer is %d
+  0x007941c0 Add Reminder, player %d on turn %d: %S
+  0x007945e8 Skipped CvNetAutoMoves message due to invalid player with payload [%d]
+  0x00794700 Skipped CvNetTurnComplete message due to invalid player with payload [%d]
+  0x00794830 Skipped CvNetPushOrder message due to invalid player with payload [%d, %d, %d, %d, %d, %d, %d]
+  0x00794a30 Skipping CvNetPopOrder message due to invalid player with payload [%d, %d, %d]
+  0x00794bc0 Skipping CvNetDoTask message due to invalid player with payload [%d, %d, %d, %d, %d, %d, %d, %d, %d]
+  0x00794ef8 Skipping CvNetJoinGroup message due to invalid player with payload [%d, %d, %d]
+  0x007950c8 Skipping CvNetPushMission message due to invalid player with payload [%d, %d, %d, %d, %d, %d, %d]
+  0x00795348 Skipping CvNetAutoMission message due to invalid player with payload [%d, %d]
+  0x00795644 CvMap::m_bAdditionalImprovementsMigrated
+  0x00795920 CvMap::&m_bAdditionalImprovementsMigrated
+  0x00795ac8 Skipping CvNetDoCommand message due to invalid player with payload [%d, %d, %d, %d, %d, %d]
+  0x00796a34 MULTIPLAYER_WAR_WEARINESS_MODIFIER
+  0x00796ad8   Player %d (%S) Has a Corporation Influence of %d for Corporation %s
+  0x007972a0 CvPlayer::m_iCorporateMaintenance
+  0x007972c4 CvPlayer::CommodoreFieldPlotY
+  0x007972e4 CvPlayer::CommodoreFieldPlotX
+  0x00797304 CvPlayer::numCommodoreFieldPlots
+  0x00797328 CvPlayer::CommandFieldPlotY
+  0x00797344 CvPlayer::CommandFieldPlotX
+  0x00797360 CvPlayer::numCommandFieldPlots
+  0x00797380 CvPlayer::m_bHasLanguage
+  0x0079739c CvPlayer::m_extraCommerce
+  0x007973b8 CvPlayer::iType
+  0x007973c8 CvPlayer::numHeritage
+  0x007973e0 CvPlayer::m_iOtherAreaMaintenanceModifier
+  0x0079740c CvPlayer::m_iHomeAreaMaintenanceModifier
+  0x00797438 CvPlayer::UnitCountSM
+  0x00797450 CvPlayer::UnitCountSMType
+  0x0079746c CvPlayer::UnitCountSMSize
+  0x00797488 CvPlayer::iUnitCombatFreeXPCount
+  0x007974ac CvPlayer::iUnitCombatFreeXPType
+  0x007974cc CvPlayer::iUnitCombatFreeXPSize
+  0x007974ec CvPlayer::iUnitCombatProductionModCount
+  0x00797514 CvPlayer::iUnitCombatProductionModType
+  0x0079753c CvPlayer::iUnitCombatProductionModSize
+  0x00797564 CvPlayer::iUnitProductionModCount
+  0x00797588 CvPlayer::iUnitProductionModType
+  0x007975ac CvPlayer::iUnitProductionModSize
+  0x007975d0 CvPlayer::iGreatPeopleRateforUnitCount
+  0x007975f8 CvPlayer::iGreatPeopleRateforUnitType
+  0x00797620 CvPlayer::iGreatPeopleRateforUnitSize
+  0x00797648 CvPlayer::iGoldenAgeOnBirthOfGreatPersonCountCount
+  0x0079767c CvPlayer::iGoldenAgeOnBirthOfGreatPersonCountType
+  0x007976b0 CvPlayer::iGoldenAgeOnBirthOfGreatPersonCountSize
+  0x007976e4 CvPlayer::iGreatGeneralPointsTypeCount
+  0x0079770c CvPlayer::iGreatGeneralPointsTypeType
+  0x00797734 CvPlayer::iGreatGeneralPointsTypeSize
+  0x0079775c CvPlayer::iUnitMakingCount
+  0x00797778 CvPlayer::iUnitMakingType
+  0x00797794 CvPlayer::iUnitMakingSize
+  0x007977b0 CvPlayer::iUnitCountCount
+  0x007977cc CvPlayer::iUnitCountType
+  0x007977e8 CvPlayer::iUnitCountSize
+  0x00797804 CvPlayer::iBuildingCostModCount
+  0x00797824 CvPlayer::iBuildingCostModType
+  0x00797844 CvPlayer::iBuildingCostModSize
+  0x00797864 CvPlayer::iBuildingProductionModCount
+  0x0079788c CvPlayer::iBuildingProductionModType
+  0x007978b4 CvPlayer::iBuildingProductionModSize
+  0x007978dc CvPlayer::iExtraBuildingHealthCount
+  0x00797900 CvPlayer::iExtraBuildingHealthType
+  0x00797924 CvPlayer::iExtraBuildingHealthSize
+  0x00797948 CvPlayer::iExtraBuildingHappinessCount
+  0x00797970 CvPlayer::iExtraBuildingHappinessType
+  0x00797998 CvPlayer::iExtraBuildingHappinessSize
+  0x007979c0 CvPlayer::iFreeBuildingCountCount
+  0x007979e4 CvPlayer::iFreeBuildingCountType
+  0x00797a08 CvPlayer::iFreeBuildingCountSize
+  0x00797a2c CvPlayer::iBuildingMakingCount
+  0x00797a4c CvPlayer::iBuildingMakingType
+  0x00797a6c CvPlayer::iBuildingMakingSize
+  0x00797a8c CvPlayer::iBonusMintedPercentCount
+  0x00797ab0 CvPlayer::iBonusMintedPercentType
+  0x00797ad4 CvPlayer::iBonusMintedPercentSize
+  0x00797af8 CvPlayer::iBonusImportCount
+  0x00797b14 CvPlayer::iBonusImportType
+  0x00797b30 CvPlayer::iBonusImportSize
+  0x00797b4c CvPlayer::iBonusExportCount
+  0x00797b68 CvPlayer::iBonusExportType
+  0x00797b84 CvPlayer::iBonusExportSize
+  0x00797ba0 CvPlayer::m_iMaxTaxIncome
+  0x00797bbc CvPlayer::m_iMinTaxIncome
+  0x00797bd8 CvPlayer::m_iCulture
+  0x00797bf0 CvPlayer::m_iGold
+  0x00797c04 CvPlayer::m_iFreeUnitUpkeepMilitaryPopPercent
+  0x00797c34 CvPlayer::m_iFreeUnitUpkeepCivilianPopPercent
+  0x00797c64 CvPlayer::m_iBaseFreeUnitUpkeepMilitary
+  0x00797c8c CvPlayer::m_iBaseFreeUnitUpkeepCivilian
+  0x00797cb4 CvPlayer::m_iUnitUpkeepMilitary100
+  0x00797cd8 CvPlayer::m_iUnitUpkeepCivilian100
+  0x00797cfc CvPlayer::m_iMilitaryUnitUpkeepMod
+  0x00797d20 CvPlayer::m_iCivilianUnitUpkeepMod
+  0x00797d44 CvPlayer::m_iNationalGreatPeopleRate
+  0x00797d6c CvPlayer::m_iExtraFreedomFighters
+  0x00797d90 CvPlayer::m_iFreedomFighterCount
+  0x00797db4 CvPlayer::m_iSelectionRegroup
+  0x00797dd4 CvPlayer::m_iUpgradeRoundCount
+  0x00797df4 CvPlayer::m_paiBuildingGroupMaking
+  0x00797e18 CvPlayer::m_paiBuildingGroupCount
+  0x00797e3c CvPlayer::m_iFocusPlotY
+  0x00797e54 CvPlayer::m_iFocusPlotX
+  0x00797e6c CvPlayer::m_abCommerceDirty
+  0x00797e88 CvPlayer::m_eGreatGeneralTypetoAssign
+  0x00797eb0 CvPlayer::m_aiCommerceRateModifierfromBuildings
+  0x00797ee0 CvPlayer::m_aiCommerceRateModifierfromEvents
+  0x00797f10 CvPlayer::m_iSplittingUnit
+  0x00797f2c CvPlayer::m_iSecondMergeSelection
+  0x00797f50 CvPlayer::m_iFirstMergeSelection
+  0x00797f74 CvPlayer::m_iBaseMergeSelection
+  0x00797f94 CvPlayer::m_aiGoldenAgeCommerce
+  0x00797fb4 CvPlayer::m_aiGoldenAgeYield
+  0x00797fd4 CvPlayer::m_iExtraGoodyCount
+  0x00797ff4 CvPlayer::m_iFreeSpecialistperTeamProjectCount
+  0x00798024 CvPlayer::m_iFreeSpecialistperNationalWonderCount
+  0x00798058 CvPlayer::m_iFreeSpecialistperWorldWonderCount
+  0x00798088 CvPlayer::m_iDraftsOnCityCaptureCount
+  0x007980b0 CvPlayer::m_iCitiesStartwithStateReligionCount
+  0x007980e0 CvPlayer::m_iNationalMissileCargoSpaceChange
+  0x00798110 CvPlayer::m_iNationalNavalCargoSpaceChange
+  0x0079813c CvPlayer::m_iNationalFlightOperationRangeChange
+  0x0079816c CvPlayer::m_iNationalMissileRangeChange
+  0x00798194 CvPlayer::m_iNationalCityStartBonusPopulation
+  0x007981c4 CvPlayer::m_iNonStateReligionHolyCityXPModifier
+  0x007981f4 CvPlayer::m_iStateReligionHolyCityXPModifier
+  0x00798224 CvPlayer::m_iCapitalXPModifier
+  0x00798244 CvPlayer::m_iNationalAirUnitCapacity
+  0x0079826c CvPlayer::m_iNationalCityStartCulture
+  0x00798294 CvPlayer::m_paiEraAdvanceFreeSpecialistCount
+  0x007982c4 CvPlayer::m_iExtraNonStateReligionSpreadModifier
+  0x007982f8 CvPlayer::m_iExtraStateReligionSpreadModifier
+  0x00798328 CvPlayer::m_iAllReligionsActiveCount
+  0x00798350 CvPlayer::m_iExtraNationalCaptureResistanceModifier
+  0x00798384 CvPlayer::m_iExtraNationalCaptureProbabilityModifier
+  0x007983bc CvPlayer::m_iFixedBordersCount
+  0x007983dc CvPlayer::m_paiNationalTechResearchModifier
+  0x00798408 CvPlayer::m_paiNationalDomainProductionModifier
+  0x00798438 CvPlayer::m_paiNationalDomainFreeExperience
+  0x00798464 CvPlayer::m_iNationalBombardDefenseModifier
+  0x00798490 CvPlayer::m_iNationalEnemyWarWearinessModifier
+  0x007984c0 CvPlayer::m_iNationalHurryAngerModifier
+  0x007984e8 CvPlayer::m_iCompatCheckCount
+  0x00798508 CvPlayer::m_aiLessYieldThreshold
+  0x0079852c CvPlayer::m_iInquisitionCount
+  0x0079854c CvPlayer::m_iNationalEspionageDefense
+  0x00798574 CvPlayer::m_iLeaderHeadLevel
+  0x00798594 CvPlayer::m_pabHasTrait
+  0x007985ac CvPlayer::m_iTraitExtraCityDefense
+  0x007985d0 CvPlayer::m_aiSpecialistExtraYield
+  0x007985f4 CvPlayer::m_aiFreeCityYield
+  0x00798610 CvPlayer::m_ppaaiSpecialistExtraCommerce[iI]
+  0x00798640 CvPlayer::m_iAIAttitudeModifier
+  0x00798660 CvPlayer::m_paiBuildWorkerSpeedModifierSpecific
+  0x00798690 CvPlayer::m_paiImprovementUpgradeRateModifierSpecific
+  0x007986c8 CvPlayer::m_iReligiousAnarchyModifier
+  0x007986f0 CvPlayer::m_iCivicAnarchyModifier
+  0x00798714 CvPlayer::m_paiPlayerWideAfflictionCount
+  0x00798740 CvPlayer::iTempUnitId
+  0x00798758 CvPlayer::m_iInflationModifier
+  0x00798778 CvPlayer::m_iPopRushHurryCount
+  0x00798798 CvPlayer::iTrigger
+  0x007987ac CvPlayer::numEventTriggers
+  0x007987c8 CvPlayer::iCost
+  0x007987d8 CvPlayer::eUnit
+  0x007987e8 CvPlayer::numUnitCosts
+  0x00798800 CvPlayer::eVote
+  0x00798810 CvPlayer::iId
+  0x00798820 CvPlayer::numVotes
+  0x00798834 CvPlayer::iUnit
+  0x00798844 CvPlayer::numFreeUnitPromotions
+  0x00798864 CvPlayer::iPromotion
+  0x0079887c CvPlayer::iUnitCombat
+  0x00798894 CvPlayer::numFreeCombatPromotions
+  0x007988b8 CvPlayer::numCountdownEvents
+  0x007988d8 CvPlayer::eEvent
+  0x007988ec CvPlayer::numEventsOcurred
+  0x00798908 CvPlayer::numRevHistEntries
+  0x00798924 CvPlayer::numEspHistEntries
+  0x00798940 CvPlayer::numCultHistEntries
+  0x00798960 CvPlayer::numPowerHistEntries
+  0x00798980 CvPlayer::numAgriHistEntries
+  0x007989a0 CvPlayer::numIndHistEntries
+  0x007989bc CvPlayer::numEconHistEntries
+  0x007989dc CvPlayer::fScore
+  0x007989f0 CvPlayer::iTurn
+  0x00798a00 CvPlayer::numScoreHistEntries
+  0x00798a20 CvPlayer::numDiploParams
+  0x00798a3c CvPlayer::numPopups
+  0x00798a50 CvPlayer::numListGameMessages
+  0x00798a70 CvPlayer::NUM_MAPS
+  0x00798a84 CvPlayer::m_iMaxTradeRoutesAdjustment
+  0x00798aac CvPlayer::cityName
+  0x00798ac0 CvPlayer::numCities
+  0x00798ad4 CvPlayer::m_ppaaiImprovementYieldChange[iI]
+  0x00798b00 CvPlayer::m_ppaaiSpecialistExtraYield[iI]
+  0x00798b2c CvPlayer::m_paeCivics[iI]
+  0x00798b48 CvPlayer::m_pabLoyalMember
+  0x00798b64 CvPlayer::m_pabResearchingTech
+  0x00798b84 CvPlayer::m_ppiSpecialistCommercePercentChanges[i]
+  0x00798bb8 CvPlayer::m_ppiSpecialistYieldPercentChanges[i]
+  0x00798be8 CvPlayer::m_ppiBonusCommerceModifier[i]
+  0x00798c10 CvPlayer::m_ppiBuildingCommerceChange[i]
+  0x00798c3c CvPlayer::m_ppiBuildingCommerceModifier[i]
+  0x00798c68 CvPlayer::m_ppaaiTerrainYieldChange[iI]
+  0x00798c90 CvPlayer::switchInstance.bNoAnarchy
+  0x00798cb4 CvPlayer::switchInstance.eToCivic
+  0x00798cd8 CvPlayer::switchInstance.eFromCivic
+  0x00798cfc CvPlayer::switchInstance.iTurn
+  0x00798d1c CvPlayer::m_eSecretaryGeneralVote
+  0x00798d40 CvPlayer::m_ePledgedVote
+  0x00798d5c CvPlayer::m_paiFreeSpecialistCount
+  0x00798d80 CvPlayer::m_paiResourceConsumption
+  0x00798da4 CvPlayer::m_pabAutomatedCanBuild
+  0x00798dc8 CvPlayer::iConstructionCount
+  0x00798de8 CvPlayer::eBuilding
+  0x00798dfc CvPlayer::iNumBuildingTypes
+  0x00798e18 CvPlayer::m_iNumCivicsSwitched
+  0x00798e38 CvPlayer::m_iNumCivicSwitches
+  0x00798e58 CvPlayer::m_iNumAnarchyTurns
+  0x00798e78 CvPlayer::m_iNumAnimalsSubdued
+  0x00798e98 CvPlayer::m_iForeignUnhappyPercent
+  0x00798ebc CvPlayer::m_iCityOverLimitUnhappy
+  0x00798ee0 CvPlayer::m_iCityLimit
+  0x00798ef8 CvPlayer::m_iCorporateTaxIncome
+  0x00798f18 CvPlayer::m_iCorporationSpreadModifier
+  0x00798f40 CvPlayer::m_iLandmarkHappiness
+  0x00798f60 CvPlayer::m_iNoLandmarkAngerCount
+  0x00798f84 CvPlayer::m_iHurryCount
+  0x00798f9c CvPlayer::m_iHurryInflationModifier
+  0x00798fc0 CvPlayer::m_iHurryCostModifier
+  0x00798fe0 CvPlayer::m_iCivicInflation
+  0x00798ffc CvPlayer::m_iTechInflation
+  0x00799018 CvPlayer::m_iProjectInflation
+  0x00799038 CvPlayer::m_iBuildingInflation
+  0x00799058 CvPlayer::m_iCivilizationHealth
+  0x00799078 CvPlayer::m_iForceAllTradeRoutes
+  0x0079909c CvPlayer::m_iProjectHappiness
+  0x007990bc CvPlayer::m_iProjectHealth
+  0x007990d8 CvPlayer::m_iWorldHappiness
+  0x007990f4 CvPlayer::m_iWorldHealth
+  0x00799110 CvPlayer::m_aiLandmarkYield
+  0x0079912c CvPlayer::m_iNoCapitalUnhappiness
+  0x00799150 CvPlayer::m_iEnslavementChance
+  0x00799170 CvPlayer::m_iExtraCityDefense
+  0x00799190 CvPlayer::m_iDistantUnitSupportCostModifier
+  0x007991bc CvPlayer::m_iCivicHappiness
+  0x007991d8 CvPlayer::m_iReligionSpreadRate
+  0x007991f8 CvPlayer::m_fPopulationgrowthratepercentageLog
+  0x00799228 CvPlayer::m_iTaxRateUnhappiness
+  0x00799248 CvPlayer::m_iForeignTradeRouteModifier
+  0x00799270 CvPlayer::m_paiSpecialistValidCount
+  0x00799294 CvPlayer::m_paiUpkeepCount
+  0x007992b0 CvPlayer::m_paiHasCorporationCount
+  0x007992d4 CvPlayer::m_paiHasReligionCount
+  0x007992f4 CvPlayer::m_paiNoCivicUpkeepCount
+  0x00799318 CvPlayer::m_paiHasCivicOptionCount
+  0x0079933c CvPlayer::m_paiSpecialBuildingNotRequiredCount
+  0x0079936c CvPlayer::m_paiHurryCount
+  0x00799388 CvPlayer::m_paiBuildingCount
+  0x007993a8 CvPlayer::m_paiFeatureHappiness
+  0x007993c8 CvPlayer::m_paiImprovementCount
+  0x007993e8 CvPlayer::m_szScriptData
+  0x00799404 CvPlayer::m_abOptions
+  0x0079941c CvPlayer::m_abFeatAccomplished
+  0x0079943c CvPlayer::m_aiEspionageSpendingWeightAgainstTeam
+  0x00799470 CvPlayer::m_aiGoldPerTurnByPlayer
+  0x00799494 CvPlayer::m_aiCommerceFlexibleCount
+  0x007994b8 CvPlayer::m_aiSpecialistExtraCommerce
+  0x007994e0 CvPlayer::m_aiStateReligionBuildingCommerce
+  0x0079950c CvPlayer::m_aiCapitalCommerceRateModifier
+  0x00799538 CvPlayer::m_aiCommerceRateModifier
+  0x0079955c CvPlayer::m_aiCommerceRate
+  0x00799578 CvPlayer::m_aiCommercePercent
+  0x00799598 CvPlayer::m_aiFreeCityCommerce
+  0x007995b8 CvPlayer::m_aiTradeYieldModifier
+  0x007995dc CvPlayer::m_aiExtraYieldThreshold
+  0x00799600 CvPlayer::m_aiCapitalYieldRateModifier
+  0x00799628 CvPlayer::m_aiYieldRateModifier
+  0x00799648 CvPlayer::m_aiSeaPlotYield
+  0x00799664 CvPlayer::m_eParent
+  0x00799678 CvPlayer::m_eLastStateReligion
+  0x00799698 CvPlayer::m_eCurrentEra
+  0x007996b0 CvPlayer::m_ePersonalityType
+  0x007996d0 CvPlayer::m_eID
+  0x007996e0 CvPlayer::m_szCivAdj
+  0x007996f8 CvPlayer::m_szCivShort
+  0x00799710 CvPlayer::m_szCivDesc
+  0x00799728 CvPlayer::m_szName
+  0x0079973c CvPlayer::m_bDoNotBotherStatus
+  0x0079975c CvPlayer::m_iMotherPlayer
+  0x00799778 CvPlayer::m_bRebel
+  0x0079978c CvPlayer::m_iStabilityIndexAverage
+  0x007997b0 CvPlayer::m_iStabilityIndex
+  0x007997cc CvPlayer::m_bDisableHuman
+  0x007997e8 CvPlayer::m_bNukesValid
+  0x00799800 CvPlayer::m_bStrike
+  0x00799814 CvPlayer::m_bFoundedFirstCity
+  0x00799834 CvPlayer::m_bExtendedGame
+  0x00799850 CvPlayer::m_bPbemNewTurn
+  0x0079986c CvPlayer::m_bEndTurn
+  0x00799884 CvPlayer::m_bAutoMoves
+  0x0079989c CvPlayer::m_bTurnActive
+  0x007998b4 CvPlayer::m_bEverAlive
+  0x007998cc CvPlayer::m_bAlive
+  0x007998e0 CvPlayer::m_iCombatExperience
+  0x00799900 CvPlayer::m_iTechScore
+  0x00799918 CvPlayer::m_iWondersScore
+  0x00799934 CvPlayer::m_iLandScore
+  0x0079994c CvPlayer::m_iPopulationScore
+  0x0079996c CvPlayer::m_iUnitPower
+  0x00799984 CvPlayer::m_iTechPower
+  0x0079999c CvPlayer::m_iPower
+  0x007999b0 CvPlayer::m_iAssets
+  0x007999c4 CvPlayer::m_iWinsVsBarbs
+  0x007999e0 CvPlayer::m_iCitiesLost
+  0x007999f8 CvPlayer::m_iCapitalCityID
+  0x00799a14 CvPlayer::m_iStateReligionFreeExperience
+  0x00799a40 CvPlayer::m_iStateReligionBuildingProductionModifier
+  0x00799a78 CvPlayer::m_iStateReligionUnitProductionModifier
+  0x00799aac CvPlayer::m_iNonStateReligionHappiness
+  0x00799ad4 CvPlayer::m_iStateReligionHappiness
+  0x00799af8 CvPlayer::m_iNoNonStateReligionSpreadCount
+  0x00799b24 CvPlayer::m_iStateReligionCount
+  0x00799b44 CvPlayer::m_iConversionTimer
+  0x00799b64 CvPlayer::m_iRevolutionTimer
+  0x00799b84 CvPlayer::m_iTradeRoutes
+  0x00799ba0 CvPlayer::m_iCoastalTradeRoutes
+  0x00799bc0 CvPlayer::m_iNoForeignCorporationsCount
+  0x00799be8 CvPlayer::m_iNoCorporationsCount
+  0x00799c0c CvPlayer::m_iNoForeignTradeCount
+  0x00799c30 CvPlayer::m_iFreeSpecialist
+  0x00799c4c CvPlayer::m_iWarWearinessModifier
+  0x00799c70 CvPlayer::m_iWarWearinessPercentAnger
+  0x00799c98 CvPlayer::m_iLargestCityHappiness
+  0x00799cbc CvPlayer::m_iBuildingHappiness
+  0x00799cdc CvPlayer::m_iExtraHappinessUnattributed
+  0x00799d04 CvPlayer::m_iExtraHappiness
+  0x00799d20 CvPlayer::m_iBuildingBadHealth
+  0x00799d40 CvPlayer::m_iBuildingGoodHealth
+  0x00799d60 CvPlayer::m_iCivicHealth
+  0x00799d7c CvPlayer::m_iExtraHealth
+  0x00799d98 CvPlayer::m_iLevelExperienceModifier
+  0x00799dc0 CvPlayer::m_iUpkeepModifier
+  0x00799ddc CvPlayer::m_iTotalMaintenance
+  0x00799dfc CvPlayer::m_iCorporationMaintenanceModifier
+  0x00799e28 CvPlayer::m_iNumCitiesMaintenanceModifier
+  0x00799e54 CvPlayer::m_iDistanceMaintenanceModifier
+  0x00799e80 CvPlayer::m_iConnectedCityMaintenanceModifier
+  0x00799eb0 CvPlayer::m_iCoastalDistanceMaintenanceModifier
+  0x00799ee0 CvPlayer::m_iMaintenanceModifier
+  0x00799f04 CvPlayer::m_iBuildingOnlyHealthyCount
+  0x00799f2c CvPlayer::m_iExpInBorderModifier
+  0x00799f50 CvPlayer::m_iNoUnhealthyPopulationCount
+  0x00799f78 CvPlayer::m_iOverflowResearch
+  0x00799f98 CvPlayer::m_iHighestUnitLevel
+  0x00799fb8 CvPlayer::m_iMaxConscript
+  0x00799fd4 CvPlayer::m_iConscriptCount
+  0x00799ff0 CvPlayer::m_iMilitaryFoodProductionCount
+  0x0079a01c CvPlayer::m_iHappyPerMilitaryUnit
+  0x0079a040 CvPlayer::m_iNumMilitaryUnits
+  0x0079a060 CvPlayer::m_iNumOutsideUnits
+  0x0079a080 CvPlayer::m_iNumNukeUnits
+  0x0079a09c CvPlayer::m_iUnitUpgradePriceModifier
+  0x0079a0c4 CvPlayer::m_bInquisitionConditions
+  0x0079a0e8 CvPlayer::m_fRevIdxGoodReligionMod
+  0x0079a10c CvPlayer::m_fRevIdxBadReligionMod
+  0x0079a130 CvPlayer::m_fRevIdxNationalityMod
+  0x0079a154 CvPlayer::m_iRevIdxHolyCityBad
+  0x0079a174 CvPlayer::m_iRevIdxHolyCityGood
+  0x0079a194 CvPlayer::m_iRevIdxDistanceModifier
+  0x0079a1b8 CvPlayer::m_iRevIdxNational
+  0x0079a1d4 CvPlayer::m_iRevIdxLocal
+  0x0079a1f0 CvPlayer::m_iUpgradeAnywhereCount
+  0x0079a214 CvPlayer::m_iNonStateReligionCommerceCount
+  0x0079a240 CvPlayer::m_iCityDefenseModifier
+  0x0079a264 CvPlayer::m_iSpaceProductionModifier
+  0x0079a28c CvPlayer::m_iMilitaryProductionModifier
+  0x0079a2b4 CvPlayer::m_iImprovementUpgradeRateModifier
+  0x0079a2e0 CvPlayer::m_iWorkerSpeedModifier
+  0x0079a304 CvPlayer::m_iFeatureProductionModifier
+  0x0079a32c CvPlayer::m_iFreeExperience
+  0x0079a348 CvPlayer::m_iMaxPlayerBuildingProductionModifier
+  0x0079a37c CvPlayer::m_iMaxTeamBuildingProductionModifier
+  0x0079a3ac CvPlayer::m_iMaxGlobalBuildingProductionModifier
+  0x0079a3e0 CvPlayer::m_iStateReligionGreatPeopleRateModifier
+  0x0079a414 CvPlayer::m_iDomesticGreatGeneralRateModifier
+  0x0079a444 CvPlayer::m_iGreatGeneralRateModifier
+  0x0079a46c CvPlayer::m_iGreatPeopleRateModifier
+  0x0079a494 CvPlayer::m_iGreatGeneralsThresholdModifier
+  0x0079a4c0 CvPlayer::m_iGreatPeopleThresholdModifier
+  0x0079a4ec CvPlayer::m_iGreatGeneralsCreated
+  0x0079a510 CvPlayer::m_iGreatPeopleCreated
+  0x0079a530 CvPlayer::m_iGlobalHurryModifier
+  0x0079a554 CvPlayer::m_iGoldenAgeModifier
+  0x0079a574 CvPlayer::m_iAnarchyModifier
+  0x0079a594 CvPlayer::m_iMaxAnarchyTurns
+  0x0079a5b4 CvPlayer::m_iAnarchyTurns
+  0x0079a5d0 CvPlayer::m_iStrikeTurns
+  0x0079a5ec CvPlayer::m_iNumUnitGoldenAges
+  0x0079a60c CvPlayer::m_iGoldenAgeTurns
+  0x0079a628 CvPlayer::m_iAdvancedStartPoints
+  0x0079a64c CvPlayer::m_iGoldPerTurn
+  0x0079a668 CvPlayer::m_iTotalLandScored
+  0x0079a688 CvPlayer::m_iTotalLand
+  0x0079a6a0 CvPlayer::m_iTotalPopulation
+  0x0079a6c0 CvPlayer::m_iStartingY
+  0x0079a6d8 CvPlayer::m_iStartingX
+  0x0079a6f0 CvPlayer::uiFlag
+  0x0079a704 CvPlayer::write
+  0x0079a9b4 CvPlayerAI::m_eBestResearchTarget
+  0x0079a9d8 CvPlayerAI::m_aiCloseBordersAttitudeCache
+  0x0079aa04 CvPlayerAI::m_aiUnitCombatWeights
+  0x0079aa28 CvPlayerAI::m_aiUnitWeights
+  0x0079aa44 CvPlayerAI::iCitySite
+  0x0079aa5c CvPlayerAI::iSize
+  0x0079aa70 CvPlayerAI::m_iTurnLastProductionDirty
+  0x0079aa98 CvPlayerAI::m_bWasFinancialTrouble
+  0x0079aabc CvPlayerAI::m_aaiMemoryCount[i]
+  0x0079aadc CvPlayerAI::m_aaiContactTimer[i]
+  0x0079ab00 CvPlayerAI::m_abFirstContact
+  0x0079ab20 CvPlayerAI::m_aiAttitudeExtra
+  0x0079ab40 CvPlayerAI::m_aiGoldTradedTo
+  0x0079ab60 CvPlayerAI::m_aiPeacetimeGrantValue
+  0x0079ab84 CvPlayerAI::m_aiPeacetimeTradeValue
+  0x0079aba8 CvPlayerAI::m_aiBonusTradeCounter
+  0x0079abcc CvPlayerAI::m_aiFavoriteCivicCounter
+  0x0079abf4 CvPlayerAI::m_aiDifferentReligionCounter
+  0x0079ac20 CvPlayerAI::m_aiSameReligionCounter
+  0x0079ac44 CvPlayerAI::m_aiNumAIUnits
+  0x0079ac60 CvPlayerAI::m_aiNumTrainAIUnits
+  0x0079ac80 CvPlayerAI::m_iUpgradeUnitsCachedGold
+  0x0079aca8 CvPlayerAI::m_iUpgradeUnitsCachedExpThreshold
+  0x0079acd8 CvPlayerAI::m_iUpgradeUnitsCacheTurn
+  0x0079ad00 CvPlayerAI::m_aiAverageCommerceExchange
+  0x0079ad28 CvPlayerAI::m_aiAverageCommerceMultiplier
+  0x0079ad54 CvPlayerAI::m_aiAverageYieldMultiplier
+  0x0079ad7c CvPlayerAI::m_iAverageGreatPeopleMultiplier
+  0x0079ada8 CvPlayerAI::m_iAveragesCacheTurn
+  0x0079adcc CvPlayerAI::m_bHasInquisitionTarget
+  0x0079adf0 CvPlayerAI::m_bConsiderReligiousVictory
+  0x0079ae18 CvPlayerAI::m_bPushReligiousVictory
+  0x0079ae3c CvPlayerAI::m_iVictoryStrategyHashCacheTurn
+  0x0079ae68 CvPlayerAI::m_iVictoryStrategyHash
+  0x0079ae8c CvPlayerAI::m_iStrategyRand
+  0x0079aea8 CvPlayerAI::m_iStrategyHashCacheTurn
+  0x0079aed0 CvPlayerAI::m_iStrategyHash
+  0x0079aeec CvPlayerAI::m_iCivicSwitchMinDeltaThreshold
+  0x0079af18 CvPlayerAI::m_turnsSinceLastRevolution
+  0x0079af40 CvPlayerAI::m_iExtraGoldTarget
+  0x0079af60 CvPlayerAI::m_iReligionTimer
+  0x0079af80 CvPlayerAI::m_iCivicTimer
+  0x0079af9c CvPlayerAI::m_iAttackOddsChange
+  0x0079afbc CvPlayerAI::m_iEspionageWeight
+  0x0079afdc CvPlayerAI::m_iPeaceWeight
+  0x0079aff8 CvPlayerAI::uiFlag
+  0x0079b00c CvPlayerAI::write
+  0x0079b021 Player %S, BuildUpEval for Unit %S of type %S - %S : Value : %d, Random %d
+  0x0079b071 Player %S, PromotionEval for Unit %S of type %S - %S : Value : %d, Random %d
+  0x0079b0e8   Player %d (%S) get message : %S
+  0x0079b11c Player %d (%S) end Update City Sites
+  0x0079b168   Potential best city site (%d, %d) found value is %d (player modified value to %d)
+  0x0079b1bc Player %d (%S) begin Update City Sites (min. value: %d)...
+  0x0079b62c Player %d needs %d Workers in Area %d for %d cities.
+  0x0079bb11 Player %d (%S) disbanding %S with UNITAI %S (forced)
+  0x0079bce5 Player %d (%S) disbanding %S with UNITAI %S to save cash
+  0x0079bd21 Player %d (%S) stops strategy AI_STRATEGY_CRUSH on turn %d with iCrushValue %d
+  0x0079bd71 Player %d (%S) starts strategy AI_STRATEGY_CRUSH on turn %d with iCrushValue %d
+  0x0079bdc9 Player %d (%S) stops strategy AI_STRATEGY_DAGGER on turn %d with iDagger %d
+  0x0079be19 Player %d (%S) starts strategy AI_STRATEGY_DAGGER on turn %d with iDagger %d
+  0x0079be69 Player %d (%S) stops strategy AI_STRATEGY_ALERT2 on turn %d with iParanoia %d
+  0x0079beb9 Player %d (%S) starts strategy AI_STRATEGY_ALERT2 on turn %d with iParanoia %d
+  0x0079bf09 Player %d (%S) stops strategy AI_STRATEGY_ALERT1 on turn %d with iParanoia %d
+  0x0079bf59 Player %d (%S) starts strategy AI_STRATEGY_ALERT1 on turn %d with iParanoia %d
+  0x0079bfa9 Player %d (%S) wary of %S because of war memory %d
+  0x0079bfdd Player %d (%S) stops strategy AI_STRATEGY_TURTLE on turn %d
+  0x0079c01d Player %d (%S) starts strategy AI_STRATEGY_TURTLE on turn %d
+  0x0079c081 Player %d (%S) starts strategy AI_STRATEGY_AIR_BLITZ on turn %d
+  0x0079c0c9 Player %d (%S) starts strategy AI_STRATEGY_LAND_BLITZ on turn %d
+  0x0079c128 Player %d (%S) have %d City Sites, best value is %d
+  0x0079c15c Player %d (%S) - City Site %d (%d, %d) has a value of %d
+  0x0079c1a0 Place Units (Player)
+  0x0079c334 TXT_KEY_MISC_PLAYER_GOLDEN_AGE_HAS_BEGUN
+  0x0079c360 TXT_KEY_MISC_PLAYER_GOLDEN_AGE_ENDED
+  0x0079c398 TXT_KEY_MISC_PLAYER_GOLDEN_AGE_BEGINS
+  0x0079c3f0 TXT_KEY_MISC_PLAYER_CONVERT_RELIGION
+  0x0079c4e1 Player %d (%S) decides to to raze city %S!!!
+  0x0079c521 Player %d (%S) has odds %d to raze city %S
+  0x0079c551 Player %d (%S) decides not to raze %S because they have few cities
+  0x0079c6b9 Player %d (%S) decides not to raze %S because they're going for domination
+  0x0079c750 Player %d Estimation of Target City %S, Final Value %d, Population %d, Defense Unit : %d, Fortifications : %d, Defense Dmg : %d, Wonders : %d, Religion : %d, Plots : %d, Special : %d, Random : %d,...
+  0x0079c8b0 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], is joining Army %d, its leader is at (%d,%d), distance %d...
+  0x0079c940 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Create Army %d...
+  0x0079c9c0   Player %d (%S) founds new city %S at %d, %d
+  0x0079c9f1  Player %d (%S) initial defender (%S) initiated for city %S at %d, %d
+  0x0079cc01 Player %d evaluate TechBuilding %S new mechanism value: %d
+  0x0079cc3c Player %d (%S) evaluating buildings for tech %S
+  0x0079cd38 AI Player %d evaluate Value for unit %S as type %S and criteria (%S), combat value %d, moves %d, Calculated value %d
+  0x0079d36c TXT_KEY_MISC_PLAYER_ADOPTED_CIVIC
+  0x0079d390 CvPlayer::&m_iCorporateMaintenance
+  0x0079d3b4 CvPlayer::&m_bHasLanguage
+  0x0079d3d0 CvPlayer::&iType
+  0x0079d3e4 CvPlayer::&m_iOtherAreaMaintenanceModifier
+  0x0079d410 CvPlayer::&m_iHomeAreaMaintenanceModifier
+  0x0079d43c CvPlayer::&m_iMaxTaxIncome
+  0x0079d458 CvPlayer::&m_iMinTaxIncome
+  0x0079d474 CvPlayer::&m_iCulture
+  0x0079d48c CvPlayer::&m_iGold
+  0x0079d4a0 CvPlayer::&m_iFreeUnitUpkeepMilitaryPopPercent
+  0x0079d4d0 CvPlayer::&m_iFreeUnitUpkeepCivilianPopPercent
+  0x0079d500 CvPlayer::&m_iBaseFreeUnitUpkeepMilitary
+  0x0079d52c CvPlayer::&m_iBaseFreeUnitUpkeepCivilian
+  0x0079d558 CvPlayer::&m_iUnitUpkeepMilitary100
+  0x0079d57c CvPlayer::&m_iUnitUpkeepCivilian100
+  0x0079d5a0 CvPlayer::&m_iMilitaryUnitUpkeepMod
+  0x0079d5c4 CvPlayer::&m_iCivilianUnitUpkeepMod
+  0x0079d5e8 CvPlayer::&m_iNationalGreatPeopleRate
+  0x0079d610 CvPlayer::&m_iExtraFreedomFighters
+  0x0079d634 CvPlayer::&m_iFreedomFighterCount
+  0x0079d658 CvPlayer::&m_iSelectionRegroup
+  0x0079d678 CvPlayer::&m_iUpgradeRoundCount
+  0x0079d698 CvPlayer::m_iArrestingUnit
+  0x0079d6b4 CvPlayer::&m_iFocusPlotY
+  0x0079d6d0 CvPlayer::&m_iFocusPlotX
+  0x0079d6ec CvPlayer::(int*)&m_eGreatGeneralTypetoAssign
+  0x0079d71c CvPlayer::&m_iSplittingUnit
+  0x0079d738 CvPlayer::&m_iSecondMergeSelection
+  0x0079d75c CvPlayer::&m_iFirstMergeSelection
+  0x0079d780 CvPlayer::&m_iBaseMergeSelection
+  0x0079d7a4 CvPlayer::&m_iExtraGoodyCount
+  0x0079d7c4 CvPlayer::&m_iFreeSpecialistperTeamProjectCount
+  0x0079d7f4 CvPlayer::&m_iFreeSpecialistperNationalWonderCount
+  0x0079d828 CvPlayer::&m_iFreeSpecialistperWorldWonderCount
+  0x0079d858 CvPlayer::&m_iDraftsOnCityCaptureCount
+  0x0079d880 CvPlayer::&m_iCitiesStartwithStateReligionCount
+  0x0079d8b0 CvPlayer::&m_iNationalMissileCargoSpaceChange
+  0x0079d8e0 CvPlayer::&m_iNationalNavalCargoSpaceChange
+  0x0079d90c CvPlayer::&m_iNationalFlightOperationRangeChange
+  0x0079d940 CvPlayer::&m_iNationalMissileRangeChange
+  0x0079d96c CvPlayer::&m_iNationalCityStartBonusPopulation
+  0x0079d99c CvPlayer::&m_iNonStateReligionHolyCityXPModifier
+  0x0079d9d0 CvPlayer::&m_iStateReligionHolyCityXPModifier
+  0x0079da00 CvPlayer::&m_iCapitalXPModifier
+  0x0079da20 CvPlayer::&m_iNationalAirUnitCapacity
+  0x0079da48 CvPlayer::&m_iNationalCityStartCulture
+  0x0079da70 CvPlayer::&m_iExtraNonStateReligionSpreadModifier
+  0x0079daa4 CvPlayer::&m_iExtraStateReligionSpreadModifier
+  0x0079dad4 CvPlayer::&m_iAllReligionsActiveCount
+  0x0079dafc CvPlayer::&m_iExtraNationalCaptureResistanceModifier
+  0x0079db34 CvPlayer::&m_iExtraNationalCaptureProbabilityModifier
+  0x0079db6c CvPlayer::&m_iFixedBordersCount
+  0x0079db8c CvPlayer::&m_iNationalBombardDefenseModifier
+  0x0079dbbc CvPlayer::&m_iNationalEnemyWarWearinessModifier
+  0x0079dbec CvPlayer::&m_iNationalHurryAngerModifier
+  0x0079dc18 CvPlayer::&m_iCompatCheckCount
+  0x0079dc38 CvPlayer::&m_iInquisitionCount
+  0x0079dc58 CvPlayer::&m_iNationalEspionageDefense
+  0x0079dc80 CvPlayer::m_iTraitDisplayCount
+  0x0079dca0 CvPlayer::&m_iLeaderHeadLevel
+  0x0079dcc0 CvPlayer::&m_iTraitExtraCityDefense
+  0x0079dce4 CvPlayer::&m_iAIAttitudeModifier
+  0x0079dd08 CvPlayer::&m_iReligiousAnarchyModifier
+  0x0079dd30 CvPlayer::&m_iCivicAnarchyModifier
+  0x0079dd54 CvPlayer::&iTempUnitId
+  0x0079dd6c CvPlayer::&m_iInflationModifier
+  0x0079dd8c CvPlayer::&m_iPopRushHurryCount
+  0x0079ddac CvPlayer::&iTrigger
+  0x0079ddc0 CvPlayer::&iCost
+  0x0079ddd4 CvPlayer::(int*)&eUnit
+  0x0079ddec CvPlayer::(int*)&eVote
+  0x0079de04 CvPlayer::&iId
+  0x0079de14 CvPlayer::&iUnit
+  0x0079de28 CvPlayer::&iPromotion
+  0x0079de40 CvPlayer::&iUnitCombat
+  0x0079de58 CvPlayer::(int*)&eEvent
+  0x0079de70 CvPlayer::&fScore
+  0x0079de84 CvPlayer::&iTurn
+  0x0079debc CvPlayer::&m_iMaxTradeRoutesAdjustment
+  0x0079dee4 CvPlayer::(int*)&m_paeCivics[iI]
+  0x0079df08 CvPlayer::m_ppiSpecialistCommercePercentChanges[iI]
+  0x0079df3c CvPlayer::m_ppiSpecialistYieldPercentChanges[iI]
+  0x0079df70 CvPlayer::m_ppiBonusCommerceModifier[iI]
+  0x0079df9c CvPlayer::m_ppiBuildingCommerceChange[iI]
+  0x0079dfc8 CvPlayer::m_ppiBuildingCommerceModifier[iI]
+  0x0079dff4 CvPlayer::&switchInstance.bNoAnarchy
+  0x0079e01c CvPlayer::&switchInstance.eToCivic
+  0x0079e040 CvPlayer::&switchInstance.eFromCivic
+  0x0079e068 CvPlayer::&switchInstance.iTurn
+  0x0079e088 CvPlayer::(int*)&m_eSecretaryGeneralVote
+  0x0079e0b4 CvPlayer::(int*)&m_ePledgedVote
+  0x0079e0d4 CvPlayer::&iConstructionCount
+  0x0079e0f4 CvPlayer::&eBuilding
+  0x0079e10c CvPlayer::&iNumBuildingTypes
+  0x0079e12c CvPlayer::&m_iNumCivicsSwitched
+  0x0079e14c CvPlayer::&m_iNumCivicSwitches
+  0x0079e16c CvPlayer::&m_iNumAnarchyTurns
+  0x0079e18c CvPlayer::&m_iNumAnimalsSubdued
+  0x0079e1ac CvPlayer::&m_iForeignUnhappyPercent
+  0x0079e1d0 CvPlayer::&m_iCityOverLimitUnhappy
+  0x0079e1f4 CvPlayer::&m_iCityLimit
+  0x0079e20c CvPlayer::&m_iCorporateTaxIncome
+  0x0079e230 CvPlayer::&m_iCorporationSpreadModifier
+  0x0079e258 CvPlayer::&m_iLandmarkHappiness
+  0x0079e278 CvPlayer::&m_iNoLandmarkAngerCount
+  0x0079e29c CvPlayer::&m_iHurryCount
+  0x0079e2b8 CvPlayer::&m_iHurryInflationModifier
+  0x0079e2e0 CvPlayer::&m_iHurryCostModifier
+  0x0079e300 CvPlayer::&m_iCivicInflation
+  0x0079e320 CvPlayer::&m_iTechInflation
+  0x0079e33c CvPlayer::&m_iProjectInflation
+  0x0079e35c CvPlayer::&m_iBuildingInflation
+  0x0079e37c CvPlayer::&m_iCivilizationHealth
+  0x0079e3a0 CvPlayer::&m_iForceAllTradeRoutes
+  0x0079e3c4 CvPlayer::&m_iProjectHappiness
+  0x0079e3e4 CvPlayer::&m_iProjectHealth
+  0x0079e400 CvPlayer::&m_iWorldHappiness
+  0x0079e420 CvPlayer::&m_iWorldHealth
+  0x0079e43c CvPlayer::&m_iNoCapitalUnhappiness
+  0x0079e460 CvPlayer::&m_iEnslavementChance
+  0x0079e480 CvPlayer::&m_iExtraCityDefense
+  0x0079e4a0 CvPlayer::&m_iDistantUnitSupportCostModifier
+  0x0079e4d0 CvPlayer::&m_iCivicHappiness
+  0x0079e4f0 CvPlayer::&m_iReligionSpreadRate
+  0x0079e514 CvPlayer::&m_fPopulationgrowthratepercentageLog
+  0x0079e544 CvPlayer::&m_iTaxRateUnhappiness
+  0x0079e568 CvPlayer::&m_iForeignTradeRouteModifier
+  0x0079e590 CvPlayer::(int*)&m_eParent
+  0x0079e5ac CvPlayer::(int*)&m_eLastStateReligion
+  0x0079e5d4 CvPlayer::(int*)&m_eCurrentEra
+  0x0079e5f4 CvPlayer::(int*)&m_ePersonalityType
+  0x0079e618 CvPlayer::(int*)&m_eID
+  0x0079e630 CvPlayer::&m_bDoNotBotherStatus
+  0x0079e650 CvPlayer::&m_iMotherPlayer
+  0x0079e66c CvPlayer::&m_bRebel
+  0x0079e680 CvPlayer::&m_iStabilityIndexAverage
+  0x0079e6a4 CvPlayer::&m_iStabilityIndex
+  0x0079e6c4 CvPlayer::&m_bDisableHuman
+  0x0079e6e0 CvPlayer::&m_bNukesValid
+  0x0079e6fc CvPlayer::&m_bStrike
+  0x0079e714 CvPlayer::&m_bFoundedFirstCity
+  0x0079e734 CvPlayer::&m_bExtendedGame
+  0x0079e750 CvPlayer::&m_bPbemNewTurn
+  0x0079e76c CvPlayer::&m_bEndTurn
+  0x0079e784 CvPlayer::&m_bAutoMoves
+  0x0079e79c CvPlayer::&m_bTurnActive
+  0x0079e7b8 CvPlayer::&m_bEverAlive
+  0x0079e7d0 CvPlayer::&m_bAlive
+  0x0079e7e4 CvPlayer::&m_iCombatExperience
+  0x0079e804 CvPlayer::&m_iTechScore
+  0x0079e81c CvPlayer::&m_iWondersScore
+  0x0079e838 CvPlayer::&m_iLandScore
+  0x0079e850 CvPlayer::&m_iPopulationScore
+  0x0079e870 CvPlayer::&m_iUnitPower
+  0x0079e888 CvPlayer::&m_iTechPower
+  0x0079e8a0 CvPlayer::&m_iPower
+  0x0079e8b4 CvPlayer::&m_iAssets
+  0x0079e8cc CvPlayer::&m_iWinsVsBarbs
+  0x0079e8e8 CvPlayer::&m_iCitiesLost
+  0x0079e904 CvPlayer::&m_iCapitalCityID
+  0x0079e920 CvPlayer::&m_iStateReligionFreeExperience
+  0x0079e94c CvPlayer::&m_iStateReligionBuildingProductionModifier
+  0x0079e984 CvPlayer::&m_iStateReligionUnitProductionModifier
+  0x0079e9b8 CvPlayer::&m_iNonStateReligionHappiness
+  0x0079e9e0 CvPlayer::&m_iStateReligionHappiness
+  0x0079ea08 CvPlayer::&m_iNoNonStateReligionSpreadCount
+  0x0079ea34 CvPlayer::&m_iStateReligionCount
+  0x0079ea58 CvPlayer::&m_iConversionTimer
+  0x0079ea78 CvPlayer::&m_iRevolutionTimer
+  0x0079ea98 CvPlayer::&m_iTradeRoutes
+  0x0079eab4 CvPlayer::&m_iCoastalTradeRoutes
+  0x0079ead8 CvPlayer::&m_iNoForeignCorporationsCount
+  0x0079eb04 CvPlayer::&m_iNoCorporationsCount
+  0x0079eb28 CvPlayer::&m_iNoForeignTradeCount
+  0x0079eb4c CvPlayer::&m_iFreeSpecialist
+  0x0079eb6c CvPlayer::&m_iWarWearinessModifier
+  0x0079eb90 CvPlayer::&m_iWarWearinessPercentAnger
+  0x0079ebb8 CvPlayer::&m_iLargestCityHappiness
+  0x0079ebdc CvPlayer::&m_iBuildingHappiness
+  0x0079ebfc CvPlayer::&m_iExtraHappinessUnattributed
+  0x0079ec28 CvPlayer::&m_iExtraHappiness
+  0x0079ec48 CvPlayer::&m_iBuildingBadHealth
+  0x0079ec68 CvPlayer::&m_iBuildingGoodHealth
+  0x0079ec8c CvPlayer::&m_iCivicHealth
+  0x0079eca8 CvPlayer::&m_iExtraHealth
+  0x0079ecc4 CvPlayer::&m_iLevelExperienceModifier
+  0x0079ecec CvPlayer::&m_iUpkeepModifier
+  0x0079ed0c CvPlayer::&m_iTotalMaintenance
+  0x0079ed2c CvPlayer::&m_iCorporationMaintenanceModifier
+  0x0079ed5c CvPlayer::&m_iNumCitiesMaintenanceModifier
+  0x0079ed88 CvPlayer::&m_iDistanceMaintenanceModifier
+  0x0079edb4 CvPlayer::&m_iConnectedCityMaintenanceModifier
+  0x0079ede4 CvPlayer::&m_iCoastalDistanceMaintenanceModifier
+  0x0079ee18 CvPlayer::&m_iMaintenanceModifier
+  0x0079ee3c CvPlayer::&m_iBuildingOnlyHealthyCount
+  0x0079ee64 CvPlayer::&m_iExpInBorderModifier
+  0x0079ee88 CvPlayer::&m_iNoUnhealthyPopulationCount
+  0x0079eeb4 CvPlayer::&m_iOverflowResearch
+  0x0079eed4 CvPlayer::&m_iHighestUnitLevel
+  0x0079eef4 CvPlayer::&m_iMaxConscript
+  0x0079ef10 CvPlayer::&m_iConscriptCount
+  0x0079ef30 CvPlayer::&m_iMilitaryFoodProductionCount
+  0x0079ef5c CvPlayer::&m_iHappyPerMilitaryUnit
+  0x0079ef80 CvPlayer::&m_iNumMilitaryUnits
+  0x0079efa0 CvPlayer::&m_iNumOutsideUnits
+  0x0079efc0 CvPlayer::&m_iNumNukeUnits
+  0x0079efdc CvPlayer::&m_iUnitUpgradePriceModifier
+  0x0079f004 CvPlayer::&m_bInquisitionConditions
+  0x0079f028 CvPlayer::&m_fRevIdxGoodReligionMod
+  0x0079f04c CvPlayer::&m_fRevIdxBadReligionMod
+  0x0079f070 CvPlayer::&m_fRevIdxNationalityMod
+  0x0079f094 CvPlayer::&m_iRevIdxHolyCityBad
+  0x0079f0b4 CvPlayer::&m_iRevIdxHolyCityGood
+  0x0079f0d8 CvPlayer::&m_iRevIdxDistanceModifier
+  0x0079f100 CvPlayer::&m_iRevIdxNational
+  0x0079f120 CvPlayer::&m_iRevIdxLocal
+  0x0079f13c CvPlayer::&m_iUpgradeAnywhereCount
+  0x0079f160 CvPlayer::&m_iNonStateReligionCommerceCount
+  0x0079f18c CvPlayer::&m_iCityDefenseModifier
+  0x0079f1b0 CvPlayer::&m_iSpaceProductionModifier
+  0x0079f1d8 CvPlayer::&m_iMilitaryProductionModifier
+  0x0079f204 CvPlayer::&m_iImprovementUpgradeRateModifier
+  0x0079f234 CvPlayer::&m_iWorkerSpeedModifier
+  0x0079f258 CvPlayer::&m_iFeatureProductionModifier
+  0x0079f280 CvPlayer::&m_iFreeExperience
+  0x0079f2a0 CvPlayer::&m_iMaxPlayerBuildingProductionModifier
+  0x0079f2d4 CvPlayer::&m_iMaxTeamBuildingProductionModifier
+  0x0079f304 CvPlayer::&m_iMaxGlobalBuildingProductionModifier
+  0x0079f338 CvPlayer::&m_iStateReligionGreatPeopleRateModifier
+  0x0079f36c CvPlayer::&m_iDomesticGreatGeneralRateModifier
+  0x0079f39c CvPlayer::&m_iGreatGeneralRateModifier
+  0x0079f3c4 CvPlayer::&m_iGreatPeopleRateModifier
+  0x0079f3ec CvPlayer::&m_iGreatGeneralsThresholdModifier
+  0x0079f41c CvPlayer::&m_iGreatPeopleThresholdModifier
+  0x0079f448 CvPlayer::&m_iGreatGeneralsCreated
+  0x0079f46c CvPlayer::&m_iGreatPeopleCreated
+  0x0079f490 CvPlayer::&m_iGlobalHurryModifier
+  0x0079f4b4 CvPlayer::&m_iGoldenAgeModifier
+  0x0079f4d4 CvPlayer::&m_iAnarchyModifier
+  0x0079f4f4 CvPlayer::&m_iMaxAnarchyTurns
+  0x0079f514 CvPlayer::&m_iAnarchyTurns
+  0x0079f530 CvPlayer::&m_iStrikeTurns
+  0x0079f54c CvPlayer::&m_iNumUnitGoldenAges
+  0x0079f56c CvPlayer::&m_iGoldenAgeTurns
+  0x0079f58c CvPlayer::&m_iAdvancedStartPoints
+  0x0079f5b0 CvPlayer::&m_iGoldPerTurn
+  0x0079f5cc CvPlayer::&m_iTotalLandScored
+  0x0079f5ec CvPlayer::&m_iTotalLand
+  0x0079f604 CvPlayer::&m_iTotalPopulation
+  0x0079f624 CvPlayer::&m_iStartingY
+  0x0079f63c CvPlayer::&m_iStartingX
+  0x0079f654 CvPlayer::&uiFlag
+  0x0079f668 CvPlayer::read
+  0x0079f70c AI_unitUpdate : Has Busy Unit for Player %d
+  0x0079f738 AI_unitUpdate : List sorted, Applying AI_update for each item for Player %d
+  0x0079f794 AI_unitUpdate : Setting the GroupList for Player %d
+  0x0079f850 Player %d (%S) raw value for tech %S is %d
+  0x0079f9f8 Player %d - tech %S enabled civic %S with value %d vs current %d - additional tech value %d
+  0x0079fbb8 Player %d (%S) calculate value for tech %S
+  0x007a0548 CvPlayerAI::(int*)&m_eBestResearchTarget
+  0x007a0574 CvPlayerAI::&iCitySite
+  0x007a058c CvPlayerAI::&iSize
+  0x007a05a0 CvPlayerAI::&m_iTurnLastProductionDirty
+  0x007a05c8 CvPlayerAI::&m_bWasFinancialTrouble
+  0x007a05ec CvPlayerAI::&m_iUpgradeUnitsCachedGold
+  0x007a0614 CvPlayerAI::&m_iUpgradeUnitsCachedExpThreshold
+  0x007a0644 CvPlayerAI::&m_iUpgradeUnitsCacheTurn
+  0x007a066c CvPlayerAI::&m_iAverageGreatPeopleMultiplier
+  0x007a069c CvPlayerAI::(int*)&m_iAveragesCacheTurn
+  0x007a06c4 CvPlayerAI::&m_bHasInquisitionTarget
+  0x007a06ec CvPlayerAI::&m_bConsiderReligiousVictory
+  0x007a0718 CvPlayerAI::&m_bPushReligiousVictory
+  0x007a0740 CvPlayerAI::&m_iVictoryStrategyHashCacheTurn
+  0x007a0770 CvPlayerAI::&m_iVictoryStrategyHash
+  0x007a0794 CvPlayerAI::&m_iStrategyRand
+  0x007a07b4 CvPlayerAI::&m_iStrategyHashCacheTurn
+  0x007a07dc CvPlayerAI::&m_iStrategyHash
+  0x007a07fc CvPlayerAI::&m_iCivicSwitchMinDeltaThreshold
+  0x007a082c CvPlayerAI::&m_turnsSinceLastRevolution
+  0x007a0854 CvPlayerAI::&m_iExtraGoldTarget
+  0x007a0874 CvPlayerAI::&m_iReligionTimer
+  0x007a0894 CvPlayerAI::&m_iCivicTimer
+  0x007a08b0 CvPlayerAI::&m_iAttackOddsChange
+  0x007a08d4 CvPlayerAI::&m_iEspionageWeight
+  0x007a08f4 CvPlayerAI::&m_iPeaceWeight
+  0x007a0910 CvPlayerAI::&uiFlag
+  0x007a0924 CvPlayerAI::read
+  0x007a0978 Player %S switches from %S to %S
+  0x007a09e8 Additional Event 2
+  0x007a09fc Additional Event
+  0x007a0b04 Player %d (%S) calculate value for tech %S (cache miss)
+  0x007a0c70 Gain from immediate switch is %d, additional gain from near-future switch %d
+  0x007a0dc8 Player %d (%S) considering civic switch from %S->%S (values %d and %d)
+  0x007a0e10 Player %d (%S) prefers original civic %S on pass %d (values %d and %d)
+  0x007a0e58 Player %d (%S) prefers civic switch from %S->%S on pass %d (values %d and %d)
+  0x007a0ea8 Player %d (%S) suggests civic switch from %S->%S on initial pass (values %d and %d)
+  0x007a0efc Player %d (%S) city %S growth value %d
+  0x007a0f28 Player %d (%S) city %S has food/turn %d (%d from trade), happy %d
+  0x007a1314 Event pick player
+  0x007a14a8 Player % d(% S) selects tech % S with value / cost % d, start tech% S
+  0x007a15c0   Player %d (%S) continues toward tech %S, start tech NONE
+  0x007a15fc   Player %d (%S) continues toward tech %S, start tech %S
+  0x007a18a8   Player %d (%S) acquires city %S bConq %d bTrade %d
+  0x007a19ec Player %d Turn OFF
+  0x007a1a2c updateWaitingForPlayer
+  0x007a1b31 Player %d (%S) has %d cities, %d pop, %d power, %d tech percent
+  0x007a1c1c Player %d (%S) setTurnActive for turn %d
+  0x007a1c48 Player %d Turn ON
+  0x007a1d08 TXT_KEY_ESPIONAGE_TARGET_PLAYER_ANARCHY
+  0x007a1d30 TXT_KEY_ESPIONAGE_TARGET_PLAYER_ANARCHY_CAUGHT
+  0x007a20f9   Spy for player %d (%S) causes revolt in %S, owned by %S (%d)
+  0x007a291c Player %d has traded contact of %d to %d for %d gold
+  0x007a2c10 Player %d trade calc to/from player %d
+  0x007a2cb0 Exe is starting player (%d) turn:
+  0x007a2cd4 Exe is ending player (%d) turn:
+  0x007a3194 CvPlot::InfluencedByCityByPlayer
+  0x007a31b8 CvPlot::InfluencedByCityByPlayerSize
+  0x007a31e0 CvPlot::InfluencedByCityByPlayerLastTurn
+  0x007a320c CvPlot::InfluencedByCityByPlayerLastTurnSize
+  0x007a3260 CvPlot::CultureRatesLastTurnPlayer
+  0x007a32cc CvPlot::CultureRatesThisTurnPlayer
+  0x007a3334 CvPlot::iCommodoreCountPlayer
+  0x007a3390 CvPlot::iCommanderCountPlayer
+  0x007a3530 CvPlot::iPlayersWithDanger
+  0x007a370c CvPlot::m_aiPlayerCityRadiusCount
+  0x007a3c30 IMPROVEMENT_FISHING_BOATS_ABOVE_REEF
+  0x007a3d10 FEATURE_REEF_LIGHTHOUSE
+  0x007a3eb8 CvPlot::&iPlayersWithDanger
+  0x007a6808 void (int /*PlayerTypes*/)
+  0x007a6864 int /*PlayerTypes*/ ()
+  0x007a7b40 int () - index ID # for the city - use with pPlayer.getCity(ID) to obtain city instance
+  0x007a8340 bool (HurryTypes eHurry, bool bTestVisible = 0) - can player eHurry in this city?
+  0x007a92cc int (PlayerTypes eIndex, int iChange)
+  0x007a9304 int (PlayerTypes eIndex)
+  0x007a9d84 int (PlayerID)
+  0x007a9ec4 void (int /*PlayerTypes*/ eIndex, int iChange, bool bPlots)
+  0x007a9f14 void (int /*PlayerTypes*/ eIndex, int iNewValue, bool bPlots)
+  0x007a9f60 void (int /*PlayerTypes*/ eIndex, bool bPlots)
+  0x007a9fd0 PlayerTypes ()
+  0x007aa65c getLiberationPlayer
+  0x007aac4c getBARBARIAN_PLAYER
+  0x007aac80 getMAX_PLAYERS
+  0x007aac90 getMAX_PC_PLAYERS
+  0x007aaf24 void (CyPlot*, bool) - sets the player's starting plot
+  0x007ab0c0 int () - Counts the # of holy cities this player has
+  0x007ab82c int (int /*BonusType*/ ePlayer)
+  0x007ab8b0 bool (int (PlayerTypes) iPlayer)
+  0x007ab920 bool (int ePlayer, bool bTestDenial)
+  0x007ab960 void (int ePlayer)
+  0x007ab974 bool (int ePlayer)
+  0x007ababc  string (int eUnit) - Returns the unit button for this player
+  0x007abb00  int () - Returns the ArtStyleType for this player (e.g. European)
+  0x007abc40 bool () - Whether or not this player is using a custom texture flag (set in WBS)
+  0x007abe54 bool () - returns True if player is a Hominid
+  0x007abe84 bool () - returns True if player is an NPC
+  0x007abec0 bool hasTrait(int /*TraitTypes*/ iIndex) - returns True if player is the Trait Type.
+  0x007ac068 bool (CyPlot *pPlot, int /*PlayerTypes*/ ePlayer, int iRange, int iPass)
+  0x007ac0e0 bool (int /*PlayerTypes*/ playerID) - set if player instructed not to contact playerID
+  0x007ac140 bool () - true if player is a rebel
+  0x007ac170 void (bool bNewValue) - set whether the player is considered a rebel
+  0x007ac1c8 void (int /*CivilizationTypes*/ eNewCiv) - change civilization of player
+  0x007ac228 void (int /*LeaderHeadTypes*/ eNewLeader) - change leader of player
+  0x007ac26c Civilization IV Player Class
+  0x007ac294 Python Extension Module - CyPlayerPythonInterface1
+  0x007ac608 assimilatePlayer
+  0x007ac61c bool ( int iPlayer ) - acquire iPlayer's units and cities
+  0x007ac768 void (/*PlayerTypes*/ eIndex1, /*MemoryTypes*/ eIndex2, int iChange)
+  0x007ac7c4 int (/*PlayerTypes*/ eIndex1, /*MemoryTypes*/ eIndex2)
+  0x007ac818 void (int /*PlayerTypes*/ eIndex, int iChange) - Changes the extra attitude for this player - usually scenario specific
+  0x007ac8a8 void (int /*PlayerTypes*/ eIndex, int iNewValue) - Sets the extra attitude for this player - usually scenario specific
+  0x007ac938 int (int /*PlayerTypes*/ eIndex) - Returns the extra attitude for this player - usually scenario specific
+  0x007ac9b8 int (UnitAIType) - Returns # of UnitAITypes the player current has of UnitAIType
+  0x007acb08 AttitudeTypes (int /*PlayerTypes*/) - Gets the attitude of the player towards the player passed in
+  0x007acb80 bool (int /*PlayerTypes*/)
+  0x007acbe8 Python Extension Module - CyPlayerPythonInterface2
+  0x007acc48 EventTriggeredData* (int eEventTrigger, bool bFire, int iCityId, int iPlotX, int iPlotY, PlayerTypes eOtherPlayer, int iOtherPlayerCityId, ReligionTypes eReligion, CorporationTypes eCorporation, int i
+  0x007ad560 getPlayerTextColorA
+  0x007ad574 getPlayerTextColorB
+  0x007ad588 getPlayerTextColorG
+  0x007ad59c getPlayerTextColorR
+  0x007ad5b0 getPlayerColor
+  0x007ad5c0 int (PlayerColorTypes) () - returns the color ID of the player
+  0x007ad628 void (int iReligionID) - Sets the player's state religion to iReligionID
+  0x007ada88 int (EspionageMissionTypes eMission, PlayerTypes eTargetPlayer, CyPlot* pPlot, int iExtraData)
+  0x007adb00 bool (EspionageMissionTypes eMission, PlayerTypes eTargetPlayer, CyPlot* pPlot, int iExtraData)
+  0x007aef88 () - active player instance
+  0x007aefa4 getPlayer
+  0x007aefb0 (iPlayer) - iPlayer instance
+  0x007af4a8 (PlayerOptionsInfoID) - PlayerOptionsInfo for PlayerOptionsInfo
+  0x007af4e8 getPlayerOptionsInfo
+  0x007af880 getPlayerColorInfo
+  0x007af894 PlayerColorInfo (int id)
+  0x007af8b0 getNumPlayerColorInfos
+  0x007af8c8 int () - Returns number of PlayerColorInfos
+  0x007b03b8 CvReplayMessage::(int*)&m_ePlayer
+  0x007b0484 CvReplayMessage::m_ePlayer
+  0x007b0e78 isPlayerCityRadius
+  0x007b0e8c bool (int /*PlayerTypes*/ eIndex)
+  0x007b0ec0 void (int /*PlayerTypes*/ eIndex, int iChange, bool bUpdate)
+  0x007b0f00 void (int /*PlayerTypes*/ eIndex, int iNewValue, bool bUpdate)
+  0x007b0f40 int (int /*PlayerTypes*/ eIndex)
+  0x007b0f90 int (int (ImprovementTypes) eImprovement, int (YieldTypes) eYield, int (PlayerTypes) ePlayer, bool bOptimal)
+  0x007b1150 getNumAdditionalImprovements
+  0x007b1170 getAdditionalImprovementType
+  0x007b1190 getRevealedAdditionalImprovementType
+  0x007b11c8 setAdditionalImprovementType
+  0x007b11e8 removeAdditionalImprovementType
+  0x007b13c8 void (int /*PlayerTypes*/ eNewValue)
+  0x007b14f8 int (int /*ImprovementTypes*/ eImprovement, int /*PlayerTypes*/ ePlayer)
+  0x007b161c bool (int /*PlayerTypes*/ ePlayer)
+  0x007b1680 int (int /*PlayerTypes*/ ePlayer)
+  0x007b1724 isAdjacentPlayer
+  0x007b1738 bool (int /*PlayerTypes*/ ePlayer, bool bLandOnly)
+  0x007b17b8 int (int /*PlayerTypes*/ eOwner)
+  0x007b1880 bool (int (BuildTypes) eBuild, int (PlayerTypes) ePlayer, bool bTestVisible)
+  0x007b19b8 bool (int (PlayerTypes) ePlayer) - returns whether this plot is connected to the capital of the provided player
+  0x007b1f04 getVisualOwner
+  0x007b20f0 void (int iChange, int /*PlayerTypes*/ ePlayer)
+  0x007b212c void (int iNewValue, int /*PlayerTypes*/ ePlayer)
+  0x007b2588 void (bool bDelay, int /*PlayerTypes*/ ePlayer)
+  0x007b2618 MINIMAP_RENDER_SIZE
+  0x007b26c8 Player %d Group ID %d Head ID %d, %S of Type %S, at (%d, %d), Evaluation of Combat Odds [stack size %d], Attack %d Defense %d, Ratio %d
+  0x007b2c48 CvPlayerRecord::&m_iNumGoldenAges
+  0x007b2c6c CvPlayerRecord::&m_iNumCitiesRazed
+  0x007b2c90 CvPlayerRecord::&m_iNumCitiesBuilt
+  0x007b2cb4 CvPlayerRecord::m_pbReligionFounded
+  0x007b2cd8 CvPlayerRecord::m_piNumBuildingsBuilt
+  0x007b2d00 CvPlayerRecord::m_piNumUnitsWasKilled
+  0x007b2d28 CvPlayerRecord::m_piNumUnitsKilled
+  0x007b2d4c CvPlayerRecord::m_piNumUnitsBuilt
+  0x007b2d70 CvPlayerRecord::(int*)&m_eLeader
+  0x007b2d94 CvPlayerRecord::(int*)&m_eVictory
+  0x007b2db8 CvPlayerRecord::&m_iTime
+  0x007b2dd4 CvPlayerRecord::&m_iID
+  0x007b2dec CvPlayerRecord::read
+  0x007b2e04 CvPlayerRecord::m_iNumGoldenAges
+  0x007b2e28 CvPlayerRecord::m_iNumCitiesRazed
+  0x007b2e4c CvPlayerRecord::m_iNumCitiesBuilt
+  0x007b2e70 CvPlayerRecord::m_eLeader
+  0x007b2e8c CvPlayerRecord::m_eVictory
+  0x007b2ea8 CvPlayerRecord::m_iTime
+  0x007b2ec0 CvPlayerRecord::m_iID
+  0x007b2ed8 CvPlayerRecord::write
+  0x007b2fd0 EventTriggeredData::&m_iOtherPlayerCityId
+  0x007b2ffc EventTriggeredData::(int*)&m_eOtherPlayer
+  0x007b30a8 EventTriggeredData::(int*)&m_ePlayer
+  0x007b31d4 EventTriggeredData::m_iOtherPlayerCityId
+  0x007b3200 EventTriggeredData::m_eOtherPlayer
+  0x007b32a4 EventTriggeredData::m_ePlayer
+  0x007b3360 VoteSelectionData::voteOption.eOtherPlayer
+  0x007b33b4 VoteSelectionData::voteOption.ePlayer
+  0x007b34f8 VoteTriggeredData::(int*)&kVoteOption.eOtherPlayer
+  0x007b3554 VoteTriggeredData::(int*)&kVoteOption.ePlayer
+  0x007b3608 VoteTriggeredData::kVoteOption.eOtherPlayer
+  0x007b365c VoteTriggeredData::kVoteOption.ePlayer
+  0x007b3b20 Player %d Group ID %d, men
+  0x007b3d71 Unit %S (group %d with %d units) for player %d (%S) at (%d,%d) joins garrison for city %S
+  0x007b3dd1 Unit %S (group %d with %d units) for player %d (%S) at (%d,%d) leaves garrison for city %S
+  0x007b4314 TXT_KEY_MISC_PLAYERS_SIGN_DEFENSIVE_PACT
+  0x007b43f1 Player %d Unit ID %d, %S of Type %S at (%d,%d) [stack size %d] groups have joigned here, new GroupID %d.
+  0x007b51b0 Player %d Unit ID %d, %S, of Type %S, died at (%d,%d), mission was %S
+  0x007b51f9 Unit %S (%d) of Type (%S) for player %d (%S) at (%d,%d) - no work available
+  0x007b5359 Unit %S (%d) for player %d (%S) at (%d,%d) found work (%S) at (%d,%d) %S
+  0x007b53b9 Unit %S (%d) of Type %S for player %d (%S) at (%d,%d) advertising for work
+  0x007b6194 TXT_KEY_MISC_SURRENDER_REVOLT
+  0x007b6b88 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], will perform bombard at (%d, %d)...
+  0x007b7520 CvUnit::(int)m_pPlayerInvestigated
+  0x007b8fbc CvUnit::m_eCapturingPlayer
+  0x007bb020 Player %d Unit ID %d, %S of Type %S, move (%d, %d)-->(%d,%d), in Mission %S [stack size %d]%S
+  0x007bb228 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], picks target city at (%d,%d)...
+  0x007bb2e1 Player %S Unit %S of type %S - Generate Escort request for move to City %S  (Value %d)
+  0x007bb339 Player %S Unit %S of type %S - Is moving, and vulnerable. Safe Move path generated to City %S
+  0x007bb399 Player %S Unit %S of type %S - Could move, but Staying in City %S due to RNG
+  0x007bb405 Player %S Unit %S of type %S - Staying in City %S
+  0x007bb439 Player %S Unit %S of type %S - City that need the most Prop Control Help : %S  (Value %d)
+  0x007bb499 Player %S Unit %S of type %S - No property Improv. found - Set to UNITAI_RESERVE
+  0x007bc2c0 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], search to merge at Range with another group at (%d, %d), distance %d...
+  0x007bc470 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], move to target city at (%d,%d)...
+  0x007bc4e0 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], leaveAttack to (%d, %d), distance %d ...
+  0x007bc559 Player %S Unit %S of type %S - Want to Move to %S to perform as Worker there, but pathing error
+  0x007bc5c1 Player %S Unit %S of type %S - Moving (unsafe) to %S to perform as Worker
+  0x007bc629 Player %S Unit %S of type %S - Moving to %S to perform as Worker there
+  0x007bc671 Player %S Unit %S of type %S - Staying in %S to perform as Worker there when needed
+  0x007bc6c9 Player %S Unit %S of type %S - Want to Move to Plot near %S to perform Build there %S, but Pathing error
+  0x007bc739 Player %S Unit %S of type %S - Moving to Plot near %S to perform Build there %S
+  0x007bc859 Stack for player %d (%S) decides to attack city %S with stack ratio %d
+  0x007bcba0 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Consider Attacking City from plot (%d,%d), with Odds %d...
+  0x007bcc30 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Move to Attack at (%d,%d)...
+  0x007bcdcc      ATTACKER: Player %d Unit %d (%S's %S), CombatStrength=%d
+  0x007bce0a      DEFENDER: Player %d Unit %d (%S's %S), CombatStrength=%d
+  0x007bcff1 Player %S Unit %S of type %S - chooses promotion %S
+  0x007bd1c9 Worker for player %d (%S) at (%d,%d) releasing escort
+  0x007bd498 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for animalMove...
+  0x007bd518 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for collateralMove...
+  0x007bd590 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for reserveMove...
+  0x007bd958 Found Religion (Player)
+  0x007be7a1 Player %d Unit ID %d, %S of Type %S at (%d,%d) [stack size %d] died.
+  0x007bef34 Unit %S of player %S killed
+  0x007bf05c TXT_KEY_MISC_PLAYER_PERMANENT_ALLIANCE
+  0x007bf7e0 CvUnit::(int*)&m_pPlayerInvestigated
+  0x007c1414 CvUnit::(int*)&m_eCapturingPlayer
+  0x007c2430 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for subduedAnimalMove...
+  0x007c2590 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for settleMove...
+  0x007c2639 Settler (%d) for player %d (%S) at (%d,%d) requesting defensive escort, current group strength (%d)
+  0x007c26ac ) for player
+  0x007c2ad0 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for workerMove...
+  0x007c2cf8 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for barAttacklMove...
+  0x007c2d78 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for attackMove...
+  0x007c2de8 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], nothing to do in attackCityMove, skip...
+  0x007c2e60 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], join Plot at (%d,%d)...
+  0x007c2ec8 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], join Unit Order done at (%d,%d)...
+  0x007c2f40 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], try to join another Stack at (%d,%d), distance %d...
+  0x007c2fc8 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], group Value %d, distance %d...
+  0x007c3048 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Not Strong enough to Attack at (%d,%d)...
+  0x007c3200 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Check Attack Ratio and Bombard possibility at (%d,%d)...
+  0x007c3330 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for pillageMove...
+  0x007c33a0 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for counterMove...
+  0x007c3410 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for cityDefenseMove...
+  0x007c3488 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Stack too Big, Splitting...
+  0x007c34f8 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], evade from City, Attacker too strong...
+  0x007c3570 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for explorerMove...
+  0x007c3700 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for missionaryMove...
+  0x007c3778 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Skip reached for hunterEscortMove...
+  0x007c38f1 Unit %S (%d) of Type (%S) for player %d (%S) at (%d,%d) - no job for Infiltrator left, end of AI_Infiltrator
+  0x007c3a19 Player %d Unit ID %d, %S of Type %S at (%d,%d) [stack size %d] requests hunter escort at priority %d
+  0x007c3a81 Hunter for player %d (%S) at (%d,%d) found no urgent contractual work
+  0x007c3ac9 Hunter for player %d (%S) at (%d,%d) found contractual work
+  0x007c3b09 Player %d Unit ID %d, %S of Type %S at (%d,%d) [stack size %d] merge with a Hunter Escort
+  0x007c3c91 Great General for player %d (%S) at (%d,%d) found no urgent contractual work
+  0x007c3ce1 Great General for player %d (%S) at (%d,%d) found contractual work
+  0x007c3d29 Great General for player %d (%S) at (%d,%d) requesting an escort
+  0x007c3d70 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], will perform its move. moves left : %d ...
+  0x007c3df0 Player %d Unit ID %d, %S of Type %S, at (%d, %d), Mission %S [stack size %d], Starting AI_Update...
+  0x007c980c CIV4PlayerColorInfos
+  0x007cb8fc CIV4PlayerOptionInfos
+  0x007cbd10 Players
+  0x007cc75c TXT_KEY_UNHAPPY_PLAYER_BUILDINGS
+  0x007cf47c TXT_KEY_ESPIONAGE_AGAINST_PLAYER
+  0x007cfb78 TXT_KEY_EVENT_TECH_GAINED_FROM_PLAYER_PERCENT
+  0x007cfbc4 TXT_KEY_EVENT_TECH_GAINED_FROM_PLAYER
+  0x007cfc2c TXT_KEY_EVENT_GOLD_RANGE_TO_PLAYER
+  0x007cfc84 TXT_KEY_EVENT_GOLD_TO_PLAYER
+  0x007cfca4 TXT_KEY_EVENT_GOLD_FROM_PLAYER
+  0x007cfcc4 TXT_KEY_EVENT_GOLD_RANGE_FROM_PLAYER
+  0x007d03a8 TXT_KEY_GLOBELAYER_UNITS_DOMESTICS
+  0x007d03cc TXT_KEY_GLOBELAYER_UNITS_ENEMYMILITARY
+  0x007d03f4 TXT_KEY_GLOBELAYER_UNITS_ENEMY_TERRITORY_MILITARY
+  0x007d0428 TXT_KEY_GLOBELAYER_UNITS_TEAMMILITARY
+  0x007d0450 TXT_KEY_GLOBELAYER_UNITS_ALLMILITARY
+  0x007d0478 TXT_KEY_GLOBELAYER_STRATEGY_DELETE_LINES
+  0x007d04a4 TXT_KEY_GLOBELAYER_STRATEGY_DELETE
+  0x007d04c8 TXT_KEY_GLOBELAYER_STRATEGY_NEW_SIGN
+  0x007d04f0 TXT_KEY_GLOBELAYER_STRATEGY_NEW_LINE
+  0x007d0518 TXT_KEY_GLOBELAYER_STRATEGY_VIEW
+  0x007d0870 TXT_WORD_PLAYER
+  0x007d0978 TXT_KEY_PLAYER_OOS
+  0x007d17f8 MiscHover__BuildingAdditionalHappiness
+  0x007d1820 BUG_BUILDING_ADDITIONAL_HAPPINESS_HOVER
+  0x007d2f78 TXT_KEY_CIVICHELP_BOOSTS_DIPLOMACY_WITH_PLAYERS
+  0x007d2fd8 TXT_KEY_CIVICHELP_HURTS_DIPLOMACY_WITH_PLAYERS
+  0x007d4da0 MiscHover__BuildingAdditionalFood
+  0x007d4dc4 BUG_BUILDING_ADDITIONAL_FOOD_HOVER
+  0x007d4f00 MiscHover__BuildingAdditionalProduction
+  0x007d4f28 BUG_BUILDING_ADDITIONAL_PRODUCTION_HOVER
+  0x007d4f54 MiscHover__BuildingAdditionalCommerce
+  0x007d4f7c BUG_BUILDING_ADDITIONAL_COMMERCE_HOVER
+  0x007d5110 TXT_KEY_MISC_HELP_GOLDEN_AGE_PLAYER_COMMERCE
+  0x007d7ce8 TXT_KEY_BONUSHELP_EXPORTS_PLAYER
+  0x007d7d0c TXT_KEY_BONUSHELP_IMPORTS_PLAYER
+  0x007d7d30 TXT_KEY_BONUSHELP_AVAILABLE_PLAYER
+  0x007dcb84 TXT_KEY_PLAYER_FREE_EXPERIENCE
+  0x007ddac4 MiscHover__BuildingAdditionalGreatPeople
+  0x007ddaf0 BUG_BUILDING_ADDITIONAL_GREAT_PEOPLE_HOVER
+  0x007dddcc MiscHover__BuildingAdditionalDefense
+  0x007dddf4 BUG_BUILDING_ADDITIONAL_DEFENSE_HOVER
+  0x007de644 TXT_KEY_TRAITHELP_TECH_RESEARCH_MODIFIER_ADDITIONAL
+  0x007de6a8 TXT_KEY_BUILDHELP_WORKER_SPEED_MODIFIER_ADDITIONAL
+  0x007de744 TXT_KEY_IMPROVEMENTHELP_UPGRADE_RATE_MODIFIER_ADDITIONAL
+  0x007deba8 TXT_KEY_TRAITHELP_UNIT_PRODUCTION_ADDITIONAL
+  0x007ded08 TXT_KEY_TRAITHELP_UNIT_COMBAT_FREE_XP_ADDITIONAL
+  0x007df2fc TXT_KEY_TRAITHELP_BONUS_HAPPINESS_CHANGE_ADDITIONAL
+  0x007df528 TXT_KEY_TRAITHELP_PLAYER_UNKNOWN
+  0x007df57c TXT_KEY_EVENT_ADDITIONAL_CHANCE
+  0x007dfc5c TXT_KEY_EVENT_HEALTH_TO_PLAYER
+  0x007dfc7c TXT_KEY_EVENT_HEALTH_FROM_PLAYER
+  0x007dfd04 TXT_KEY_EVENT_HAPPY_TO_PLAYER
+  0x007dfd24 TXT_KEY_EVENT_HAPPY_FROM_PLAYER
+  0x007dfd44 TXT_KEY_EVENT_GIFT_BONUS_TO_PLAYER
+  0x007e17d0 TXT_KEY_BONUSHELP_AVAILABLE_PLAYER_1
+  0x0088a086 ??0CvDiploParameters@@QAE@W4PlayerTypes@@@Z
+  0x0088a12f ??0CvGlobeLayerData@@QAE@ABU0@@Z
+  0x0088a150 ??0CvGlobeLayerData@@QAE@W4GlobeLayerTypes@@@Z
+  0x0088a394 ??0PBPlayerAdminData@@QAE@ABU0@@Z
+  0x0088a3b6 ??0PBPlayerAdminData@@QAE@XZ
+  0x0088a3d3 ??0PBPlayerSetupData@@QAE@ABU0@@Z
+  0x0088a3f5 ??0PBPlayerSetupData@@QAE@XZ
+  0x0088a44c ??1CvGlobeLayerData@@QAE@XZ
+  0x0088a551 ??1PBPlayerAdminData@@QAE@XZ
+  0x0088a56e ??1PBPlayerSetupData@@QAE@XZ
+  0x0088a5b0 ??4CvGlobeLayerData@@QAEAAU0@ABU0@@Z
+  0x0088a65e ??4PBPlayerAdminData@@QAEAAU0@ABU0@@Z
+  0x0088a684 ??4PBPlayerSetupData@@QAEAAU0@ABU0@@Z
+  0x0088a703 ?AI_getGreeting@CvPlayerAI@@QBE?AW4DiploCommentTypes@@W4PlayerTypes@@@Z
+  0x0088a978 ?LoadPlayerOptions@CvXMLLoadUtility@@QAE_NXZ
+  0x0088ad17 ?addDiplomacy@CvPlayer@@QAEXPAVCvDiploParameters@@@Z
+  0x0088adbb ?addMessage@CvPlayer@@QAEXABVCvTalkingHeadMessage@@@Z
+  0x0088adf1 ?addPopup@CvPlayer@@QAEXPAVCvPopupInfo@@_N@Z
+  0x0088af5f ?areStaticsInitialized@CvPlayerAI@@SA_NXZ
+  0x0088b165 ?buildTradeTable@CvPlayer@@QBEXW4PlayerTypes@@AAV?$CLinkList@UTradeData@@@@@Z
+  0x0088b28b ?canContact@CvPlayer@@QBE_NW4PlayerTypes@@@Z
+  0x0088b379 ?canDoPing@CvGame@@QBE_NPAVCvPlot@@W4PlayerTypes@@@Z
+  0x0088b3c8 ?canFound@CvPlayer@@QBE_NHH_N@Z
+  0x0088b4a1 ?canTradeItem@CvPlayer@@QBE_NW4PlayerTypes@@UTradeData@@_N@Z
+  0x0088b4de ?changeGold@CvPlayer@@QAEXH@Z
+  0x0088b540 ?cheat@CvPlayer@@QAEX_N00@Z
+  0x0088b5e1 ?clearSpaceShipPopups@CvPlayer@@QAEXXZ
+  0x0088b9b3 ?findCity@CvMap@@QAEPAVCvCity@@HHW4PlayerTypes@@W4TeamTypes@@_N21W4DirectionTypes@@PAV2@@Z
+  0x0088ba0e ?findCity@CvMapExternal@@QAEPAVCvCity@@HHW4PlayerTypes@@W4TeamTypes@@_N21W4DirectionTypes@@PAV2@@Z
+  0x0088ba71 ?firstCity@CvPlayer@@QBEPAVCvCity@@PAH_N@Z
+  0x0088ba9c ?firstCityExternal@CvPlayer@@QBEPAVCvCity@@PAH_N@Z
+  0x0088bacf ?firstUnit@CvPlayer@@QBEPAVCvUnit@@PAH_N@Z
+  0x0088bafa ?firstUnitExternal@CvPlayer@@QBEPAVCvUnit@@PAH_N@Z
+  0x0088bdc5 ?getActivePlayer@CvGame@@QBE?AW4PlayerTypes@@XZ
+  0x0088c178 ?getArtStyle@CvInitCore@@QBE?AW4ArtStyleTypes@@W4PlayerTypes@@@Z
+  0x0088c1eb ?getArtStyleType@CvPlayer@@QBE?AW4ArtStyleTypes@@XZ
+  0x0088c32a ?getAvailableSlot@CvInitCore@@QAE?AW4PlayerTypes@@XZ
+  0x0088c538 ?getBestDefender@CvPlot@@QBEPAVCvUnit@@W4PlayerTypes@@0PBV2@_N22@Z
+  0x0088c57b ?getBestDefenderExternal@CvPlot@@QBEPAVCvUnit@@W4PlayerTypes@@0PBV2@_N22@Z
+  0x0088ccfe ?getCapitalCity@CvPlayer@@QBEPAVCvCity@@XZ
+  0x0088ce06 ?getCity@CvPlayer@@QBEPAVCvCity@@H@Z
+  0x0088cffa ?getCiv@CvInitCore@@QBE?AW4CivilizationTypes@@W4PlayerTypes@@@Z
+  0x0088d03a ?getCivAdjective@CvInitCore@@QBEABVCvWString@@W4PlayerTypes@@I@Z
+  0x0088d07b ?getCivAdjectiveKey@CvInitCore@@QBEABVCvWString@@W4PlayerTypes@@@Z
+  0x0088d0be ?getCivDescription@CvInitCore@@QBEABVCvWString@@W4PlayerTypes@@I@Z
+  0x0088d101 ?getCivDescriptionKey@CvInitCore@@QBEABVCvWString@@W4PlayerTypes@@@Z
+  0x0088d146 ?getCivPassword@CvInitCore@@QBEABVCvWString@@W4PlayerTypes@@@Z
+  0x0088d185 ?getCivShortDesc@CvInitCore@@QBEABVCvWString@@W4PlayerTypes@@I@Z
+  0x0088d1c6 ?getCivShortDescKey@CvInitCore@@QBEABVCvWString@@W4PlayerTypes@@@Z
+  0x0088d252 ?getCivilizationDescription@CvPlayer@@QBEPBGI@Z
+  0x0088d2d4 ?getCivilizationType@CvPlayer@@QBE?AW4CivilizationTypes@@XZ
+  0x0088d408 ?getColor@CvInitCore@@QBE?AW4PlayerColorTypes@@W4PlayerTypes@@@Z
+  0x0088d486 ?getColorTypePrimary@CvPlayerColorInfo@@QBEHXZ
+  0x0088d4b5 ?getColorTypeSecondary@CvPlayerColorInfo@@QBEHXZ
+  0x0088d6b4 ?getCurrentEra@CvPlayer@@QBE?AW4EraTypes@@XZ
+  0x0088d9df ?getDefault@CvPlayerOptionInfo@@QBE_NXZ
+  0x0088da07 ?getDefaultPlayerColor@CvCivilizationInfo@@QBEHXZ
+  0x0088da39 ?getDefaultPlayers@CvWorldInfo@@QBEHXZ
+  0x0088dbf8 ?getDiplomacy@CvPlayer@@QBEABV?$list@PAVCvDiploParameters@@V?$allocator@PAVCvDiploParameters@@@std@@@std@@XZ
+  0x0088dd8e ?getEmail@CvInitCore@@QBEABVCvString@@W4PlayerTypes@@@Z
+  0x0088e219 ?getFirstPlayer@CvDeal@@QBE?AW4PlayerTypes@@XZ
+  0x0088e287 ?getFlagDecal@CvInitCore@@QBEABVCvWString@@W4PlayerTypes@@@Z
+  0x0088e2c4 ?getFlagDecal@CvPlayer@@QBE?AVCvWString@@XZ
+  0x0088e5b9 ?getFromPlayer@CvTalkingHeadMessage@@QBE?AW4PlayerTypes@@XZ
+  0x0088e643 ?getGameMessages@CvPlayer@@QBEABV?$list@VCvTalkingHeadMessage@@V?$allocator@VCvTalkingHeadMessage@@@std@@@std@@XZ
+  0x0088e6b5 ?getGameMultiplayer@CvInitCore@@QBE_NXZ
+  0x0088e890 ?getGlobeLayerColors@CvPlayer@@QBEXW4GlobeLayerTypes@@HAAV?$vector@VNiColorA@@V?$allocator@VNiColorA@@@std@@@std@@AAV?$vector@UCvPlotIndicatorData@@V?$allocator@UCvPlotIndicatorData@@@std@@@4@@Z
+  0x0088e953 ?getGlobeLayerName@CvGameTextMgr@@QAEXW4GlobeLayerTypes@@HAAVCvWString@@@Z
+  0x0088e99e ?getGlobeLayers@CvGame@@QBEXAAV?$vector@UCvGlobeLayerData@@V?$allocator@UCvGlobeLayerData@@@std@@@std@@@Z
+  0x0088ec8a ?getHandicap@CvInitCore@@QBE?AW4HandicapTypes@@W4PlayerTypes@@@Z
+  0x0088ed11 ?getHandicapType@CvPlayer@@QBE?AW4HandicapTypes@@XZ
+  0x0088ed75 ?getHeadingTradeString@CvPlayer@@QBE_NW4PlayerTypes@@W4TradeableItems@@AAVCvWString@@AAVCvString@@@Z
+  0x0088f04e ?getHuman@CvInitCore@@QBE_NW4PlayerTypes@@@Z
+  0x0088f0d1 ?getID@CvPlayer@@QBE?AW4PlayerTypes@@XZ
+  0x0088f6af ?getIntroMusicScriptId@CvPlayer@@QBEHW4PlayerTypes@@@Z
+  0x0088f6e6 ?getItemTradeString@CvPlayer@@QBE_NW4PlayerTypes@@_N1ABUTradeData@@AAVCvWString@@AAVCvString@@@Z
+  0x0088f7f9 ?getLayerAnimationPaths@CvUnit@@QBEXAAV?$vector@W4AnimationPathTypes@@V?$allocator@W4AnimationPathTypes@@@std@@@std@@@Z
+  0x0088f871 ?getLayerOrder@CvArtInfoTerrain@@QAEHXZ
+  0x0088f899 ?getLeader@CvInitCore@@QBE?AW4LeaderHeadTypes@@W4PlayerTypes@@@Z
+  0x0088f926 ?getLeaderName@CvInitCore@@QBEABVCvWString@@W4PlayerTypes@@I@Z
+  0x0088f965 ?getLeaderNameKey@CvInitCore@@QBEABVCvWString@@W4PlayerTypes@@@Z
+  0x0088f9a6 ?getLeaderType@CvPlayer@@QBE?AW4LeaderHeadTypes@@XZ
+  0x0088fbce ?getMAX_CIV_PLAYERS@CvGlobals@@QAEHXZ
+  0x0088fc5b ?getMPOption@CvInitCore@@QBE_NW4MultiplayerOptionTypes@@@Z
+  0x0088fcbf ?getMPOptionInfo@CvGlobals@@QAEAAVCvMPOptionInfo@@W4MultiplayerOptionTypes@@@Z
+  0x0088ff0c ?getMaxCivPlayers@CvGlobals@@QBEHXZ
+  0x0089006e ?getMinorNationCiv@CvInitCore@@QBE_NW4PlayerTypes@@@Z
+  0x008900a4 ?getMinutesPlayed@CvPlayerRecord@@QBEHXZ
+  0x0089030e ?getMultiplayer@CvInitCore@@QBE_NXZ
+  0x00890353 ?getMusicScriptId@CvPlayer@@QBEHW4PlayerTypes@@@Z
+  0x0089051c ?getName@CvPlayer@@QBEPBGI@Z
+  0x0089055f ?getName@PBPlayerAdminData@@QAE?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ
+  0x008905de ?getNameKey@CvPlayer@@QBEPBGXZ
+  0x008905fd ?getNetID@CvInitCore@@QBEHW4PlayerTypes@@@Z
+  0x00890629 ?getNetID@CvPlayer@@QBEHXZ
+  0x00890870 ?getNumBuildingsBuilt@CvPlayerRecord@@QBEHW4BuildingTypes@@@Z
+  0x008908da ?getNumCities@CvPlayer@@QBEHXZ
+  0x008908f9 ?getNumCitiesBuilt@CvPlayerRecord@@QBEHXZ
+  0x00890923 ?getNumCitiesRazed@CvPlayerRecord@@QBEHXZ
+  0x008909ed ?getNumDefinedPlayers@CvInitCore@@QBEHXZ
+  0x00890afd ?getNumGoldenAges@CvPlayerRecord@@QBEHXZ
+  0x00890bbb ?getNumHumanPlayers@CvGame@@QAEHXZ
+  0x00890d7b ?getNumPlayerColorInfos@CvGlobals@@QAEHXZ
+  0x00890da5 ?getNumPlayerOptionInfos@CvGlobals@@QBEHXZ
+  0x008910e1 ?getNumUnits@CvPlayer@@QBEHXZ
+  0x00891125 ?getNumUnitsBuilt@CvPlayerRecord@@QBEHH@Z
+  0x0089114f ?getNumUnitsKilled@CvPlayerRecord@@QBEHH@Z
+  0x0089117a ?getNumUnitsWasKilled@CvPlayerRecord@@QBEHH@Z
+  0x008911f8 ?getNumVisibleUnits@CvPlot@@QBEHW4PlayerTypes@@@Z
+  0x008914ec ?getOwner@CvCity@@QBE?AW4PlayerTypes@@XZ
+  0x00891515 ?getOwner@CvPlot@@QBE?AW4PlayerTypes@@XZ
+  0x0089153e ?getOwner@CvUnit@@QBE?AW4PlayerTypes@@XZ
+  0x00891769 ?getPausePlayer@CvGame@@QBE?AW4PlayerTypes@@XZ
+  0x008917b5 ?getPbemEmailAddress@CvPlayer@@QBE?BVCvString@@XZ
+  0x00891890 ?getPing@PBPlayerAdminData@@QAE?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ
+  0x00891939 ?getPlayableCiv@CvInitCore@@QBE_NW4PlayerTypes@@@Z
+  0x0089196c ?getPlayerColor@CvPlayer@@QBE?AW4PlayerColorTypes@@XZ
+  0x008919a2 ?getPlayerColorInfo@CvGlobals@@QAEAAVCvPlayerColorInfo@@W4PlayerColorTypes@@@Z
+  0x008919f1 ?getPlayerNonInl@CvPlayerAI@@SAAAV1@W4PlayerTypes@@@Z
+  0x00891a27 ?getPlayerOptionInfo@CvGlobals@@QAEAAVCvPlayerOptionInfo@@W4PlayerOptionTypes@@@Z
+  0x00891a79 ?getPlayerRecord@CvStatistics@@QAEPAVCvPlayerRecord@@H@Z
+  0x00891ab2 ?getPlayerScore@CvGame@@QBEHW4PlayerTypes@@@Z
+  0x00891ae0 ?getPlayerStatistics@CvEventReporter@@QAEXW4PlayerTypes@@AAV?$vector@PAUCvStatBase@@V?$allocator@PAUCvStatBase@@@std@@@std@@@Z
+  0x00891b5f ?getPlayerTextColorB@CvPlayer@@QBEHXZ
+  0x00891b85 ?getPlayerTextColorG@CvPlayer@@QBEHXZ
+  0x00891bab ?getPlayerTextColorR@CvPlayer@@QBEHXZ
+  0x00891ef9 ?getPopups@CvPlayer@@QBEABV?$list@PAVCvPopupInfo@@V?$allocator@PAVCvPopupInfo@@@std@@@std@@XZ
+  0x008921ae ?getPythonCheck@CvInitCore@@QBEABVCvString@@W4PlayerTypes@@@Z
+  0x0089226c ?getReady@CvInitCore@@QBE_NW4PlayerTypes@@@Z
+  0x00892302 ?getReligionFounded@CvPlayerRecord@@QBE_NW4ReligionTypes@@@Z
+  0x0089233f ?getRenderPriority@CvUnit@@QBEHW4UnitSubEntityTypes@@HH@Z
+  0x008923a4 ?getRevealedOwner@CvPlot@@QBE?AW4PlayerTypes@@W4TeamTypes@@_N@Z
+  0x00892765 ?getScore@PBPlayerAdminData@@QAE?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ
+  0x00892843 ?getSecondPlayer@CvDeal@@QBE?AW4PlayerTypes@@XZ
+  0x00892acf ?getSlotClaim@CvInitCore@@QBE?AW4SlotClaim@@W4PlayerTypes@@@Z
+  0x00892b0d ?getSlotStatus@CvInitCore@@QBE?AW4SlotStatus@@W4PlayerTypes@@@Z
+  0x00892b4d ?getSlotVacant@CvInitCore@@QBE_NW4PlayerTypes@@@Z
+  0x00892b7f ?getSmtpHost@CvInitCore@@QBEABVCvString@@W4PlayerTypes@@@Z
+  0x00892bba ?getSmtpHost@CvPlayer@@QBE?BVCvString@@XZ
+  0x00892df1 ?getStatusText@PBPlayerSetupData@@QAE?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ
+  0x00892fc9 ?getTeam@CvInitCore@@QBE?AW4TeamTypes@@W4PlayerTypes@@@Z
+  0x00893002 ?getTeam@CvPlayer@@QBE?AW4TeamTypes@@XZ
+  0x00893728 ?getTradeDenial@CvPlayer@@QBE?AW4DenialTypes@@W4PlayerTypes@@UTradeData@@@Z
+  0x00893774 ?getTradeScreenHeader@CvGameTextMgr@@QAEXAAVCvWString@@W4PlayerTypes@@1_N@Z
+  0x008937c0 ?getTradeScreenIcons@CvGameTextMgr@@QAEXAAV?$vector@U?$pair@VCvString@@UCvWidgetDataStruct@@@std@@V?$allocator@U?$pair@VCvString@@UCvWidgetDataStruct@@@std@@@2@@std@@W4PlayerTypes@@@Z
+  0x00893878 ?getTradeScreenTitleIcon@CvGameTextMgr@@QAEXAAVCvString@@AAUCvWidgetDataStruct@@W4PlayerTypes@@@Z
+  0x00893cd7 ?getUnitArtInfo@CvPlayer@@QBEPBVCvArtInfoUnit@@W4UnitTypes@@H@Z
+  0x008942bc ?getVisibleImprovementState@CvPlot@@QAEXAAW4ImprovementTypes@@AA_N@Z
+  0x00894301 ?getVisibleImprovementState@CvPlot@@QBEXAAW4ImprovementTypes@@AA_N@Z
+  0x00894346 ?getVisualOwner@CvUnit@@QBE?AW4PlayerTypes@@W4TeamTypes@@@Z
+  0x008944fc ?getWhiteFlag@CvInitCore@@QBE_NW4PlayerTypes@@@Z
+  0x0089452d ?getWhoTalkingTo@CvDiploParameters@@QBE?AW4PlayerTypes@@XZ
+  0x0089477f ?getXMLCheck@CvInitCore@@QBEABVCvString@@W4PlayerTypes@@@Z
+  0x008948c4 ?gotoPlotSet@CvEventReporter@@QAEXPAVCvPlot@@W4PlayerTypes@@@Z
+  0x00894a3f ?handleDiploEvent@CvPlayer@@QAEXW4DiploEventTypes@@W4PlayerTypes@@HH@Z
+  0x00894aed ?hasBusyUnit@CvPlayer@@QBE_NXZ
+  0x00894b6d ?hasSpaceshipArrived@CvPlayer@@QBE_NXZ
+  0x00894d21 ?implementDeal@CvGame@@QAEXW4PlayerTypes@@0PAV?$CLinkList@UTradeData@@@@1_N@Z
+  0x00894e8d ?init@CvPlayer@@QAEXW4PlayerTypes@@@Z
+  0x00894ecb ?init@CvSelectionGroup@@QAEXHW4PlayerTypes@@@Z
+  0x0089517a ?isAlive@CvPlayer@@QBE_NXZ
+  0x00895269 ?isBarbarian@CvPlayer@@QBE_NXZ
+  0x008952cc ?isCancelable@CvDeal@@QAE_NW4PlayerTypes@@PAVCvWString@@@Z
+  0x008954e3 ?isGameMultiPlayer@CvGame@@QBE_NXZ
+  0x008955d8 ?isHuman@CvPlayer@@QBE_NXZ
+  0x00895764 ?isMPOption@CvGame@@QBE_NW4MultiplayerOptionTypes@@@Z
+  0x008957fe ?isNetworkMultiPlayer@CvGame@@QBE_NXZ
+  0x00895851 ?isOption@CvPlayer@@QBE_NW4PlayerOptionTypes@@@Z
+  0x008958b4 ?isPbemNewTurn@CvPlayer@@QBE_NXZ
+  0x00895a29 ?isRenderAlways@CvUnit@@QBE_NXZ
+  0x00895a49 ?isRenderBelowWater@CvUnit@@QBE_NXZ
+  0x00895c95 ?isTurnActive@CvPlayer@@QBE_NXZ
+  0x00895cb5 ?isTurnDone@CvPlayer@@QBE_NXZ
+  0x00895dae ?isVisibleEnemyUnit@CvPlot@@QBE_NW4PlayerTypes@@@Z
+  0x00895ea4 ?isWhiteFlag@CvPlayer@@QBE_NXZ
+  0x00896145 ?newPlayer@CvEventReporter@@QAEXW4PlayerTypes@@@Z
+  0x00896177 ?nextActivePlayer@CvGame@@QAEX_N@Z
+  0x0089619a ?nextCity@CvPlayer@@QBEPAVCvCity@@PAH_N@Z
+  0x008961c4 ?nextCityExternal@CvPlayer@@QBEPAVCvCity@@PAH_N@Z
+  0x008962cd ?nextUnit@CvPlayer@@QBEPAVCvUnit@@PAH_N@Z
+  0x008962f7 ?nextUnitExternal@CvPlayer@@QBEPAVCvUnit@@PAH_N@Z
+  0x008967ec ?popFrontDiplomacy@CvPlayer@@QAEPAVCvDiploParameters@@XZ
+  0x00896825 ?popFrontPopup@CvPlayer@@QAEPAVCvPopupInfo@@XZ
+  0x00896cc0 ?reassignPlayer@CvInitCore@@QAEXW4PlayerTypes@@0@Z
+  0x00896e27 ?reset@CvPlayer@@QAEXW4PlayerTypes@@_N@Z
+  0x00896e50 ?reset@CvSelectionGroup@@QAEXHW4PlayerTypes@@_N@Z
+  0x00896efa ?resetPlayer@CvInitCore@@QAEXW4PlayerTypes@@PAV1@_N2@Z
+  0x00896f31 ?resetPlayers@CvInitCore@@QAEXPAV1@_N1@Z
+  0x00896f5a ?resetPlayers@CvInitCore@@QAEXXZ
+  0x00896fa4 ?reviveActivePlayer@CvGame@@QAEXXZ
+  0x0089713b ?sendAdvancedStartAction@CvMessageControl@@QAEXW4AdvancedStartActionTypes@@W4PlayerTypes@@HHH_N@Z
+  0x008971fe ?sendLaunch@CvMessageControl@@QAEXW4PlayerTypes@@W4VictoryTypes@@@Z
+  0x008972d6 ?setActivePlayer@CvGame@@QAEXW4PlayerTypes@@_N@Z
+  0x00897307 ?setActivePlayer@CvInitCore@@QAEXW4PlayerTypes@@@Z
+  0x0089739b ?setArtStyle@CvInitCore@@QAEXW4PlayerTypes@@W4ArtStyleTypes@@@Z
+  0x0089746f ?setCiv@CvInitCore@@QAEXW4PlayerTypes@@W4CivilizationTypes@@@Z
+  0x008974ae ?setCivAdjective@CvInitCore@@QAEXW4PlayerTypes@@ABVCvWString@@@Z
+  0x008974ef ?setCivDescription@CvInitCore@@QAEXW4PlayerTypes@@ABVCvWString@@@Z
+  0x00897532 ?setCivPassword@CvInitCore@@QAEXW4PlayerTypes@@ABVCvWString@@_N@Z
+  0x00897574 ?setCivShortDesc@CvInitCore@@QAEXW4PlayerTypes@@ABVCvWString@@@Z
+  0x008975e2 ?setColor@CvInitCore@@QAEXW4PlayerTypes@@W4PlayerColorTypes@@@Z
+  0x008977d3 ?setEmail@CvInitCore@@QAEXW4PlayerTypes@@ABVCvString@@@Z
+  0x0089780c ?setEndTurn@CvPlayer@@QAEX_N@Z
+  0x0089787a ?setFlagDecal@CvInitCore@@QAEXW4PlayerTypes@@ABVCvWString@@@Z
+  0x00897912 ?setFromPlayer@CvTalkingHeadMessage@@QAEXW4PlayerTypes@@@Z
+  0x00897a0b ?setGold@CvPlayer@@QAEXH@Z
+  0x00897a26 ?setHandicap@CvInitCore@@QAEXW4PlayerTypes@@W4HandicapTypes@@@Z
+  0x00897c1d ?setLeader@CvInitCore@@QAEXW4PlayerTypes@@W4LeaderHeadTypes@@@Z
+  0x00897c5d ?setLeaderName@CvInitCore@@QAEXW4PlayerTypes@@ABVCvWString@@@Z
+  0x00897d04 ?setMPOption@CvInitCore@@QAEXW4MultiplayerOptionTypes@@_N@Z
+  0x00897e4d ?setMinorNationCiv@CvInitCore@@QAEXW4PlayerTypes@@_N@Z
+  0x00897eac ?setNetID@CvInitCore@@QAEXW4PlayerTypes@@H@Z
+  0x00897ed9 ?setNetID@CvPlayer@@QAEXH@Z
+  0x00898088 ?setOption@CvPlayer@@QAEXW4PlayerOptionTypes@@_N@Z
+  0x0089815b ?setPausePlayer@CvGame@@QAEXW4PlayerTypes@@@Z
+  0x00898189 ?setPbemEmailAddress@CvPlayer@@QAEXPBD@Z
+  0x008981b2 ?setPbemNewTurn@CvPlayer@@QAEX_N@Z
+  0x00898275 ?setPlayableCiv@CvInitCore@@QAEXW4PlayerTypes@@_N@Z
+  0x00898372 ?setPythonCheck@CvInitCore@@QAEXW4PlayerTypes@@ABVCvString@@@Z
+  0x008983d9 ?setReady@CvInitCore@@QAEXW4PlayerTypes@@_N@Z
+  0x008984ea ?setSlotClaim@CvInitCore@@QAEXW4PlayerTypes@@W4SlotClaim@@@Z
+  0x00898527 ?setSlotStatus@CvInitCore@@QAEXW4PlayerTypes@@W4SlotStatus@@@Z
+  0x00898566 ?setSmtpHost@CvInitCore@@QAEXW4PlayerTypes@@ABVCvString@@@Z
+  0x008985a2 ?setStartTime@CvPlayer@@QAEXI@Z
+  0x00898684 ?setTeam@CvInitCore@@QAEXW4PlayerTypes@@W4TeamTypes@@@Z
+  0x008987bd ?setTurnActive@CvPlayer@@QAEX_N0@Z
+  0x008987e0 ?setTurnActiveForPbem@CvPlayer@@QAEX_N@Z
+  0x008988d6 ?setWhiteFlag@CvInitCore@@QAEXW4PlayerTypes@@_N@Z
+  0x00898908 ?setWhoTalkingTo@CvDiploParameters@@QAEXW4PlayerTypes@@@Z
+  0x00898971 ?setXMLCheck@CvInitCore@@QAEXW4PlayerTypes@@ABVCvString@@@Z
+  0x00898a12 ?setupGraphical@CvPlayer@@QAEXXZ
+  0x00898a58 ?shouldDisplayBridge@CvPlot@@QBE_NPAV1@W4PlayerTypes@@@Z
+  0x00898c2d ?showSpaceShip@CvPlayer@@QAEXXZ
+  0x00898f42 ?updateHuman@CvPlayer@@QAEXXZ
+  0x0089906b ?updateTradeList@CvPlayer@@QBEXW4PlayerTypes@@AAV?$CLinkList@UTradeData@@@@ABV3@2@Z
+  0x0089b0b8 .?AU?$caller_py_function_impl@U?$caller@P8CyArea@@BEHW4PlayerTypes@@@ZUdefault_call_policies@python@boost@@U?$vector3@HAAVCyArea@@W4PlayerTypes@@@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x0089b258 .?AU?$caller_py_function_impl@U?$caller@P8CyArea@@BEHW4PlayerTypes@@W4YieldTypes@@@ZUdefault_call_policies@python@boost@@U?$vector4@HAAVCyArea@@W4PlayerTypes@@W4YieldTypes@@@mpl@6@@detail@python@boost
+  0x0089b4e4 .?AW4PlayerTypes@@
+  0x0089d8d8 .?AW4PlayerColorTypes@@
+  0x0089d914 .?AW4PlotLandscapeLayers@@
+  0x0089d938 .?AW4AreaBorderLayers@@
+  0x0089dbb0 .?AW4MultiplayerOptionTypes@@
+  0x0089dbfc .?AW4PlayerOptionTypes@@
+  0x0089e01c .?AW4PlayerVoteTypes@@
+  0x008a0fa0 .?AU?$caller_py_function_impl@U?$caller@P8CyGame@@BE?AW4PlayerTypes@@H@ZUdefault_call_policies@python@boost@@U?$vector3@W4PlayerTypes@@AAVCyGame@@H@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008a1070 .?AU?$caller_py_function_impl@U?$caller@P8CyGame@@BEHW4PlayerTypes@@@ZUdefault_call_policies@python@boost@@U?$vector3@HAAVCyGame@@W4PlayerTypes@@@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008a1c08 .?AU?$caller_py_function_impl@U?$caller@P8CyGame@@BEHW4PlayerTypes@@H@ZUdefault_call_policies@python@boost@@U?$vector4@HAAVCyGame@@W4PlayerTypes@@H@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008a2308 .?AU?$caller_py_function_impl@U?$caller@P8CyGame@@AEXW4PlayerTypes@@@ZUdefault_call_policies@python@boost@@U?$vector3@XAAVCyGame@@W4PlayerTypes@@@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008a3640 .?AU?$caller_py_function_impl@U?$caller@P8CyGame@@BE?AW4PlayerTypes@@XZUdefault_call_policies@python@boost@@U?$vector2@W4PlayerTypes@@AAVCyGame@@@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008a3710 .?AU?$caller_py_function_impl@U?$caller@P8CyGame@@AEXW4PlayerTypes@@_N@ZUdefault_call_policies@python@boost@@U?$vector4@XAAVCyGame@@W4PlayerTypes@@_N@mpl@5@@detail@python@boost@@@objects@python@boost@
+  0x008a3c20 .?AU?$caller_py_function_impl@U?$caller@P8CyGame@@BE_NW4MultiplayerOptionTypes@@@ZUdefault_call_policies@python@boost@@U?$vector3@_NAAVCyGame@@W4MultiplayerOptionTypes@@@mpl@5@@detail@python@boost@@@o
+  0x008a52d8 .?AU?$caller_py_function_impl@U?$caller@P8CyGame@@AEXW4PlayerTypes@@W4LeaderHeadTypes@@W4CivilizationTypes@@_N@ZUdefault_call_policies@python@boost@@U?$vector6@XAAVCyGame@@W4PlayerTypes@@W4LeaderHeadT
+  0x008a5400 .?AU?$caller_py_function_impl@U?$caller@P8CyGame@@AEXW4PlayerTypes@@0@ZUdefault_call_policies@python@boost@@U?$vector4@XAAVCyGame@@W4PlayerTypes@@W42@@mpl@5@@detail@python@boost@@@objects@python@boost
+  0x008a54d8 .?AU?$caller_py_function_impl@U?$caller@P8CyGame@@AEXW4ReplayMessageTypes@@W4PlayerTypes@@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@HHW4ColorTypes@@@ZUdefault_call_policies@python@
+  0x008b3d74 .?AVCvPlayerColorInfo@@
+  0x008b4568 .?AV?$shared_ptr@VCvPlayerColorInfo@@@boost@@
+  0x008b57c8 .?AV?$sp_counted_base_impl@PAVCvPlayerColorInfo@@Ushared_ptr_deleter@converter@python@boost@@@detail@boost@@
+  0x008b8598 .?AU?$caller_py_function_impl@U?$caller@P8CvPlayerColorInfo@@BEHXZUdefault_call_policies@python@boost@@U?$vector2@HAAVCvPlayerColorInfo@@@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008b92b4 .?AVCvPlayerOptionInfo@@
+  0x008b94d0 .?AV?$shared_ptr@VCvPlayerOptionInfo@@@boost@@
+  0x008b98e0 .?AV?$sp_counted_base_impl@PAVCvPlayerOptionInfo@@Ushared_ptr_deleter@converter@python@boost@@@detail@boost@@
+  0x008b9f00 .?AU?$caller_py_function_impl@U?$caller@P8CvPlayerOptionInfo@@BE_NXZUdefault_call_policies@python@boost@@U?$vector2@_NAAVCvPlayerOptionInfo@@@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008bdc84 .?AVCvPlayer@@
+  0x008bdc9c .?AVCvPlayerAI@@
+  0x008bfbfc .?AUPBPlayerSetupData@@
+  0x008bfc1c .?AUPBPlayerAdminData@@
+  0x008c0198 .?AV?$shared_ptr@UPBPlayerSetupData@@@boost@@
+  0x008c01d0 .?AV?$shared_ptr@UPBPlayerAdminData@@@boost@@
+  0x008c0648 .?AU?$caller_py_function_impl@U?$caller@P8PBPlayerSetupData@@AE?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZUdefault_call_policies@python@boost@@U?$vector2@V?$basic_string@GU?$cha
+  0x008c0790 .?AU?$caller_py_function_impl@U?$caller@P8PBPlayerAdminData@@AE?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZUdefault_call_policies@python@boost@@U?$vector2@V?$basic_string@GU?$cha
+  0x008c12e0 .?AV?$sp_counted_base_impl@PAUPBPlayerSetupData@@Ushared_ptr_deleter@converter@python@boost@@@detail@boost@@
+  0x008c1358 .?AV?$sp_counted_base_impl@PAUPBPlayerAdminData@@Ushared_ptr_deleter@converter@python@boost@@@detail@boost@@
+  0x008c1768 .?AU?$value_holder@UPBPlayerSetupData@@@objects@python@boost@@
+  0x008c17b0 .?AU?$value_holder@UPBPlayerAdminData@@@objects@python@boost@@
+  0x008c1d50 .?AU?$caller_py_function_impl@U?$caller@U?$member@W4PlayerTypes@@UIDInfo@@@detail@python@boost@@Udefault_call_policies@34@U?$vector3@XAAUIDInfo@@ABW4PlayerTypes@@@mpl@4@@detail@python@boost@@@objects@
+  0x008c2960 .?AU?$caller_py_function_impl@U?$caller@U?$member@W4PlayerTypes@@UEventTriggeredData@@@detail@python@boost@@Udefault_call_policies@34@U?$vector3@XAAUEventTriggeredData@@ABW4PlayerTypes@@@mpl@4@@detail
+  0x008c2f08 .?AU?$caller_py_function_impl@U?$caller@U?$member@HUPBPlayerSetupData@@@detail@python@boost@@Udefault_call_policies@34@U?$vector3@XAAUPBPlayerSetupData@@ABH@mpl@4@@detail@python@boost@@@objects@python
+  0x008c2fe8 .?AU?$caller_py_function_impl@U?$caller@U?$member@_NUPBPlayerAdminData@@@detail@python@boost@@Udefault_call_policies@34@U?$vector3@XAAUPBPlayerAdminData@@AB_N@mpl@4@@detail@python@boost@@@objects@pyth
+  0x008c31a0 .?AU?$caller_py_function_impl@U?$caller@U?$member@W4PlayerTypes@@UCombatDetails@@@detail@python@boost@@Udefault_call_policies@34@U?$vector3@XAAUCombatDetails@@ABW4PlayerTypes@@@mpl@4@@detail@python@bo
+  0x008c37e8 .?AU?$caller_py_function_impl@U?$caller@U?$member@W4PlayerTypes@@UIDInfo@@@detail@python@boost@@U?$return_value_policy@Ureturn_by_value@python@boost@@Udefault_call_policies@23@@34@U?$vector2@AAW4Playe
+  0x008c4708 .?AU?$caller_py_function_impl@U?$caller@U?$member@W4PlayerTypes@@UEventTriggeredData@@@detail@python@boost@@U?$return_value_policy@Ureturn_by_value@python@boost@@Udefault_call_policies@23@@34@U?$vecto
+  0x008c4e00 .?AU?$caller_py_function_impl@U?$caller@U?$member@HUPBPlayerSetupData@@@detail@python@boost@@U?$return_value_policy@Ureturn_by_value@python@boost@@Udefault_call_policies@23@@34@U?$vector2@AAHAAUPBPlay
+  0x008c4f18 .?AU?$caller_py_function_impl@U?$caller@U?$member@_NUPBPlayerAdminData@@@detail@python@boost@@U?$return_value_policy@Ureturn_by_value@python@boost@@Udefault_call_policies@23@@34@U?$vector2@AA_NAAUPBPl
+  0x008c5140 .?AU?$caller_py_function_impl@U?$caller@U?$member@W4PlayerTypes@@UCombatDetails@@@detail@python@boost@@U?$return_value_policy@Ureturn_by_value@python@boost@@Udefault_call_policies@23@@34@U?$vector2@AA
+  0x008ca0ac .?AVCyPlayer@@
+  0x008ca144 .?AV?$shared_ptr@VCyPlayer@@@boost@@
+  0x008cad30 .?AV?$sp_counted_base_impl@PAVCyPlayer@@Ushared_ptr_deleter@converter@python@boost@@@detail@boost@@
+  0x008d1a48 .?AU?$value_holder@VCyPlayer@@@objects@python@boost@@
+  0x008d442c .?AVCvGameObjectPlayer@@
+  0x008d7ac8 .?AU?$caller_py_function_impl@U?$caller@P8CyGlobalContext@@BEPAVCyPlayer@@W4PlayerTypes@@@ZU?$return_value_policy@Ureference_existing_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$v
+  0x008d7c08 .?AU?$caller_py_function_impl@U?$caller@P8CyGlobalContext@@BEPAVCyPlayer@@XZU?$return_value_policy@Ureference_existing_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$vector2@PAVCyPla
+  0x008da088 .?AU?$caller_py_function_impl@U?$caller@P8CyGlobalContext@@BEABVCvPlayerOptionInfo@@H@ZU?$return_value_policy@Ureference_existing_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$vecto
+  0x008dbdb0 .?AU?$caller_py_function_impl@U?$caller@P8CyGlobalContext@@BEPBVCvPlayerColorInfo@@H@ZU?$return_value_policy@Ureference_existing_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$vector
+  0x008dc618 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEPAVCyCity@@HH@ZU?$return_value_policy@Umanage_new_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$vector4@PAVCyCity@@AAVCyPlayer@
+  0x008dc720 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEPAVCyUnit@@HHHW4UnitAITypes@@W4DirectionTypes@@@ZU?$return_value_policy@Umanage_new_object@python@boost@@Udefault_call_policies@23@@python@boost@@
+  0x008dc870 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@00@ZUdefault_call_policies@python@boost@@U?$vector5@XAAVCyPlayer@@$$CBV?$basic_stri
+  0x008dc9b8 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEPAVCyPlot@@XZU?$return_value_policy@Umanage_new_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$vector2@PAVCyPlot@@AAVCyPlayer@@@
+  0x008dcac0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEPBUOrderData@@HH@ZU?$return_value_policy@Ureference_existing_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$vector4@PBUOrderData
+  0x008dcbd8 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEPAVCyCity@@XZU?$return_value_policy@Umanage_new_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$vector2@PAVCyCity@@AAVCyPlayer@@@
+  0x008dcce0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHH@ZUdefault_call_policies@python@boost@@U?$vector3@HAAVCyPlayer@@H@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008dcd98 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE?AVlist@python@boost@@XZUdefault_call_policies@34@U?$vector2@Vlist@python@boost@@AAVCyPlayer@@@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008dce70 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEPAVCyCity@@H@ZU?$return_value_policy@Umanage_new_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$vector3@PAVCyCity@@AAVCyPlayer@@
+  0x008dcf78 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEPAVCyUnit@@H@ZU?$return_value_policy@Umanage_new_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$vector3@PAVCyUnit@@AAVCyPlayer@@
+  0x008dd080 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEPAVCySelectionGroup@@H@ZU?$return_value_policy@Umanage_new_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$vector3@PAVCySelection
+  0x008dd1a0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEPBUEventTriggeredData@@H@ZU?$return_value_policy@Ureference_existing_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$vector3@PBUE
+  0x008dd2c8 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEPAUEventTriggeredData@@H@ZU?$return_value_policy@Ureference_existing_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$vector3@PAUE
+  0x008dd3f0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEPAUEventTriggeredData@@H_NHHHHHHHHH@ZU?$return_value_policy@Ureference_existing_object@python@boost@@Udefault_call_policies@23@@python@boost@@U?$v
+  0x008df0c8 .?AU?$caller_py_function_impl@U?$caller@P8CyCity@@BE?AW4PlayerTypes@@XZUdefault_call_policies@python@boost@@U?$vector2@W4PlayerTypes@@AAVCyCity@@@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008e04e0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXH@ZUdefault_call_policies@python@boost@@U?$vector3@XAAVCyPlayer@@H@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e0598 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEX_N@ZUdefault_call_policies@python@boost@@U?$vector3@XAAVCyPlayer@@_N@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e0650 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE_NXZUdefault_call_policies@python@boost@@U?$vector2@_NAAVCyPlayer@@@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e0708 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE_NH@ZUdefault_call_policies@python@boost@@U?$vector3@_NAAVCyPlayer@@H@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e07c0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHXZUdefault_call_policies@python@boost@@U?$vector2@HAAVCyPlayer@@@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e0878 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AE_NPBVCyPlot@@HHH@ZUdefault_call_policies@python@boost@@U?$vector6@_NAAVCyPlayer@@PBVCyPlot@@HHH@mpl@5@@detail@python@boost@@@objects@python@boost@
+  0x008e0950 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXPAVCyCity@@_N1@ZUdefault_call_policies@python@boost@@U?$vector5@XAAVCyPlayer@@PAVCyCity@@_N_N@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008e0a28 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXXZUdefault_call_policies@python@boost@@U?$vector2@XAAVCyPlayer@@@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e0ae0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZUdefault_call_policies@python@boost@@U?$vector2@V?$basic_string@GU?$char_traits@
+  0x008e0c10 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@ZUdefault_call_policies@python@boost@@U?$vector3@XAAVCyPlayer@@V?$basic_string@GU?
+  0x008e0d40 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@H@ZUdefault_call_policies@python@boost@@U?$vector3@V?$basic_string@GU?$char_traits
+  0x008e0e78 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@ZUdefault_call_policies@python@boost@@U?$vector3@V?$basic_string@DU?$char_traits
+  0x008e0fb0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHW4BuildingTypes@@0H@ZUdefault_call_policies@python@boost@@U?$vector5@HAAVCyPlayer@@W4BuildingTypes@@W42@H@mpl@5@@detail@python@boost@@@objects@py
+  0x008e1090 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE_NHUTradeData@@_N@ZUdefault_call_policies@python@boost@@U?$vector5@_NAAVCyPlayer@@HUTradeData@@_N@mpl@5@@detail@python@boost@@@objects@python@boos
+  0x008e1168 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE?AW4DenialTypes@@HUTradeData@@@ZUdefault_call_policies@python@boost@@U?$vector4@W4DenialTypes@@AAVCyPlayer@@HUTradeData@@@mpl@6@@detail@python@boo
+  0x008e1258 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXPBVCyPlot@@HPBVCyUnit@@@ZUdefault_call_policies@python@boost@@U?$vector5@XAAVCyPlayer@@PBVCyPlot@@HPBVCyUnit@@@mpl@6@@detail@python@boost@@@objec
+  0x008e1340 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXPBVCyPlot@@PBVCyUnit@@@ZUdefault_call_policies@python@boost@@U?$vector4@XAAVCyPlayer@@PBVCyPlot@@PBVCyUnit@@@mpl@6@@detail@python@boost@@@objects
+  0x008e1420 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE_NHH@ZUdefault_call_policies@python@boost@@U?$vector4@_NAAVCyPlayer@@HH@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e14e0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXHH@ZUdefault_call_policies@python@boost@@U?$vector4@XAAVCyPlayer@@HH@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e1598 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE_NH_N0@ZUdefault_call_policies@python@boost@@U?$vector5@_NAAVCyPlayer@@H_N_N@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e1658 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE_NH_N00@ZUdefault_call_policies@python@boost@@U?$vector6@_NAAVCyPlayer@@H_N_N_N@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e1720 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE_JXZUdefault_call_policies@python@boost@@U?$vector2@_JAAVCyPlayer@@@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e17d8 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE_NH_N0@ZUdefault_call_policies@python@boost@@U?$vector5@_NAAVCyPlayer@@$$CBH$$CB_N$$CB_N@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e18a8 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHH_N@ZUdefault_call_policies@python@boost@@U?$vector4@HAAVCyPlayer@@H_N@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e1968 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHABVlist@python@boost@@@ZUdefault_call_policies@34@U?$vector3@HAAVCyPlayer@@ABVlist@python@boost@@@mpl@4@@detail@python@boost@@@objects@python@boo
+  0x008e1a40 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHHH@ZUdefault_call_policies@python@boost@@U?$vector4@HAAVCyPlayer@@HH@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e1af8 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXPBVCyPlot@@_N@ZUdefault_call_policies@python@boost@@U?$vector4@XAAVCyPlayer@@PBVCyPlot@@_N@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008e1bc8 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEX_J@ZUdefault_call_policies@python@boost@@U?$vector3@XAAVCyPlayer@@_J@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e1c80 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AE_NH@ZUdefault_call_policies@python@boost@@U?$vector3@_NAAVCyPlayer@@H@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e1d38 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE?AW4AttitudeTypes@@H@ZUdefault_call_policies@python@boost@@U?$vector3@W4AttitudeTypes@@AAVCyPlayer@@H@mpl@5@@detail@python@boost@@@objects@python@
+  0x008e1e10 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHHHPBVCyArea@@@ZUdefault_call_policies@python@boost@@U?$vector5@HAAVCyPlayer@@HHPBVCyArea@@@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008e1ee0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHPBVCyArea@@H@ZUdefault_call_policies@python@boost@@U?$vector4@HAAVCyPlayer@@PBVCyArea@@H@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008e1fb0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXHHH@ZUdefault_call_policies@python@boost@@U?$vector5@XAAVCyPlayer@@HHH@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e2070 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE_JH@ZUdefault_call_policies@python@boost@@U?$vector3@_JAAVCyPlayer@@H@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e2128 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZUdefault_call_policies@python@boost@@U?$vector2@V?$basic_string@DU?$char_traits@
+  0x008e2258 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@ZUdefault_call_policies@python@boost@@U?$vector3@XAAVCyPlayer@@V?$basic_string@DU?
+  0x008e2388 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEXHV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@ZUdefault_call_policies@python@boost@@U?$vector4@XAAVCyPlayer@@HV?$basic_string@G
+  0x008e24c0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEX_N0@ZUdefault_call_policies@python@boost@@U?$vector4@XAAVCyPlayer@@_N_N@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e2580 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXH_N@ZUdefault_call_policies@python@boost@@U?$vector4@XAAVCyPlayer@@H_N@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e2640 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXABVlist@python@boost@@_N@ZUdefault_call_policies@34@U?$vector4@XAAVCyPlayer@@ABVlist@python@boost@@_N@mpl@4@@detail@python@boost@@@objects@python
+  0x008e2720 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEHXZUdefault_call_policies@python@boost@@U?$vector2@HAAVCyPlayer@@@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e27d8 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEHH@ZUdefault_call_policies@python@boost@@U?$vector3@HAAVCyPlayer@@H@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e2890 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEHHH@ZUdefault_call_policies@python@boost@@U?$vector4@HAAVCyPlayer@@HH@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e2948 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AE?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@H@ZUdefault_call_policies@python@boost@@U?$vector3@V?$basic_string@GU?$char_traits
+  0x008e2a80 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHH_NPBVCyPlot@@@ZUdefault_call_policies@python@boost@@U?$vector5@HAAVCyPlayer@@H_NPBVCyPlot@@@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008e2b50 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEH_NPBVCyPlot@@@ZUdefault_call_policies@python@boost@@U?$vector4@HAAVCyPlayer@@_NPBVCyPlot@@@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008e2c20 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEH_NPBVCyCity@@@ZUdefault_call_policies@python@boost@@U?$vector4@HAAVCyPlayer@@_NPBVCyCity@@@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008e2cf0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHH_NPBVCyCity@@@ZUdefault_call_policies@python@boost@@U?$vector5@HAAVCyPlayer@@H_NPBVCyCity@@@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008e2dc0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHPBVCyPlot@@@ZUdefault_call_policies@python@boost@@U?$vector3@HAAVCyPlayer@@PBVCyPlot@@@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008e2e90 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE_NHHPBVCyPlot@@H@ZUdefault_call_policies@python@boost@@U?$vector6@_NAAVCyPlayer@@HHPBVCyPlot@@H@mpl@5@@detail@python@boost@@@objects@python@boost@
+  0x008e2f68 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHHHPBVCyPlot@@H@ZUdefault_call_policies@python@boost@@U?$vector6@HAAVCyPlayer@@HHPBVCyPlot@@H@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008e3038 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHW4YieldTypes@@@ZUdefault_call_policies@python@boost@@U?$vector3@HAAVCyPlayer@@W4YieldTypes@@@mpl@5@@detail@python@boost@@@objects@python@boost@@
+  0x008e3108 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXW4CommerceTypes@@H@ZUdefault_call_policies@python@boost@@U?$vector4@XAAVCyPlayer@@W4CommerceTypes@@H@mpl@5@@detail@python@boost@@@objects@python@
+  0x008e31e0 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEHW4CommerceTypes@@@ZUdefault_call_policies@python@boost@@U?$vector3@HAAVCyPlayer@@W4CommerceTypes@@@mpl@5@@detail@python@boost@@@objects@python@bo
+  0x008e32b8 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BEH_N@ZUdefault_call_policies@python@boost@@U?$vector3@HAAVCyPlayer@@_N@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e3370 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AE_NH_N@ZUdefault_call_policies@python@boost@@U?$vector4@_NAAVCyPlayer@@H_N@mpl@4@@detail@python@boost@@@objects@python@boost@@
+  0x008e3430 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@AEXV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@ZUdefault_call_policies@python@boost@@U?$vector3@XAAVCyPlayer@@$$CBV?$basic_string
+  0x008e3568 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE?AVtuple@python@boost@@_N@ZUdefault_call_policies@34@U?$vector3@Vtuple@python@boost@@AAVCyPlayer@@_N@mpl@4@@detail@python@boost@@@objects@python@b
+  0x008e3640 .?AU?$caller_py_function_impl@U?$caller@P8CyPlayer@@BE?AVtuple@python@boost@@H_N@ZUdefault_call_policies@34@U?$vector4@Vtuple@python@boost@@AAVCyPlayer@@H_N@mpl@4@@detail@python@boost@@@objects@python
+  0x008e3908 .PAVCyPlayer@@
+  0x008e3ebc .PBVCvPlayerColorInfo@@
+  0x008e4140 .?AU?$pointer_holder@PAVCyPlayer@@V1@@objects@python@boost@@
+  0x008e4240 .?AU?$pointer_holder@PAVCvPlayerOptionInfo@@V1@@objects@python@boost@@
+  0x008e4290 .PAVCvPlayerOptionInfo@@
+  0x008e58c0 .?AU?$pointer_holder@PAVCvPlayerColorInfo@@V1@@objects@python@boost@@
+  0x008e5910 .PAVCvPlayerColorInfo@@
+  0x008e9d88 .?AV?$bind_t@_NP6A_NPBVCvUnit@@ABVCvPlayerAI@@@ZV?$list2@U?$arg@$00@boost155@@V?$reference_wrapper@VCvPlayerAI@@@2@@_bi@boost155@@@_bi@boost155@@
+  0x008e9e40 .?AVCvPlayerRecord@@
+  0x0076df38 iExtraPlayerInstances
+  0x0076df64 iMaxPlayerInstances
+  0x0076e9dc PrereqPlayerMaxProperties
+  0x0076ea10 PrereqPlayerMinProperties
+  0x0078305c singleplayer
+  0x00783b94 bSecondaryLayer
+  0x00785b18 iMinAreaPlotsPerPlayerUnit
+  0x00785ba0 PlayerType
+  0x00786a60 LayerOrder
+  0x007870f4 ColorTypeSecondary
+  0x00787328 iPlayerAnarchyCounter
+  0x007890b8 AdditionalEvents
+  0x007892bc OtherPlayerPopup
+  0x00789818 bGoldToPlayer
+  0x00789834 bPickOtherPlayerCity
+  0x0078f1bc LayerAnimationPath
+  0x00790318 DefaultPlayerColor
+  0x007929b4 iDefaultPlayers
+  0x00792f68 bOtherPlayerAI
+  0x00792f88 bOtherPlayerHasOtherReligion
+  0x00792fc4 bOtherPlayerHasReligion
+  0x00792ff4 bOtherPlayerWar
+  0x00793014 bPickPlayer
+  0x00793044 bSinglePlayer
+  0x007931dc OtherPlayerHasTech
+  0x007933c0 iOtherPlayerShareBorders
+  0x007bae68 iMaxPlayerBuildingProductionModifier
+  0x007c5c3c bRenderAlways
+  0x007c5c58 bRenderBelowWater
+  0x007c9828 /Civ4PlayerColorInfos/PlayerColorInfos/PlayerColorInfo
+  0x007cb918 /Civ4PlayerOptionInfos/PlayerOptionInfos/PlayerOptionInfo
+  0x007d59ca Player avg:
+  0x007d6fb2 This player has %d area cities
+  0x007fbb54 IsLatinExtendedAdditional

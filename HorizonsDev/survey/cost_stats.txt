@@ -1,0 +1,177 @@
+C2C cost statistics per era  (live, buildable [iCost>0] buildings; era = era of PrereqTech)
+percentiles are linear-interpolated (numpy default / Excel PERCENTILE.INC); columns: n  p25  median  p75
+
+== WW great (Earth; excl. culture/group/HQ) ==
+Era               n       p25    median       p75
+(no tech)        12       624       624      1526
+Prehistoric      16       399       516       624
+Ancient          38       876      1008      1152
+Classical        53      1350      1458      1566
+Medieval         43      1860      1992      2208
+Renaissance      40      2640      2850      3330
+Industrial       38      4620      4800      4935
+Atomic           82      6780      7380      8070
+Information      46     11550     13230     15750
+Nanotech         22     20520     23340     24870
+Transhuman       20     32730     34680     38430
+Stellar          17     60930     84930    141330
+
+== WW group (Earth; SPECIALBUILDING_GROUP_*) ==
+Era               n       p25    median       p75
+(no tech)         5       444      1472      1472
+Prehistoric      18        40       202       407
+Ancient           3       472       472       486
+Classical        15       882       900       936
+Medieval          9      1280      1472      1520
+Renaissance       7      1700      2320      2320
+Industrial        0         -         -         -
+Atomic            2      4120      4120      4120
+Information       0         -         -         -
+Nanotech          0         -         -         -
+Transhuman        0         -         -         -
+Stellar           0         -         -         -
+
+== WW culture (Earth; C2C_CULTURE) ==
+Era               n       p25    median       p75
+(no tech)         3     42630     52530     81330
+Prehistoric      49       372       444       552
+Ancient         145       792       876      1008
+Classical        64      1296      1350      1458
+Medieval         69      1800      1992      2064
+Renaissance      57      2640      2730      3210
+Industrial       12      3780      3930      4260
+Atomic            4      5700      5820      5940
+Information       0         -         -         -
+Nanotech          0         -         -         -
+Transhuman        1     30330     30330     30330
+Stellar           0         -         -         -
+
+== WW ALL Earth-buildable (per brief) ==
+Era               n       p25    median       p75
+(no tech)        20       624      1264      1566
+Prehistoric      83       296       444       552
+Ancient         186       792       876      1056
+Classical       132      1296      1404      1512
+Medieval        121      1800      1920      2136
+Renaissance     104      2550      2730      3210
+Industrial       50      3930      4800      4800
+Atomic           88      6480      7080      8070
+Information      46     11550     13230     15750
+Nanotech         22     20520     23340     24870
+Transhuman       21     32730     33930     38430
+Stellar          17     60930     84930    141330
+
+== NW (Earth) ==
+Era               n       p25    median       p75
+(no tech)         3       432       664      1102
+Prehistoric      13       112       172       184
+Ancient          11       336       400       432
+Classical        12       432       450       468
+Medieval         21       664       664       688
+Renaissance      13       880       950      1030
+Industrial       21      1310      1540      1660
+Atomic           26      2085      2510      2788
+Information      23      4010      4810      5010
+Nanotech         11      6910      7330      8630
+Transhuman       28     11685     12310     12810
+Stellar          21     23510     26310     39510
+
+== REG (Earth) ==
+Era               n       p25    median       p75
+(no tech)       195        80       100       250
+Prehistoric     346        30        45        80
+Ancient         391       139       153       160
+Classical       166       234       243       270
+Medieval        101       320       332       356
+Renaissance     133       440       495       535
+Industrial      236       710       770       830
+Atomic          310      1080      1280      1410
+Information     212      2080      2305      2625
+Nanotech        212      3385      3805      4315
+Transhuman      140      5455      5905      6405
+Stellar         133     11855     14655     22755
+
+== WW (space / non-Earth) ==
+Era               n       p25    median       p75
+(no tech)         1      5448      5448      5448
+Prehistoric       0         -         -         -
+Ancient           0         -         -         -
+Classical         0         -         -         -
+Medieval          0         -         -         -
+Renaissance       0         -         -         -
+Industrial        0         -         -         -
+Atomic            0         -         -         -
+Information       0         -         -         -
+Nanotech          4      6012      7056     12664
+Transhuman       25      9912     11837     28255
+Stellar          45     22747     28868     42829
+
+== NW (space / non-Earth) ==
+Era               n       p25    median       p75
+Prehistoric       0         -         -         -
+Ancient           0         -         -         -
+Classical         0         -         -         -
+Medieval          0         -         -         -
+Renaissance       0         -         -         -
+Industrial        0         -         -         -
+Atomic            0         -         -         -
+Information       0         -         -         -
+Nanotech          8      2016      4348      8614
+Transhuman        7      2890      2904      7439
+Stellar          15     22844     23755     25505
+
+== REG (space / non-Earth) ==
+Era               n       p25    median       p75
+Prehistoric       0         -         -         -
+Ancient           0         -         -         -
+Classical         0         -         -         -
+Medieval          0         -         -         -
+Renaissance       0         -         -         -
+Industrial        0         -         -         -
+Atomic            0         -         -         -
+Information       0         -         -         -
+Nanotech        189       800      2500      5055
+Transhuman      228      1921      3186      6555
+Stellar         206      3212      4123     11800
+
+== Tech iCost per era (ENABLED techs) ==
+Era               n       min       p25    median       p75       max   gridX range
+Prehistoric      98         3        10        17        30        60   1-18
+Ancient          94        74       126       187       274       348   19-31
+Classical        59       401       499       554       714       904   32-40
+Medieval         54      1040      1256      1445      1688      1960   41-49
+Renaissance      59      2208      2701      3074      3594      4174   50-60
+Industrial       67      4925      5745      6673      7008      7718   61-70
+Atomic          102      9094     10744     11908     13724     16099   71-85
+Information      79     19246     21329     23650     25806     29220   86-98
+Nanotech         85     35299     38858     41539     46107     49574   99-109
+Transhuman       76     61449     67710     72474     77770     93709   110-122
+Stellar          51    122420    139278    154284    169289   6000000   123-137
+
+== House cost rule (Assets/Python/Screens/Debug/TestCode.py, checkBuildingCosts) ==
+   iCost = aBaseCostList[gridX of most advanced required tech]  x1 regular, x2 National, x4 Group, x6 World wonder (x8 Projects)
+   check below uses gridX of the *effective* gate (max of PrereqTech / TechTypes / special-building tech / religion tech / GOM tech), Earth buildable only
+   REG x1           n=2565  exact match to rule: 2360 (92%)   ratio iCost/base: p25=1.00 median=1.00 p75=1.00   most common ratios: 1.00x:2360, 2.00x:60, 1.24x:10, 1.21x:6, 1.40x:5
+   NW x2            n= 202  exact match to rule: 184 (91%)   ratio iCost/base: p25=2.00 median=2.00 p75=2.00   most common ratios: 2.00x:184, 2.16x:2, 2.33x:2, 2.14x:2, 4.01x:1
+   WW group x4      n=  59  exact match to rule: 59 (100%)   ratio iCost/base: p25=4.00 median=4.00 p75=4.00   most common ratios: 4.00x:59
+   WW great x6      n= 427  exact match to rule: 414 (97%)   ratio iCost/base: p25=6.00 median=6.00 p75=6.00   most common ratios: 6.00x:414, 9.75x:3, 16.81x:1, 13.63x:1, 6.99x:1
+   WW culture (x?)  n= 404  exact match to rule: n/a   ratio iCost/base: p25=6.00 median=6.00 p75=6.00   most common ratios: 6.00x:403, 8.07x:1
+
+   base cost by gridX (index = iGridX 0..160):
+     x=  0..  9: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50
+     x= 10.. 19: 56, 62, 68, 74, 80, 86, 92, 98, 104, 111
+     x= 20.. 29: 118, 125, 132, 139, 146, 153, 160, 168, 176, 184
+     x= 30.. 39: 192, 200, 208, 216, 225, 234, 243, 252, 261, 270
+     x= 40.. 49: 280, 290, 300, 310, 320, 332, 344, 356, 368, 380
+     x= 50.. 59: 395, 410, 425, 440, 455, 475, 495, 515, 535, 555
+     x= 60.. 69: 580, 605, 630, 655, 680, 710, 740, 770, 800, 830
+     x= 70.. 79: 870, 910, 950, 990, 1030, 1080, 1130, 1180, 1230, 1280
+     x= 80.. 89: 1345, 1410, 1475, 1540, 1605, 1685, 1765, 1845, 1925, 2005
+     x= 90.. 99: 2105, 2205, 2305, 2405, 2505, 2625, 2745, 2865, 2985, 3105
+     x=100..109: 3245, 3385, 3525, 3665, 3805, 3975, 4145, 4315, 4485, 4655
+     x=110..119: 4855, 5055, 5255, 5455, 5655, 5905, 6155, 6405, 6655, 6905
+     x=120..129: 7205, 7505, 7805, 8105, 8405, 8755, 9105, 9455, 9805, 10155
+     x=130..139: 10555, 10955, 11355, 11755, 12155, 12655, 13155, 13655, 14155, 14655
+     x=140..149: 15255, 15855, 16455, 17055, 17655, 18355, 19055, 19755, 20455, 21155
+     x=150..159: 21955, 22755, 23555, 24355, 25155, 26055, 26955, 27855, 28755, 29655
+     x=160..160: 30655

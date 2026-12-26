@@ -1,0 +1,28 @@
+C2C_Sol.py revision 3 against revision 2 - offline proof, 2026-11-13 (author-AY)
+
+Jobs: jobs_cross.txt (34 maps: all 8 world sizes x 3 Earth options, other climates and sea levels, worst-case starts),
+run with this folder's harness (unchanged copies of revision 2's) in a scratch copy (run_py24.ps1 refuses paths with
+an apostrophe). The emulator's NaturalWonders module is a stub that places nothing.
+
+1. revision 3, HzAtlas absent, Python 3.11.7 host:
+   34 jobs, 34 runs written, 0 exceptions, 145.4 s
+   vs ..\..\v2\proofs\out_cross_py3.txt (revision 2, stored):            byte-identical (360,392 bytes)
+2. revision 3, HzAtlas absent, the game's python24.dll (2.4.1):
+   PyRun_SimpleString returned 0 after 297 s
+   vs ..\..\v2\proofs\out_cross_py24.txt (revision 2, stored):           byte-identical (360,397 bytes)
+   compare_runs.py (python24.dll vs Python 3, revision 3):               IDENTICAL: every line of every run is the same
+3. revision 3, HzAtlas IMPORTABLE (staging\AY\Python\Contrib\HzAtlas.py next to the harness; it was imported - its
+   .pyc was written), Python 3.11.7 host:
+   34 jobs, 34 runs written, 0 exceptions, 145.1 s
+   vs ..\..\v2\proofs\out_cross_py3.txt (revision 2, stored):            byte-identical (360,392 bytes)
+   (deferEarthWonders() set the switch, the stubbed natural-wonder pass never used it, placeDeferredEarth() placed
+   nothing and cleared it.)
+
+Script diff: diff_v2_v3.txt - the two guarded HzAtlas blocks in afterGeneration and the revision number in the header
+comment. Nothing else.
+
+What this does NOT show: the deferred Earth placement itself (the emulator places no natural wonders). That is tested
+with fake engine objects in HorizonsDev\staging\AY\_work\py_check\stub_test_ay.py section 14 (a map whose water is all
+tropical during generation: revision 2 cannot place the Maelstrom or the Twelve Apostles, revision 3 places both after
+the climate fix and every water wonder stands on water of a zone it lists), and must be confirmed in the game
+(staging\AY\TESTPLAN.md section 1b).

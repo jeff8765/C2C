@@ -1,0 +1,120 @@
+era MEDIEVAL columns 48-60, round-11 columns [59, 60]
+free clean cells: 49:19 52:1 56:11,13 58:1,5,15,17,19 59:1,3,5,7,11,13,15,17,19 60:1,3,5,7,11,13,15,17,19
+-- sources (x y name type) within 8 of x=59
+   51  5 Pilgrimage                         TECH_HZ_PILGRIMAGE (r7)
+   51  7 Alchemy                            TECH_ALCHEMY
+   51  9 Mine Drainage                      TECH_HZ_MINE_DRAINAGE (r8)
+   51 11 Architecture                       TECH_ARCHITECTURE
+   51 13 Common Law                         TECH_HZ_COMMON_LAW (r7)
+   51 15 Windmills                          TECH_WINDMILLS
+   51 17 Crop Rotation                      TECH_CROP_ROTATION
+   51 19 Yeomanry                           TECH_YEOMANRY
+   52  3 Rat Catching                       TECH_RAT_CATCHING
+   52  5 Infirmaries                        TECH_HZ_INFIRMARIES (r7)
+   52  9 Stained Glass                      TECH_STAINED_GLASS
+   52 11 Optics                             TECH_OPTICS
+   52 13 Guilds                             TECH_GUILDS
+   52 15 Agricultural Tools                 TECH_AGRICULTURAL_TOOLS
+   52 17 Usury                              TECH_USURY
+   52 19 Heraldry                           TECH_HERALDRY
+   53  1 Merchant Inns                      TECH_HZ_MERCHANT_INNS (r8)
+   53  5 Mystery Plays                      TECH_HZ_MYSTERY_PLAYS (r8)
+   53  7 Distillation                       TECH_HZ_DISTILLATION (r7)
+   53  9 Monasticism                        TECH_HZ_MONASTICISM (r7)
+   53 13 Spinning Wheel                     TECH_HZ_SPINNING_WHEEL (r7)
+   54  1 Scholasticism                      TECH_HZ_SCHOLASTICISM (r8)
+   54  3 Plague Medicine                    TECH_PLAGUE_MEDICINE
+   54  5 Invention                          TECH_INVENTION
+   54  7 Polyphony                          TECH_HZ_POLYPHONY (r7)
+   54 11 Commercial Whaling                 TECH_COMMERCIAL_WHALING
+   54 13 Paper                              TECH_PAPER
+   54 15 Rain Gauges                        TECH_HZ_RAIN_GAUGES (r8)
+   54 17 Martial Arts                       TECH_MARTIAL_ARTS
+   54 19 Armor Crafting                     TECH_ARMOR_CRAFTING
+   55  1 Clockworks                         TECH_CLOCKWORKS
+   55  3 Armored Cavalry                    TECH_ARMORED_CAVALRY
+   55  7 Torture                            TECH_TORTURE
+   55  9 Woodblock Printing                 TECH_HZ_WOODBLOCK_PRINTING (r7)
+   55 11 Perspective                        TECH_PERSPECTIVE
+   55 13 Cartography                        TECH_CARTOGRAPHY
+   55 15 Charters                           TECH_CHARTERS
+   55 17 Bills of Exchange                  TECH_HZ_BILLS_OF_EXCHANGE (r7)
+   55 19 Crucible Steel                     TECH_CRUCIBLE_STEEL
+   56  1 Landscape Painting                 TECH_HZ_LANDSCAPE_PAINTING (r8)
+   56  3 Chivalry                           TECH_CHIVALRY
+   56  5 Mountaineering                     TECH_MOUNTAINEERING
+   56  7 Warrants and Decrees               TECH_WARRANTS_AND_DECREES
+   56  9 Education                          TECH_EDUCATION
+   56 15 Parliaments                        TECH_PARLIAMENTS
+   56 17 Banking                            TECH_BANKING
+   56 19 Coal Mining                        TECH_COAL_MINING
+   57  3 Tournaments                        TECH_TOURNAMENTS
+   57  5 Compass                            TECH_COMPASS
+   57  7 Acoustics                          TECH_ACOUSTICS
+   57  9 Anatomy                            TECH_ANATOMY
+   57 11 Algebra                            TECH_ALGEBRA
+   57 13 Sugar Refining                     TECH_HZ_SUGAR_REFINING (r7)
+   57 15 Chancery                           TECH_HZ_CHANCERY (r8)
+   57 17 Translation Movement               TECH_HZ_TRANSLATION_MOVEMENT (r8)
+   57 19 Mineral Acids                      TECH_HZ_MINERAL_ACIDS (r8)
+   58  3 Castle Building                    TECH_HZ_CASTLE_BUILDING (r8)
+   58  7 Quarantine                         TECH_HZ_QUARANTINE (r8)
+   58 11 Playing Cards                      TECH_HZ_PLAYING_CARDS (r8)
+   58 13 Cryptanalysis                      TECH_HZ_CRYPTANALYSIS (r8)
+-- dependents (x name type ands) in 61-78
+   62 Printing Press                     TECH_PRINTING_PRESS                  ands 0
+   62 Gunpowder                          TECH_GUNPOWDER                       ands 2
+   62 Humanism                           TECH_HUMANISM                        ands 0
+   62 Astrolabe                          TECH_ASTROLABE                       ands 2
+   62 Oil Painting                       TECH_OIL_PAINTING                    ands 0
+   63 Leadership                         TECH_LEADERSHIP                      ands 0
+   63 Matchlock                          TECH_MATCHLOCK                       ands 0
+   63 Metallurgy                         TECH_METALLURGY                      ands 2
+   63 Political Philosophy               TECH_POLITICAL_PHILOSOPHY            ands 4
+   63 Astronomy                          TECH_ASTRONOMY                       ands 1
+   63 Free Artistry                      TECH_FREE_ARTISTRY                   ands 3
+   64 Battlefield Medicine               TECH_BATTLEFIELD_MEDICINE            ands 1
+   64 Dueling                            TECH_DUELING                         ands 1
+   64 Naval Cannon                       TECH_NAVAL_CANNON                    ands 0
+   64 Divine Right                       TECH_DIVINE_RIGHT                    ands 2
+   64 Jurisprudence                      TECH_JURISPRUDENCE                   ands 0
+   64 Navigation                         TECH_NAVIGATION                      ands 1
+   64 Colonialism                        TECH_COLONIALISM                     ands 4
+   64 Weather Forecasting                TECH_WEATHER_FORECASTING             ands 3
+   66 Team Sports                        TECH_TEAM_SPORTS                     ands 2
+   66 Flintlock                          TECH_FLINTLOCK                       ands 2
+   66 Critical Thought                   TECH_CRITICAL_THOUGHT                ands 2
+   66 Heliocentrism                      TECH_HELIOCENTRISM                   ands 0
+   66 Mercantilism                       TECH_MERCANTILISM                    ands 4
+   66 Corporation                        TECH_CORPORATION                     ands 2
+   67 Cavalry Tactics                    TECH_CAVALRY_TACTICS                 ands 2
+   67 Naval Tactics                      TECH_NAVAL_TACTICS                   ands 2
+   67 Social Contract                    TECH_SOCIAL_CONTRACT                 ands 1
+   67 Scientific Method                  TECH_SCIENTIFIC_METHOD               ands 2
+   67 Patent Rights                      TECH_PATENT_RIGHTS                   ands 0
+   67 Stock Brokering                    TECH_STOCK_BROKERING                 ands 1
+   69 Explosives                         TECH_EXPLOSIVES                      ands 1
+   69 Enlightenment                      TECH_ENLIGHTENMENT                   ands 3
+   69 Chemistry                          TECH_CHEMISTRY                       ands 1
+   69 Calculus                           TECH_CALCULUS                        ands 0
+   69 Microbiology                       TECH_MICROBIOLOGY                    ands 1
+   70 Mine Warfare                       TECH_MINE_WARFARE                    ands 0
+   70 Biology                            TECH_BIOLOGY                         ands 2
+   70 Liberalism                         TECH_LIBERALISM                      ands 1
+   70 Geology                            TECH_GEOLOGY                         ands 1
+   70 Physics                            TECH_PHYSICS                         ands 3
+   71 Elixirs and Tonics                 TECH_ELIXIRS_AND_TONICS              ands 0
+   71 Zoology                            TECH_ZOOLOGY                         ands 0
+   71 Botany                             TECH_BOTANY                          ands 2
+   71 Economics                          TECH_ECONOMICS                       ands 2
+   71 Constitution                       TECH_CONSTITUTION                    ands 0
+   71 Archeology                         TECH_ARCHEOLOGY                      ands 3
+   71 Rifling                            TECH_RIFLING                         ands 1
+   71 Sextant                            TECH_SEXTANT                         ands 2
+   72 Paleontology                       TECH_PALEONTOLOGY                    ands 2
+   72 Replaceable Parts                  TECH_REPLACEABLE_PARTS               ands 0
+   72 Nationalism                        TECH_NATIONALISM                     ands 2
+   72 Hot Air Balloon                    TECH_HOT_AIR_BALLOON                 ands 1
+   73 Representative Democracy           TECH_REPRESENTATIVE_DEMOCRACY        ands 1
+   73 Military Tradition                 TECH_MILITARY_TRADITION              ands 1
+   73 Grand War                          TECH_GRAND_WAR                       ands 1

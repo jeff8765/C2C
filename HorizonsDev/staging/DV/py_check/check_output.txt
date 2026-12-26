@@ -1,0 +1,162 @@
+== 1. blocks in Modules\Horizons\Horizons_DV_CIV4UnitInfos.xml
+  ok    UNIT_HZ_SEEDSHIP_LALANDE_21185 has exactly one Action
+  ok    UNIT_HZ_SEEDSHIP_LALANDE_21185: the Action has one outcome
+  ok    UNIT_HZ_SEEDSHIP_LALANDE_21185: Outcome has PythonName and Python
+  ok    UNIT_HZ_SEEDSHIP_LALANDE_21185: code starts on its own line and </Python> stands on its own line
+  ok    UNIT_HZ_SEEDSHIP_LALANDE_21185: XML indentation is 8 tabs, no spaces
+  ok    UNIT_HZ_SEEDSHIP_GLIESE_1061 has exactly one Action
+  ok    UNIT_HZ_SEEDSHIP_GLIESE_1061: the Action has one outcome
+  ok    UNIT_HZ_SEEDSHIP_GLIESE_1061: Outcome has PythonName and Python
+  ok    UNIT_HZ_SEEDSHIP_GLIESE_1061: code starts on its own line and </Python> stands on its own line
+  ok    UNIT_HZ_SEEDSHIP_GLIESE_1061: XML indentation is 8 tabs, no spaces
+  ok    UNIT_HZ_SEEDSHIP_LUYTENS_STAR has exactly one Action
+  ok    UNIT_HZ_SEEDSHIP_LUYTENS_STAR: the Action has one outcome
+  ok    UNIT_HZ_SEEDSHIP_LUYTENS_STAR: Outcome has PythonName and Python
+  ok    UNIT_HZ_SEEDSHIP_LUYTENS_STAR: code starts on its own line and </Python> stands on its own line
+  ok    UNIT_HZ_SEEDSHIP_LUYTENS_STAR: XML indentation is 8 tabs, no spaces
+  ok    UNIT_HZ_SEEDSHIP_WOLF_1061 has exactly one Action
+  ok    UNIT_HZ_SEEDSHIP_WOLF_1061: the Action has one outcome
+  ok    UNIT_HZ_SEEDSHIP_WOLF_1061: Outcome has PythonName and Python
+  ok    UNIT_HZ_SEEDSHIP_WOLF_1061: code starts on its own line and </Python> stands on its own line
+  ok    UNIT_HZ_SEEDSHIP_WOLF_1061: XML indentation is 8 tabs, no spaces
+  ok    UNIT_HZ_SEEDSHIP_GLIESE_1002 has exactly one Action
+  ok    UNIT_HZ_SEEDSHIP_GLIESE_1002: the Action has one outcome
+  ok    UNIT_HZ_SEEDSHIP_GLIESE_1002: Outcome has PythonName and Python
+  ok    UNIT_HZ_SEEDSHIP_GLIESE_1002: code starts on its own line and </Python> stands on its own line
+  ok    UNIT_HZ_SEEDSHIP_GLIESE_1002: XML indentation is 8 tabs, no spaces
+  ok    UNIT_HZ_SEEDSHIP_TRAPPIST_1 has exactly one Action
+  ok    UNIT_HZ_SEEDSHIP_TRAPPIST_1: the Action has one outcome
+  ok    UNIT_HZ_SEEDSHIP_TRAPPIST_1: Outcome has PythonName and Python
+  ok    UNIT_HZ_SEEDSHIP_TRAPPIST_1: code starts on its own line and </Python> stands on its own line
+  ok    UNIT_HZ_SEEDSHIP_TRAPPIST_1: XML indentation is 8 tabs, no spaces
+  ok    six blocks with six different PythonNames
+  ok    HzDvDepartLalande21185: block of UNIT_HZ_SEEDSHIP_LALANDE_21185 equals py_check/HzDvDepartLalande21185.py (57 lines)
+  ok    HzDvDepartGliese1061: block of UNIT_HZ_SEEDSHIP_GLIESE_1061 equals py_check/HzDvDepartGliese1061.py (57 lines)
+  ok    HzDvDepartLuytensStar: block of UNIT_HZ_SEEDSHIP_LUYTENS_STAR equals py_check/HzDvDepartLuytensStar.py (57 lines)
+  ok    HzDvDepartWolf1061: block of UNIT_HZ_SEEDSHIP_WOLF_1061 equals py_check/HzDvDepartWolf1061.py (57 lines)
+  ok    HzDvDepartGliese1002: block of UNIT_HZ_SEEDSHIP_GLIESE_1002 equals py_check/HzDvDepartGliese1002.py (57 lines)
+  ok    HzDvDepartTrappist1: block of UNIT_HZ_SEEDSHIP_TRAPPIST_1 equals py_check/HzDvDepartTrappist1.py (57 lines)
+  ok    HzDvDepartLalande21185: module name is free (no Assets/Python file, no standard module, no live or staged PythonName)
+  ok    HzDvDepartGliese1061: module name is free (no Assets/Python file, no standard module, no live or staged PythonName)
+  ok    HzDvDepartLuytensStar: module name is free (no Assets/Python file, no standard module, no live or staged PythonName)
+  ok    HzDvDepartWolf1061: module name is free (no Assets/Python file, no standard module, no live or staged PythonName)
+  ok    HzDvDepartGliese1002: module name is free (no Assets/Python file, no standard module, no live or staged PythonName)
+  ok    HzDvDepartTrappist1: module name is free (no Assets/Python file, no standard module, no live or staged PythonName)
+
+== 2. Python 2.4 screen
+  ok    HzDvDepartLalande21185: nothing newer than Python 2.4, XML-safe, tab-indented, guarded
+  ok    HzDvDepartGliese1061: nothing newer than Python 2.4, XML-safe, tab-indented, guarded
+  ok    HzDvDepartLuytensStar: nothing newer than Python 2.4, XML-safe, tab-indented, guarded
+  ok    HzDvDepartWolf1061: nothing newer than Python 2.4, XML-safe, tab-indented, guarded
+  ok    HzDvDepartGliese1002: nothing newer than Python 2.4, XML-safe, tab-indented, guarded
+  ok    HzDvDepartTrappist1: nothing newer than Python 2.4, XML-safe, tab-indented, guarded
+
+== 3. API calls against the DLL binding tables (receiver class inferred, argument count from the C++ declaration)
+  ok    CyInterface().addMessage: 64 live calls in Assets/Python, all with 12 arguments (BarbarianCiv.py, CaptureSlaves.py, CvOutcomeInterface.py, CvRandomEventInterface.py, DynamicCivNames.py, Revolution.py)
+  ok    live precedent for None as sound and icon and an int colour from getInfoTypeForString("COLOR_HIGHLIGHT_TEXT"): DynamicCivNames.py
+  ok    CyTranslator().getText(key, (args)): 458 live calls of that shape in Assets/Python (CyTranslator is bound by the exe)
+  ok    HzDvDepartLalande21185: every call exists in the DLL on that class with that many arguments
+  ok    HzDvDepartGliese1061: every call exists in the DLL on that class with that many arguments
+  ok    HzDvDepartLuytensStar: every call exists in the DLL on that class with that many arguments
+  ok    HzDvDepartWolf1061: every call exists in the DLL on that class with that many arguments
+  ok    HzDvDepartGliese1002: every call exists in the DLL on that class with that many arguments
+  ok    HzDvDepartTrappist1: every call exists in the DLL on that class with that many arguments
+  calls used: CvGameSpeedInfo.getSpeedPercent/0, CyCity.changeHappinessTimer/1, CyCity.changeHasBuilding/2, CyCity.changePopulation/1, CyCity.getFood/0, CyCity.getName/0, CyCity.getOwner/0, CyCity.getPopulation/0, CyCity.getX/0, CyCity.getY/0, CyCity.growthThreshold/0, CyCity.hasBuilding/1, CyCity.isDisorder/0, CyCity.isOccupation/0, CyCity.setFood/1, CyGame.getGameSpeedType/0, CyGlobalContext.getGame/0, CyGlobalContext.getGameSpeedInfo/1, CyGlobalContext.getInfoTypeForString/1, CyGlobalContext.getMAX_PC_PLAYERS/0, CyGlobalContext.getPlayer/1, CyInterface.addMessage/12, CyPlayer.getCivilizationAdjective/1, CyPlayer.isAlive/0, CyPlot.getPlotCity/0, CyTranslator.getText/2, CyUnit.getOwner/0
+  ok    the civilization adjective and the city name come back as std::wstring (= unicode): the message is concatenated from unicode only
+
+== 4. Action / Outcome structure and the numbers inside the Python
+  ok    UNIT_HZ_SEEDSHIP_LALANDE_21185 is the ship of the design in this position
+  ok    LALANDE_21185: MISSION_HZ_DEPART, no bKill anywhere (the Action's default kill consumes the ship once), no gold cost
+  ok    LALANDE_21185: OUTCOME_HZ_SEEDSHIP_DEPART, chance 100, native culture Adapt(ADAPT_DEFAULT, 6000) to the city it stands in, nothing else native
+  ok    LALANDE_21185: Python constants = design (10 citizens leave, 100 stay, both tested in isPossible AND doOutcome; hall BUILDING_HZ_DEPARTURE_LALANDE_21185; 20 happy turns)
+  ok    LALANDE_21185: own city only, not in disorder or occupation, Worldship Yard present; the hall is never added twice
+  ok    LALANDE_21185: the food store is capped at half the growth threshold AFTER the population change (the threshold of the smaller city)
+  ok    LALANDE_21185: news to every other living civilization: "...tr.getText('TXT_KEY_HZ_DV_DEPARTURE_NEWS', (gc.getPlayer(iOw"
+  ok    LALANDE_21185: iMaxGlobalInstances 1 directly after Type (the world limit counts units ever created)
+  ok    LALANDE_21185: UNITAI_MERCHANT only (AI_unitValue 0: the AI never trains it), no combat, no Capture (a defeated ship is destroyed), not in advanced start
+  ok    UNIT_HZ_SEEDSHIP_GLIESE_1061 is the ship of the design in this position
+  ok    GLIESE_1061: MISSION_HZ_DEPART, no bKill anywhere (the Action's default kill consumes the ship once), no gold cost
+  ok    GLIESE_1061: OUTCOME_HZ_SEEDSHIP_DEPART, chance 100, native culture Adapt(ADAPT_DEFAULT, 7000) to the city it stands in, nothing else native
+  ok    GLIESE_1061: Python constants = design (12 citizens leave, 100 stay, both tested in isPossible AND doOutcome; hall BUILDING_HZ_DEPARTURE_GLIESE_1061; 20 happy turns)
+  ok    GLIESE_1061: own city only, not in disorder or occupation, Worldship Yard present; the hall is never added twice
+  ok    GLIESE_1061: the food store is capped at half the growth threshold AFTER the population change (the threshold of the smaller city)
+  ok    GLIESE_1061: news to every other living civilization: "...tr.getText('TXT_KEY_HZ_DV_DEPARTURE_NEWS', (gc.getPlayer(iOw"
+  ok    GLIESE_1061: iMaxGlobalInstances 1 directly after Type (the world limit counts units ever created)
+  ok    GLIESE_1061: UNITAI_MERCHANT only (AI_unitValue 0: the AI never trains it), no combat, no Capture (a defeated ship is destroyed), not in advanced start
+  ok    UNIT_HZ_SEEDSHIP_LUYTENS_STAR is the ship of the design in this position
+  ok    LUYTENS_STAR: MISSION_HZ_DEPART, no bKill anywhere (the Action's default kill consumes the ship once), no gold cost
+  ok    LUYTENS_STAR: OUTCOME_HZ_SEEDSHIP_DEPART, chance 100, native culture Adapt(ADAPT_DEFAULT, 8000) to the city it stands in, nothing else native
+  ok    LUYTENS_STAR: Python constants = design (12 citizens leave, 100 stay, both tested in isPossible AND doOutcome; hall BUILDING_HZ_DEPARTURE_LUYTENS_STAR; 20 happy turns)
+  ok    LUYTENS_STAR: own city only, not in disorder or occupation, Worldship Yard present; the hall is never added twice
+  ok    LUYTENS_STAR: the food store is capped at half the growth threshold AFTER the population change (the threshold of the smaller city)
+  ok    LUYTENS_STAR: news to every other living civilization: "...tr.getText('TXT_KEY_HZ_DV_DEPARTURE_NEWS', (gc.getPlayer(iOw"
+  ok    LUYTENS_STAR: iMaxGlobalInstances 1 directly after Type (the world limit counts units ever created)
+  ok    LUYTENS_STAR: UNITAI_MERCHANT only (AI_unitValue 0: the AI never trains it), no combat, no Capture (a defeated ship is destroyed), not in advanced start
+  ok    UNIT_HZ_SEEDSHIP_WOLF_1061 is the ship of the design in this position
+  ok    WOLF_1061: MISSION_HZ_DEPART, no bKill anywhere (the Action's default kill consumes the ship once), no gold cost
+  ok    WOLF_1061: OUTCOME_HZ_SEEDSHIP_DEPART, chance 100, native culture Adapt(ADAPT_DEFAULT, 9000) to the city it stands in, nothing else native
+  ok    WOLF_1061: Python constants = design (14 citizens leave, 100 stay, both tested in isPossible AND doOutcome; hall BUILDING_HZ_DEPARTURE_WOLF_1061; 20 happy turns)
+  ok    WOLF_1061: own city only, not in disorder or occupation, Worldship Yard present; the hall is never added twice
+  ok    WOLF_1061: the food store is capped at half the growth threshold AFTER the population change (the threshold of the smaller city)
+  ok    WOLF_1061: news to every other living civilization: "...tr.getText('TXT_KEY_HZ_DV_DEPARTURE_NEWS', (gc.getPlayer(iOw"
+  ok    WOLF_1061: iMaxGlobalInstances 1 directly after Type (the world limit counts units ever created)
+  ok    WOLF_1061: UNITAI_MERCHANT only (AI_unitValue 0: the AI never trains it), no combat, no Capture (a defeated ship is destroyed), not in advanced start
+  ok    UNIT_HZ_SEEDSHIP_GLIESE_1002 is the ship of the design in this position
+  ok    GLIESE_1002: MISSION_HZ_DEPART, no bKill anywhere (the Action's default kill consumes the ship once), no gold cost
+  ok    GLIESE_1002: OUTCOME_HZ_SEEDSHIP_DEPART, chance 100, native culture Adapt(ADAPT_DEFAULT, 10000) to the city it stands in, nothing else native
+  ok    GLIESE_1002: Python constants = design (16 citizens leave, 100 stay, both tested in isPossible AND doOutcome; hall BUILDING_HZ_DEPARTURE_GLIESE_1002; 20 happy turns)
+  ok    GLIESE_1002: own city only, not in disorder or occupation, Worldship Yard present; the hall is never added twice
+  ok    GLIESE_1002: the food store is capped at half the growth threshold AFTER the population change (the threshold of the smaller city)
+  ok    GLIESE_1002: news to every other living civilization: "...tr.getText('TXT_KEY_HZ_DV_DEPARTURE_NEWS', (gc.getPlayer(iOw"
+  ok    GLIESE_1002: iMaxGlobalInstances 1 directly after Type (the world limit counts units ever created)
+  ok    GLIESE_1002: UNITAI_MERCHANT only (AI_unitValue 0: the AI never trains it), no combat, no Capture (a defeated ship is destroyed), not in advanced start
+  ok    UNIT_HZ_SEEDSHIP_TRAPPIST_1 is the ship of the design in this position
+  ok    TRAPPIST_1: MISSION_HZ_DEPART, no bKill anywhere (the Action's default kill consumes the ship once), no gold cost
+  ok    TRAPPIST_1: OUTCOME_HZ_SEEDSHIP_DEPART, chance 100, native culture Adapt(ADAPT_DEFAULT, 11000) to the city it stands in, nothing else native
+  ok    TRAPPIST_1: Python constants = design (18 citizens leave, 100 stay, both tested in isPossible AND doOutcome; hall BUILDING_HZ_DEPARTURE_TRAPPIST_1; 20 happy turns)
+  ok    TRAPPIST_1: own city only, not in disorder or occupation, Worldship Yard present; the hall is never added twice
+  ok    TRAPPIST_1: the food store is capped at half the growth threshold AFTER the population change (the threshold of the smaller city)
+  ok    TRAPPIST_1: news to every other living civilization: "...tr.getText('TXT_KEY_HZ_DV_DEPARTURE_NEWS', (gc.getPlayer(iOw"
+  ok    TRAPPIST_1: iMaxGlobalInstances 1 directly after Type (the world limit counts units ever created)
+  ok    TRAPPIST_1: UNITAI_MERCHANT only (AI_unitValue 0: the AI never trains it), no combat, no Capture (a defeated ship is destroyed), not in advanced start
+  ok    CvPlayerAI::AI_unitValue: UNITAI_MERCHANT leaves bValid false -> value 0 (the AI never trains a seedship)
+  ok    AI_outcomeMission is called only from AI_workerMove and AI_subduedAnimalMove (an AI never departs): CvUnitAI.cpp:AI_subduedAnimalMove, CvUnitAI.cpp:AI_workerMove
+  ok    CvCity::changePopulation = setPopulation(pop + n) with no lower clamp: the Python keeps the city at 100 or more itself
+  ok    CvCityAI::AI_assignWorkingPlots removes the worst citizens until the work force fits the new population (worked plots and specialists of the departed)
+  ok    the stub fills the very news text of the text file: The %s1_civ_adjective %s2_ship has departed from %s3_city with %d4_cit
+
+== 5. stub test (fake unit / plot / city / player / game / interface objects)
+  ok    Python 3 run: RESULT: all 297 checks ok
+  host: embedded interpreter: Python 2.4.1 (#65, Mar 30 2005, 09:13:57) [MSC v.1310 32 bit (Intel)]
+  host: PyRun_SimpleString returned 0
+  ok    game's python24.dll run: RESULT: all 297 checks ok
+  ok    that run really was Python 2.4: interpreter: Python 2.4.1
+  ok    Python 2.4 and Python 3 result files are identical apart from the interpreter line
+
+-- stub test output (python24.dll), "ok" lines summarised per block --
+interpreter: Python 2.4.1
+
+== HzDvDepartLalande21185 (Seedship Lalande 21185: 10 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_LALANDE_21185)
+      (49 ok)
+
+== HzDvDepartGliese1061 (Seedship Gliese 1061: 12 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_GLIESE_1061)
+      (49 ok)
+
+== HzDvDepartLuytensStar (Seedship Luyten's Star: 12 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_LUYTENS_STAR)
+      (49 ok)
+
+== HzDvDepartWolf1061 (Seedship Wolf 1061: 14 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_WOLF_1061)
+      (49 ok)
+
+== HzDvDepartGliese1002 (Seedship Gliese 1002: 16 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_GLIESE_1002)
+      (49 ok)
+
+== HzDvDepartTrappist1 (Seedship TRAPPIST-1: 18 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_TRAPPIST_1)
+      (49 ok)
+
+== all six seedships in one city of 170 (the DLL re-runs isPossible for every unit before it executes)
+      (3 ok)
+
+RESULT: all 297 checks ok
+
+CHECK RESULT: all checks passed

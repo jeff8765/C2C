@@ -1,0 +1,5 @@
+﻿save       FAIL  18 digest lines, 378 city rows - first difference: FP t3311 player=0 hash=1a6ca29b cities=161 units=0 gold=1312323368 pop=11151 research=699 rates=665448/3260834/561734/270992291 | FP t3311 player=0 hash=169128f0 cities=161 units=0 gold=1312323368 pop=11151 research=699 rates=665448/3260834/561734/270992291
+roundtrip  PASS  save written by rebuilt8-e1, loaded by rebuilt7g
+det1       FAIL  not all of 60 turns identical - first difference: T 380 players=14 cities=6 units=48 pop=6 gold=981 score=728 fp=131694d5 | T 380 players=14 cities=6 units=48 pop=6 gold=1031 score=728 fp=23f74f28
+det2       FAIL  not all of 50 turns identical - first difference: T 740 players=14 cities=7 units=186 pop=16 gold=80099 score=2917 fp=1a3422dd | T 740 players=14 cities=7 units=203 pop=16 gold=80684 score=2917 fp=04566143
+NOT ALL PASS

@@ -1,0 +1,79 @@
+--- a/PrivateMaps/C2C_Sol.py
++++ b/PrivateMaps/C2C_Sol.py
+@@ -86,6 +86,7 @@
+ R_CIS_W = 0.18		# cislunar ring width beyond the Earth disc
+ R_TNO = 1.25		# beyond this, transneptunian space
+ OCEAN_RIM = 0.92	# innermost fraction of the Earth disc that stays land-capable
++ICE_MIN_PLOTS = 1.25	# Uranus/Neptune disc radius never drops below this many plots
+ 
+ class SolGeometry:
+ 	def __init__(self):
+@@ -98,6 +99,15 @@
+ 		self.ry = self.H / 2.0
+ 		self.rEarth = earthRadius()
+ 		self.rCis = self.rEarth + R_CIS_W
++		# The grid is square and norm() is ~1.0 at the middle of each edge, so
++		# anything placed farther out than that only exists in the four corners
++		# (norm reaches ~1.40 on the diagonals). A body at dist > 1 is inside the
++		# grid only if |cos(angle)| * dist and |sin(angle)| * dist both stay below
++		# 1 - radius, i.e. only close to a diagonal. Uranus (was 250 deg) and
++		# Neptune (was 65 deg) fell below / above the grid and never got a plot;
++		# they now sit on the two free diagonals (SW and NE corners), Jupiter and
++		# Saturn keep the NW and SE corners.
++		rIce = max(0.034, ICE_MIN_PLOTS / self.rx)
+ 		# bodies: (name, angle_deg, dist, radius)
+ 		self.bodies = [
+ 			("MOON",    50.0, self.rEarth + R_CIS_W * 0.55, 0.048),
+@@ -107,8 +117,8 @@
+ 			("MARS",    15.0, 0.88, 0.052),
+ 			("JUPITER",135.0, 1.12, 0.055),
+ 			("SATURN", 305.0, 1.17, 0.050),
+-			("URANUS", 250.0, 1.24, 0.034),
+-			("NEPTUNE", 65.0, 1.26, 0.034),
++			("URANUS", 225.0, 1.24, rIce),
++			("NEPTUNE", 45.0, 1.26, rIce),
+ 		]
+ 
+ 	def norm(self, x, y):
+@@ -218,6 +228,8 @@
+ 			"URANUS":  (T("TERRAIN_URANUS"),  [T("TERRAIN_UMBRIEL")]),
+ 			"NEPTUNE": (T("TERRAIN_NEPTUNE"), [T("TERRAIN_TRITON")]),
+ 		}
++		# plots handed to the ice giants: name -> [(fRel, plot index)], see seatIceGiants
++		self.icePlots = {"URANUS": [], "NEPTUNE": []}
+ 
+ 	def pick(self, mix, x, y):
+ 		roll = self.mapRand.get(100, "Sol body terrain")
+@@ -261,6 +273,8 @@
+ 				return self.pick(self.marsMix, iX, iY)
+ 			if name in self.jovian:
+ 				(tGas, moons) = self.jovian[name]
++				if name in self.icePlots:
++					self.icePlots[name].append((fRel, iY * self.iWidth + iX))
+ 				# sprinkle this gas giant's moons around its rim
+ 				if fRel > 0.62 and self.mapRand.get(100, "Sol moon") < 30:
+ 					return moons[self.mapRand.get(len(moons), "Sol moon pick")]
+@@ -287,7 +301,23 @@
+ 			for y in range(self.iHeight):
+ 				iI = y * self.iWidth + x
+ 				terrainData[iI] = self.generateTerrainAtPlot(x, y)
++		self.seatIceGiants(terrainData)
+ 		return terrainData
++
++	def seatIceGiants(self, terrainData):
++		# Uranus and Neptune are small and a moon is only a 30% roll per rim plot,
++		# so do not leave them to the dice: the plot nearest the disc centre is
++		# always the planet, the plot farthest out is always its moon (Umbriel /
++		# Triton). Nothing else is touched.
++		for name in self.icePlots.keys():
++			plots = self.icePlots[name]
++			if len(plots) == 0:
++				continue
++			plots.sort()
++			(tGas, moons) = self.jovian[name]
++			terrainData[plots[0][1]] = tGas
++			if len(plots) > 1:
++				terrainData[plots[-1][1]] = moons[0]
+ 
+ def generateTerrainTypes():
+ 	NiTextOut("Generating Terrain (Python Sol) ...")

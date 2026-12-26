@@ -1,0 +1,4 @@
+type	kind	old_tech	new_tech	why
+BUILDING_FACTORY_DYE	building	TECH_ASSEMBLY_LINE	TECH_HZ_SYNTHETIC_DYES	The industrial dye factory IS the synthetic-dye industry (coal-tar dyes made in a powered factory). rehome_check.py: VERDICT SAFE-SAME (column 65 -> 65, nothing stranded).
+BUILDING_FACTORY_NYLON	building	TECH_POLYMERIZATION	TECH_HZ_SYNTHETIC_FIBERS	Nylon is the first fully synthetic fibre, the subject of the technology. rehome_check.py: VERDICT SAFE-LATER (column 66 -> 79, nothing stranded; BONUS_NYLON then usable from column 79).
+BUILDING_FACTORY_KEVLAR	building	TECH_MANUFACTURING	TECH_HZ_SYNTHETIC_FIBERS	Kevlar is an aramid synthetic fibre (1965). rehome_check.py: VERDICT SAFE-LATER (column 77 -> 79, nothing stranded).

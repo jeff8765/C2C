@@ -1,0 +1,8 @@
+| name | Type | technology (live col / cost col) | era | iCost | value / 1000 (median, ratio) | effect |
+|---|---|---|---|---|---|---|
+| Nikko Toshogu | BUILDING_HZ_NIKKO_TOSHOGU | TECH_HZ_COURT_SOCIETY (75 / 60) | Renaissance | 3480 | 4.90 (4.07, 1.20) | the shogun founder's shrine: culture 8, +2 happy, -25 percent anarchy (empire; precedents Ibadat Khana, Munster Hall of Peace), Great Artist 2, visitors |
+| Metropolitan Cathedral of Mexico City | BUILDING_HZ_MEXICO_CITY_CATHEDRAL | TECH_HZ_SILVER_AMALGAMATION (65 / 53) | Renaissance | 2640 | 5.05 (4.07, 1.24) | the cathedral of New Spain: culture 6, +1 happy (+1 state religion), Great Prophet 2, visitors, +1 gold per Silver Ore and per Silver Wares; Christianity and a Christian Temple |
+| Amsterdam Canal Ring | BUILDING_HZ_AMSTERDAM_CANAL_RING | TECH_HZ_CANAL_LOCKS (67 / 55) | Renaissance | 2850 | 5.65 (4.07, 1.39) | a planned ring of canals: gold 4, culture 2, +1 trade route, +25 percent trade yield, +1 happy, Great Merchant 2; coast |
+| Si-o-se-pol | BUILDING_HZ_SI_O_SE_POL | TECH_HZ_RIVER_HYDRAULICS (69 / 56) | Renaissance | 2970 | 5.35 (4.07, 1.31) | bridge, dam and promenade: culture 4, gold 2, +2 happy, Great Engineer 2, visitors; river |
+| Royal Palaces of Abomey | BUILDING_HZ_PALACES_OF_ABOMEY | TECH_MILITARY_TRADITION (73 / 60) | Renaissance | 3480 | 4.67 (4.07, 1.15) | a palace city whose walls record its kings: culture 6, +1 happy, +3 experience, +15 percent Great General rate, Great Artist 3, visitors |
+| Jantar Mantar | BUILDING_HZ_JANTAR_MANTAR | TECH_HZ_CELESTIAL_MECHANICS (75 / 60) | Renaissance | 3480 | 4.96 (4.07, 1.22) | masonry instruments of naked-eye astronomy: research 6 +10 percent, 1 Scientist slot, Great Scientist 3, education |

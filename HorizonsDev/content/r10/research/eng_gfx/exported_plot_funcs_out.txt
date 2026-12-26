@@ -1,0 +1,168 @@
+getPointX                          h:171  cpp:549     (8 lines)
+      members []
+      reaches []
+getPointY                          h:172  cpp:561     (8 lines)
+      members []
+      reaches []
+getPoint                           h:173  cpp:573     (17 lines)
+      members []
+      reaches ['gDLL->getEngineIFace']
+getSymbolOffsetX                   h:176  cpp:612     (2 lines)
+      members []
+      reaches []
+getSymbolOffsetY                   h:177  cpp:618     (2 lines)
+      members []
+      reaches []
+isLake                             h:226  cpp:1769    (3 lines)
+      members []
+      reaches ['area()']
+isIrrigationAvailable              h:233  cpp:1854    (4 lines)
+      members []
+      reaches ['adjacent()']
+isRiverCrossingFlowClockwise       h:236  cpp:1892    (30 lines)
+      members []
+      reaches ['plotDirection']
+getBestDefenderExternal            h:273  cpp:3612   def-alias (7 lines)
+      members []
+      reaches []
+isActiveVisible                    h:444  cpp:4988    (2 lines)
+      members []
+      reaches ['GC.getGame()']
+isGoody                            h:452  cpp:5035    (7 lines)
+      members []
+      reaches ['GET_TEAM']
+isCity                             h:457  cpp:5068    (16 lines)
+      members []
+      reaches ['GET_TEAM']
+isFighting                         h:480  cpp:5341    (5 lines)
+      members []
+      reaches []
+isVisibleEnemyUnit                 h:481  cpp:5277    (2 lines)
+      members []
+      reaches []
+getNumVisibleUnits                 h:482  cpp:5282    (2 lines)
+      members []
+      reaches []
+isRoute                            h:491  cpp:5390    (2 lines)
+      members []
+      reaches []
+getViewportX                       h:506  cpp:5617   def-alias (5 lines)
+      members ['m_iX']
+      reaches []
+getViewportY                       h:508  cpp:5626   def-alias (5 lines)
+      members ['m_iY']
+      reaches []
+getFeatureVariety                  h:642  cpp:5827    (4 lines)
+      members ['m_iFeatureVariety']
+      reaches []
+isNOfRiver                         h:660  cpp:5936    (2 lines)
+      members ['m_bNOfRiver']
+      reaches []
+isWOfRiver                         h:663  cpp:5986    (2 lines)
+      members ['m_bWOfRiver']
+      reaches []
+getRiverNSDirection                h:666  cpp:6036    (2 lines)
+      members ['m_eRiverNSDirection']
+      reaches []
+getRiverWEDirection                h:667  cpp:6042    (2 lines)
+      members ['m_eRiverWEDirection']
+      reaches []
+getOwner                           h:686  cpp:inline  (0 lines)
+      members ['m_eOwner']
+      reaches []
+isWaterExternal                    h:692  cpp:6512   def-alias (11 lines)
+      members []
+      reaches ['GC.getGame()']
+isHills                            h:694  cpp:6536    (2 lines)
+      members []
+      reaches []
+isPeak                             h:695  cpp:6541    (2 lines)
+      members []
+      reaches []
+getTerrainTypeExternal             h:699  cpp:6853   def-alias (16 lines)
+      members []
+      reaches ['GC.getGame()']
+getFeatureTypeExternal             h:703  cpp:6927   def-alias (6 lines)
+      members ['m_eFeatureType']
+      reaches ['GC.getGame()']
+getBonusType                       h:712  cpp:7136    (9 lines)
+      members ['m_eBonusType']
+      reaches ['GET_TEAM']
+getImprovementType                 h:719  cpp:7279    (2 lines)
+      members ['m_eImprovementType']
+      reaches []
+getPlotCity                        h:728  cpp:7590    (2 lines)
+      members ['m_plotCity']
+      reaches []
+getYield                           h:756  cpp:7968    (2 lines)
+      members ['m_aiYield']
+      reaches []
+getRevealedOwner                   h:810  cpp:9166    (8 lines)
+      members ['m_aiRevealedOwner']
+      reaches ['GC.getGame()']
+isRiverCrossing                    h:815  cpp:9236    (14 lines)
+      members ['m_abRiverCrossing']
+      reaches []
+isRevealed                         h:819  cpp:9406    (9 lines)
+      members ['m_abRevealed']
+      reaches ['GC.getGame()']
+isLayoutDirty                      h:837  cpp:11767   (2 lines)
+      members ['m_bPlotLayoutDirty']
+      reaches []
+setLayoutDirty                     h:838  cpp:11725   (18 lines)
+      members ['m_bPlotLayoutDirty', 'm_pPlotBuilder']
+      reaches []
+isLayoutStateDifferent             h:839  cpp:11772   (7 lines)
+      members ['m_bLayoutStateWorked']
+      reaches []
+setLayoutStateToCurrent            h:840  cpp:11782   (2 lines)
+      members ['m_bLayoutStateWorked']
+      reaches []
+getVisibleImprovementState         h:843  cpp:11789  def-alias (28 lines)
+      members []
+      reaches ['GC.getGame()']
+getVisibleBonusState               h:844  cpp:11820  def-alias (30 lines)
+      members []
+      reaches ['GC.getGame()']
+getRouteSymbol                     h:849  cpp:9992    (2 lines)
+      members ['m_pRouteSymbol']
+      reaches []
+getRiverSymbol                     h:852  cpp:10037   (2 lines)
+      members ['m_pRiverSymbol']
+      reaches []
+getFlagSymbol                      h:858  cpp:10133   (2 lines)
+      members ['m_pFlagSymbol']
+      reaches []
+updateFlagSymbol                   h:860  cpp:10143   (87 lines)
+      members ['m_iX', 'm_iY', 'm_pFlagSymbol', 'm_pFlagSymbolOffset']
+      reaches ['GC.getGame()', 'gDLL->getFlagEntityIFace', 'gDLL->getInterfaceIFace']
+getCenterUnit                      h:862  cpp:10234   (5 lines)
+      members ['m_pCenterUnit']
+      reaches []
+getDebugCenterUnit                 h:863  cpp:10242   (8 lines)
+      members ['m_data', 'm_pCenterUnit']
+      reaches ['GC.getGame()']
+nextUnitNode                       h:884  cpp:10521   (2 lines)
+      members ['m_units']
+      reaches []
+headUnitNode                       h:886  cpp:10533   (2 lines)
+      members ['m_units']
+      reaches []
+getAreaIdForGreatWall              h:929  cpp:12512   (2 lines)
+      members []
+      reaches []
+getSoundScriptId                   h:930  cpp:12517   (18 lines)
+      members []
+      reaches []
+get3DAudioScriptFootstepIndex      h:931  cpp:12538   (12 lines)
+      members []
+      reaches []
+getAqueductSourceWeight            h:932  cpp:12553   (11 lines)
+      members []
+      reaches []
+shouldDisplayBridge                h:933  cpp:12567   (25 lines)
+      members []
+      reaches ['GET_PLAYER', 'GET_TEAM']
+checkLateEra                       h:934  cpp:12595   (20 lines)
+      members []
+      reaches ['GC.getGame()', 'GET_PLAYER']

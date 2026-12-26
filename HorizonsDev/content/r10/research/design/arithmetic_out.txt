@@ -1,0 +1,81 @@
+rows 78 [(('GL', 'NEW'), 13), (('GO', 'NEW'), 2), (('GS', 'NEW'), 3), (('GS', 'RETUNE'), 1), (('GW', 'NEW'), 5), (('GX', 'RETAG'), 49), (('GX (art)', 'ART'), 4), (('GX+GS', 'RETAG'), 1)]
+new models named in rows 30 A1 A2 A3 A4 A5 B1 B2 B3 B4 B5 C1 C2 C3 C4 C5 C6 D1 D2 D3 D4 D5 D6 E1 E2 E3 E4 E5 E6 E7 E8
+
+-- yields with every technology and worker value (10 food + 8 production + 6 commerce) of the NEW / retuned Types
+SOLAR_PANELS                         0/14/12   -> 0/16/17   value  184 ->  230
+HZ_PHOTOVOLTAIC_PARK                 0/22/18   -> 0/24/21   value  284 ->  318
+HZ_TANDEM_SOLAR_PARK                 0/30/24   -> 0/34/30   value  384 ->  452
+COLONY_SOLAR_ARRAY                   0/5/5     -> 0/31/31   value   70 ->  434
+HZ_AIRBORNE_WIND                     0/6/5     -> 0/8/8     value   78 ->  112
+HZ_APIARY                            1/0/0     -> 2/0/1     value   10 ->   26
+HZ_WAYSIDE_SHRINE                    0/0/0     -> 0/0/4     value    0 ->   24
+HZ_TERRACES                          1/0/0     -> 3/0/0     value   10 ->   30
+HZ_QANAT                             0/0/0     -> 0/0/0     value    0 ->    0
+HZ_HEDGEROWS                         1/0/0     -> 1/0/1     value   10 ->   16
+HZ_SHELTERBELT                       1/1/0     -> 2/1/1     value   18 ->   34
+HZ_WAYSIDE_INN                       0/0/1     -> 0/0/4     value    6 ->   24
+HZ_PUMPJACK                          0/1/1     -> 0/2/2     value   14 ->   28
+HZ_BROADCAST_MAST                    0/0/2     -> 0/0/4     value   12 ->   24
+HZ_CENTRE_PIVOT                      3/0/0     -> 5/0/1     value   30 ->   56
+HZ_SEISMIC_SURVEY                    0/0/1     -> 0/1/2     value    6 ->   20
+HZ_RECTENNA_FIELD                    0/14/10   -> 0/20/16   value  172 ->  256
+HZ_CARBON_CAPTURE                    0/-2/2    -> 0/-1/5    value   -4 ->   22
+HZ_NAVIGATION_BUOY                   0/0/1     -> 0/0/3     value    6 ->   18
+HZ_ARTIFICIAL_REEF                   1/0/0     -> 2/0/0     value   10 ->   20
+HZ_OFFSHORE_WIND_FARM                0/8/8     -> 0/10/11   value  112 ->  146
+HZ_FLOATING_SOLAR                    0/12/10   -> 0/18/16   value  156 ->  240
+HZ_WAVE_CONVERTER                    0/4/3     -> 0/6/5     value   50 ->   78
+HZ_PROPELLANT_DEPOT                  0/1/1     -> 0/3/4     value   14 ->   48
+HZ_LASER_RELAY                       0/0/3     -> 0/0/6     value   18 ->   36
+
+-- live late tiles, improvement alone (every technology)
+Wind Turbine                 0/9/9     energy  18 value  126
+Core Mine                    0/15/2    energy  17 value  132
+Core Mine on coal            0/22/2    energy  24 value  188
+Modern Mine on coal          0/20/1    energy  21 value  166
+Suburbs                      1/6/16    energy  22 value  154
+Town                         0/4/13    energy  17 value  110
+Vertical Farm                21/1/12   energy  13 value  290
+Farm, irrigated              11/0/2    energy   2 value  122
+Farm, irrigated, rice        14/0/2    energy   2 value  152
+Hybrid Forest                2/12/6    energy  18 value  152
+Manufacturing Complex        -3/14/6   energy  20 value  118
+Solar Fuel Array             0/12/3    energy  15 value  114
+Solar Panels (live)          0/5/8     energy  13 value   88
+Hydro Dam                    0/10/7    energy  17 value  122
+Watermill                    3/5/3     energy   8 value   88
+Windmill                     3/3/5     energy   8 value   84
+
+-- stacks with decision 17 numbers (every technology)
+Tandem park alone                                                              0/34/30    energy  64 value  452
+Turbine + Tandem (any primary that takes both)                                 0/43/39    energy  82 value  578
+Core Mine + Turbine + Tandem                                                   0/58/41    energy  99 value  710
+Core Mine on coal + Turbine + Tandem                                           0/65/41    energy 106 value  766
+Vertical Farm + Turbine + Tandem                                               21/44/51   energy  95 value  868
+Suburbs + Turbine + Tandem                                                     1/49/55    energy 104 value  732
+Solar Fuel Array + Turbine + Tandem                                            0/55/42    energy  97 value  692
+Farm (irrigated) + Turbine + Airborne Wind                                     11/17/19   energy  36 value  360
+Farm (irrigated) + Turbine + Centre Pivot                                      16/9/12    energy  21 value  304
+Farm (irrigated) + Shelterbelt + Apiary                                        15/1/4     energy   5 value  182
+Vertical Farm + Pivot + Rectenna                                               26/21/29   energy  50 value  602
+Hybrid Forest + Airborne Wind + Apiary                                         4/20/15    energy  35 value  290
+Hybrid Forest alone (today and after)                                          2/12/6     energy  18 value  152
+
+-- solar against the turbine by tree column (production + commerce)
+column  95  best solar 0/14/12  (26)  turbine 0/7/6  (13)  ratio 2.00
+column 106  best solar 0/14/13  (27)  turbine 0/7/6  (13)  ratio 2.08
+column 108  best solar 0/22/18  (40)  turbine 0/7/6  (13)  ratio 3.08
+column 114  best solar 0/23/19  (42)  turbine 0/7/6  (13)  ratio 3.23
+column 115  best solar 0/23/19  (42)  turbine 0/7/6  (13)  ratio 3.23
+column 118  best solar 0/23/19  (42)  turbine 0/7/6  (13)  ratio 3.23
+column 127  best solar 0/30/24  (54)  turbine 0/7/6  (13)  ratio 4.15
+column 129  best solar 0/31/26  (57)  turbine 0/8/7  (15)  ratio 3.80
+column 132  best solar 0/32/28  (60)  turbine 0/8/7  (15)  ratio 4.00
+column 146  best solar 0/34/30  (64)  turbine 0/9/9  (18)  ratio 3.56
+
+-- megacity tiles, all technologies but Kardashev Ascension (live tech lines of show_key.txt)
+17 worked tiles, array only                 13/23/23 per tile, 221/391/391 in all
+17 worked tiles, flotilla only              19/3/17 per tile, 323/51/289 in all
+17 worked tiles, flotilla + array           32/26/40 per tile, 544/442/680 in all
+17 worked tiles, swarm only (inner system)  0/29/14 per tile, 0/493/238 in all
+17 worked tiles, flotilla + swarm           19/32/31 per tile, 323/544/527 in all

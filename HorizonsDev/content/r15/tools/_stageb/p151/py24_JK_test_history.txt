@@ -1,0 +1,122 @@
+python 2.4.1
+HzHistory: built in 35 ms (buildings_ms 14, cities_ms 0, events_source record, ledger_ms 4, notable_ms 9, ordinary_ms 5, owned_ms 0, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 12, write_ms 3)
+T1 fixture game (turn 1485, 16 cities of player 0, 1183 replay lines): build 35 ms here, 8919 fake engine calls, book 5945 characters, 3 pages, 150 ledger rows; times {'pack_ms': 0, 'owned_types': 263, 'cities_ms': 0, 'write_ms': 3, 'total_ms': 35, 'events_source': 'record', 'buildings_ms': 14, 'ordinary_ms': 5, 'ledger_ms': 4, 'notable_ms': 9, 'replay_ms': 12, 'owned_ms': 0, 'replay_lines': 300}
+HzHistory: built in 37 ms (buildings_ms 13, cities_ms 0, events_source record, ledger_ms 4, notable_ms 9, ordinary_ms 4, owned_ms 0, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 14, write_ms 3)
+T1 page body sizes: [521, 1497, 2475]
+HzHistory: built in 87 ms (buildings_ms 22, cities_ms 0, events_source binding, ledger_binding 1, ledger_ms 9, notable_ms 0, ordinary_ms 22, owned_ms 0, owned_types 375, pack_ms 3, replay_lines 317, replay_ms 15, write_ms 35)
+T2 scale case (turn 1500, 35 cities, 1200 replay lines, 3004 record entries, binding): build 87 ms here, 6550 fake engine calls, book 13146 characters; script data after save 104511 bytes; times {'pack_ms': 3, 'owned_types': 375, 'ledger_binding': 1, 'cities_ms': 0, 'write_ms': 35, 'total_ms': 87, 'events_source': 'binding', 'buildings_ms': 22, 'ordinary_ms': 22, 'ledger_ms': 9, 'notable_ms': 0, 'replay_ms': 15, 'owned_ms': 0, 'replay_lines': 317}
+HzHistory: built in 5 ms (buildings_ms 0, cities_ms 0, events_source record, ledger_ms 4, notable_ms 0, ordinary_ms 0, owned_ms 0, owned_types 0, pack_ms 0, replay_lines 0, replay_ms 0, write_ms 0)
+HzHistory: built in 38 ms (buildings_ms 15, cities_ms 0, events_source record, ledger_ms 4, notable_ms 9, ordinary_ms 5, owned_ms 0, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 14, write_ms 3)
+HzHistory: built in 40 ms (buildings_ms 14, cities_ms 0, events_source record, ledger_ms 6, notable_ms 8, ordinary_ms 5, owned_ms 1, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 13, write_ms 5)
+HzHistory: built in 37 ms (buildings_ms 15, cities_ms 0, events_source record, ledger_ms 5, notable_ms 9, ordinary_ms 5, owned_ms 0, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 13, write_ms 2)
+HzHistory: built in 42 ms (buildings_ms 16, cities_ms 0, events_source record, ledger_ms 5, notable_ms 10, ordinary_ms 5, owned_ms 1, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 16, write_ms 3)
+HzHistory: built in 40 ms (buildings_ms 17, cities_ms 0, events_source record, ledger_ms 4, notable_ms 9, ordinary_ms 7, owned_ms 1, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 14, write_ms 3)
+HzHistory: built in 38 ms (buildings_ms 15, cities_ms 0, events_source record, ledger_ms 4, notable_ms 10, ordinary_ms 5, owned_ms 0, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 14, write_ms 3)
+HzHistory: built in 37 ms (buildings_ms 15, cities_ms 0, events_source record, ledger_ms 4, notable_ms 9, ordinary_ms 6, owned_ms 0, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 13, write_ms 3)
+HzHistory: built in 36 ms (buildings_ms 14, cities_ms 0, events_source record, ledger_ms 4, notable_ms 8, ordinary_ms 5, owned_ms 1, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 13, write_ms 3)
+T6 1366 x 768: 3 pages, 12 ledger rows (159 with what lies ahead), 227 widget calls
+HzHistory: built in 39 ms (buildings_ms 14, cities_ms 0, events_source record, ledger_ms 4, notable_ms 8, ordinary_ms 5, owned_ms 1, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 15, write_ms 3)
+T6 1600 x 900: 3 pages, 12 ledger rows (159 with what lies ahead), 227 widget calls
+HzHistory: built in 34 ms (buildings_ms 13, cities_ms 0, events_source record, ledger_ms 4, notable_ms 8, ordinary_ms 4, owned_ms 0, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 12, write_ms 3)
+T6 1920 x 1080: 3 pages, 12 ledger rows (159 with what lies ahead), 227 widget calls
+HzHistory: built in 39 ms (buildings_ms 15, cities_ms 0, events_source record, ledger_ms 4, notable_ms 9, ordinary_ms 5, owned_ms 0, owned_types 263, pack_ms 0, replay_lines 300, replay_ms 15, write_ms 3)
+PASS  T1 fixture builds without a logged error
+PASS  T1 prologue + chapters
+PASS  T1 no percent sign
+PASS  T1 no colour / font tags
+PASS  T1 never the player's handle
+PASS  T1 ASCII only
+PASS  T1 the first city is named
+PASS  T1 own world wonders from the ledger with their cities
+PASS  D10 (1) culture buildings are no wonders: one sentence of their own
+PASS  D10 (2) the Palace is not news
+PASS  D10 (3) articles: the Cradle of Humankind, the Fertility Festival; none before Cleopatra's Needle / Sibudu Cave
+PASS  D10 (4) the buildings once per chapter, in the numbers
+PASS  D10 (5) a paragraph leads with its weightiest event (first city, first discovery)
+PASS  D10 Ledger: one summary line per section, only what has begun below it, every row on demand
+PASS  T1 civics of the replay
+PASS  T1 great people of the replay
+PASS  T1 religions founded in our cities
+PASS  T1 the world beyond the borders
+PASS  T1 a painting or button highlight
+PASS  T1 game dates as the game writes them
+PASS  T1 no event history claimed without the binding
+PASS  T1 ledger rows for the pack's systems
+PASS  T1 replay lines read
+PASS  T1 second opening in the same turn comes from the cache
+PASS  T1 deterministic: the same game reads the same
+PASS  T1 no page body above 40 KB
+PASS  T2 scale case builds without a logged error
+PASS  T2 no percent sign
+PASS  T2 no colour / font tags
+PASS  T2 never the player's handle
+PASS  T2 ASCII only
+PASS  T2 three chapters from the record's eras
+PASS  T2 events from the binding
+PASS  T2 Age of Glory told
+PASS  T2 destiny station told
+PASS  T2 Great Filter told
+PASS  T2 acquired cities told
+PASS  T2 wonders built by others before a city came are not told as the realm's
+PASS  T2 lost city from the record
+PASS  T2 technologies from the record, first ones marked
+PASS  T2 ledger: race won, capstone Age
+PASS  T2 buildings read through CyCity.getBuildingLedger (rebuilt15)
+PASS  T2 script data under 0.5 MB with 3,000 entries
+PASS  T3 new game: no error
+PASS  T3 new game: one page that says nothing has happened
+PASS  T3 new game: ledger still lists the systems
+PASS  T3 new game: record started at turn 0
+PASS  T3 no percent sign
+PASS  T3 no colour / font tags
+PASS  T3 never the player's handle
+PASS  T3 ASCII only
+PASS  T4 hooks: no error
+PASS  T4 hooks noted era, wonder, tech, city, acquired, lost, razed, golden end, 2 events
+PASS  T4 the record survives save and load (BugData, protocol 0 pickles)
+PASS  T4 the book tells the noted events
+PASS  T4 no percent sign
+PASS  T4 no colour / font tags
+PASS  T4 never the player's handle
+PASS  T4 ASCII only
+PASS  T4 the record is capped
+PASS  T5a unreadable script data: the screen still builds, hooks do not raise
+PASS  T5b corrupt record pickle: replaced by a new record, logged once
+PASS  T5c malformed record and pack records: skipped, no exception
+PASS  T5c a record whose player table is not a dict is started afresh
+PASS  T5d without HzHistoryData: book and a shorter ledger
+PASS  T5e a replay line that cannot be read is skipped
+PASS  T6 1366: the caption box holds two lines of its font and the body starts below it
+PASS  T6 1366: logged key sequences: the opening press and a plain H keep it open, a second Alt+Ctrl+H and Esc close it
+PASS  T6 1366: opens, every page and the ledger draw, no duplicate widget, nothing outside the screen
+PASS  T6 1366: clicks (split and whole names) change the page; the ledger tab
+PASS  T6 1366: the Ledger toggle shows what lies ahead and back
+PASS  T6 1366: the hot key closes an open screen, onClose arrives
+PASS  T6 1366: the hot key opens it again
+PASS  T6 1366: no percent sign in any widget text
+PASS  T6 1600: the caption box holds two lines of its font and the body starts below it
+PASS  T6 1600: logged key sequences: the opening press and a plain H keep it open, a second Alt+Ctrl+H and Esc close it
+PASS  T6 1600: opens, every page and the ledger draw, no duplicate widget, nothing outside the screen
+PASS  T6 1600: clicks (split and whole names) change the page; the ledger tab
+PASS  T6 1600: the Ledger toggle shows what lies ahead and back
+PASS  T6 1600: the hot key closes an open screen, onClose arrives
+PASS  T6 1600: the hot key opens it again
+PASS  T6 1600: no percent sign in any widget text
+PASS  T6 1920: the caption box holds two lines of its font and the body starts below it
+PASS  T6 1920: logged key sequences: the opening press and a plain H keep it open, a second Alt+Ctrl+H and Esc close it
+PASS  T6 1920: opens, every page and the ledger draw, no duplicate widget, nothing outside the screen
+PASS  T6 1920: clicks (split and whole names) change the page; the ledger tab
+PASS  T6 1920: the Ledger toggle shows what lies ahead and back
+PASS  T6 1920: the hot key closes an open screen, onClose arrives
+PASS  T6 1920: the hot key opens it again
+PASS  T6 1920: no percent sign in any widget text
+PASS  T15.1 F1 the title ends 16 px before the leftmost tab (by the layout's 12 px per character and by the width estimate) at 1024 / 1366 / 1920 px with 2, 3 and 4 tabs and three name lengths (27 cases)
+PASS  T15.1 F1 placement: V3's case (1024, 4 tabs, Rome) left-aligned and whole; 1920 with 4 tabs centred; the longest name cut with '...' at 1024: ('left', 'centred', 'cut')
+PASS  T15.1 F1 in the screen at 1024 x 768 with four tabs: the title widget at x 16 (expected 16, 'A History of America'), drawn again on each tab change without a duplicate widget
+PASS  T7 button: created hidden, shown on the map, hidden in the city screen and with the interface hidden
+PASS  T7 button: moved beside the last visible button (none / debug / parallel maps)
+PASS  T7 hover names the screen and the hot key
+PASS  T7 button art: its own icon through INTERFACE_HZ_HISTORY_BUTTON, the Writing button without the define
+PASS  T7 click opens the screen
+PASS  T8 BUG: nine event handlers and the shortcut Alt Ctrl H
+99 checks, 0 failed

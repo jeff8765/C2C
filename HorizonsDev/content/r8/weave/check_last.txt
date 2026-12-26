@@ -1,0 +1,208 @@
+plan: 316 new techs, 27 inserted columns
+--- per era ---
+era            cols before  cols after  techs before  new  techs after
+PREHISTORIC             18          18            98    7          105
+ANCIENT                 13          15            94   30          124
+CLASSICAL                9          11            59   19           78
+MEDIEVAL                 9          11            54   28           82
+RENAISSANCE             11          14            59   47          106
+INDUSTRIAL              10          15            67   45          112
+ATOMIC                  15          20           102   39          141
+INFORMATION             13          18            79   31          110
+NANOTECH                11          14            85   24          109
+TRANSHUMAN              13          13            76   20           96
+STELLAR                 15          15            51   26           77
+--- per column ---
+x_new  old    era           cost      before  after
+    1  1      PREHISTORIC          3      3      3
+    2  2      PREHISTORIC          4      2      2
+    3  3      PREHISTORIC          5      7      7
+    4  4      PREHISTORIC          7      6      7
+    5  5      PREHISTORIC          9      7      7
+    6  6      PREHISTORIC         11      6      6
+    7  7      PREHISTORIC         13      8      8
+    8  8      PREHISTORIC         15      6      6
+    9  9      PREHISTORIC         17      7      8
+   10  10     PREHISTORIC         20      8      8
+   11  11     PREHISTORIC         23      6      7
+   12  12     PREHISTORIC         26      4      5
+   13  13     PREHISTORIC         30      6      6
+   14  14     PREHISTORIC         34      6      9
+   15  15     PREHISTORIC         39      5      5
+   16  16     PREHISTORIC         45      6      6
+   17  17     PREHISTORIC         52      3      3
+   18  18     PREHISTORIC         60      2      2
+   19  19     ANCIENT             74      1      1
+   20  20     ANCIENT             84      4      4
+   21  21     ANCIENT             96      7     10
+   22  22     ANCIENT            110      8      9
+   23  23     ANCIENT            126      8     10
+   24  24     ANCIENT            144      9     10
+   25  25     ANCIENT            164      8     10
+   26  25+    ANCIENT            175      -      4
+   27  26     ANCIENT            187      8     10
+   28  27     ANCIENT            213      7     10
+   29  28     ANCIENT            242      9     10
+   30  29     ANCIENT            274      9     10
+   31  30     ANCIENT            309      9     10
+   32  31     ANCIENT            348      7     10
+   33  31+    ANCIENT            374      -      6
+   34  32     CLASSICAL          401      1      1
+   35  33     CLASSICAL          448     10     10
+   36  34     CLASSICAL          499     10     10
+   37  35     CLASSICAL          554     10     10
+   38  36     CLASSICAL          614      7     10
+   39  36+    CLASSICAL          646      -      4
+   40  37     CLASSICAL          679      6      6
+   41  38     CLASSICAL          749      3      8
+   42  39     CLASSICAL          824      7      8
+   43  40     CLASSICAL          904      5      7
+   44  40+    CLASSICAL          970      -      4
+   45  41     MEDIEVAL          1040      1      1
+   46  42     MEDIEVAL          1132      6      9
+   47  43     MEDIEVAL          1230      7      9
+   48  44     MEDIEVAL          1334      7     10
+   49  45     MEDIEVAL          1445      7      8
+   50  45+    MEDIEVAL          1503      -      5
+   51  46     MEDIEVAL          1563      6      9
+   52  47     MEDIEVAL          1688      7      9
+   53  48     MEDIEVAL          1820      7      8
+   54  49     MEDIEVAL          1960      6     10
+   55  49+    MEDIEVAL          2080      -      4
+   56  50     RENAISSANCE       2208      1      1
+   57  51     RENAISSANCE       2364      5     10
+   58  52     RENAISSANCE       2528      7     10
+   59  53     RENAISSANCE       2701      9     10
+   60  53+    RENAISSANCE       2791      -      5
+   61  54     RENAISSANCE       2883      6     10
+   62  55     RENAISSANCE       3074      6      9
+   63  55+    RENAISSANCE       3172      -      6
+   64  56     RENAISSANCE       3274      5      5
+   65  57     RENAISSANCE       3484      5      9
+   66  58     RENAISSANCE       3704      8     10
+   67  59     RENAISSANCE       3934      4     10
+   68  60     RENAISSANCE       4174      3      6
+   69  60+    RENAISSANCE       4534      -      5
+   70  61     INDUSTRIAL        4925      1      1
+   71  62     INDUSTRIAL        5187      8     10
+   72  63     INDUSTRIAL        5460      7     10
+   73  64     INDUSTRIAL        5745      5      9
+   74  65     INDUSTRIAL        6042      4     10
+   75  66     INDUSTRIAL        6351      8     10
+   76  67     INDUSTRIAL        6673     10     10
+   77  68     INDUSTRIAL        7008     10     10
+   78  68+    INDUSTRIAL        7180      -      5
+   79  69     INDUSTRIAL        7356      7      7
+   80  70     INDUSTRIAL        7718      7     10
+   81  70+1   INDUSTRIAL        7975      -      9
+   82  70+2   INDUSTRIAL        8241      -      5
+   83  70+3   INDUSTRIAL        8516      -      3
+   84  70+4   INDUSTRIAL        8800      -      3
+   85  71     ATOMIC            9094      1      1
+   86  72     ATOMIC            9484      6     10
+   87  73     ATOMIC            9889      8      9
+   88  74     ATOMIC           10309     10     10
+   89  75     ATOMIC           10744      9     10
+   90  76     ATOMIC           11196      9      9
+   91  76+    ATOMIC           11428      -      3
+   92  77     ATOMIC           11665      8      8
+   93  78     ATOMIC           12152      5      7
+   94  79     ATOMIC           12657      8     10
+   95  80     ATOMIC           13181      8      9
+   96  81     ATOMIC           13724      7      8
+   97  81+    ATOMIC           14003      -      3
+   98  82     ATOMIC           14287      7      7
+   99  83     ATOMIC           14870      5      7
+  100  84     ATOMIC           15474      5      8
+  101  85     ATOMIC           16099      6     10
+  102  85+1   ATOMIC           16834      -      6
+  103  85+2   ATOMIC           17602      -      3
+  104  85+3   ATOMIC           18406      -      3
+  105  86     INFORMATION      19246      1      1
+  106  87     INFORMATION      19916      9     10
+  107  87+    INFORMATION      20260      -      4
+  108  88     INFORMATION      20610      8      9
+  109  89     INFORMATION      21329      7      9
+  110  90     INFORMATION      22074      7      8
+  111  90+    INFORMATION      22457      -      4
+  112  91     INFORMATION      22847      7      8
+  113  92     INFORMATION      23650      7      7
+  114  92+    INFORMATION      24064      -      5
+  115  93     INFORMATION      24485      6      8
+  116  94     INFORMATION      25354      7      8
+  117  95     INFORMATION      26259      6      8
+  118  96     INFORMATION      27203      3      3
+  119  97     INFORMATION      28189      6      6
+  120  98     INFORMATION      29220      5      6
+  121  98+1   INFORMATION      31120      -      3
+  122  98+2   INFORMATION      33144      -      3
+  123  99     NANOTECH         35299      1      1
+  124  100    NANOTECH         36429     10     10
+  125  101    NANOTECH         37614      8     10
+  126  102    NANOTECH         38858     10     10
+  127  103    NANOTECH         40165      9      9
+  128  104    NANOTECH         41539      8     10
+  129  105    NANOTECH         42984      7     10
+  130  106    NANOTECH         44505      9     10
+  131  106+   NANOTECH         45299      -      7
+  132  107    NANOTECH         46107      6      8
+  133  108    NANOTECH         47795      8      8
+  134  109    NANOTECH         49574      9     10
+  135  109+1  NANOTECH         53253      -      3
+  136  109+2  NANOTECH         57204      -      3
+  137  110    TRANSHUMAN       61449      1      1
+  138  111    TRANSHUMAN       63426      8     10
+  139  112    TRANSHUMAN       65511      9     10
+  140  113    TRANSHUMAN       67710     10     10
+  141  114    TRANSHUMAN       70029      8     10
+  142  115    TRANSHUMAN       72474      8      9
+  143  116    TRANSHUMAN       75052     10     10
+  144  117    TRANSHUMAN       77770      6      8
+  145  118    TRANSHUMAN       80635      2      7
+  146  119    TRANSHUMAN       83654      6      8
+  147  120    TRANSHUMAN       86834      2      5
+  148  121    TRANSHUMAN       90183      2      3
+  149  122    TRANSHUMAN       93709      4      5
+  150  123    STELLAR         122420      1      1
+  151  124    STELLAR         126324      5      8
+  152  125    STELLAR         130429      3     10
+  153  126    STELLAR         134744      3      8
+  154  127    STELLAR         139278      4      6
+  155  128    STELLAR         144040      3      6
+  156  129    STELLAR         149039      4      8
+  157  130    STELLAR         154284      3      4
+  158  131    STELLAR         159944      5      5
+  159  132    STELLAR         166029      7      7
+  160  133    STELLAR         172549      6      6
+  161  134    STELLAR         179514      4      5
+  162  135    STELLAR         186934      2      2
+  163  136    STELLAR         194821      0      0
+  164  137    STELLAR        6000000      1      1
+--- information ---
+hidden (disabled) techs that share a cell with a visible tech: 1 in the live tree, 90 after the weave (they keep their iGridX; a hidden tech takes no cell)
+largest iGridX of any tech: 160 in the live tree, 164 after the weave (enabled tree: 137 -> 164)
+replacement through an existing tech: in TECH_PLAGUE_MEDICINE, TECH_THEOLOGY is replaced by TECH_HZ_INFIRMARIES, which needs TECH_THEOLOGY through existing techs
+replacement icon that is also implied: TECH_SPICE_TRADE AND TECH_HZ_CARAVAN_TRADE (through TECH_CALENDAR)
+replacement icon that is also implied: TECH_PARLIAMENTS AND TECH_HZ_COMMON_LAW (through TECH_CHARTERS)
+AND icons implied by another prerequisite of the same tech: 2 in the live tree; after the weave 33 existing icons become implied as a side effect (they stay); the new techs carry 106 AND icons, 0 of them implied
+mandatory for TECH_KARDASHEV_ASCENSION: 776 of 824 enabled techs before, 1086 of 1140 after; new techs on the mandatory path: 310 of 316
+back-fill: 239 of the 316 new techs have no new tech among their prerequisites (all open at once in a game that owns every old tech); longest chain of new techs: 4; per era: PREHISTORIC 7, ANCIENT 25, CLASSICAL 17, MEDIEVAL 21, RENAISSANCE 32, INDUSTRIAL 29, ATOMIC 29, INFORMATION 25, NANOTECH 21, TRANSHUMAN 15, STELLAR 18
+baseline: TECH_ATOMIC_LIFESTYLE has 5 AND prerequisites in the live tree
+arrow lengths before: [(1, 732), (2, 90), (3, 8), (4, 1)]
+arrow lengths after : [(1, 980), (2, 132), (3, 28), (4, 6), (5, 1)]
+existing arrow lengthened by inserted columns: TECH_ATOMIC_LIFESTYLE <- TECH_RADIO spans 5 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_ADVANCED_AVIATION <- TECH_MECHANIZED_WARFARE spans 4 columns (was 3)
+existing arrow lengthened by inserted columns: TECH_EXTREME_SPORTS <- TECH_COUNTERCULTURE spans 4 columns (was 3)
+existing arrow lengthened by inserted columns: TECH_GENETICS <- TECH_MOLECULAR_BIOLOGY spans 4 columns (was 3)
+existing arrow lengthened by inserted columns: TECH_INFORMATION_LIFESTYLE <- TECH_COMPOSITES spans 4 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_PERSONALIZED_HEALTH <- TECH_BIOMATHEMATICS spans 4 columns (was 3)
+long arrow: TECH_BRAIN_MACHINE_INTERFACE <- TECH_AUGMENTED_REALITY spans 4 columns (was 4)
+columns with enabled techs: 137 before, 164 after (27 inserted)
+NOTE: 27 inserted columns is outside the 10-20 the brief calls moderate
+arrows passing through an occupied cell: 7 before, 7 after
+  arrows into / out of new techs that cross a cell: 0
+  existing arrows that cross a NEW tech's cell: 0
+  existing arrows that newly cross an existing cell (because of the shift): 0
+  crossings of the live tree that the weave removes: 0
+overlapping vertical runs of arrows with different ends ("tangles"): 0 before, 0 after, 0 of them new
+--- violations: 0 ---

@@ -1,0 +1,358 @@
+
+== CIVICOPTION_GOVERNMENT (19)
+  -                  CIVIC_ANARCHISM                    Anarchism                      NONE                                     core
+  Prehistoric    14  CIVIC_CHIEFDOM                     Chiefdom                       TECH_CHIEFDOM                            core
+  Ancient        30  CIVIC_DESPOTISM                    Despotism                      TECH_BRONZE_WORKING                      core
+  Ancient        32  CIVIC_MONARCHY                     Monarchy                       TECH_MONARCHY                            core
+  Classical      36  CIVIC_REPUBLIC                     Republic                       TECH_DEMOCRACY                           core
+  Classical      40  CIVIC_HZ_OLIGARCHY                 Oligarchy                      TECH_HZ_CITIZENSHIP                      r7
+  Medieval       44  CIVIC_THEOCRACY                    Theocracy                      TECH_THEOLOGY                            core
+  Medieval       50  CIVIC_HZ_MERCHANT_REPUBLIC         Merchant Republic              TECH_HZ_BILLS_OF_EXCHANGE                r7
+  Renaissance    63  CIVIC_HZ_CONSTITUTIONAL_MONARCHY   Constitutional Monarchy        TECH_CONSTITUTION                        r7
+  Renaissance    65  CIVIC_DEMOCRACY                    Democracy                      TECH_REPRESENTATIVE_DEMOCRACY            core
+  Atomic         79  CIVIC_TOTALITARIANISM              Totalitarianism                TECH_FASCISM                             core
+  Information   103  CIVIC_HZ_LIQUID_DEMOCRACY          Liquid Democracy               TECH_HZ_DIGITAL_RIGHTS                   r7
+  Information   104  CIVIC_TECHNOCRACY                  Technocracy                    TECH_VIRTUAL_SOCIETY                     core
+  Nanotech      121  CIVIC_HZ_FUTARCHY                  Futarchy                       TECH_CYBERSOCIAL_INTEGRATION             *R8
+  Transhuman    125  CIVIC_HZ_DEMARCHY                  Demarchy                       TECH_SOCIAL_CALCULUS                     *R8
+  Transhuman    131  CIVIC_GESTALT_MIND                 Gestalt Mind                   TECH_SENTIENT_EARTH                      core
+  Stellar       143  CIVIC_GERONTOCRACY                 Gerontocracy                   TECH_GERONTOCRACY                        core
+  Stellar       145  CIVIC_GALACTIC_FEDERATION          Sol Federation                 TECH_ARTIFICIAL_PLANETS                  core
+  Stellar       145  CIVIC_UNIVERSAL_EMPIRE             Sol Imperium                   TECH_ORBITAL_ENGINEERING                 core
+
+== CIVICOPTION_RULE (19)
+  -                  CIVIC_OBEDIENCE                    Obedience                      NONE                                     core
+  Ancient        24  CIVIC_CITY_STATES                  City States                    TECH_MASONRY                             core
+  Classical      35  CIVIC_MAGISTRATES                  Magistrates                    TECH_CODE_OF_LAWS                        core
+  Classical      37  CIVIC_MERITOCRACY                  Meritocracy                    TECH_MERITOCRACY                         core
+  Classical      37  CIVIC_HZ_SATRAPIES                 Satrapies                      TECH_HZ_GEOGRAPHY                        r7
+  Medieval       44  CIVIC_BUREAUCRACY                  Bureaucracy                    TECH_CIVIL_SERVICE                       core
+  Medieval       44  CIVIC_VASSALAGE                    Vassalage                      TECH_VASSALAGE                           core
+  Renaissance    55  CIVIC_CONFEDERACY                  Confederacy                    TECH_LEADERSHIP                          core
+  Renaissance    63  CIVIC_FEDERALISM                   Federalism                     TECH_RIFLING                             core
+  Atomic         79  CIVIC_MARTIAL_LAW                  Martial Law                    TECH_FASCISM                             core
+  Atomic         85  CIVIC_HZ_SUBSIDIARITY              Subsidiarity                   TECH_HZ_HUMAN_RIGHTS                     r7
+  Information   999  CIVIC_HZ_OPEN_GOVERNMENT           Open Government                TECH_HZ_E_GOVERNMENT                     *R8
+  Nanotech      112  CIVIC_GRID                         Grid                           TECH_MASS_SURVEILLANCE                   core
+  Nanotech      112  CIVIC_POLYSTATE                    Polystate                      TECH_MESH_NETWORKS                       core
+  Transhuman    123  CIVIC_MACHINE_RULE                 Machine Rule                   TECH_BINARY_LEGISLATION                  core
+  Transhuman    124  CIVIC_MIND_CONTROL                 Mind Control                   TECH_SIMULATED_REALITY                   core
+  Stellar       139  CIVIC_SOCIETAL_MOLDING             Societal Molding               TECH_PRECISION_SOCIAL_ENGINEERING        core
+  Stellar       139  CIVIC_PHRONESIS                    Phronesis                      TECH_CULTURAL_EVOLUTION                  core
+  Stellar       139  CIVIC_HZ_POLYCENTRIC_GOVERNANCE    Polycentric Governance         TECH_COLONY_GOVERNANCE                   *R8
+
+== CIVICOPTION_POWER (18)
+  -                  CIVIC_STRONGMAN                    Strongman                      NONE                                     core
+  Prehistoric     9  CIVIC_HZ_COUNCIL_OF_ELDERS         Council of Elders              TECH_CONDUCT                             r7
+  Ancient        29  CIVIC_MATRIARCHY                   Matriarchy                     TECH_MATRIARCHY                          core
+  Ancient        30  CIVIC_PATRIARCHY                   Patriarchy                     TECH_PATRIARCHY                          core
+  Ancient        30  CIVIC_JUNTA                        Junta                          TECH_BRONZE_WORKING                      core
+  Ancient        32  CIVIC_SOVEREIGNTY                  Sovereignty                    TECH_MONARCHY                            core
+  Classical      36  CIVIC_LEGISLATURE                  Legislature                    TECH_DEMOCRACY                           core
+  Classical      36  CIVIC_HZ_MANDATE_OF_HEAVEN         Mandate of Heaven              TECH_CALENDAR                            r7
+  Medieval       46  CIVIC_HZ_RULE_OF_LAW               Rule of Law                    TECH_HZ_COMMON_LAW                       r7
+  Renaissance    56  CIVIC_DIVINE_RIGHT                 Divine Right                   TECH_DIVINE_RIGHT                        core
+  Renaissance    65  CIVIC_SEPARATION_OF_POWER          Separation of Power            TECH_REPRESENTATIVE_DEMOCRACY            core
+  Atomic         79  CIVIC_SINGLE_PARTY                 Single Party                   TECH_FASCISM                             core
+  Information   999  CIVIC_HZ_TRUSTEES_OF_POSTERITY     Trustees of Posterity          TECH_HZ_EXISTENTIAL_RISK_STUDIES         *R8
+  Nanotech      113  CIVIC_PLUTOCRACY                   Plutocracy                     TECH_MEGACORPORATIONS                    core
+  Transhuman    128  CIVIC_HZ_FRANCHISE_OF_MINDS        Franchise of Minds             TECH_SAPIENTROIDS                        *R8
+  Stellar       141  CIVIC_PROTOCOL                     Protocol                       TECH_DATA_ARCHIVAL                       core
+  Stellar       146  CIVIC_COMPUTATION                  Computation                    TECH_STELLAR_COMPUTING                   core
+  Stellar       149  CIVIC_ASCENDANCY                   Ascendancy                     TECH_KARDASHEV_ASCENSION                 core
+
+== CIVICOPTION_MILITARY (19)
+  -                  CIVIC_MILITIA                      Militia                        NONE                                     core
+  Prehistoric     9  CIVIC_BANDITRY                     Banditry                       TECH_THEFT                               core
+  Prehistoric    15  CIVIC_TRIBAL_WARFARE               Tribal Warfare                 TECH_WARFARE                             core
+  Ancient        21  CIVIC_HZ_WARRIOR_CASTE             Warrior Caste                  TECH_CASTE_SYSTEM                        r7
+  Classical      34  CIVIC_CONSCRIPTION                 Conscription                   TECH_MILITARY_TRAINING                   core
+  Classical      34  CIVIC_MERCENARIES                  Mercenaries                    TECH_CURRENCY                            core
+  Classical      39  CIVIC_PACIFISM                     Pacifism                       TECH_PHILOSOPHY                          core
+  Medieval       45  CIVIC_VASSAL_LEVIES                Vassal Levies                  TECH_FEUDALISM                           core
+  Renaissance    58  CIVIC_HZ_STANDING_ARMY             Standing Army                  TECH_FLINTLOCK                           r7
+  Renaissance    59  CIVIC_VOLUNTARY                    Voluntary                      TECH_SOCIAL_CONTRACT                     core
+  Renaissance    65  CIVIC_HZ_MASS_MOBILIZATION         Mass Mobilization              TECH_GRAND_WAR                           r7
+  Atomic         81  CIVIC_HZ_DETERRENCE                Deterrence                     TECH_FISSION                             *R8
+  Information   108  CIVIC_ROBOTIC                      Robotic                        TECH_MILITARY_ROBOTICS                   core
+  Nanotech      113  CIVIC_CLONED                       Cloned                         TECH_MAINSTREAM_CLONING                  core
+  Transhuman    129  CIVIC_HZ_HUMAN_CONTROL             Meaningful Human Control       TECH_ADVANCED_WARMACHINES                *R8
+  Stellar       140  CIVIC_AUTONOMOUS_SWARMS            Autonomous Swarms              TECH_NANOMORPHIC_TROIDS                  core
+  Stellar       145  CIVIC_STARFARING                   Starfaring                     TECH_WEAPONIZED_ANTIMATTER               core
+  Cosmic        138  CIVIC_TIME_DRAFTING                Time Drafting                  TECH_TIME_TRAVEL DISABLED                core
+  Transcendent  154  CIVIC_INTERDIMENSIONAL             Interdimensional               TECH_COSMIC_WARFARE DISABLED             core
+
+== CIVICOPTION_RELIGION (17)
+  -                  CIVIC_IRRELIGION                   Irreligion                     NONE                                     core
+  Prehistoric     5  CIVIC_FOLKLORE                     Folklore                       TECH_RITUALISM                           core
+  Prehistoric    17  CIVIC_DIVINE_CULT                  Divine Cult                    TECH_MYSTICISM                           core
+  Ancient        28  CIVIC_PROPHETS                     Prophets                       TECH_DIVINATION                          core
+  Ancient        30  CIVIC_STATE_CHURCH                 State Church                   TECH_MONOTHEISM                          core
+  Classical      34  CIVIC_HZ_MYSTERY_CULTS             Mystery Cults                  TECH_MEDITATION                          r7
+  Medieval       45  CIVIC_FREE_CHURCH                  Free Church                    TECH_PAPACY                              core
+  Medieval       45  CIVIC_INQUISITORIAL                Inquisitorial                  TECH_FUNDAMENTALISM                      core
+  Medieval       48  CIVIC_HZ_MONASTIC_ORDERS           Monastic Orders                TECH_HZ_MONASTICISM                      r7
+  Renaissance    54  CIVIC_SECULARISM                   Secularism                     TECH_HUMANISM                            core
+  Renaissance    57  CIVIC_HZ_RELIGIOUS_TOLERATION      Religious Toleration           TECH_HZ_REFORMATION                      r7
+  Industrial     76  CIVIC_ANTIRELIGION                 Antireligion                   TECH_COMPULSORY_EDUCATION                core
+  Atomic         84  CIVIC_HZ_INTERFAITH_DIALOGUE       Interfaith Dialogue            TECH_GLOBALIZATION                       *R8
+  Nanotech      119  CIVIC_HZ_ECOTHEOLOGY               Ecotheology                    TECH_ENVIRONMENTAL_ECONOMICS             *R8
+  Transhuman    125  CIVIC_NEO_SYNCRETISM               Neo-Syncretism                 TECH_SYNERGETICS                         core
+  Stellar       140  CIVIC_COSMIC_ENLIGHTENING          Cosmic Enlightening            TECH_COSMIC_PERSPECTIVE                  core
+  Stellar       147  CIVIC_APOTHEOSIS                   Apotheosis                     TECH_STELLAR_ENGINE                      core
+
+== CIVICOPTION_SOCIETY (19)
+  -                  CIVIC_PRIMITIVE                    Primitive                      NONE                                     core
+  Prehistoric    13  CIVIC_TRIBAL                       Tribal                         TECH_TRIBALISM                           core
+  Ancient        21  CIVIC_CASTE_SYSTEM                 Caste System                   TECH_CASTE_SYSTEM                        core
+  Classical      34  CIVIC_BOURGEOIS                    Bourgeois                      TECH_ARISTOCRACY                         core
+  Classical      36  CIVIC_PROLETARIAT                  Proletariat                    TECH_DEMOCRACY                           core
+  Classical      40  CIVIC_HZ_CITIZEN_BODY              Citizen Body                   TECH_HZ_CITIZENSHIP                      r7
+  Medieval       45  CIVIC_FEUDAL                       Feudal                         TECH_FEUDALISM                           core
+  Medieval       51  CIVIC_HZ_ESTATES                   Estates of the Realm           TECH_PARLIAMENTS                         r7
+  Renaissance    62  CIVIC_EGALITARIAN                  Egalitarian                    TECH_LIBERALISM                          core
+  Renaissance    64  CIVIC_NATIONALIST                  Nationalist                    TECH_NATIONALISM                         core
+  Industrial     71  CIVIC_MARXIST                      Marxist                        TECH_MARXISM                             core
+  Atomic         85  CIVIC_HZ_OPEN_SOCIETY              Open Society                   TECH_HZ_HUMAN_RIGHTS                     r7
+  Information    96  CIVIC_HZ_NETWORK_SOCIETY           Network Society                TECH_HZ_HYPERTEXT                        r7
+  Nanotech      113  CIVIC_CORPOR_NATION                Corpor-Nation                  TECH_MEGACORPORATIONS                    core
+  Transhuman    128  CIVIC_HZ_MORPHOLOGICAL_FREEDOM     Morphological Freedom          TECH_TRANSHUMANISM                       *R8
+  Transhuman    129  CIVIC_BIOLOGICAL_CASTES            Biological Castes              TECH_HUMAN_TRANSMUTATION                 core
+  Stellar       142  CIVIC_ADAPTED_LINEAGES             Adapted Lineages               TECH_ADAPTIVE_RADIATION                  core
+  Stellar       143  CIVIC_HZ_PLURAL_PERSONHOOD         Plural Personhood              TECH_POSTHUMANISM                        *R8
+  Stellar       147  CIVIC_IMMATERIAL                   Immaterial                     TECH_PHASING                             core
+
+== CIVICOPTION_ECONOMY (19)
+  -                  CIVIC_COMMUNALISM                  Communalism                    NONE                                     core
+  Prehistoric     8  CIVIC_SUBSISTENCE                  Subsistence                    TECH_TRACKING                            core
+  Prehistoric    11  CIVIC_BARTER                       Barter                         TECH_BARTER                              core
+  Ancient        25  CIVIC_TRADE                        Trade                          TECH_TRADE                               core
+  Ancient        26  CIVIC_HZ_PALACE_ECONOMY            Palace Economy                 TECH_HZ_TOKENS_AND_SEALS                 r7
+  Medieval       47  CIVIC_GUILDS                       Guilds                         TECH_GUILDS                              core
+  Renaissance    58  CIVIC_MERCANTILISM                 Mercantilism                   TECH_MERCANTILISM                        core
+  Renaissance    63  CIVIC_FREE_MARKET                  Free Market                    TECH_ECONOMICS                           core
+  Industrial     68  CIVIC_HZ_COOPERATIVES              Cooperatives                   TECH_HZ_JACQUARD_LOOM                    r7
+  Atomic         78  CIVIC_CORPORATISM                  Corporatism                    TECH_INDUSTRIALISM                       core
+  Atomic         79  CIVIC_PLANNED                      Planned                        TECH_COMMUNISM                           core
+  Atomic         81  CIVIC_REGULATED                    Regulated                      TECH_APPLIED_ECONOMICS                   core
+  Atomic         87  CIVIC_GREEN                        Green                          TECH_ECOLOGY                             core
+  Information   103  CIVIC_HZ_PLATFORM_ECONOMY          Platform Economy               TECH_HZ_STREAMING_MEDIA                  r7
+  Nanotech      999  CIVIC_HZ_PEER_PRODUCTION           Peer Production                TECH_HZ_COMMONS_GOVERNANCE               *R8
+  Transhuman    124  CIVIC_POST_SCARCITY                Post-Scarcity                  TECH_UTOPIA_DESTINY                      core
+  Transhuman    131  CIVIC_HZ_ASTEROID_HOMESTEADING     Asteroid Homesteading          TECH_ASTEROID_EXTRACTION                 *R8
+  Stellar       136  CIVIC_AUTARKY                      Habitat Autarky                TECH_COLONY_ARCOLOGY                     core
+  Stellar       144  CIVIC_PANDIMENSIONAL               Swarm Economics                TECH_STAR_LIFTING                        core
+
+== CIVICOPTION_WELFARE (18)
+  -                  CIVIC_SURVIVAL                     Survival                       NONE                                     core
+  Ancient        20  CIVIC_CHARITY                      Charity                        TECH_COMMUNITY                           core
+  Classical      34  CIVIC_CHURCH                       Church                         TECH_MEDITATION                          core
+  Classical      36  CIVIC_PUBLIC_WORKS                 Public Works                   TECH_CITY_PLANNING                       core
+  Classical      40  CIVIC_HZ_GRAIN_DOLE                Grain Dole                     TECH_HZ_CITIZENSHIP                      r7
+  Medieval       47  CIVIC_PHILANTHROPIC                Philanthropic                  TECH_USURY                               core
+  Renaissance    57  CIVIC_HZ_POOR_LAWS                 Poor Laws                      TECH_HZ_REFORMATION                      r7
+  Renaissance    60  CIVIC_HZ_FRIENDLY_SOCIETIES        Friendly Societies             TECH_HZ_PROBABILITY                      r7
+  Renaissance    65  CIVIC_SUBSIDIZED                   Subsidized                     TECH_REPRESENTATIVE_DEMOCRACY            core
+  Industrial     70  CIVIC_PRIVATIZED                   Privatized                     TECH_ASSEMBLY_LINE                       core
+  Industrial     72  CIVIC_SOCIALIZED                   Socialized                     TECH_LABOR_UNIONS                        core
+  Atomic         86  CIVIC_HZ_NATIONAL_INSURANCE        National Insurance             TECH_MODERN_HEALTH_CARE                  *R8
+  Information   100  CIVIC_HZ_BASIC_INCOME              Universal Basic Income         TECH_HZ_DISTRIBUTED_LEDGERS              r7
+  Nanotech      116  CIVIC_HZ_LONGEVITY_DIVIDEND        Longevity Dividend             TECH_ANTI_AGING_MEDICINE                 *R8
+  Nanotech      119  CIVIC_ECO_FRIENDLY                 Eco-Friendly                   TECH_ENVIRONMENTAL_ECONOMICS             core
+  Transhuman    124  CIVIC_SUPERHUMAN                   Superhuman                     TECH_HOMO_SUPERIOR                       core
+  Stellar       141  CIVIC_CORNUCOPIA                   Cornucopia                     TECH_MOLECULAR_ASSEMBLY                  core
+  Stellar       143  CIVIC_EUDAIMONIA                   Eudaimonia                     TECH_POSTHUMANISM                        core
+
+== CIVICOPTION_CURRENCY (18)
+  -                  CIVIC_CURRENCY_LESS                Currency-less                  NONE                                     core
+  Ancient        22  CIVIC_METALS                       Metals                         TECH_MINING                              core
+  Ancient        26  CIVIC_HZ_COMMODITY_MONEY           Commodity Money                TECH_HZ_CARAVAN_TRADE                    r7
+  Classical      34  CIVIC_COINAGE                      Coinage                        TECH_CURRENCY                            core
+  Medieval       50  CIVIC_HZ_LETTERS_OF_CREDIT         Letters of Credit              TECH_HZ_BILLS_OF_EXCHANGE                r7
+  Medieval       51  CIVIC_CERTIFIED                    Certified                      TECH_BANKING                             core
+  Renaissance    54  CIVIC_PAPER_MONEY                  Paper Money                    TECH_PRINTING_PRESS                      core
+  Renaissance    60  CIVIC_HZ_MANAGED_CURRENCY          Managed Currency               TECH_HZ_CENTRAL_BANKING                  r7
+  Renaissance    64  CIVIC_GOLD_STANDARD                Gold Standard                  TECH_NATIONALISM                         core
+  Renaissance    64  CIVIC_FIAT_MONEY                   Fiat Money                     TECH_REPLACEABLE_PARTS                   core
+  Atomic         81  CIVIC_CREDIT                       Credit                         TECH_APPLIED_ECONOMICS                   core
+  Information    97  CIVIC_DIGITAL                      Digital                        TECH_COMMUNICATION_NETWORKS              core
+  Information   100  CIVIC_HZ_CRYPTOCURRENCY            Cryptocurrency                 TECH_HZ_DISTRIBUTED_LEDGERS              r7
+  Nanotech      121  CIVIC_HZ_CLEARING_UNION            Clearing Union                 TECH_LUNAR_TRADE                         *R8
+  Transhuman    124  CIVIC_POST_CURRENCY                Post-Currency                  TECH_UTOPIA_DESTINY                      core
+  Transhuman    129  CIVIC_HZ_WATER_STANDARD            Water Standard                 TECH_HZ_COMET_HARVESTING                 *R8
+  Stellar       145  CIVIC_ENERGY                       Energy                         TECH_ASTROENGINEERING                    core
+  Stellar       146  CIVIC_KNOWLEDGE                    Knowledge                      TECH_ARTIFICIAL_STARS                    core
+
+== CIVICOPTION_WORKFORCE (16)
+  -                  CIVIC_UNORGANIZED                  Unorganized                    NONE                                     core
+  Prehistoric     4  CIVIC_COMMUNAL                     Communal                       TECH_COOPERATION                         core
+  Ancient        21  CIVIC_HZ_CORVEE                    Corvee Labor                   TECH_HZ_BRICKMAKING                      r7
+  Ancient        29  CIVIC_SPECIALIZED                  Specialized                    TECH_SPECIALIZATION                      core
+  Medieval       45  CIVIC_SERFDOM                      Serfdom                        TECH_FEUDALISM                           core
+  Renaissance    58  CIVIC_CAPITALIST                   Capitalist                     TECH_CORPORATION                         core
+  Industrial     72  CIVIC_COLLECTIVIST                 Collectivist                   TECH_LABOR_UNIONS                        core
+  Industrial     74  CIVIC_HZ_EIGHT_HOUR_DAY            Eight-Hour Day                 TECH_HZ_STANDARD_TIME                    r7
+  Industrial     75  CIVIC_CENTRALIZED                  Centralized                    TECH_MANAGEMENT                          core
+  Atomic         85  CIVIC_HZ_COLLECTIVE_BARGAINING     Collective Bargaining          TECH_CONGLOMERATES                       *R8
+  Information    96  CIVIC_HZ_REMOTE_WORK               Remote Work                    TECH_HZ_HYPERTEXT                        r7
+  Nanotech      119  CIVIC_AUTOMATED                    Automated                      TECH_ANDROIDS                            core
+  Transhuman    128  CIVIC_ENGINEERED                   Engineered                     TECH_SAPIENTROIDS                        core
+  Transhuman    129  CIVIC_HZ_RIGHT_TO_DISCONNECT       Right to Disconnect            TECH_TERRA_COMPUTER                      *R8
+  Stellar       145  CIVIC_HYPERINTELLIGENT             Hyperintelligent               TECH_SINGULARITY_STABILIZATION           core
+  Stellar       146  CIVIC_EMULATED_LABOR               Emulated Labor                 TECH_STELLAR_COMPUTING                   core
+
+== CIVICOPTION_EDUCATION (20)
+  -                  CIVIC_IGNORANCE                    Ignorance                      NONE                                     core
+  Prehistoric     3  CIVIC_ORAL_TRADITION               Oral Tradition                 TECH_ORAL_TRADITION                      core
+  Ancient        29  CIVIC_WRITTEN_TRADITION            Written Tradition              TECH_WRITING                             core
+  Ancient        31  CIVIC_HZ_TABLET_HOUSES             Tablet Houses                  TECH_HZ_SCRIBAL_SCHOOLS                  r7
+  Classical      34  CIVIC_MARTIAL                      Martial                        TECH_MILITARY_TRAINING                   core
+  Classical      38  CIVIC_HZ_LIBERAL_ARTS              Liberal Arts                   TECH_HZ_ACADEMIES                        r7
+  Medieval       44  CIVIC_RELIGIOUS                    Religious                      TECH_THEOLOGY                            core
+  Medieval       47  CIVIC_APPRENTICESHIP               Apprenticeship                 TECH_GUILDS                              core
+  Renaissance    58  CIVIC_CORPORATE                    Corporate                      TECH_CORPORATION                         core
+  Industrial     67  CIVIC_HZ_ACADEMIC_FREEDOM          Academic Freedom               TECH_HZ_RESEARCH_UNIVERSITIES            r7
+  Industrial     76  CIVIC_COMPULSORY                   Compulsory                     TECH_COMPULSORY_EDUCATION                core
+  Atomic         78  CIVIC_PROPAGANDA                   Propaganda                     TECH_PROPAGANDA                          core
+  Atomic         81  CIVIC_HZ_MASS_HIGHER_EDUCATION     Mass Higher Education          TECH_HZ_BIG_SCIENCE                      *R8
+  Information   100  CIVIC_HZ_OPEN_LEARNING             Open Learning                  TECH_HZ_OPEN_KNOWLEDGE                   r7
+  Information   104  CIVIC_ONLINE                       Online                         TECH_VIRTUAL_SOCIETY                     core
+  Nanotech      117  CIVIC_FAST                         Fast                           TECH_EXOCORTEX_NETWORKS                  core
+  Transhuman    128  CIVIC_INSTANT                      Instant                        TECH_KNOWLEDGE_MERCANTILISM              core
+  Stellar       141  CIVIC_TOTAL_ARCHIVE                Total Archive                  TECH_DATA_ARCHIVAL                       core
+  Stellar       143  CIVIC_HZ_LIFELONG_LEARNING         Lifelong Learning              TECH_GERONTOCRACY                        *R8
+  Stellar       144  CIVIC_OMNISCIENCE                  Omniscience                    TECH_PLANET_SCANNING                     core
+
+== CIVICOPTION_LANGUAGE (14)
+  -                  CIVIC_NONVERBAL                    Nonverbal                      NONE                                     core
+  Prehistoric     1  CIVIC_NATIVE_LANGUAGE              Native Language                TECH_LANGUAGE                            core
+  Ancient        25  CIVIC_TRADE_LANGUAGE               Trade Language                 TECH_TRADE                               core
+  Ancient        29  CIVIC_INTERPRETERS                 Interpreters                   TECH_WRITING                             core
+  Classical      38  CIVIC_HZ_SACRED_LANGUAGE           Sacred Language                TECH_HZ_THE_CODEX                        r7
+  Medieval       50  CIVIC_HZ_VERNACULAR                Vernacular Literature          TECH_HZ_WOODBLOCK_PRINTING               r7
+  Renaissance    62  CIVIC_HZ_LANGUAGE_ACADEMIES        Language Academies             TECH_HZ_ENCYCLOPEDISM                    *R8
+  Industrial     76  CIVIC_CODIFIED                     Codified                       TECH_COMPULSORY_EDUCATION                core
+  Atomic         84  CIVIC_WORLD_LANGUAGE               World Language                 TECH_GLOBALIZATION                       core
+  Atomic         90  CIVIC_HZ_MULTILINGUALISM           Multilingualism                TECH_MINORITY_RIGHTS                     r7
+  Information   101  CIVIC_HZ_PLAIN_LANGUAGE            Plain Language                 TECH_DIGITIZATION                        *R8
+  Nanotech      120  CIVIC_UNIVERSAL_TRANSLATOR         Universal Translator           TECH_UNIVERSAL_TRANSLATOR                core
+  Transhuman    126  CIVIC_TELEPATHIC                   Telepathic                     TECH_MIND_UPLOADING                      core
+  Stellar       144  CIVIC_XENOSEMIOTIC                 Pansemiotics                   TECH_ASTROANTHROPOLOGY                   core
+
+== CIVICOPTION_IMMIGRATION (14)
+  -                  CIVIC_BORDERLESS                   Borderless                     NONE                                     core
+  Classical      34  CIVIC_OPEN_BORDERS                 Open Borders                   TECH_ALPHABET                            core
+  Classical      34  CIVIC_CLOSED_BORDERS               Closed Borders                 TECH_ALPHABET                            core
+  Classical      40  CIVIC_HZ_RESIDENT_ALIENS           Resident Aliens                TECH_HZ_CITIZENSHIP                      r7
+  Renaissance    54  CIVIC_HZ_SETTLER_CHARTERS          Settler Charters               TECH_HZ_FULL_RIGGED_SHIPS                r7
+  Industrial     75  CIVIC_SECURED_BORDERS              Secured Borders                TECH_FOREIGN_POLICY                      core
+  Atomic         83  CIVIC_HZ_GUEST_WORKERS             Guest Workers                  TECH_HZ_CONTAINERIZATION                 r7
+  Atomic         84  CIVIC_SKILLED_WORKERS              Skilled Workers                TECH_GLOBALIZATION                       core
+  Atomic         85  CIVIC_HZ_RIGHT_OF_ASYLUM           Right of Asylum                TECH_HZ_HUMAN_RIGHTS                     r7
+  Nanotech      111  CIVIC_HZ_CLIMATE_PASSPORT          Climate Passport               TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS      *R8
+  Nanotech      121  CIVIC_VIRTUAL_CITIZENSHIP          Virtual Citizenship            TECH_CYBERSOCIAL_INTEGRATION             core
+  Transhuman    126  CIVIC_HZ_UPLOAD_CITIZENSHIP        Upload Citizenship             TECH_MIND_UPLOADING                      *R8
+  Stellar       139  CIVIC_POST_BORDERS                 Post-Borders                   TECH_COLONY_GOVERNANCE                   core
+  Stellar       141  CIVIC_INTERSTELLAR                 Open Habitats                  TECH_TELEPORTATION                       core
+
+== CIVICOPTION_AGRICULTURE (17)
+  -                  CIVIC_HUNTER_GATHERING             Hunter-Gathering               NONE                                     core
+  Ancient        20  CIVIC_SMALLHOLDING                 Smallholding                   TECH_AGRICULTURE                         core
+  Ancient        22  CIVIC_HZ_PASTORALISM               Pastoralism                    TECH_HZ_DAIRYING                         r7
+  Classical      34  CIVIC_HZ_LATIFUNDIA                Latifundia                     TECH_ARISTOCRACY                         *R8
+  Medieval       45  CIVIC_HZ_OPEN_FIELDS               Open-Field System              TECH_HZ_HORSE_COLLAR                     r7
+  Medieval       47  CIVIC_AGRICULTURAL_GUILDS          Agricultural Guilds            TECH_GUILDS                              core
+  Renaissance    63  CIVIC_PRIVATE_OWNED                Private Owned                  TECH_ECONOMICS                           core
+  Renaissance    64  CIVIC_HZ_IMPROVING_LANDLORDS       Improving Landlords            TECH_HZ_SELECTIVE_BREEDING               r7
+  Renaissance    65  CIVIC_INCENTIVIZED                 Incentivized                   TECH_REPRESENTATIVE_DEMOCRACY            core
+  Industrial     71  CIVIC_CORPORATE_OWNED              Corporate Owned                TECH_AGRICULTURAL_ENGINEERING            core
+  Atomic         79  CIVIC_STATE_OWNED                  State Owned                    TECH_COMMUNISM                           core
+  Atomic         87  CIVIC_ORGANIC_FARMING              Organic Farming                TECH_ECOLOGY                             core
+  Information   103  CIVIC_HZ_PRECISION_FARMING         Precision Farming              TECH_HZ_PRECISION_AGRICULTURE            r7
+  Nanotech      113  CIVIC_LAB_GROWN_FOOD               Lab-Grown Food                 TECH_AUGMENTED_CONSUMABLES               core
+  Transhuman    129  CIVIC_HZ_BIOREGENERATIVE_FARMING   Bioregenerative Farming        TECH_HZ_CLOSED_ECOSYSTEMS                *R8
+  Stellar       141  CIVIC_NUTRIENT_REPLICATION         Nutrient Replication           TECH_MOLECULAR_ASSEMBLY                  core
+  Stellar       144  CIVIC_ECOSYNTHETIC                 Ecosynthetic Farming           TECH_ECOSYNTHESIS                        core
+
+== CIVICOPTION_GARBAGE (16)
+  -                  CIVIC_GARBAGE_ANYWHERE             Garbage Anywhere               NONE                                     core
+  Prehistoric    10  CIVIC_BURN_GARBAGE                 Burn Garbage                   TECH_FIRE_MAKING                         core
+  Ancient        28  CIVIC_HZ_NIGHT_SOIL                Night Soil Collection          TECH_HZ_TERRACE_FARMING                  r7
+  Ancient        31  CIVIC_WASTE_TO_SEA                 Waste to Sea                   TECH_SEAFARING                           core
+  Classical      41  CIVIC_LANDFILLS                    Landfills                      TECH_SANITATION                          core
+  Medieval       48  CIVIC_HZ_RAG_AND_BONE              Rag-and-Bone Trade             TECH_HZ_SPINNING_WHEEL                   r7
+  Renaissance    63  CIVIC_WASTE_EXPORTATION            Waste Exportation              TECH_ECONOMICS                           core
+  Renaissance    63  CIVIC_WASTE_IMPORTATION            Waste Importation              TECH_ECONOMICS                           core
+  Atomic         78  CIVIC_WASTE_TO_ENERGY              Waste to Energy                TECH_INDUSTRIALISM                       core
+  Atomic         90  CIVIC_RECYCLED                     Recycled                       TECH_RECYCLING                           core
+  Information   999  CIVIC_HZ_DEBRIS_MITIGATION         Debris Mitigation              TECH_HZ_SPACE_DOMAIN_AWARENESS           *R8
+  Nanotech      120  CIVIC_OFF_PLANET_DUMPING           Off-Planet Dumping             TECH_LEVITATION                          core
+  Transhuman    123  CIVIC_HZ_PLANETARY_PROTECTION      Planetary Protection           TECH_HZ_OCEAN_WORLDS                     *R8
+  Stellar       138  CIVIC_CLOSED_LOOP                  Closed Loop                    TECH_CLOSED_ECONOMIES                    core
+  Stellar       140  CIVIC_ATOMIZED                     Atomized                       TECH_ATOMIZATION_FIELD                   core
+  Transcendent  151  CIVIC_DEMATERIALIZED               Dematerialized                 TECH_MATERIALIZATION DISABLED            core
+
+== CIVICOPTION_HZ_JUSTICE (12)
+  -                  CIVIC_HZ_BLOOD_FEUD                Blood Feud                     NONE                                     r7
+  Ancient        28  CIVIC_HZ_TRIAL_BY_ORDEAL           Trial by Ordeal                TECH_DIVINATION                          r7
+  Classical      35  CIVIC_HZ_WRITTEN_CODES             Written Codes                  TECH_CODE_OF_LAWS                        r7
+  Medieval       46  CIVIC_HZ_JURY_TRIAL                Jury Trial                     TECH_HZ_COMMON_LAW                       r7
+  Renaissance    56  CIVIC_HZ_INQUISITORIAL_COURTS      Inquisitorial Courts           TECH_JURISPRUDENCE                       r7
+  Renaissance    56  CIVIC_HZ_PENAL_COLONIES            Penal Colonies                 TECH_COLONIALISM                         r7
+  Industrial     73  CIVIC_HZ_PENITENTIARIES            Penitentiaries                 TECH_CRIMINOLOGY                         r7
+  Atomic         85  CIVIC_HZ_REHABILITATIVE_JUSTICE    Rehabilitative Justice         TECH_HZ_HUMAN_RIGHTS                     r7
+  Information   105  CIVIC_HZ_RESTORATIVE_JUSTICE       Restorative Justice            TECH_COMPUTATIONAL_SOCIOLOGY             *R8
+  Nanotech      112  CIVIC_HZ_PREDICTIVE_POLICING       Predictive Policing            TECH_MASS_SURVEILLANCE                   r7
+  Nanotech      118  CIVIC_HZ_SYNTHETIC_JURISTS         Synthetic Jurists              TECH_HZ_SYNTHETIC_PERSONHOOD             r7
+  Transhuman    123  CIVIC_HZ_COGNITIVE_LIBERTY         Cognitive Liberty              TECH_NEURON_ENGINEERING                  *R8
+
+== CIVICOPTION_HZ_FOREIGN (12)
+  -                  CIVIC_HZ_ISOLATION                 Isolation                      NONE                                     r7
+  Prehistoric    15  CIVIC_HZ_TRIBUTE                   Tribute                        TECH_SLAVERY                             r7
+  Ancient        32  CIVIC_HZ_MARRIAGE_ALLIANCES        Marriage Alliances             TECH_MONARCHY                            r7
+  Ancient        32  CIVIC_HZ_TREATY_DIPLOMACY          Treaty Diplomacy               TECH_HZ_TREATIES                         r7
+  Renaissance    60  CIVIC_HZ_BALANCE_OF_POWER          Balance of Power               TECH_HZ_LAW_OF_NATIONS                   r7
+  Industrial     73  CIVIC_HZ_GUNBOAT_DIPLOMACY         Gunboat Diplomacy              TECH_IMPERIALISM                         r7
+  Industrial     74  CIVIC_HZ_COLLECTIVE_SECURITY       Collective Security            TECH_HZ_HUMANITARIAN_LAW                 r7
+  Atomic         84  CIVIC_HZ_NON_ALIGNMENT             Non-Alignment                  TECH_GLOBALIZATION                       r7
+  Atomic         84  CIVIC_HZ_SOFT_POWER                Soft Power                     TECH_MASS_MEDIA                          r7
+  Information   105  CIVIC_HZ_SOLAR_COMPACT             Solar Compact                  TECH_HZ_SPACE_LAW                        r7
+  Transhuman    131  CIVIC_HZ_PLANETARY_DEFENSE_COALITION Planetary Defense Coalition    TECH_PLANETARY_DEFENSES                  *R8
+  Stellar       999  CIVIC_HZ_SOL_COMMONS               Sol Commons                    TECH_HZ_STELLAR_COMMONS (scouted)        *R8
+
+== CIVICOPTION_HZ_PURPOSE (14)
+  Prehistoric   999  CIVIC_HZ_ENDURANCE                 Endurance                      NONE                                     *R8
+  Ancient        22  CIVIC_HZ_ANCESTRAL_GLORY           Ancestral Glory                TECH_ANCESTOR_WORSHIP                    *R8
+  Classical      36  CIVIC_HZ_ETERNAL_CITY              Eternal City                   TECH_CONSTRUCTION                        *R8
+  Medieval       44  CIVIC_HZ_HOLY_MISSION              Holy Mission                   TECH_THEOLOGY                            *R8
+  Renaissance    59  CIVIC_HZ_MERCANTILE_AMBITION       Mercantile Ambition            TECH_STOCK_BROKERING                     *R8
+  Industrial     68  CIVIC_HZ_MANIFEST_DESTINY          Manifest Destiny               TECH_RAILROAD                            *R8
+  Industrial     69  CIVIC_HZ_WORKSHOP_OF_THE_WORLD     Workshop of the World          TECH_MACHINE_TOOLS                       *R8
+  Atomic         81  CIVIC_HZ_GREAT_POWER_RIVALRY       Great-Power Rivalry            TECH_ROCKETRY                            *R8
+  Information   104  CIVIC_HZ_HIGH_FRONTIER             The High Frontier              TECH_COMMERCIAL_SPACEFLIGHT              *R8
+  Transhuman    125  CIVIC_HZ_HARVEST_OF_THE_SUN        Harvest of the Sun             TECH_MEGASTRUCTURE_ENGINEERING           *R8
+  Transhuman    128  CIVIC_HZ_BIOPHILIA                 Biophilia                      TECH_GAIA_ECOLOGY                        *R8
+  Transhuman    130  CIVIC_HZ_BEYOND_THE_CRADLE         Beyond the Cradle              TECH_HZ_BEAMED_PROPULSION                *R8
+  Stellar       139  CIVIC_HZ_MEMORY_OF_THE_WORLD       Memory of the World            TECH_CULTURAL_EVOLUTION                  *R8
+  Stellar       999  CIVIC_HZ_LEAGUE_OF_PEACE           League of Peace                TECH_HZ_INTERPLANETARY_FEDERALISM        *R8
+
+== counts per era (enabled only): Pre Anc Cla Med Ren Ind Ato Inf Nan Tra Ste
+                             Pr An Cl Me Re In At In Na Tr St
+GOVERNMENT                    1  2  2  2  2  .  1  2  1  2  3
+RULE                          .  1  3  2  2  .  2  1  2  2  3
+POWER                         1  4  2  1  2  .  1  1  1  1  3
+MILITARY                      2  1  3  1  3  .  1  1  1  1  2
+RELIGION                      2  2  1  3  2  1  1  .  1  1  2
+SOCIETY                       1  1  3  2  2  1  1  1  1  2  3
+ECONOMY                       2  2  .  1  2  1  4  1  1  2  2
+WELFARE                       .  1  3  1  3  2  1  1  2  1  2
+CURRENCY                      .  2  1  2  4  .  1  2  1  2  2
+WORKFORCE                     1  2  .  1  1  3  1  1  1  2  2
+EDUCATION                     1  2  2  2  1  2  2  2  1  1  3
+LANGUAGE                      1  2  1  1  1  1  2  1  1  1  1
+IMMIGRATION                   .  .  3  .  1  1  3  .  2  1  2
+AGRICULTURE                   .  2  1  2  3  1  2  1  1  1  2
+GARBAGE                       1  2  1  1  2  .  2  1  1  1  2
+HZ_JUSTICE                    .  1  1  1  2  1  1  1  2  1  .
+HZ_FOREIGN                    1  2  .  .  1  2  2  1  .  1  1
+HZ_PURPOSE                    1  1  1  1  1  2  1  1  .  3  2

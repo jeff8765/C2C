@@ -1,0 +1,102 @@
+=== B5 assemble: exit 1, 637.9 s
+  |   ZR/Horizons_ZR_CIV4BuildingInfos.xml
+  |   ZR/Horizons_ZR_CIV4GameText.xml
+  |   ZS/Horizons_ZS_CIV4BuildingInfos.xml
+  |   ZS/Horizons_ZS_CIV4GameText.xml
+  |   ZT/Horizons_ZT_CIV4BuildingInfos.xml
+  |   ZT/Horizons_ZT_CIV4GameText.xml
+  |   ZU/Horizons_ZU_CIV4BuildingInfos.xml
+  |   ZU/Horizons_ZU_CIV4GameText.xml
+  |   ZV/Horizons_ZV_CIV4CivicInfos.xml
+  |   ZV/Horizons_ZV_CIV4GameText.xml
+  |   ZW/Horizons_ZW_CIV4CivicInfos.xml
+  |   ZW/Horizons_ZW_CIV4GameText.xml
+  |   ZX/Horizons_ZX_CIV4CivicInfos.xml
+  |   ZX/Horizons_ZX_CIV4GameText.xml
+  |   LV/Horizons_LV_CIV4EventInfos.xml
+  |   LV/Horizons_LV_CIV4EventTriggerInfos.xml
+  |   LV/Horizons_LV_CIV4GameText.xml
+  |   LO/Horizons_LO_CIV4ArtDefines_Interface.xml
+  |   LO/Horizons_LO_CIV4GameText.xml
+  |   LT/Horizons_LT_CIV4GameText.xml
+  |   LH/Horizons_LH_CIV4BuildingInfos.xml
+  |   LH/Horizons_LH_CIV4GameText.xml
+  |   LW/Horizons_LW_CIV4BuildingInfos.xml
+  |   LW/Horizons_LW_CIV4ProjectInfo.xml
+  |   LW/Horizons_LW_CIV4GameText.xml
+  |   LK/Horizons_LK_CIV4ArtDefines_Building.xml
+  |   LK/Horizons_LK_CIV4BuildingInfos.xml
+  |   LK/Horizons_LK_CIV4GameText.xml
+  |   LS/Horizons_LS_CIV4EventInfos.xml
+  |   LS/Horizons_LS_CIV4EventTriggerInfos.xml
+  |   LS/Horizons_LS_CIV4GameText.xml
+  |   LP/Horizons_LP_CIV4EventInfos.xml
+  |   LP/Horizons_LP_CIV4EventTriggerInfos.xml
+  |   LP/Horizons_LP_CIV4GameText.xml
+  |   TX/Horizons_TX_CIV4TechInfos.xml (the weave's module tech file)
+  |   the weave output copied to final/weave (5 files: the core patch as it is installed)
+  |   placeholder texts of the weave: not needed (all 0 keys are defined by the batches)
+  |   round-8 delivered art files: 72 checked, none has the path of a file of the round-7 game or its archives (49681 known)
+  |   round-9 delivered art files: 39 checked, none has the path of a file of the round-8 game or its archives (51194 known)
+  |   round-10 delivered art files: 52 checked, none has the path of a file of the round-9 game or its archives (51732 known)
+  |   round-12 delivered art files: 68 checked, none has the path of a file of the round-11 game or its archives (53295 known)
+  |   batch LG: Python/Contrib/HzGrandeur.py is gathered (PACK_FILES)
+  |   delivered art verified by the 3D kit: 193 models (18 re-skin folders against their donors), 194 textures, 18 problems
+  | gather: BAD - 18 delivered art files fail the 3D kit's check:
+  |   re-skin staging\WA\Assets\art\Units\Horizons\Animals\andean_condor: [WinError 2] The system cannot find the file specified: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Swo
+  |   re-skin staging\WA\Assets\art\Units\Horizons\Animals\common_octopus: [WinError 2] The system cannot find the file specified: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Sw
+  |   re-skin staging\WA\Assets\art\Units\Horizons\Animals\coyote: [WinError 2] The system cannot find the file specified: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Sword\\Bey
+  |   re-skin staging\WA\Assets\art\Units\Horizons\Animals\diprotodon: [WinError 2] The system cannot find the file specified: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Sword\
+  |   re-skin staging\WA\Assets\art\Units\Horizons\Animals\dodo: [WinError 2] The system cannot find the file specified: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Sword\\Beyon
+  |   re-skin staging\WA\Assets\art\Units\Horizons\Animals\elephant_seal: [WinError 2] The system cannot find the file specified: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Swo
+  |   re-skin staging\WA\Assets\art\Units\Horizons\Animals\green_anaconda: [WinError 2] The system cannot find the file specified: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Sw
+  |   re-skin staging\WA\Assets\art\Units\Horizons\Animals\irish_elk: [WinError 2] The system cannot find the file specified: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Sword\\
+  |   re-skin staging\WA\Assets\art\Units\Horizons\Animals\leopard: [WinError 2] The system cannot find the file specified: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Sword\\Be
+  |   re-skin staging\WA\Assets\art\Units\Horizons\Animals\pangolin: [WinError 2] The system cannot find the file specified: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Sword\\B
+  |   re-skin staging\WA\Assets\art\Units\Horizons\Animals\puma: [WinError 2] The system cannot find the file specified: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Sword\\Beyon
+  |   re-skin staging\WA\Assets\art\Units\Horizons\Animals\resplendent_quetzal: [WinError 2] The system cannot find the file specified: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond t
+  | 
+  | === staging put back to the state before the assembly (end of the assembly): 8 paths (restored KX\notes_KX.md, restored KX\XML\GameText\Modules\Horizons\Horizons_KX_CIV4GameText.xml, restored KZ\notes_KZ.md, restored KZ\
+  |     list: backups\assemble_staging_restore.log - the assembly's generated and re-homed files live only in final/
+  | FAILED: gather (exit 1)
+=== B6 integrate check: exit 1, 17.3 s
+  |     AP CIVILIZATION_HZ_ARMENIA            in block
+  |     AQ CIVILIZATION_HZ_GEORGIA            in block
+  |     AQ CIVILIZATION_HZ_HUNGARY            in block
+  |     AQ CIVILIZATION_HZ_VENICE             in block
+  |     AQ CIVILIZATION_HZ_HUNS               in block
+  |     AQ CIVILIZATION_HZ_MAPUCHE            in block
+  |     AQ CIVILIZATION_HZ_SHAWNEE            in block
+  |     AQ CIVILIZATION_HZ_HAITI              in block
+  |     AQ CIVILIZATION_HZ_GRAN_COLOMBIA      in block
+  |     Assets/Python/Contrib/DynamicCivNames.py  (LF)  unchanged
+  |     AP LEADER_HZ_TRUNG_TRAC               in block
+  |     AP LEADER_HZ_AMANIRENAS               in block
+  |     AQ LEADER_HZ_TAMAR                    in block
+  | tech unit (module tech file + patch of the core tech file):
+  |   installed: 944 core technologies + 652 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+  | round 9: final/ carries 15 batches (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); installed 15 (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); round-8 state archive: 6 files in C:\Program Files (x86)\Steam\steamapps\com
+  | round 10: final/ carries 8 batches (GX GW GS GL GO GE GU GK); installed 8 (GX GW GS GL GO GE GU GK); round-9 state archive: 71 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the
+  |   engine unit: in use rebuilt16 (sha1 dfdc436ff5e3); record before round 10 rebuilt7g, round 10 uses rebuilt16 (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\
+  |   final/strata: MISSING - assemble again
+  |   art-define overrides (decision 40): none in final/
+  |   !!! round 10: GX apply_core_patch_r10.py: not (all) applied - lsystem PROBLEM no generated plot-art file in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mo
+  | round 11: final/ carries 58 batches (RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC EA EB EC WM WN LG KZ); install
+  |   technology plan: final; archived round-8 unit (tools/tech_units/r8): ok; fingerprint of the round-10 game (tools/fingerprint_before_install_r11.json): present
+  | round 12 Act I: final/ carries KA KB KT KS KE KP KX; installed KA KB KT KS KE KP KX
+  | round 12 Act II: final/ carries -; installed VK VL
+  | round 12 Act III: final/ carries JK; installed JK
+  |   round-11 state archive: 27 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\backups
+  |   note: installed round-12 batches that final/ does not carry: VK VL - install refuses; remove them first
+  |   generation installed: r14; final/ carries: r15 (round-7 archive ok)
+  |   tech unit preflight ok (scratch copy): check, apply, apply again, revert; 661 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 580 of them; core file 1106602 -> 1138231 bytes
+  |   installed core file DIFFERS from what final/ gives; installed module tech file DIFFERS from final's - install takes the old patch off, copies, patches again
+  | great-person names (installed): 750 unique names; each with its name text and its _PEDIA text
+  | game fonts (resource glyph cells):
+  |   GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak)
+  |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak)
+  | victories (installed):
+  |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+  |   VICTORY_HZ_GARDEN: 5 threshold buildings
+  |   VICTORY_HZ_CONCORD: 5 threshold buildings
+  |   VICTORY_HZ_CHRONICLE: 4 threshold buildings

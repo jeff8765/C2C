@@ -1,0 +1,5 @@
+rebuilt9 recipe (2026-11-19): rebuilt8 + save compaction
+base: the rebuilt8-rc3 state (content/r10/engine/dll/rebuilt8-rc3/RECIPE.txt; DLL sha1 b1a184b308ac)
+then: python engine/apply_patches9save.py --src=<copy>/Sources     (sha1 96b2140af326e996aae433478bc9c3b9f27b4a1c; copy in scripts/)
+build: bash content/r10/engine/dll/rebuilt8-rc3/build8.sh 9save   (FinalRelease, FBuild -j6, incremental in scratchpad c2cbuild8core, 44 min)
+result: see sha1.txt

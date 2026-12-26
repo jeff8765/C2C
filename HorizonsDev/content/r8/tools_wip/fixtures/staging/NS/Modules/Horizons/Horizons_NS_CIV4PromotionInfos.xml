@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4PromotionInfos>
+  <PromotionInfos>
+    <PromotionInfo>
+      <Type>PROMOTION_HZ_GUNNERY1</Type>
+      <Description>TXT_KEY_PROMOTION_HZ_GUNNERY1</Description>
+      <Sound>AS2D_IF_LEVELUP</Sound>
+      <PromotionLine>PROMOTIONLINE_HZ_GUNNERY</PromotionLine>
+      <iLinePriority>1</iLinePriority>
+      <iCombatPercent>10</iCombatPercent>
+      <Button>Art/Interface/Buttons/Horizons/hz_promo_gunnery1.dds</Button>
+    </PromotionInfo>
+    <PromotionInfo>
+      <Type>PROMOTION_HZ_GUNNERY2</Type>
+      <Description>TXT_KEY_PROMOTION_HZ_GUNNERY2</Description>
+      <Sound>AS2D_IF_LEVELUP</Sound>
+      <PromotionPrereq>PROMOTION_HZ_GUNNERY1</PromotionPrereq>
+      <PromotionLine>PROMOTIONLINE_HZ_GUNNERY</PromotionLine>
+      <iLinePriority>2</iLinePriority>
+      <iCombatPercent>10</iCombatPercent>
+      <Button>Art/Interface/Buttons/Horizons/hz_promo_gunnery2.dds</Button>
+    </PromotionInfo>
+  </PromotionInfos>
+</Civ4PromotionInfos>

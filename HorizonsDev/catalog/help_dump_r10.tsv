@@ -1,0 +1,181 @@
+improvement	IMPROVEMENT_ARCHEOLOGICAL_SITE	Archeological Site	\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_FOSSIL_DIG_SITE	Fossil Dig Site	\nɵSmall chance of discovering ͠\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_HYDRO_DAM	Hydro Dam	\nɵRequires River\nɵCan only be built on Flatlands\nɵPillage yields 50ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: waterworks
+improvement	IMPROVEMENT_WATERMILL	Watermill	\nɵRequires River\nɵCan only be built on Flatlands\nɵUpgrade time: 15 Turns\nɵUpgrades: <link='IMPROVEMENT_HYDRO_DAM'>Hydro Dam</link>\nɵPillage yields 20ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: waterworks
+improvement	IMPROVEMENT_MODERN_WINDMILL	Wind Turbine	\nɵPillage yields 30ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: wind power
+improvement	IMPROVEMENT_WINDMILL	Windmill	\nɵUpgrade time: 15 Turns\nɵUpgrades: <link='IMPROVEMENT_MODERN_WINDMILL'>Wind Turbine</link>\nɵPillage yields 15ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: wind power
+improvement	IMPROVEMENT_RADIO_TOWER	Radio Tower	\nɵRequires peak\nɵ+30ĕ for owner in plot\nɵInfluences plots within a distance of 1\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_SOLAR_PANELS	Solar Panels	\nɵUpgrade time: 21 Turns\nɵUpgrades: <link='IMPROVEMENT_HZ_PHOTOVOLTAIC_PARK'>Photovoltaic Park</link>\nɵPillage yields 40ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: solar cover\nCannot share a tile with: cropland, pasture, woodland, nature preserve, water surface
+improvement	IMPROVEMENT_GROUNDWATER_WELL	Groundwater Well	\nɵCarries <link='CONCEPT_IRRIGATION'>Irrigation</link>\nɵPillage yields 10ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: waterworks
+improvement	IMPROVEMENT_RADAR_TOWER	Radar Tower	\nɵ+20% Tile Defense\nɵCan be bombarded\nɵ+20ĕ for owner in plot\nɵ+4 Vision Range\nɵ+2 Vision Height\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_STEEL_WATCHTOWER	Steel Watchtower	\nɵUpgrade time: 15 Turns\nɵUpgrades: <link='IMPROVEMENT_RADAR_TOWER'>Radar Tower</link>\nɵA unit must guard it to upgrade\nɵ+15% Tile Defense\nɵCan be bombarded\nɵ+10ĕ for owner in plot\nɵ+3 Vision Range\nɵ+1 Vision Height\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_STONE_WATCHTOWER	Stone Watchtower	\nɵUpgrade time: 10 Turns\nɵUpgrades: <link='IMPROVEMENT_STEEL_WATCHTOWER'>Steel Watchtower</link>\nɵA unit must guard it to upgrade\nɵ+10% Tile Defense\nɵCan be bombarded\nɵ+4ĕ for owner in plot\nɵ+2 Vision Range\nɵ+1 Vision Height\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_WOODEN_WATCHTOWER	Wooden Watchtower	\nɵUpgrade time: 5 Turns\nɵUpgrades: <link='IMPROVEMENT_STONE_WATCHTOWER'>Stone Watchtower</link>\nɵA unit must guard it to upgrade\nɵ+5% Tile Defense\nɵCan be bombarded\nɵ+2ĕ for owner in plot\nɵ+1 Vision Range\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_TIDAL_HARNESS	Tidal Harness	\nɵBuilt only in Water\nɵPillage yields 5ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: waterworks
+improvement	IMPROVEMENT_SEA_MILL	Sea Mill	\nɵBuilt only in Water\nɵUpgrade time: 21 Turns\nɵUpgrades: <link='IMPROVEMENT_HZ_OFFSHORE_WIND_FARM'>Offshore Wind Farm</link>\nɵPillage yields 5ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: offshore wind
+improvement	IMPROVEMENT_AQUATIC_ANTI_AIR_DEFENSE	Aquatic Anti-Air Defense	\nɵBuilt only in Water\nɵ+10% Tile Defense\nɵCan be bombarded\nɵ+5ĕ for owner in plot\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_SPACE_SOLAR_ARRAY	Space Solar Array	\nɵPillage yields 50ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: space collector\nCannot share a tile with: space collector
+improvement	IMPROVEMENT_SOLAR_CONCENTRATOR	Solar Concentrator	\nɵPillage yields 50ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: space collector\nCannot share a tile with: space collector
+improvement	IMPROVEMENT_COLONY_SOLAR_ARRAY	Colony Solar Array	\nɵPillage yields 50ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: solar cover\nCannot share a tile with: cropland, pasture, woodland, nature preserve, water surface
+improvement	IMPROVEMENT_LISTENING_NODE	Listening Node	\nɵ+10% Tile Defense\nɵCan be bombarded\nɵCannot build another within a distance of 2\nɵ+5 Vision Range\nɵ+4 Vision Height\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_HZ_APIARY	Bee Yard	\nɵCannot build another within a distance of 1\nɵPillage yields 5ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nCannot share a tile with: mining, industry
+improvement	IMPROVEMENT_HZ_WAYSIDE_SHRINE	Wayside Shrine	\nɵCannot build another within a distance of 2\nɵ+3ĕ for owner in plot\nɵInfluences plots within a distance of 1\nɵPillage yields 10ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nCannot share a tile with: mining, industry
+improvement	IMPROVEMENT_HZ_TERRACES	Terraces	\nɵCarries <link='CONCEPT_IRRIGATION'>Irrigation</link>\nɵPillage yields 10ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: cropland\nCannot share a tile with: woodland, nature preserve, mining, industry
+improvement	IMPROVEMENT_HZ_QANAT	Qanat	\nɵCarries <link='CONCEPT_IRRIGATION'>Irrigation</link>\nɵPillage yields 10ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: waterworks
+improvement	IMPROVEMENT_HZ_HEDGEROWS	Hedgerows	\nɵUpgrade time: 26 Turns\nɵUpgrades: <link='IMPROVEMENT_HZ_SHELTERBELT'>Shelterbelt</link>\nɵ+10% Tile Defense\nɵ+0.25ɳ in nearby cities\nɵPillage yields 5ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: woodland\nCannot share a tile with: mining, industry, settlement
+improvement	IMPROVEMENT_HZ_SHELTERBELT	Shelterbelt	\nɵ+15% Tile Defense\nɵ+0.5ɳ in nearby cities\nɵPillage yields 15ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: woodland\nCannot share a tile with: wind power, mining, industry, settlement\nɵ-3 ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_HZ_WAYSIDE_INN	Wayside Inn	\nɵCannot build another within a distance of 2\nɵPillage yields 30ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nCannot share a tile with: nature preserve, mining, industry
+improvement	IMPROVEMENT_HZ_PUMPJACK	Pumpjack	\nɵPillage yields 60ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: industry\nCannot share a tile with: nature preserve, water surface\nɵ+2 Ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_HZ_BROADCAST_MAST	Broadcast Mast	\nɵCannot build another within a distance of 3\nɵ+40ĕ for owner in plot\nɵInfluences plots within a distance of 2\nɵPillage yields 40ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nCannot share a tile with: airspace
+improvement	IMPROVEMENT_HZ_CENTRE_PIVOT	Centre-Pivot Irrigation	\nɵCarries <link='CONCEPT_IRRIGATION'>Irrigation</link>\nɵCannot be built near Fresh Water\nɵCan only be built on Flatlands\nɵPillage yields 30ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: cropland, waterworks\nCannot share a tile with: woodland, nature preserve, mining, industry, settlement\nɵ+1 Ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_HZ_SEISMIC_SURVEY	Seismic Survey Station	\nɵUpgrade time: 5 Turns\nɵUpgrades: <link='IMPROVEMENT_HZ_PUMPJACK'>Pumpjack</link>\nɵSmall chance of discovering ʤ\nɵSmall chance of discovering ΃, ʩ\nɵSmall chance of discovering ˑ\nɵCannot build another within a distance of 2\nɵPillage yields 20ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nCannot share a tile with: nature preserve
+improvement	IMPROVEMENT_HZ_RECTENNA_FIELD	Rectenna Field	\nɵCan only be built on Flatlands\nɵ<color=255,76,76,255>To place with Build a <link='IMPROVEMENT_HZ_RECTENNA_FIELD'>Rectenna Field</link> requires Beamed Power</color>\nɵPillage yields 100ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nCannot share a tile with: woodland, nature preserve, solar cover, settlement, airspace
+improvement	IMPROVEMENT_HZ_CARBON_CAPTURE	Carbon-Capture Array	\nɵ+0.5ɳ in nearby cities\nɵPillage yields 100ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: industry\nCannot share a tile with: nature preserve\nɵ-12 ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_HZ_PROPELLANT_DEPOT	Propellant Depot	\nɵCannot build another within a distance of 1\nɵPillage yields 100ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_HZ_LASER_RELAY	Laser Relay Station	\nɵCannot build another within a distance of 2\nɵ+30ĕ for owner in plot\nɵInfluences plots within a distance of 2\nɵPillage yields 100ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_HZ_PHOTOVOLTAIC_PARK	Photovoltaic Park	\nɵUpgrade time: 31 Turns\nɵUpgrades: <link='IMPROVEMENT_HZ_TANDEM_SOLAR_PARK'>Tandem-Cell Solar Park</link>\nɵPillage yields 80ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: solar cover\nCannot share a tile with: cropland, pasture, woodland, nature preserve, water surface
+improvement	IMPROVEMENT_HZ_TANDEM_SOLAR_PARK	Tandem-Cell Solar Park	\nɵPillage yields 150ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: solar cover\nCannot share a tile with: cropland, pasture, woodland, nature preserve, water surface
+improvement	IMPROVEMENT_HZ_AIRBORNE_WIND	Airborne Wind Station	\nɵPillage yields 40ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: airspace
+improvement	IMPROVEMENT_HZ_NAVIGATION_BUOY	Navigation Buoy	\nɵBuilt only in Water\nɵCannot build another within a distance of 2\nɵ+1 Vision Range\nɵPillage yields 5ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_HZ_ARTIFICIAL_REEF	Fish Haven	\nɵBuilt only in Water\nɵSmall chance of discovering ʭ, ʰ, ʲ, ͞, ́, ˋ, ΋, Κ, Λ, Μ\nɵPillage yields 10ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: seabed\nCannot share a tile with: seabed\nɵ-2 Ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_HZ_OFFSHORE_WIND_FARM	Offshore Wind Farm	\nɵBuilt only in Water\nɵPillage yields 60ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: offshore wind
+improvement	IMPROVEMENT_HZ_FLOATING_SOLAR	Floating Solar	\nɵBuilt only in Water\nɵPillage yields 60ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: solar cover, water surface\nCannot share a tile with: nature preserve, water surface
+improvement	IMPROVEMENT_HZ_WAVE_CONVERTER	Wave-Energy Converter	\nɵBuilt only in Water\nɵPillage yields 40ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.
+improvement	IMPROVEMENT_HZ_MIRROR_SWARM	Statite Mirror Swarm	\nɵPillage yields 50ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: space collector\nCannot share a tile with: space collector
+improvement	IMPROVEMENT_HZ_TIDE_MILL	Tide Mill	\nɵBuilt only in Water\nɵUpgrade time: 21 Turns\nɵUpgrades: <link='IMPROVEMENT_TIDAL_HARNESS'>Tidal Harness</link>\nɵPillage yields 10ē on average\nComplementary: stands beside the main improvement of its tile and keeps it. A tile has room for two complementary improvements of different families; a better one of the same family replaces this one.\nLand use: waterworks
+improvement	IMPROVEMENT_VERTICAL_FARM	Vertical Farm	\nɵCarries <link='CONCEPT_IRRIGATION'>Irrigation</link>\nɵCan only be built on Flatlands\nɵSmall chance of discovering ː, ʮ, ̒, ˈ, ̐, ʴ, ̑, ʶ\nɵSmall chance of discovering Ή, ˒, ʬ, ΂, ΄, ̞, Ͷ, ˌ, ̪, ̪, ˠ, ΅, ˖, ˓, ˏ, ʿ, ͓, ̯, Ί, ˉ, ˍ, ̖, ̫, ʻ, ̬, ̲, ˎ, ̥, Ά, ̦, ˀ, ̀, ˘, ̯, ̃, ͉, ͧ, ʯ, ̨, ʦ, ̟, ʳ, ʵ, ͋, ʽ\nɵPillage yields 50ē on average
+improvement	IMPROVEMENT_FARM	Farm	\nɵCarries <link='CONCEPT_IRRIGATION'>Irrigation</link>\nɵCan only be built on Flatlands\nɵUpgrade time: 10 Turns\nɵUpgrades: <link='IMPROVEMENT_VERTICAL_FARM'>Vertical Farm</link>\nɵSmall chance of discovering ː, ʮ, ̒, ˈ, ̐, ʴ, ̑, ʶ\nɵPillage yields 15ē on average\nLand use: cropland\nɵ+1 Ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_MINE	Mine	\nɵUpgrade time: 21 Turns\nɵUpgrades: <link='IMPROVEMENT_SHAFT_MINE'>Shaft Mine</link>\nɵSmall chance of discovering ˓, ̂, ʤ, ʥ, ˛, ·, ʺ, ʧ, ˜, ͤ, Έ, ˞, ˟, ʾ, ˊ, ˝, ʫ, ͠\nɵ0.5ɴ in nearby cities\nɵPillage yields 40ē on average\nLand use: mining\nɵ+1 Ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_HZ_SOLAR_FUEL_ARRAY	Solar Fuel Array	\nɵPillage yields 50ē on average\nLand use: solar cover, industry\nCannot share a tile with: solar cover\nɵ-3 ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_MERCURY_SOLAR_ARRAY	Mercury Solar Array	\nɵPillage yields 50ē on average\nLand use: space collector
+improvement	IMPROVEMENT_HZ_GEOSTATIONARY_PLATFORM	Geostationary Platform	\nɵPillage yields 50ē on average\nLand use: space collector
+improvement	IMPROVEMENT_WORKSHOP	Workshop	\nɵCan only be built on Flatlands\nɵUpgrade time: 21 Turns\nɵUpgrades: <link='IMPROVEMENT_FACTORY'>Factory</link>\nɵPillage yields 30ē on average\nLand use: industry\nɵ+1 ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_FACTORY	Factory	\nɵCan only be built on Flatlands\nɵUpgrade time: 36 Turns\nɵUpgrades: <link='IMPROVEMENT_MANUFACTURING_COMPLEX'>Manufacturing Complex</link>\nɵ1ɴ in nearby cities\nɵPillage yields 100ē on average\nLand use: industry\nɵ+5 ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_MANUFACTURING_COMPLEX	Manufacturing Complex	\nɵCan only be built on Flatlands\nɵ2ɴ in nearby cities\nɵPillage yields 150ē on average\nLand use: industry\nɵ+10 ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_GEOTHERMAL_FACTORY	Geothermal Factory	\nɵPillage yields 10ē on average\nLand use: industry
+improvement	IMPROVEMENT_HYDROCARBON_WELL	Hydrocarbon Well	\nɵSmall chance of discovering ͠\nɵSmall chance of discovering ΃\nɵSmall chance of discovering ʩ\nɵPillage yields 75ē on average\nLand use: industry\nɵ+5 Ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_TAR_GATHERER	Tar Gatherer	\nɵUpgrade time: 31 Turns\nɵUpgrades: <link='IMPROVEMENT_HYDROCARBON_WELL'>Hydrocarbon Well</link>\nɵSmall chance of discovering ͠, ʩ\nɵPillage yields 15ē on average\nLand use: industry
+improvement	IMPROVEMENT_HZ_REGOLITH_BRICKWORKS	Regolith Brickworks	\nɵCan only be built on Flatlands\nɵPillage yields 100ē on average\nLand use: industry
+improvement	IMPROVEMENT_COLONY_MANUFACTORY	Colony Manufactory	\nɵCan only be built on Flatlands\nɵPillage yields 250ē on average\nLand use: industry
+improvement	IMPROVEMENT_PEAT_CUTTER	Peat Cutter	\nɵPillage yields 8ē on average\nLand use: mining
+improvement	IMPROVEMENT_SALT_GATHERER	Salt Gatherer	\nɵUpgrade time: 5 Turns\nɵUpgrades: <link='IMPROVEMENT_QUARRY'>Quarry</link>\nɵSmall chance of discovering ˇ, ˇ\nɵPillage yields 5ē on average\nLand use: mining
+improvement	IMPROVEMENT_STONE_TOOLS_WORKSHOP	Stone Tools Workshop	\nɵUpgrade time: 10 Turns\nɵUpgrades: <link='IMPROVEMENT_MINE'>Mine</link>, <link='IMPROVEMENT_EARLY_QUARRY'>Early Quarry</link>\nɵPillage yields 20ē on average\nLand use: mining
+improvement	IMPROVEMENT_LUNAR_MINE	Lunar Mine	\nɵSmall chance of discovering ̂, ʧ, ͛\nɵPillage yields 200ē on average\nLand use: mining
+improvement	IMPROVEMENT_LUNAR_MINING_OUTPOST	Lunar Mining Outpost	\nɵUpgrade time: 15 Turns\nɵUpgrades: <link='IMPROVEMENT_LUNAR_MINE'>Lunar Mine</link>\nɵSmall chance of discovering ̂, ʧ, ͛\nɵPillage yields 200ē on average\nLand use: mining
+improvement	IMPROVEMENT_MARTIAN_MINE	Martian Mine	\nɵPillage yields 200ē on average\nLand use: mining
+improvement	IMPROVEMENT_VENUS_SURFACE_MINE	Venus Surface Mine	\nɵPillage yields 200ē on average\nLand use: mining
+improvement	IMPROVEMENT_ASTEROID_MINE	Asteroid Mine	\nɵPillage yields 200ē on average\nLand use: mining
+improvement	IMPROVEMENT_COLONY_EXTRACTION_FACILITY	Colony Extraction Facility	\nɵSmall chance of discovering ͣ, ˩\nɵPillage yields 250ē on average\nLand use: mining
+improvement	IMPROVEMENT_HZ_REPLICATOR_MINE	Replicator Mine	\nɵPillage yields 100ē on average\nLand use: mining
+improvement	IMPROVEMENT_HZ_ICE_BOREHOLE	Ice-Shell Borehole	\nɵPillage yields 100ē on average\nLand use: mining
+improvement	IMPROVEMENT_HZ_DUNE_QUARRY	Organic Dune Quarry	\nɵPillage yields 100ē on average\nLand use: mining
+improvement	IMPROVEMENT_DESERT_CAMP	Desert Camp	\nɵSmall chance of discovering Ή, ΂, ΄, ˠ, ΅, ˉ, ˍ, ̫, ʻ, ̥, Ά, ̦, ̃\nɵPillage yields 5ē on average\nLand use: cropland
+improvement	IMPROVEMENT_WETLANDS_CAMP	Wetlands Camp	\nɵSmall chance of discovering ʴ, ̖, ˎ, ˔\nɵPillage yields 5ē on average\nLand use: cropland
+improvement	IMPROVEMENT_HZ_PIONEER_CRUST	Pioneer Soil Crust	\nɵUpgrade time: 21 Turns\nɵUpgrades: <link='IMPROVEMENT_HZ_TUNDRA_MEADOW'>Tundra Meadow</link>\nɵ+0.25ɳ in nearby cities\nɵPillage yields 25ē on average\nLand use: pasture
+improvement	IMPROVEMENT_GEOGLYPH	Geoglyph	\nɵCan only be built on Flatlands\nɵ<color=255,76,76,255>To place with Build <link='IMPROVEMENT_GEOGLYPH'>Geoglyph Inscriptions</link> requires Geoglyph Plans</color>\nɵCannot build another within a distance of 2\nɵPillage yields 25ē on average\nLand use: nature preserve
+improvement	IMPROVEMENT_MOAI	Moai	\nɵCannot be built near Fresh Water\nɵ<color=255,76,76,255>To place with Build <link='IMPROVEMENT_MOAI'>Moai</link> requires Rapa Nui</color>\nɵCannot build another within a distance of 2\nɵPillage yields 25ē on average\nLand use: nature preserve
+improvement	IMPROVEMENT_MACHU_PICCHU	Machu Picchu	\nɵRequires peak\nɵ<color=255,76,76,255>To place with Build <link='IMPROVEMENT_MACHU_PICCHU'>Machu Picchu</link> requires Machu Picchu Plans</color>\nLand use: nature preserve
+improvement	IMPROVEMENT_HZ_CRATER_LAKE	Crater Lake	\nɵCan only be built on Flatlands\nɵ+0.5ɳ in nearby cities\nɵPillage yields 100ē on average\nLand use: water surface
+improvement	IMPROVEMENT_HZ_SALT_PANS	Salt Pans	\nɵBuilt only in Water\nɵPillage yields 10ē on average\nLand use: water surface
+improvement	IMPROVEMENT_OFFSHORE_PLATFORM	Offshore Platform	\nɵBuilt only in Water\nɵUpgrade time: 15 Turns\nɵUpgrades: <link='IMPROVEMENT_EXTRACTION_FACILITY'>Extraction Facility</link>\nɵPillage yields 50ē on average\nLand use: industry, seabed\nɵ+5 Ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_EXTRACTION_FACILITY	Extraction Facility	\nɵBuilt only in Water\nɵPillage yields 100ē on average\nLand use: industry, seabed\nɵ+1 Ȩ / Turn (Plot in range +1)
+improvement	IMPROVEMENT_SUBMERGED_TOWN	Submerged Town	\nɵBuilt only in Water\nɵPillage yields 25ē on average\nLand use: settlement, seabed
+improvement	IMPROVEMENT_COLONY_HABITAT_SMALL	Colony Habitat (Small)	\nɵCan only be built on Flatlands\nɵUpgrade time: 10 Turns\nɵUpgrades: <link='IMPROVEMENT_COLONY_HABITAT_MEDIUM'>Colony Habitat (Medium)</link>\nɵPillage yields 10ē on average\nLand use: settlement
+improvement	IMPROVEMENT_COLONY_HABITAT_MEDIUM	Colony Habitat (Medium)	\nɵCan only be built on Flatlands\nɵUpgrade time: 21 Turns\nɵUpgrades: <link='IMPROVEMENT_COLONY_HABITAT_LARGE'>Colony Habitat (Large)</link>\nɵPillage yields 15ē on average\nLand use: settlement
+improvement	IMPROVEMENT_COLONY_HABITAT_LARGE	Colony Habitat (Large)	\nɵCan only be built on Flatlands\nɵUpgrade time: 42 Turns\nɵUpgrades: <link='IMPROVEMENT_COLONY_HABITAT_HUGE'>Colony Habitat (Huge)</link>\nɵPillage yields 20ē on average\nLand use: settlement
+improvement	IMPROVEMENT_COLONY_HABITAT_HUGE	Colony Habitat (Huge)	\nɵCan only be built on Flatlands\nɵPillage yields 25ē on average\nLand use: settlement
+improvement	IMPROVEMENT_LUNAR_ARCOLOGY	Lunar Arcology	\nɵPillage yields 200ē on average\nLand use: settlement
+build	BUILD_GEOTHERMAL_FACTORY	Build <link='IMPROVEMENT_GEOTHERMAL_FACTORY'>Geothermal Factory</link>	
+build	BUILD_ARCHEOLOGICAL_SITE	Build <link='IMPROVEMENT_ARCHEOLOGICAL_SITE'>Archaeological Site</link>	
+build	BUILD_HYDROCARBON_WELL	Build <link='IMPROVEMENT_HYDROCARBON_WELL'>Hydrocarbon Well</link>	
+build	BUILD_TAR_GATHERER	Build <link='IMPROVEMENT_TAR_GATHERER'>Tar Gatherer</link>	
+build	BUILD_TAR_GATHERER_KILL	Build <link='IMPROVEMENT_TAR_GATHERER'>Tar Gatherer</link> (Consumed)	
+build	BUILD_FOSSIL_DIG_SITE	Build <link='IMPROVEMENT_FOSSIL_DIG_SITE'>Fossil Dig Site</link>	
+build	BUILD_SALT_GATHERER	Build <link='IMPROVEMENT_SALT_GATHERER'>Salt Gatherer</link>	
+build	BUILD_SALT_GATHERER_KILL	Build <link='IMPROVEMENT_SALT_GATHERER'>Salt Gatherer</link> (Consumed)	
+build	BUILD_VERTICAL_FARM	Build <link='IMPROVEMENT_VERTICAL_FARM'>Vertical Farm</link>	
+build	BUILD_FARM	Build <link='IMPROVEMENT_FARM'>Farm</link>	
+build	BUILD_MINE	Build <link='IMPROVEMENT_MINE'>Mine</link>	
+build	BUILD_STONE_TOOLS_WORKSHOP	Build <link='IMPROVEMENT_STONE_TOOLS_WORKSHOP'>Stone Tools Workshop</link>	
+build	BUILD_STONE_TOOLS_WORKSHOP_KILL	Build <link='IMPROVEMENT_STONE_TOOLS_WORKSHOP'>Stone Tools Workshop</link> (Consumed)	
+build	BUILD_MANUFACTURING_COMPLEX	Build <link='IMPROVEMENT_MANUFACTURING_COMPLEX'>Manufacturing Complex</link>	
+build	BUILD_FACTORY	Build <link='IMPROVEMENT_FACTORY'>Factory</link>	
+build	BUILD_WORKSHOP	Build <link='IMPROVEMENT_WORKSHOP'>Workshop</link>	
+build	BUILD_HYDRO_DAM	Build <link='IMPROVEMENT_HYDRO_DAM'>Hydro Dam</link>	
+build	BUILD_WATERMILL	Build <link='IMPROVEMENT_WATERMILL'>Watermill</link>	
+build	BUILD_MODERN_WINDMILL	Build <link='IMPROVEMENT_MODERN_WINDMILL'>Wind Turbine</link>	
+build	BUILD_WINDMILL	Build <link='IMPROVEMENT_WINDMILL'>Windmill</link>	
+build	BUILD_RADIO_TOWER	Build <link='IMPROVEMENT_RADIO_TOWER'>Radio Tower</link>	
+build	BUILD_SOLAR_PANELS	Build <link='IMPROVEMENT_SOLAR_PANELS'>Solar Panels</link>	
+build	BUILD_GROUNDWATER_WELL	Build <link='IMPROVEMENT_GROUNDWATER_WELL'>Groundwater Well</link>	
+build	BUILD_PEAT_CUTTER	Build <link='IMPROVEMENT_PEAT_CUTTER'>Peat Cutter</link>	
+build	BUILD_GEOGLYPH	Build <link='IMPROVEMENT_GEOGLYPH'>Geoglyph Inscriptions</link>	
+build	BUILD_MACHU_PICCHU	Build <link='IMPROVEMENT_MACHU_PICCHU'>Machu Picchu</link>	
+build	BUILD_DESERT_CAMP	Build <link='IMPROVEMENT_DESERT_CAMP'>Desert Camp</link>	
+build	BUILD_DESERT_CAMP_KILL	Build <link='IMPROVEMENT_DESERT_CAMP'>Desert Camp</link> (Consumed)	
+build	BUILD_WETLANDS_CAMP	Build <link='IMPROVEMENT_WETLANDS_CAMP'>Wetlands Camp</link>	
+build	BUILD_WETLANDS_CAMP_KILL	Build <link='IMPROVEMENT_WETLANDS_CAMP'>Wetlands Camp</link> (Consumed)	
+build	BUILD_RADAR_TOWER	Build <link='IMPROVEMENT_RADAR_TOWER'>Radar Tower</link>	
+build	BUILD_STEEL_WATCHTOWER	Build <link='IMPROVEMENT_STEEL_WATCHTOWER'>Steel Watchtower</link>	
+build	BUILD_STONE_WATCHTOWER	Build <link='IMPROVEMENT_STONE_WATCHTOWER'>Stone Watchtower</link>	
+build	BUILD_WOODEN_WATCHTOWER	Build <link='IMPROVEMENT_WOODEN_WATCHTOWER'>Wooden Watchtower</link>	
+build	BUILD_WOODEN_WATCHTOWER_KILL	Build <link='IMPROVEMENT_WOODEN_WATCHTOWER'>Wooden Watchtower</link> (Consumed)	
+build	BUILD_TIDAL_HARNESS	Build <link='IMPROVEMENT_TIDAL_HARNESS'>Tidal Harness</link>	
+build	BUILD_SEA_MILL	Build <link='IMPROVEMENT_SEA_MILL'>Sea Mill</link>	
+build	BUILD_EXTRACTION_FACILITY	Build <link='IMPROVEMENT_EXTRACTION_FACILITY'>Extraction Facility</link>	
+build	BUILD_OFFSHORE_PLATFORM	Build <link='IMPROVEMENT_OFFSHORE_PLATFORM'>Offshore Platform</link>	
+build	BUILD_SUBMERGED_TOWN	Build <link='IMPROVEMENT_SUBMERGED_TOWN'>Submerged Town</link>	
+build	BUILD_AQUATIC_ANTI_AIR_DEFENSE	Build <link='IMPROVEMENT_AQUATIC_ANTI_AIR_DEFENSE'>Aquatic Anti-Air Defense</link>	ɵ+50% Air Defense
+build	BUILD_MOAI_STATUES	Build <link='IMPROVEMENT_MOAI'>Moai</link>	
+build	BUILD_LUNAR_ARCOLOGY	Build <link='IMPROVEMENT_LUNAR_ARCOLOGY'>Lunar Arcology</link>	
+build	BUILD_VENUS_SURFACE_MINE	Build <link='IMPROVEMENT_VENUS_SURFACE_MINE'>Venus Surface Mine</link>	
+build	BUILD_MARTIAN_MINE	Build <link='IMPROVEMENT_MARTIAN_MINE'>Martian Mine</link>	
+build	BUILD_SPACE_SOLAR_ARRAY	Build <link='IMPROVEMENT_SPACE_SOLAR_ARRAY'>Space Solar Array</link>	
+build	BUILD_SOLAR_CONCENTRATOR	Build <link='IMPROVEMENT_SOLAR_CONCENTRATOR'>Solar Concentrator</link>	
+build	BUILD_ASTEROID_MINE	Build <link='IMPROVEMENT_ASTEROID_MINE'>Asteroid Mine</link>	
+build	BUILD_MERCURY_SOLAR_ARRAY	Build <link='IMPROVEMENT_MERCURY_SOLAR_ARRAY'>Mercury Solar Array</link>	
+build	BUILD_LUNAR_MINE	Build <link='IMPROVEMENT_LUNAR_MINE'>Lunar Mine</link>	
+build	BUILD_LUNAR_MINING_OUTPOST	Build <link='IMPROVEMENT_LUNAR_MINING_OUTPOST'>Lunar Mining Outpost</link>	
+build	BUILD_COLONY_HABITAT_SMALL	Build <link='IMPROVEMENT_COLONY_HABITAT_SMALL'>Colony Habitat (Small)</link>	
+build	BUILD_COLONY_HABITAT_MEDIUM	Build <link='IMPROVEMENT_COLONY_HABITAT_MEDIUM'>Colony Habitat (Medium)</link>	
+build	BUILD_COLONY_HABITAT_LARGE	Build <link='IMPROVEMENT_COLONY_HABITAT_LARGE'>Colony Habitat (Large)</link>	
+build	BUILD_COLONY_HABITAT_HUGE	Build <link='IMPROVEMENT_COLONY_HABITAT_HUGE'>Colony Habitat (Huge)</link>	
+build	BUILD_COLONY_EXTRACTION_FACILITY	Build <link='IMPROVEMENT_COLONY_EXTRACTION_FACILITY'>Colony Extraction Facility</link>	
+build	BUILD_COLONY_SOLAR_ARRAY	Build <link='IMPROVEMENT_COLONY_SOLAR_ARRAY'>Colony Solar Array</link>	
+build	BUILD_COLONY_MANUFACTORY	Build <link='IMPROVEMENT_COLONY_MANUFACTORY'>Colony Manufactory</link>	
+build	BUILD_LISTENING_NODE	Build <link='IMPROVEMENT_LISTENING_NODE'>Listening Node</link>	
+build	BUILD_HZ_GEOSTATIONARY_PLATFORM	Build <link='IMPROVEMENT_HZ_GEOSTATIONARY_PLATFORM'>Geostationary Platform</link>	
+build	BUILD_HZ_APIARY	Build a <link='IMPROVEMENT_HZ_APIARY'>Bee Yard</link>	
+build	BUILD_HZ_WAYSIDE_SHRINE	Build a <link='IMPROVEMENT_HZ_WAYSIDE_SHRINE'>Wayside Shrine</link>	
+build	BUILD_HZ_TERRACES	Build <link='IMPROVEMENT_HZ_TERRACES'>Terraces</link>	
+build	BUILD_HZ_QANAT	Build a <link='IMPROVEMENT_HZ_QANAT'>Qanat</link>	
+build	BUILD_HZ_HEDGEROWS	Build <link='IMPROVEMENT_HZ_HEDGEROWS'>Hedgerows</link>	
+build	BUILD_HZ_SHELTERBELT	Build a <link='IMPROVEMENT_HZ_SHELTERBELT'>Shelterbelt</link>	
+build	BUILD_HZ_WAYSIDE_INN	Build a <link='IMPROVEMENT_HZ_WAYSIDE_INN'>Wayside Inn</link>	
+build	BUILD_HZ_PUMPJACK	Build a <link='IMPROVEMENT_HZ_PUMPJACK'>Pumpjack</link>	
+build	BUILD_HZ_BROADCAST_MAST	Build a <link='IMPROVEMENT_HZ_BROADCAST_MAST'>Broadcast Mast</link>	
+build	BUILD_HZ_CENTRE_PIVOT	Build <link='IMPROVEMENT_HZ_CENTRE_PIVOT'>Centre-Pivot Irrigation</link>	
+build	BUILD_HZ_SEISMIC_SURVEY	Build a <link='IMPROVEMENT_HZ_SEISMIC_SURVEY'>Seismic Survey Station</link>	
+build	BUILD_HZ_RECTENNA_FIELD	Build a <link='IMPROVEMENT_HZ_RECTENNA_FIELD'>Rectenna Field</link>	
+build	BUILD_HZ_CARBON_CAPTURE	Build a <link='IMPROVEMENT_HZ_CARBON_CAPTURE'>Carbon-Capture Array</link>	
+build	BUILD_HZ_PROPELLANT_DEPOT	Build a <link='IMPROVEMENT_HZ_PROPELLANT_DEPOT'>Propellant Depot</link>	
+build	BUILD_HZ_LASER_RELAY	Build a <link='IMPROVEMENT_HZ_LASER_RELAY'>Laser Relay Station</link>	
+build	BUILD_HZ_PHOTOVOLTAIC_PARK	Build a <link='IMPROVEMENT_HZ_PHOTOVOLTAIC_PARK'>Photovoltaic Park</link>	
+build	BUILD_HZ_TANDEM_SOLAR_PARK	Build a <link='IMPROVEMENT_HZ_TANDEM_SOLAR_PARK'>Tandem-Cell Solar Park</link>	
+build	BUILD_HZ_AIRBORNE_WIND	Build an <link='IMPROVEMENT_HZ_AIRBORNE_WIND'>Airborne Wind Station</link>	
+build	BUILD_HZ_NAVIGATION_BUOY	Build a <link='IMPROVEMENT_HZ_NAVIGATION_BUOY'>Navigation Buoy</link>	
+build	BUILD_HZ_ARTIFICIAL_REEF	Build a <link='IMPROVEMENT_HZ_ARTIFICIAL_REEF'>Fish Haven</link>	
+build	BUILD_HZ_OFFSHORE_WIND_FARM	Build an <link='IMPROVEMENT_HZ_OFFSHORE_WIND_FARM'>Offshore Wind Farm</link>	
+build	BUILD_HZ_FLOATING_SOLAR	Build <link='IMPROVEMENT_HZ_FLOATING_SOLAR'>Floating Solar</link>	
+build	BUILD_HZ_WAVE_CONVERTER	Build a <link='IMPROVEMENT_HZ_WAVE_CONVERTER'>Wave-Energy Converter</link>	
+build	BUILD_HZ_MIRROR_SWARM	Build <link='IMPROVEMENT_HZ_MIRROR_SWARM'>Statite Mirror Swarm</link>	
+build	BUILD_HZ_SALT_PANS	Build <link='IMPROVEMENT_HZ_SALT_PANS'>Salt Pans</link>	
+build	BUILD_HZ_TIDE_MILL	Build <link='IMPROVEMENT_HZ_TIDE_MILL'>Tide Mill</link>	
+build	BUILD_HZ_SOLAR_FUEL_ARRAY	Build <link='IMPROVEMENT_HZ_SOLAR_FUEL_ARRAY'>Solar Fuel Array</link>	
+build	BUILD_HZ_REGOLITH_BRICKWORKS	Build <link='IMPROVEMENT_HZ_REGOLITH_BRICKWORKS'>Regolith Brickworks</link>	
+build	BUILD_HZ_REPLICATOR_MINE	Build <link='IMPROVEMENT_HZ_REPLICATOR_MINE'>Replicator Mine</link>	
+build	BUILD_HZ_ICE_BOREHOLE	Build <link='IMPROVEMENT_HZ_ICE_BOREHOLE'>Ice-Shell Borehole</link>	
+build	BUILD_HZ_DUNE_QUARRY	Build <link='IMPROVEMENT_HZ_DUNE_QUARRY'>Organic Dune Quarry</link>	
+build	BUILD_HZ_PIONEER_CRUST	Seed <link='IMPROVEMENT_HZ_PIONEER_CRUST'>Pioneer Soil Crust</link>	
+build	BUILD_HZ_CRATER_LAKE	Fill <link='IMPROVEMENT_HZ_CRATER_LAKE'>Crater Lake</link>	
+option	GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS	Map - Several Improvements per Tile	A tile holds one main improvement - a farm, a mine, a town - and up to two complementary improvements beside it, such as a wind turbine, a watchtower or solar panels. Everything on the tile adds up.\nSome uses of the land cannot share a tile: solar panels cover the ground, so they are never laid on cropland, pasture or woodland. A complementary improvement that does not fit is not built; a main improvement built over complementary ones that refuse it destroys them.\nWith the option off every improvement replaces what stood on the tile, as before. A game saved before this option existed goes on with it off.

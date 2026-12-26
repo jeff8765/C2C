@@ -1,0 +1,137 @@
+# memwatch11 r11dry_data start 2026-11-28 20:02:20
+20:02:20 +0.0 LOG INIT 2026-11-28 19:51:38
+20:02:20 +0.0 LOG START NEW turn=0 map=C2C_Sol 88x88 plots=7744 world=WORLDSIZE_DUEL speed=GAMESPEED_NORMAL era=C2C_ERA_PREHISTORIC players=8 cities=0 units=4 buildings=7188 unitTypes=2235
+20:02:20 +0.0 LOG SCENARIO loaded C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\bench\scenarios\grandeur_data.py
+20:02:20 +0.0 LOG R11 START lists: 1550 rows from r11_lists.tsv
+20:02:20 +0.0 LOG R11 OK LOAD Xml_MissingTypes.log is older than this run (a left-over, 1 lines): no type was missing at load
+20:02:20 +0.0 LOG R11 OK LOAD PythonErr.log of the running game is empty (0 lines) []
+20:02:20 +0.0 LOG R11 OK DUMP 19430 rows in 0.6 s -> C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\bench\out\r11dry_data\r11
+20:02:20 +0.0 LOG R11 FAIL TYPES 1469 listed round-11 Types (lists rows X B U UM P PL V O J C R I IM D T E K): 1289 missing ["C 9 ['CORPORATION_HZ_PERUZZI', 'CORPORATION_HZ_LEVANT_COMPANY', 'CORPORATION_HZ_CANTON_COHON
+20:02:20 +0.0 LOG R11 FAIL OPT CIVICOPTION_HZ_FAMILY does not exist
+20:02:20 +0.0 LOG R11 FAIL OPT CIVICOPTION_HZ_CITIES does not exist
+20:02:20 +0.0 LOG R11 FAIL OPT CIVICOPTION_HZ_DOCTRINE does not exist
+20:02:20 +0.0 LOG R11 FAIL OPT civic categories in the game: 18 (want 21 = 18 + 3)
+20:02:20 +0.0 LOG R11 SWEEP coastal test capital founded at (48, 32): Rome
+20:02:20 +0.0 LOG R11 SWEEP test city Rome at (48, 32), coastal True, population 30
+20:02:20 +0.0 LOG R11 SWEEP column 0 done: 0 technologies granted so far, 0.0 s
+20:02:20 +0.0 LOG R11 SWEEP column 20 done: 110 technologies granted so far, 0.4 s
+20:02:20 +0.0 LOG R11 SWEEP column 40 done: 280 technologies granted so far, 0.8 s
+20:02:20 +0.0 LOG R11 SWEEP column 60 done: 425 technologies granted so far, 1.2 s
+20:02:20 +0.0 LOG R11 SWEEP column 80 done: 587 technologies granted so far, 1.7 s
+20:02:20 +0.0 LOG R11 SWEEP column 100 done: 726 technologies granted so far, 2.6 s
+20:02:20 +0.0 LOG R11 SWEEP column 120 done: 852 technologies granted so far, 2.9 s
+20:02:20 +0.0 LOG R11 SWEEP column 140 done: 998 technologies granted so far, 3.4 s
+20:02:20 +0.0 LOG R11 SWEEP column 160 done: 1132 technologies granted so far, 3.9 s
+20:02:20 +0.0 LOG R11 SWEEP all 164 columns: 1140 technologies granted in 4.0 s (team has 1140)
+20:02:20 +0.0 LOG R11 OK UHIDE 0 round-11 Earth units asked: none hidden by its upgrades in the column it is born []
+20:02:20 +0.0 LOG R11 OK UHIDE every round-11 Earth unit is visible in the build list in some column (never: 0 [])
+20:02:20 +0.0 LOG R11 UHIDE shortest windows (columns from born to hidden / obsolete): 
+20:02:20 +0.0 LOG R11 OK UEDGE 115 merge-edge sources (18 into earlier-pack units): none hidden before its new target is trainable []
+20:02:20 +0.0 LOG R11 UEDGE earlier-pack sources: UNIT_HZ_SURVEY_PARTY born 65 hidden None (new target born None); UNIT_HZ_SIEGE_MINERS born 47 hidden None (new target born None); UNIT_HZ_LAPITA_CANOE born 22 hidden No
+20:02:20 +0.0 LOG R11 OK R29B BUILDING_HZ_CROWDFUNDING_PLATFORM (tech column 115): visible in columns 115v,116v,117v,118v,119v,120v,121v,122v,123v,124v,125v,126v,127v,128v,129v,130v,131v,132v,133v (v visible, V constru
+20:02:20 +0.0 LOG R11 OK ALLB 0 round-11 Earth buildings: visible in some column (never: 0 [])
+20:02:20 +0.0 LOG R11 OK ALLJ 0 round-11 projects: visible in some column (never: 0 [])
+20:02:20 +0.0 LOG R11 OK UM 0 round-11 units with FreePromotions created: every one holds all of its free promotions []
+20:02:20 +0.0 LOG R11 FAIL TRAD capstones giving their tradition to a unit trained in the city: 0 of 30 ["BUILDING_HZ_CAPSTONE_SWORD: building -1, FreePromoTypes ['PROMOTION_HZ_TRADITION_SWORD']", "BUILDING_HZ_CAPSTONE
+20:02:20 +0.0 LOG R11 FAIL JB AnyonePrereqProject chains:  ['PROJECT_HZ_GREGORIAN_CALENDAR / PROJECT_HZ_JULIAN_CALENDAR missing', 'PROJECT_HZ_SIKU_QUANSHU / PROJECT_HZ_YONGLE_ENCYCLOPEDIA missing', 'PROJECT_HZ_SEABED_2
+20:02:20 +0.0 LOG R11 OK END PythonErr.log of the running game is empty (0 lines) []
+20:02:20 +0.0 LOG R11 per test (ok/all): ALLB 1/1, ALLJ 1/1, DUMP 1/1, END 1/1, JB 0/1, LOAD 2/2, OPT 0/4, R29B 1/1, TRAD 0/1, TYPES 0/1, UEDGE 1/1, UHIDE 2/2, UM 1/1
+20:02:20 +0.0 LOG R11 SUMMARY ok=11 fail=7
+20:02:20 +0.0 LOG R11 DATA DONE
+20:02:20 +0.0 LOG DONE grandeur_data
+20:02:20 +0.0 LOG SCENARIO onStart done in 4.78 s
+20:02:36 +14.0 game pid 34480 (handle True)
+# priority AboveNormal: True
+20:02:36 +14.0 ws 32 private 20 virtual 178 largest-free 2046 free 3917
+20:02:38 +17.6 ws 33 private 21 virtual 179 largest-free 2046 free 3915
+20:02:40 +19.6 ws 32 private 21 virtual 175 largest-free 2046 free 3920
+20:02:42 +21.6 ws 33 private 22 virtual 177 largest-free 2046 free 3918
+20:02:44 +23.6 ws 33 private 22 virtual 177 largest-free 2046 free 3918
+20:02:46 +25.6 ws 34 private 23 virtual 181 largest-free 2046 free 3914
+20:02:48 +27.6 ws 34 private 23 virtual 181 largest-free 2046 free 3914
+20:02:50 +29.6 ws 34 private 23 virtual 181 largest-free 2046 free 3914
+20:02:52 +31.6 ws 42 private 32 virtual 194 largest-free 2046 free 3901
+20:02:54 +33.6 ws 44 private 34 virtual 511 largest-free 2046 free 3584
+20:02:56 +35.6 ws 58 private 40 virtual 1454 largest-free 1790 free 2641
+20:02:58 +37.6 ws 65 private 45 virtual 1496 largest-free 1790 free 2599
+20:03:00 +39.6 ws 106 private 63 virtual 1525 largest-free 1790 free 2570
+20:03:02 +41.7 ws 153 private 113 virtual 1576 largest-free 1790 free 2519
+20:03:04 +43.7 ws 358 private 335 virtual 1795 largest-free 1790 free 2300
+20:03:06 +45.7 ws 239 private 202 virtual 1737 largest-free 1790 free 2358
+20:03:08 +47.7 ws 393 private 358 virtual 1839 largest-free 1790 free 2256
+20:03:10 +49.7 ws 458 private 431 virtual 1906 largest-free 1790 free 2189
+20:03:12 +51.8 ws 454 private 420 virtual 1903 largest-free 1790 free 2192
+20:03:14 +53.8 ws 424 private 387 virtual 1862 largest-free 1790 free 2233
+20:03:16 +55.8 ws 520 private 486 virtual 1958 largest-free 1790 free 2136
+20:03:18 +57.9 ws 522 private 488 virtual 1958 largest-free 1790 free 2136
+20:03:20 +59.9 ws 527 private 493 virtual 2056 largest-free 1703 free 2039
+20:03:22 +61.9 ws 525 private 490 virtual 1967 largest-free 1790 free 2128
+20:03:24 +64.0 ws 526 private 492 virtual 1982 largest-free 1790 free 2112
+20:03:26 +66.0 ws 568 private 628 virtual 2339 largest-free 1540 free 1756
+20:03:28 +68.1 ws 590 private 650 virtual 2354 largest-free 1540 free 1741
+20:03:30 +70.1 ws 600 private 655 virtual 2367 largest-free 1540 free 1728
+20:03:32 +72.1 ws 600 private 655 virtual 2365 largest-free 1540 free 1730
+20:03:34 +74.2 ws 600 private 655 virtual 2365 largest-free 1540 free 1730
+20:03:36 +76.2 ws 605 private 659 virtual 2367 largest-free 1540 free 1728
+20:03:38 +78.3 ws 732 private 787 virtual 2499 largest-free 1445 free 1596
+20:03:40 +80.3 ws 733 private 789 virtual 2499 largest-free 1445 free 1596
+20:03:42 +82.4 ws 734 private 789 virtual 2499 largest-free 1445 free 1596
+20:03:45 +84.4 ws 734 private 789 virtual 2499 largest-free 1445 free 1596
+20:03:47 +86.5 ws 734 private 789 virtual 2499 largest-free 1445 free 1596
+20:03:49 +88.6 ws 734 private 789 virtual 2499 largest-free 1445 free 1596
+20:03:51 +90.6 ws 734 private 789 virtual 2498 largest-free 1445 free 1597
+20:03:53 +92.7 ws 734 private 789 virtual 2498 largest-free 1445 free 1597
+20:03:55 +94.8 ws 734 private 789 virtual 2498 largest-free 1445 free 1597
+20:03:57 +96.8 ws 734 private 789 virtual 2498 largest-free 1445 free 1597
+20:03:59 +98.9 ws 869 private 917 virtual 2624 largest-free 1382 free 1471
+20:04:01 +101.0 LOG START NEW turn=0 map=C2C_Sol 88x88 plots=7744 world=WORLDSIZE_DUEL speed=GAMESPEED_NORMAL era=C2C_ERA_PREHISTORIC players=8 cities=0 units=4 buildings=7188 unitTypes=2235
+20:04:01 +101.0 LOG SCENARIO loaded C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\bench\scenarios\grandeur_data.py
+20:04:01 +101.0 LOG R11 START lists: 1550 rows from r11_lists.tsv
+20:04:01 +101.0 LOG R11 OK LOAD Xml_MissingTypes.log is older than this run (a left-over, 2428 lines): no type was missing at load
+20:04:01 +101.0 LOG R11 OK LOAD PythonErr.log of the running game is empty (0 lines) []
+20:04:01 +101.0 ws 916 private 905 virtual 2615 largest-free 1397 free 1480
+20:04:03 +103.0 LOG R11 OK DUMP 19430 rows in 0.7 s -> C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\bench\out\r11dry_data\r11
+20:04:03 +103.0 LOG R11 FAIL TYPES 1469 listed round-11 Types (lists rows X B U UM P PL V O J C R I IM D T E K): 1289 missing ["C 9 ['CORPORATION_HZ_PERUZZI', 'CORPORATION_HZ_LEVANT_COMPANY', 'CORPORATION_HZ_CANTON_COHON
+20:04:03 +103.0 LOG R11 FAIL OPT CIVICOPTION_HZ_FAMILY does not exist
+20:04:03 +103.0 LOG R11 FAIL OPT CIVICOPTION_HZ_CITIES does not exist
+20:04:03 +103.0 LOG R11 FAIL OPT CIVICOPTION_HZ_DOCTRINE does not exist
+20:04:03 +103.0 LOG R11 FAIL OPT civic categories in the game: 18 (want 21 = 18 + 3)
+20:04:03 +103.0 LOG R11 SWEEP coastal test capital founded at (48, 32): Rome
+20:04:03 +103.0 LOG R11 SWEEP test city Rome at (48, 32), coastal True, population 30
+20:04:03 +103.0 LOG R11 SWEEP column 0 done: 0 technologies granted so far, 0.0 s
+20:04:03 +103.0 LOG R11 SWEEP column 20 done: 110 technologies granted so far, 0.4 s
+20:04:03 +103.0 LOG R11 SWEEP column 40 done: 280 technologies granted so far, 0.9 s
+20:04:03 +103.0 LOG R11 SWEEP column 60 done: 425 technologies granted so far, 1.4 s
+20:04:03 +103.0 ws 917 private 906 virtual 2616 largest-free 1397 free 1479
+20:04:05 +105.1 LOG R11 SWEEP column 80 done: 587 technologies granted so far, 2.0 s
+20:04:05 +105.1 LOG R11 SWEEP column 100 done: 726 technologies granted so far, 3.1 s
+20:04:05 +105.1 LOG R11 SWEEP column 120 done: 852 technologies granted so far, 3.5 s
+20:04:05 +105.1 ws 918 private 906 virtual 2612 largest-free 1397 free 1483
+20:04:07 +107.1 LOG R11 SWEEP column 140 done: 998 technologies granted so far, 4.0 s
+20:04:07 +107.1 LOG R11 SWEEP column 160 done: 1132 technologies granted so far, 4.4 s
+20:04:07 +107.1 LOG R11 SWEEP all 164 columns: 1140 technologies granted in 4.5 s (team has 1140)
+20:04:07 +107.1 LOG R11 OK UHIDE 0 round-11 Earth units asked: none hidden by its upgrades in the column it is born []
+20:04:07 +107.1 LOG R11 OK UHIDE every round-11 Earth unit is visible in the build list in some column (never: 0 [])
+20:04:07 +107.1 LOG R11 UHIDE shortest windows (columns from born to hidden / obsolete): 
+20:04:07 +107.1 LOG R11 FAIL UEDGE 115 merge-edge sources (18 into earlier-pack units): none hidden before its new target is trainable ["UNIT_SPY hidden at 116, new target(s) ['UNIT_HZ_FRUMENTARII'] born None", "UNIT_WOR
+20:04:07 +107.1 LOG R11 UEDGE earlier-pack sources: UNIT_HZ_SURVEY_PARTY born 65 hidden None (new target born None); UNIT_HZ_SIEGE_MINERS born 47 hidden None (new target born None); UNIT_HZ_LAPITA_CANOE born 22 hidden No
+20:04:07 +107.1 LOG R11 OK R29B BUILDING_HZ_CROWDFUNDING_PLATFORM (tech TECH_DIRECT_MERCHANDISING column 115, obsolete TECH_CYBERSOCIAL_INTEGRATION column 134): columns 115V,116V,117V,118V,119V,120V,121V,122V,123V,124V,1
+20:04:07 +107.1 LOG R11 OK ALLB 0 round-11 Earth buildings: visible in some column (never: 0 [])
+20:04:07 +107.1 LOG R11 OK ALLJ 0 round-11 projects: visible in some column (never: 0 [])
+20:04:07 +107.1 LOG R11 OK UM 0 round-11 units with FreePromotions created: every one holds all of its free promotions []
+20:04:07 +107.1 LOG R11 FAIL TRAD capstones giving their tradition to a unit trained in the city: 0 of 30 ["BUILDING_HZ_CAPSTONE_SWORD: building -1, FreePromoTypes ['PROMOTION_HZ_TRADITION_SWORD']", "BUILDING_HZ_CAPSTONE
+20:04:07 +107.1 LOG R11 FAIL JB AnyonePrereqProject chains:  ['PROJECT_HZ_GREGORIAN_CALENDAR / PROJECT_HZ_JULIAN_CALENDAR missing', 'PROJECT_HZ_SIKU_QUANSHU / PROJECT_HZ_YONGLE_ENCYCLOPEDIA missing', 'PROJECT_HZ_SEABED_2
+20:04:07 +107.1 LOG R11 OK END PythonErr.log of the running game is empty (0 lines) []
+20:04:07 +107.1 LOG R11 per test (ok/all): ALLB 1/1, ALLJ 1/1, DUMP 1/1, END 1/1, JB 0/1, LOAD 2/2, OPT 0/4, R29B 1/1, TRAD 0/1, TYPES 0/1, UEDGE 0/1, UHIDE 2/2, UM 1/1
+20:04:07 +107.1 LOG R11 SUMMARY ok=10 fail=8
+20:04:07 +107.1 LOG R11 DATA DONE
+20:04:07 +107.1 LOG DONE grandeur_data
+20:04:07 +107.1 LOG SCENARIO onStart done in 5.32 s
+20:04:07 +107.1 ws 917 private 906 virtual 2611 largest-free 1397 free 1484
+20:04:09 +109.2 game process ended
+SUMMARY run r11dry_data
+SUMMARY markers (s after watcher start): INIT 0, START NEW 0, DONE 0, game process 14
+SUMMARY watcher start -> INIT (main menu: XML + Python loaded): 0 s
+SUMMARY INIT -> START NEW: 0 s; LOADFILE request -> START LOAD (save load): -; START LOAD -> LOADED: -
+SUMMARY memory at the last sample (+107 s): working set 917 MB, private 906 MB, VIRTUAL 2611 MB, largest free 1397 MB, free 1484 MB
+SUMMARY peak virtual 2624 MB (+99 s); smallest largest-free block 1382 MB (+99 s); 46 samples

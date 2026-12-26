@@ -1,0 +1,25 @@
+== validate clean probe (rc 0): ERRORS: 0  WARNINGS: 10
+== cost check clean probe (rc 0)
+ok    BUILDING_HZ_SW_ZZ_HALL                       REG TECH_HZ_SWARM_ORCHESTRATION  col 177  cost_col 126  iCost 9105   house 9105  
+?     BUILDING_HZ_SW_ZZ_RECTENNA_B1                REG: technology - has no cost_col (unknown or plan without cost_col)
+?     BUILDING_HZ_SW_ZZ_STAGE_1                    REG: technology - has no cost_col (unknown or plan without cost_col)
+3 building(s), 0 project(s) in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r16\staging\_probe\ZZ; 0 PRICE / WEAK line(s)
+
+== validate faulted copy (rc 1): ERRORS: 22  WARNINGS: 11
+  F1 cut-off             caught: ERROR [BUILDING_HZ_SW_ZZ_EARLY] R16-CUTOFF <PrereqTech> TECH_WRITING is at live column 29: nothing of round 16 at column 170 or earlier (R16-CUTOFF; t
+  F2 doubling tag        caught: ERROR [BUILDING_HZ_SW_ZZ_EVERY] R16-EVERY <GlobalBuildingExtraCommerces>: a "+N from every X" bonus doubles on a recalculation - use CommerceChanges /
+  F3 price               caught: ERROR [BUILDING_HZ_SW_ZZ_PRICE] iCost 9999 breaks the mod cost table: TECH_HZ_SWARM_ORCHESTRATION has cost column 126 -> base 9105 x1 = 9105
+  F4 unknown hook        caught: ERROR [EVENTTRIGGER_HZ_SW_ZZ_HOOK] Python function hzSunwardNoSuchHook (in <PythonCanDo>) is neither in the mod's CvRandomEventInterface.py nor added 
+  F5 effect bldg on Earth caught: ERROR [BUILDING_HZ_SW_ZZ_RECTENNA_B2] R16-MARK an effect building names the map categories CISLUNAR EARTH JOVIAN LUNAR MARTIAN SOLAR_SYSTEM TITANIC VE
+  F6 Python file         caught: ERROR R16-KIND a Python file outside _work in a probe batch: only SW / SU stage Python - generators belong in _work
+  F7 marker with price   caught: ERROR [BUILDING_HZ_SW_ZZ_STAGE_2] R16-MARK iCost 500: a marker is never built (iCost -1)
+  F8 non-ASCII           caught: ERROR R16-ASCII 2 non-ASCII bytes, the first in line 89
+  F9 colon               caught: ERROR [BUILDING_HZ_SW_ZZ_PRICE] R13-COLON <Description>TXT_KEY_BUILDING_HZ_SW_ZZ_PRICE reads "Zeta: Price Hall": the game shows only "Zeta" (use a das
+  F10 ungated story      caught: ERROR [EVENTTRIGGER_HZ_SW_ZZ_LOOSE] R16-STORY no <PythonCanDo> and no BuildingsRequired: an ungated round-16 story
+  F11 cost entry + tag   caught: ERROR [TECH_KARDASHEV_ASCENSION] R16-OVR a sparse cost entry holds exactly Type+iCost; extra iGridX, missing -
+  F12 no prefix          caught: ERROR [BUILDING_HZ_ZZ_NOPREFIX] R16-PREFIX a new round-16 Type without _HZ_SW_
+  F13 merge not zDepend  caught: ERROR [UNIT_HZ_SWARM_RIGGER] R16-OVR a unit merge entry belongs in zDepend_Horizons_ZZ_CIV4UnitInfos.xml (Horizons_ZZ_CIV4UnitInfos.xml)
+  F14 cost entry not zDepend caught: ERROR [BUILDING_DYSON_SWARM_COORDINATOR] R16-OVR a sparse cost entry belongs in zDepend_Horizons_ZZ_CIV4BuildingInfos.xml (Horizons_ZZ_CIV4BuildingInf
+== names: claim ok, clash for another batch ok, plan row of MF ok, release ok, no ZZ claim left ok
+== probe folders deleted: True
+PROOF: PASS

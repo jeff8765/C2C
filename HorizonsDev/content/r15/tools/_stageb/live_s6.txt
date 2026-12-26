@@ -1,0 +1,31 @@
+=== 16:08:38 S6 assemble: exit 0, 997.8 s
+  | tech unit (module tech file + patch of the core tech file):
+  |   installed: 944 core technologies + 652 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+  | round 9: final/ carries 15 batches (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); installed 15 (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); round-8 state archive: 6 files in C:\Program Files (x86)
+  | round 10: final/ carries 8 batches (GX GW GS GL GO GE GU GK); installed 8 (GX GW GS GL GO GE GU GK); round-9 state archive: 71 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civili
+  |   engine unit: in use rebuilt18 (sha1 436ee9b6258d); record before round 10 rebuilt7g, round 10 uses rebuilt18 (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Swo
+  |   final/strata: plot-art file 1060044 bytes, 45 Types drawn, made from the original e18e3b563e17 (Assets/XML/Buildings/CIV4PlotLSystem.xml.pre-horizons.bak)
+  |   art-define overrides (decision 40): Horizons_GX_ArtOverrides_CIV4ArtDefines_Improvement.xml, 5 entries
+  | round 11: final/ carries 58 batches (RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC EA EB EC W
+  |   technology plan: final; archived round-8 unit (tools/tech_units/r8): ok; fingerprint of the round-10 game (tools/fingerprint_before_install_r11.json): present
+  | round 12 Act I: final/ carries KA KB KT KS KE KP KX; installed KA KB KT KS KE KP KX
+  | round 12 Act II: final/ carries VK VL; installed VK VL
+  | round 12 Act III: final/ carries JK; installed JK
+  |   round-11 state archive: 28 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\r11_state; arc
+  |   generation installed: r14; final/ carries: r15 (round-7 archive ok)
+  |   tech unit preflight ok (scratch copy): check, apply, apply again, revert; 661 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 580 of them; core file 1106
+  |   installed core file DIFFERS from what final/ gives; installed module tech file DIFFERS from final's - install takes the old patch off, copies, patches again
+  | great-person names (installed): 750 unique names; each with its name text and its _PEDIA text
+  | game fonts (resource glyph cells):
+  |   GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak); = the assembled texture
+  |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak); = the assembled texture
+  | victories (installed):
+  |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+  |   VICTORY_HZ_GARDEN: 5 threshold buildings
+  |   VICTORY_HZ_CONCORD: 5 threshold buildings
+  |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+  | 
+  | assembly complete - next: python tools/integrate.py install
+  | 
+  | === staging put back to the state before the assembly (end of the assembly): 10 paths (restored DX\notes_DX.md, restored DX\XML\GameText\Modules\Horizons\Horizons_DX_CIV4GameText.xml, restored KX\note
+  |     list: backups\assemble_staging_restore.log - the assembly's generated and re-homed files live only in final/

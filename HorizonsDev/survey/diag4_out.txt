@@ -1,0 +1,267 @@
+﻿buildings_all rows: 5094 cols: 34
+rows with wrong column count: 0
+
+--- stranded (live but needs dead building) ---
+71
+  38 ('REG', 'PLASMA|MILKY_WAY', 'P2K_CIV4BuildingInfos.xml')
+  11 ('REG', 'PLASMA', 'P2K_CIV4BuildingInfos.xml')
+   6 ('REG', 'INTERSTELLAR', 'P2K_CIV4BuildingInfos.xml')
+   2 ('NW', 'EARTH', 'P2K_CIV4BuildingInfos.xml')
+   2 ('NW', 'PLASMA', 'P2K_CIV4BuildingInfos.xml')
+   2 ('REG', 'GALACTIC|MILKY_WAY', 'P2K_CIV4BuildingInfos.xml')
+   2 ('WW', 'EARTH', 'P2K_CIV4BuildingInfos.xml')
+   1 ('WW', 'INTERSTELLAR', 'P2K_CIV4BuildingInfos.xml')
+   1 ('REG', 'EARTH', 'Regular_CIV4BuildingInfos.xml')
+   1 ('REG', 'SOLAR_SYSTEM|VENUSIAN|MARTIAN|TITANIC', 'P2K_CIV4BuildingInfos.xml')
+   1 ('REG', 'INTERSTELLAR|MILKY_WAY', 'P2K_CIV4BuildingInfos.xml')
+   1 ('WW', 'PLASMA|MILKY_WAY', 'P2K_CIV4BuildingInfos.xml')
+   1 ('REG', 'MILKY_WAY', 'P2K_CIV4BuildingInfos.xml')
+   1 ('WW', 'MILKY_WAY', 'P2K_CIV4BuildingInfos.xml')
+   1 ('WW', 'EARTH', 'GreatWonders_CIV4BuildingInfos.xml')
+   BUILDING_PROJECT_ICARUS                              WW                                INTERSTELL needs in-city BUILDING_SPACE_COLONY_TRANSTELLAR
+   BUILDING_STARGATE                                    REG                               EARTH      needs in-city BUILDING_GALACTIC_PORT
+   BUILDING_UNIVERSAL_ECONOMY                           NW   TECH_CLOSED_ECONOMIES        EARTH      needs 1x BUILDING_INTERGALACTIC_WORMHOLE_COMMUNICATION_NETWORK
+   BUILDING_INTERSTELLAR_ASTEROID_MINING_SYSTEM         REG  TECH_PLANET_CRACKING         PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_INTERSTELLAR_BASE_CARBON_PLANET             REG  TECH_PLANET_SCOUTING         PLASMA     needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_INTERSTELLAR_BASE_DESERT_PLANET             REG  TECH_PLANET_SCOUTING         PLASMA     needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_INTERSTELLAR_BASE_MINI_NEPTUNE              REG  TECH_PLANET_SCOUTING         PLASMA     needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_INTERSTELLAR_BASE_OCEAN_PLANET              REG  TECH_PLANET_SCOUTING         PLASMA     needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_INTERSTELLAR_BASE_SUPER_EARTH               REG  TECH_PLANET_SCOUTING         PLASMA     needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_INTERSTELLAR_BASE_SUPER_JUPITER             REG  TECH_PLANET_SCOUTING         PLASMA     needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_INTERSTELLAR_BASE_TIDALLY_LOCKED_PLANET     REG  TECH_PLANET_SCOUTING         PLASMA     needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_INTERSTELLAR_COMET_DUST_COLLECTION          REG  TECH_PLANET_CRACKING         PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_INTERSTELLAR_DYSON_SWARM                    REG  TECH_PLANET_CRACKING         PLASMA|MIL all PrereqOrBuildings unavailable
+   BUILDING_LIFE_SILICON_DIOXIDE                        NW   TECH_POSTHUMANISM            PLASMA     needs in-city BUILDING_INTERSTELLAR_BASE_CHTHONIAN_PLANET
+   BUILDING_DEEP_SPACE_ASCENDED_PLANET                  REG  TECH_POSTHUMANISM            SOLAR_SYST needs in-city BUILDING_EFFECT_MULTIVERSAL_ECONOMY
+   BUILDING_INTERSTELLAR_AERIAL_CITY                    REG  TECH_ADAPTIVE_ARCHITECTURE   PLASMA|MIL all PrereqOrBuildings unavailable
+   BUILDING_INTERSTELLAR_AEROPONICS_ARCOLOGY            REG  TECH_ADAPTIVE_ARCHITECTURE   PLASMA|MIL all PrereqOrBuildings unavailable
+   BUILDING_INTERSTELLAR_BASE_CHTHONIAN_PLANET          REG  TECH_POSTHUMANISM            PLASMA     needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_INTERSTELLAR_CAPITOL                        REG  TECH_GERONTOCRACY            PLASMA     needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_INTERSTELLAR_METROPOLIS                     REG  TECH_ADAPTIVE_ARCHITECTURE   PLASMA     needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_INTERSTELLAR_RESIDENTIAL_DISTRICT           REG  TECH_ADAPTIVE_ARCHITECTURE   PLASMA     needs in-city BUILDING_INTERSTELLAR_PLANETARY_LANDING
+   BUILDING_LIFE_SUPERCRITICAL_CO2                      NW   TECH_PLANET_ENGINEERING      PLASMA     needs in-city BUILDING_INTERSTELLAR_BASE_SUPER_EARTH
+   BUILDING_INTERSTELLAR_ARTIFICIAL_MOON                REG  TECH_PLANET_ENGINEERING      PLASMA|MIL all PrereqOrBuildings unavailable
+   BUILDING_INTERSTELLAR_BIOMARKER_CATALOGUE            REG  TECH_PLANET_SCANNING         INTERSTELL all PrereqOrBuildings unavailable
+   BUILDING_INTERSTELLAR_INDUSTRIAL_PLANET              REG  TECH_PLANET_ENGINEERING      PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_SELF_REPLICATING_FACTORY
+   BUILDING_INTERSTELLAR_MINING_PLANET                  REG  TECH_PLANET_ENGINEERING      PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_SELF_REPLICATING_FACTORY
+   BUILDING_INTERSTELLAR_PAIR_PRODUCTION_PLANT          REG  TECH_ANTIMATTER_ROCKETS      PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_SELF_REPLICATING_FACTORY
+   BUILDING_INTERSTELLAR_PLANETARY_AWARENESS            REG  TECH_PLANET_SCANNING         PLASMA|MIL all PrereqOrBuildings unavailable
+   BUILDING_INTERSTELLAR_PRECIOUS_METAL_GENERATOR       REG  TECH_ANTIMATTER_ROCKETS      PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_PAIR_PRODUCTION_PLANT
+   BUILDING_INTERSTELLAR_STAR_SCOOP                     REG  TECH_PLANET_ENGINEERING      PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_INDUSTRIAL_PLANET
+   BUILDING_INTERSTELLAR_STELLAR_FUSION_PLANT           REG  TECH_PLANET_ENGINEERING      PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_STAR_SCOOP
+   BUILDING_INTERSTELLAR_TERRAFORMED_PLANET             REG  TECH_ECOSYNTHESIS            PLASMA|MIL all PrereqOrBuildings unavailable
+   BUILDING_INTERSTELLAR_WORLDHOUSE                     REG  TECH_ECOSYNTHESIS            PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_AEROPONICS_ARCOLOGY
+   BUILDING_INTERSTELLAR_ZOO                            REG  TECH_ECOSYNTHESIS            PLASMA|MIL all PrereqOrBuildings unavailable
+   BUILDING_ONYX                                        WW   TECH_ARTIFICIAL_PLANETS      PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_ARTIFICIAL_PLANET
+   BUILDING_INTERSTELLAR_ARTIFICIAL_PLANET              REG  TECH_ARTIFICIAL_PLANETS      PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_ARTIFICIAL_MOON
+   BUILDING_INTERSTELLAR_BLACKHOLE_JETSTREAM_PLANT      REG  TECH_SINGULARITY_STABILIZATION MILKY_WAY  needs in-city BUILDING_INTERSTELLAR_INDUSTRIAL_PLANET
+   BUILDING_INTERSTELLAR_CAPTURED_ROGUE_PLANET          REG  TECH_ORBITAL_ENGINEERING     PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_SELF_REPLICATING_FACTORY
+   BUILDING_INTERSTELLAR_DYSON_SHUTTER                  REG  TECH_ASTROENGINEERING        PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_DYSON_SPHERE
+   BUILDING_INTERSTELLAR_DYSON_SPHERE                   REG  TECH_ASTROENGINEERING        PLASMA|MIL all PrereqOrBuildings unavailable
+   BUILDING_INTERSTELLAR_DYSON_SPHERE_INDUSTRIAL_QUARTER REG  TECH_ASTROENGINEERING        PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_DYSON_SPHERE
+   BUILDING_INTERSTELLAR_GAS_GIANT_SURFACE_SHELL        REG  TECH_JOVIAN_TERRAFORMING     PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_SELF_REPLICATING_FACTORY
+   BUILDING_INTERSTELLAR_HOLLOW_PLANET                  REG  TECH_ARTIFICIAL_PLANETS      PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_ARTIFICIAL_MOON
+   BUILDING_INTERSTELLAR_KUGELBLITZ_FACTORY             REG  TECH_SINGULARITY_STABILIZATION PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_INDUSTRIAL_PLANET
+   BUILDING_INTERSTELLAR_KUGELBLITZ_POWER_PLANT         REG  TECH_SINGULARITY_STABILIZATION PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_INDUSTRIAL_PLANET
+   BUILDING_INTERSTELLAR_OSMIUM_CORE_PLANET             REG  TECH_ARTIFICIAL_PLANETS      PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_PRECIOUS_METAL_GENERATOR
+   BUILDING_INTERSTELLAR_PLANETARY_SHELLWORLD           REG  TECH_ARTIFICIAL_PLANETS      PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_ARTIFICIAL_PLANET
+   BUILDING_INTERSTELLAR_STAR_CLUSTER_COLONY            REG  TECH_ORBITAL_ENGINEERING     GALACTIC|M needs in-city BUILDING_INTERSTELLAR_INDUSTRIAL_PLANET
+   BUILDING_INTERSTELLAR_STELLAR_SAIL_NETWORK           REG  TECH_ORBITAL_ENGINEERING     GALACTIC|M needs in-city BUILDING_INTERSTELLAR_STAR_CLUSTER_COLONY
+   BUILDING_INTERSTELLAR_TERRAFORMED_GAS_GIANT          REG  TECH_JOVIAN_TERRAFORMING     PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_GAS_GIANT_SURFACE_SHELL
+   BUILDING_TRANSTELLAR_ARTIFICIAL_BROWN_DWARF          REG  TECH_ARTIFICIAL_PLANETS      INTERSTELL needs in-city BUILDING_TRANSTELLAR_ARTIFICIAL_GAS_GIANT
+   BUILDING_TRANSTELLAR_ARTIFICIAL_GAS_GIANT            REG  TECH_ARTIFICIAL_PLANETS      INTERSTELL needs in-city BUILDING_TRANSTELLAR_ARTIFICIAL_ROCKY_PLANET
+   BUILDING_TRANSTELLAR_ARTIFICIAL_ROCKY_PLANET         REG  TECH_ARTIFICIAL_PLANETS      INTERSTELL needs in-city BUILDING_TRANSTELLAR_FUSION_MEGACOMPLEX
+   BUILDING_TRANSTELLAR_TOROIDAL_PLANET                 REG  TECH_ORBITAL_ENGINEERING     INTERSTELL needs in-city BUILDING_TRANSTELLAR_ARTIFICIAL_ROCKY_PLANET
+   BUILDING_DEEP_THOUGHT                                WW   TECH_STELLAR_COMPUTING       EARTH      needs in-city BUILDING_EFFECT_GALACTIC_ECONOMY
+   BUILDING_SOLAR_NOVA_SURVIVAL_PLAN                    NW   TECH_ARTIFICIAL_STARS        EARTH      needs 3x BUILDING_SPACE_COLONY_INTERSTELLAR_MOTHERSHIP
+   BUILDING_INTERSTELLAR_BANKS_ORBITAL                  REG  TECH_MEGASTRONG_ALLOYS       PLASMA|MIL all PrereqOrBuildings unavailable
+   BUILDING_INTERSTELLAR_BANKS_ORBITAL_CITY             REG  TECH_MEGASTRONG_ALLOYS       PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_ECUMENOPOLIS
+   BUILDING_INTERSTELLAR_BIOTIC_SPHERE_WORLD            REG  TECH_STELLAR_COMPUTING       PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_SPHEREWORLD
+   BUILDING_INTERSTELLAR_CEPHEID_BEACON                 REG  TECH_STELLAR_COMPUTING       PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_STAR_SCOOP
+   BUILDING_INTERSTELLAR_COMPUTRONIUM_FACTORY           REG  TECH_PICOTECHNOLOGY          PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_INDUSTRIAL_PLANET
+   BUILDING_INTERSTELLAR_HOLLOW_PLANET_INTERIOR_STAR    REG  TECH_ARTIFICIAL_STARS        PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_HOLLOW_PLANET
+   BUILDING_INTERSTELLAR_MATRIOSHKA_BRAIN               REG  TECH_STELLAR_COMPUTING       PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_DYSON_SPHERE
+   BUILDING_INTERSTELLAR_REINFORCED_DYSON_SPHERE        REG  TECH_MEGASTRONG_ALLOYS       PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_DYSON_SPHERE
+   BUILDING_TRANSTELLAR_ARTIFICIAL_RED_DWARF            REG  TECH_ARTIFICIAL_STARS        INTERSTELL needs in-city BUILDING_TRANSTELLAR_ARTIFICIAL_BROWN_DWARF
+   BUILDING_TRANSTELLAR_DYSON_SPHERE                    REG  TECH_ARTIFICIAL_STARS        INTERSTELL needs in-city BUILDING_TRANSTELLAR_ARTIFICIAL_RED_DWARF
+   BUILDING_ARTIFICIAL_CONSTELLATION                    WW   TECH_STELLAR_ENGINE          MILKY_WAY  needs in-city BUILDING_INTERSTELLAR_SHKADOV_THRUSTER
+   BUILDING_BIZARRO_WORLD                               WW   TECH_PHASING                 EARTH      needs in-city BUILDING_MULTIVERSE_CITY
+   BUILDING_INTERSTELLAR_DYSON_SPHERE_PORTAL            REG  TECH_PHASING                 PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_DYSON_SPHERE
+   BUILDING_INTERSTELLAR_SHKADOV_THRUSTER               REG  TECH_STELLAR_ENGINE          PLASMA|MIL needs in-city BUILDING_INTERSTELLAR_DYSON_SPHERE
+   BUILDING_ASCENSION_GATE                              WW   TECH_KARDASHEV_ASCENSION     EARTH      needs 1x BUILDING_INTERSTELLAR_UNOBTAINIUM_SOURCE
+
+--- live WW without PrereqTech ---
+   BUILDING_ANCIENT_WAY_OF_THE_LEECH                GROUP      cost=444    eff=TECH_SEDENTARY_LIFESTYLE     ANCIENT    sp=SPECIALBUILDING_GROUP_ANCIENT_WAYS  src=GroupWonders_CIV4BuildingInfos.xml
+   BUILDING_ANCIENT_WAY_OF_THE_WOLF                 GROUP      cost=444    eff=TECH_SEDENTARY_LIFESTYLE     ANCIENT    sp=SPECIALBUILDING_GROUP_ANCIENT_WAYS  src=GroupWonders_CIV4BuildingInfos.xml
+   BUILDING_ANIMAL_TRAINER_BEAR                     PUNK       cost=624    eff=TECH_MEGAFAUNA_DOMESTICATION PREHISTORIC sp=SPECIALBUILDING_PUNK_MEGAFAUNA  src=Megafauna_CIV4BuildingInfos.xml
+   BUILDING_ANIMAL_TRAINER_BISON                    PUNK       cost=624    eff=TECH_MEGAFAUNA_DOMESTICATION PREHISTORIC sp=SPECIALBUILDING_PUNK_MEGAFAUNA  src=Megafauna_CIV4BuildingInfos.xml
+   BUILDING_ANIMAL_TRAINER_DEER                     PUNK       cost=624    eff=TECH_MEGAFAUNA_DOMESTICATION PREHISTORIC sp=SPECIALBUILDING_PUNK_MEGAFAUNA  src=Megafauna_CIV4BuildingInfos.xml
+   BUILDING_ANIMAL_TRAINER_GIRAFFE                  PUNK       cost=624    eff=TECH_MEGAFAUNA_DOMESTICATION PREHISTORIC sp=SPECIALBUILDING_PUNK_MEGAFAUNA  src=Megafauna_CIV4BuildingInfos.xml
+   BUILDING_ANIMAL_TRAINER_MAMMOTH                  PUNK       cost=624    eff=TECH_MEGAFAUNA_DOMESTICATION PREHISTORIC sp=SPECIALBUILDING_PUNK_MEGAFAUNA  src=Megafauna_CIV4BuildingInfos.xml
+   BUILDING_ANIMAL_TRAINER_RHINOCEROS               PUNK       cost=624    eff=TECH_MEGAFAUNA_DOMESTICATION PREHISTORIC sp=SPECIALBUILDING_PUNK_MEGAFAUNA  src=Megafauna_CIV4BuildingInfos.xml
+   BUILDING_ANIMAL_TRAINER_ZEBRA                    PUNK       cost=624    eff=TECH_MEGAFAUNA_DOMESTICATION PREHISTORIC sp=SPECIALBUILDING_PUNK_MEGAFAUNA  src=Megafauna_CIV4BuildingInfos.xml
+   BUILDING_CONFUCIAN_SCHOOL                                   cost=1512   eff=TECH_CONFUCIANISM            CLASSICAL  sp=  src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_CULTURE_CRYSTALPUNK                     CULTURE    cost=32730  eff=TECH_CRYSTALPUNK             TRANSHUMAN sp=SPECIALBUILDING_PUNK_CRYSTAL  src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_CULTURE_SPACEPUNK                       CULTURE    cost=52530  eff=TECH_SPACEPUNK               GALACTIC   sp=SPECIALBUILDING_PUNK_SPACE  src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_CULTURE_STARPUNK                        CULTURE    cost=110130 eff=TECH_KARDASHEV_ASCENSION     GALACTIC   sp=SPECIALBUILDING_PUNK_STAR  src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_EL_DORADO                                          cost=1056   eff=TECH_ANDEANISM               ANCIENT    sp=  src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_EU_HEIDELBERG_UNIVERSITY                GROUP      cost=1472   eff=TECH_EDUCATION               MEDIEVAL   sp=SPECIALBUILDING_GROUP_ELITE_UNIVERSITIES  src=GroupWonders_CIV4BuildingInfos.xml
+   BUILDING_EU_UNIVERSITY_OF_CAMBRIDGE              GROUP      cost=1472   eff=TECH_EDUCATION               MEDIEVAL   sp=SPECIALBUILDING_GROUP_ELITE_UNIVERSITIES  src=GroupWonders_CIV4BuildingInfos.xml
+   BUILDING_EU_UNIVERSITY_OF_PADUA                  GROUP      cost=1472   eff=TECH_EDUCATION               MEDIEVAL   sp=SPECIALBUILDING_GROUP_ELITE_UNIVERSITIES  src=GroupWonders_CIV4BuildingInfos.xml
+   BUILDING_NEO_PYRAMID                             PUNK       cost=110130 eff=TECH_KARDASHEV_ASCENSION     GALACTIC   sp=SPECIALBUILDING_PUNK_STAR  src=P2K_CIV4BuildingInfos.xml
+   BUILDING_PROJECT_ICARUS                          PUNK       cost=5448   eff=TECH_SPACEPUNK               GALACTIC   sp=SPECIALBUILDING_PUNK_SPACE  src=P2K_CIV4BuildingInfos.xml
+   BUILDING_QUANZHEN_SCHOOL                                    cost=1566   eff=TECH_TAOISM                  CLASSICAL  sp=  src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_RELIC_ALHAMBRA                                     cost=       eff=TECH_ISLAM                   MEDIEVAL   sp=  src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_RELIC_ANGKOR_WAT                                   cost=       eff=                                        sp=  src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_RELIC_CHEOMSEONGDAE                                cost=       eff=                                        sp=  src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_RELIC_CHICHEN_ITZA                                 cost=       eff=                                        sp=  src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_RELIC_EDINBURGH_CASTLE                             cost=       eff=                                        sp=  src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_WUDANG_MOUNTAIN                                    cost=1566   eff=TECH_TAOISM                  CLASSICAL  sp=  src=GreatWonders_CIV4BuildingInfos.xml
+
+--- live NW without PrereqTech ---
+   BUILDING_ACHIEVEMENT_AGRICULTURAL                ACHIEVEMENT  cost=       eff=TECH_WRITING                 ANCIENT    sp=SPECIALBUILDING_ACHIEVEMENT  src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_COMMERCIAL                  ACHIEVEMENT  cost=       eff=TECH_WRITING                 ANCIENT    sp=SPECIALBUILDING_ACHIEVEMENT  src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_CULTURAL                    ACHIEVEMENT  cost=       eff=TECH_WRITING                 ANCIENT    sp=SPECIALBUILDING_ACHIEVEMENT  src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_INDUSTRIAL                  ACHIEVEMENT  cost=       eff=TECH_WRITING                 ANCIENT    sp=SPECIALBUILDING_ACHIEVEMENT  src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_MILITARY                    ACHIEVEMENT  cost=       eff=TECH_WRITING                 ANCIENT    sp=SPECIALBUILDING_ACHIEVEMENT  src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_POLITICAL                   ACHIEVEMENT  cost=       eff=TECH_WRITING                 ANCIENT    sp=SPECIALBUILDING_ACHIEVEMENT  src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_SCIENTIFIC                  ACHIEVEMENT  cost=       eff=TECH_WRITING                 ANCIENT    sp=SPECIALBUILDING_ACHIEVEMENT  src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_SEAFARING                   ACHIEVEMENT  cost=       eff=TECH_WRITING                 ANCIENT    sp=SPECIALBUILDING_ACHIEVEMENT  src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_C_AD_AFRICAN                                         cost=       eff=                                        sp=  src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_ASIAN                                           cost=       eff=                                        sp=  src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_EUROPEAN                                        cost=       eff=                                        sp=  src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_MIDDLE_EASTERN                                  cost=       eff=                                        sp=  src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_NEANDERTHAL                                     cost=       eff=                                        sp=  src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_NORTH_AMERICAN                                  cost=       eff=                                        sp=  src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_OCEANIAN                                        cost=       eff=                                        sp=  src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_SOUTH_AMERICAN                                  cost=       eff=                                        sp=  src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_GUILD_BUTCHERS                          GUILD        cost=664    eff=TECH_GUILDS                  MEDIEVAL   sp=SPECIALBUILDING_GUILD  src=NationalWonders_CIV4BuildingInfos.xml
+   BUILDING_LDS_MISSIONARY_TRAINING_CENTRE                       cost=1540   eff=TECH_MORMON                  INDUSTRIAL sp=  src=NationalWonders_CIV4BuildingInfos.xml
+   BUILDING_PALACE                                               cost=200    eff=                                        sp=  src=NationalWonders_CIV4BuildingInfos.xml
+
+--- WW subclass PUNK / CORP_HQ / CULTURE w/o special ---
+   PUNK BUILDING_ANIMAL_TRAINER_BEAR                                                         cost=624 maps=EARTH
+   PUNK BUILDING_ANIMAL_TRAINER_BISON                                                        cost=624 maps=EARTH
+   PUNK BUILDING_ANIMAL_TRAINER_DEER                                                         cost=624 maps=EARTH
+   PUNK BUILDING_ANIMAL_TRAINER_GIRAFFE                                                      cost=624 maps=EARTH
+   PUNK BUILDING_ANIMAL_TRAINER_MAMMOTH                                                      cost=624 maps=EARTH
+   PUNK BUILDING_ANIMAL_TRAINER_RHINOCEROS                                                   cost=624 maps=EARTH
+   PUNK BUILDING_ANIMAL_TRAINER_ZEBRA                                                        cost=624 maps=EARTH
+   PUNK BUILDING_NEO_PYRAMID                                                                 cost=110130 maps=EARTH
+   PUNK BUILDING_PROJECT_ICARUS                                                              cost=5448 maps=INTERSTELLAR
+   PUNK BUILDING_ANIMAL_TRAINER_BIG_CAT              TECH_FELINE_DOMESTICATION    PREHISTORIC cost=624 maps=EARTH
+   PUNK BUILDING_PROJECT_PERSEPHONE                  TECH_CLOSED_ECONOMIES        GALACTIC   cost=6195 maps=INTERSTELLAR
+   CULT-noSpecial BUILDING_CULTURE_CRYSTALPUNK                 WW                                cost=32730 src=GreatWonders_CIV4BuildingInfos.xml
+   CULT-noSpecial BUILDING_CULTURE_SPACEPUNK                   WW                                cost=52530 src=GreatWonders_CIV4BuildingInfos.xml
+   CULT-noSpecial BUILDING_CULTURE_STARPUNK                    WW                                cost=110130 src=GreatWonders_CIV4BuildingInfos.xml
+   CULT-noSpecial BUILDING_CULTURE_CETACEA_SAPIEN              WW   TECH_SPECIES_UPLIFTING       cost=30330 src=GreatWonders_CIV4BuildingInfos.xml
+
+--- WW not buildable (no iCost) ---
+   BUILDING_RELIC_ALHAMBRA                                                                  auto=0 src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_RELIC_ANGKOR_WAT                                                                auto=0 src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_RELIC_CHEOMSEONGDAE                                                             auto=0 src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_RELIC_CHICHEN_ITZA                                                              auto=0 src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_RELIC_EDINBURGH_CASTLE                                                          auto=0 src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_VALLEY_OF_THE_KINGS                                TECH_SCULPTURE               auto=1 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_MINING_INC                           CORP_HQ    TECH_RAILROAD                auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_STANDARD_ETHANOL                     CORP_HQ    TECH_ORGANIC_CHEMISTRY       auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_EMPERORS_CLOTHING                    CORP_HQ    TECH_ASSEMBLY_LINE           auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_CREATIVE_CONSTRUCTIONS               CORP_HQ    TECH_COMBUSTION              auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_SIDS_SUSHI_CO                        CORP_HQ    TECH_MEDICINE                auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_BIG_MCDOWELLS                        CORP_HQ    TECH_REFRIGERATION           auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_BULLSEYE                             CORP_HQ    TECH_CIVIL_ENGINEERING       auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_BURGERWORLD                          CORP_HQ    TECH_REFRIGERATION           auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_CEREAL_MILLS                         CORP_HQ    TECH_REFRIGERATION           auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_EAST_WEST_TRADERS                    CORP_HQ    TECH_CIVIL_ENGINEERING       auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_MALLWART                             CORP_HQ    TECH_CIVIL_ENGINEERING       auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_MOBBY_MEATS_INTERNATIONAL            CORP_HQ    TECH_REFRIGERATION           auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_CIVILIZED_JEWELERS_INC               CORP_HQ    TECH_MOTION_PICTURES         auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_RED_CURTAINS                         CORP_HQ    TECH_MOTION_PICTURES         auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_MOONBEAN_COFFEE                      CORP_HQ    TECH_MASS_TRANSIT            auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_FASHION_HOUSE                        CORP_HQ    TECH_INDUSTRIALISM           auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_WONKA_CONFECTIONERIES                CORP_HQ    TECH_INDUSTRIALISM           auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_ALUMINUM_CO                          CORP_HQ    TECH_ROCKETRY                auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_MAPSTER                              CORP_HQ    TECH_EARLY_COMPUTING         auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_ULTIMATE_SOLDIERS                    CORP_HQ    TECH_LOGISTICS               auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_ADVENTURE_TOURS                      CORP_HQ    TECH_TOURISM                 auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_MILEHIGH_TRAVELS_INTERNATIONAL       CORP_HQ    TECH_TOURISM                 auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_HQ_SAFARI_HUNTERS                       CORP_HQ    TECH_TOURISM                 auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+
+--- NW not buildable (no iCost) ---
+   BUILDING_ACHIEVEMENT_AGRICULTURAL                ACHIEVEMENT                               auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_COMMERCIAL                  ACHIEVEMENT                               auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_CULTURAL                    ACHIEVEMENT                               auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_INDUSTRIAL                  ACHIEVEMENT                               auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_MILITARY                    ACHIEVEMENT                               auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_POLITICAL                   ACHIEVEMENT                               auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_SCIENTIFIC                  ACHIEVEMENT                               auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_SEAFARING                   ACHIEVEMENT                               auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_C_AD_AFRICAN                                                                      auto=1 src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_ASIAN                                                                        auto=1 src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_EUROPEAN                                                                     auto=1 src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_MIDDLE_EASTERN                                                               auto=1 src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_NEANDERTHAL                                                                  auto=1 src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_NORTH_AMERICAN                                                               auto=1 src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_OCEANIAN                                                                     auto=1 src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_C_AD_SOUTH_AMERICAN                                                               auto=1 src=zCultures_CIV4BuildingInfos.xml
+   BUILDING_TRADITION_MILITARY_STANDARD_MASCOT                   TECH_CULTURAL_IDENTITY       auto=0 src=zAnimals_CIV4BuildingInfos.xml
+   BUILDING_TRADITION_HUNTER                                     TECH_HUNTING                 auto=0 src=zAnimals_CIV4BuildingInfos.xml
+   BUILDING_TRADITION_NAVAL_MASCOT                               TECH_SAILING                 auto=0 src=zAnimals_CIV4BuildingInfos.xml
+   BUILDING_TRADITION_SEA_HUNTING                                TECH_SAILING                 auto=0 src=zAnimals_CIV4BuildingInfos.xml
+   BUILDING_THE_NATIONAL_STANDARD_OF_MEASUREMENT                 TECH_STANDARDIZATION         auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_NATIONAL_BELIEF_RESURRECTION                         TECH_RESURRECTION            auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_SPY_NETWORK                                          TECH_WRITING                 auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_TRADITION_WORK_ETHIC                                 TECH_SPECIALIZATION          auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_TRADITION_ARCHERY                                    TECH_BRONZE_WORKING          auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_NATIONAL_BELIEF_KARMA                                TECH_KARMA                   auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_NATIONAL_BELIEF_REINCARNATION                        TECH_REINCARNATION           auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_SAFETY                      ACHIEVEMENT  TECH_CODE_OF_LAWS            auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_MEDICAL                     ACHIEVEMENT  TECH_ANCIENT_MEDICINE        auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_TRADITION_AESTHETIC_APPRECIATION                     TECH_AESTHETICS              auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_UNIVERSAL_HEALTH_CARE                                TECH_LIBERALISM              auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_ENVIRONMENTAL               ACHIEVEMENT  TECH_WILDLIFE_CONSERVATION   auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_SCOTLAND_YARD                                        TECH_CRIMINOLOGY             auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+   BUILDING_ACHIEVEMENT_TOURISTIC                   ACHIEVEMENT  TECH_TOURISM                 auto=0 src=SpecialBuildings_CIV4BuildingInfos.xml
+
+--- Earth 'great' WW w/o MovieDefineTag ---
+   BUILDING_SAINT_MARKS_BASILICA                    TECH_ARCHITECTURE            src=GreatWonders_CIV4BuildingInfos.xml
+   BUILDING_GREAT_MOSQUE_OF_DESERT                  TECH_DIVINE_RIGHT            src=GreatWonders_CIV4BuildingInfos.xml
+
+--- EffTech differs from PrereqTech (count by reason) ---
+312
+  103 ('REG', 'noPrereq', '')
+   80 ('REG', 'noPrereq', 'RELIGIOUS')
+   28 ('REG', 'noPrereq', 'FOLKLORE')
+   14 ('WW', 'hasPrereq', '')
+   11 ('REG', 'noPrereq', 'PUNK')
+   11 ('REG', 'hasPrereq', 'RELIGIOUS')
+    9 ('WW', 'noPrereq', 'PUNK')
+    8 ('NW', 'noPrereq', 'ACHIEVEMENT')
+    8 ('WW', 'hasPrereq', 'GROUP')
+    8 ('REG', 'hasPrereq', '')
+    7 ('NW', 'hasPrereq', 'GUILD')
+    5 ('WW', 'noPrereq', 'GROUP')
+    5 ('WW', 'noPrereq', '')
+    5 ('NW', 'hasPrereq', '')
+    3 ('WW', 'noPrereq', 'CULTURE')
+    2 ('REG', 'hasPrereq', 'FOLKLORE')
+    2 ('REG', 'hasPrereq', 'PUNK')
+    1 ('NW', 'noPrereq', 'GUILD')
+    1 ('NW', 'noPrereq', '')
+    1 ('WW', 'hasPrereq', 'PUNK')
+
+--- live buildings with ObsoleteTech disabled or equal... (info) ---
+with ObsoleteTech: 1901
+
+--- Earth+space mixed map categories among live buildable ---
+    8 (none)
+    5 EARTH|CISLUNAR|LUNAR|MARTIAN|VENUSIAN|SOLAR_SYSTEM|JOVIAN|TITANIC|INTERSTELLAR|PLASMA|GALACTIC|MILKY_WAY|UNIVERSAL|DISTANT|HYPERSPACE
+    1 EARTH|CISLUNAR|LUNAR
+    1 EARTH|CISLUNAR|LUNAR|MARTIAN|VENUSIAN|JOVIAN|SOLAR_SYSTEM|TITANIC
+
+--- dead: by class / source ---
+   10 ('NW', 'P2K_CIV4BuildingInfos.xml')
+  306 ('REG', 'P2K_CIV4BuildingInfos.xml')
+    7 ('REG', 'Regular_CIV4BuildingInfos.xml')
+   51 ('WW', 'P2K_CIV4BuildingInfos.xml')
+[('UNIVERSAL', 110), ('PLASMA|MILKY_WAY', 65), ('HYPERSPACE', 56), ('DISTANT', 52), ('INTERSTELLAR', 25), ('MILKY_WAY', 24), ('PLASMA', 11), ('EARTH', 11), ('INTERSTELLAR|PLASMA', 10), ('GALACTIC|MILKY_WAY', 5), ('EARTH|CISLUNAR|LUNAR|MARTIAN|VENUSIAN|SOLAR_SYSTEM|JOVIAN|TITANIC|INTERSTELLAR|PLASMA|GALACTIC|MILKY_WAY|UNIVERSAL|DISTANT|HYPERSPACE', 2), ('CISLUNAR', 1)]

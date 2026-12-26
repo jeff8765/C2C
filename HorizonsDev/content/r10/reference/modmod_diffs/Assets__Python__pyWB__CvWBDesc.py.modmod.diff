@@ -1,0 +1,35 @@
+--- base/Assets/Python/pyWB/CvWBDesc.py
++++ pkg/Assets/Python/pyWB/CvWBDesc.py
+@@ -1465,4 +1465,6 @@
+ 		if plot.getImprovementType() != -1:
+ 			f.write("\tImprovementType=%s\n" % GC.getImprovementInfo(plot.getImprovementType()).getType())
++		for slot in xrange(plot.getNumAdditionalImprovements()):
++			f.write("\tAdditionalImprovementType=%s\n" % GC.getImprovementInfo(plot.getAdditionalImprovementType(slot)).getType())
+ 		if plot.getFeatureType() != -1:
+ 			f.write("\tFeatureType=%s, FeatureVariety=%d\n" %(GC.getFeatureInfo(plot.getFeatureType()).getType(), plot.getFeatureVariety()))
+@@ -1524,4 +1526,5 @@
+ 			self.bonusType = None
+ 			self.improvementType = None
++			self.additionalImprovementTypes = []
+ 			self.featureType = None
+ 			self.featureVariety = 0
+@@ -1594,4 +1597,9 @@
+ 				if v != -1:
+ 					self.bonusType = v
++					continue
++
++				v = parser.findTokenValue(toks, "AdditionalImprovementType")
++				if v != -1:
++					self.additionalImprovementTypes.append(v)
+ 					continue
+ 
+@@ -1695,4 +1703,9 @@
+ 			if iRoute > -1:
+ 				plot.setRouteType(iRoute)
++
++		for typeName in self.additionalImprovementTypes:
++			typeID = GC.getInfoTypeForString(typeName)
++			if typeID >= 0:
++				plot.setAdditionalImprovementType(typeID)
+ 
+ 		if self.szLandmark:

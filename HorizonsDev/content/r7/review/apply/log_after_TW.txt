@@ -1,0 +1,16 @@
+===== TW
+-- gen rc=0
+     REG HZ_WEB_PUBLISHING_HOUSE          TECH_HZ_HYPERTEXT                    1845  pedia 124 w  strat 19 w
+     REG HZ_DEEP_SPACE_GROUND_STATION     TECH_HZ_INTERPLANETARY_INTERNET      3975  pedia 111 w  strat 16 w
+     REG HZ_BUNDLE_RELAY_STATION          TECH_HZ_INTERPLANETARY_INTERNET      5055  pedia  98 w  strat 21 w
+   written: building XML, game text, techs_TW.tsv, art_TW.tsv (32 rows), rehome_TW.tsv, gp_names_TW.tsv, hints_TW.json
+-- verify rc=0
+     TECH_HZ_PACKET_SWITCHING           cc 81  unlocks Packet Exchange, ARPANET
+     TECH_HZ_HYPERTEXT                  cc 87  unlocks Web Publishing House
+     TECH_HZ_INTERPLANETARY_INTERNET    cc 105 unlocks Deep Space Ground Station, Bundle Relay Station
+   verify_tw: 0 error(s)
+-- validate rc=0
+   new buildings: 17 (WW 5, NW 1, regular 11); events: 0; triggers: 0; text keys: 87
+   other staged batches read for cross-batch references: 77 (2805 Types, 6971 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

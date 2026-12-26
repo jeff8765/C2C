@@ -1,0 +1,19 @@
+﻿emit: 518 new techs -> Horizons_TX_CIV4TechInfos.xml (COST_FACTOR 1)
+      core patch: 681 existing techs move, 363 prerequisite lists change -> apply_core_patch_techs.py + core_patch_techs.json
+      placeholder texts: 0 keys (2078 keys of new techs are already defined by staged batches) -> Horizons_TX_placeholder_CIV4GameText.xml
+      author tables read: TL (techs_TL.tsv), TH (techs_TH.tsv), TN (techs_TN.tsv), TC (techs_TC.tsv), TK (techs_TK.tsv), TQ (techs_TQ.tsv), TM (techs_TM.tsv), TS (techs_TS.tsv), TJ (techs_TJ.tsv), TP (techs_TP.tsv), TA (techs_TA.tsv), TF (techs_TF.tsv), TG (techs_TG.tsv), TW (techs_TW.tsv), TU (techs_TU.tsv), TB (techs_TB.tsv), TE (techs_TE.tsv), TO (techs_TO.tsv), TD (techs_TD.tsv), CA (techs_CA.tsv), CB (techs_CB.tsv), CS (techs_CS.tsv), CT (techs_CT.tsv), CI (techs_CI.tsv), CL (techs_CL.tsv), CF (techs_CF.tsv), CM (techs_CM.tsv), CW (techs_CW.tsv), CV (techs_CV.tsv), CD (techs_CD.tsv), CH (techs_CH.tsv), CR (techs_CR.tsv), CU (techs_CU.tsv), CP (techs_CP.tsv), CZ (techs_CZ.tsv), CG (techs_CG.tsv), CC (techs_CC.tsv), CO (techs_CO.tsv), CN (techs_CN.tsv), DS (techs_DS.tsv), DV (techs_DV.tsv), DG (techs_DG.tsv), DC (techs_DC.tsv), DK (techs_DK.tsv), DF (techs_DF.tsv), FA (techs_FA.tsv), FB (techs_FB.tsv), RW (techs_RW.tsv), RP (techs_RP.tsv), RH (techs_RH.tsv), RC (techs_RC.tsv), RF (techs_RF.tsv), RM (techs_RM.tsv), RG (techs_RG.tsv), RB (techs_RB.tsv), RU (techs_RU.tsv), RJ (techs_RJ.tsv), RK (techs_RK.tsv), RO (techs_RO.tsv), RD (techs_RD.tsv), RA (techs_RA.tsv), RT (techs_RT.tsv), RE (techs_RE.tsv), RL (techs_RL.tsv), RY (techs_RY.tsv), RN (techs_RN.tsv), RZ (techs_RZ.tsv), RX (techs_RX.tsv), RR (techs_RR.tsv), RV (techs_RV.tsv), RQ (techs_RQ.tsv), LB (techs_LB.tsv), LF (techs_LF.tsv), LQ (techs_LQ.tsv), LE (techs_LE.tsv), LM (techs_LM.tsv), LA (techs_LA.tsv)
+      every tech has author data
+WARNING  techs_RW.tsv line 2 (TECH_HZ_MILITARY_TREATISES): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+WARNING  techs_RW.tsv line 3 (TECH_HZ_FREE_COMPANIES): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+WARNING  techs_RW.tsv line 4 (TECH_HZ_PIKE_SQUARES): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+WARNING  techs_RW.tsv line 5 (TECH_HZ_MILITARY_DRILL): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+WARNING  techs_RW.tsv line 6 (TECH_HZ_GENERAL_STAFF): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+WARNING  techs_RW.tsv line 7 (TECH_HZ_NETWORK_CENTRIC_WARFARE): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+WARNING  techs_RW.tsv line 8 (TECH_HZ_SPACEPOWER_DOCTRINE): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+WARNING  techs_RP.tsv line 2 (TECH_HZ_FIRE_LANCES): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+WARNING  techs_RP.tsv line 3 (TECH_HZ_CANNON_FOUNDING): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+WARNING  techs_RP.tsv line 4 (TECH_HZ_GUNNERY): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+WARNING  techs_RP.tsv line 5 (TECH_HZ_WAR_ROCKETS): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+WARNING  techs_RP.tsv line 6 (TECH_HZ_PERCUSSION_IGNITION): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+WARNING  techs_RP.tsv line 7 (TECH_HZ_SOLID_PROPELLANTS): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)
+      written to C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r11\weave\out (all four files are byte-identical to the last run)

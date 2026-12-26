@@ -1,0 +1,216 @@
+===== BUILDING_HZ_SKUNK_WORKS
+   PrereqTech = TECH_STEALTH
+   iPrereqPopulation = 13
+   bPrereqPower = 1
+   PrereqInCityBuildings = {BuildingType:BUILDING_HZ_RADAR_SIGNATURE_RANGE}
+   PrereqOrBuildings = {BuildingType:BUILDING_FACTORY_AIRCRAFT, BuildingType:BUILDING_MILITARY_INDUSTRIAL_COMPLEX}
+   iCost = 11070
+   CommerceChanges = {iCommerce:0, iCommerce:0, iCommerce:0, iCommerce:8}
+   DomainFreeExperiences = {DomainFreeExperience:{DomainType:DOMAIN_AIR, iExperience:4}}
+   UnitCombatProdModifiers = {UnitCombatProdModifier:{UnitCombatProd:UNITCOMBAT_STEALTH, iUnitCombatProdModifier:20}}
+   GreatPeopleUnitType = UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange = 2
+   iPower = 8
+  STRAT: Air units trained in this city start with extra experience and stealth aircraft are built faster, while its secret projects yield espionage. Build it in the airbase city where you mean to raise your air force.
+===== BUILDING_HZ_NATIONAL_IGNITION_FACILITY
+   PrereqTech = TECH_CONTROLLED_PLASMA
+   iPrereqPopulation = 13
+   bPrereqPower = 1
+   PrereqInCityBuildings = {BuildingType:BUILDING_HZ_PLASMA_PHYSICS_LAB}
+   PrereqAmountBuildings = {PrereqBuilding:{BuildingType:BUILDING_HZ_PLASMA_PHYSICS_LAB, iNumBuildingNeeded:3}}
+   iCost = 13830
+   CommerceChanges = {iCommerce:-20, iCommerce:30}
+   GlobalBuildingProductionModifiers = {BuildingProductionModifier:{BuildingType:BUILDING_D_T_FUSION_POWER_PLANT, iProductionModifier:10}}
+   FreeSpecialistCounts = {FreeSpecialistCount:{SpecialistType:SPECIALIST_SCIENTIST, iFreeSpecialistCount:2}}
+   GreatPeopleUnitType = UNIT_SCIENTIST
+   iGreatPeopleRateChange = 2
+   iPower = 6
+  STRAT: A large research wonder that also brings free scientists and speeds construction of D-T Fusion Power Plants in all your cities. It needs several Plasma Physics Laboratories first, so plan it for an empire that already invests in physics.
+===== BUILDING_HZ_ROSLIN_INSTITUTE
+   PrereqTech = TECH_CLONING
+   iPrereqPopulation = 7
+   bPrereqPower = 1
+   PrereqInCityBuildings = {BuildingType:BUILDING_BIOLOGY_LAB, BuildingType:BUILDING_LABORATORY}
+   iCost = 11550
+   YieldChanges = {iYield:4}
+   CommerceChanges = {iCommerce:-10, iCommerce:15}
+   BonusYieldModifiers = {BonusYieldModifier:{BonusType:BONUS_SHEEP, YieldModifiers:{iYield:5}}, BonusYieldModifier:{BonusType:BONUS_COW, YieldModifiers:{iYield:5}}, BonusYieldModifier:{BonusType:BONUS_PIG, YieldModifiers:{iYield:5}}}
+   SpecialistCounts = {SpecialistCount:{SpecialistType:SPECIALIST_SCIENTIST, iSpecialistCount:2}}
+   GreatPeopleUnitType = UNIT_SCIENTIST
+   iGreatPeopleRateChange = 2
+  STRAT: Adds food and research to its city and raises the city's food output further for each kind of livestock it has access to. Best in a growing city supplied with sheep, cattle and pigs.
+===== BUILDING_HZ_SHANGHAI_MAGLEV
+   PrereqTech = TECH_MAGNETIC_LEVITATION
+   iPrereqPopulation = 13
+   bPrereqPower = 1
+   PrereqInCityBuildings = {BuildingType:BUILDING_MAGLEV_STATION, BuildingType:BUILDING_COMMERCIAL_AIRPORT}
+   iCost = 11550
+   GlobalBuildingExtraCommerces = {BuildingExtraCommerce:{BuildingType:BUILDING_MAGLEV_STATION, CommerceChanges:{iCommerce:2}}}
+   iTradeRoutes = 1
+   iTradeRouteModifier = 25
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_TOURISM, iAmountPerTurn:5}}
+  STRAT: Gives its city an extra and more profitable trade route plus tourism, and makes every Maglev Station you own earn gold. Build it in a large trading city with an airport once you start laying maglev lines.
+===== BUILDING_HZ_TAT_8
+   PrereqTech = TECH_FIBER_OPTICS
+   iPrereqPopulation = 7
+   bPrereqPower = 1
+   bWater = 1
+   iMinAreaSize = 10
+   Bonus = BONUS_FIBER_OPTIC_CABLES
+   PrereqInCityBuildings = {BuildingType:BUILDING_TELEPHONE_NETWORK}
+   iCost = 11070
+   CommerceChanges = {iCommerce:8}
+   GlobalBuildingExtraCommerces = {BuildingExtraCommerce:{BuildingType:BUILDING_TELEPHONE_NETWORK, CommerceChanges:{iCommerce:2}}}
+   iForeignTradeRouteModifier = 50
+   GreatPeopleUnitType = UNIT_MERCHANT
+   iGreatPeopleRateChange = 2
+  STRAT: Makes every Telephone Network you own earn gold and greatly increases the yield of foreign trade routes in its own city. A sound investment for a wide trading empire; it must be built on the coast.
+===== BUILDING_HZ_ALPHAGO_MATCH
+   PrereqTech = TECH_NEURAL_NETWORKS
+   iPrereqPopulation = 13
+   bPrereqPower = 1
+   PrereqInCityBuildings = {BuildingType:BUILDING_ARTIFICIAL_INTELLIGENCE_LAB}
+   PrereqAmountBuildings = {PrereqBuilding:{BuildingType:BUILDING_ARTIFICIAL_INTELLIGENCE_LAB, iNumBuildingNeeded:3}}
+   iCost = 13230
+   CommerceChanges = {iCommerce:0, iCommerce:10, iCommerce:10}
+   GlobalBuildingExtraCommerces = {BuildingExtraCommerce:{BuildingType:BUILDING_ARTIFICIAL_INTELLIGENCE_LAB, CommerceChanges:{iCommerce:0, iCommerce:3}}}
+  STRAT: Every Artificial Intelligence Lab you own produces more research, and the host city gains research and culture. Worth staging once you have AI labs in several cities.
+===== BUILDING_HZ_HUMAN_CONNECTOME
+   PrereqTech = TECH_BRAIN_MACHINE_INTERFACE
+   iPrereqPopulation = 13
+   bPrereqPower = 1
+   PrereqBonuses = {Bonus:BONUS_COMPUTERS}
+   PrereqInCityBuildings = {BuildingType:BUILDING_NEUROSCIENCE_CENTER}
+   PrereqAmountBuildings = {PrereqBuilding:{BuildingType:BUILDING_MRI_LAB, iNumBuildingNeeded:5}}
+   iCost = 17910
+   iHealth = 2
+   CommerceChanges = {iCommerce:-10, iCommerce:20}
+   GlobalBuildingExtraCommerces = {BuildingExtraCommerce:{BuildingType:BUILDING_NEUROSCIENCE_CENTER, CommerceChanges:{iCommerce:0, iCommerce:5}}, BuildingExtraCommerce:{BuildingType:BUILDING_MRI_LAB, CommerceChanges:{iCommerce:0, iCommerce:3}}}
+   FreeSpecialistCounts = {FreeSpecialistCount:{SpecialistType:SPECIALIST_SCIENTIST, iFreeSpecialistCount:2}}
+   GreatPeopleUnitType = UNIT_SCIENTIST
+   iGreatPeopleRateChange = 2
+  STRAT: Adds research to every Neuroscience Center and MRI Lab in your empire and gives its city free scientists and better health. Aim for it if you have built up medical research across many cities.
+===== BUILDING_HZ_SPACEPORT_AMERICA
+   PrereqTech = TECH_SPACE_TOURISM
+   bPrereqPower = 1
+   PrereqOrTerrain = {PrereqTerrain:{TerrainType:TERRAIN_DESERT, bPrereqTerrain:1}, PrereqTerrain:{TerrainType:TERRAIN_DUNES, bPrereqTerrain:1}, PrereqTerrain:{TerrainType:TERRAIN_SCRUB, bPrereqTerrain:1}}
+   PrereqOrBuildings = {BuildingType:BUILDING_EFFECT_LAUNCH_SITE, BuildingType:BUILDING_COMMERCIAL_SPACEPORT}
+   iCost = 13230
+   CommerceChanges = {iCommerce:20, iCommerce:0, iCommerce:5}
+   iSpaceProductionModifier = 15
+   GreatPeopleUnitType = UNIT_MERCHANT
+   iGreatPeopleRateChange = 2
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_TOURISM, iAmountPerTurn:10}}
+  STRAT: Brings in gold and tourism and speeds spaceship construction in its city. It can only be built by a city that has desert or scrub nearby and access to a launch site.
+===== BUILDING_HZ_REPRAP_PROJECT
+   PrereqTech = TECH_3D_PRINTING
+   iPrereqPopulation = 7
+   bPrereqPower = 1
+   PrereqInCityBuildings = {BuildingType:BUILDING_MAKERSPACE}
+   PrereqAmountBuildings = {PrereqBuilding:{BuildingType:BUILDING_MAKERSPACE, iNumBuildingNeeded:3}}
+   iCost = 13230
+   GlobalBuildingProductionModifiers = {BuildingProductionModifier:{BuildingType:BUILDING_3D_PRINTING_MILL, iProductionModifier:10}}
+   GreatPeopleUnitType = UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange = 3
+   FreeBuilding = BUILDING_MAKERSPACE
+  STRAT: Places a free Makerspace in every one of your cities and speeds construction of 3D Printing Mills, with a strong flow of Great Engineer points. The more cities you have, the more it is worth.
+===== BUILDING_HZ_KALUNDBORG_SYMBIOSIS
+   PrereqTech = TECH_INDUSTRIAL_ECOLOGY
+   iPrereqPopulation = 13
+   bPrereqPower = 1
+   PrereqInCityBuildings = {BuildingType:BUILDING_INDUSTRIAL_PARK, BuildingType:BUILDING_RECYCLING_CENTER}
+   PrereqAmountBuildings = {PrereqBuilding:{BuildingType:BUILDING_RECYCLING_CENTER, iNumBuildingNeeded:4}}
+   iCost = 15030
+   iHealth = 2
+   YieldChanges = {iYield:0, iYield:5}
+   FreeSpecialistCounts = {FreeSpecialistCount:{SpecialistType:SPECIALIST_ENGINEER, iFreeSpecialistCount:2}}
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_AIR_POLLUTION, iAmountPerTurn:-40}, PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_WATER_POLLUTION, iAmountPerTurn:-40}}
+  STRAT: Sharply reduces air and water pollution in its city while adding production, free engineers and health. Build it in your dirtiest industrial centre once several of your cities have Recycling Centers.
+===== BUILDING_HZ_OSIRIS_REX
+   PrereqTech = TECH_ASTEROID_MINING
+   PrereqOrBuildings = {BuildingType:BUILDING_EFFECT_LAUNCH_SITE, BuildingType:BUILDING_COMMERCIAL_SPACEPORT}
+   PrereqAmountBuildings = {PrereqBuilding:{BuildingType:BUILDING_JET_PROPULSION_LABORATORY, iNumBuildingNeeded:1}}
+   iCost = 16470
+   CommerceChanges = {iCommerce:0, iCommerce:30, iCommerce:5}
+   GlobalBuildingProductionModifiers = {BuildingProductionModifier:{BuildingType:BUILDING_CAPTURED_ASTEROID, iProductionModifier:10}, BuildingProductionModifier:{BuildingType:BUILDING_ASTEROID_MINE, iProductionModifier:10}}
+   FreeSpecialistCounts = {FreeSpecialistCount:{SpecialistType:SPECIALIST_SCIENTIST, iFreeSpecialistCount:2}}
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_EDUCATION, iAmountPerTurn:5}}
+  STRAT: A research wonder that also provides free scientists and speeds construction of Captured Asteroids and Asteroid Mines in all your cities. Take it when you are preparing to exploit the asteroids.
+===== BUILDING_HZ_LIGO
+   PrereqTech = TECH_IMAGINARY_PHYSICS
+   bPrereqPower = 1
+   PrereqInCityBuildings = {BuildingType:BUILDING_PHYSICS_LAB, BuildingType:BUILDING_ACCELERATOR}
+   iCost = 13230
+   CommerceChanges = {iCommerce:-15, iCommerce:25}
+   SpecialistCounts = {SpecialistCount:{SpecialistType:SPECIALIST_SCIENTIST, iSpecialistCount:3}}
+   iGreatPeopleRateModifier = 20
+   GreatPeopleUnitType = UNIT_SCIENTIST
+   iGreatPeopleRateChange = 3
+  STRAT: Turns a physics city into a home for Great Scientists: more research, extra scientist slots and a faster great people rate. Pair it with a city that already has an Accelerator and runs many specialists.
+===== BUILDING_HZ_CRISPR_TOOLKIT
+   PrereqTech = TECH_GENE_MANIPULATION
+   iPrereqPopulation = 7
+   bPrereqPower = 1
+   Bonus = BONUS_ENZYMES
+   PrereqInCityBuildings = {BuildingType:BUILDING_MOLECULAR_BIOLOGY_LAB}
+   iCost = 11070
+   iGlobalHealth = 1
+   YieldChanges = {iYield:3}
+   GlobalBuildingExtraCommerces = {BuildingExtraCommerce:{BuildingType:BUILDING_GENE_FARMING_LAB, CommerceChanges:{iCommerce:0, iCommerce:3}}, BuildingExtraCommerce:{BuildingType:BUILDING_MOLECULAR_BIOLOGY_LAB, CommerceChanges:{iCommerce:0, iCommerce:2}}}
+   GreatPeopleUnitType = UNIT_DOCTOR
+   iGreatPeopleRateChange = 2
+  STRAT: Improves health in all your cities and adds research to every Gene Farming Lab and Molecular Biology Lab, with a little extra food at home. Valuable for a wide empire that struggles with unhealthiness.
+===== BUILDING_HZ_WORLD_WIDE_WEB
+   PrereqTech = TECH_KNOWLEDGE_MANAGEMENT
+   iPrereqPopulation = 7
+   bPrereqPower = 1
+   Bonus = BONUS_COMPUTERS
+   PrereqInCityBuildings = {BuildingType:BUILDING_COMPUTER_NETWORK}
+   PrereqAmountBuildings = {PrereqBuilding:{BuildingType:BUILDING_COMPUTER_NETWORK, iNumBuildingNeeded:5}}
+   iCost = 12030
+   GlobalBuildingExtraCommerces = {BuildingExtraCommerce:{BuildingType:BUILDING_COMPUTER_NETWORK, CommerceChanges:{iCommerce:0, iCommerce:2, iCommerce:2}}}
+   GreatPeopleUnitType = UNIT_SCIENTIST
+   iGreatPeopleRateChange = 2
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_EDUCATION, iAmountPerTurn:20}}
+  STRAT: Every Computer Network you own produces extra research and culture, and the home city gains education. Excellent for a large, well-wired empire; it requires Computer Networks in several cities.
+===== BUILDING_HZ_RADAR_SIGNATURE_RANGE
+   PrereqTech = TECH_STEALTH
+   ObsoleteTech = TECH_PLANETARY_DEFENSES
+   PrereqInCityBuildings = {BuildingType:BUILDING_RADAR_STATION}
+   PrereqOrBuildings = {BuildingType:BUILDING_MILITARY_AIRBASE, BuildingType:BUILDING_AEROSPACE_COMPLEX}
+   iCost = 1845
+   CommerceChanges = {iCommerce:0, iCommerce:0, iCommerce:0, iCommerce:2}
+   UnitCombatFreeExperiences = {UnitCombatFreeExperience:{UnitCombatType:UNITCOMBAT_STEALTH, iExperience:3}}
+   iPower = 4
+  STRAT: Stealth units built in this city begin with extra experience, and the range adds a little espionage. Build it in the city that produces your stealth aircraft; the Skunk Works requires one.
+===== BUILDING_HZ_PLASMA_PHYSICS_LAB
+   PrereqTech = TECH_CONTROLLED_PLASMA
+   bPrereqPower = 1
+   PrereqInCityBuildings = {BuildingType:BUILDING_PHYSICS_LAB, BuildingType:BUILDING_LABORATORY}
+   iCost = 2305
+   CommerceChanges = {iCommerce:-8, iCommerce:6}
+   SpecialistCounts = {SpecialistCount:{SpecialistType:SPECIALIST_SCIENTIST, iSpecialistCount:1}}
+   Properties = {Property:{PropertyType:PROPERTY_FLAMMABILITY, iPropertyValue:10}}
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_EDUCATION, iAmountPerTurn:4}}
+  STRAT: A modest research building with a scientist slot for a city that already has a Physics Lab and a Laboratory. Several are required before the National Ignition Facility can be built.
+===== BUILDING_HZ_COILGUN_PROVING_GROUND
+   PrereqTech = TECH_COILGUN
+   ObsoleteTech = TECH_WEAPONIZED_ANTIMATTER
+   bPrereqPower = 1
+   Bonus = BONUS_COPPER_WIRES
+   PrereqInCityBuildings = {BuildingType:BUILDING_MILITARY_BASE}
+   iCost = 2865
+   UnitCombatFreeExperiences = {UnitCombatFreeExperience:{UnitCombatType:UNITCOMBAT_DREADNOUGHT, iExperience:2}, UnitCombatFreeExperience:{UnitCombatType:UNITCOMBAT_SIEGE, iExperience:2}}
+   UnitProductionModifiers = {UnitProductionModifier:{UnitType:UNIT_PLASMA_ARMOR, iProductionModifier:10}}
+   iPower = 8
+  STRAT: Dreadnought and siege units trained here gain experience, and Plasma Armor is built faster. Useful in a dedicated military production city that already has a Military Base.
+===== BUILDING_HZ_LIFE_SUPPORT_DEMONSTRATOR
+   PrereqTech = TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS
+   bPrereqPower = 1
+   PrereqInCityBuildings = {BuildingType:BUILDING_HYDROPONICS_LAB}
+   iCost = 3245
+   iHealth = 1
+   CommerceChanges = {iCommerce:-10, iCommerce:5}
+   SpecialistCounts = {SpecialistCount:{SpecialistType:SPECIALIST_SCIENTIST, iSpecialistCount:1}}
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_WATER_POLLUTION, iAmountPerTurn:-5}}
+  STRAT: Provides some research, a scientist slot, a little health and cleaner water for a city that already has a Hydroponics Lab.

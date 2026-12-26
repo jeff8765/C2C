@@ -1,0 +1,16 @@
+===== TG
+-- gen rc=0
+     REG HZ_RARE_EARTH_SEPARATION_PLANT     TECH_HZ_RARE_EARTH_PROCESSING    1845  pedia 127 w
+     WW  HZ_BAYAN_OBO                       TECH_HZ_RARE_EARTH_PROCESSING   11070  pedia 122 w
+     REG HZ_CATOM_FOUNDRY                   TECH_HZ_PROGRAMMABLE_MATTER      5655  pedia 117 w
+   written: building XML, game text, techs / art / rehome / gp_names tables, hints
+-- verify rc=0
+     info: TECH_HZ_RARE_EARTH_PROCESSING    ordinary 1, wonders 1
+     info: TECH_HZ_PROGRAMMABLE_MATTER      ordinary 1, wonders 0
+     info: capstone BUILDING_HZ_FREIBERG_MINING_ACADEMY on TECH_HZ_COKE_SMELTING requires ['BUILDING_HZ_WATER_BLOWN_FURNACE', 'BUILDING_HZ_COKE_OVENS']
+   verify_tg: 15 buildings, 8 technologies, 0 FAIL
+-- validate rc=0
+   new buildings: 15 (WW 4, NW 1, regular 10); events: 0; triggers: 0; text keys: 77
+   other staged batches read for cross-batch references: 77 (2807 Types, 6981 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

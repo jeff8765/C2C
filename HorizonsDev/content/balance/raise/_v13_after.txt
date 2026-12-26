@@ -1,0 +1,20 @@
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+---- summary ----
+files: 8  (BuildingInfo x2, EventInfo x2, EventTriggerInfo x2, TEXT x2)
+new buildings: 22 (WW 16, NW 4, regular 2); events: 115; triggers: 54; text keys: 311
+other staged batches read for cross-batch references: 282 (0 Types, 21095 text keys)
+round 11: judged against the installed game (R11-BASE, hz_refs_r11_installed.json); 0 round-11 technologies (no plan or draft yet); batches FD YA; cut-off live column 34; 39 rules (validate_r11.py --rules)
+round 11 note: R11-REINST 502 Types / text keys are defined by the INSTALLED copy of the same file (this batch as installed) - not counted as clashes
+round 11 note: the installed Horizons module is newer than hz_refs_r11_installed.json: run python tools\build_refs_r11.py
+round 11 note: the installed Horizons module is newer than hz_refs_r9_installed.json: run python build_refs_r9.py
+part A: ERRORS 0, WARNINGS 0
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+ERRORS: 0  WARNINGS: 0
+round 13 note: R13-ICE / R13-STORY 64 cut-off lines not counted: FD entries gated by the Ice Age marker, triggers gated by a DT hook
+round 13 note: 24 R11-F4 lines on the shared Types (terrain, markers) not counted

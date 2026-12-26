@@ -1,0 +1,13 @@
+===== TB
+-- gen rc=0
+     REG HZ_DIRECT_AIR_CAPTURE_PLANT          TECH_HZ_CARBON_CAPTURE             4145  pedia 128 w
+     REG HZ_MINERAL_CARBONATION_WORKS         TECH_HZ_CARBON_CAPTURE             4145  pedia 124 w
+     REG HZ_ANCIENT_DNA_LABORATORY            TECH_HZ_DE_EXTINCTION              3975  pedia 128 w
+   no problems
+-- verify rc=0
+   verify_tb: 16 buildings (REG 10, WW 5, NW 1), 8 technologies, 80 text keys, 30 art rows - 0 problems
+-- validate rc=0
+   new buildings: 16 (WW 5, NW 1, regular 10); events: 0; triggers: 0; text keys: 80
+   other staged batches read for cross-batch references: 77 (2806 Types, 6978 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 1

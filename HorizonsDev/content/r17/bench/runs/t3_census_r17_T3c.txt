@@ -1,0 +1,52 @@
+# T3 census r17_T3c: round-17 buildings player 0 can build right now (canConstruct(b, False, False, False))
+city | pop | production / turn | buildable | ORD / NW / WW | hammers total | hammers / production (turns of the whole city) | median turns each
+Washington D.C. | 27 | 437 | 74 | 45 / 6 / 23 | 150948 | 345 | 2.5
+New York | 20 | 152 | 77 | 48 / 6 / 23 | 155100 | 1020 | 7
+Boston | 19 | 207 | 73 | 45 / 6 / 22 | 150228 | 726 | 6
+Philadelphia | 17 | 174 | 77 | 48 / 6 / 23 | 155100 | 891 | 7
+Atlanta | 16 | 144 | 77 | 48 / 6 / 23 | 155100 | 1077 | 7
+Chicago | 19 | 248 | 77 | 48 / 6 / 23 | 155100 | 625 | 5
+Seattle | 17 | 198 | 74 | 45 / 6 / 23 | 150948 | 762 | 6.0
+San Francisco | 19 | 179 | 73 | 45 / 6 / 22 | 150228 | 839 | 5
+Los Angeles | 13 | 116 | 74 | 47 / 6 / 21 | 147618 | 1273 | 8.5
+Houston | 12 | 85 | 73 | 45 / 6 / 22 | 150228 | 1767 | 12
+Portland | 13 | 165 | 70 | 44 / 6 / 20 | 142308 | 862 | 6.0
+St. Louis | 16 | 77 | 75 | 47 / 6 / 22 | 148440 | 1928 | 14
+Miami | 13 | 128 | 73 | 45 / 6 / 22 | 150228 | 1174 | 9
+Buffalo | 12 | 106 | 77 | 48 / 6 / 23 | 155100 | 1463 | 11
+Detroit | 15 | 240 | 74 | 45 / 6 / 23 | 150948 | 629 | 5.0
+New Orleans | 17 | 168 | 73 | 45 / 6 / 22 | 150228 | 894 | 7
+Baltimore | 14 | 152 | 77 | 48 / 6 / 23 | 155100 | 1020 | 8
+Minneapolis | 14 | 100 | 73 | 45 / 6 / 22 | 150228 | 1502 | 10
+Denver | 16 | 143 | 77 | 48 / 6 / 23 | 155100 | 1085 | 7
+Cincinnati | 14 | 83 | 76 | 48 / 6 / 22 | 149088 | 1796 | 12.0
+Dallas | 16 | 127 | 73 | 45 / 6 / 22 | 150228 | 1183 | 8
+Memphis | 12 | 90 | 77 | 48 / 6 / 23 | 155100 | 1723 | 13
+Cleveland | 12 | 99 | 76 | 47 / 6 / 23 | 154692 | 1563 | 12.0
+Kansas City | 13 | 110 | 77 | 48 / 6 / 23 | 155100 | 1410 | 9
+San Diego | 13 | 142 | 73 | 45 / 6 / 22 | 150228 | 1058 | 8
+Richmond | 11 | 89 | 73 | 45 / 6 / 22 | 150228 | 1688 | 11
+Las Vegas | 5 | 81 | 73 | 45 / 6 / 22 | 150228 | 1855 | 14
+Phoenix | 6 | 63 | 73 | 45 / 6 / 22 | 150228 | 2385 | 18
+Albuquerque | 5 | 43 | 73 | 45 / 6 / 22 | 150228 | 3494 | 26
+Pittsburgh | 5 | 60 | 74 | 47 / 6 / 21 | 147180 | 2453 | 18.0
+Oakland | 4 | 52 | 73 | 45 / 6 / 22 | 150228 | 2889 | 22
+Tampa | 4 | 95 | 73 | 45 / 6 / 22 | 150228 | 1581 | 11
+Orlando | 3 | 53 | 77 | 48 / 6 / 23 | 155100 | 2926 | 21
+Tacoma | 3 | 62 | 73 | 45 / 6 / 22 | 150228 | 2423 | 18
+Santa Fe | 3 | 44 | 73 | 45 / 6 / 22 | 150228 | 3414 | 26
+Olympia | 3 | 68 | 73 | 45 / 6 / 22 | 150228 | 2209 | 17
+Hunt Valley | 3 | 69 | 76 | 48 / 6 / 22 | 152868 | 2215 | 14.5
+Springfield | 3 | 46 | 73 | 45 / 6 / 22 | 150228 | 3266 | 24
+Palo Alto | 1 | 18 | 87 | 60 / 6 / 21 | 150690 | 8372 | 56
+Centralia | 1 | 26 | 86 | 58 / 6 / 22 | 153300 | 5896 | 34.0
+Spokane | 1 | 15 | 83 | 57 / 6 / 20 | 145380 | 9692 | 68
+Jacksonville | 1 | 17 | 86 | 58 / 6 / 22 | 153300 | 9018 | 60.0
+cities 42 (with any: 42); buildable per city min 70 / median 74.0 / max 87; distinct round-17 buildings buildable somewhere: 91; pairs 3169
+pairs by batch: {'FH': 895, 'FL': 294, 'FP': 1090, 'FQ': 890}
+distinct by batch: {'FH': 22, 'FL': 7, 'FP': 40, 'FQ': 22}
+WW: 24 of 63 have their technology known; 24 open now (buildable in >= 1 city): OSIREION (FH, 42 cities), GREAT_TEMPLE_OF_THE_ATEN (FH, 42 cities), TREASURY_OF_ATREUS (FH, 42 cities), BRIHADARANYAKA_UPANISHAD (FH, 42 cities), ROYAL_ARCHIVES_OF_EBLA (FH, 42 cities), JAWA_DAM (FH, 42 cities), HADRIANS_VILLA (FL, 42 cities), GORTYN_CODE (FL, 42 cities), PNYX (FL, 42 cities), KEBARA_CAVE (FP, 42 cities), SWEET_TRACK (FP, 4 cities), GROTTE_DES_PIGEONS (FP, 39 cities), BORDER_CAVE (FP, 42 cities), SPIENNES_FLINT_MINES (FP, 42 cities), HOWIESONS_POORT (FP, 42 cities), KATHU_PAN (FP, 42 cities), PINNACLE_POINT (FP, 16 cities), LEPENSKI_VIR (FP, 39 cities), SHILLOUROKAMBOS (FP, 42 cities), HEIT_EL_GHURAB (FQ, 39 cities), HAL_SAFLIENI_HYPOGEUM (FQ, 42 cities), WHITE_TEMPLE_OF_URUK (FQ, 42 cities), KARUM_OF_KANESH (FQ, 42 cities), GREAT_ORME_MINES (FQ, 38 cities)
+NW: 6 of 33 have their technology known; 6 open now (buildable in >= 1 city): ASSEMBLY_OF_CHIEFS (FP, 42 cities), HOSTAGE_EXCHANGE (FP, 42 cities), BEAST_MASTERS_LODGE (FP, 42 cities), ARTISANS_VILLAGE (FQ, 42 cities), ROYAL_HAWK_HOUSE (FQ, 42 cities), ROYAL_COUNTING_TABLE (FQ, 42 cities)
+
+# capital Washington D.C.: BBAI.log 5013 lines; value calls by flags: 
+   pushes: building Gold Refinery of Sardis; building Hippocratic Oath; building Lepenski Vir; building Pnyx; building Serpent Mound; unit Cretan Archers

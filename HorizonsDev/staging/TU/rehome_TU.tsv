@@ -1,0 +1,7 @@
+type	kind	old_tech	new_tech	why
+BUILDING_PLATOS_ACADEMY	building	TECH_MATHEMATICS	TECH_HZ_ACADEMIES	Plato's Academy is the original academy, the namesake of the technology. rehome_check.py: VERDICT: SAFE-LATER (nothing stranded); move 33 -> 36.5.
+BUILDING_LYCEUM	building	TECH_PHILOSOPHY	TECH_HZ_ACADEMIES	Aristotle's Lyceum is the second of the Athenian academies named in the plan note. rehome_check.py: VERDICT: SAFE-EARLIER; move 37 -> 36.5.
+BUILDING_HZ_ROYAL_SOCIETY	building	TECH_CRITICAL_THOUGHT	TECH_HZ_SCIENTIFIC_SOCIETIES	The Royal Society (1660) is the defining scientific society. rehome_check.py: VERDICT: SAFE-LATER (nothing stranded); move 54 -> 55.5.
+BUILDING_HZ_ENCYCLOPEDIE	building	TECH_ENLIGHTENMENT	TECH_HZ_ENCYCLOPEDISM	The Encyclopedie is the work that names Encyclopedism. rehome_check.py: VERDICT: SAFE-LATER (nothing stranded); move 56 -> 57.
+BUILDING_CERN_ACCELERATOR	building	TECH_LASER	TECH_HZ_BIG_SCIENCE	CERN (1954) is the European emblem of Big Science. rehome_check.py: VERDICT: SAFE-EARLIER; move 81 -> 75 (it still waits for its Accelerator in the city, column 81).
+BUILDING_INTERNET_ARCHIVE	building	TECH_FLASH_MEMORY	TECH_HZ_OPEN_KNOWLEDGE	The Internet Archive (1996) is a free digital library, open knowledge itself. rehome_check.py: VERDICT: SAFE-SAME; move 90 -> 90.5.

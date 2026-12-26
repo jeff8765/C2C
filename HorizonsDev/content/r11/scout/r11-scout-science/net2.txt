@@ -1,0 +1,82 @@
+﻿bonus	BONUS_DRIED_FISH	Dried Fish	TECH_TRAP_FISHING	
+bonus	BONUS_FISH	Fish	TECH_TRAP_FISHING	
+bonus	BONUS_FISH_OIL	Fish Oil	TECH_OIL_LAMPS	
+bonus	BONUS_FISHING_NETS	Fishing Nets	TECH_TRAP_FISHING	
+bonus	BONUS_HZ_OYSTERS	Oysters	TECH_TRAP_FISHING	
+bonus	BONUS_PEARLS	Pearls	TECH_TRAP_FISHING	
+bonus	BONUS_RAW_FISH	Raw Fish	TECH_TRAP_FISHING	
+bonus	BONUS_SHELLFISH	Shellfish	TECH_TRAP_FISHING	
+bonus	BONUS_SPONGES	Sponges	TECH_FISHING	
+bonus	BONUS_WHALE	Whale	TECH_TRAP_FISHING	
+bonus	BONUS_WHALE_OIL	Whale Oil	TECH_COMMERCIAL_WHALING	
+category	CATEGORY_UNITCOMBAT_GROUP_FISH	Fish Sub-Category		
+denial	DENIAL_MINORITY_RELIGION	Too few of our people follow that faith...		
+event	EVENT_HZ_ZA_E01_THREE_RAVENS_2	Bring back fish and timber from the new shore.	trigger:EVENTTRIGGER_HZ_ZA_E01_THREE_RAVENS	
+event	EVENT_HZ_ZC_E02_CATFISH_FATHER_3	Catch the guarding males. They will not leave the nest.	trigger:EVENTTRIGGER_HZ_ZC_E02_CATFISH_FATHER	
+event	EVENT_HZ_QA_COCOON_IN_THE_CUP_1	Fish it out and pour her a fresh cup.	trigger:EVENTTRIGGER_HZ_QA_COCOON_IN_THE_CUP	
+event	EVENT_HZ_QA_LEAVES_IN_THE_POT_1	Fish out the leaves and boil the water again.	trigger:EVENTTRIGGER_HZ_QA_LEAVES_IN_THE_POT	
+event	EVENT_HZ_QA_HOT_STONES_1	Fish the stones out. Cold water never burned anyone.	trigger:EVENTTRIGGER_HZ_QA_HOT_STONES	
+event	EVENT_HZ_ZF_E06_CALLING_ALL_STATIONS_2	Hire every tug and fishing boat in the harbour.	trigger:EVENTTRIGGER_HZ_ZF_E06_CALLING_ALL_STATIONS	
+event	EVENT_HZ_ZC_E02_CATFISH_FATHER_2	Leave the nests alone in the breeding season.	trigger:EVENTTRIGGER_HZ_ZC_E02_CATFISH_FATHER	
+event	EVENT_HZ_AV_MAELSTROM_3	Let the fishermen teach the pilots when to cross.	trigger:EVENTTRIGGER_HZ_AV_MAELSTROM	
+event	EVENT_FOUND_FISH	That sounds like welcome news for our economy.	trigger:EVENTTRIGGER_FOUND_FISH	
+event	EVENT_FOUND_PEARLS	That sounds like welcome news for our economy.	trigger:EVENTTRIGGER_FOUND_PEARLS	
+event	EVENT_WHALEOFATHING	That sounds like welcome news for our economy.	trigger:EVENTTRIGGER_WHALEOFATHING	
+event	EVENT_OVERFISHING_1	That's too bad.	trigger:EVENTTRIGGER_OVERFISHING	
+event	EVENT_FISHING_BOATS_SUNK_1	We can subsidize the fishermen and replace the lost boats.	trigger:EVENTTRIGGER_FISHING_BOATS_SUNK	
+event	EVENT_FISHING_BOATS_SUNK_2	We don't have the money to spare.	trigger:EVENTTRIGGER_FISHING_BOATS_SUNK	
+event	EVENT_INDEPENDENT_FISHERS_1	Well, that's great! We don't have to do it ourselves.	trigger:EVENTTRIGGER_INDEPENDENT_FISHERS	
+event	EVENT_HZ_ZC_E02_CATFISH_FATHER_1	Write it down exactly as the fishermen tell it.	trigger:EVENTTRIGGER_HZ_ZC_E02_CATFISH_FATHER	
+eventtrigger	EVENTTRIGGER_PIRATE_MAP	A fisherman from the city of %s2_city has found a old pirate map.	or:TECH_ASTRONOMY	
+eventtrigger	EVENTTRIGGER_FOUND_PEARLS	EVENTTRIGGER_FOUND_PEARLS	or:TECH_FISHING	
+eventtrigger	EVENTTRIGGER_INDEPENDENT_FISHERS	Fishermen operating off our coasts have organized their own workboat f...	and:TECH_SAILING	
+eventtrigger	EVENTTRIGGER_BLACK_PEARLS	Locals have figured out a way to obtain a higher yield of black pearls...		
+eventtrigger	EVENTTRIGGER_WHALEOFATHING	Sailors have spotted a new population of whales.	or:TECH_SAILING	
+eventtrigger	EVENTTRIGGER_FOUND_FISH	Sailors have spotted a new source of fish.	or:TECH_FISHING	
+eventtrigger	EVENTTRIGGER_FISHING_BOATS_SUNK	Strong storms have sunk many fishing boats off our coast, disrupting t...	and:TECH_CALENDAR	
+eventtrigger	EVENTTRIGGER_HZ_ZC_E02_CATFISH_FATHER	The catfish father	and:TECH_HZ_NATURAL_HISTORY	
+eventtrigger	EVENTTRIGGER_TUSK	Whalers have figured out the migration cycles of the narwhal. They hav...		
+eventtrigger	EVENTTRIGGER_OVERFISHING	Years of meeting the demands of our people have resulted in overfishin...	and:TECH_CALENDAR	
+feature	FEATURE_KELP	Kelp		
+greatperson-name	TXT_KEY_GREAT_PERSON_HZ_CHARLES_SHERRINGTON	Charles Sherrington		
+greatperson-name	TXT_KEY_GREAT_PERSON_MARGARET_THATCHER	Margaret Thatcher		
+improvement	IMPROVEMENT_HZ_FISH_WEIR	Fish Weir	TECH_CONSTRUCTION	
+improvement	IMPROVEMENT_FISHING_BOATS	Fishing Boats	TECH_FISHING	
+improvement	IMPROVEMENT_HARVEST_KELP	Harvest Kelp	TECH_FISHING	
+improvement	IMPROVEMENT_HZ_NORI_FARM	Nori Farm	TECH_BOTANY	
+improvement	IMPROVEMENT_HZ_KELP_FARM	Open-Ocean Kelp Farm	TECH_GAIA_ECOLOGY	
+improvement	IMPROVEMENT_HZ_SHELLFISH_PARKS	Shellfish Parks	TECH_MARINE_BIOLOGY	
+improvement	IMPROVEMENT_WHALING_BOATS	Whaling Boats	TECH_HARPOON_MAKING	
+improvement	IMPROVEMENT_WHALING_SHIPS	Whaling Ships	TECH_COMMERCIAL_WHALING	
+project	PROJECT_HZ_FISH_SCALE_REGISTERS	Fish-Scale Registers	TECH_CARTOGRAPHY	
+tech	TECH_COMMERCIAL_WHALING	Commercial Whaling		
+tech	TECH_FISHING	Fishing		
+tech	TECH_MINORITY_RIGHTS	Minority Rights		
+tech	TECH_SPEARFISHING	Spearfishing		
+tech	TECH_TRAP_FISHING	Trap Fishing		
+unit	UNIT_COD	Cod		
+unit	UNIT_HZ_HERRING_BUSS	Herring Buss	TECH_MERCANTILISM	
+unit	UNIT_HUMPBACK_WHALE	Humpback Whale		
+unit	UNIT_MINKIE_WHALE	Minkie Whale		
+unit	UNIT_NARWHAL	Narwhal		
+unit	UNIT_HZ_SPERM_WHALE	Sperm Whale		
+unit	UNIT_SUBDUED_COD	Subdued Cod		
+unit	UNIT_SUBDUED_HUMPBACK_WHALE	Subdued Humpback Whale		
+unit	UNIT_SUBDUED_MINKIE_WHALE	Subdued Minkie Whale		
+unit	UNIT_SUBDUED_NARWHAL	Subdued Narwhal		
+unit	UNIT_SUBDUED_HZ_SPERM_WHALE	Subdued Sperm Whale		
+unit	UNIT_SUBDUED_WHALESHARK	Subdued Whale Shark		
+unit	UNIT_TALESOF_COD	Tales of Cod		
+unit	UNIT_TALESOF_HUMPBACK_WHALE	Tales of Humpback Whale		
+unit	UNIT_TALESOF_MINKIE_WHALE	Tales of Minkie Whale		
+unit	UNIT_TALESOF_NARWHAL	Tales of Narwhal		
+unit	UNIT_HZ_TALESOF_SPERM_WHALE	Tales of Sperm Whale		
+unit	UNIT_TALESOF_WHALESHARK	Tales of Whale Shark		
+unit	UNIT_WHALESHARK	Whale Shark		
+unitcombat	UNITCOMBAT_ANIMAL_FISH	Animal (Fish)		
+unitcombat	UNITCOMBAT_BIRD_KINGFISHER	Bird (Kingfisher)		
+unitcombat	UNITCOMBAT_FISH_BONEY	Fish (Boney)		
+unitcombat	UNITCOMBAT_FISH_RAY	Fish (Ray)		
+unitcombat	UNITCOMBAT_FISH_SHARK	Fish (Shark)		
+unitcombat	UNITCOMBAT_MAMMAL_WHALE	Mammal (Whale)		
+unitcombat	UNITCOMBAT_WHALE	Whale		

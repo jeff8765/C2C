@@ -1,0 +1,12 @@
+rebuilt7h recipe (agent r10-eng-core1, 2026-11-17): the parity reference for rebuilt8 = rebuilt7g + determinism fix D1
+base: HZ\engine\c2c\Sources, git a08cb8cc67b509a897408a6435780fb7ddaaf4e1 (tag v44.BETA.8419) + rounds 1-7 as in the canonical tree
+scripts, in this order, each run as: python <script> --src=<copy>\Sources
+  9641eea0cf9702945dc098d29432001282759adf  engine/apply_patches7g.py
+  01358b3d2090d85e63fa203c567b9d2b527d17b0  content/r10/engine/apply_patches8det.py
+(engine/apply_patches7.py is already in the canonical tree: 8abe998bc8c99dc8b5ed6c937cbf8c7f65874b8a)
+build: dll\rebuilt7h\build7h.sh 7h (FinalRelease, FBuild -j6, deploy not run), FULL build in its own copy scratchpad\c2cbuild7h
+  (canonical Sources copied fresh; Tools and Build\deps copied from the rebuilt8 copy)
+copies of the two scripts exactly as used: dll\rebuilt7h\scripts\
+result:
+  468032d4c5ad721172a200508381badab6af8223 *CvGameCoreDLL.dll
+  f97394de83b96fa01d9a498386c6908bd398925d *CvGameCoreDLL.pdb

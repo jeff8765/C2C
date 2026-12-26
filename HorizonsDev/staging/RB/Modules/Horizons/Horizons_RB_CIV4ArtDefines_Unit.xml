@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, batch RB: unit art defines. Every model, animation and shadow is an existing one; only Type and Button are new -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- Market Inspectors: clone of ART_DEF_UNIT_PATROLS (model Art/Units/patrols/spearman.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_MARKET_INSPECTORS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_market_inspectors.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/patrols/spearman.nif</NIF>
+			<KFM>Art/Units/Spearman/Spearman.kfm</KFM>
+			<SHADERNIF>Art/Units/patrols/spearman.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Fair Convoy: clone of ART_DEF_UNIT_SUPPLY_TRAIN (model Art/Units/Charlemagne_SupplyTrain/SupplyTrain.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_FAIR_CONVOY</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_fair_convoy.dds</Button>
+			<fScale>0.27</fScale>
+			<fInterfaceScale>1.05</fInterfaceScale>
+			<NIF>Art/Units/Charlemagne_SupplyTrain/SupplyTrain.nif</NIF>
+			<KFM>Art/Units/Charlemagne_SupplyTrain/SupplyTrain.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/CannonShadow.nif</ShadowNIF>
+				<ShadowAttachNode>Bip01 Pelvis</ShadowAttachNode>
+				<fShadowScale>1.5</fShadowScale>
+			</ShadowDef>
+			<TrailDefinition>
+				<Texture>Art/Shared/wheeltread.dds</Texture>
+				<fWidth>.9</fWidth>
+				<fLength>180.0</fLength>
+				<fTaper>0.0</fTaper>
+				<fFadeStartTime>0.2</fFadeStartTime>
+				<fFadeFalloff>0.35</fFadeFalloff>
+			</TrailDefinition>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_WHEELS</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_WHEELS</AudioRunTypeEnd>
+			</AudioRunSounds>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

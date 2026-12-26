@@ -1,0 +1,10 @@
+  core patch tools\apply_core_patch_sw.py: revert
+    mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r16\tools\_stageb\sbx\game
+    Assets/Python/EntryPoints/CvRandomEventInterface.py: SW blocks removed
+        backup kept (it differs from the reverted file: other patches of the pack)
+    Assets/Config/init.xml: SW blocks removed
+        backup kept (it differs from the reverted file: other patches of the pack)
+    Assets/Python/Contrib/HzHistory.py: nothing to revert
+  Assets\Config\init.xml: byte-identical to before the test install
+  Assets\Python\EntryPoints\CvRandomEventInterface.py: byte-identical to before the test install
+test install removed: 95 files, 1 empty art folders, 2 changed mod files checked

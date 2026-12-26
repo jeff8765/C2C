@@ -1,0 +1,56 @@
+    round-11 final: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\final_r11_2208
+== III: tools\assemble.py --no-pack-models --dll rebuilt14 --r12-acts=III
+PASS  [III] assemble exit 0, "assembly complete"
+    === staging snapshot taken (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\assemble_staging_snapshot): staging/ is put back to it when the assembly ends
+    === staging put back to the state before the assembly (end of the assembly): 0 paths (none)
+        list: backups\assemble_staging_restore.log - the assembly's generated and re-homed files live only in final/
+    staging rounds 1-11: added 0, removed 0, changed 0
+    staging round 12: added 0, removed 0, changed 0
+PASS  [III] the real staging byte-identical before / after
+    against the round-11 final: added 7, removed 0, changed 3 (list_III.txt)
+      changed Assets/XML/GameText/Modules/Horizons/Horizons_QG_CIV4GameText.xml
+      changed strata/make_layer_lsystem.report.txt
+      changed weave/emit_summary.json
+    KZ guide text: TECH_HZ_DIKES_AND_SLUICES named 0 times
+PASS  [III] KZ does not name a round-12 technology (= the installed KZ)
+== II,III: tools\assemble.py --no-pack-models --dll rebuilt14 --r12-acts=II,III
+PASS  [II,III] assemble exit 0, "assembly complete"
+    === staging snapshot taken (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\assemble_staging_snapshot): staging/ is put back to it when the assembly ends
+    === staging put back to the state before the assembly (end of the assembly): 0 paths (none)
+        list: backups\assemble_staging_restore.log - the assembly's generated and re-homed files live only in final/
+    staging rounds 1-11: added 0, removed 0, changed 0
+    staging round 12: added 0, removed 0, changed 0
+PASS  [II,III] the real staging byte-identical before / after
+    against the round-11 final: added 43, removed 0, changed 4 (list_IIIII.txt)
+      changed Assets/Modules/Horizons/Horizons_CIV4ArtDefines_Building.xml
+      changed Assets/XML/GameText/Modules/Horizons/Horizons_QG_CIV4GameText.xml
+      changed strata/make_layer_lsystem.report.txt
+      changed weave/emit_summary.json
+    KZ guide text: TECH_HZ_DIKES_AND_SLUICES named 0 times
+PASS  [II,III] KZ does not name a round-12 technology (= the installed KZ)
+== I,II,III: tools\assemble.py --no-pack-models --dll rebuilt15-rc1 --r12-acts=I,II,III
+PASS  [I,II,III] assemble exit 0, "assembly complete"
+    === staging snapshot taken (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\assemble_staging_snapshot): staging/ is put back to it when the assembly ends
+    === staging put back to the state before the assembly (end of the assembly): 5 paths (restored KZ\notes_KZ.md, restored KZ\XML\GameText\Modules\Horizons\Horizons_KZ_CIV4GameText.xml, restored PH\Modules\Horizons\Horizons_PH_CIV4BuildingInfos.xml, restored WN\Modules\Horizons\Horizons_WN_CIV4BuildInfos.xml, restored WN\Modules\Horizons\Horizons_WN_CIV4ImprovementInfos.xml)
+        list: backups\assemble_staging_restore.log - the assembly's generated and re-homed files live only in final/
+    staging rounds 1-11: added 0, removed 0, changed 0
+    staging round 12: added 0, removed 0, changed 0
+PASS  [I,II,III] the real staging byte-identical before / after
+    against the round-11 final: added 270, removed 0, changed 13 (list_IIIIII.txt)
+      changed Assets/Modules/Horizons/Horizons_CIV4ArtDefines_Building.xml
+      changed Assets/Modules/Horizons/Horizons_CIV4ArtDefines_Movie.xml
+      changed Assets/Modules/Horizons/Horizons_PH_CIV4BuildingInfos.xml
+      changed Assets/Modules/Horizons/Horizons_TX_CIV4TechInfos.xml
+      changed Assets/Modules/Horizons/Horizons_WN_CIV4BuildInfos.xml
+      changed Assets/Modules/Horizons/Horizons_WN_CIV4ImprovementInfos.xml
+      changed Assets/XML/GameText/Modules/Horizons/Horizons_KZ_CIV4GameText.xml
+      changed Assets/XML/GameText/Modules/Horizons/Horizons_QG_CIV4GameText.xml
+      changed strata/make_layer_lsystem.report.txt
+      changed weave/Horizons_TX_CIV4TechInfos.xml
+      changed weave/apply_core_patch_techs.py
+      changed weave/core_patch_techs.json
+      changed weave/emit_summary.json
+    KZ guide text: TECH_HZ_DIKES_AND_SLUICES named 1 times
+PASS  [I,II,III] KZ names Dikes and Sluices as a text link
+
+ALL PASS

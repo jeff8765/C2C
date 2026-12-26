@@ -1,0 +1,406 @@
+﻿process 52076: 24 threads, sampling thread 38244 (1516 ms cpu in 1.5 s); memory 1454 MB; CvGameCoreDLL at 06B50000
+samples 457 (failed 0) in 7.0 s
+cpu by thread during sampling: 38244*: 6.7 s, 56976: 0.4 s, 25632: 0.0 s, 43160: 0.0 s, 12320: 0.0 s; memory now 1468 MB
+symbols: init True, module loaded
+stacks rebuilt for 92% of samples, mean depth 8.4
+
+== time by module (self)
+  39.4%  CvGameCoreDLL.dll
+  31.1%  python24.dll
+  16.4%  ntdll.dll
+   4.8%  Civ4BeyondSword.exe
+   2.4%  MSVCR71.dll
+   2.2%  D3D9.DLL
+   1.8%  KERNEL32.DLL
+   0.9%  KERNELBASE.dll
+   0.2%  MSVCP71.dll
+   0.2%  boost_python-vc71-mt-1_32.dll
+   0.2%  win32u.dll
+   0.2%  nvd3dum.dll
+
+== functions by self time
+ 31.07%  [python24.dll]
+ 16.41%  [ntdll.dll]
+  4.81%  [Civ4BeyondSword.exe]
+  2.41%  [MSVCR71.dll]
+  2.19%  [D3D9.DLL]
+  1.75%  [KERNEL32.DLL]
+  1.75%  CvPlayer::getUnit
+  1.75%  stdext::_Hash<stdext::_Hmap_traits<int,bool,stdext::hash_compare<int,std::less<int> >,std::allocator<std::pair<int const ,bool> >,0> >::lower_bound
+  1.75%  CvMap::plot
+  1.75%  stdext::_Hash<stdext::_Hmap_traits<CvPlot *,CvReachablePlotInfo,CvReachablePlotHash,std::allocator<std::pair<CvPlot * const,CvReachablePlotInfo> >,0> ...
+  1.53%  NewPathCostFunc
+  1.31%  CvPlot::adjacent_iterator::increment
+  1.31%  enumSpawnPlots
+  1.09%  xercesc_3_1::ClosureToken::getMin
+  1.09%  CvMap::isPlot
+  1.09%  std::vector<enum BuildingTypes,std::allocator<enum BuildingTypes> >::vector<enum BuildingTypes,std::allocator<enum BuildingTypes> >
+  1.09%  CvPlot::adjacent
+  0.88%  CvPlayerAI::AI_baseBonusVal
+  0.88%  CvMap::isWrapY
+  0.88%  std::map<CvGameObject const *,CvProperties,std::less<CvGameObject const *>,std::allocator<std::pair<CvGameObject const * const,CvProperties> > >::oper...
+  0.88%  [KERNELBASE.dll]
+  0.66%  CvPathGenerator::generatePath
+  0.66%  CvPlot::movementCost
+  0.66%  CvPlot::getPlotCity
+  0.66%  CvPlot::isVisiblePotentialEnemyDefender
+  0.66%  getUnit
+  0.66%  isMapCategory<CvPlot,CvUnitInfo>
+  0.44%  CvUnit::getMaxHP
+  0.44%  CvSelectionGroup::defensiveModifierAtPlot
+  0.44%  std::_Adjust_heap<std::vector<priorityQueueEntry,std::allocator<priorityQueueEntry> >::iterator,int,priorityQueueEntry,CvPathGenerator::CvPathNodeComp...
+  0.44%  CvPathPlotInfoStore::getPlotInfo
+  0.44%  CvPlot::isVisibleEnemyDefender
+  0.44%  boost155::foreach_detail_::done<boost155::iterator_range<CvPlot::adjacent_iterator>,boost155::mpl::bool_<1> >
+  0.44%  CvPlayerAI::AI_getAnyPlotDanger
+  0.44%  xercesc_3_1::ClosureToken::getMax
+  0.44%  boost155::detail::function::functor_manager<boost155::_bi::bind_t<void,void (__cdecl*)(CvGameObject const *,std::vector<CvGameObject const *,std::allo...
+  0.44%  CvProperties::changeValueByProperty
+  0.44%  CvMap::plotByIndex
+  0.22%  CvArea::getNumRevealedFeatureTiles
+  0.22%  CvPlayerAI::AI_unitUpdate
+  0.22%  stdext::_Hash<stdext::_Hmap_traits<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,DictionaryEntry,stdext::hash_compare<std::basi...
+  0.22%  CvUnitAI::AI_getPredictedHitPoints
+  0.22%  CvPlot::isValidDomainForAction
+  0.22%  google::dense_hashtable<std::pair<int const ,CachedEdgeCosts>,int,stdext::hash_compare<int,std::less<int> >,google::dense_hash_map<int,CachedEdgeCosts...
+  0.22%  CvAllocationPool<CvPathGeneratorPlotInfo>::allocateNode
+  0.22%  CvPlot::defenseModifier
+  0.22%  stdext::_Hash<stdext::_Hmap_traits<CvPlot *,CvReachablePlotInfo,CvReachablePlotHash,std::allocator<std::pair<CvPlot * const,CvReachablePlotInfo> >,0> ...
+  0.22%  CvReachablePlotSet::enumerateReachablePlotsInternal
+  0.22%  NewPathHeuristicFunc
+  0.22%  CvSelectionGroup::isHuman
+  0.22%  CvPlot::getTeam
+  0.22%  CvPlot::isAsPeak
+  0.22%  CvUnitAI::AI_guardFortMinDefender
+  0.22%  boost155::algorithm::any_of<CvPlot::adjacent_iterator,detail::val_equal<CvPlot const *,CvPlot::fn::getArea,int> >
+  0.22%  stdext::hash_map<CvPlot *,CvReachablePlotInfo,CvReachablePlotHash,std::allocator<std::pair<CvPlot * const,CvReachablePlotInfo> > >::operator[]
+  0.22%  CvUnit::canEnterTerritory
+  0.22%  stdext::_Hash<stdext::_Hmap_traits<CvPlot *,CvReachablePlotInfo,CvReachablePlotHash,std::allocator<std::pair<CvPlot * const,CvReachablePlotInfo> >,0> ...
+  0.22%  CvUnit::unitCombatModifier
+  0.22%  CvUnit::isAlwaysHostile
+  0.22%  ContextFreeNewPathValidFunc
+  0.22%  `anonymous namespace'::get_path_cache_key
+  0.22%  CvUnitAI::AI_plotValid
+  0.22%  std::priority_queue<priorityQueueEntry,std::vector<priorityQueueEntry,std::allocator<priorityQueueEntry> >,CvPathGenerator::CvPathNodeComparer>::push
+  0.22%  CvUnit::plot
+  0.22%  stepDistance
+  0.22%  CvUnit::getCombatUnit
+  0.22%  CvPlot::setDangerCount
+  0.22%  CvPlot::cardinalDirectionAdjacent
+  0.22%  boost155::algorithm::any_of<CvPlot::adjacent_iterator,detail::logical_and<CvPlot const *,detail::val_equal<CvPlot const *,CvPlot::fn::getOwner,enum Pl...
+  0.22%  std::_Tree<std::_Tmap_traits<enum PromotionTypes,PromotionKeyedInfo,std::less<enum PromotionTypes>,std::allocator<std::pair<enum PromotionTypes const ...
+  0.22%  CvPlayer::nextSelectionGroup
+  0.22%  std::_Tree<std::_Tmap_traits<enum UnitCombatTypes,UnitCombatKeyedInfo,std::less<enum UnitCombatTypes>,std::allocator<std::pair<enum UnitCombatTypes co...
+  0.22%  CvSelectionGroupAI::AI_sumStrength
+  0.22%  CvPlayer::removeGroupCycle
+  0.22%  CvUnit::maxCombatStr
+  0.22%  [MSVCP71.dll]
+  0.22%  CvTeamAI::AI_calculateAdjacentLandPlots
+  0.22%  CvPropertySolver::instantiateSource
+  0.22%  std::vector<int,std::allocator<int> >::_Ufill
+  0.22%  CvPropertySolver::instantiateManipulators
+  0.22%  std::allocator<std::pair<int,CvHandicapInfo *> >::deallocate
+  0.22%  boost::python::objects::caller_py_function_impl<boost::python::detail::caller<CyPlot * (__thiscall CyMap::*)(int,int,int,int),boost::python::return_va...
+  0.22%  CvGameObjectPlot::foreachNear
+  0.22%  boost155::function1<bool,std::pair<enum TechTypes,int> const &>::operator()
+  0.22%  PropertyPropagatorContext::doPredict
+  0.22%  PropertyPropagatorContext::doCorrect
+  0.22%  CvMalloc
+  0.22%  std::_Tree<std::_Tmap_traits<CvGameObject const *,CvProperties,std::less<CvGameObject const *>,std::allocator<std::pair<CvGameObject const * const,CvP...
+  0.22%  PropertySourceContext::doCorrect
+  0.22%  CvPlot::findHighestCulturePlayer
+
+== functions by inclusive time
+  47.0%  CvSelectionGroup::doDelayedDeath
+  46.2%  CvPlayer::setTurnActive
+  46.0%  boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi::list2<boost155::reference_wrapper<CvPla...
+  46.0%  boost155::iterator_range<boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi::list2<boost155...
+  45.5%  CvPlayer::doTurn
+  45.1%  postEvent
+  45.1%  CvDllPythonEvents::reportBeginPlayerTurn
+  31.1%  [python24.dll]
+  18.6%  CvPathGenerator::generatePath
+  16.4%  [ntdll.dll]
+  16.4%  CvSelectionGroup::generatePath
+  16.4%  CvUnit::generatePath
+  13.3%  CvUnitAI::AI_barbAttackMove
+  13.3%  NewPathCostFunc
+  12.9%  CvUnitAI::AI_goToTargetCity
+  12.3%  FVariableSystem::GetValue
+  12.0%  CvUnit::isPromotionValid
+   9.4%  CvGame::update
+   8.5%  CvGame::doTurn
+   6.6%  CvReachablePlotSet::enumerateReachablePlotsInternal
+   6.6%  CvUnitAI::AI_cityDefenseMove
+   5.7%  CvPropertySolver::instantiateManipulators
+   5.7%  callInstantiateGlobalManipulators
+   5.3%  CvUnitAI::AI_safety
+   5.3%  CvPropertySolver::instantiatePropagator
+   4.8%  CvUnitAI::AI_safetyEval
+   4.8%  [Civ4BeyondSword.exe]
+   4.6%  PropertyPropagatorContext::PropertyPropagatorContext
+   4.4%  CvPlot::adjacent_iterator::increment
+   3.7%  CvGame::doSpawns
+   3.5%  CvSelectionGroup::isHasPathToAreaPlayerCity
+   3.5%  CvMalloc
+   3.5%  enumSpawnPlots
+   3.3%  CvSelectionGroup::calculateIsStranded
+   3.3%  CvSelectionGroup::isStranded
+   3.1%  std::vector<enum BuildingTypes,std::allocator<enum BuildingTypes> >::vector<enum BuildingTypes,std::allocator<enum BuildingTypes> >
+   2.8%  CvUnitAI::doUnitAIMove
+   2.8%  CvUnitAI::AI_update
+   2.8%  CvPropertySolver::gatherAndSolve
+   2.8%  CvPropertySolver::doTurn
+   2.6%  NewPathHeuristicFunc
+   2.6%  CvReachablePlotSet::Populate
+   2.6%  std::vector<PropertyPropagatorContext,std::allocator<PropertyPropagatorContext> >::push_back
+   2.4%  [MSVCR71.dll]
+   2.4%  CvPlot::movementCost
+   2.4%  CvSelectionGroup::isHasPathToAreaEnemyCity
+   2.4%  std::allocator<CvOutcome const *>::allocate
+   2.2%  xDistance
+   2.2%  stepDistance
+   2.2%  CvUnitAI::AI_counterMove
+   2.2%  [D3D9.DLL]
+   2.0%  CvMap::plot
+   2.0%  stdext::_Hash<stdext::_Hmap_traits<CvPlot *,CvReachablePlotInfo,CvReachablePlotHash,std::allocator<std::pair<CvPlot * const,CvReachablePlotInfo> >,0> ...
+   2.0%  ContextFreeNewPathValidFunc
+   2.0%  CvDLLButtonPopup::launchPythonScreen
+   2.0%  CvDLLButtonPopup::launchButtonPopup
+   1.8%  [KERNEL32.DLL]
+   1.8%  CvPlayer::getUnit
+   1.8%  stdext::_Hash<stdext::_Hmap_traits<int,bool,stdext::hash_compare<int,std::less<int> >,std::allocator<std::pair<int const ,bool> >,0> >::lower_bound
+   1.8%  CvPropertyPropagator::getTargetObjects
+   1.5%  CvSelectionGroup::defensiveModifierAtPlot
+   1.5%  CvPlot::adjacent
+   1.5%  std::vector<PropertyPropagatorContext,std::allocator<PropertyPropagatorContext> >::_Insert_n
+   1.5%  std::vector<PropertyPropagatorContext,std::allocator<PropertyPropagatorContext> >::insert
+   1.3%  CvUnitAI::AI_pickTargetCity
+   1.3%  idinfo_iterator_base<CvSelectionGroup::unit_iterator,CvUnit>::increment
+   1.3%  CvUnit::canEnterPlot
+   1.3%  CvUnit::canEnterOrAttackPlot
+   1.3%  CvSelectionGroup::canEnterOrAttackPlot
+   1.3%  CvPlot::rect_iterator_base<CvPlot>::increment
+   1.3%  CvGameObjectPlot::foreachNear
+   1.3%  std::_Uninit_copy<PropertyPropagatorContext *,PropertyPropagatorContext *,std::allocator<PropertyPropagatorContext> >
+   1.3%  PropertyPropagatorContext::doCorrect
+   1.3%  CyIterator<std::vector<enum HeritageTypes,std::allocator<enum HeritageTypes> >::iterator,CovertToInteger>::next
+   1.3%  boost::python::objects::make_ptr_instance<std::vector<enum TechTypes,std::allocator<enum TechTypes> >,boost::python::objects::pointer_holder<std::vect...
+   1.3%  boost::python::objects::make_instance_impl<std::vector<enum TechTypes,std::allocator<enum TechTypes> >,boost::python::objects::pointer_holder<std::vec...
+   1.3%  boost::python::objects::caller_py_function_impl<boost::python::detail::caller<std::vector<enum TechTypes,std::allocator<enum TechTypes> > const & (__t...
+   1.1%  xercesc_3_1::ClosureToken::getMin
+   1.1%  CvMap::isPlot
+   1.1%  NewPathDestValid
+   1.1%  moveToValid
+   1.1%  pathValidInternal
+   1.1%  getUnit
+   1.1%  std::_Uninit_fill_n<PropertyPropagatorContext *,unsigned int,PropertyPropagatorContext,std::allocator<PropertyPropagatorContext> >
+   1.1%  std::vector<CvInfoReplacement<CvWorldInfo> *,std::allocator<CvInfoReplacement<CvWorldInfo> *> >::_Insert_n
+   1.1%  std::vector<CvInfoReplacement<CvHeritageInfo> *,std::allocator<CvInfoReplacement<CvHeritageInfo> *> >::insert
+   1.1%  std::vector<CvInterfaceModeInfo *,std::allocator<CvInterfaceModeInfo *> >::push_back
+   1.1%  boost155::_bi::list3<boost155::arg<1>,boost155::_bi::value<enum GameObjectTypes>,boost155::_bi::value<boost155::function<void __cdecl(CvGameObject con...
+   1.1%  boost155::detail::function::void_function_obj_invoker1<boost155::_bi::bind_t<void,void (__cdecl*)(CvGameObject const *,enum GameObjectTypes,boost155::...
+   1.1%  std::map<CvGameObject const *,CvProperties,std::less<CvGameObject const *>,std::allocator<std::pair<CvGameObject const * const,CvProperties> > >::oper...
+   0.9%  CvPlayerAI::AI_baseBonusVal
+   0.9%  CvPlayerAI::AI_bonusVal
+   0.9%  CvPlayerAI::AI_targetCityValue
+   0.9%  CvPlot::AI_sumStrength
+   0.9%  CvSelectionGroupAI::AI_compareStacks
+   0.9%  CvMap::isWrapY
+   0.9%  plotDirection
+   0.9%  boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi::list2<boost155::reference_wrapper<CvPla...
+   0.9%  std::for_each<CvPlayer::group_iterator,CvSelectionGroup::fn::updateTimers>
+   0.9%  boost155::range::for_each<boost155::iterator_range<CvPlayer::group_iterator>,CvSelectionGroup::fn::updateTimers>
+   0.9%  CvPlayer::updateTimers
+   0.9%  CvGame::updateTimers
+   0.9%  CvPlot::isVisiblePotentialEnemyDefender
+   0.9%  boost155::function1<bool,std::pair<enum TechTypes,int> const &>::operator()
+   0.9%  callFuncIf
+   0.9%  [KERNELBASE.dll]
+   0.7%  CvSelectionGroup::units
+   0.7%  CvPathPlotInfoStore::getPlotInfo
+   0.7%  CvPlot::getPlotCity
+   0.7%  CvSelectionGroup::updateTimers
+   0.7%  CvUnitAI::AI_retreatToCity
+   0.7%  stdext::hash_map<CvPlot *,CvReachablePlotInfo,CvReachablePlotHash,std::allocator<std::pair<CvPlot * const,CvReachablePlotInfo> > >::operator[]
+   0.7%  CvSelectionGroup::getArea
+   0.7%  addToVector
+   0.7%  std::allocator<std::pair<int,CvHandicapInfo *> >::deallocate
+   0.7%  PropertyPropagatorContext::~PropertyPropagatorContext
+   0.7%  CvProperties::changeValueByProperty
+   0.7%  PropertyPropagatorContext::doPredict
+   0.7%  isMapCategory<CvPlot,CvUnitInfo>
+   0.4%  CvPlayerAI::AI_promotionValue
+   0.4%  CvUnit::getMaxHP
+   0.4%  CvUnit::currEffectiveStr
+   0.4%  std::_Adjust_heap<std::vector<priorityQueueEntry,std::allocator<priorityQueueEntry> >::iterator,int,priorityQueueEntry,CvPathGenerator::CvPathNodeComp...
+   0.4%  std::priority_queue<priorityQueueEntry,std::vector<priorityQueueEntry,std::allocator<priorityQueueEntry> >,CvPathGenerator::CvPathNodeComparer>::pop
+   0.4%  `anonymous namespace'::get_path_cache_key
+   0.4%  CvPlot::isVisibleEnemyDefender
+   0.4%  boost155::foreach_detail_::done<boost155::iterator_range<CvPlot::adjacent_iterator>,boost155::mpl::bool_<1> >
+   0.4%  CvPlayerAI::AI_getAnyPlotDanger
+   0.4%  boost155::foreach_detail_::begin<boost155::range_detail::filtered_range<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155...
+   0.4%  stdext::_Hash<stdext::_Hmap_traits<CvPlot *,CvReachablePlotInfo,CvReachablePlotHash,std::allocator<std::pair<CvPlot * const,CvReachablePlotInfo> >,0> ...
+
+== call tree (branches of at least 0.6% of all samples)
+ 46.0% CvSelectionGroup::doDelayedDeath
+ 46.0%   boost155::iterator_range<boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &...
+ 46.0%     boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi:...
+ 45.1%       CvPlayer::setTurnActive
+ 45.1%         CvPlayer::doTurn
+ 45.1%           CvDllPythonEvents::reportBeginPlayerTurn
+ 45.1%             postEvent
+ 30.6%               [python24.dll]
+ 11.2%               [ntdll.dll]
+  1.8%               [KERNEL32.DLL]
+  1.5%               [MSVCR71.dll]
+  0.7%       CvSelectionGroup::doDelayedDeath
+  0.7%         boost155::iterator_range<boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &...
+  0.7%           boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi:...
+ 11.8% CvUnit::isPromotionValid
+ 11.8%   FVariableSystem::GetValue
+ 11.6%     CvUnitAI::AI_barbAttackMove
+ 10.9%       CvUnitAI::AI_goToTargetCity
+ 10.3%         CvUnit::generatePath
+ 10.3%           CvSelectionGroup::generatePath
+ 10.3%             CvPathGenerator::generatePath
+  6.1%               NewPathCostFunc
+  1.5%                 CvPlot::adjacent_iterator::increment
+  0.7%                   CvMap::plot
+  0.9%                 CvSelectionGroup::defensiveModifierAtPlot
+  0.7%                 CvPlot::movementCost
+  1.5%               NewPathHeuristicFunc
+  1.5%                 stepDistance
+  1.5%                   xDistance
+  1.5%                     NewPathCostFunc
+  0.7%                       CvPlot::movementCost
+  0.7%               plotDirection
+  0.7%               CvPathPlotInfoStore::getPlotInfo
+  0.7%         CvUnitAI::AI_pickTargetCity
+  0.7%       CvUnitAI::AI_safety
+  0.7%         CvUnitAI::AI_safetyEval
+  0.7%           CvUnit::generatePath
+  0.7%             CvSelectionGroup::generatePath
+  0.7%               CvPathGenerator::generatePath
+  9.4% CvGame::update
+  8.5%   CvGame::doTurn
+  3.7%     CvGame::doSpawns
+  3.5%       enumSpawnPlots
+  0.7%         isMapCategory<CvPlot,CvUnitInfo>
+  2.8%     CvPropertySolver::doTurn
+  2.8%       CvPropertySolver::gatherAndSolve
+  1.3%         PropertyPropagatorContext::doCorrect
+  0.9%           std::map<CvGameObject const *,CvProperties,std::less<CvGameObject const *>,std::allocator<std::pair<CvGameObje...
+  0.7%         PropertyPropagatorContext::doPredict
+  0.7%     [Civ4BeyondSword.exe]
+  0.9%   CvGame::updateTimers
+  0.9%     CvPlayer::updateTimers
+  0.9%       boost155::range::for_each<boost155::iterator_range<CvPlayer::group_iterator>,CvSelectionGroup::fn::updateTimer...
+  0.9%         std::for_each<CvPlayer::group_iterator,CvSelectionGroup::fn::updateTimers>
+  0.7%           CvSelectionGroup::updateTimers
+  0.7%             CvSelectionGroup::doDelayedDeath
+  6.3% CvUnitAI::AI_cityDefenseMove
+  3.1%   CvSelectionGroup::isStranded
+  3.1%     CvSelectionGroup::calculateIsStranded
+  2.4%       CvSelectionGroup::isHasPathToAreaEnemyCity
+  2.4%         CvSelectionGroup::isHasPathToAreaPlayerCity
+  1.8%           CvPathGenerator::generatePath
+  1.5%             NewPathCostFunc
+  0.7%           CvReachablePlotSet::Populate
+  0.7%             CvReachablePlotSet::enumerateReachablePlotsInternal
+  0.7%               CvReachablePlotSet::enumerateReachablePlotsInternal
+  0.7%                 CvReachablePlotSet::enumerateReachablePlotsInternal
+  0.7%                   CvReachablePlotSet::enumerateReachablePlotsInternal
+  0.7%       CvSelectionGroup::isHasPathToAreaPlayerCity
+  0.7%         CvReachablePlotSet::Populate
+  0.7%           CvReachablePlotSet::enumerateReachablePlotsInternal
+  0.7%             CvReachablePlotSet::enumerateReachablePlotsInternal
+  0.7%               CvReachablePlotSet::enumerateReachablePlotsInternal
+  2.4%   CvUnitAI::AI_safety
+  2.2%     CvUnitAI::AI_safetyEval
+  2.2%       CvUnit::generatePath
+  2.2%         CvSelectionGroup::generatePath
+  2.2%           CvPathGenerator::generatePath
+  1.3%             NewPathCostFunc
+  0.9%               CvPlot::adjacent_iterator::increment
+  5.7% callInstantiateGlobalManipulators
+  5.7%   CvPropertySolver::instantiateManipulators
+  5.3%     CvPropertySolver::instantiatePropagator
+  2.6%       std::vector<PropertyPropagatorContext,std::allocator<PropertyPropagatorContext> >::push_back
+  1.5%         std::vector<PropertyPropagatorContext,std::allocator<PropertyPropagatorContext> >::insert
+  1.5%           std::vector<PropertyPropagatorContext,std::allocator<PropertyPropagatorContext> >::_Insert_n
+  1.3%             std::_Uninit_copy<PropertyPropagatorContext *,PropertyPropagatorContext *,std::allocator<PropertyPropagatorCon...
+  1.3%               PropertyPropagatorContext::PropertyPropagatorContext
+  1.3%                 std::vector<enum BuildingTypes,std::allocator<enum BuildingTypes> >::vector<enum BuildingTypes,std::allocator<...
+  0.7%                   std::allocator<CvOutcome const *>::allocate
+  0.7%                     CvMalloc
+  0.7%                       [ntdll.dll]
+  1.1%         std::_Uninit_fill_n<PropertyPropagatorContext *,unsigned int,PropertyPropagatorContext,std::allocator<Property...
+  1.1%           PropertyPropagatorContext::PropertyPropagatorContext
+  1.1%             std::vector<enum BuildingTypes,std::allocator<enum BuildingTypes> >::vector<enum BuildingTypes,std::allocator<...
+  0.9%               std::allocator<CvOutcome const *>::allocate
+  0.9%                 CvMalloc
+  0.7%                   [ntdll.dll]
+  2.2%       PropertyPropagatorContext::PropertyPropagatorContext
+  1.8%         CvPropertyPropagator::getTargetObjects
+  1.3%           CvGameObjectPlot::foreachNear
+  1.1%             CvPlot::rect_iterator_base<CvPlot>::increment
+  1.1%               boost155::detail::function::void_function_obj_invoker1<boost155::_bi::bind_t<void,void (__cdecl*)(CvGameObject...
+  1.1%                 boost155::_bi::list3<boost155::arg<1>,boost155::_bi::value<enum GameObjectTypes>,boost155::_bi::value<boost155...
+  0.9%                   callFuncIf
+  0.9%                     boost155::function1<bool,std::pair<enum TechTypes,int> const &>::operator()
+  0.7%                       addToVector
+  0.7%                         std::vector<CvInterfaceModeInfo *,std::allocator<CvInterfaceModeInfo *> >::push_back
+  0.7%                           std::vector<CvInfoReplacement<CvHeritageInfo> *,std::allocator<CvInfoReplacement<CvHeritageInfo> *> >::insert
+  0.7%                             std::vector<CvInfoReplacement<CvWorldInfo> *,std::allocator<CvInfoReplacement<CvWorldInfo> *> >::_Insert_n
+  3.9% CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%   CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%     CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%       CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%         CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%           CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%             CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%               CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                 CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                   CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                     CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                       CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                         CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                           CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                             CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                               CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                                 CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                                   CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                                     CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                                       CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                                         CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                                           CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                                             CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                                               CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                                                 CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9%                                                   CvReachablePlotSet::enumerateReachablePlotsInternal
+  3.9% [Civ4BeyondSword.exe]
+  2.8% CvUnitAI::AI_update
+  2.8%   CvUnitAI::doUnitAIMove
+  2.2%     CvUnitAI::AI_counterMove
+  2.0%       CvUnitAI::AI_safety
+  1.8%         CvUnitAI::AI_safetyEval
+  1.8%           CvUnit::generatePath
+  1.8%             CvSelectionGroup::generatePath
+  1.8%               CvPathGenerator::generatePath
+  2.2% [D3D9.DLL]
+  2.0% CvDLLButtonPopup::launchButtonPopup
+  2.0%   CvDLLButtonPopup::launchPythonScreen
+  1.3%     boost::python::objects::caller_py_function_impl<boost::python::detail::caller<std::vector<enum TechTypes,std::...
+  1.3%       boost::python::objects::make_instance_impl<std::vector<enum TechTypes,std::allocator<enum TechTypes> >,boost::...
+  1.3%         boost::python::objects::make_ptr_instance<std::vector<enum TechTypes,std::allocator<enum TechTypes> >,boost::p...
+  1.3%           CyIterator<std::vector<enum HeritageTypes,std::allocator<enum HeritageTypes> >::iterator,CovertToInteger>::nex...
+  0.9%             [KERNELBASE.dll]
+  1.8% CvUnitAI::AI_barbAttackMove
+  1.5%   CvUnitAI::AI_goToTargetCity
+  1.3%     CvUnit::generatePath
+  1.3%       CvSelectionGroup::generatePath
+  1.3%         CvPathGenerator::generatePath
+  1.1%           NewPathCostFunc
+  1.1% [ntdll.dll]
+

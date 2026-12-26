@@ -1,0 +1,19 @@
+size 3 seed 1: fault in setScriptData #1 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 3 seed 1: fault in setScriptData #700 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 3 seed 1: fault in setScriptData #header -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 3 seed 1: fault in setFeatureType #1 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 3 seed 1: fault in setTerrainType #300 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 3 seed 1: fault in setPlotType #50 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 3 seed 1: fault in setBonusType #5 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 3 seed 1: fault in setClimateZone #2 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 3 seed 1: fault in recalculateAreas #1 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 6 seed 2: fault in setScriptData #1 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 6 seed 2: fault in setScriptData #700 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 6 seed 2: fault in setScriptData #header -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 6 seed 2: fault in setFeatureType #1 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 6 seed 2: fault in setTerrainType #300 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 6 seed 2: fault in setPlotType #50 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 6 seed 2: fault in setBonusType #5 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 6 seed 2: fault in setClimateZone #2 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+size 6 seed 2: fault in recalculateAreas #1 -> fired True, map = v3 True, strings left 0, starts = v3 True : OK
+RESULT: 0 of 18 fault cases failed

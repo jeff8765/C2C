@@ -1,0 +1,114 @@
+GOOD BS BZ BI BH BX BR                       PASS   ERRORS: 0  WARNINGS: 3
+GOOD BG                                      FAIL   ERRORS: 32  WARNINGS: 1
+F1 file of another batch                     PASS   ERROR R9-F1 file Horizons_XQ_CIV4BuildingInfos.xml is not named Horizons_BS_... (or zDepend_Horizons_BS_...) (guide 7)
+F2 a technology file                         PASS   ERROR R9-F2 file of kind TechInfo in batch BS (allowed here: BuildingInfo) (guide DECISIONS 1, 6.3, 6.8)
+F3 a merge entry                             PASS   ERROR R9-F3 merge file zDepend_Horizons_BS_CIV4BuildingInfos.xml: round 9 changes no existing entry (only BR gives the space workers its builds) (guid
+F4 another round-9 batch named               PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-F4 <PrereqInCityBuildings/BuildingType> names BUILDING_HZ_CHARTER_ACADEMY of round-9 batch BG (guide 3)
+F5 notes missing                             PASS   WARN  R9-F5 notes_BS.md is missing (guide 7)
+M1 one orbital category                      PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-M1 MAPCATEGORY_CISLUNAR alone: only BZ, BR and gated wonders list one orbital category (guide 2, 6.7, 6.9)
+M2 Earth category                            PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-M2 MapCategoryTypes holds MAPCATEGORY_EARTH (guide 2)
+M3 terrain gate in BS                        PASS   WARN  [BUILDING_HZ_FIXTURE_BS_02] R9-M3 terrain / feature gate TERRAIN_INNER_SOLAR_SYSTEM outside BZ / BR / wonders (guide 2, 6.7)
+K1 early technology                          PASS   ERROR [BUILDING_HZ_FIXTURE_BS_03] R9-K1 PrereqTech TECH_COMPUTERS is not a late technology of SLOTS_R9 / TECH_DEPTH_R9 (guide 2, 4)
+C1 cost off the table                        PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-C1 iCost 3250; TECH_PROTOTYPED_PATHOGENS has cost_col 100 -> rule_REG 3245 (guide 5)
+S1 hurry modifier                            PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-S1 <iHurryCostModifier> is 100 (guide 5)
+S2 conquest probability                      PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-S2 <iConquestProb> is 50; 66 (guide 5)
+S3 NW without bNeverCapture                  PASS   ERROR [BUILDING_HZ_FIXTURE_BS_01] R9-S3 <bNeverCapture>1 missing (guide 5)
+S5 no Strategy                               PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-S5 <Strategy> missing (guide 5)
+S6 iPrereqPopulation                         PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-S6 <iPrereqPopulation>30: use the one-time ConstructCondition (ROUND3_GUIDE tag table) (guide 5)
+S7 World Wonder in a slot batch              PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-S7 a World Wonder in a slot batch (wonders belong to BX / BY / BQ) (guide 3, 4, 6.9)
+E1 commerce cap                              PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E1 flat commerce 100; cap 40 (Nanotech, REG) (guide 5)
+E2 production cap                            PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E2 flat production 50; cap 10 (Nanotech, REG) (guide 5)
+E3 happiness + health cap                    PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E3 happiness + health 9; cap 4 (Nanotech, REG) (guide 5)
+E4 specialist cap                            PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E4 specialist slots 3; cap 2 (guide 5)
+E5 property source                           PASS   WARN  [BUILDING_HZ_FIXTURE_BS_02] R9-E5 PROPERTY_EDUCATION +60 a turn (WARN above 35) (guide 5)
+E6 modifier 5 percent                        PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E6 CommerceModifiers +5 percent; at most 3 (guide 5, 6.3, 6.4, 6.6)
+E6 two modifiers                             PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E6 2 percent modifiers (iGreatPeopleRateModifier +2, CommerceModifiers +2): an ordinary building has at most one 
+E6 empire-wide modifier                      PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E6 GlobalCommerceModifiers +1: an empire-wide modifier on an ordinary building (it would stack once per city) (gu
+E16 anarchy modifier                         PASS   WARN  [BUILDING_HZ_FIXTURE_BS_02] R9-E16 iAnarchyModifier -20 percent (above 3) (guide 5)
+E7 maintenance                               PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E7 iMaintenanceModifier -10; no lower than -5 (guide 5)
+E8 food in BS                                PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E8 flat food +2 (guide 5, 6.6, 6.8)
+E8 food kept in BS                           PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E8 iFoodKept +10 (guide 5, 6.6, 6.8)
+E9 per-citizen commerce in BS                PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E9 per-citizen effect commerce research +10: forbidden in batch BS (guide 5, 6.6, 6.9)
+E10 free technology                          PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E10 forbidden: <iFreeTechs>1 (guide 5)
+E10 golden age                               PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E10 forbidden: <bGoldenAge>1 (guide 5)
+E10 population gift                          PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E10 forbidden: <iGlobalPopulationChange>1 (guide 5)
+E10 a destiny building named                 PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E10 forbidden: names the destiny / Great-Filters building(s) BUILDING_HZ_SWARM_FOUNDRY (guide 5)
+E11 trade route in BS                        PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E11 +1 trade route: only BE, the Free Port charter line and World Wonders (guide 5, 6.4, 6.6)
+E12 free specialist                          PASS   WARN  [BUILDING_HZ_FIXTURE_BS_02] R9-E12 free specialists (FreeSpecialistCounts) (guide 5)
+E13 terrain yields                           PASS   WARN  [BUILDING_HZ_FIXTURE_BS_02] R9-E13 TerrainYieldChanges (guide 5)
+E14 religion                                 PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-E14 religious tags PrereqReligion (guide 6.5)
+L1 move across eras                          PASS   ERROR [TECH_PHASING] R9-L1 building(s) BUILDING_HZ_FIXTURE_BS_03 on TECH_PHASING: no slot of BS there, and no empty slot of the same era within three 
+L1 empty slot                                PASS   ERROR [TECH_ACOUSTOPHORESIS] R9-L1 1 empty slot(s) on TECH_ACOUSTOPHORESIS (Acoustophoresis, Nanotech) (guide 4)
+L3 four National Wonders                     PASS   ERROR R9-L3 4 National Wonders; 5 per batch (guide 4, 6.6)
+BS1 great-people points 5                    PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-BS1 great-people points 5; at most 3 (guide 6.1)
+BS1 seven great-people buildings             PASS   ERROR R9-BS1 8 buildings with a great-people rate; at most six (guide 6.1)
+T1 no pedia                                  PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-T1 no <Civilopedia> (pedia text) (guide 5)
+T2 percent sign                              PASS   ERROR [TXT_KEY_BUILDING_HZ_FIXTURE_BS_01_PEDIA] R9-T2 text holds a percent sign (write "percent") (guide 5; AGENT_RULES 11)
+T2 long dash                                 PASS   ERROR [TXT_KEY_BUILDING_HZ_FIXTURE_BS_01_PEDIA] R9-T2 text holds em dash (guide 5; AGENT_RULES 11)
+T3 short pedia                               PASS   WARN  [BUILDING_HZ_FIXTURE_BS_02] R9-T3 pedia has 5 words (60-160) (guide 5)
+T4 three-sentence Strategy                   PASS   WARN  [BUILDING_HZ_FIXTURE_BS_02] R9-T4 Strategy has 3 sentences (one or two) (guide 5)
+A1 no art table                              PASS   ERROR R9-A1 art_BS.tsv is missing (33 pictures needed) (guide 7; ROUND8_GUIDE 14)
+A2 icon row missing                          PASS   ERROR [hz_fixture_bs_02] R9-A2 no icon row (for BUILDING_HZ_FIXTURE_BS_02) (guide 5, 7, 6.8)
+A3 bad art id                                PASS   WARN  [HZ-Bad Id] R9-A3 id must be lower-case hz_<name> (guide ROUND8_GUIDE 14)
+N1 live pack name                            PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-N1 name "Bernal Sphere" is also building BUILDING_HZ_BERNAL_SPHERE "Bernal Sphere" (live module:Horizons OH) (gui
+G2 exclusive charter                         PASS   ERROR [BUILDING_HZ_CHARTER_ACADEMY] R9-G2 <PrereqNotInCityBuildings> (BUILDING_HZ_CHARTER_FORUM): charters are not exclusive (guide 6.6 (DECISIONS 10)
+G3 charter without the first hull            PASS   ERROR [BUILDING_HZ_CHARTER_ACADEMY] R9-G3 BUILDING_HZ_BERNAL_SPHERE not in <PrereqInCityBuildings> (guide 6.6)
+G3 charter gate 20                           PASS   ERROR [BUILDING_HZ_CHARTER_ACADEMY] R9-G3 no one-time gate Greater ATTRIBUTE_POPULATION 30 (found Greater 20) (guide 6.6)
+G4 step gate 80                              PASS   ERROR [BUILDING_HZ_FIXTURE_BG_RETREAT_2] R9-G4 step 2: one-time gate Greater ATTRIBUTE_POPULATION 90 expected (found Greater 80) (guide 6.6)
+G4 step without the step before              PASS   ERROR [BUILDING_HZ_CHARTER_RETREAT] R9-G4 2 buildings are step 1 of the line (each step needs the step before it) (guide 6.6)
+G1 charter Type missing                      PASS   ERROR [BUILDING_HZ_CHARTER_FORUM] R9-G1 charter BUILDING_HZ_CHARTER_FORUM is not staged (guide 6.6)
+G5 flavour weights                           PASS   WARN  R9-G5 charter Flavors weights ACADEMY 10, BASTION 10, FORUM 40, FOUNDRY 10, FREE_PORT 10, GRANARY 10, RETREAT 10, SHIPYARD 10 (guide 6.6)
+E9 per-citizen on step 2                     PASS   ERROR [BUILDING_HZ_FIXTURE_BG_FORUM_2] R9-E9 per-citizen effect (commerce espionage +10) on step 2 of a line (only the charter and the last step) (gui
+E9 charter per-citizen 40                    PASS   ERROR [BUILDING_HZ_CHARTER_ACADEMY] R9-E9 commerce research +40; at most 25 hundredths (guide 5, 6.6, 6.9)
+E6 step 2 modifier 5                         PASS   ERROR [BUILDING_HZ_FIXTURE_BG_FOUNDRY_2] R9-E6 YieldModifiers production +5 percent; at most 3 (guide 5, 6.3, 6.4, 6.6)
+E6 charter modifier 5 is fine                FAIL   unexpected: ERROR [BUILDING_HZ_CHARTER_ACADEMY] Type already exists in the mod (a same-named entry would silently patch it) | ERROR [BUILDING_HZ_CHARTER_SHIPYARD] Type already exists in the mod (a same-named entr
+E8 Granary line 120 exceeded                 PASS   ERROR R9-E8 the Granary line gives 125 flat food; at most 120 (guide 5, 6.6, 6.8)
+E11 second Free Port route                   PASS   ERROR R9-E11 the Free Port line has 2 trade-route buildings; one (guide 5, 6.4, 6.6)
+Z1 near-Earth with both categories           PASS   ERROR [BUILDING_HZ_FIXTURE_BZ_01] R9-Z1 MapCategoryTypes MAPCATEGORY_SOLAR_SYSTEM, MAPCATEGORY_CISLUNAR: a BZ building lists CISLUNAR alone or SOLAR_S
+Z1 orbit terrain gate                        PASS   ERROR [BUILDING_HZ_FIXTURE_BZ_12] R9-Z1 SOLAR_SYSTEM alone needs exactly one PrereqOrTerrain of TERRAIN_INNER_SOLAR_SYSTEM, TERRAIN_OUTER_SOLAR_SYSTEM
+Z2 line sizes                                PASS   WARN  R9-Z2 line sunward has 7 buildings; the guide says 8 (guide 6.7)
+Z1 forest feature gate                       PASS   ERROR [BUILDING_HZ_FIXTURE_BZ_12] R9-Z1 feature gate FEATURE_FOREST is not one of FEATURE_ASTEROIDS, FEATURE_PLANETARY_RING, FEATURE_OORT_CLOUD, FEATU
+P1 per-turn flammability                     PASS   ERROR [BUILDING_HZ_FIXTURE_BS_02] R9-P1 PROPERTY_FLAMMABILITY as a per-turn source (PROPERTYSOURCE_CONSTANT -5 a turn): give it in the one-time <Prope
+P1 one-time flammability is fine             PASS   no R9-P1 line (as expected)
+GB1 seven commerce per copy                  PASS   ERROR [BUILDING_HZ_FIXTURE_BS_01] R9-GB1 BUILDING_HZ_FIXTURE_BS_02: 7 commerce per copy; at most 5 (and none negative) (guide DECISIONS 12)
+GB1 five wonders with it                     PASS   ERROR R9-GB1 5 wonders with GlobalBuildingExtraCommerces (BUILDING_HZ_FIXTURE_BS_01, BUILDING_HZ_FIXTURE_BS_12, BUILDING_HZ_FIXTURE_BS_16, BUILDING_HZ
+GB1 four wonders of 5 are fine               PASS   no R9-GB1 line (as expected)
+GB1 inside the limits: no E13                PASS   no R9-E13 line (as expected)
+GB2 live orbital partner is fine             PASS   no R9-GB2 line (as expected)
+GB2 partner no orbital city builds           PASS   WARN  [BUILDING_HZ_FIXTURE_BS_01] R9-GB2 partner BUILDING_SPACE_COLONY_MARTIAN is neither a building of batch BS nor a live building an orbital city c
+GB1 partner of another round-9 batch         PASS   ERROR [BUILDING_HZ_FIXTURE_BS_01] R9-GB1 partner BUILDING_HZ_CHARTER_ACADEMY is a building of round-9 batch BG (decision 25: own batch or live) (guide
+F6 BA holds a building                       PASS   ERROR R9-F6 a BuildingInfo file in batch BA (Survey (the round's Python) holds only EventTriggerInfo, EventInfo) (guide DECISIONS 1, 24; tools R9_TOOL
+F6 BA unregistered Python file               PASS   ERROR R9-F6 Python/Contrib/HzStray.py is not a registered file of batch BA (Python/Contrib/HzFirmament.py, Python/wrappers_BA.py, Python/patch_hztapes
+F6 BA as staged passes                       FAIL   unexpected: ERROR [EVENT_HZ_LODES_SURVEY_1] Type already exists in the mod (a same-named entry would silently patch it) | ERROR [EVENT_HZ_LODES_SURVEY_2] Type already exists in the mod (a same-named entry would s
+E13 GBEC on an ordinary building             PASS   WARN  [BUILDING_HZ_FIXTURE_BS_02] R9-E13 GlobalBuildingExtraCommerces (guide 5)
+K2 military production modifier              PASS   WARN  [BUILDING_HZ_FIXTURE_BS_02] R9-K2 iMilitaryProductionModifier +3 builds no ship (decision 21: UnitCombatProdModifiers for the ship unit combats,
+Z2 asteroid gate counts with the belt        PASS   no R9-Z2 line (as expected)
+Z2 Oort gate leaves the belt short           PASS   WARN  R9-Z2 line belt has 7 buildings; the guide says 8 (guide 6.7)
+BI2 a good made three times                  PASS   ERROR [BONUS_HZ_FIXTURE_FOAM] R9-BI2 made by 3 building(s); one or two (guide 6.3)
+BI3 a good nobody uses                       PASS   ERROR [BONUS_HZ_FIXTURE_FIBRE] R9-BI3 used by 0 other building(s) of the batch; at least two (guide 6.3)
+BI4 eight live makers                        PASS   ERROR R9-BI4 8 buildings make a live resource; at least ten (guide 6.3)
+BI1 good without _HZ_                        PASS   ERROR [BONUS_FIXTURE_FOAM] R9-BI1 a new good is BONUS_HZ_<NAME> (guide 6.3)
+BI3 bonus production modifier 8              PASS   ERROR [BUILDING_HZ_FIXTURE_BI_20] R9-BI3 BonusProductionModifiers +8; at most 5 (guide 6.3)
+E8 BH food 16                                PASS   ERROR R9-E8 flat food over the batch 121; at most 120 (guide 5, 6.6, 6.8)
+E9 BH third happiness per population         PASS   ERROR R9-E9 3 buildings with happiness per population (BUILDING_HZ_FIXTURE_BH_09, BUILDING_HZ_FIXTURE_BH_10, BUILDING_HZ_FIXTURE_BH_14); two (guide 5,
+W1 National Wonder in BX                     PASS   ERROR [BUILDING_HZ_FIXTURE_BX_03] R9-W1 class NW in a wonder batch (guide 6.9)
+W2 two wonders on one technology             PASS   ERROR [TECH_BIOMETRIC_WARFARE] R9-W2 2 wonders on TECH_BIOMETRIC_WARFARE: BUILDING_HZ_FIXTURE_BX_03, BUILDING_HZ_FIXTURE_BX_04 (guide 6.9)
+W3 fourteen wonders                          PASS   WARN  R9-W3 14 wonders; the target is 16 (one or two over is fine) (guide 6.9)
+C2 megastructure 1.4x                        PASS   WARN  [BUILDING_HZ_FIXTURE_BX_05] R9-C2 iCost 27255 above rule_WW 19470 (cost_col 100): accepted for a megastructure only (guide 5)
+C2 megastructure 1.6x                        PASS   ERROR [BUILDING_HZ_FIXTURE_BX_05] R9-C2 iCost 31155: a megastructure costs at most 1.5 x 19470 = 29205, ending in 55 (guide 5)
+S4 wonder without iAsset                     PASS   ERROR [BUILDING_HZ_FIXTURE_BX_05] R9-S4 <iAsset> is missing; 20 (guide 5)
+E9 third per-citizen wonder                  PASS   ERROR R9-E9 3 wonders with a per-citizen commerce (BUILDING_HZ_FIXTURE_BX_01, BUILDING_HZ_FIXTURE_BX_02, BUILDING_HZ_FIXTURE_BX_05); two (guide 5, 6.6
+A2 splash row missing                        PASS   ERROR [hz_fixture_bx_05] R9-A2 no splash row (for BUILDING_HZ_FIXTURE_BX_05) (guide 5, 7, 6.8)
+W6 wonder gated on Venus                     PASS   WARN  [BUILDING_HZ_FIXTURE_BX_06] R9-W6 gate TERRAIN_VENUS is not one of the terrains / features of guide 6.7: can an orbital city have it in reach? (
+M1 ungated wonder with one category          PASS   ERROR [BUILDING_HZ_FIXTURE_BX_06] R9-M1 a wonder with MAPCATEGORY_SOLAR_SYSTEM alone needs a terrain or feature gate (guide 2, 6.7, 6.9)
+R1 early reveal technology                   PASS   ERROR [BONUS_HZ_FIXTURE_LODE] R9-R1 <TechReveal> TECH_AGRICULTURE is not a late technology (guide 6.8)
+R2 Earth terrain                             PASS   ERROR [BONUS_HZ_FIXTURE_LODE] R9-R2 terrain TERRAIN_GRASSLAND is not a space terrain (TERRAIN_ORBIT, TERRAIN_CISLUNAR_SPACE, TERRAIN_INNER_SOLAR_SYSTE
+R3 plot food 2                               PASS   ERROR [BONUS_HZ_FIXTURE_LODE] R9-R3 plot food +2; at most 1 (guide 6.8)
+R4 art define missing                        PASS   ERROR [BONUS_HZ_FIXTURE_LODE] R9-R4 art define ART_DEF_BONUS_HZ_FIXTURE_LODE is not in the batch's *_CIV4ArtDefines_Bonus.xml (guide 6.8; ENGINE_FACTS
+R4 font index -50                            PASS   ERROR [ART_DEF_BONUS_HZ_FIXTURE_LODE] R9-R4 <FontButtonIndex> -50: own glyph in font row 13 (-100 ... -76; BR's cells -100 ... -87) or a shared live g
+R5 building without its resource             PASS   ERROR [BONUS_HZ_FIXTURE_LODE] R9-R5 0 building(s) need it; one per resource (guide 6.8)
+A2 glyph row missing                         PASS   ERROR [BONUS_HZ_FIXTURE_LODE] R9-A2 no glyph row for the resource (id containing "fixture_lode", e.g. hz_glyph_fixture_lode) (guide 5, 7, 6.8)
+R6 improvement without build                 PASS   ERROR [IMPROVEMENT_HZ_FIXTURE_RIG] R9-R6 no build makes it (guide 6.8, ROUND3_GUIDE (batch OT))
+R8 improvement food 3                        PASS   ERROR [IMPROVEMENT_HZ_FIXTURE_RIG] R9-R8 improvement food +3; 0 to 2 (guide 6.8; DECISIONS 11 Q-F)
+F3 merge of a non-space unit                 PASS   ERROR [UNIT_WORKER] R9-F3 merge entry for a unit that is not one of the space workers UNIT_SOLARSAIL_WORKER, UNIT_MAGSAIL_WORKER, UNIT_NANOWORKER (gui
+cases: 109 caught as expected, 2 not; correct fixtures FAIL; 387 s

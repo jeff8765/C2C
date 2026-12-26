@@ -1,0 +1,5 @@
+rebuilt12 recipe (2026-11-19): rebuilt11 + stranded memory
+base: the rebuilt11 state (engine/dll/rebuilt11/RECIPE.txt)
+then: python engine/apply_patches12stranded.py --src=<copy>/Sources   (sha1 ec7df2d30629e032d3311e2fe25647d5ee1aee66; copy in scripts/)
+build: bash content/r10/engine/dll/rebuilt8-rc3/build8.sh 12stranded (FinalRelease, incremental in scratchpad c2cbuild8core)
+result: see sha1.txt

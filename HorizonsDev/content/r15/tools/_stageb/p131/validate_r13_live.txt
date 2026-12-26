@@ -1,0 +1,73 @@
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+== DT\XML\GameText\Modules\Horizons\Horizons_DT_CIV4GameText.xml
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_ICE_AGE_PEDIA] R11-WORDS building pedia has 23 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_DROWNED_LAND_PEDIA] R11-WORDS building pedia has 20 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_SEEN_L2_PEDIA] R11-WORDS building pedia has 19 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_SEEN_L3_PEDIA] R11-WORDS building pedia has 19 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_EPOCH_L4_PEDIA] R11-WORDS building pedia has 22 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_SEEN_L4_PEDIA] R11-WORDS building pedia has 22 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_EPOCH_L6_PEDIA] R11-WORDS building pedia has 20 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_SEEN_L6_PEDIA] R11-WORDS building pedia has 20 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_SEEN_W_SAMALAS_PEDIA] R11-WORDS building pedia has 20 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_EPOCH_L7_PEDIA] R11-WORDS building pedia has 21 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_SEEN_L7_PEDIA] R11-WORDS building pedia has 21 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_SEEN_W_TAMBORA_PEDIA] R11-WORDS building pedia has 25 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_SEEN_L8_PEDIA] R11-WORDS building pedia has 17 words; PRIMER 5 wants 90-160
+  WARN  [TXT_KEY_EVENT_HZ_DT_LIVING_HELP] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_EVENT_HZ_DT_GENTLE_HELP] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_EVENT_HZ_DT_STILL_HELP] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_T0] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_T1] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_T2] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_T3] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_T4] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_T5] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_L1] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_L2] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_W_THERA] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_L3] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_L4] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_L5] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_L6] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_W_SAMALAS] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_L7] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_L7D] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_W_TAMBORA] text key is not referenced by any staged info file
+  WARN  [TXT_KEY_HZ_DT_STATE_L8] text key is not referenced by any staged info file
+
+---- summary ----
+files: 18  (BuildingArtInfo x1, BuildingInfo x3, EventInfo x3, EventTriggerInfo x3, HintInfo x1, NewConceptInfo x1, SpawnInfo x1, TEXT x4, TerrainInfo x1)
+new buildings: 35 (WW 16, NW 4, regular 15); events: 118; triggers: 56; text keys: 414
+other staged batches read for cross-batch references: 266 (0 Types, 20194 text keys)
+round 11: judged against the installed game (R11-BASE, hz_refs_r11_installed.json); 0 round-11 technologies (no plan or draft yet); batches DT DM FD DX YA; cut-off live column 34; 39 rules (validate_r11.py --rules)
+R11-CUT exemption X2 BUILDING_HZ_MARK_ICE_AGE (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_DROWNED_LAND (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_SEEN_L2 (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_SEEN_L3 (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_EPOCH_L4 (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_SEEN_L4 (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_EPOCH_L6 (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_SEEN_L6 (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_SEEN_W_SAMALAS (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_EPOCH_L7 (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_SEEN_L7 (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_SEEN_W_TAMBORA (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_SEEN_L8 (Horizons_DT_CIV4BuildingInfos.xml): iCost -1: event-only building
+round 11 note: R11-REINST 639 Types / text keys are defined by the INSTALLED copy of the same file (this batch as installed) - not counted as clashes
+part A: ERRORS 0, WARNINGS 34
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+ERRORS: 0  WARNINGS: 34
+round 13 note: R13-OVR EVENTTRIGGER_GLOBALWARMING: the live entry + <PythonCanDo>hzDeepTimeWarmingCanDo</PythonCanDo>
+round 13 note: R13-TERR ART_DEF_TERRAIN_HZ_SHELF: LayerOrder 17; live LayerOrders 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 30 31 50 53 54 55 56 60 61 65 70 71 100 160
+round 13 note: R13-SPAWN DT restates WA's SPAWN_HZ_WOOLLY_RHINOCEROS SPAWN_HZ_IRISH_ELK + TERRAIN_HZ_SHELF (current)
+round 13 note: R13-ICE / R13-STORY 66 cut-off lines not counted: FD entries gated by the Ice Age marker, triggers gated by a DT hook
+round 13 note: R13-MARK 13 marker buildings without a technology not counted
+round 13 note: 3 base lines on the restated core trigger not counted (R13-OVR judges it)
+round 13 note: 24 R11-F4 lines on the shared Types (terrain, markers) not counted
+round 13 note: 1 base lines on the module terrain art define not counted (loaded: CvXMLLoadUtilitySet.cpp 630; R13-TERR judges it)

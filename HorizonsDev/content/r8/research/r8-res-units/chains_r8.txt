@@ -1,0 +1,1118 @@
+era column ranges seen on live general units (min-max x):
+  PREHISTORIC 1-17
+  ANCIENT 19-32
+  CLASSICAL 34-41
+  MEDIEVAL 44-52
+  RENAISSANCE 54-65
+  INDUSTRIAL 67-76
+  ATOMIC 78-93
+  INFORMATION 95-109
+  NANOTECH 111-121
+  TRANSHUMAN 123-134
+  GALACTIC 136-149
+
+=== per combat class (general + pack, live): units by tech column; GAP = >= 12 columns to the next unit; END = last unit
+
+[AIR / DOOM] 10 units
+  x86   Ato  MRBM                                   ICBM           s0    c1600   -> 
+  x87   Ato  Tactical Nuke                          ICBM           s0    c1681   -> 
+  x90   Ato  Hydrogen Bomb                          ICBM           s0    c1843   -> 
+  x92   Ato  IRBM                                   ICBM           s0    c2006   -> 
+  x95   Inf  BBM                                    ICBM           s0    c2030   ->    <-- GAP 16 cols to Tactical Fusi
+  x111  Nan  Tactical Fusi                          ICBM           s0    c4056   -> 
+  x117  Nan  Peace Maker                            ICBM           s0    c5181   -> 
+  x120  Nan  Plague Bringer                         ICBM           s0    c5000   -> 
+  x126  Tra  Y.A.M.                                 ICBM           s0    c6200   -> 
+  x127  Tra  Fusion Nova                            ICBM           s0    c7381   -> 
+
+[AIR / JET_FIGHTERS] 7 units
+  x86   Ato  Early Jet Fighter                      DEFENSE_AIR    s0    c1150   -> F111_AARDVARK,F104_STARFIGHTER
+  x86   Ato  Jet Naval Fighter                      DEFENSE_AIR    s0    c1150   -> F18_HORNET
+  x88   Ato  Jet Fighter                            ATTACK_AIR     s0    c1060   -> JET_FIGHTER
+  x88   Ato  Jet Interceptor                        ATTACK_AIR     s0    c1150   -> STRIKE_FIGHTER
+  x92   Ato  F14 Tomcat                             DEFENSE_AIR    s0    c1500   -> F18_HORNET
+  x93   Ato  Modern Fighter                         DEFENSE_AIR    s0    c1500   -> MODERN_FIGHTER
+  x93   Ato  Modern Naval Fighter                   DEFENSE_AIR    s0    c1700   -> MODERN_FIGHTER
+
+[AIR / STEALTH] 6 units
+  x95   Inf  Stealth Fighter                        DEFENSE_AIR    s0    c1650   -> SCRAMJET
+  x95   Inf  Early Stealth Bomber                   DEFENSE_AIR    s0    c2120   -> STEALTH_BOMBER
+  x97   Inf  Stealth Bomber                         ATTACK_AIR     s0    c2406   -> ORBITAL_BOMBER
+  x97   Inf  Drone Tactical Bomber                  ATTACK_AIR     s0    c1925   -> 
+  x99   Inf  Stealth Interceptor                    ATTACK_AIR     s0    c1894   -> SCRAMJET   <-- GAP 13 cols to Hypersonic Fighter
+  x112  Nan  Hypersonic Fighter                     DEFENSE_AIR    s0    c3000   -> ORBITAL_FIGHTER
+
+[AIR / BOMBERS] 4 units
+  x81   Ato  A-Bomb                                 ICBM           s0    c1350   -> 
+  x85   Ato  Propeller Bomber                       ATTACK_AIR     s0    c1353   -> B52_BOMBER
+  x86   Ato  Jet Bomber                             ATTACK_AIR     s0    c1410   -> B1_LANCER
+  x92   Ato  Jet Tactical Bomber                    ATTACK_AIR     s0    c1700   -> UAV
+
+[AIR / MISSILE] 4 units
+  x81   Ato  V1 Missile                             MISSILE_AIR    s0    c811    -> GUIDED_MISSILE
+  x92   Ato  Biological Warfare Missile             MISSILE_AIR    s0    c1765   -> 
+  x92   Ato  Guided Missile                         MISSILE_AIR    s0    c2006   -> PRECISION_ATTACK_MISSILE   <-- GAP 16 cols to Precision Attack Missile
+  x108  Inf  Precision Attack Missile               MISSILE_AIR    s0    c2865   -> 
+
+[AIR / EARLY_FIGHTERS] 3 units
+  x78   Ato  Early Fighter                          DEFENSE_AIR    s0    c850    -> FIGHTER,P51_MUSTANG
+  x80   Ato  Propeller Fighter                      ATTACK_AIR     s0    c930    -> EARLYJET
+  x85   Ato  Propeller Naval Fighter                DEFENSE_AIR    s0    c1110   -> F4_PHANTOM
+
+[AIR / AIR_RECON] 3 units
+  x86   Ato  Recon Plane                            DEFENSE_AIR    s0    c1150   -> SR71
+  x87   Ato  Hypersonic Recon Plane                 DEFENSE_AIR    s0    c1140   -> DRONE
+  x97   Inf  Recon Drone                            DEFENSE_AIR    s0    c1635   -> 
+
+[AIR / BALLOON] 2 units
+  x79   Ato  Airship                                ATTACK_AIR     s0    c950    -> BOMBER
+  x79   Ato  Barrage Balloon                        DEFENSE_AIR    s0    c1000   -> P51_MUSTANG
+
+[AIR / ORBITAL_AIRCRAFT] 2 units
+  x120  Nan  Orbital Fighter                        DEFENSE_AIR    s0    c4000   -> 
+  x120  Nan  Orbital Bomber                         ATTACK_AIR     s0    c4900   -> 
+
+[AIR / SUPERSONIC_PLANES] 2 units
+  x93   Ato  Supersonic Bomber                      ATTACK_AIR     s0    c1850   -> STEALTH_BOMBER
+  x93   Ato  Modern Interceptor                     DEFENSE_AIR    s0    c1600   -> F22_RAPTOR
+
+[AIR / EARLY_BOMBERS] 2 units
+  x79   Ato  Seaplane                               DEFENSE_AIR    s0    c900    -> FIGHTER
+  x80   Ato  Propeller Tactical Bomber              ATTACK_AIR     s0    c1130   -> A10_BOMBER
+
+[IMMOBILE / ROBOT] 4 units
+  x112  Nan  Cislunar Infantry                      CITY_DEFENSE   s80   c4850   ->    <-- GAP 17 cols to Deep Space Infantry
+  x129  Tra  Deep Space Infantry                    CITY_DEFENSE   s150  c4850   -> 
+  x139  Ste  Worldship Defender                     CITY_DEFENSE   s130  c4850   -> 
+  x140  Ste  Swarm Guardian                         CITY_DEFENSE   s200  c5500   -> 
+
+[IMMOBILE / DOOM] 1 units
+  x87   Ato  ICBM                                   ICBM           s0    c1681   -> 
+
+[LAND / SIEGE] 39 units
+  x15   Pre  Log Ram                                ATTACK_CITY    s2    c82     -> BATTERING_RAM,NEANDERTHAL_LOG_RAM
+  x22   Anc  Battering Ram                          ATTACK_CITY    s4    c125    -> SIEGE_RAM   <-- GAP 13 cols to Oxybeles
+  x35   Cla  Oxybeles                               ATTACK_CITY    s6    c225    -> SCORPION
+  x35   Cla  Lithobolos                             ATTACK_CITY    s6    c225    -> CATAPULT
+  x37   Cla  Scorpion                               ATTACK_CITY    s7    c245    -> BALLISTA
+  x37   Cla  Mangonel                               ATTACK_CITY    s7    c245    -> SIEGE_ONAGER
+  x37   Cla  Carroballista                          ATTACK         s7    c245    -> WAR_WAGON
+  x39   Cla  Siege Ram                              ATTACK_CITY    s5    c240    -> BOMBARD
+  x39   Cla  Siege Tower                            ATTACK_CITY    s8    c250    -> BOMBARD
+  x39   Cla  Ballista                               ATTACK_CITY    s8    c250    -> HEAVY_BALLISTA
+  x39   Cla  Siege Onager                           ATTACK_CITY    s8    c250    -> TREBUCHET
+  x44   Med  Heavy Ballista                         ATTACK_CITY    s9    c300    -> FLAMING_ARROW
+  x44   Med  Trebuchet                              ATTACK_CITY    s9    c300    -> BOMBARD
+  x46   Med  Ancient Flamethrower                   CITY_SPECIAL   s12   c290    -> FLAMETHROWER
+  x54   Ren  Fire Arrow                             ATTACK_CITY    s11   c410    -> CULVERIN
+  x54   Ren  Bombard                                ATTACK_CITY    s11   c410    -> CANNON,GREAT_BOMBARD,FALCONET,CULVERIN
+  x55   Ren  Ribauldequin                           ATTACK_CITY    s15   c425    -> ORGAN_GUN
+  x55   Ren  Culverin                               ATTACK_CITY    s15   c425    -> LIGHT_ARTILLERY
+  x55   Ren  Falconet                               ATTACK_CITY    s15   c425    -> LIGHT_ARTILLERY
+  x61   Ren  Great Bombard                          ATTACK_CITY    s23   c495    -> MOTAR
+  x61   Ren  Organ Gun                              ATTACK_CITY    s20   c495    -> GATLING_GUN
+  x64   Ren  Heavy Cannon                           ATTACK_CITY    s25   c555    -> LIGHT_ARTILLERY
+  x65   Ren  Mortar                                 ATTACK_CITY    s26   c580    -> LIGHT_ARTILLERY
+  x72   Ind  Gatling Gun                            ATTACK_CITY    s25   c770    -> TRENCH_MACHINE_GUN
+  x75   Ind  Light Artillery                        ATTACK_CITY    s30   c830    -> ARTILLERY
+  x78   Ato  Trench Machine Gun                     CITY_SPECIAL   s35   c950    -> MACHINE_GUN,LIGHT_AA
+  x79   Ato  Machine Gun                            CITY_SPECIAL   s45   c1030   -> SAM_INFANTRY,MODERN_MACHINE_GUN
+  x79   Ato  Flamethrower                           CITY_SPECIAL   s37   c890    -> MODERN_FLAMETHROWER
+  x80   Ato  Artillery                              ATTACK_CITY    s40   c1030   -> MOBILE_ARTILLERY
+  x84   Ato  Modern Machine Gun                     CITY_SPECIAL   s55   c1180   -> UNMANNED_MACHINE_GUN
+  x86   Ato  Mobile Artillery                       ATTACK_CITY    s48   c1180   -> ROCKET_ARTILLERY
+  x91   Ato  Modern Flamethrower                    CITY_SPECIAL   s55   c1400   -> PLASMA_THROWER
+  x93   Ato  Rocket Artillery                       ATTACK_CITY    s65   c1700   -> NLOS_CANNON,HOVER_ARTILLERY   <-- GAP 14 cols to NLOS Cannon
+  x107  Inf  NLOS Cannon                            ATTACK_CITY    s90   c3294   -> LEVITATION_ARTILLERY,WALKER_ARTILLERY
+  x108  Inf  Unmanned Machine Gun                   CITY_SPECIAL   s110  c3438   -> 
+  x111  Nan  Hover Artillery                        ATTACK_CITY    s95   c3250   -> LEVITATION_ARTILLERY
+  x112  Nan  Plasmathrower                          CITY_SPECIAL   s85   c3045   -> 
+  x117  Nan  Walker Artillery                       ATTACK_CITY    s160  c5000   -> 
+  x120  Nan  Levitation Artillery                   ATTACK_CITY    s170  c4500   -> 
+
+[LAND / MOUNTED] 33 units
+  x17   Pre  Horseman                               ATTACK         s6    c90     -> MOUNTED_INFANTRY
+  x17   Pre  Elephant Rider                         ATTACK         s8    c95     -> WAR_ELEPHANT,NEANDERTHAL_ELEPHANT_RIDER
+  x17   Pre  Camel Rider                            ATTACK         s6    c90     -> CAMEL_KNIGHT
+  x23   Anc  Early Chariot                          ATTACK         s5    c120    -> CHARIOT,HORSE_ARCHER
+  x23   Anc  Chariot Archer                         ATTACK         s6    c120    -> HORSE_ARCHER
+  x30   Anc  Chariot                                ATTACK         s7    c155    -> CARROBALLISTA
+  x35   Cla  Mounted Infantry                       ATTACK         s8    c200    -> KNIGHT
+  x36   Cla  Horse Archer                           ATTACK         s8    c210    -> CUIRASSIER
+  x36   Cla  Light Cavalry                          ATTACK         s10   c210    -> CHIVALRY
+  x36   Cla  Camel Archer                           ATTACK         s7    c210    -> CAMEL_GUNNER
+  x36   Cla  Tower Elephant                         ATTACK         s11   c235    -> WAR_ELEPHANT
+  x37   Cla  Horse Crossbowman                      ATTACK         s9    c220    -> CUIRASSIER
+  x39   Cla  War Wagon                              ATTACK         s9    c215    -> SIEGE_WAGON
+  x39   Cla  Ballista Elephant                      ATTACK         s11   c240    -> BOMBARD_ELEPHANT
+  x49   Med  Heavy Cavalry                          ATTACK         s13   c310    -> CHIVALRY
+  x50   Med  Knight                                 ATTACK         s14   c320    -> CUIRASSIER
+  x50   Med  War Elephant                           ATTACK         s14   c340    -> BOMBARD_ELEPHANT
+  x50   Med  Camel Knight                           ATTACK         s12   c320    -> CAMEL_GUNNER
+  x51   Med  Ra Knight                              ATTACK         s17   c370    -> CUIRASSIER
+  x51   Med  Mailed Knight                          ATTACK         s14   c330    -> CUIRASSIER
+  x55   Ren  Siege Wagon                            ATTACK         s13   c360    -> ARMORED_CAR
+  x55   Ren  Cuirassier                             ATTACK         s16   c380    -> CARABINIER,LANCER
+  x55   Ren  Camel Cuirassier                       ATTACK         s14   c380    -> CAMEL_GUNNER
+  x58   Ren  Lancer                                 ATTACK         s18   c410    -> DRAGOON
+  x59   Ren  Dragoon                                ATTACK         s19   c425    -> CAVALRY
+  x59   Ren  Carabinier                             ATTACK         s21   c425    -> CAVALRY
+  x59   Ren  Bombard Elephant                       ATTACK         s22   c450    -> ELEPHANT_GUNNER
+  x65   Ren  Cavalry                                ATTACK         s27   c525    -> TRENCH_CAVALRY
+  x65   Ren  Camel Gunner                           ATTACK         s26   c525    -> AUTOGYRO,ARMORED_CAR
+  x65   Ren  Camel Cavalry                          ATTACK         s26   c525    -> CAMEL_TRENCH_CAVALRY
+  x67   Ind  Elephant Gunner                        ATTACK         s28   c600    -> EARLY_TANK
+  x78   Ato  Trench Cavalry                         ATTACK         s33   c860    -> AUTOGYRO,ARMORED_CAR
+  x78   Ato  Camel Trench Cavalry                   ATTACK         s32   c900    -> ARMORED_CAR,AUTOGYRO
+
+[LAND / MELEE] 32 units
+  x0    ?    Brute                                  ATTACK         s1    c4      -> CLUBMAN,NEANDERTHAL_BRUTE
+  x4    Pre  Clubman                                ATTACK         s2    c19     -> SPIKED_CLUBMAN,WOODEN_SPEARMAN,NEANDERTHAL
+  x7    Pre  Spiked Clubman                         ATTACK         s3    c31     -> STONE_AXEMAN,STONE_MACEMAN,NEANDERTHAL_WARRIOR
+  x9    Pre  Stone Maceman                          COUNTER        s4    c38     -> OBSIDIAN_MACEMAN,OBSIDIAN_SWORDSMAN,NEANDERTHAL_STONE_MACEMA
+  x9    Pre  Wood Spearman                          COUNTER        s3    c38     -> STONE_SPEARMAN,NEANDERTHAL_WOODEN_SPEARMAN
+  x10   Pre  Stone Axeman                           COUNTER        s4    c42     -> OBSIDIAN_AXEMAN,NEANDERTHAL_STONE_AGE_AXEMAN
+  x10   Pre  Stone Spearman                         COUNTER        s4    c43     -> OBSIDIAN_SPEARMAN,NEANDERTHAL_STONE_AGE_SPEARMAN
+  x13   Pre  Obsidian Maceman                       COUNTER        s5    c56     -> EARLY_MACEMAN,NEANDERTHAL_OBSIDIAN_MACEMAN
+  x13   Pre  Obsidian Axeman                        COUNTER        s5    c56     -> AXEMAN,NEANDERTHAL_OBSIDIAN_AXEMAN
+  x13   Pre  Obsidian Swordsman                     ATTACK_CITY    s6    c59     -> LIGHT_SWORDSMAN,NEANDERTHAL_OBSIDIAN_SWORDSMAN
+  x13   Pre  Obsidian Spearman                      COUNTER        s5    c56     -> SPEARMAN,NEANDERTHAL_OBSIDIAN_SPEARMAN
+  x23   Anc  Cartwright                             HEALER         s2    c105    -> SIEGE_ENGINEER
+  x24   Anc  Spearman                               COUNTER        s6    c110    -> PIKEMAN
+  x24   Anc  Sickle Swordsman                       ATTACK_CITY    s6    c120    -> LIGHT_SWORDSMAN
+  x30   Anc  Maceman                                COUNTER        s6    c140    -> MACEMAN
+  x30   Anc  Axeman                                 COUNTER        s7    c140    -> HEAVY_AXEMAN
+  x34   Cla  Light Swordsman                        ATTACK_CITY    s7    c170    -> SWORDSMAN
+  x34   Cla  Warlord Chief                          GENERAL        s10   c215    -> WARLORDII
+  x35   Cla  Siege Engineer                         HEALER         s4    c169    -> GEAR_MECHANIC
+  x39   Cla  Pikeman                                COUNTER        s7    c190    -> HEAVY_PIKEMAN
+  x44   Med  Flailman                               COUNTER        s10   c225    -> MUSKETMAN
+  x44   Med  Swordsman                              ATTACK_CITY    s10   c240    -> HEAVY_SWORDSMAN
+  x44   Med  Loki Fist                              COUNTER        s12   c300    -> MUSKETMAN
+  x47   Med  Warlord Captain                        GENERAL        s15   c335    -> WARLORDIII
+  x49   Med  Heavy Axeman                           COUNTER        s13   c260    -> MUSKETMAN
+  x49   Med  Heavy Swordsman                        ATTACK_CITY    s13   c275    -> MUSKETMAN
+  x49   Med  Heavy Pikeman                          COUNTER        s10   c259    -> MUSKETMAN
+  x49   Med  Shaolin Monk                           RESERVE        s12   c345    -> CITY_GUARD,AMBULANCE
+  x50   Med  Gear Mechanic                          HEALER         s7    c268    -> MACHINIST
+  x51   Med  Ra Fist                                ATTACK_CITY    s13   c330    -> MUSKETMAN
+  x56   Ren  Fanatic                                ATTACK_CITY    s15   c400    -> RIFLEMAN   <-- GAP 13 cols to Machinist
+  x69   Ind  Machinist                              HEALER         s10   c511    -> MECHANIC,AVIATION_TECHNICIAN
+
+[LAND / MISSIONARY] 30 units
+  x0    ?    Rabbi                                  MISSIONARY     s0    c110    -> 
+  x0    ?    Priest                                 MISSIONARY     s0    c110    -> 
+  x0    ?    Imam                                   MISSIONARY     s0    c110    -> 
+  x0    ?    Hindu Missionary                       MISSIONARY     s0    c110    -> 
+  x0    ?    Buddhist Missionary                    MISSIONARY     s0    c110    -> 
+  x0    ?    Gentleman                              MISSIONARY     s0    c110    -> 
+  x0    ?    Daoshi                                 MISSIONARY     s0    c110    -> 
+  x0    ?    Oracle                                 MISSIONARY     s0    c110    -> 
+  x0    ?    Magi                                   MISSIONARY     s0    c110    -> 
+  x0    ?    Scribe                                 MISSIONARY     s0    c110    -> 
+  x0    ?    Tlenamacac                             MISSIONARY     s0    c110    -> 
+  x0    ?    Andean Missionary                      MISSIONARY     s0    c110    -> 
+  x0    ?    Druidic Missionary                     MISSIONARY     s0    c110    -> 
+  x0    ?    Tengri Shaman                          MISSIONARY     s0    c110    -> 
+  x0    ?    Houngan                                MISSIONARY     s0    c110    -> 
+  x0    ?    Yoruba Missionary                      MISSIONARY     s0    c110    -> 
+  x0    ?    Laibon                                 MISSIONARY     s0    c110    -> 
+  x0    ?    Zerca                                  MISSIONARY     s0    c110    -> 
+  x0    ?    Scientology Missionary                 MISSIONARY     s0    c110    -> 
+  x0    ?    Shamanistic Missionary                 MISSIONARY     s0    c110    -> 
+  x0    ?    Kannushi                               MISSIONARY     s0    c110    -> 
+  x0    ?    Sikh Missionary                        MISSIONARY     s0    c110    -> 
+  x0    ?    Jain Missionary                        MISSIONARY     s0    c110    -> 
+  x0    ?    Mesopotamic Missionary                 MISSIONARY     s0    c110    -> 
+  x0    ?    Mormon Elders                          MISSIONARY     s0    c110    -> 
+  x0    ?    Asatru Missionary                      MISSIONARY     s0    c110    -> 
+  x0    ?    Baha'i Missionary                      MISSIONARY     s0    c110    -> 
+  x0    ?    Canaanite Missionary                   MISSIONARY     s0    c110    -> 
+  x0    ?    Cao Dai Missionary                     MISSIONARY     s0    c110    ->    <-- GAP 45 cols to Inquisitor
+  x45   Med  Inquisitor                             MERCHANT       s0    c233    -> 
+
+[LAND / GUN] 26 units
+  x55   Ren  Arquebusier                            ATTACK         s15   c320    -> MUSKETMAN
+  x55   Ren  Warlord Corporal                       GENERAL        s25   c425    -> WARLORDIV
+  x58   Ren  Musketman                              ATTACK         s20   c342    -> RIFLEMAN
+  x63   Ren  Rifleman                               CITY_DEFENSE   s26   c402    -> TRENCH_INFANTRY
+  x67   Ind  Warlord Colonel                        GENERAL        s40   c630    -> WARLORDV
+  x67   Ind  Bolt-Action Rifleman                   CITY_DEFENSE   s28   c560    -> TRENCH_INFANTRY
+  x75   Ind  Mechanic                               HEALER         s15   c623    -> MOTORPOOL
+  x78   Ato  Trench Infantry                        CITY_DEFENSE   s30   c715    -> INFANTRY
+  x78   Ato  Aviation Technician                    HEALER         s10   c760    -> FLIGHT_TECHNICIAN
+  x79   Ato  Infantry                               CITY_DEFENSE   s34   c990    -> MODERN_INFANTRY,MARINE,PARATROOPER
+  x80   Ato  Mountain Infantry                      CITY_DEFENSE   s32   c1000   -> MODERN_INFANTRY
+  x81   Ato  Marine                                 ATTACK         s39   c975    -> MODERN_MARINE
+  x82   Ato  Warlord Commander                      GENERAL        s60   c1150   -> WARLORDVI
+  x84   Ato  Modern Infantry                        CITY_DEFENSE   s50   c1180   -> TESLA_INFANTRY,EXOARMORED_INFANTRY,CHROME_INFANTRY
+  x85   Ato  Paratrooper                            PARADROP       s50   c1230   -> MODERN_PARATROOPER
+  x85   Ato  Flight Technician                      HEALER         s15   c980    -> JET_TECHNICIAN
+  x86   Ato  Jet Technician                         HEALER         s20   c1020   -> ASTRONAUTIC_TECHNICIAN
+  x88   Ato  Programmer                             PROPERTY_CONTR s10   c1200   -> SOFTWARE_DEVELOPER
+  x90   Ato  Modern Paratrooper                     PARADROP       s58   c1475   -> DROPSHIP
+  x90   Ato  Astronautic Technician                 HEALER         s25   c1180   -> 
+  x91   Ato  Software Developer                     PROPERTY_CONTR s15   c1540   -> HACKER
+  x93   Ato  Modern Marine                          ATTACK         s55   c1500   -> HITECH_MARINE
+  x97   Inf  Networked Infantry                     CITY_DEFENSE   s66   c1900   -> EXOARMORED_INFANTRY
+  x108  Inf  Warlord General                        GENERAL        s90   c3000   -> WARLORDVII   <-- GAP 21 cols to Warlord Marshal
+  x129  Tra  Warlord Marshal                        GENERAL        s120  c5000   -> WARLORDVIII   <-- GAP 17 cols to Warlord Overlord
+  x146  Ste  Warlord Overlord                       GENERAL        s160  c10617  -> 
+
+[LAND / SPACE_WORKER] 26 units
+  x88   Ato  Satellite                              WORKER         s0    c1762   -> 
+  x93   Ato  Space Shuttle                          WORKER         s0    c2106   -> HEAVY_ROCKET
+  x95   Inf  Interplanetary Probe                   WORKER         s0    c2306   -> 
+  x98   Inf  Solar Sail Worker                      WORKER         s0    c2506   -> 
+  x104  Inf  Heavy Rocket                           WORKER         s0    c3006   -> 
+  x111  Nan  Construction Ship                      WORKER         s0    c2435   -> 
+  x111  Nan  Cislunar Workship                      WORKER         s0    c1000   -> 
+  x112  Nan  Space Work Crew                        WORKER         s0    c4231   -> 
+  x112  Nan  Lunar Bulldozer                        WORKER         s20   c1700   -> 
+  x115  Nan  Magsail Worker                         WORKER         s0    c4756   -> 
+  x117  Nan  Martian Worker                         WORKER         s0    c1500   -> 
+  x117  Nan  Venus Worker                           WORKER         s0    c1500   -> 
+  x119  Nan  Lunar Worker                           WORKER         s0    c2000   -> 
+  x123  Tra  Cybernetic Work Crew                   WORKER         s0    c5500   -> 
+  x123  Tra  Captured Asteroid                      WORKER         s0    c2000   -> 
+  x126  Tra  Solar Workship                         WORKER         s0    c2000   -> 
+  x128  Tra  Transhuman Work Crew                   WORKER         s0    c6000   -> 
+  x129  Tra  Captured Comet                         WORKER         s0    c2000   -> 
+  x134  Tra  Nanoworker                             WORKER         s0    c5000   -> 
+  x143  Ste  Bracewell Probe                        WORKER         s0    c5000   -> 
+  x144  Ste  Posthuman Work Crew                    WORKER         s0    c8817   -> 
+  x147  Ste  Cosmic Worker                          WORKER         s0    c5000   -> 
+  x147  Ste  Cosmic Work Crew                       WORKER         s0    c12342  -> 
+  x149  Ste  Shapeshifting Work Crew                WORKER         s0    c14817  -> 
+  x149  Ste  Hyperintelligent Work Crew             WORKER         s0    c18267  -> 
+  x149  Ste  Energy Swarm                           WORKER         s0    c7500   -> 
+
+[LAND / SETTLER] 24 units
+  x0    ?    Ancestral Band                         SETTLE         s1    c0      -> TRIBE   <-- GAP 13 cols to Tribe
+  x13   Pre  Tribe                                  SETTLE         s0    c0      -> SETTLER
+  x19   Anc  Settler                                SETTLE         s0    c0      -> COLONIST   <-- GAP 17 cols to Immigrant
+  x36   Cla  Immigrant                              CITY_SPECIAL   s0    c235    ->    <-- GAP 20 cols to Colonist
+  x56   Ren  Colonist                               SETTLE         s0    c0      -> PIONEER
+  x67   Ind  Pioneer                                SETTLE         s0    c0      -> AIRSETTLER   <-- GAP 19 cols to Aircraft Settler
+  x86   Ato  Aircraft Settler                       SETTLE         s0    c0      ->    <-- GAP 25 cols to Cislunar Settler
+  x111  Nan  Cislunar Settler                       SETTLE         s0    c2435   -> 
+  x112  Nan  Lunar Settler                          SETTLE         s0    c2540   -> 
+  x113  Nan  Planetary Settler                      SETTLE         s0    c2645   -> 
+  x115  Nan  Martian Settler                        SETTLE         s0    c4850   -> 
+  x115  Nan  Venus Settler                          SETTLE         s0    c3000   -> 
+  x123  Tra  Deep Space Settler                     SETTLE         s0    c4850   -> 
+  x123  Tra  Emigrant Liner                         MERCHANT       s0    c7000   -> 
+  x127  Tra  Habitat Seedship                       SETTLE         s0    c9000   -> 
+  x136  Ste  Colony Ark                             SETTLE         s0    c16000  -> 
+  x138  Ste  Exodus Fleet                           MERCHANT       s0    c20000  -> 
+  x139  Ste  Worldship Alpha Centauri               MERCHANT       s0    c16000  -> 
+  x139  Ste  Worldship Barnard's Star               MERCHANT       s0    c26000  -> 
+  x140  Ste  Worldship Epsilon Eridani              MERCHANT       s0    c36000  -> 
+  x143  Ste  Worldship Ross 128                     MERCHANT       s0    c46000  -> 
+  x144  Ste  Worldship Tau Ceti                     MERCHANT       s0    c56000  -> 
+  x145  Ste  Worldship Teegarden's Star             MERCHANT       s0    c66000  -> 
+  x145  Ste  Swarm Seeder                           SETTLE         s0    c28000  -> 
+
+[LAND / EXECUTIVE] 23 units
+  x0    ?    Cereal Mills Executive                 MISSIONARY     s0    c275    -> 
+  x0    ?    Sid's Sushi Executive                  MISSIONARY     s0    c275    -> 
+  x0    ?    Std Ethanol Executive                  MISSIONARY     s0    c275    -> 
+  x0    ?    CreateCon Executive                    MISSIONARY     s0    c275    -> 
+  x0    ?    Mining Inc Executive                   MISSIONARY     s0    c275    -> 
+  x0    ?    AlumCo Executive                       MISSIONARY     s0    c275    -> 
+  x0    ?    Civ Jewels Executive                   MISSIONARY     s0    c275    -> 
+  x0    ?    Adventure Executive                    MISSIONARY     s0    c275    -> 
+  x0    ?    Bullseye Executive                     MISSIONARY     s0    c275    -> 
+  x0    ?    Burgerworld Executive                  MISSIONARY     s0    c275    -> 
+  x0    ?    Emperors Clothing Executive            MISSIONARY     s0    c275    -> 
+  x0    ?    East West Traders Executive            MISSIONARY     s0    c275    -> 
+  x0    ?    Fashion Executive                      MISSIONARY     s0    c275    -> 
+  x0    ?    MallWart Executive                     MISSIONARY     s0    c275    -> 
+  x0    ?    Mapster Executive                      MISSIONARY     s0    c275    -> 
+  x0    ?    Big McDowells Executive                MISSIONARY     s0    c275    -> 
+  x0    ?    MileHigh Executive                     MISSIONARY     s0    c275    -> 
+  x0    ?    Mobby Meats Executive                  MISSIONARY     s0    c275    -> 
+  x0    ?    MoonBean Coffee Executive              MISSIONARY     s0    c275    -> 
+  x0    ?    Red Curtains Executive                 MISSIONARY     s0    c275    -> 
+  x0    ?    Safari Hunters Executive               MISSIONARY     s0    c275    -> 
+  x0    ?    Ultimate Soldiers Executive            MISSIONARY     s0    c275    -> 
+  x0    ?    Wonka Confectioneries Executive        MISSIONARY     s0    c275    -> 
+
+[LAND / HEALTH_CARE] 20 units
+  x3    Pre  Wise Woman                             PROPERTY_CONTR s1    c18     -> HEALER,SHEPHERD,NEANDERTHAL_WISE_WOMAN
+  x9    Pre  Healer                                 PROPERTY_CONTR s2    c45     -> MEDICINE_MAN,NEANDERTHAL_HEALER
+  x14   Pre  Bonesetter                             PROPERTY_CONTR s2    c60     -> MEDICINE_MAN
+  x15   Pre  Shepherd                               HEALER         s2    c65     -> VET,NEANDERTHAL_SHEPHERD
+  x25   Anc  Medicine Man                           PROPERTY_CONTR s3    c138    -> APOTHECARY
+  x30   Anc  Veterinarian                           HEALER         s4    c140    -> FIELD_VET
+  x37   Cla  Apothecary                             PROPERTY_CONTR s5    c220    -> DR
+  x44   Med  Monk                                   RESERVE        s9    c270    -> AMBULANCE,MECHANIC
+  x49   Med  Doctor                                 PROPERTY_CONTR s7    c310    -> SURGEON
+  x56   Ren  Field Veterinarian                     HEALER         s7    c330    -> MEDICAL_VET
+  x63   Ren  Surgeon                                PROPERTY_CONTR s9    c480    -> MEDIC
+  x72   Ind  Medical Veterinarian                   HEALER         s10   c578    -> AMBULANCE
+  x72   Ind  Medic                                  PROPERTY_CONTR s10   c595    -> AMBULANCE,MEDICAL_LAB_TECH
+  x75   Ind  Ambulance (WWI)                        PROPERTY_CONTR s15   c750    -> AMBULANCE_II
+  x82   Ato  Ambulance (WWII)                       PROPERTY_CONTR s25   c1025   -> MEDEVAC_DROPSHIP
+  x86   Ato  Medevac Helicopter                     PROPERTY_CONTR s40   c1150   -> MODERN_MEDIVAC
+  x90   Ato  Modern Medevac Helicopter              PROPERTY_CONTR s60   c1330   -> MEDEVAC_DROPSHIP
+  x101  Inf  Epidemic Response Team                 PROPERTY_CONTR s20   c1650   -> MEDICAL_LAB_TECH
+  x111  Nan  Medical Lab Technician                 PROPERTY_CONTR s70   c2600   -> 
+  x119  Nan  Medevac Dropship                       PROPERTY_CONTR s90   c3900   -> 
+
+[LAND / ROBOT] 17 units
+  x102  Inf  Walker Robot                           ATTACK         s85   c2406   -> ASSAULT_DROID,SCOUT_MECH,AUTOM_INFANTRY
+  x109  Inf  Scout Droid                            ATTACK         s90   c2985   -> 
+  x113  Nan  Automated Infantry                     CITY_DEFENSE   s110  c3200   -> WARBOT_INFANTRY
+  x113  Nan  Lunar Infantry                         CITY_DEFENSE   s90   c4850   -> 
+  x116  Nan  Warbot Infantry                        CITY_DEFENSE   s120  c3600   -> DROID_INFANTRY
+  x116  Nan  Assault Droid                          ATTACK         s130  c4800   -> SIEGE_DROID,WALKER_ARTILLERY
+  x117  Nan  Droid Infantry                         CITY_DEFENSE   s130  c3700   -> ANDROID_INFANTRY
+  x117  Nan  Siege Droid                            ATTACK_CITY    s195  c5000   -> 
+  x119  Nan  Android Infantry                       CITY_DEFENSE   s140  c3900   -> CYBORG,SENTROID_INFANTRY
+  x119  Nan  Robotic Imperial Guard                 CITY_DEFENSE   s200  c5393   -> 
+  x119  Nan  Martian Infantry                       CITY_DEFENSE   s110  c4850   -> 
+  x119  Nan  Venus Infantry                         CITY_DEFENSE   s110  c4850   -> 
+  x124  Tra  Sentroid Infantry                      CITY_DEFENSE   s220  c4700   -> ANTHROID_INFANTRY
+  x124  Tra  Planetary Infantry                     CITY_DEFENSE   s130  c4850   -> 
+  x127  Tra  Titan Infantry                         CITY_DEFENSE   s140  c4850   -> 
+  x128  Tra  Anthroid Infantry                      CITY_DEFENSE   s230  c5500   -> HITECH_ROBOT
+  x131  Tra  Hi-Tech Robot                          ATTACK_CITY    s290  c8300   -> 
+
+[LAND / LAW_ENFORCEMENT] 17 units
+  x3    Pre  Watcher                                PROPERTY_CONTR s2    c18     -> ENFORCERS,NEANDERTHAL_WATCHER
+  x9    Pre  Enforcers                              PROPERTY_CONTR s3    c40     -> TOWN_WATCHMEN,NEANDERTHAL_ENFORCER   <-- GAP 19 cols to Town Watchmen
+  x28   Anc  Town Watchmen                          PROPERTY_CONTR s5    c150    -> PATROLS
+  x36   Cla  Patrols                                PROPERTY_CONTR s8    c210    -> GUARD
+  x45   Med  Early Imperial Guard                   CITY_DEFENSE   s18   c387    -> REN_IMP_GUARD
+  x51   Med  Guard                                  PROPERTY_CONTR s12   c330    -> CITY_GUARD
+  x58   Ren  Renaissance Imperial Guard             CITY_DEFENSE   s30   c568    -> MODERN_IMP_GUARD
+  x58   Ren  Marshal                                PROPERTY_CONTR s17   c410    -> SHERIFF
+  x67   Ind  Sheriff                                PROPERTY_CONTR s23   c565    -> RIOTPOLICE
+  x73   Ind  Police Squad                           PROPERTY_CONTR s40   c720    -> POLICE_APC
+  x76   Ind  Police Car                             PROPERTY_CONTR s30   c780    -> POLICE_MECH
+  x79   Ato  Modern Imperial Guard                  CITY_DEFENSE   s60   c1237   -> ROBOT_IMP_GUARD
+  x81   Ato  Police APC                             PROPERTY_CONTR s60   c975    -> SWAT_TEAM
+  x86   Ato  Police Helicopter                      PROPERTY_CONTR s40   c1150   -> POLICE_MECH
+  x95   Inf  SWAT Team                              PROPERTY_CONTR s100  c1825   -> POLICE_MECH   <-- GAP 14 cols to Police Mech
+  x109  Inf  Police Mech                            PROPERTY_CONTR s150  c3580   ->    <-- GAP 20 cols to Sentinel
+  x129  Tra  Sentinel                               PROPERTY_CONTR s220  c7000   -> 
+
+[LAND / WORKER] 17 units
+  x0    ?    Entranced Worker                       WORKER         s0    c250    -> WORKER_INDUSTRIAL
+  x2    Pre  Gatherer                               WORKER         s0    c12     -> WORKER   <-- GAP 17 cols to Worker
+  x19   Anc  Worker                                 WORKER         s0    c90     -> WORKMAMMOTH
+  x25   Anc  Dog Worker                             WORKER         s0    c120    -> WORKER_INDUSTRIAL
+  x25   Anc  Buffalo Worker                         WORKER         s0    c135    -> WORKER_INDUSTRIAL
+  x25   Anc  Work Mule                              WORKER         s0    c150    -> WORKER_INDUSTRIAL
+  x25   Anc  Elephant Worker                        WORKER         s0    c165    -> WORKER_INDUSTRIAL
+  x25   Anc  Llama Worker                           WORKER         s0    c150    -> WORKER_INDUSTRIAL
+  x25   Anc  Camel Worker                           WORKER         s0    c140    -> WORKER_INDUSTRIAL   <-- GAP 14 cols to Hydraulic Engineers
+  x39   Cla  Hydraulic Engineers                    WORKER         s0    c250    -> WORKER_INDUSTRIAL   <-- GAP 30 cols to Park Ranger
+  x69   Ind  Park Ranger                            WORKER         s10   c545    -> ECOLOGIST
+  x71   Ind  Industrial Era Worker                  WORKER         s0    c600    -> WORKER_MODERN
+  x75   Ind  Bulldozer                              WORKER         s20   c800    -> CLONES
+  x82   Ato  Modern Era Worker                      WORKER         s0    c848    -> CLONES
+  x87   Ato  Ecologist                              WORKER         s15   c1075   ->    <-- GAP 26 cols to Clones
+  x113  Nan  Clones                                 WORKER         s0    c2800   -> WORKER_ANDROID
+  x121  Nan  Android Servitor                       WORKER         s0    c3500   -> 
+
+[LAND / ENTERTAINER] 15 units
+  x3    Pre  Story Teller                           PROPERTY_CONTR s0    c16     -> BARD   <-- GAP 12 cols to Bone-Flute Band
+  x15   Pre  Bone-Flute Band                        MERCHANT       s0    c60     -> HZ_EPIC_SINGERS
+  x21   Anc  Epic Singers                           MERCHANT       s0    c90     -> HZ_THESPIAN_WAGON
+  x21   Anc  Lyrist                                 PROPERTY_CONTR s0    c80     -> BARD
+  x32   Anc  Bard                                   PROPERTY_CONTR s0    c151    -> ENTERTAINER
+  x41   Cla  Thespian Wagon                         MERCHANT       s0    c200    -> HZ_TROUBADOURS
+  x47   Med  Entertainer                            PROPERTY_CONTR s0    c250    -> CELEBRITY
+  x51   Med  Troubadours                            MERCHANT       s0    c360    -> HZ_COMMEDIA_TROUPE
+  x55   Ren  Commedia Troupe                        MERCHANT       s0    c410    -> HZ_CIRCUS_CARAVAN   <-- GAP 12 cols to Circus Caravan
+  x67   Ind  Circus Caravan                         MERCHANT       s0    c620    -> HZ_TOURING_BAND
+  x69   Ind  Vaudeville Troupe                      PROPERTY_CONTR s0    c540    -> CELEBRITY   <-- GAP 14 cols to Touring Band
+  x83   Ato  Touring Band                           MERCHANT       s0    c1050   -> HZ_HOLOGRAM_REVUE
+  x84   Ato  Celebrity                              PROPERTY_CONTR s0    c886    ->    <-- GAP 29 cols to Hologram Revue
+  x113  Nan  Hologram Revue                         MERCHANT       s0    c3000   ->    <-- GAP 12 cols to Zero-G Acrobats
+  x125  Tra  Zero-G Acrobats                        MERCHANT       s0    c5600   -> 
+
+[LAND / CRIMINAL] 14 units
+  x3    Pre  Exile                                  INFILTRATOR    s2    c17     -> THIEF
+  x9    Pre  Thief                                  INFILTRATOR    s3    c43     -> ROGUE
+  x14   Pre  Rogue                                  INFILTRATOR    s4    c68     -> BURGLAR   <-- GAP 16 cols to Burglar
+  x30   Anc  Burglar                                INFILTRATOR    s5    c155    -> ASSASSIN   <-- GAP 17 cols to Cutthroat
+  x47   Med  Cutthroat                              PILLAGE        s12   c330    -> SCOUNDREL,PARTISAN
+  x55   Ren  Scoundrel                              INFILTRATOR    s17   c360    -> GUNFIGHTER,OUTLAW   <-- GAP 12 cols to Gunfighter
+  x67   Ind  Gunfighter                             INFILTRATOR    s23   c535    -> THUG
+  x72   Ind  Thug                                   INFILTRATOR    s30   c600    -> STREET_GANG
+  x75   Ind  Mobster Car                            INFILTRATOR    s40   c700    -> ROBBER
+  x80   Ato  Robber                                 INFILTRATOR    s50   c875    -> TECHNARCHIST
+  x84   Ato  Biker Gang                             INFILTRATOR    s60   c1000   -> TECHNARCHIST
+  x93   Ato  Street Gang                            INFILTRATOR    s70   c1430   -> TECHNARCHIST
+  x98   Inf  Hacker                                 INFILTRATOR    s50   c2005   -> TECHNARCHIST   <-- GAP 29 cols to Technarchist
+  x127  Tra  Technarchist                           INFILTRATOR    s150  c5000   -> 
+
+[LAND / TRADE] 13 units
+  x11   Pre  Food Merchant                          MERCHANT       s2    c47     -> FOOD_CARAVAN
+  x11   Pre  Supply Merchant                        MERCHANT       s2    c47     -> TRADE_CARAVAN   <-- GAP 14 cols to Food Caravan
+  x25   Anc  Food Caravan                           MERCHANT       s2    c115    -> FOOD_SUPPLY_TRAIN
+  x25   Anc  Supply Caravan                         MERCHANT       s2    c115    -> SUPPLY_TRAIN   <-- GAP 19 cols to Food Train
+  x44   Med  Food Train                             MERCHANT       s3    c240    -> FOOD_FREIGHT
+  x44   Med  Supply Train                           MERCHANT       s3    c240    -> FREIGHT   <-- GAP 31 cols to Food Freight
+  x75   Ind  Food Freight                           MERCHANT       s5    c660    -> 
+  x75   Ind  Supply Freight                         MERCHANT       s5    c660    -> 
+  x86   Ato  Air Freighter                          MERCHANT       s5    c950    ->    <-- GAP 28 cols to Cargo Tug
+  x114  Nan  Cargo Tug                              MERCHANT       s0    c3000   -> 
+  x123  Tra  Bulk Freighter                         MERCHANT       s0    c5500   -> 
+  x124  Tra  Volatiles Tanker                       MERCHANT       s0    c2000   ->    <-- GAP 14 cols to Torch Freighter
+  x138  Ste  Torch Freighter                        MERCHANT       s0    c9000   -> 
+
+[LAND / RECON] 11 units
+  x1    Pre  Wanderer                               EXPLORE        s1    c8      -> SCOUT,CHASER,NEANDERTHAL_WANDERER
+  x3    Pre  Scout                                  EXPLORE        s2    c15     -> GUIDE,NEANDERTHAL_SCOUT   <-- GAP 13 cols to Pack Llama
+  x16   Pre  Pack Llama                             EXPLORE        s4    c70     -> ADVENTURER
+  x23   Anc  Guide                                  EXPLORE        s4    c105    -> EXPLORER
+  x25   Anc  Pack Mule                              EXPLORE        s4    c115    -> ADVENTURER
+  x35   Cla  Explorer                               EXPLORE        s6    c170    -> ADVENTURER   <-- GAP 17 cols to Adventurer
+  x52   Med  Adventurer                             EXPLORE        s9    c285    -> MOTORCYCLE
+  x62   Ren  Survey Party                           EXPLORE        s12   c400    -> MOTORCYCLE   <-- GAP 13 cols to Motorcycle
+  x75   Ind  Motorcycle                             EXPLORE        s18   c630    -> UNMANNED_TRIKE   <-- GAP 17 cols to Lunar Rover
+  x92   Ato  Lunar Rover                            EXPLORE        s30   c2006   ->    <-- GAP 16 cols to Unmanned Trike
+  x108  Inf  Unmanned Trike                         EXPLORE        s50   c2150   -> 
+
+[LAND / HITECH] 11 units
+  x107  Inf  Powered Exoskeleton Infantry           CITY_DEFENSE   s90   c2865   -> POWER_ARMORED_INFANTRY,CYBORG
+  x107  Inf  Hi-Tech Marine                         ATTACK         s90   c2745   -> POWER_ARMORED_INFANTRY
+  x108  Inf  ACV                                    EXPLORE        s80   c2865   -> 
+  x108  Inf  Hi-Tech APC                            CITY_DEFENSE   s100  c2865   -> SHOCKWAVE_APC
+  x108  Inf  ACV SAM                                COUNTER        s100  c2580   -> SPACE_SAM_INFANTRY
+  x111  Nan  Special Infantry                       CITY_DEFENSE   s110  c2900   -> SENTINEL,FERAL
+  x114  Nan  Shockwave APC                          CITY_DEFENSE   s140  c3600   -> 
+  x116  Nan  Tesla Infantry                         ATTACK_CITY    s100  c3000   -> 
+  x117  Nan  EMP SAM Infantry                       COUNTER        s145  c3500   -> 
+  x119  Nan  Systems Analyst                        PROPERTY_CONTR s20   c3700   -> 
+  x121  Nan  Cyborg                                 COUNTER        s200  c4700   -> ANTHROID_INFANTRY,FERAL
+
+[LAND / HELICOPTER] 10 units
+  x80   Ato  Autogyro                               ATTACK         s40   c1030   -> GUNSHIP
+  x86   Ato  Attack Helicopter                      ATTACK         s58   c1280   -> AH64_GUNSHIP
+  x90   Ato  Helicopter Gunship                     ATTACK         s85   c1475   -> STEALTH_CHOPPER
+  x95   Inf  Stealth Gunship                        ATTACK         s100  c1845   -> HYBRID_GUNSHIP,UNMANNED_HELICOPTER
+  x101  Inf  Replication Mechanic                   HEALER         s40   c1654   -> 
+  x108  Inf  Hybrid Gunship                         ATTACK         s115  c2865   -> DROPSHIP
+  x108  Inf  Drone Helicopter                       ATTACK         s110  c2865   -> DROID_HELICOPTER
+  x119  Nan  Dropship                               PARADROP       s150  c4300   -> 
+  x119  Nan  Droid Helicopter                       ATTACK         s155  c4300   -> 
+  x119  Nan  Service Droid                          HEALER         s60   c4315   -> NANITE_REPAIR_CLOUD
+
+[LAND / STRIKE_TEAM] 10 units
+  x14   Pre  Ambusher                               ATTACK         s3    c92     -> STALKERS
+  x23   Anc  Stalkers                               ATTACK         s5    c160    -> ASSASSIN   <-- GAP 12 cols to Assassin
+  x35   Cla  Assassin                               PILLAGE        s8    c260    -> CUTTHROAT,SHARPSHOOTER
+  x45   Med  Hashishin                              PILLAGE        s12   c387    -> SHARPSHOOTER,SCOUNDREL
+  x55   Ren  Sharpshooter                           ATTACK         s17   c490    -> SNIPER   <-- GAP 12 cols to Sniper
+  x67   Ind  Sniper                                 ATTACK         s23   c725    -> MSNIPER   <-- GAP 13 cols to Guerrilla
+  x80   Ato  Guerrilla                              PILLAGE        s60   c1250   -> MSNIPER
+  x88   Ato  Modern Sniper                          ATTACK         s70   c1410   -> HTSNIPER
+  x88   Ato  Special Forces                         ATTACK         s75   c1620   -> HTSNIPER,SPECIAL_INFANTRY   <-- GAP 29 cols to High Tech Sniper
+  x117  Nan  High Tech Sniper                       ATTACK         s150  c4750   -> 
+
+[LAND / TRACKED] 9 units
+  x80   Ato  Early Tank                             ATTACK         s36   c1000   -> LIGHT_TANK,TANK
+  x81   Ato  Light Tank                             ATTACK         s40   c1100   -> ARMOR_M60
+  x81   Ato  Medium Tank                            ATTACK         s50   c1200   -> ARMOR_M60
+  x81   Ato  Heavy Tank                             ATTACK         s60   c1300   -> ARMOR_M60
+  x87   Ato  Main Battle Tank                       ATTACK         s72   c1345   -> MODERN_ARMOR
+  x93   Ato  Modern Armor                           ATTACK         s105  c1700   -> HEAVY_ARMOR,THERMOBARIC_TANK,DROID_TANK
+  x93   Ato  Modern APC                             CITY_DEFENSE   s70   c1605   -> FUTURE_APC
+  x98   Inf  Thermobaric Tank                       ATTACK         s120  c2008   -> STEALTH_ARMOR   <-- GAP 21 cols to Droid Tank
+  x119  Nan  Droid Tank                             ATTACK         s140  c4300   -> 
+
+[LAND / HUNTER] 8 units
+  x4    Pre  Chaser                                 HUNTER         s1    c21     -> TRACKER,NEANDERTHAL_CHASER
+  x8    Pre  Tracker                                HUNTER         s2    c38     -> HUNTER,NEANDERTHAL_TRACKER
+  x13   Pre  Hunter                                 HUNTER         s3    c63     -> RANGER,NEANDERTHAL_HUNTER
+  x16   Pre  Houndsman                              HUNTER         s4    c80     -> RANGER   <-- GAP 14 cols to Ranger
+  x30   Anc  Ranger                                 HUNTER         s5    c155    -> WARDEN   <-- GAP 15 cols to Warden
+  x45   Med  Warden                                 HUNTER         s7    c265    -> GAME_HUNTER
+  x55   Ren  Game Hunter                            HUNTER         s10   c360    -> BIG_GAME_HUNTER
+  x63   Ren  Big Game Hunter                        HUNTER         s15   c455    -> 
+
+[LAND / THROWING] 8 units
+  x0    ?    Stone Thrower                          CITY_DEFENSE   s1    c4      -> SLINGER,NEANDERTHAL_STONE_THROWER
+  x5    Pre  Slinger                                CITY_DEFENSE   s2    c23     -> ARCHER,NEANDERTHAL_SLINGER
+  x12   Pre  Atlatlist                              CITY_DEFENSE   s4    c52     -> JAVELINEER   <-- GAP 12 cols to Javelineer
+  x24   Anc  Javelineer                             COUNTER        s6    c110    -> SKIRMISHER
+  x25   Anc  Arsonist                               ATTACK_CITY    s5    c125    -> GRENADIER,ANCIENT_FLAMETHROWER   <-- GAP 14 cols to Skirmisher
+  x39   Cla  Skirmisher                             ATTACK_CITY    s8    c190    -> MUSKETMAN   <-- GAP 22 cols to Grenadier
+  x61   Ren  Grenadier                              ATTACK_CITY    s27   c400    -> MODERN_GRENADIER   <-- GAP 18 cols to Modern Grenadier
+  x79   Ato  Modern Grenadier                       ATTACK_CITY    s34   c790    -> BAZOOKA
+
+[LAND / WHEELED] 8 units
+  x79   Ato  Light Anti-Air Gun                     CITY_COUNTER   s35   c1030   -> HALFTRACK
+  x80   Ato  Armored Car                            EXPLORE        s36   c1025   -> BTR80
+  x80   Ato  Anti-Air Halftrack                     CITY_COUNTER   s40   c1030   -> MOBILE_SAM
+  x81   Ato  Jeep                                   EXPLORE        s38   c1100   -> HUMVEE
+  x81   Ato  Motor Pool                             HEALER         s25   c811    -> AUTO_ELECTRICIAN
+  x84   Ato  Amphibious APC                         CITY_DEFENSE   s50   c1180   -> MECHANIZED_INFANTRY
+  x86   Ato  Auto Electrician                       HEALER         s30   c961    -> REPLICATION_MECHANIC
+  x93   Ato  Humvee                                 EXPLORE        s55   c1700   -> ACV
+
+[LAND / ARCHER] 7 units
+  x20   Anc  Archer                                 CITY_DEFENSE   s4    c95     -> COMPOSITE_BOWMAN,BELLYBOWMAN
+  x30   Anc  Composite Bowman                       CITY_DEFENSE   s5    c145    -> LONGBOWMAN
+  x35   Cla  Bellybowman                            COUNTER        s6    c180    -> LIGHT_CROSSBOWMAN,SCORPION
+  x37   Cla  Light Crossbowman                      COUNTER        s7    c195    -> CROSSBOWMAN
+  x44   Med  Crossbowman                            COUNTER        s9    c240    -> HEAVY_CROSSBOWMAN
+  x46   Med  Longbowman                             CITY_DEFENSE   s8    c250    -> ARQUEBUSIER
+  x55   Ren  Heavy Crossbowman                      COUNTER        s12   c340    -> MUSKETMAN
+
+[LAND / SPY] 6 units
+  x29   Anc  Spy                                    SPY            s0    c133    -> AGENT   <-- GAP 26 cols to Intelligencer
+  x55   Ren  Intelligencer                          SPY            s0    c290    -> AGENT   <-- GAP 12 cols to Agent
+  x67   Ind  Agent                                  SPY            s0    c473    -> SPECIAL_AGENT   <-- GAP 14 cols to Special Agent
+  x81   Ato  Special Agent                          SPY            s0    c811    -> 
+  x81   Ato  Top Secret Agent                       SPY            s0    c1350   ->    <-- GAP 44 cols to Nanite Spy
+  x125  Tra  Nanite Spy                             SPY            s0    c4092   -> 
+
+[LAND / ROCKET_LAUNCHER] 6 units
+  x39   Cla  Ancient Rocketeer                      ATTACK_CITY    s6    c215    -> ANCIENT_HAND_CANNON
+  x46   Med  Ancient Hand Cannon                    ATTACK_CITY    s12   c280    -> ARQUEBUSIER   <-- GAP 35 cols to Bazooka
+  x81   Ato  Bazooka                                COUNTER        s50   c920    -> AT_INFANTRY
+  x87   Ato  SAM Infantry                           COUNTER        s54   c1140   -> MOBILE_SAM
+  x92   Ato  Mobile SAM                             COUNTER        s70   c1365   -> ACVSAM
+  x93   Ato  Anti-Tank                              COUNTER        s55   c1400   -> SPECIAL_INFANTRY
+
+[LAND / CLONES] 5 units
+  x112  Nan  Chrome Infantry                        CITY_DEFENSE   s100  c2700   -> CLONE_INFANTRY
+  x113  Nan  Clone Infantry                         CITY_DEFENSE   s110  c2800   -> AUTOMATONS
+  x116  Nan  Automatons                             CITY_DEFENSE   s120  c4000   -> CYBORG,BLEEDER
+  x119  Nan  Genetic Soldier                        ATTACK_CITY    s140  c4300   -> FERAL
+  x124  Tra  Super Soldier                          ATTACK_CITY    s220  c5250   -> 
+
+[LAND / DREADNOUGHT] 5 units
+  x105  Inf  Electric Tank                          ATTACK         s140  c2505   -> DREADNOUGHT
+  x108  Inf  Plasma Armor                           ATTACK         s170  c2865   -> 
+  x115  Nan  Stealth Armor                          ATTACK         s140  c3800   -> 
+  x120  Nan  Heavy Levitation Tank                  ATTACK         s150  c4500   -> 
+  x129  Tra  Dreadnought Armor                      ATTACK         s240  c6400   -> 
+
+[LAND / RUFFIAN] 5 units
+  x30   Anc  Bandit Footpad                         ATTACK         s6    c200    -> CUTTHROAT
+  x30   Anc  Bandit Rider                           ATTACK         s8    c225    -> HIGHWAYMAN   <-- GAP 25 cols to Highwayman
+  x55   Ren  Highwayman                             ATTACK         s20   c470    -> OUTLAW
+  x63   Ren  Partisan                               ATTACK         s24   c540    -> GUERRILLA
+  x67   Ind  Outlaw                                 PILLAGE        s28   c700    -> MOBSTER_CAR
+
+[LAND / ASSAULT_MECH] 4 units
+  x111  Nan  Power Armored Infantry                 ATTACK         s120  c3250   -> ANTI_PERSONNEL_MECH
+  x116  Nan  Anti-Personnel Mech                    ATTACK         s150  c4800   -> WALKER_MECH
+  x121  Nan  Walker Mech                            ATTACK_CITY    s190  c5200   -> HITECH_ROBOT,SENTINEL
+  x129  Tra  Assault Mech                           ATTACK         s220  c7700   -> 
+
+[LAND / NANITE] 4 units
+  x116  Nan  Nanite Swarm                           ATTACK_CITY    s160  c4968   -> NANITE_CLOUD   <-- GAP 13 cols to Nanite Repair Cloud
+  x129  Tra  Nanite Repair Cloud                    PROPERTY_CONTR s140  c5750   -> ANIMA_REPAIR_CLOUD
+  x132  Tra  Anima Repair Cloud                     PROPERTY_CONTR s160  c6500   -> 
+  x134  Tra  Nanite Cloud                           ATTACK_CITY    s360  c9756   -> 
+
+[LAND / CAPTAIN] 4 units
+  x34   Cla  Noble                                  GENERAL        s0    c200    -> WARLORD_VASSAL
+  x44   Med  Aristocrat                             GENERAL        s0    c280    -> LORD
+  x51   Med  Lord                                   GENERAL        s0    c350    -> VICEROY
+  x55   Ren  Viceroy                                GENERAL        s0    c400    -> 
+
+[LAND / HOVERCRAFT] 3 units
+  x81   Ato  Hovercraft                             ATTACK         s50   c1100   -> MODERN_HOVERCRAFT
+  x90   Ato  Modern Hovercraft                      ATTACK         s75   c1475   -> HITECH_HOVERCRAFT   <-- GAP 29 cols to Hi-Tech Hovercraft
+  x119  Nan  Hi-Tech Hovercraft                     ATTACK         s100  c4300   -> 
+
+[LAND / NUCLEAR_SPACESHIP] 3 units
+  x129  Tra  Assault Lander                         ATTACK_CITY    s150  c4850   -> 
+  x131  Tra  Patrol Corvette                        ATTACK         s150  c4850   -> 
+  x138  Ste  Attack Ship                            ATTACK_CITY    s180  c4850   -> 
+
+[LAND / BALLOON] 2 units
+  x64   Ren  Hot Air Balloon                        ATTACK         s20   c530    -> BLIMP
+  x69   Ind  Blimp                                  ATTACK         s30   c645    -> GUNSHIP
+
+[LAND / ADMINISTRATOR] 2 units
+  x35   Cla  Judge                                  MERCHANT       s0    c225    ->    <-- GAP 23 cols to Lawyer
+  x58   Ren  Lawyer                                 MERCHANT       s0    c450    -> 
+
+[LAND / ] 1 units
+  x55   Ren  Sleeper Cell                           SPY            s0    c531    -> 
+
+[LAND / HERO] 1 units
+  x84   Ato  Lara Croft                             ATTACK         s51   c4720   -> 
+
+[LAND / EARLY_SPACESHIP] 1 units
+  x116  Nan  Cislunar Invasion Force                ATTACK_CITY    s120  c4850   -> 
+
+[LAND / ANTIMATTER_SPACESHIP] 1 units
+  x145  Ste  Interstellar Invader                   ATTACK_CITY    s240  c4850   -> 
+
+[SEA / WOODEN_SHIPS] 27 units
+  x10   Pre  Raft                                   ASSAULT_SEA    s1    c50     -> CANOE,WAR_CANOE,NEANDERTHAL_RAFT
+  x13   Pre  Canoe                                  ATTACK_SEA     s2    c67     -> GALLEY,NEANDERTHAL_CANOE
+  x13   Pre  Kayak                                  EXPLORE_SEA    s1    c81     -> OUTRIGGER,NEANDERTHAL_KAYAK
+  x14   Pre  Outrigger                              EXPLORE_SEA    s3    c105    -> CARAVEL
+  x15   Pre  War Canoe                              ATTACK_SEA     s3    c77     -> WARGALLEY,NEANDERTHAL_WAR_CANOE
+  x22   Anc  Galley                                 ASSAULT_SEA    s4    c145    -> COG
+  x23   Anc  War Galley                             ASSAULT_SEA    s5    c150    -> TRIREME
+  x31   Anc  Trireme                                ATTACK_SEA     s6    c210    -> QUINQUEREME2
+  x34   Cla  Quinquereme                            ATTACK_SEA     s7    c240    -> DECAREME
+  x34   Cla  Dragon Ship Pirate                     PIRATE_SEA     s7    c215    -> BARBARY_CORSAIR
+  x35   Cla  Deceres                                ATTACK_SEA     s8    c250    -> GALLEASS
+  x37   Cla  Siege Quinquereme                      ATTACK_SEA     s5    c270    -> GALLEASS
+  x37   Cla  Dromon                                 ATTACK_SEA     s7    c300    -> GALLEASS
+  x45   Med  Cog                                    ASSAULT_SEA    s6    c280    -> FLUYT
+  x45   Med  Longship                               EXPLORE_SEA    s6    c220    -> CARAVEL
+  x47   Med  Galleass                               ATTACK_SEA     s9    c360    -> SLOOP,SLOOP_OF_WAR
+  x52   Med  Fluyt                                  ASSAULT_SEA    s10   c340    -> GALLEON
+  x52   Med  Caravel                                EXPLORE_SEA    s9    c300    -> SLOOP
+  x52   Med  Sloop of War                           ATTACK_SEA     s14   c420    -> MANOWAR
+  x54   Ren  Barbary Corsair                        PIRATE_SEA     s14   c410    -> PRIVATEER
+  x55   Ren  Brigantine                             EXPLORE_SEA    s15   c450    -> MANOWAR
+  x55   Ren  Sloop                                  EXPLORE_SEA    s12   c450    -> FRIGATE
+  x56   Ren  Galleon                                ASSAULT_SEA    s16   c400    -> PADDLE_STEAMER
+  x56   Ren  Frigate                                RESERVE_SEA    s18   c350    -> IRON_FRIGATE
+  x58   Ren  Privateer                              PIRATE_SEA     s17   c455    -> ASSAULT_SHIP
+  x59   Ren  Ship of the Line                       ATTACK_SEA     s24   c525    -> STEAM_DESTROYER,PRE_DREADNOUGHT
+  x65   Ren  Man'O'War                              ATTACK_SEA     s24   c640    -> PRE_DREADNOUGHT,IRON_FRIGATE
+
+[SEA / DIESEL_SHIPS] 13 units
+  x75   Ind  Transport                              ASSAULT_SEA    s30   c750    -> LANDING_SHIP
+  x79   Ato  Early Carrier                          CARRIER_SEA    s32   c1237   -> CARRIER
+  x80   Ato  Coast Guard Cutter                     RESERVE_SEA    s43   c1200   -> 
+  x80   Ato  Assault Ship                           PIRATE_SEA     s55   c1050   -> 
+  x81   Ato  Battleship                             ATTACK_SEA     s64   c1300   -> BATTLESHIP
+  x81   Ato  Cruiser                                RESERVE_SEA    s60   c1250   -> MISSILE_CRUISER
+  x81   Ato  Heavy Cruiser                          RESERVE_SEA    s60   c1350   -> AEGIS_CRUISER
+  x84   Ato  Landing Ship Tank                      ASSAULT_SEA    s40   c1180   -> FUSION_TRANSPORT
+  x84   Ato  Hospital Ship II                       HEALER_SEA     s30   c1200   -> 
+  x86   Ato  Modern Destroyer                       RESERVE_SEA    s62   c1300   -> STEALTH_DESTROYER,MODERN_FRIGATE
+  x86   Ato  Carrier                                CARRIER_SEA    s40   c1600   -> NUCLEAR_CARRIER
+  x93   Ato  Modern Frigate                         RESERVE_SEA    s72   c1765   -> 
+  x95   Inf  Stiletto Boat                          ASSAULT_SEA    s55   c1660   -> FUSION_TRANSPORT
+
+[SEA / NUCLEAR_SHIPS] 13 units
+  x86   Ato  Modern Battleship                      ATTACK_SEA     s78   c1420   -> FUSION_BATTLESHIP
+  x90   Ato  Modern Carrier                         CARRIER_SEA    s50   c1843   -> FUSION_CARRIER
+  x92   Ato  Missile Cruiser                        ATTACK_SEA     s94   c1845   -> FUSION_CRUISER
+  x95   Inf  Stealth Destroyer                      RESERVE_SEA    s80   c2030   -> FF_DESTROYER_I
+  x101  Inf  Aegis Cruiser                          RESERVE_SEA    s80   c2305   -> LITTORAL_COMBAT_SHIP
+  x109  Inf  Littoral Combat Ship                   RESERVE_SEA    s110  c2985   -> FUSION_CRUISER
+  x109  Inf  Unmanned Destroyer                     RESERVE_SEA    s105  c3285   -> 
+  x109  Inf  Unmanned Pirate Skiff                  PIRATE_SEA     s100  c2308   -> 
+  x111  Nan  Fusion Transport                       ASSAULT_SEA    s60   c2900   -> 
+  x111  Nan  Fusion Destroyer                       ATTACK_SEA     s120  c3600   -> 
+  x116  Nan  Fusion Cruiser                         RESERVE_SEA    s130  c4600   -> 
+  x125  Tra  Fusion Carrier                         CARRIER_SEA    s75   c6818   -> 
+  x129  Tra  Fusion Battleship                      ATTACK_SEA     s150  c7700   -> 
+
+[SEA / STEAM_SHIPS] 11 units
+  x67   Ind  Paddle Steamer                         ASSAULT_SEA    s22   c570    -> TRANSPORT
+  x68   Ind  Ironclad                               RESERVE_SEA    s24   c720    -> STEAM_DESTROYER
+  x70   Ind  Torpedo Boat                           RESERVE_SEA    s40   c710    -> STEALTH_DESTROYER
+  x71   Ind  Iron Frigate                           ATTACK_SEA     s30   c600    -> STEAM_DESTROYER
+  x75   Ind  Pre-Dreadnought                        RESERVE_SEA    s39   c1000   -> DREADNOUGHT_SHIP
+  x75   Ind  Advanced Ironclad                      RESERVE_SEA    s36   c900    -> WW1_DESTROYER
+  x75   Ind  Hospital Ship                          HEALER         s14   c830    -> HOSPITAL_SHIP_2
+  x78   Ato  Dreadnought                            RESERVE_SEA    s48   c1150   -> WW2_BATTLESHIP
+  x78   Ato  Battlecruiser                          ATTACK_SEA     s48   c1100   -> CRUISER,HEAVY_CRUISER
+  x80   Ato  Destroyer                              RESERVE_SEA    s46   c1150   -> DESTROYER
+  x80   Ato  QShip                                  RESERVE_SEA    s35   c1130   -> 
+
+[SEA / SEA_WORKER] 8 units
+  x14   Pre  Workboat (Prehistoric)                 WORKER_SEA     s0    c61     -> WORKBOAT_CLASSIC
+  x22   Anc  Workboat (Ancient)                     WORKER_SEA     s0    c100    -> WORKBOAT_MIDDLE   <-- GAP 23 cols to Workboat (Middle Ages)
+  x45   Med  Workboat (Middle Ages)                 WORKER_SEA     s0    c233    -> WORKBOAT_MODERN   <-- GAP 23 cols to Workboat (Modern)
+  x68   Ind  Workboat (Modern)                      WORKER_SEA     s0    c492    -> CONSTRUCT_SHIP   <-- GAP 12 cols to Offshore Platform
+  x80   Ato  Offshore Platform                      WORKER_SEA     s0    c1000   ->    <-- GAP 22 cols to Constructor Ship
+  x102  Inf  Constructor Ship                       WORKER_SEA     s0    c1729   -> 
+  x108  Inf  Submerged Town Platform                WORKER_SEA     s0    c2292   -> 
+  x117  Nan  Extraction Facility                    WORKER_SEA     s0    c4000   -> 
+
+[SEA / SUBMARINE] 7 units
+  x80   Ato  Submarine                              RESERVE_SEA    s35   c1287   -> ATTACK_SUBMARINE
+  x80   Ato  UBoat                                  PIRATE_SEA     s35   c1230   -> ATTACK_SUBMARINE
+  x87   Ato  Attack Submarine                       RESERVE_SEA    s54   c1680   -> NUCLEAR_SUBMARINE
+  x92   Ato  Nuclear Submarine                      RESERVE_SEA    s80   c1680   -> FUSION_SUBMARINE
+  x95   Inf  Stealth Submarine                      RESERVE_SEA    s110  c2305   -> FUSION_SUBMARINE   <-- GAP 14 cols to Unmanned Submarine
+  x109  Inf  Unmanned Submarine                     RESERVE_SEA    s125  c3730   -> 
+  x115  Nan  Fusion Submarine                       RESERVE_SEA    s120  c4750   -> 
+
+[SEA / TRADE] 6 units
+  x29   Anc  Cog Merchant                           ATTACK_SEA     s1    c133    -> CARRACK_MERCHANT   <-- GAP 15 cols to Dhow
+  x44   Med  Dhow                                   EXPLORE_SEA    s4    c220    -> CARRACK_MERCHANT
+  x54   Ren  Carrack Merchant                       EXPLORE_SEA    s6    c308    -> CLIPPER_MERCHANT
+  x61   Ren  Clipper Merchant                       EXPLORE_SEA    s8    c372    -> LIBERTY_MERCHANT   <-- GAP 19 cols to Liberty Merchant
+  x80   Ato  Liberty Merchant                       EXPLORE_SEA    s17   c773    -> CARGO_SHIP
+  x85   Ato  Cargo Ship Merchant                    EXPLORE_SEA    s25   c923    -> 
+
+=== ranked gaps (columns) ===
+  ENDS AIR/JET_FIGHTERS at Modern Naval Fighter (ATOMIC x93)
+  ENDS AIR/BOMBERS at Jet Tactical Bomber (ATOMIC x92)
+  ENDS AIR/MISSILE at Precision Attack Missile (INFORMATION x108)
+  ENDS AIR/EARLY_FIGHTERS at Propeller Naval Fighter (ATOMIC x85)
+  ENDS AIR/AIR_RECON at Recon Drone (INFORMATION x97)
+  ENDS AIR/BALLOON at Barrage Balloon (ATOMIC x79)
+  ENDS AIR/SUPERSONIC_PLANES at Modern Interceptor (ATOMIC x93)
+  ENDS AIR/EARLY_BOMBERS at Propeller Tactical Bomber (ATOMIC x80)
+  ENDS IMMOBILE/DOOM at ICBM (ATOMIC x87)
+  ENDS LAND/MOUNTED at Camel Trench Cavalry (ATOMIC x78)
+  ENDS LAND/MELEE at Machinist (INDUSTRIAL x69)
+  ENDS LAND/MISSIONARY at Inquisitor (MEDIEVAL x45)
+  ENDS LAND/EXECUTIVE at Wonka Confectioneries Executive ( x0)
+  ENDS LAND/RECON at Unmanned Trike (INFORMATION x108)
+  ENDS LAND/HUNTER at Big Game Hunter (RENAISSANCE x63)
+  ENDS LAND/THROWING at Modern Grenadier (ATOMIC x79)
+  ENDS LAND/WHEELED at Humvee (ATOMIC x93)
+  ENDS LAND/ARCHER at Heavy Crossbowman (RENAISSANCE x55)
+  ENDS LAND/ROCKET_LAUNCHER at Anti-Tank (ATOMIC x93)
+  ENDS LAND/RUFFIAN at Outlaw (INDUSTRIAL x67)
+  ENDS LAND/CAPTAIN at Viceroy (RENAISSANCE x55)
+  ENDS LAND/BALLOON at Blimp (INDUSTRIAL x69)
+  ENDS LAND/ADMINISTRATOR at Lawyer (RENAISSANCE x58)
+  ENDS LAND/ at Sleeper Cell (RENAISSANCE x55)
+  ENDS LAND/HERO at Lara Croft (ATOMIC x84)
+  ENDS SEA/WOODEN_SHIPS at Man'O'War (RENAISSANCE x65)
+  ENDS SEA/DIESEL_SHIPS at Stiletto Boat (INFORMATION x95)
+  ENDS SEA/STEAM_SHIPS at QShip (ATOMIC x80)
+  ENDS SEA/TRADE at Cargo Ship Merchant (ATOMIC x85)
+   45  LAND/MISSIONARY: Cao Dai Missionary (- x0) -> Inquisitor (Med x45)
+   44  LAND/SPY: Top Secret Agent (Ato x81) -> Nanite Spy (Tra x125)
+   35  LAND/ROCKET_LAUNCHER: Ancient Hand Cannon (Med x46) -> Bazooka (Ato x81)
+   31  LAND/TRADE: Supply Train (Med x44) -> Food Freight (Ind x75)
+   30  LAND/WORKER: Hydraulic Engineers (Cla x39) -> Park Ranger (Ind x69)
+   29  LAND/ENTERTAINER: Celebrity (Ato x84) -> Hologram Revue (Nan x113)
+   29  LAND/CRIMINAL: Hacker (Inf x98) -> Technarchist (Tra x127)
+   29  LAND/STRIKE_TEAM: Special Forces (Ato x88) -> High Tech Sniper (Nan x117)
+   29  LAND/HOVERCRAFT: Modern Hovercraft (Ato x90) -> Hi-Tech Hovercraft (Nan x119)
+   28  LAND/TRADE: Air Freighter (Ato x86) -> Cargo Tug (Nan x114)
+   26  LAND/WORKER: Ecologist (Ato x87) -> Clones (Nan x113)
+   26  LAND/SPY: Spy (Anc x29) -> Intelligencer (Ren x55)
+   25  LAND/SETTLER: Aircraft Settler (Ato x86) -> Cislunar Settler (Nan x111)
+   25  LAND/RUFFIAN: Bandit Rider (Anc x30) -> Highwayman (Ren x55)
+   23  LAND/ADMINISTRATOR: Judge (Cla x35) -> Lawyer (Ren x58)
+   23  SEA/SEA_WORKER: Workboat (Ancient) (Anc x22) -> Workboat (Middle Ages) (Med x45)
+   23  SEA/SEA_WORKER: Workboat (Middle Ages) (Med x45) -> Workboat (Modern) (Ind x68)
+   22  LAND/THROWING: Skirmisher (Cla x39) -> Grenadier (Ren x61)
+   22  SEA/SEA_WORKER: Offshore Platform (Ato x80) -> Constructor Ship (Inf x102)
+   21  LAND/GUN: Warlord General (Inf x108) -> Warlord Marshal (Tra x129)
+   21  LAND/TRACKED: Thermobaric Tank (Inf x98) -> Droid Tank (Nan x119)
+   20  LAND/SETTLER: Immigrant (Cla x36) -> Colonist (Ren x56)
+   20  LAND/LAW_ENFORCEMENT: Police Mech (Inf x109) -> Sentinel (Tra x129)
+   19  LAND/SETTLER: Pioneer (Ind x67) -> Aircraft Settler (Ato x86)
+   19  LAND/LAW_ENFORCEMENT: Enforcers (Pre x9) -> Town Watchmen (Anc x28)
+   19  LAND/TRADE: Supply Caravan (Anc x25) -> Food Train (Med x44)
+   19  SEA/TRADE: Clipper Merchant (Ren x61) -> Liberty Merchant (Ato x80)
+   18  LAND/THROWING: Grenadier (Ren x61) -> Modern Grenadier (Ato x79)
+   17  IMMOBILE/ROBOT: Cislunar Infantry (Nan x112) -> Deep Space Infantry (Tra x129)
+   17  LAND/GUN: Warlord Marshal (Tra x129) -> Warlord Overlord (Ste x146)
+   17  LAND/SETTLER: Settler (Anc x19) -> Immigrant (Cla x36)
+   17  LAND/WORKER: Gatherer (Pre x2) -> Worker (Anc x19)
+   17  LAND/CRIMINAL: Burglar (Anc x30) -> Cutthroat (Med x47)
+   17  LAND/RECON: Explorer (Cla x35) -> Adventurer (Med x52)
+   17  LAND/RECON: Motorcycle (Ind x75) -> Lunar Rover (Ato x92)
+   16  AIR/DOOM: BBM (Inf x95) -> Tactical Fusi (Nan x111)
+   16  AIR/MISSILE: Guided Missile (Ato x92) -> Precision Attack Missile (Inf x108)
+   16  LAND/CRIMINAL: Rogue (Pre x14) -> Burglar (Anc x30)
+   16  LAND/RECON: Lunar Rover (Ato x92) -> Unmanned Trike (Inf x108)
+   15  LAND/HUNTER: Ranger (Anc x30) -> Warden (Med x45)
+   15  SEA/TRADE: Cog Merchant (Anc x29) -> Dhow (Med x44)
+   14  LAND/SIEGE: Rocket Artillery (Ato x93) -> NLOS Cannon (Inf x107)
+   14  LAND/LAW_ENFORCEMENT: SWAT Team (Inf x95) -> Police Mech (Inf x109)
+   14  LAND/WORKER: Camel Worker (Anc x25) -> Hydraulic Engineers (Cla x39)
+   14  LAND/ENTERTAINER: Vaudeville Troupe (Ind x69) -> Touring Band (Ato x83)
+   14  LAND/TRADE: Supply Merchant (Pre x11) -> Food Caravan (Anc x25)
+   14  LAND/TRADE: Volatiles Tanker (Tra x124) -> Torch Freighter (Ste x138)
+   14  LAND/HUNTER: Houndsman (Pre x16) -> Ranger (Anc x30)
+   14  LAND/THROWING: Arsonist (Anc x25) -> Skirmisher (Cla x39)
+   14  LAND/SPY: Agent (Ind x67) -> Special Agent (Ato x81)
+   14  SEA/SUBMARINE: Stealth Submarine (Inf x95) -> Unmanned Submarine (Inf x109)
+   13  AIR/STEALTH: Stealth Interceptor (Inf x99) -> Hypersonic Fighter (Nan x112)
+   13  LAND/SIEGE: Battering Ram (Anc x22) -> Oxybeles (Cla x35)
+   13  LAND/MELEE: Fanatic (Ren x56) -> Machinist (Ind x69)
+   13  LAND/SETTLER: Ancestral Band (- x0) -> Tribe (Pre x13)
+   13  LAND/RECON: Scout (Pre x3) -> Pack Llama (Pre x16)
+   13  LAND/RECON: Survey Party (Ren x62) -> Motorcycle (Ind x75)
+   13  LAND/STRIKE_TEAM: Sniper (Ind x67) -> Guerrilla (Ato x80)
+   13  LAND/NANITE: Nanite Swarm (Nan x116) -> Nanite Repair Cloud (Tra x129)
+   12  LAND/ENTERTAINER: Story Teller (Pre x3) -> Bone-Flute Band (Pre x15)
+   12  LAND/ENTERTAINER: Commedia Troupe (Ren x55) -> Circus Caravan (Ind x67)
+   12  LAND/ENTERTAINER: Hologram Revue (Nan x113) -> Zero-G Acrobats (Tra x125)
+   12  LAND/CRIMINAL: Scoundrel (Ren x55) -> Gunfighter (Ind x67)
+   12  LAND/STRIKE_TEAM: Stalkers (Anc x23) -> Assassin (Cla x35)
+   12  LAND/STRIKE_TEAM: Sharpshooter (Ren x55) -> Sniper (Ind x67)
+   12  LAND/THROWING: Atlatlist (Pre x12) -> Javelineer (Anc x24)
+   12  LAND/SPY: Intelligencer (Ren x55) -> Agent (Ind x67)
+   12  SEA/SEA_WORKER: Workboat (Modern) (Ind x68) -> Offshore Platform (Ato x80)
+
+=== upgrade chains (general + pack), roots = not an upgrade target; edges >= 12 columns flagged ===
+AIR/AIR_RECON: Recon Plane Ato x86 s0 -> Hypersonic Recon Plane Ato x87 s0 -> Recon Drone Inf x97 s0
+AIR/BALLOON: Airship Ato x79 s0 -> Propeller Bomber Ato x85 s0 -> Jet Bomber Ato x86 s0 -> Supersonic Bomber Ato x93 s0 -> Stealth Bomber Inf x97 s0 =[23]=> Orbital Bomber Nan x120 s0
+AIR/BALLOON: Barrage Balloon Ato x79 s0 -> Propeller Fighter Ato x80 s0 -> Early Jet Fighter Ato x86 s0 -> Jet Fighter Ato x88 s0 -> Modern Fighter Ato x93 s0 -> Stealth Fighter Inf x95 s0 =[17]=> Hypersonic Fighter Nan x112 s0 -> Orbital Fighter Nan x120 s0
+AIR/EARLY_BOMBERS: Seaplane Ato x79 s0 -> Propeller Naval Fighter Ato x85 s0 -> Jet Naval Fighter Ato x86 s0 -> Modern Naval Fighter Ato x93 s0 -> Stealth Fighter Inf x95 s0 =[17]=> Hypersonic Fighter Nan x112 s0 -> Orbital Fighter Nan x120 s0
+AIR/EARLY_BOMBERS: Propeller Tactical Bomber Ato x80 s0 =[12]=> Jet Tactical Bomber Ato x92 s0 -> Drone Tactical Bomber Inf x97 s0
+AIR/EARLY_FIGHTERS: Early Fighter Ato x78 s0 -> Propeller Fighter Ato x80 s0 -> Early Jet Fighter Ato x86 s0 -> Jet Fighter Ato x88 s0 -> Modern Fighter Ato x93 s0 -> Stealth Fighter Inf x95 s0 =[17]=> Hypersonic Fighter Nan x112 s0 -> Orbital Fighter Nan x120 s0
+AIR/JET_FIGHTERS: F14 Tomcat Ato x92 s0 -> Modern Naval Fighter Ato x93 s0 -> Stealth Fighter Inf x95 s0 =[17]=> Hypersonic Fighter Nan x112 s0 -> Orbital Fighter Nan x120 s0
+AIR/MISSILE: V1 Missile Ato x81 s0 -> Guided Missile Ato x92 s0 =[16]=> Precision Attack Missile Inf x108 s0
+AIR/STEALTH: Early Stealth Bomber Inf x95 s0 -> Stealth Bomber Inf x97 s0 =[23]=> Orbital Bomber Nan x120 s0
+LAND/BALLOON: Hot Air Balloon Ren x64 s20 -> Blimp Ind x69 s30 =[17]=> Attack Helicopter Ato x86 s58 -> Helicopter Gunship Ato x90 s85 -> Stealth Gunship Inf x95 s100 =[13]=> Hybrid Gunship Inf x108 s115 -> Dropship Nan x119 s150
+LAND/CAPTAIN: Noble Cla x34 s0 -> Aristocrat Med x44 s0 -> Lord Med x51 s0 -> Viceroy Ren x55 s0
+LAND/CRIMINAL: Exile Pre x3 s2 -> Thief Pre x9 s3 -> Rogue Pre x14 s4 =[16]=> Burglar Anc x30 s5 -> Assassin Cla x35 s8 =[12]=> Cutthroat Med x47 s12 -> Scoundrel Ren x55 s17 =[12]=> Gunfighter Ind x67 s23 -> Thug Ind x72 s30 =[21]=> Street Gang Ato x93 s70 =[34]=> Technarchist Tra x127 s150
+LAND/CRIMINAL: Biker Gang Ato x84 s60 =[43]=> Technarchist Tra x127 s150
+LAND/ENTERTAINER: Story Teller Pre x3 s0 =[29]=> Bard Anc x32 s0 =[15]=> Entertainer Med x47 s0 =[37]=> Celebrity Ato x84 s0
+LAND/ENTERTAINER: Bone-Flute Band Pre x15 s0 -> Epic Singers Anc x21 s0 =[20]=> Thespian Wagon Cla x41 s0 -> Troubadours Med x51 s0 -> Commedia Troupe Ren x55 s0 =[12]=> Circus Caravan Ind x67 s0 =[16]=> Touring Band Ato x83 s0 =[30]=> Hologram Revue Nan x113 s0
+LAND/ENTERTAINER: Lyrist Anc x21 s0 -> Bard Anc x32 s0 =[15]=> Entertainer Med x47 s0 =[37]=> Celebrity Ato x84 s0
+LAND/ENTERTAINER: Vaudeville Troupe Ind x69 s0 =[15]=> Celebrity Ato x84 s0
+LAND/GUN: Bolt-Action Rifleman Ind x67 s28 -> Trench Infantry Ato x78 s30 -> Infantry Ato x79 s34 -> Marine Ato x81 s39 =[12]=> Modern Marine Ato x93 s55 =[14]=> Hi-Tech Marine Inf x107 s90 -> Power Armored Infantry Nan x111 s120 -> Anti-Personnel Mech Nan x116 s150 -> Walker Mech Nan x121 s190 -> Sentinel Tra x129 s220
+LAND/GUN: Mountain Infantry Ato x80 s32 -> Modern Infantry Ato x84 s50 =[23]=> Powered Exoskeleton Infantry Inf x107 s90 -> Power Armored Infantry Nan x111 s120 -> Anti-Personnel Mech Nan x116 s150 -> Walker Mech Nan x121 s190 -> Sentinel Tra x129 s220
+LAND/GUN: Programmer Ato x88 s10 -> Software Developer Ato x91 s15 -> Hacker Inf x98 s50 =[29]=> Technarchist Tra x127 s150
+LAND/GUN: Networked Infantry Inf x97 s66 -> Powered Exoskeleton Infantry Inf x107 s90 -> Power Armored Infantry Nan x111 s120 -> Anti-Personnel Mech Nan x116 s150 -> Walker Mech Nan x121 s190 -> Sentinel Tra x129 s220
+LAND/HEALTH_CARE: Wise Woman Pre x3 s1 -> Healer Pre x9 s2 =[16]=> Medicine Man Anc x25 s3 =[12]=> Apothecary Cla x37 s5 =[12]=> Doctor Med x49 s7 =[14]=> Surgeon Ren x63 s9 -> Medic Ind x72 s10 -> Ambulance (WWI) Ind x75 s15 -> Ambulance (WWII) Ato x82 s25 =[37]=> Medevac Dropship Nan x119 s90
+LAND/HEALTH_CARE: Bonesetter Pre x14 s2 -> Medicine Man Anc x25 s3 =[12]=> Apothecary Cla x37 s5 =[12]=> Doctor Med x49 s7 =[14]=> Surgeon Ren x63 s9 -> Medic Ind x72 s10 -> Ambulance (WWI) Ind x75 s15 -> Ambulance (WWII) Ato x82 s25 =[37]=> Medevac Dropship Nan x119 s90
+LAND/HEALTH_CARE: Monk Med x44 s9 =[31]=> Ambulance (WWI) Ind x75 s15 -> Ambulance (WWII) Ato x82 s25 =[37]=> Medevac Dropship Nan x119 s90
+LAND/HEALTH_CARE: Medevac Helicopter Ato x86 s40 -> Modern Medevac Helicopter Ato x90 s60 =[29]=> Medevac Dropship Nan x119 s90
+LAND/HEALTH_CARE: Epidemic Response Team Inf x101 s20 -> Medical Lab Technician Nan x111 s70
+LAND/HELICOPTER: Service Droid Nan x119 s60 -> Nanite Repair Cloud Tra x129 s140 -> Anima Repair Cloud Tra x132 s160
+LAND/HOVERCRAFT: Hovercraft Ato x81 s50 -> Modern Hovercraft Ato x90 s75 =[29]=> Hi-Tech Hovercraft Nan x119 s100
+LAND/HUNTER: Houndsman Pre x16 s4 =[14]=> Ranger Anc x30 s5 =[15]=> Warden Med x45 s7 -> Game Hunter Ren x55 s10 -> Big Game Hunter Ren x63 s15
+LAND/LAW_ENFORCEMENT: Watcher Pre x3 s2 -> Enforcers Pre x9 s3 =[19]=> Town Watchmen Anc x28 s5 -> Patrols Cla x36 s8 =[15]=> Guard Med x51 s12 -> Marshal Ren x58 s17 -> Sheriff Ind x67 s23 -> Police Squad Ind x73 s40 -> Police APC Ato x81 s60 =[14]=> SWAT Team Inf x95 s100 =[14]=> Police Mech Inf x109 s150
+LAND/LAW_ENFORCEMENT: Early Imperial Guard Med x45 s18 =[13]=> Renaissance Imperial Guard Ren x58 s30 =[21]=> Modern Imperial Guard Ato x79 s60 =[40]=> Robotic Imperial Guard Nan x119 s200
+LAND/LAW_ENFORCEMENT: Police Car Ind x76 s30 =[33]=> Police Mech Inf x109 s150
+LAND/LAW_ENFORCEMENT: Police Helicopter Ato x86 s40 =[23]=> Police Mech Inf x109 s150
+LAND/MELEE: Brute ? x0 s1 -> Clubman Pre x4 s2 -> Spiked Clubman Pre x7 s3 -> Stone Maceman Pre x9 s4 -> Obsidian Maceman Pre x13 s5 =[17]=> Maceman Anc x30 s6 =[14]=> Flailman Med x44 s10 =[14]=> Musketman Ren x58 s20 -> Rifleman Ren x63 s26 =[15]=> Trench Infantry Ato x78 s30 -> Infantry Ato x79 s34 -> Marine Ato x81 s39 =[12]=> Modern Marine Ato x93 s55 =[14]=> Hi-Tech Marine Inf x107 s90 -> Power Armored Infantry Nan x111 s120 -> Anti-Personnel Mech Nan x116 s150 -> Walker Mech Nan x121 s190 -> Sentinel Tra x129 s220
+LAND/MELEE: Cartwright Anc x23 s2 =[12]=> Siege Engineer Cla x35 s4 =[15]=> Gear Mechanic Med x50 s7 =[19]=> Machinist Ind x69 s10 -> Mechanic Ind x75 s15 -> Motor Pool Ato x81 s25 -> Auto Electrician Ato x86 s30 =[15]=> Replication Mechanic Inf x101 s40
+LAND/MELEE: Sickle Swordsman Anc x24 s6 -> Light Swordsman Cla x34 s7 -> Swordsman Med x44 s10 -> Heavy Swordsman Med x49 s13 -> Musketman Ren x58 s20 -> Rifleman Ren x63 s26 =[15]=> Trench Infantry Ato x78 s30 -> Infantry Ato x79 s34 -> Marine Ato x81 s39 =[12]=> Modern Marine Ato x93 s55 =[14]=> Hi-Tech Marine Inf x107 s90 -> Power Armored Infantry Nan x111 s120 -> Anti-Personnel Mech Nan x116 s150 -> Walker Mech Nan x121 s190 -> Sentinel Tra x129 s220
+LAND/MELEE: Warlord Chief Cla x34 s10 =[13]=> Warlord Captain Med x47 s15 -> Warlord Corporal Ren x55 s25 =[12]=> Warlord Colonel Ind x67 s40 =[15]=> Warlord Commander Ato x82 s60 =[26]=> Warlord General Inf x108 s90 =[21]=> Warlord Marshal Tra x129 s120 =[17]=> Warlord Overlord Ste x146 s160
+LAND/MELEE: Loki Fist Med x44 s12 =[14]=> Musketman Ren x58 s20 -> Rifleman Ren x63 s26 =[15]=> Trench Infantry Ato x78 s30 -> Infantry Ato x79 s34 -> Marine Ato x81 s39 =[12]=> Modern Marine Ato x93 s55 =[14]=> Hi-Tech Marine Inf x107 s90 -> Power Armored Infantry Nan x111 s120 -> Anti-Personnel Mech Nan x116 s150 -> Walker Mech Nan x121 s190 -> Sentinel Tra x129 s220
+LAND/MELEE: Shaolin Monk Med x49 s12 -> Marshal Ren x58 s17 -> Sheriff Ind x67 s23 -> Police Squad Ind x73 s40 -> Police APC Ato x81 s60 =[14]=> SWAT Team Inf x95 s100 =[14]=> Police Mech Inf x109 s150
+LAND/MELEE: Ra Fist Med x51 s13 -> Musketman Ren x58 s20 -> Rifleman Ren x63 s26 =[15]=> Trench Infantry Ato x78 s30 -> Infantry Ato x79 s34 -> Marine Ato x81 s39 =[12]=> Modern Marine Ato x93 s55 =[14]=> Hi-Tech Marine Inf x107 s90 -> Power Armored Infantry Nan x111 s120 -> Anti-Personnel Mech Nan x116 s150 -> Walker Mech Nan x121 s190 -> Sentinel Tra x129 s220
+LAND/MELEE: Fanatic Ren x56 s15 -> Rifleman Ren x63 s26 =[15]=> Trench Infantry Ato x78 s30 -> Infantry Ato x79 s34 -> Marine Ato x81 s39 =[12]=> Modern Marine Ato x93 s55 =[14]=> Hi-Tech Marine Inf x107 s90 -> Power Armored Infantry Nan x111 s120 -> Anti-Personnel Mech Nan x116 s150 -> Walker Mech Nan x121 s190 -> Sentinel Tra x129 s220
+LAND/MOUNTED: Horseman Pre x17 s6 =[18]=> Mounted Infantry Cla x35 s8 =[15]=> Knight Med x50 s14 -> Cuirassier Ren x55 s16 -> Lancer Ren x58 s18 -> Dragoon Ren x59 s19 -> Cavalry Ren x65 s27 =[13]=> Trench Cavalry Ato x78 s33 -> Autogyro Ato x80 s40 -> Attack Helicopter Ato x86 s58 -> Helicopter Gunship Ato x90 s85 -> Stealth Gunship Inf x95 s100 =[13]=> Hybrid Gunship Inf x108 s115 -> Dropship Nan x119 s150
+LAND/MOUNTED: Elephant Rider Pre x17 s8 =[33]=> War Elephant Med x50 s14 -> Bombard Elephant Ren x59 s22 -> Elephant Gunner Ind x67 s28 =[13]=> Early Tank Ato x80 s36 -> Light Tank Ato x81 s40 -> Main Battle Tank Ato x87 s72 -> Modern Armor Ato x93 s105 -> Thermobaric Tank Inf x98 s120 =[17]=> Stealth Armor Nan x115 s140
+LAND/MOUNTED: Camel Rider Pre x17 s6 =[33]=> Camel Knight Med x50 s12 =[15]=> Camel Gunner Ren x65 s26 =[15]=> Autogyro Ato x80 s40 -> Attack Helicopter Ato x86 s58 -> Helicopter Gunship Ato x90 s85 -> Stealth Gunship Inf x95 s100 =[13]=> Hybrid Gunship Inf x108 s115 -> Dropship Nan x119 s150
+LAND/MOUNTED: Early Chariot Anc x23 s5 -> Chariot Anc x30 s7 -> Carroballista Cla x37 s7 -> War Wagon Cla x39 s9 =[16]=> Siege Wagon Ren x55 s13 =[25]=> Armored Car Ato x80 s36 -> Amphibious APC Ato x84 s50 -> Modern APC Ato x93 s70 =[15]=> Hi-Tech APC Inf x108 s100 -> Shockwave APC Nan x114 s140
+LAND/MOUNTED: Chariot Archer Anc x23 s6 =[13]=> Horse Archer Cla x36 s8 =[19]=> Cuirassier Ren x55 s16 -> Lancer Ren x58 s18 -> Dragoon Ren x59 s19 -> Cavalry Ren x65 s27 =[13]=> Trench Cavalry Ato x78 s33 -> Autogyro Ato x80 s40 -> Attack Helicopter Ato x86 s58 -> Helicopter Gunship Ato x90 s85 -> Stealth Gunship Inf x95 s100 =[13]=> Hybrid Gunship Inf x108 s115 -> Dropship Nan x119 s150
+LAND/MOUNTED: Light Cavalry Cla x36 s10 =[15]=> Mailed Knight Med x51 s14 -> Cuirassier Ren x55 s16 -> Lancer Ren x58 s18 -> Dragoon Ren x59 s19 -> Cavalry Ren x65 s27 =[13]=> Trench Cavalry Ato x78 s33 -> Autogyro Ato x80 s40 -> Attack Helicopter Ato x86 s58 -> Helicopter Gunship Ato x90 s85 -> Stealth Gunship Inf x95 s100 =[13]=> Hybrid Gunship Inf x108 s115 -> Dropship Nan x119 s150
+LAND/MOUNTED: Camel Archer Cla x36 s7 =[29]=> Camel Gunner Ren x65 s26 =[15]=> Autogyro Ato x80 s40 -> Attack Helicopter Ato x86 s58 -> Helicopter Gunship Ato x90 s85 -> Stealth Gunship Inf x95 s100 =[13]=> Hybrid Gunship Inf x108 s115 -> Dropship Nan x119 s150
+LAND/MOUNTED: Tower Elephant Cla x36 s11 =[14]=> War Elephant Med x50 s14 -> Bombard Elephant Ren x59 s22 -> Elephant Gunner Ind x67 s28 =[13]=> Early Tank Ato x80 s36 -> Light Tank Ato x81 s40 -> Main Battle Tank Ato x87 s72 -> Modern Armor Ato x93 s105 -> Thermobaric Tank Inf x98 s120 =[17]=> Stealth Armor Nan x115 s140
+LAND/MOUNTED: Horse Crossbowman Cla x37 s9 =[18]=> Cuirassier Ren x55 s16 -> Lancer Ren x58 s18 -> Dragoon Ren x59 s19 -> Cavalry Ren x65 s27 =[13]=> Trench Cavalry Ato x78 s33 -> Autogyro Ato x80 s40 -> Attack Helicopter Ato x86 s58 -> Helicopter Gunship Ato x90 s85 -> Stealth Gunship Inf x95 s100 =[13]=> Hybrid Gunship Inf x108 s115 -> Dropship Nan x119 s150
+LAND/MOUNTED: Ballista Elephant Cla x39 s11 =[20]=> Bombard Elephant Ren x59 s22 -> Elephant Gunner Ind x67 s28 =[13]=> Early Tank Ato x80 s36 -> Light Tank Ato x81 s40 -> Main Battle Tank Ato x87 s72 -> Modern Armor Ato x93 s105 -> Thermobaric Tank Inf x98 s120 =[17]=> Stealth Armor Nan x115 s140
+LAND/MOUNTED: Heavy Cavalry Med x49 s13 -> Mailed Knight Med x51 s14 -> Cuirassier Ren x55 s16 -> Lancer Ren x58 s18 -> Dragoon Ren x59 s19 -> Cavalry Ren x65 s27 =[13]=> Trench Cavalry Ato x78 s33 -> Autogyro Ato x80 s40 -> Attack Helicopter Ato x86 s58 -> Helicopter Gunship Ato x90 s85 -> Stealth Gunship Inf x95 s100 =[13]=> Hybrid Gunship Inf x108 s115 -> Dropship Nan x119 s150
+LAND/MOUNTED: Ra Knight Med x51 s17 -> Cuirassier Ren x55 s16 -> Lancer Ren x58 s18 -> Dragoon Ren x59 s19 -> Cavalry Ren x65 s27 =[13]=> Trench Cavalry Ato x78 s33 -> Autogyro Ato x80 s40 -> Attack Helicopter Ato x86 s58 -> Helicopter Gunship Ato x90 s85 -> Stealth Gunship Inf x95 s100 =[13]=> Hybrid Gunship Inf x108 s115 -> Dropship Nan x119 s150
+LAND/MOUNTED: Camel Cuirassier Ren x55 s14 -> Camel Gunner Ren x65 s26 =[15]=> Autogyro Ato x80 s40 -> Attack Helicopter Ato x86 s58 -> Helicopter Gunship Ato x90 s85 -> Stealth Gunship Inf x95 s100 =[13]=> Hybrid Gunship Inf x108 s115 -> Dropship Nan x119 s150
+LAND/MOUNTED: Camel Cavalry Ren x65 s26 =[13]=> Camel Trench Cavalry Ato x78 s32 -> Armored Car Ato x80 s36 -> Amphibious APC Ato x84 s50 -> Modern APC Ato x93 s70 =[15]=> Hi-Tech APC Inf x108 s100 -> Shockwave APC Nan x114 s140
+LAND/NANITE: Nanite Swarm Nan x116 s160 =[18]=> Nanite Cloud Tra x134 s360
+LAND/RECON: Wanderer Pre x1 s1 -> Scout Pre x3 s2 =[20]=> Guide Anc x23 s4 =[12]=> Explorer Cla x35 s6 =[17]=> Adventurer Med x52 s9 =[23]=> Motorcycle Ind x75 s18 =[33]=> Unmanned Trike Inf x108 s50
+LAND/RECON: Pack Llama Pre x16 s4 =[36]=> Adventurer Med x52 s9 =[23]=> Motorcycle Ind x75 s18 =[33]=> Unmanned Trike Inf x108 s50
+LAND/RECON: Pack Mule Anc x25 s4 =[27]=> Adventurer Med x52 s9 =[23]=> Motorcycle Ind x75 s18 =[33]=> Unmanned Trike Inf x108 s50
+LAND/RECON: Survey Party Ren x62 s12 =[13]=> Motorcycle Ind x75 s18 =[33]=> Unmanned Trike Inf x108 s50
+LAND/ROBOT: Walker Robot Inf x102 s85 -> Scout Droid Inf x109 s90
+LAND/ROCKET_LAUNCHER: Ancient Rocketeer Cla x39 s6 -> Ancient Hand Cannon Med x46 s12 -> Arquebusier Ren x55 s15 -> Musketman Ren x58 s20 -> Rifleman Ren x63 s26 =[15]=> Trench Infantry Ato x78 s30 -> Infantry Ato x79 s34 -> Marine Ato x81 s39 =[12]=> Modern Marine Ato x93 s55 =[14]=> Hi-Tech Marine Inf x107 s90 -> Power Armored Infantry Nan x111 s120 -> Anti-Personnel Mech Nan x116 s150 -> Walker Mech Nan x121 s190 -> Sentinel Tra x129 s220
+LAND/RUFFIAN: Bandit Footpad Anc x30 s6 =[17]=> Cutthroat Med x47 s12 -> Scoundrel Ren x55 s17 =[12]=> Gunfighter Ind x67 s23 -> Thug Ind x72 s30 =[21]=> Street Gang Ato x93 s70 =[34]=> Technarchist Tra x127 s150
+LAND/RUFFIAN: Bandit Rider Anc x30 s8 =[25]=> Highwayman Ren x55 s20 =[12]=> Outlaw Ind x67 s28 -> Mobster Car Ind x75 s40 -> Robber Ato x80 s50 =[47]=> Technarchist Tra x127 s150
+LAND/SETTLER: Ancestral Band ? x0 s1 =[13]=> Tribe Pre x13 s0 -> Settler Anc x19 s0 =[37]=> Colonist Ren x56 s0 -> Pioneer Ind x67 s0 =[19]=> Aircraft Settler Ato x86 s0
+LAND/SIEGE: Log Ram Pre x15 s2 -> Battering Ram Anc x22 s4 =[17]=> Siege Ram Cla x39 s5 =[15]=> Bombard Ren x54 s11 -> Falconet Ren x55 s15 =[20]=> Light Artillery Ind x75 s30 -> Artillery Ato x80 s40 -> Mobile Artillery Ato x86 s48 -> Rocket Artillery Ato x93 s65 =[14]=> NLOS Cannon Inf x107 s90 -> Walker Artillery Nan x117 s160
+LAND/SIEGE: Oxybeles Cla x35 s6 -> Scorpion Cla x37 s7 -> Ballista Cla x39 s8 -> Heavy Ballista Med x44 s9 -> Fire Arrow Ren x54 s11 -> Culverin Ren x55 s15 =[20]=> Light Artillery Ind x75 s30 -> Artillery Ato x80 s40 -> Mobile Artillery Ato x86 s48 -> Rocket Artillery Ato x93 s65 =[14]=> NLOS Cannon Inf x107 s90 -> Walker Artillery Nan x117 s160
+LAND/SIEGE: Lithobolos Cla x35 s6 -> Mangonel Cla x37 s7 -> Siege Onager Cla x39 s8 -> Trebuchet Med x44 s9 -> Bombard Ren x54 s11 -> Falconet Ren x55 s15 =[20]=> Light Artillery Ind x75 s30 -> Artillery Ato x80 s40 -> Mobile Artillery Ato x86 s48 -> Rocket Artillery Ato x93 s65 =[14]=> NLOS Cannon Inf x107 s90 -> Walker Artillery Nan x117 s160
+LAND/SIEGE: Siege Tower Cla x39 s8 =[15]=> Bombard Ren x54 s11 -> Falconet Ren x55 s15 =[20]=> Light Artillery Ind x75 s30 -> Artillery Ato x80 s40 -> Mobile Artillery Ato x86 s48 -> Rocket Artillery Ato x93 s65 =[14]=> NLOS Cannon Inf x107 s90 -> Walker Artillery Nan x117 s160
+LAND/SIEGE: Ribauldequin Ren x55 s15 -> Organ Gun Ren x61 s20 -> Gatling Gun Ind x72 s25 -> Trench Machine Gun Ato x78 s35 -> Machine Gun Ato x79 s45 -> Modern Machine Gun Ato x84 s55 =[24]=> Unmanned Machine Gun Inf x108 s110
+LAND/SPACE_WORKER: Space Shuttle Ato x93 s0 -> Heavy Rocket Inf x104 s0
+LAND/SPY: Spy Anc x29 s0 =[38]=> Agent Ind x67 s0 =[14]=> Special Agent Ato x81 s0
+LAND/SPY: Intelligencer Ren x55 s0 =[12]=> Agent Ind x67 s0 =[14]=> Special Agent Ato x81 s0
+LAND/STRIKE_TEAM: Ambusher Pre x14 s3 -> Stalkers Anc x23 s5 =[12]=> Assassin Cla x35 s8 =[12]=> Cutthroat Med x47 s12 -> Scoundrel Ren x55 s17 =[12]=> Gunfighter Ind x67 s23 -> Thug Ind x72 s30 =[21]=> Street Gang Ato x93 s70 =[34]=> Technarchist Tra x127 s150
+LAND/STRIKE_TEAM: Hashishin Med x45 s12 -> Sharpshooter Ren x55 s17 =[12]=> Sniper Ind x67 s23 =[21]=> Modern Sniper Ato x88 s70 =[29]=> High Tech Sniper Nan x117 s150
+LAND/STRIKE_TEAM: Special Forces Ato x88 s75 =[23]=> Special Infantry Nan x111 s110 =[13]=> Super Soldier Tra x124 s220
+LAND/THROWING: Stone Thrower ? x0 s1 -> Slinger Pre x5 s2 =[15]=> Archer Anc x20 s4 -> Composite Bowman Anc x30 s5 =[16]=> Longbowman Med x46 s8 -> Arquebusier Ren x55 s15 -> Musketman Ren x58 s20 -> Rifleman Ren x63 s26 =[15]=> Trench Infantry Ato x78 s30 -> Infantry Ato x79 s34 -> Marine Ato x81 s39 =[12]=> Modern Marine Ato x93 s55 =[14]=> Hi-Tech Marine Inf x107 s90 -> Power Armored Infantry Nan x111 s120 -> Anti-Personnel Mech Nan x116 s150 -> Walker Mech Nan x121 s190 -> Sentinel Tra x129 s220
+LAND/THROWING: Atlatlist Pre x12 s4 =[12]=> Javelineer Anc x24 s6 =[15]=> Skirmisher Cla x39 s8 =[19]=> Musketman Ren x58 s20 -> Rifleman Ren x63 s26 =[15]=> Trench Infantry Ato x78 s30 -> Infantry Ato x79 s34 -> Marine Ato x81 s39 =[12]=> Modern Marine Ato x93 s55 =[14]=> Hi-Tech Marine Inf x107 s90 -> Power Armored Infantry Nan x111 s120 -> Anti-Personnel Mech Nan x116 s150 -> Walker Mech Nan x121 s190 -> Sentinel Tra x129 s220
+LAND/THROWING: Arsonist Anc x25 s5 =[21]=> Ancient Flamethrower Med x46 s12 =[33]=> Flamethrower Ato x79 s37 =[12]=> Modern Flamethrower Ato x91 s55 =[21]=> Plasmathrower Nan x112 s85
+LAND/TRACKED: Heavy Tank Ato x81 s60 -> Main Battle Tank Ato x87 s72 -> Modern Armor Ato x93 s105 -> Thermobaric Tank Inf x98 s120 =[17]=> Stealth Armor Nan x115 s140
+LAND/TRADE: Food Merchant Pre x11 s2 =[14]=> Food Caravan Anc x25 s2 =[19]=> Food Train Med x44 s3 =[31]=> Food Freight Ind x75 s5
+LAND/TRADE: Supply Merchant Pre x11 s2 =[14]=> Supply Caravan Anc x25 s2 =[19]=> Supply Train Med x44 s3 =[31]=> Supply Freight Ind x75 s5
+LAND/WHEELED: Jeep Ato x81 s38 =[12]=> Humvee Ato x93 s55 =[15]=> ACV Inf x108 s80
+LAND/WORKER: Entranced Worker ? x0 s0 =[71]=> Industrial Era Worker Ind x71 s0 -> Modern Era Worker Ato x82 s0 =[31]=> Clones Nan x113 s0 -> Android Servitor Nan x121 s0
+LAND/WORKER: Dog Worker Anc x25 s0 =[46]=> Industrial Era Worker Ind x71 s0 -> Modern Era Worker Ato x82 s0 =[31]=> Clones Nan x113 s0 -> Android Servitor Nan x121 s0
+LAND/WORKER: Buffalo Worker Anc x25 s0 =[46]=> Industrial Era Worker Ind x71 s0 -> Modern Era Worker Ato x82 s0 =[31]=> Clones Nan x113 s0 -> Android Servitor Nan x121 s0
+LAND/WORKER: Work Mule Anc x25 s0 =[46]=> Industrial Era Worker Ind x71 s0 -> Modern Era Worker Ato x82 s0 =[31]=> Clones Nan x113 s0 -> Android Servitor Nan x121 s0
+LAND/WORKER: Elephant Worker Anc x25 s0 =[46]=> Industrial Era Worker Ind x71 s0 -> Modern Era Worker Ato x82 s0 =[31]=> Clones Nan x113 s0 -> Android Servitor Nan x121 s0
+LAND/WORKER: Llama Worker Anc x25 s0 =[46]=> Industrial Era Worker Ind x71 s0 -> Modern Era Worker Ato x82 s0 =[31]=> Clones Nan x113 s0 -> Android Servitor Nan x121 s0
+LAND/WORKER: Camel Worker Anc x25 s0 =[46]=> Industrial Era Worker Ind x71 s0 -> Modern Era Worker Ato x82 s0 =[31]=> Clones Nan x113 s0 -> Android Servitor Nan x121 s0
+LAND/WORKER: Hydraulic Engineers Cla x39 s0 =[32]=> Industrial Era Worker Ind x71 s0 -> Modern Era Worker Ato x82 s0 =[31]=> Clones Nan x113 s0 -> Android Servitor Nan x121 s0
+LAND/WORKER: Park Ranger Ind x69 s10 =[18]=> Ecologist Ato x87 s15
+LAND/WORKER: Bulldozer Ind x75 s20 =[38]=> Clones Nan x113 s0 -> Android Servitor Nan x121 s0
+SEA/DIESEL_SHIPS: Early Carrier Ato x79 s32 -> Carrier Ato x86 s40 -> Modern Carrier Ato x90 s50 =[35]=> Fusion Carrier Tra x125 s75
+SEA/DIESEL_SHIPS: Stiletto Boat Inf x95 s55 =[16]=> Fusion Transport Nan x111 s60
+SEA/SEA_WORKER: Workboat (Prehistoric) Pre x14 s0 -> Workboat (Ancient) Anc x22 s0 =[23]=> Workboat (Middle Ages) Med x45 s0 =[23]=> Workboat (Modern) Ind x68 s0 =[34]=> Constructor Ship Inf x102 s0
+SEA/STEAM_SHIPS: Ironclad Ind x68 s24 -> Advanced Ironclad Ind x75 s36 -> Destroyer Ato x80 s46 -> Modern Destroyer Ato x86 s62 -> Modern Frigate Ato x93 s72
+SEA/STEAM_SHIPS: Torpedo Boat Ind x70 s40 =[25]=> Stealth Destroyer Inf x95 s80 =[16]=> Fusion Destroyer Nan x111 s120
+SEA/STEAM_SHIPS: Hospital Ship Ind x75 s14 -> Hospital Ship II Ato x84 s30
+SEA/STEAM_SHIPS: Battlecruiser Ato x78 s48 -> Cruiser Ato x81 s60 -> Missile Cruiser Ato x92 s94 =[24]=> Fusion Cruiser Nan x116 s130
+SEA/SUBMARINE: Submarine Ato x80 s35 -> Attack Submarine Ato x87 s54 -> Nuclear Submarine Ato x92 s80 =[23]=> Fusion Submarine Nan x115 s120
+SEA/SUBMARINE: UBoat Ato x80 s35 -> Attack Submarine Ato x87 s54 -> Nuclear Submarine Ato x92 s80 =[23]=> Fusion Submarine Nan x115 s120
+SEA/SUBMARINE: Stealth Submarine Inf x95 s110 =[20]=> Fusion Submarine Nan x115 s120
+SEA/TRADE: Cog Merchant Anc x29 s1 =[25]=> Carrack Merchant Ren x54 s6 -> Clipper Merchant Ren x61 s8 =[19]=> Liberty Merchant Ato x80 s17 -> Cargo Ship Merchant Ato x85 s25
+SEA/TRADE: Dhow Med x44 s4 -> Carrack Merchant Ren x54 s6 -> Clipper Merchant Ren x61 s8 =[19]=> Liberty Merchant Ato x80 s17 -> Cargo Ship Merchant Ato x85 s25
+SEA/WOODEN_SHIPS: Raft Pre x10 s1 -> Canoe Pre x13 s2 -> Galley Anc x22 s4 =[23]=> Cog Med x45 s6 -> Fluyt Med x52 s10 -> Galleon Ren x56 s16 -> Paddle Steamer Ind x67 s22 -> Transport Ind x75 s30 -> Landing Ship Tank Ato x84 s40 =[27]=> Fusion Transport Nan x111 s60
+SEA/WOODEN_SHIPS: Kayak Pre x13 s1 -> Outrigger Pre x14 s3 =[38]=> Caravel Med x52 s9 -> Sloop Ren x55 s12 -> Frigate Ren x56 s18 =[15]=> Iron Frigate Ind x71 s30 -> Advanced Ironclad Ind x75 s36 -> Destroyer Ato x80 s46 -> Modern Destroyer Ato x86 s62 -> Modern Frigate Ato x93 s72
+SEA/WOODEN_SHIPS: Dragon Ship Pirate Cla x34 s7 =[20]=> Barbary Corsair Ren x54 s14 -> Privateer Ren x58 s17 =[22]=> Assault Ship Ato x80 s55
+SEA/WOODEN_SHIPS: Siege Quinquereme Cla x37 s5 -> Galleass Med x47 s9 -> Sloop of War Med x52 s14 =[13]=> Man'O'War Ren x65 s24 -> Iron Frigate Ind x71 s30 -> Advanced Ironclad Ind x75 s36 -> Destroyer Ato x80 s46 -> Modern Destroyer Ato x86 s62 -> Modern Frigate Ato x93 s72
+SEA/WOODEN_SHIPS: Dromon Cla x37 s7 -> Galleass Med x47 s9 -> Sloop of War Med x52 s14 =[13]=> Man'O'War Ren x65 s24 -> Iron Frigate Ind x71 s30 -> Advanced Ironclad Ind x75 s36 -> Destroyer Ato x80 s46 -> Modern Destroyer Ato x86 s62 -> Modern Frigate Ato x93 s72
+SEA/WOODEN_SHIPS: Longship Med x45 s6 -> Caravel Med x52 s9 -> Sloop Ren x55 s12 -> Frigate Ren x56 s18 =[15]=> Iron Frigate Ind x71 s30 -> Advanced Ironclad Ind x75 s36 -> Destroyer Ato x80 s46 -> Modern Destroyer Ato x86 s62 -> Modern Frigate Ato x93 s72
+SEA/WOODEN_SHIPS: Brigantine Ren x55 s15 -> Man'O'War Ren x65 s24 -> Iron Frigate Ind x71 s30 -> Advanced Ironclad Ind x75 s36 -> Destroyer Ato x80 s46 -> Modern Destroyer Ato x86 s62 -> Modern Frigate Ato x93 s72
+SEA/WOODEN_SHIPS: Ship of the Line Ren x59 s24 =[16]=> Advanced Ironclad Ind x75 s36 -> Destroyer Ato x80 s46 -> Modern Destroyer Ato x86 s62 -> Modern Frigate Ato x93 s72
+
+=== live units of the Nanotech / Transhuman / Stellar eras (general + pack + others), with map categories ===
+-- NANOTECH
+  x111  general Tactical Fusi                        DOOM               AIR        ICBM           s0    cats=EARTH upg= obs=
+  x111  general Special Infantry                     HITECH             LAND       CITY_DEFENSE   s110  cats=EARTH upg=SENTINEL,FERAL obs=
+  x111  general Hover Artillery                      SIEGE              LAND       ATTACK_CITY    s95   cats=EARTH upg=LEVITATION_ARTILLERY obs=
+  x111  general Power Armored Infantry               ASSAULT_MECH       LAND       ATTACK         s120  cats=EARTH upg=ANTI_PERSONNEL_MECH obs=
+  x111  general Medical Lab Technician               HEALTH_CARE        LAND       PROPERTY_CONTR s70   cats=EARTH upg= obs=
+  x111  general Fusion Transport                     NUCLEAR_SHIPS      SEA        ASSAULT_SEA    s60   cats=EARTH upg= obs=
+  x111  general Fusion Destroyer                     NUCLEAR_SHIPS      SEA        ATTACK_SEA     s120  cats=EARTH upg= obs=
+  x111  general Construction Ship                    SPACE_WORKER       LAND       WORKER         s0    cats=EARTH,CISLUNAR,LUNAR,SOLAR_SYSTEM,MARTIAN,VENUSIAN upg= obs=
+  x111  general Cislunar Settler                     SETTLER            LAND       SETTLE         s0    cats=EARTH,CISLUNAR upg= obs=
+  x111  general Cislunar Workship                    SPACE_WORKER       LAND       WORKER         s0    cats=CISLUNAR upg= obs=
+  x112  general Hypersonic Fighter                   STEALTH            AIR        DEFENSE_AIR    s0    cats=EARTH upg=ORBITAL_FIGHTER obs=
+  x112  general Plasmathrower                        SIEGE              LAND       CITY_SPECIAL   s85   cats=EARTH upg= obs=
+  x112  general Chrome Infantry                      CLONES             LAND       CITY_DEFENSE   s100  cats=EARTH upg=CLONE_INFANTRY obs=
+  x112  general Lunar Settler                        SETTLER            LAND       SETTLE         s0    cats=EARTH,CISLUNAR,LUNAR upg= obs=
+  x112  general Cislunar Infantry                    ROBOT              IMMOBILE   CITY_DEFENSE   s80   cats=CISLUNAR upg= obs=
+  x112  general Space Work Crew                      SPACE_WORKER       LAND       WORKER         s0    cats=EARTH,CISLUNAR upg= obs=
+  x112  general Lunar Bulldozer                      SPACE_WORKER       LAND       WORKER         s20   cats=LUNAR upg= obs=
+  x113  general Automated Infantry                   ROBOT              LAND       CITY_DEFENSE   s110  cats=EARTH upg=WARBOT_INFANTRY obs=
+  x113  general Clone Infantry                       CLONES             LAND       CITY_DEFENSE   s110  cats=EARTH upg=AUTOMATONS obs=
+  x113  general Clones                               WORKER             LAND       WORKER         s0    cats=EARTH upg=WORKER_ANDROID obs=TRANSHUMAN_LIFESTYLE
+  x113  general Planetary Settler                    SETTLER            LAND       SETTLE         s0    cats=EARTH,CISLUNAR,SOLAR_SYSTEM,MARTIAN,VENUSIAN,LUNAR upg= obs=
+  x113  general Lunar Infantry                       ROBOT              LAND       CITY_DEFENSE   s90   cats=LUNAR upg= obs=
+  x113  pack   Hologram Revue                       ENTERTAINER        LAND       MERCHANT       s0    cats=EARTH upg= obs=
+  x114  general Shockwave APC                        HITECH             LAND       CITY_DEFENSE   s140  cats=EARTH upg= obs=
+  x114  pack   Cargo Tug                            TRADE              LAND       MERCHANT       s0    cats=CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC upg= obs=
+  x115  general Stealth Armor                        DREADNOUGHT        LAND       ATTACK         s140  cats=EARTH upg= obs=
+  x115  general Fusion Submarine                     SUBMARINE          SEA        RESERVE_SEA    s120  cats=EARTH upg= obs=
+  x115  general Martian Settler                      SETTLER            LAND       SETTLE         s0    cats=MARTIAN upg= obs=
+  x115  general Venus Settler                        SETTLER            LAND       SETTLE         s0    cats=VENUSIAN upg= obs=
+  x115  general Magsail Worker                       SPACE_WORKER       LAND       WORKER         s0    cats=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC upg= obs=
+  x116  general Automatons                           CLONES             LAND       CITY_DEFENSE   s120  cats=EARTH upg=CYBORG,BLEEDER obs=
+  x116  general Tesla Infantry                       HITECH             LAND       ATTACK_CITY    s100  cats=EARTH upg= obs=
+  x116  general Anti-Personnel Mech                  ASSAULT_MECH       LAND       ATTACK         s150  cats=EARTH upg=WALKER_MECH obs=
+  x116  general Warbot Infantry                      ROBOT              LAND       CITY_DEFENSE   s120  cats=EARTH upg=DROID_INFANTRY obs=
+  x116  general Assault Droid                        ROBOT              LAND       ATTACK         s130  cats=EARTH upg=SIEGE_DROID,WALKER_ARTILLERY obs=
+  x116  general Nanite Swarm                         NANITE             LAND       ATTACK_CITY    s160  cats=EARTH upg=NANITE_CLOUD obs=
+  x116  general Fusion Cruiser                       NUCLEAR_SHIPS      SEA        RESERVE_SEA    s130  cats=EARTH upg= obs=
+  x116  general Cislunar Invasion Force              EARLY_SPACESHIP    LAND       ATTACK_CITY    s120  cats=CISLUNAR upg= obs=
+  x117  general Peace Maker                          DOOM               AIR        ICBM           s0    cats=EARTH upg= obs=
+  x117  general EMP SAM Infantry                     HITECH             LAND       COUNTER        s145  cats=EARTH upg= obs=
+  x117  general Walker Artillery                     SIEGE              LAND       ATTACK_CITY    s160  cats=EARTH upg= obs=
+  x117  general Droid Infantry                       ROBOT              LAND       CITY_DEFENSE   s130  cats=EARTH upg=ANDROID_INFANTRY obs=
+  x117  general Siege Droid                          ROBOT              LAND       ATTACK_CITY    s195  cats=EARTH upg= obs=
+  x117  general High Tech Sniper                     STRIKE_TEAM        LAND       ATTACK         s150  cats=EARTH upg= obs=
+  x117  general Extraction Facility                  SEA_WORKER         SEA        WORKER_SEA     s0    cats=EARTH upg= obs=
+  x117  general Martian Worker                       SPACE_WORKER       LAND       WORKER         s0    cats=MARTIAN upg= obs=
+  x117  general Venus Worker                         SPACE_WORKER       LAND       WORKER         s0    cats=VENUSIAN upg= obs=
+  x119  general Dropship                             HELICOPTER         LAND       PARADROP       s150  cats=EARTH upg= obs=
+  x119  general Droid Helicopter                     HELICOPTER         LAND       ATTACK         s155  cats=EARTH upg= obs=
+  x119  general Genetic Soldier                      CLONES             LAND       ATTACK_CITY    s140  cats=EARTH upg=FERAL obs=
+  x119  general Droid Tank                           TRACKED            LAND       ATTACK         s140  cats=EARTH upg= obs=
+  x119  general Android Infantry                     ROBOT              LAND       CITY_DEFENSE   s140  cats=EARTH upg=CYBORG,SENTROID_INFANTRY obs=
+  x119  general Hi-Tech Hovercraft                   HOVERCRAFT         LAND       ATTACK         s100  cats=EARTH upg= obs=
+  x119  general Robotic Imperial Guard               ROBOT              LAND       CITY_DEFENSE   s200  cats=EARTH upg= obs=
+  x119  general Service Droid                        HELICOPTER         LAND       HEALER         s60   cats=EARTH upg=NANITE_REPAIR_CLOUD obs=
+  x119  general Systems Analyst                      HITECH             LAND       PROPERTY_CONTR s20   cats=EARTH upg= obs=
+  x119  general Medevac Dropship                     HEALTH_CARE        LAND       PROPERTY_CONTR s90   cats=EARTH upg= obs=
+  x119  general Martian Infantry                     ROBOT              LAND       CITY_DEFENSE   s110  cats=MARTIAN upg= obs=
+  x119  general Venus Infantry                       ROBOT              LAND       CITY_DEFENSE   s110  cats=VENUSIAN upg= obs=
+  x119  general Lunar Worker                         SPACE_WORKER       LAND       WORKER         s0    cats=LUNAR upg= obs=
+  x120  general Plague Bringer                       DOOM               AIR        ICBM           s0    cats=EARTH upg= obs=
+  x120  general Orbital Fighter                      ORBITAL_AIRCRAFT   AIR        DEFENSE_AIR    s0    cats=EARTH upg= obs=
+  x120  general Orbital Bomber                       ORBITAL_AIRCRAFT   AIR        ATTACK_AIR     s0    cats=EARTH upg= obs=
+  x120  general Heavy Levitation Tank                DREADNOUGHT        LAND       ATTACK         s150  cats=EARTH upg= obs=
+  x120  general Levitation Artillery                 SIEGE              LAND       ATTACK_CITY    s170  cats=EARTH upg= obs=
+  x121  general Cyborg                               HITECH             LAND       COUNTER        s200  cats=EARTH upg=ANTHROID_INFANTRY,FERAL obs=
+  x121  general Walker Mech                          ASSAULT_MECH       LAND       ATTACK_CITY    s190  cats=EARTH upg=HITECH_ROBOT,SENTINEL obs=
+  x121  general Android Servitor                     WORKER             LAND       WORKER         s0    cats=EARTH upg= obs=
+-- TRANSHUMAN
+  x123  culture Dolphin Mech                         ASSAULT_MECH       LAND       ATTACK_CITY    s120  cats=EARTH upg= obs=
+  x123  general Deep Space Settler                   SETTLER            LAND       SETTLE         s0    cats=CISLUNAR,EARTH,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC upg= obs=
+  x123  general Cybernetic Work Crew                 SPACE_WORKER       LAND       WORKER         s0    cats=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM upg= obs=
+  x123  general Captured Asteroid                    SPACE_WORKER       LAND       WORKER         s0    cats=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM upg= obs=
+  x123  pack   Emigrant Liner                       SETTLER            LAND       MERCHANT       s0    cats=EARTH,CISLUNAR,SOLAR_SYSTEM upg= obs=
+  x123  pack   Bulk Freighter                       TRADE              LAND       MERCHANT       s0    cats=CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC upg= obs=
+  x124  general Super Soldier                        CLONES             LAND       ATTACK_CITY    s220  cats=EARTH upg= obs=
+  x124  general Sentroid Infantry                    ROBOT              LAND       CITY_DEFENSE   s220  cats=EARTH upg=ANTHROID_INFANTRY obs=
+  x124  animal Canis Superior                       ANIMAL             LAND       PILLAGE_COUNTE s90   cats=EARTH upg= obs=
+  x124  animal Felis Superior                       FELINE             LAND       PILLAGE_COUNTE s160  cats=EARTH upg= obs=
+  x124  general Planetary Infantry                   ROBOT              LAND       CITY_DEFENSE   s130  cats=SOLAR_SYSTEM upg= obs=
+  x124  pack   Volatiles Tanker                     TRADE              LAND       MERCHANT       s0    cats=CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC upg= obs=
+  x125  general Nanite Spy                           SPY                LAND       SPY            s0    cats=EARTH upg= obs=
+  x125  general Fusion Carrier                       NUCLEAR_SHIPS      SEA        CARRIER_SEA    s75   cats=EARTH upg= obs=
+  x125  pack   Zero-G Acrobats                      ENTERTAINER        LAND       MERCHANT       s0    cats=CISLUNAR,SOLAR_SYSTEM upg= obs=
+  x126  general Y.A.M.                               DOOM               AIR        ICBM           s0    cats=EARTH upg= obs=
+  x126  general Solar Workship                       SPACE_WORKER       LAND       WORKER         s0    cats=CISLUNAR,SOLAR_SYSTEM,TITANIC upg= obs=
+  x127  general Fusion Nova                          DOOM               AIR        ICBM           s0    cats=EARTH upg= obs=
+  x127  general Technarchist                         CRIMINAL           LAND       INFILTRATOR    s150  cats=EARTH upg= obs=
+  x127  pack   Habitat Seedship                     SETTLER            LAND       SETTLE         s0    cats=CISLUNAR,EARTH,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC upg= obs=
+  x127  pack   Titan Infantry                       ROBOT              LAND       CITY_DEFENSE   s140  cats=TITANIC upg= obs=
+  x128  general Anthroid Infantry                    ROBOT              LAND       CITY_DEFENSE   s230  cats=EARTH upg=HITECH_ROBOT obs=
+  x128  general Transhuman Work Crew                 SPACE_WORKER       LAND       WORKER         s0    cats=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM,JOVIAN,TITANIC upg= obs=
+  x129  general Dreadnought Armor                    DREADNOUGHT        LAND       ATTACK         s240  cats=EARTH upg= obs=
+  x129  general Assault Mech                         ASSAULT_MECH       LAND       ATTACK         s220  cats=EARTH upg= obs=
+  x129  general Sentinel                             LAW_ENFORCEMENT    LAND       PROPERTY_CONTR s220  cats=EARTH upg= obs=
+  x129  general Warlord Marshal                      GUN                LAND       GENERAL        s120  cats=EARTH upg=WARLORDVIII obs=
+  x129  general Nanite Repair Cloud                  NANITE             LAND       PROPERTY_CONTR s140  cats=EARTH upg=ANIMA_REPAIR_CLOUD obs=
+  x129  general Fusion Battleship                    NUCLEAR_SHIPS      SEA        ATTACK_SEA     s150  cats=EARTH upg= obs=
+  x129  general Deep Space Infantry                  ROBOT              IMMOBILE   CITY_DEFENSE   s150  cats=SOLAR_SYSTEM upg= obs=
+  x129  general Captured Comet                       SPACE_WORKER       LAND       WORKER         s0    cats=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM upg= obs=
+  x129  pack   Assault Lander                       NUCLEAR_SPACESHIP  LAND       ATTACK_CITY    s150  cats=LUNAR,MARTIAN,VENUSIAN,TITANIC upg= obs=
+  x131  general Hi-Tech Robot                        ROBOT              LAND       ATTACK_CITY    s290  cats=EARTH upg= obs=
+  x131  pack   Patrol Corvette                      NUCLEAR_SPACESHIP  LAND       ATTACK         s150  cats=CISLUNAR,SOLAR_SYSTEM,JOVIAN upg= obs=
+  x132  general Anima Repair Cloud                   NANITE             LAND       PROPERTY_CONTR s160  cats=EARTH upg= obs=
+  x134  general Nanite Cloud                         NANITE             LAND       ATTACK_CITY    s360  cats=EARTH upg= obs=
+  x134  general Nanoworker                           SPACE_WORKER       LAND       WORKER         s0    cats=CISLUNAR,EARTH,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC upg= obs=
+-- GALACTIC
+  x136  pack   Colony Ark                           SETTLER            LAND       SETTLE         s0    cats=CISLUNAR,EARTH,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC upg= obs=
+  x138  general Attack Ship                          NUCLEAR_SPACESHIP  LAND       ATTACK_CITY    s180  cats=SOLAR_SYSTEM upg= obs=
+  x138  pack   Exodus Fleet                         SETTLER            LAND       MERCHANT       s0    cats=EARTH,CISLUNAR,SOLAR_SYSTEM upg= obs=
+  x138  pack   Torch Freighter                      TRADE              LAND       MERCHANT       s0    cats=CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC upg= obs=
+  x139  general Worldship Defender                   ROBOT              IMMOBILE   CITY_DEFENSE   s130  cats=GALACTIC upg= obs=
+  x139  pack   Worldship Alpha Centauri             SETTLER            LAND       MERCHANT       s0    cats=CISLUNAR,SOLAR_SYSTEM upg= obs=
+  x139  pack   Worldship Barnard's Star             SETTLER            LAND       MERCHANT       s0    cats=CISLUNAR,SOLAR_SYSTEM upg= obs=
+  x140  pack   Worldship Epsilon Eridani            SETTLER            LAND       MERCHANT       s0    cats=CISLUNAR,SOLAR_SYSTEM upg= obs=
+  x140  pack   Swarm Guardian                       ROBOT              IMMOBILE   CITY_DEFENSE   s200  cats=CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC upg= obs=
+  x143  general Bracewell Probe                      SPACE_WORKER       LAND       WORKER         s0    cats=GALACTIC upg= obs=
+  x143  pack   Worldship Ross 128                   SETTLER            LAND       MERCHANT       s0    cats=CISLUNAR,SOLAR_SYSTEM upg= obs=
+  x144  general Posthuman Work Crew                  SPACE_WORKER       LAND       WORKER         s0    cats=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM,JOVIAN,TITANIC,PLASMA,GALACTIC upg= obs=
+  x144  pack   Worldship Tau Ceti                   SETTLER            LAND       MERCHANT       s0    cats=CISLUNAR,SOLAR_SYSTEM upg= obs=
+  x145  general Interstellar Invader                 ANTIMATTER_SPACESH LAND       ATTACK_CITY    s240  cats=GALACTIC upg= obs=
+  x145  pack   Worldship Teegarden's Star           SETTLER            LAND       MERCHANT       s0    cats=CISLUNAR,SOLAR_SYSTEM upg= obs=
+  x145  pack   Swarm Seeder                         SETTLER            LAND       SETTLE         s0    cats=CISLUNAR,EARTH,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC upg= obs=
+  x146  general Warlord Overlord                     GUN                LAND       GENERAL        s160  cats=EARTH upg= obs=
+  x147  general Cosmic Worker                        SPACE_WORKER       LAND       WORKER         s0    cats=CISLUNAR,VENUSIAN,JOVIAN,SOLAR_SYSTEM,GALACTIC,UNIVERSAL,DISTANT,EARTH,LUNAR,MARTIAN upg= obs=
+  x147  general Cosmic Work Crew                     SPACE_WORKER       LAND       WORKER         s0    cats=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM,JOVIAN,TITANIC,PLASMA,GALACTIC,MILKY_WAY,UNIVERSAL upg= obs=
+  x149  general Shapeshifting Work Crew              SPACE_WORKER       LAND       WORKER         s0    cats=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM,JOVIAN,TITANIC,PLASMA,GALACTIC,MILKY_WAY,UNIVERSAL upg= obs=
+  x149  general Hyperintelligent Work Crew           SPACE_WORKER       LAND       WORKER         s0    cats=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM,JOVIAN,TITANIC,INTERSTELLAR,PLASMA,GALACTIC,MILKY_WAY,UNIVERSAL,DISTANT,HYPERSPACE upg= obs=
+  x149  general Energy Swarm                         SPACE_WORKER       LAND       WORKER         s0    cats= upg= obs=
+
+=== DEAD units and units that upgrade INTO a dead unit ===
+  DEAD UNIT_WORLDSHIP (Worldship) SETTLER GALACTIC DEAD:INTERSTELLAR_TRAVEL
+  DEAD UNIT_WORLDSHIP2 (Genetic Seedship) SETTLER GALACTIC DEAD:ADVANCED_SEEDSHIPS
+  DEAD UNIT_WORLDSHIP3 (Alcubierre Seedship) SETTLER COSMIC DEAD:SPACE_CREASING
+  DEAD UNIT_WORLDSHIP4 (Quantum Seedship) SETTLER TRANSCENDENT DEAD:HORIZON_BREAKING
+  DEAD UNIT_HYPERSHIP (Hyperseedship) SETTLER TRANSCENDENT DEAD:DUALFLUX_QUANTUM_TEMPORAL_RIFT
+  DEAD UNIT_INT_BATTLECRUISER (Interstellar Battlecruiser) ANTIMATTER_SPACESHIP GALACTIC DEAD:TRANSTANGIBLE_NEUTRINO_ACCELERATORS
+  DEAD UNIT_HYPER_BATTLECRUISER (Neutronium Battlecruiser) WORMHOLE_SPACESHIP COSMIC DEAD:NEUTRONIUM
+  DEAD UNIT_HYPERSPACE_DEFENDER (Hyperspace Defender) ROBOT TRANSCENDENT DEAD:ENDOGENOUS_EUCLIDEAN_PROPULSION
+  DEAD UNIT_CHRONOFORM_SHIP (Chronoforming Ship) SPACE_WORKER COSMIC DEAD:STABLE_TIME_LOOPS
+  DEAD UNIT_BACTERIA_SWARM (Bacteria Swarm) SPACE_WORKER COSMIC DEAD:DIRECTED_PANSPERMIA
+  DEAD UNIT_LIFE_SWARM (Life Swarm) SPACE_WORKER COSMIC DEAD:GRAND_UNIFICATION_BIOLOGY
+  DEAD UNIT_INTERSTELLAR_PROBE (Interstellar Probe) SPACE_WORKER GALACTIC DEAD:INTERSTELLAR_TRAVEL
+  DEAD UNIT_VON_NEUMANN_PROBE (Von Neumann Probe) SPACE_WORKER GALACTIC DEAD:FOLDING_SPACE
+  DEAD UNIT_QUANTUM_PROBE (Quantum Probe) SPACE_WORKER COSMIC DEAD:QUANTUM_RAMJET
+  DEAD UNIT_INTERDIMENSIONAL_PROBE (Interdimensional Probe) SPACE_WORKER TRANSCENDENT DEAD:ENDLESS_EXPLORATION
+  DEAD UNIT_INTERSTELLAR_WORKER (Interstellar Workcraft) SPACE_WORKER GALACTIC DEAD:INTERSTELLAR_TRADE
+  DEAD UNIT_INTERGALACTIC_REWARD (Mission Reward (Intergalactic)) SPACE_WORKER GALACTIC DEAD:FOLDING_SPACE
+  DEAD UNIT_DISTANT_COSMOS_REWARD (Mission Reward (Distant Cosmos)) SPACE_WORKER COSMIC DEAD:QUANTUM_RAMJET
+  DEAD UNIT_HYPERSPACE_REWARD (Mission Reward (Hyperspace)) SPACE_WORKER TRANSCENDENT DEAD:ENDLESS_EXPLORATION
+  DEAD UNIT_MULTIVERSE_REWARD (Mission Reward (Multiverse)) SPACE_WORKER TRANSCENDENT DEAD:MULTIVERSE_TRAVERSAL

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons module, batch BR: gives the 11 BR builds to the three live space workers (as batch OT did; DECISIONS 1).
+     Each entry re-declares a P2K unit with nothing but Builds; the loader merges it into the live entry and
+     CvUnitInfo::copyNonDefaults unites the Builds lists (OT and WI merge into the same units already).
+     FormationType is restated on purpose (read() leaves it empty when absent; CvUnitInfo.cpp 4362 / 5854).
+     Do not add other tags here: a restated tag replaces the P2K value. -->
+<Civ4UnitInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4UnitSchema.xml">
+	<UnitInfos>
+		<UnitInfo>
+			<Type>UNIT_SOLARSAIL_WORKER</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_GEOSTATIONARY_PLATFORM</BuildType>
+				<BuildType>BUILD_HZ_LAGRANGE_DEPOT</BuildType>
+				<BuildType>BUILD_HZ_CAPTURE_RIG</BuildType>
+				<BuildType>BUILD_HZ_SALVAGE_TENDER</BuildType>
+				<BuildType>BUILD_HZ_CORRIDOR_BEACON</BuildType>
+				<BuildType>BUILD_HZ_ASTEROID_PROCESSING_RIG</BuildType>
+				<BuildType>BUILD_HZ_VOLATILE_EXTRACTION_RIG</BuildType>
+				<BuildType>BUILD_HZ_TROJAN_MINING_STATION</BuildType>
+				<BuildType>BUILD_HZ_ICE_DWARF_STATION</BuildType>
+				<BuildType>BUILD_HZ_FOCAL_STATION</BuildType>
+				<BuildType>BUILD_HZ_HELIOPAUSE_STATION</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_MAGSAIL_WORKER</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_GEOSTATIONARY_PLATFORM</BuildType>
+				<BuildType>BUILD_HZ_LAGRANGE_DEPOT</BuildType>
+				<BuildType>BUILD_HZ_CAPTURE_RIG</BuildType>
+				<BuildType>BUILD_HZ_SALVAGE_TENDER</BuildType>
+				<BuildType>BUILD_HZ_CORRIDOR_BEACON</BuildType>
+				<BuildType>BUILD_HZ_ASTEROID_PROCESSING_RIG</BuildType>
+				<BuildType>BUILD_HZ_VOLATILE_EXTRACTION_RIG</BuildType>
+				<BuildType>BUILD_HZ_TROJAN_MINING_STATION</BuildType>
+				<BuildType>BUILD_HZ_ICE_DWARF_STATION</BuildType>
+				<BuildType>BUILD_HZ_FOCAL_STATION</BuildType>
+				<BuildType>BUILD_HZ_HELIOPAUSE_STATION</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_NANOWORKER</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_GEOSTATIONARY_PLATFORM</BuildType>
+				<BuildType>BUILD_HZ_LAGRANGE_DEPOT</BuildType>
+				<BuildType>BUILD_HZ_CAPTURE_RIG</BuildType>
+				<BuildType>BUILD_HZ_SALVAGE_TENDER</BuildType>
+				<BuildType>BUILD_HZ_CORRIDOR_BEACON</BuildType>
+				<BuildType>BUILD_HZ_ASTEROID_PROCESSING_RIG</BuildType>
+				<BuildType>BUILD_HZ_VOLATILE_EXTRACTION_RIG</BuildType>
+				<BuildType>BUILD_HZ_TROJAN_MINING_STATION</BuildType>
+				<BuildType>BUILD_HZ_ICE_DWARF_STATION</BuildType>
+				<BuildType>BUILD_HZ_FOCAL_STATION</BuildType>
+				<BuildType>BUILD_HZ_HELIOPAUSE_STATION</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+	</UnitInfos>
+</Civ4UnitInfos>

@@ -1,0 +1,1086 @@
+type	name	era	x	y	dis	src	or	and	required_by
+TECH_CAVE_DWELLING	Cave Dwelling	PREHISTORIC	1	1	0	core			Shelter Building; Petroglyphs
+TECH_NOMADISM	Nomadism	PREHISTORIC	1	9	0	core			Scavenging; Gathering
+TECH_LANGUAGE	Language	PREHISTORIC	1	17	0	core			Oral Tradition; Cooperation
+TECH_SCAVENGING	Scavenging	PREHISTORIC	2	5	0	core	Nomadism		Trails; Deception; Tool Making
+TECH_GATHERING	Gathering	PREHISTORIC	2	13	0	core	Nomadism		Tool Making; Herbalism; Controlled Fire; Weaving; Cooperation
+TECH_TRAILS	Trails	PREHISTORIC	3	3	0	core	Scavenging		Persistence Hunting; Counting; Skinning
+TECH_DECEPTION	Deception	PREHISTORIC	3	5	0	core	Scavenging		Cooperation
+TECH_TOOL_MAKING	Tool Making	PREHISTORIC	3	7	0	core	Scavenging	Gathering	Shelter Building; Hard-Hammer Percussion; Persistence Hunting
+TECH_HERBALISM	Herbalism	PREHISTORIC	3	11	0	core	Gathering		Ground Stone; Ritualism
+TECH_CONTROLLED_FIRE	Controlled Fire	PREHISTORIC	3	13	0	core	Gathering		Cooking; Natural Pigments
+TECH_WEAVING	Weaving	PREHISTORIC	3	15	0	core	Gathering		Shelter Building; Basketry
+TECH_ORAL_TRADITION	Oral Tradition	PREHISTORIC	3	17	0	core	Language		Hard-Hammer Percussion; Prehistoric Music
+TECH_SHELTER_BUILDING	Shelter Building	PREHISTORIC	4	1	0	core	Cave Dwelling	Tool Making; Weaving	Binding; Bark Working
+TECH_COOPERATION	Cooperation	PREHISTORIC	4	5	0	core	Deception	Language; Gathering	Prehistoric Dance
+TECH_HARD_HAMMER_PERCUSSION	Hard-Hammer Percussion	PREHISTORIC	4	7	0	core	Tool Making	Oral Tradition	Soft-Hammer Percussion; Ground Stone
+TECH_PERSISTENCE_HUNTING	Persistence Hunting	PREHISTORIC	4	9	0	core	Tool Making	Trails	Cooking; Trapping
+TECH_BASKETRY	Basketry	PREHISTORIC	4	15	0	core	Weaving		Binding
+TECH_PREHISTORIC_MUSIC	Prehistoric Music	PREHISTORIC	4	17	0	core	Oral Tradition		Ritualism; Prehistoric Dance; Signaling [r7:TW]
+TECH_BINDING	Binding	PREHISTORIC	5	1	0	core	Shelter Building	Basketry	Trapping; Sewing; Composite Tools; Raft Building
+TECH_COUNTING	Counting	PREHISTORIC	5	3	0	core	Trails		Games
+TECH_SOFT_HAMMER_PERCUSSION	Soft-Hammer Percussion	PREHISTORIC	5	5	0	core	Hard-Hammer Percussion		Scraping; Chopping; Piercing
+TECH_GROUND_STONE	Ground Stone	PREHISTORIC	5	7	0	core	Hard-Hammer Percussion	Herbalism	Natural Pigments
+TECH_RITUALISM	Ritualism	PREHISTORIC	5	11	0	core	Herbalism	Prehistoric Music	Natural Pigments
+TECH_COOKING	Cooking	PREHISTORIC	5	13	0	core	Controlled Fire	Persistence Hunting	Drying; Fire Making
+TECH_PREHISTORIC_DANCE	Prehistoric Dance	PREHISTORIC	5	17	0	core	Prehistoric Music	Cooperation	Cultural Identity
+TECH_SCRAPING	Scraping	PREHISTORIC	6	3	0	core	Soft-Hammer Percussion		Bark Working; Skinning; Carving
+TECH_CHOPPING	Chopping	PREHISTORIC	6	5	0	core	Soft-Hammer Percussion		Carving
+TECH_PIERCING	Piercing	PREHISTORIC	6	7	0	core	Soft-Hammer Percussion		Sewing; Sharpening
+TECH_TRAPPING	Trapping	PREHISTORIC	6	9	0	core	Persistence Hunting	Binding	Trap Fishing; Tracking
+TECH_NATURAL_PIGMENTS	Natural Pigments	PREHISTORIC	6	11	0	core	Ritualism	Controlled Fire; Ground Stone	Poison Crafting; Adhesives; Petroglyphs
+TECH_CULTURAL_IDENTITY	Cultural Identity	PREHISTORIC	6	17	0	core	Prehistoric Dance		Games; Petroglyphs; Personal Adornments
+TECH_SEWING	Sewing	PREHISTORIC	7	1	0	core	Binding	Piercing	Trap Fishing; Personal Adornments
+TECH_BARK_WORKING	Bark Working	PREHISTORIC	7	3	0	core	Scraping	Shelter Building	Adhesives; Simple Wood Working
+TECH_SKINNING	Skinning	PREHISTORIC	7	5	0	core	Scraping	Trails	Bone Working; Portable Shelters; Tanning
+TECH_CARVING	Carving	PREHISTORIC	7	7	0	core	Chopping	Scraping	Bone Working; Simple Wood Working
+TECH_SHARPENING	Sharpening	PREHISTORIC	7	9	0	core	Piercing		Bone Working; Flint Knapping; Tracking
+TECH_POISON_CRAFTING	Poison Crafting	PREHISTORIC	7	11	0	core	Natural Pigments		Tracking; Naturopathy
+TECH_DRYING	Drying	PREHISTORIC	7	13	0	core	Cooking		Naturopathy; Tanning
+TECH_GAMES	Games	PREHISTORIC	7	15	0	core	Cultural Identity	Counting	Theft; Conduct
+TECH_TRAP_FISHING	Trap Fishing	PREHISTORIC	8	1	0	core	Sewing	Trapping	Spear Making
+TECH_ADHESIVES	Adhesives	PREHISTORIC	8	3	0	core	Bark Working	Natural Pigments	Composite Tools; Raft Building
+TECH_BONE_WORKING	Bone Working	PREHISTORIC	8	5	0	core	Skinning	Carving; Sharpening	Personal Adornments; Composite Tools
+TECH_FLINT_KNAPPING	Flint Knapping	PREHISTORIC	8	9	0	core	Sharpening		Microlith
+TECH_TRACKING	Tracking	PREHISTORIC	8	11	0	core	Sharpening	Trapping; Poison Crafting	Portable Shelters; Hunting
+TECH_PETROGLYPHS	Petroglyphs	PREHISTORIC	8	17	0	core	Cultural Identity	Cave Dwelling; Natural Pigments	Conduct
+TECH_PERSONAL_ADORNMENTS	Personal Adornments	PREHISTORIC	9	3	0	core	Bone Working	Cultural Identity; Sewing	Bead Making; Tattoos; Ceremonial Burial
+TECH_COMPOSITE_TOOLS	Composite Tools	PREHISTORIC	9	5	0	core	Bone Working	Binding; Adhesives	Spear Making; Axe Making
+TECH_SIMPLE_WOOD_WORKING	Simple Wood Working	PREHISTORIC	9	7	0	core	Carving	Bark Working	Raft Building; Fire Making; Axe Making
+TECH_MICROLITH	Microlith	PREHISTORIC	9	9	0	core	Flint Knapping		Spear Making; Axe Making; Heat Treatment; Stone Building
+TECH_NATUROPATHY	Naturopathy	PREHISTORIC	9	13	0	core	Drying	Poison Crafting	Tattoos; Ceremonial Burial
+TECH_THEFT	Theft	PREHISTORIC	9	15	0	core	Games		Warfare
+TECH_CONDUCT	Conduct	PREHISTORIC	9	17	0	core	Petroglyphs	Games	Barter
+TECH_SPEAR_MAKING	Spear Making	PREHISTORIC	10	1	0	core	Trap Fishing	Composite Tools; Microlith	Spearfishing; Atlatl Making; Obsidian Weapons
+TECH_BEAD_MAKING	Bead Making	PREHISTORIC	10	3	0	core	Personal Adornments		Barter
+TECH_RAFT_BUILDING	Raft Building	PREHISTORIC	10	5	0	core	Simple Wood Working	Binding; Adhesives	Spearfishing
+TECH_FIRE_MAKING	Fire Making	PREHISTORIC	10	7	0	core	Simple Wood Working	Cooking	Heat Treatment; Tanning; Animism; Signaling [r7:TW]
+TECH_AXE_MAKING	Axe Making	PREHISTORIC	10	9	0	core	Simple Wood Working	Composite Tools; Microlith	Woodworking; Obsidian Weapons
+TECH_PORTABLE_SHELTERS	Portable Shelters	PREHISTORIC	10	11	0	core	Tracking	Skinning	Stone Building; Tribalism
+TECH_TATTOOS	Tattoos	PREHISTORIC	10	13	0	core	Naturopathy	Personal Adornments	Animism
+TECH_CEREMONIAL_BURIAL	Ceremonial Burial	PREHISTORIC	10	15	0	core	Naturopathy	Personal Adornments	Animism
+TECH_SPEARFISHING	Spearfishing	PREHISTORIC	11	1	0	core	Spear Making	Raft Building	Boat Building
+TECH_HEAT_TREATMENT	Heat Treatment	PREHISTORIC	11	3	0	core	Fire Making	Microlith	Obsidian Weapons
+TECH_TANNING	Tanning	PREHISTORIC	11	5	0	core	Fire Making	Skinning; Drying	Slash-and-Burn; Hunting
+TECH_WOODWORKING	Woodworking	PREHISTORIC	11	9	0	core	Axe Making		Carpentry; Atlatl Making
+TECH_STONE_BUILDING	Stone Building	PREHISTORIC	11	11	0	core	Portable Shelters	Microlith	Megalith Construction
+TECH_BARTER	Barter	PREHISTORIC	11	17	0	core	Conduct	Bead Making	Pictographs; Arithmetic; Tribalism
+TECH_SLASH_AND_BURN	Slash-and-Burn	PREHISTORIC	12	5	0	core	Tanning		Earth Oven; Animal Husbandry
+TECH_CARPENTRY	Carpentry	PREHISTORIC	12	9	0	core	Woodworking		Boat Building; Arithmetic; Tribalism
+TECH_ATLATL_MAKING	Atlatl Making	PREHISTORIC	12	11	0	core	Woodworking	Spear Making	Hunting
+TECH_PICTOGRAPHS	Pictographs	PREHISTORIC	12	17	0	core	Barter		Hunting; Animism
+TECH_BOAT_BUILDING	Boat Building	PREHISTORIC	13	1	0	core	Spearfishing	Carpentry	Fishing; Outrigger Canoes [r7:TQ]
+TECH_OBSIDIAN_WEAPONS	Obsidian Weapons	PREHISTORIC	13	3	0	core	Heat Treatment	Spear Making; Axe Making	Archery
+TECH_ARITHMETIC	Arithmetic	PREHISTORIC	13	7	0	core	Carpentry	Barter	Megalith Construction
+TECH_TRIBALISM	Tribalism	PREHISTORIC	13	9	0	core	Carpentry	Portable Shelters; Barter	Chiefdom; Mysticism
+TECH_HUNTING	Hunting	PREHISTORIC	13	11	0	core	Atlatl Making	Tracking; Tanning; Pictographs	Fishing; Chiefdom; Nocturnalism
+TECH_ANIMISM	Animism	PREHISTORIC	13	17	0	core	Pictographs	Fire Making; Tattoos; Ceremonial Burial	Shamanism; Druidic Traditions; Celebration
+TECH_FISHING	Fishing	PREHISTORIC	14	1	0	core	Boat Building	Hunting	Harpoon Making; Sailing
+TECH_EARTH_OVEN	Earth Oven	PREHISTORIC	14	5	0	core	Slash-and-Burn		Celebration
+TECH_CHIEFDOM	Chiefdom	PREHISTORIC	14	9	0	core	Tribalism	Hunting	Warfare; Animal Husbandry; Slavery
+TECH_NOCTURNALISM	Nocturnalism	PREHISTORIC	14	11	0	core	Hunting		Warfare
+TECH_SHAMANISM	Shamanism	PREHISTORIC	14	15	0	core	Animism		
+TECH_DRUIDIC_TRADITIONS	Druidic Traditions	PREHISTORIC	14	19	0	core	Animism		
+TECH_HARPOON_MAKING	Harpoon Making	PREHISTORIC	15	1	0	core	Fishing		Naval Warfare
+TECH_WARFARE	Warfare	PREHISTORIC	15	7	0	core	Chiefdom	Theft; Nocturnalism; Signaling [r7:TW]	Sedentary Lifestyle
+TECH_ANIMAL_HUSBANDRY	Animal Husbandry	PREHISTORIC	15	9	0	core	Chiefdom	Slash-and-Burn	Canine Domestication; Feline Domestication; Poultry Domestication; Elephant Domestication; Camelid Domestication; Equine Domestication; Megalith Construction
+TECH_SLAVERY	Slavery	PREHISTORIC	15	11	0	core	Chiefdom		Megalith Construction
+TECH_CELEBRATION	Celebration	PREHISTORIC	15	17	0	core	Animism	Earth Oven	Mysticism
+TECH_CANINE_DOMESTICATION	Canine Domestication	PREHISTORIC	16	3	0	core	Animal Husbandry		Sedentary Lifestyle
+TECH_FELINE_DOMESTICATION	Feline Domestication	PREHISTORIC	16	5	0	core	Animal Husbandry		Veterinary Medicine
+TECH_POULTRY_DOMESTICATION	Poultry Domestication	PREHISTORIC	16	7	0	core	Animal Husbandry		Sedentary Lifestyle
+TECH_ELEPHANT_DOMESTICATION	Elephant Domestication	PREHISTORIC	16	11	0	core	Animal Husbandry		Animal Riding; Armored Cavalry
+TECH_CAMELID_DOMESTICATION	Camelid Domestication	PREHISTORIC	16	13	0	core	Animal Husbandry		Animal Riding; Cavalry Tactics; Caravan Trade [r7:TP]
+TECH_EQUINE_DOMESTICATION	Equine Domestication	PREHISTORIC	16	15	0	core	Animal Husbandry		Animal Riding; Tengriism; Chariotry; Plough
+TECH_ANIMAL_RIDING	Animal Riding	PREHISTORIC	17	13	0	core	Elephant Domestication; Camelid Domestication; Equine Domestication		Megafauna Domestication; Horse Breeding
+TECH_TENGRIISM	Tengriism	PREHISTORIC	17	15	0	core	Equine Domestication		
+TECH_MYSTICISM	Mysticism	PREHISTORIC	17	17	0	core	Celebration	Tribalism	Sedentary Lifestyle
+TECH_MEGALITH_CONSTRUCTION	Megalith Construction	PREHISTORIC	18	9	0	core	Animal Husbandry	Stone Building; Arithmetic; Slavery	Sedentary Lifestyle
+TECH_MEGAFAUNA_DOMESTICATION	Megafauna Domestication	PREHISTORIC	18	13	0	core	Animal Riding		
+TECH_SEDENTARY_LIFESTYLE	Sedentary Lifestyle	ANCIENT	19	9	0	core	Megalith Construction	Warfare; Canine Domestication; Poultry Domestication; Mysticism	Ideograms; Archery; Agriculture; Community
+TECH_IDEOGRAMS	Ideograms	ANCIENT	20	3	0	core	Sedentary Lifestyle		Taxonomy; Pottery; Caste System
+TECH_ARCHERY	Archery	ANCIENT	20	5	0	core	Sedentary Lifestyle	Obsidian Weapons	Naval Warfare; Copper Working
+TECH_AGRICULTURE	Agriculture	ANCIENT	20	9	0	core	Sedentary Lifestyle		Taxonomy; Pottery; Bread Making; Brickmaking [r7:TA]; Spinning [r7:TL]
+TECH_COMMUNITY	Community	ANCIENT	20	17	0	core	Sedentary Lifestyle		Taxonomy; Consciousness; Folk Music; Folk Dance; Caste System
+TECH_TAXONOMY	Taxonomy	ANCIENT	21	3	0	core	Ideograms	Agriculture; Community	Fungiculture; Apiculture; Polytheism; Standardization; Dairying [r7:TH]
+TECH_POTTERY	Pottery	ANCIENT	21	9	0	core	Agriculture	Ideograms	Fungiculture; Apiculture; Sailing; Mining; The Wheel; Ancestor Worship; Sacrifice Cult; Dairying [r7:TH]
+TECH_BREAD_MAKING	Bread Making	ANCIENT	21	11	0	core	Agriculture		Fermentation
+TECH_CONSCIOUSNESS	Consciousness	ANCIENT	21	13	0	core	Community		Polytheism; Ancestor Worship; Sacrifice Cult; Folk Medicine
+TECH_FOLK_MUSIC	Folk Music	ANCIENT	21	15	0	core	Community		Ancestor Worship
+TECH_FOLK_DANCE	Folk Dance	ANCIENT	21	17	0	core	Community		Ancestor Worship
+TECH_CASTE_SYSTEM	Caste System	ANCIENT	21	19	0	core	Community	Ideograms	Sacrifice Cult
+TECH_FUNGICULTURE	Fungiculture	ANCIENT	22	1	0	core	Taxonomy	Pottery	Fermentation
+TECH_APICULTURE	Apiculture	ANCIENT	22	3	0	core	Taxonomy	Pottery	Orchards; Sericulture
+TECH_SAILING	Sailing	ANCIENT	22	7	0	core	Pottery	Fishing; Outrigger Canoes [r7:TQ]	Exploration; Naval Warfare; Wayfinding [r7:TC]
+TECH_MINING	Mining	ANCIENT	22	9	0	core	Pottery		Pulley; Masonry; Lead Working; Charcoal Burning [r7:TG]
+TECH_THE_WHEEL	The Wheel	ANCIENT	22	11	0	core	Pottery		Exploration; Chariotry; Standardization
+TECH_POLYTHEISM	Polytheism	ANCIENT	22	13	0	core	Consciousness	Taxonomy	Mesopotamism; Kemetism; Yoruba; Priesthood
+TECH_ANCESTOR_WORSHIP	Ancestor Worship	ANCIENT	22	17	0	core	Consciousness	Pottery; Folk Dance; Folk Music	Heritage; Mummification; Stargazing
+TECH_SACRIFICE_CULT	Sacrifice Cult	ANCIENT	22	19	0	core	Caste System	Pottery; Consciousness	Mummification; Dualism; Divination; Monotheism
+TECH_ORCHARDS	Orchards	ANCIENT	23	1	0	core	Apiculture		Fermentation; Oil Pressing [r7:TH]
+TECH_EXPLORATION	Exploration	ANCIENT	23	5	0	core	Sailing	The Wheel	Stargazing; Negotiation
+TECH_NAVAL_WARFARE	Naval Warfare	ANCIENT	23	7	0	core	Sailing	Harpoon Making; Archery	Piracy
+TECH_CHARIOTRY	Chariotry	ANCIENT	23	11	0	core	The Wheel	Equine Domestication	Siege Warfare
+TECH_STANDARDIZATION	Standardization	ANCIENT	23	13	0	core	The Wheel	Taxonomy	Copper Working; Pulley; Masonry; Lead Working; Board Games; Folk Medicine; Oil Lamps; Tokens and Seals [r7:TW]
+TECH_MESOPOTAMISM	Mesopotamism	ANCIENT	23	15	0	core	Polytheism		
+TECH_HERITAGE	Heritage	ANCIENT	23	17	0	core	Ancestor Worship		Kemetism; Ceremony; Ornamentation; Linguistics
+TECH_MUMMIFICATION	Mummification	ANCIENT	23	19	0	core	Sacrifice Cult	Ancestor Worship	Kemetism; Archeology
+TECH_FERMENTATION	Fermentation	ANCIENT	24	1	0	core	Orchards	Bread Making; Fungiculture	Folk Medicine; Oil Lamps; Piracy; Dyeing [r7:TL]
+TECH_STARGAZING	Stargazing	ANCIENT	24	3	0	core	Exploration	Ancestor Worship	Divination; Sundial; Ngaiism
+TECH_NEGOTIATION	Negotiation	ANCIENT	24	5	0	core	Exploration		Trade
+TECH_COPPER_WORKING	Copper Working	ANCIENT	24	9	0	core	Charcoal Burning [r7:TG]	Archery; Standardization	Plough; Metal Casting
+TECH_PULLEY	Pulley	ANCIENT	24	11	0	core	Standardization	Mining	Textile Loom
+TECH_MASONRY	Masonry	ANCIENT	24	13	0	core	Standardization	Mining; Brickmaking [r7:TA]	Salt Processing; Lime Mortar [r7:TA]; Terrace Farming [r7:TF]
+TECH_LEAD_WORKING	Lead Working	ANCIENT	24	15	0	core	Standardization	Mining	Plumbing
+TECH_BOARD_GAMES	Board Games	ANCIENT	24	17	0	core	Standardization		Ceremony
+TECH_KEMETISM	Kemetism	ANCIENT	24	19	0	core	Mummification	Polytheism; Heritage	
+TECH_FOLK_MEDICINE	Folk Medicine	ANCIENT	25	1	0	core	Fermentation	Consciousness; Standardization	Soap Making; Magic
+TECH_OIL_LAMPS	Oil Lamps	ANCIENT	25	3	0	core	Fermentation	Standardization; Oil Pressing [r7:TH]	Leisure
+TECH_TRADE	Trade	ANCIENT	25	5	0	core	Negotiation		Gardening; Specialization; Sundial; Tokens and Seals [r7:TW]; Caravan Trade [r7:TP]
+TECH_PLOUGH	Plough	ANCIENT	25	7	0	core	Copper Working	Equine Domestication	Irrigation
+TECH_METAL_CASTING	Metal Casting	ANCIENT	25	9	0	core	Copper Working		Ornamentation; Locks; Bronze Working; Plumbing; Glazing [r7:TG]; Surgery [r7:TM]
+TECH_TEXTILE_LOOM	Textile Loom	ANCIENT	25	11	0	core	Pulley	Spinning [r7:TL]	Dyeing [r7:TL]
+TECH_SALT_PROCESSING	Salt Processing	ANCIENT	25	15	0	core	Masonry		Soap Making; Hydraulic Mining; Caravan Trade [r7:TP]
+TECH_CEREMONY	Ceremony	ANCIENT	25	17	0	core	Board Games	Heritage	Yoruba; Priesthood; Falconry
+TECH_SOAP_MAKING	Soap Making	ANCIENT	27	1	0	core	Folk Medicine	Salt Processing; Oil Pressing [r7:TH]	Candle Making; Surgery [r7:TM]
+TECH_PIRACY	Piracy	ANCIENT	27	5	0	core	Caravan Trade [r7:TP]	Naval Warfare; Fermentation	Locks
+TECH_IRRIGATION	Irrigation	ANCIENT	27	7	0	core	Plough		Gardening; Plumbing; Terrace Farming [r7:TF]
+TECH_SERICULTURE	Sericulture	ANCIENT	27	11	0	core	Dyeing [r7:TL]	Apiculture	Aesthetics
+TECH_SCULPTURE	Sculpture	ANCIENT	27	13	0	core	Lime Mortar [r7:TA]		Leisure; Ornamentation; The Arch [r7:TA]
+TECH_YORUBA	Yoruba	ANCIENT	27	15	0	core	Ceremony	Polytheism	
+TECH_PRIESTHOOD	Priesthood	ANCIENT	27	17	0	core	Ceremony	Polytheism	Dualism; Oratory; Divination; Candle Making; Scribal Schools [r7:TU]
+TECH_FALCONRY	Falconry	ANCIENT	27	19	0	core	Ceremony		Aristocracy
+TECH_GARDENING	Gardening	ANCIENT	28	5	0	core	Irrigation	Trade	Cuisine; Veterinary Medicine
+TECH_LEISURE	Leisure	ANCIENT	28	7	0	core	Sculpture	Oil Lamps; Dyeing [r7:TL]	Shinto; Specialization; Sundial; Furniture Making
+TECH_ORNAMENTATION	Ornamentation	ANCIENT	28	11	0	core	Sculpture	Heritage; Metal Casting	Furniture Making; Writing; Gears; Brass Working
+TECH_DUALISM	Dualism	ANCIENT	28	13	0	core	Priesthood	Sacrifice Cult	Ngaiism; Andeanism; Scriptures; Zoroastrianism; Karma
+TECH_ORATORY	Oratory	ANCIENT	28	15	0	core	Priesthood		Code of Laws
+TECH_DIVINATION	Divination	ANCIENT	28	17	0	core	Priesthood	Stargazing; Sacrifice Cult	Shinto; Matriarchy; Andeanism; Resurrection
+TECH_CANDLE_MAKING	Candle Making	ANCIENT	28	19	0	core	Priesthood	Soap Making	Papacy; Alchemy
+TECH_SHINTO	Shinto	ANCIENT	29	3	0	core	Leisure	Divination	
+TECH_SPECIALIZATION	Specialization	ANCIENT	29	5	0	core	Leisure	Trade	Locks; Bronze Working; Plumbing; Gears; Cuisine; Patriarchy
+TECH_SUNDIAL	Sundial	ANCIENT	29	7	0	core	Leisure	Stargazing; Trade	Seafaring; Water Clocks [r7:TK]
+TECH_FURNITURE_MAKING	Furniture Making	ANCIENT	29	9	0	core	Ornamentation	Leisure	Aesthetics
+TECH_WRITING	Writing	ANCIENT	29	11	0	core	Ornamentation	Tokens and Seals [r7:TW]	Monotheism; Veterinary Medicine
+TECH_NGAIISM	Ngaiism	ANCIENT	29	13	0	core	Dualism	Stargazing	
+TECH_MATRIARCHY	Matriarchy	ANCIENT	29	15	0	core	Divination		Patriarchy
+TECH_ANDEANISM	Andeanism	ANCIENT	29	17	0	core	Divination	Dualism	
+TECH_RESURRECTION	Resurrection	ANCIENT	29	19	0	core	Divination		Magic; Judaism
+TECH_LOCKS	Locks	ANCIENT	30	1	0	core	Specialization	Metal Casting; Piracy	Seafaring
+TECH_BRONZE_WORKING	Bronze Working	ANCIENT	30	3	0	core	Specialization	Metal Casting	Brass Working; Glass Blowing
+TECH_PLUMBING	Plumbing	ANCIENT	30	5	0	core	Specialization	Lead Working; Metal Casting; Irrigation	Central Heating; Hydraulic Mining; Water Clocks [r7:TK]
+TECH_GEARS	Gears	ANCIENT	30	7	0	core	Specialization	Ornamentation	Central Heating
+TECH_CUISINE	Cuisine	ANCIENT	30	9	0	core	Specialization	Gardening; Dairying [r7:TH]	Classical Lifestyle
+TECH_MONOTHEISM	Monotheism	ANCIENT	30	11	0	core	Writing	Sacrifice Cult	Scriptures; Zoroastrianism; Scribal Schools [r7:TU]
+TECH_VETERINARY_MEDICINE	Veterinary Medicine	ANCIENT	30	13	0	core	Writing	Feline Domestication; Gardening	Ancient Medicine
+TECH_PATRIARCHY	Patriarchy	ANCIENT	30	15	0	core	Matriarchy	Specialization	Monarchy
+TECH_MAGIC	Magic	ANCIENT	30	17	0	core	Resurrection	Folk Medicine	Karma; Canaanism; Astrology
+TECH_SEAFARING	Seafaring	ANCIENT	31	1	0	core	Locks	Sundial; Wayfinding [r7:TC]	Cloud Patterns; Linguistics
+TECH_BRASS_WORKING	Brass Working	ANCIENT	31	3	0	core	Bronze Working	Ornamentation	Monarchy
+TECH_CENTRAL_HEATING	Central Heating	ANCIENT	31	5	0	core	Plumbing	Gears	Glass Blowing; Classical Lifestyle
+TECH_HYDRAULIC_MINING	Hydraulic Mining	ANCIENT	31	7	0	core	Plumbing	Salt Processing	Construction; Qanats [r7:TA]
+TECH_SCRIPTURES	Scriptures	ANCIENT	31	9	0	core	Monotheism	Dualism	Hinduism; Judaism; Mail; Meditation; Literature
+TECH_ZOROASTRIANISM	Zoroastrianism	ANCIENT	31	13	0	core	Monotheism	Dualism	
+TECH_KARMA	Karma	ANCIENT	31	15	0	core	Magic	Dualism	Hinduism; Reincarnation
+TECH_CANAANISM	Canaanism	ANCIENT	31	17	0	core	Magic		
+TECH_ASTROLOGY	Astrology	ANCIENT	31	19	0	core	Magic		Calendar; Water Clocks [r7:TK]
+TECH_CLOUD_PATTERNS	Cloud Patterns	ANCIENT	32	1	0	core	Seafaring		Weather Lore
+TECH_LINGUISTICS	Linguistics	ANCIENT	32	3	0	core	Seafaring	Heritage	Classical Lifestyle
+TECH_GLASS_BLOWING	Glass Blowing	ANCIENT	32	5	0	core	Central Heating	Bronze Working; Glazing [r7:TG]	Concrete
+TECH_HINDUISM	Hinduism	ANCIENT	32	7	0	core	Scriptures	Karma	
+TECH_JUDAISM	Judaism	ANCIENT	32	9	0	core	Scriptures	Resurrection	
+TECH_MONARCHY	Monarchy	ANCIENT	32	11	0	core	Scribal Schools [r7:TU]	Patriarchy; Brass Working	Classical Lifestyle
+TECH_REINCARNATION	Reincarnation	ANCIENT	32	15	0	core	Karma		Buddhism; Meritocracy
+TECH_CLASSICAL_LIFESTYLE	Classical Lifestyle	CLASSICAL	33	11	0	core	Monarchy	Cuisine; Central Heating; Linguistics	Ship Building; Aristocracy; Military Training; Iron Working; Mathematics; Currency; Mail; Alphabet; Rodnovera; Meditation
+TECH_SHIP_BUILDING	Ship Building	CLASSICAL	34	1	0	core	Classical Lifestyle		Asatru; Ancient Ballistics
+TECH_ARISTOCRACY	Aristocracy	CLASSICAL	34	3	0	core	Classical Lifestyle	Falconry	Calligraphy
+TECH_MILITARY_TRAINING	Military Training	CLASSICAL	34	5	0	core	Classical Lifestyle		Horse Breeding; Ancient Machinery; Athletics; Law Enforcement
+TECH_IRON_WORKING	Iron Working	CLASSICAL	34	7	0	core	Classical Lifestyle		Stirrup; Siege Warfare
+TECH_MATHEMATICS	Mathematics	CLASSICAL	34	9	0	core	Classical Lifestyle	Abacus [r7:TN]	Geometry; Road Building; Democracy
+TECH_CURRENCY	Currency	CLASSICAL	34	11	0	core	Classical Lifestyle		Democracy; Insurance
+TECH_MAIL	Mail	CLASSICAL	34	13	0	core	Classical Lifestyle	Scriptures	City Planning
+TECH_ALPHABET	Alphabet	CLASSICAL	34	15	0	core	Classical Lifestyle		Cryptography; Literature; Code of Laws
+TECH_RODNOVERA	Rodnovera	CLASSICAL	34	17	0	core	Classical Lifestyle		
+TECH_MEDITATION	Meditation	CLASSICAL	34	19	0	core	Classical Lifestyle	Scriptures	Buddhism; Confucianism; Jainism; Theology
+TECH_ASATRU	Asatru	CLASSICAL	35	1	0	core	Ship Building		
+TECH_HORSE_BREEDING	Horse Breeding	CLASSICAL	35	3	0	core	Military Training	Animal Riding	Mounted Archery; Stirrup; Horse Collar [r7:TF]
+TECH_ANCIENT_MACHINERY	Ancient Machinery	CLASSICAL	35	5	0	core	Military Training	Water Clocks [r7:TK]	Construction
+TECH_ATHLETICS	Athletics	CLASSICAL	35	7	0	core	Military Training		Combat Sports; Hellenism; Academies [r7:TU]
+TECH_GEOMETRY	Geometry	CLASSICAL	35	9	0	core	Mathematics		Calendar
+TECH_ROAD_BUILDING	Road Building	CLASSICAL	35	11	0	core	Mathematics	The Arch [r7:TA]	City Planning; Construction; Diplomacy
+TECH_CRYPTOGRAPHY	Cryptography	CLASSICAL	35	13	0	core	Alphabet		Critical Thought
+TECH_LITERATURE	Literature	CLASSICAL	35	15	0	core	Alphabet	Scriptures	Calligraphy; Meritocracy
+TECH_CODE_OF_LAWS	Code of Laws	CLASSICAL	35	17	0	core	Alphabet	Oratory	Law Enforcement; Diplomacy; Democracy
+TECH_BUDDHISM	Buddhism	CLASSICAL	35	19	0	core	Meditation	Reincarnation	
+TECH_MOUNTED_ARCHERY	Mounted Archery	CLASSICAL	36	1	0	core	Horse Breeding		Cavalry Tactics
+TECH_STIRRUP	Stirrup	CLASSICAL	36	3	0	core	Horse Breeding	Iron Working	Armored Cavalry
+TECH_COMBAT_SPORTS	Combat Sports	CLASSICAL	36	5	0	core	Athletics		Drama
+TECH_HELLENISM	Hellenism	CLASSICAL	36	7	0	core	Athletics		
+TECH_CALENDAR	Calendar	CLASSICAL	36	9	0	core	Geometry	Astrology	Naghualism; Spice Trade; Calligraphy; Weather Lore; Geography [r7:TC]
+TECH_CITY_PLANNING	City Planning	CLASSICAL	36	11	0	core	Road Building	Mail	Paved Roads; Qanats [r7:TA]
+TECH_CONSTRUCTION	Construction	CLASSICAL	36	13	0	core	Road Building	Hydraulic Mining; Ancient Machinery	Ancient Ballistics; Concrete; Canal Systems
+TECH_LAW_ENFORCEMENT	Law Enforcement	CLASSICAL	36	15	0	core	Code of Laws	Military Training	Ancient Medicine; Meritocracy
+TECH_DIPLOMACY	Diplomacy	CLASSICAL	36	17	0	core	Code of Laws	Road Building; Treaties [r7:TJ]	Spice Trade; Calligraphy
+TECH_DEMOCRACY	Democracy	CLASSICAL	36	19	0	core	Code of Laws	Mathematics; Currency	Meritocracy
+TECH_NAGHUALISM	Naghualism	CLASSICAL	37	3	0	core	Calendar		
+TECH_SPICE_TRADE	Spice Trade	CLASSICAL	37	5	0	core	Calendar	Caravan Trade [r7:TP]; Diplomacy	Monsoon Sailing [r7:TQ]
+TECH_CALLIGRAPHY	Calligraphy	CLASSICAL	37	9	0	core	Calendar	Aristocracy; Literature; Diplomacy	Insurance; The Codex [r7:TW]
+TECH_ANCIENT_BALLISTICS	Ancient Ballistics	CLASSICAL	37	13	0	core	Construction	Ship Building	Siege Warfare
+TECH_CONCRETE	Concrete	CLASSICAL	37	15	0	core	Construction	Glass Blowing	Waterproof Concrete; Mosaic Working
+TECH_ANCIENT_MEDICINE	Ancient Medicine	CLASSICAL	37	17	0	core	Law Enforcement	Surgery [r7:TM]; Veterinary Medicine	Drug Trade; Sanitation; Infirmaries [r7:TM]
+TECH_MERITOCRACY	Meritocracy	CLASSICAL	37	19	0	core	Democracy	Reincarnation; Literature; Law Enforcement	Confucianism; Academies [r7:TU]
+TECH_DRUG_TRADE	Drug Trade	CLASSICAL	39	5	0	core	Monsoon Sailing [r7:TQ]	Ancient Medicine	Alchemy
+TECH_CANAL_SYSTEMS	Canal Systems	CLASSICAL	39	11	0	core	Qanats [r7:TA]	Construction	Sanitation; Waterwheels
+TECH_SIEGE_WARFARE	Siege Warfare	CLASSICAL	39	13	0	core	Ancient Ballistics	Chariotry; Iron Working	Machinery
+TECH_WATERPROOF_CONCRETE	Waterproof Concrete	CLASSICAL	39	15	0	core	Concrete		
+TECH_PHILOSOPHY	Philosophy	CLASSICAL	39	17	0	core	Academies [r7:TU]		Taoism; Natural History [r7:TB]; Citizenship [r7:TJ]
+TECH_CONFUCIANISM	Confucianism	CLASSICAL	39	19	0	core	Meritocracy	Meditation	
+TECH_AESTHETICS	Aesthetics	CLASSICAL	40	7	0	core	The Codex [r7:TW]	Sericulture; Furniture Making	Jainism; Drama; Floristry; Mosaic Working
+TECH_INSURANCE	Insurance	CLASSICAL	40	9	0	core	Calligraphy	Currency	Guilds
+TECH_TAOISM	Taoism	CLASSICAL	40	15	0	core	Philosophy		
+TECH_JAINISM	Jainism	CLASSICAL	41	3	0	core	Aesthetics	Meditation	
+TECH_DRAMA	Drama	CLASSICAL	41	5	0	core	Aesthetics	Combat Sports	Musical Notation; Poetry
+TECH_FLORISTRY	Floristry	CLASSICAL	41	7	0	core	Aesthetics	Natural History [r7:TB]	Crop Rotation; Agricultural Tools
+TECH_MOSAIC_WORKING	Mosaic Working	CLASSICAL	41	9	0	core	Aesthetics	Concrete	Paved Roads
+TECH_SANITATION	Sanitation	CLASSICAL	41	11	0	core	Canal Systems	Ancient Medicine	Civil Service; Fire Brigades; Rat Catching
+TECH_MACHINERY	Machinery	CLASSICAL	41	13	0	core	Siege Warfare		Paved Roads; Waterwheels; Geocentrism
+TECH_WEATHER_LORE	Weather Lore	CLASSICAL	41	19	0	core	Natural History [r7:TB]	Cloud Patterns; Calendar	Geocentrism
+TECH_MUSICAL_NOTATION	Musical Notation	CLASSICAL	42	3	0	core	Drama		Medieval Lifestyle
+TECH_POETRY	Poetry	CLASSICAL	42	5	0	core	Drama		Chivalry
+TECH_PAVED_ROADS	Paved Roads	CLASSICAL	42	9	0	core	Mosaic Working	City Planning; Machinery	Medieval Lifestyle
+TECH_WATERWHEELS	Waterwheels	CLASSICAL	42	13	0	core	Machinery	Canal Systems	Engineering; Blast Furnace [r7:TG]
+TECH_GEOCENTRISM	Geocentrism	CLASSICAL	42	19	0	core	Weather Lore	Machinery; Geography [r7:TC]	Medieval Lifestyle
+TECH_MEDIEVAL_LIFESTYLE	Medieval Lifestyle	MEDIEVAL	43	9	0	core	Paved Roads	Musical Notation; Geocentrism	Theology; Engineering; Civil Service; Fire Brigades; Smithing; Vassalage; Positional Notation [r7:TN]; Lateen Sail [r7:TQ]
+TECH_THEOLOGY	Theology	MEDIEVAL	44	1	0	core	Medieval Lifestyle	Meditation	Fundamentalism; Papacy; Christianity; Paper; Monasticism [r7:TU]
+TECH_ENGINEERING	Engineering	MEDIEVAL	44	7	0	core	Medieval Lifestyle	Waterwheels	Surveying; Alchemy; Yeomanry
+TECH_CIVIL_SERVICE	Civil Service	MEDIEVAL	44	9	0	core	Medieval Lifestyle	Sanitation; Citizenship [r7:TJ]	Executions; Usury; Invention; Paper
+TECH_FIRE_BRIGADES	Fire Brigades	MEDIEVAL	44	11	0	core	Medieval Lifestyle	Sanitation	Firefighting
+TECH_SMITHING	Smithing	MEDIEVAL	44	13	0	core	Medieval Lifestyle		Rudder; Armor Crafting; Horse Collar [r7:TF]; Blast Furnace [r7:TG]
+TECH_VASSALAGE	Vassalage	MEDIEVAL	44	17	0	core	Medieval Lifestyle		Feudalism
+TECH_FUNDAMENTALISM	Fundamentalism	MEDIEVAL	45	1	0	core	Theology		Islam; Voodoo; Divine Right
+TECH_PAPACY	Papacy	MEDIEVAL	45	3	0	core	Theology	Candle Making	Divine Right; Pilgrimage [r7:TC]
+TECH_CHRISTIANITY	Christianity	MEDIEVAL	45	5	0	core	Theology		
+TECH_SURVEYING	Surveying	MEDIEVAL	45	9	0	core	Engineering		Architecture; Windmills
+TECH_EXECUTIONS	Executions	MEDIEVAL	45	11	0	core	Civil Service		Torture; Common Law [r7:TJ]
+TECH_RUDDER	Rudder	MEDIEVAL	45	13	0	core	Smithing		Commercial Whaling; Compass
+TECH_FEUDALISM	Feudalism	MEDIEVAL	45	17	0	core	Vassalage		Crop Rotation; Yeomanry; Guilds; Martial Arts; Common Law [r7:TJ]
+TECH_ISLAM	Islam	MEDIEVAL	46	1	0	core	Fundamentalism		
+TECH_VOODOO	Voodoo	MEDIEVAL	46	3	0	core	Fundamentalism		
+TECH_ALCHEMY	Alchemy	MEDIEVAL	46	7	0	core	Engineering	Candle Making; Drug Trade	Rat Catching; Stained Glass; Optics; Crucible Steel; Distillation [r7:TH]
+TECH_ARCHITECTURE	Architecture	MEDIEVAL	46	11	0	core	Surveying		Stained Glass; Guilds
+TECH_WINDMILLS	Windmills	MEDIEVAL	46	15	0	core	Surveying		Agricultural Tools
+TECH_CROP_ROTATION	Crop Rotation	MEDIEVAL	46	17	0	core	Feudalism	Floristry; Terrace Farming [r7:TF]; Horse Collar [r7:TF]	Botany
+TECH_YEOMANRY	Yeomanry	MEDIEVAL	46	19	0	core	Feudalism	Engineering	Usury; Heraldry
+TECH_RAT_CATCHING	Rat Catching	MEDIEVAL	47	3	0	core	Alchemy	Sanitation	Plague Medicine
+TECH_STAINED_GLASS	Stained Glass	MEDIEVAL	47	9	0	core	Alchemy	Architecture	Monasticism [r7:TU]
+TECH_OPTICS	Optics	MEDIEVAL	47	11	0	core	Alchemy		Commercial Whaling; Clockpunk; Astrolabe
+TECH_GUILDS	Guilds	MEDIEVAL	47	13	0	core	Architecture	Insurance; Feudalism	Plague Medicine; Invention; Crucible Steel; Spinning Wheel [r7:TL]
+TECH_AGRICULTURAL_TOOLS	Agricultural Tools	MEDIEVAL	47	15	0	core	Windmills	Floristry; Horse Collar [r7:TF]	Martial Arts; Crucible Steel; Sugar Refining [r7:TH]
+TECH_USURY	Usury	MEDIEVAL	47	17	0	core	Yeomanry	Civil Service	Torture; Bills of Exchange [r7:TP]
+TECH_HERALDRY	Heraldry	MEDIEVAL	47	19	0	core	Yeomanry		Armor Crafting
+TECH_PLAGUE_MEDICINE	Plague Medicine	MEDIEVAL	49	3	0	core	Rat Catching	Infirmaries [r7:TM]; Guilds	Anatomy
+TECH_INVENTION	Invention	MEDIEVAL	49	5	0	core	Distillation [r7:TH]	Civil Service; Guilds	Clockworks; Armored Cavalry; Torture; Perspective; Mountaineering
+TECH_COMMERCIAL_WHALING	Commercial Whaling	MEDIEVAL	49	11	0	core	Optics	Rudder; Lateen Sail [r7:TQ]	Marine Biology; Gas Lighting
+TECH_PAPER	Paper	MEDIEVAL	49	13	0	core	Spinning Wheel [r7:TL]	Theology; Civil Service	Perspective; Cartography; Charters; Education; Woodblock Printing [r7:TW]; Bills of Exchange [r7:TP]
+TECH_MARTIAL_ARTS	Martial Arts	MEDIEVAL	49	17	0	core	Agricultural Tools	Feudalism	Dueling
+TECH_ARMOR_CRAFTING	Armor Crafting	MEDIEVAL	49	19	0	core	Heraldry	Smithing	Armored Cavalry; Crucible Steel
+TECH_CLOCKWORKS	Clockworks	MEDIEVAL	50	1	0	core	Invention		Clockpunk; Compass
+TECH_ARMORED_CAVALRY	Armored Cavalry	MEDIEVAL	50	3	0	core	Invention	Elephant Domestication; Stirrup; Armor Crafting	Chivalry
+TECH_TORTURE	Torture	MEDIEVAL	50	7	0	core	Invention	Executions; Usury	Warrants and Decrees
+TECH_PERSPECTIVE	Perspective	MEDIEVAL	50	11	0	core	Paper	Invention	Algebra
+TECH_CARTOGRAPHY	Cartography	MEDIEVAL	50	13	0	core	Paper		Weather Forecasting; Map Projection [r7:TC]
+TECH_CHARTERS	Charters	MEDIEVAL	50	15	0	core	Paper	Common Law [r7:TJ]	Warrants and Decrees; Parliaments; Banking
+TECH_CRUCIBLE_STEEL	Crucible Steel	MEDIEVAL	50	19	0	core	Armor Crafting	Alchemy; Guilds; Agricultural Tools	Chivalry; Warrants and Decrees; Coal Mining
+TECH_CHIVALRY	Chivalry	MEDIEVAL	51	3	0	core	Armored Cavalry	Poetry; Crucible Steel; Pilgrimage [r7:TC]	Clockpunk; Tournaments
+TECH_MOUNTAINEERING	Mountaineering	MEDIEVAL	51	5	0	core	Invention		Astronomy
+TECH_WARRANTS_AND_DECREES	Warrants and Decrees	MEDIEVAL	51	7	0	core	Torture	Charters; Crucible Steel	Tournaments
+TECH_EDUCATION	Education	MEDIEVAL	51	9	0	core	Woodblock Printing [r7:TW]	Paper	Compass; Acoustics; Anatomy; Algebra; Sugar Refining [r7:TH]
+TECH_PARLIAMENTS	Parliaments	MEDIEVAL	51	15	0	core	Charters	Common Law [r7:TJ]	Political Philosophy
+TECH_BANKING	Banking	MEDIEVAL	51	17	0	core	Charters	Bills of Exchange [r7:TP]; Positional Notation [r7:TN]	Political Philosophy; Double-Entry Bookkeeping [r7:TP]
+TECH_COAL_MINING	Coal Mining	MEDIEVAL	51	19	0	core	Crucible Steel		Gunpowder; Atmospheric Engine [r7:TE]
+TECH_CLOCKPUNK	Clockpunk	MEDIEVAL	52	1	0	core	Chivalry	Optics; Clockworks	
+TECH_TOURNAMENTS	Tournaments	MEDIEVAL	52	3	0	core	Chivalry	Warrants and Decrees	Renaissance Lifestyle
+TECH_COMPASS	Compass	MEDIEVAL	52	5	0	core	Education	Rudder; Clockworks	Renaissance Lifestyle
+TECH_ACOUSTICS	Acoustics	MEDIEVAL	52	7	0	core	Education	Polyphony [r7:TS]	Free Artistry; Physics
+TECH_ANATOMY	Anatomy	MEDIEVAL	52	9	0	core	Education	Plague Medicine	Renaissance Lifestyle
+TECH_ALGEBRA	Algebra	MEDIEVAL	52	11	0	core	Education	Perspective; Positional Notation [r7:TN]	Renaissance Lifestyle
+TECH_RENAISSANCE_LIFESTYLE	Renaissance Lifestyle	RENAISSANCE	53	9	0	core	Anatomy	Tournaments; Compass; Algebra	Printing Press; Gunpowder; Humanism; Astrolabe; Oil Painting; Double-Entry Bookkeeping [r7:TP]; Full-Rigged Ships [r7:TQ]
+TECH_PRINTING_PRESS	Printing Press	RENAISSANCE	54	5	0	core	Renaissance Lifestyle		Scientific Method; Reformation [r7:TU]
+TECH_GUNPOWDER	Gunpowder	RENAISSANCE	54	7	0	core	Renaissance Lifestyle	Coal Mining	Leadership; Matchlock; Metallurgy
+TECH_HUMANISM	Humanism	RENAISSANCE	54	9	0	core	Renaissance Lifestyle		Political Philosophy; Sikhism; Free Artistry; Team Sports
+TECH_ASTROLABE	Astrolabe	RENAISSANCE	54	15	0	core	Renaissance Lifestyle	Optics	Astronomy; Map Projection [r7:TC]
+TECH_OIL_PAINTING	Oil Painting	RENAISSANCE	54	17	0	core	Renaissance Lifestyle		Free Artistry; Opera [r7:TS]
+TECH_LEADERSHIP	Leadership	RENAISSANCE	55	3	0	core	Gunpowder		Battlefield Medicine; Dueling; Colonialism
+TECH_MATCHLOCK	Matchlock	RENAISSANCE	55	5	0	core	Gunpowder		Battlefield Medicine; Flintlock
+TECH_METALLURGY	Metallurgy	RENAISSANCE	55	7	0	core	Gunpowder	Blast Furnace [r7:TG]	Naval Cannon; Flintlock; Chemistry
+TECH_POLITICAL_PHILOSOPHY	Political Philosophy	RENAISSANCE	55	9	0	core	Humanism	Parliaments; Banking	Divine Right; Jurisprudence
+TECH_SIKHISM	Sikhism	RENAISSANCE	55	11	0	core	Humanism		
+TECH_ASTRONOMY	Astronomy	RENAISSANCE	55	15	0	core	Astrolabe	Mountaineering	Navigation; Colonialism; Weather Forecasting; Critical Thought
+TECH_FREE_ARTISTRY	Free Artistry	RENAISSANCE	55	17	0	core	Oil Painting	Acoustics; Humanism	Lead Glass; Romanticism
+TECH_BATTLEFIELD_MEDICINE	Battlefield Medicine	RENAISSANCE	56	1	0	core	Leadership	Matchlock	Microbiology
+TECH_DUELING	Dueling	RENAISSANCE	56	3	0	core	Leadership	Martial Arts	Team Sports; Flintlock
+TECH_NAVAL_CANNON	Naval Cannon	RENAISSANCE	56	7	0	core	Metallurgy		Naval Tactics
+TECH_DIVINE_RIGHT	Divine Right	RENAISSANCE	56	9	0	core	Political Philosophy	Fundamentalism; Papacy	Mercantilism; Reformation [r7:TU]
+TECH_JURISPRUDENCE	Jurisprudence	RENAISSANCE	56	11	0	core	Political Philosophy		Corporation; Social Contract
+TECH_NAVIGATION	Navigation	RENAISSANCE	56	13	0	core	Astronomy	Map Projection [r7:TC]	Heliocentrism; Mercantilism; Naval Tactics
+TECH_COLONIALISM	Colonialism	RENAISSANCE	56	15	0	core	Astronomy	Leadership; Sugar Refining [r7:TH]; Full-Rigged Ships [r7:TQ]	Mercantilism; Coffeehouses [r7:TH]; Physic Gardens [r7:TB]
+TECH_WEATHER_FORECASTING	Weather Forecasting	RENAISSANCE	56	17	0	core	Astronomy	Cartography	Sextant; Hot Air Balloon
+TECH_LEAD_GLASS	Lead Glass	RENAISSANCE	56	19	0	core	Free Artistry		
+TECH_TEAM_SPORTS	Team Sports	RENAISSANCE	58	3	0	core	Dueling	Humanism	Military Science; Lawn Sports; Radio
+TECH_FLINTLOCK	Flintlock	RENAISSANCE	58	5	0	core	Dueling	Matchlock; Metallurgy	Cavalry Tactics; Naval Tactics; Explosives
+TECH_CRITICAL_THOUGHT	Critical Thought	RENAISSANCE	58	9	0	core	Reformation [r7:TU]	Cryptography; Astronomy	Social Contract; Scientific Method
+TECH_HELIOCENTRISM	Heliocentrism	RENAISSANCE	58	11	0	core	Navigation		Scientific Method; Pendulum Clock [r7:TK]
+TECH_MERCANTILISM	Mercantilism	RENAISSANCE	58	13	0	core	Navigation	Divine Right; Colonialism	Stock Brokering; Canal Locks [r7:TA]
+TECH_CORPORATION	Corporation	RENAISSANCE	58	15	0	core	Coffeehouses [r7:TH]	Jurisprudence; Double-Entry Bookkeeping [r7:TP]	Patent Rights; Stock Brokering
+TECH_CAVALRY_TACTICS	Cavalry Tactics	RENAISSANCE	59	1	0	core	Flintlock	Camelid Domestication; Mounted Archery	Military Tradition
+TECH_NAVAL_TACTICS	Naval Tactics	RENAISSANCE	59	3	0	core	Flintlock	Naval Cannon; Navigation	Sextant
+TECH_SOCIAL_CONTRACT	Social Contract	RENAISSANCE	59	9	0	core	Critical Thought	Jurisprudence	Law of Nations [r7:TJ]
+TECH_SCIENTIFIC_METHOD	Scientific Method	RENAISSANCE	59	11	0	core	Critical Thought	Printing Press; Heliocentrism	Explosives; Enlightenment; Chemistry; Probability [r7:TN]; Logarithms [r7:TN]; Scientific Societies [r7:TU]
+TECH_PATENT_RIGHTS	Patent Rights	RENAISSANCE	59	13	0	core	Corporation		Economics
+TECH_STOCK_BROKERING	Stock Brokering	RENAISSANCE	59	15	0	core	Corporation	Mercantilism	Central Banking [r7:TP]
+TECH_EXPLOSIVES	Explosives	RENAISSANCE	61	5	0	core	Flintlock	Scientific Method	Mine Warfare; Rifling
+TECH_ENLIGHTENMENT	Enlightenment	RENAISSANCE	61	9	0	core	Law of Nations [r7:TJ]	Scientific Method; Coffeehouses [r7:TH]	Biology; Liberalism; Encyclopedism [r7:TU]
+TECH_CHEMISTRY	Chemistry	RENAISSANCE	61	11	0	core	Scientific Method	Metallurgy	Biology; Geology; Photography; Food Preservation; Gas Lighting
+TECH_CALCULUS	Calculus	RENAISSANCE	61	13	0	core	Logarithms [r7:TN]		Physics
+TECH_MICROBIOLOGY	Microbiology	RENAISSANCE	61	15	0	core	Scientific Societies [r7:TU]	Battlefield Medicine	Biology; Germ Theory [r7:TM]
+TECH_MINE_WARFARE	Mine Warfare	RENAISSANCE	62	1	0	core	Explosives		Trench Warfare
+TECH_BIOLOGY	Biology	RENAISSANCE	62	5	0	core	Enlightenment	Chemistry; Microbiology	Elixirs and Tonics; Zoology; Botany; Archeology; Voltaic Pile [r7:TE]
+TECH_LIBERALISM	Liberalism	RENAISSANCE	62	9	0	core	Enlightenment		Economics; Constitution
+TECH_GEOLOGY	Geology	RENAISSANCE	62	11	0	core	Chemistry	Canal Locks [r7:TA]	Archeology; Paleontology; Wildlife Conservation; Nitroglycerin; Coke Smelting [r7:TG]
+TECH_PHYSICS	Physics	RENAISSANCE	62	13	0	core	Calculus	Acoustics; Pendulum Clock [r7:TK]; Scientific Societies [r7:TU]	Rifling; Sextant; Atmospheric Engine [r7:TE]; Marine Chronometer [r7:TK]
+TECH_ELIXIRS_AND_TONICS	Elixirs and Tonics	RENAISSANCE	63	1	0	core	Biology		Organic Chemistry; Modern Sanitation
+TECH_ZOOLOGY	Zoology	RENAISSANCE	63	3	0	core	Biology		Paleontology; Marine Biology; Selective Breeding [r7:TF]; Vaccination [r7:TM]
+TECH_BOTANY	Botany	RENAISSANCE	63	5	0	core	Biology	Crop Rotation; Physic Gardens [r7:TB]	Paleontology; Scientific Expeditions [r7:TB]
+TECH_ECONOMICS	Economics	RENAISSANCE	63	7	0	core	Liberalism	Patent Rights; Central Banking [r7:TP]	Replaceable Parts; Nationalism
+TECH_CONSTITUTION	Constitution	RENAISSANCE	63	9	0	core	Liberalism		Nationalism
+TECH_ARCHEOLOGY	Archeology	RENAISSANCE	63	11	0	core	Geology	Mummification; Biology	Psychology
+TECH_RIFLING	Rifling	RENAISSANCE	63	15	0	core	Physics	Explosives	Nationalism
+TECH_SEXTANT	Sextant	RENAISSANCE	63	17	0	core	Physics	Weather Forecasting; Naval Tactics	Grand War; Scientific Expeditions [r7:TB]
+TECH_PALEONTOLOGY	Paleontology	RENAISSANCE	64	3	0	core	Botany	Geology; Zoology	Psychology
+TECH_REPLACEABLE_PARTS	Replaceable Parts	RENAISSANCE	64	7	0	core	Economics		Industrial Lifestyle
+TECH_NATIONALISM	Nationalism	RENAISSANCE	64	9	0	core	Constitution	Economics; Rifling	Representative Democracy; Military Tradition; Grand War; Semaphore Lines [r7:TW]
+TECH_HOT_AIR_BALLOON	Hot Air Balloon	RENAISSANCE	64	13	0	core	Atmospheric Engine [r7:TE]	Weather Forecasting	Balloon
+TECH_REPRESENTATIVE_DEMOCRACY	Representative Democracy	RENAISSANCE	65	9	0	core	Nationalism	Encyclopedism [r7:TU]	Industrial Lifestyle
+TECH_MILITARY_TRADITION	Military Tradition	RENAISSANCE	65	11	0	core	Nationalism	Cavalry Tactics	Industrial Lifestyle
+TECH_GRAND_WAR	Grand War	RENAISSANCE	65	15	0	core	Nationalism	Sextant	Industrial Lifestyle
+TECH_INDUSTRIAL_LIFESTYLE	Industrial Lifestyle	INDUSTRIAL	66	9	0	core	Representative Democracy	Replaceable Parts; Military Tradition; Grand War	Photography; Marine Biology; Deputization; Steam Power; Baha'i; Military Science; Romanticism; Statistics; Research Universities [r7:TU]; Vaccination [r7:TM]
+TECH_PHOTOGRAPHY	Photography	INDUSTRIAL	67	1	0	core	Industrial Lifestyle	Chemistry	Journalism
+TECH_MARINE_BIOLOGY	Marine Biology	INDUSTRIAL	67	3	0	core	Industrial Lifestyle	Commercial Whaling; Zoology; Scientific Expeditions [r7:TB]	Oceanography [r7:TQ]
+TECH_DEPUTIZATION	Deputization	INDUSTRIAL	67	5	0	core	Industrial Lifestyle		Emancipation; Firefighting
+TECH_STEAM_POWER	Steam Power	INDUSTRIAL	67	9	0	core	Industrial Lifestyle	Coke Smelting [r7:TG]	Food Preservation; Steampunk; Screw Propeller; Thermodynamics; Railroad; Jacquard Loom [r7:TL]
+TECH_BAHAI	Baha'i	INDUSTRIAL	67	13	0	core	Industrial Lifestyle		
+TECH_MILITARY_SCIENCE	Military Science	INDUSTRIAL	67	15	0	core	Industrial Lifestyle	Team Sports; Geodesy [r7:TC]	Steampunk; Semi-Automatic Weapons
+TECH_ROMANTICISM	Romanticism	INDUSTRIAL	67	17	0	core	Industrial Lifestyle	Free Artistry; Opera [r7:TS]	Realism; Pedagogy [r7:TU]
+TECH_STATISTICS	Statistics	INDUSTRIAL	67	19	0	core	Industrial Lifestyle	Probability [r7:TN]	Thermodynamics; Modern Sanitation
+TECH_JOURNALISM	Journalism	INDUSTRIAL	68	1	0	core	Photography		Marxism; Criminology; Advertising [r7:TP]; Humanitarian Law [r7:TJ]
+TECH_EMANCIPATION	Emancipation	INDUSTRIAL	68	5	0	core	Deputization		Assembly Line; Pedagogy [r7:TU]
+TECH_FOOD_PRESERVATION	Food Preservation	INDUSTRIAL	68	11	0	core	Steam Power	Chemistry	Agricultural Engineering; Refrigeration; Germ Theory [r7:TM]
+TECH_STEAMPUNK	Steampunk	INDUSTRIAL	68	13	0	core	Steam Power	Military Science	
+TECH_SCREW_PROPELLER	Screw Propeller	INDUSTRIAL	68	15	0	core	Steam Power		Combustion; Imperialism; Gyrocompass
+TECH_THERMODYNAMICS	Thermodynamics	INDUSTRIAL	68	17	0	core	Steam Power	Statistics	Balloon; Organic Chemistry; Steel; Combustion; Electromagnetism [r7:TE]
+TECH_RAILROAD	Railroad	INDUSTRIAL	68	19	0	core	Steam Power		Refining; Imperialism; Standard Time [r7:TK]
+TECH_WILDLIFE_CONSERVATION	Wildlife Conservation	INDUSTRIAL	69	3	0	core	Oceanography [r7:TQ]	Geology	Ecology
+TECH_GAS_LIGHTING	Gas Lighting	INDUSTRIAL	69	7	0	core	Jacquard Loom [r7:TL]	Commercial Whaling; Chemistry	Firefighting; Refining; Electricity; Synthetic Dyes [r7:TL]; Mineral Fertilizers [r7:TF]
+TECH_MACHINE_TOOLS	Machine Tools	INDUSTRIAL	69	9	0	core	Jacquard Loom [r7:TL]		Assembly Line; Combustion
+TECH_BALLOON_WARFARE	Balloon	INDUSTRIAL	69	15	0	core	Thermodynamics	Hot Air Balloon	Flight
+TECH_ORGANIC_CHEMISTRY	Organic Chemistry	INDUSTRIAL	69	17	0	core	Thermodynamics	Elixirs and Tonics; Research Universities [r7:TU]	Polymerization; Synthetic Dyes [r7:TL]; Mineral Fertilizers [r7:TF]; Vulcanization [r7:TG]; Anesthesia [r7:TM]
+TECH_TELEGRAPH	Telegraph	INDUSTRIAL	70	1	0	core	Advertising [r7:TP]	Semaphore Lines [r7:TW]; Electromagnetism [r7:TE]	Meteorology; Telephone; Standard Time [r7:TK]
+TECH_FIREFIGHTING	Firefighting	INDUSTRIAL	70	5	0	core	Gas Lighting	Fire Brigades; Deputization	Modern Sanitation
+TECH_ASSEMBLY_LINE	Assembly Line	INDUSTRIAL	70	11	0	core	Machine Tools	Emancipation	Agricultural Engineering; Nitroglycerin; Steel; Marxism; Typewriter [r7:TW]; Elevators [r7:TA]
+TECH_REFINING	Refining	INDUSTRIAL	70	19	0	core	Railroad	Gas Lighting	Polymerization; Combustion
+TECH_METEOROLOGY	Meteorology	INDUSTRIAL	71	1	0	core	Telegraph	Oceanography [r7:TQ]	Long-Range Forecasting
+TECH_MODERN_SANITATION	Modern Sanitation	INDUSTRIAL	71	3	0	core	Firefighting	Elixirs and Tonics; Statistics; Vaccination [r7:TM]; Germ Theory [r7:TM]	Medicine; Civil Engineering
+TECH_AGRICULTURAL_ENGINEERING	Agricultural Engineering	INDUSTRIAL	71	5	0	core	Assembly Line	Food Preservation; Selective Breeding [r7:TF]; Mineral Fertilizers [r7:TF]	Mormon; Barbed Wire; Lawn Sports; Agrichemicals
+TECH_NITROGLYCERIN	Nitroglycerin	INDUSTRIAL	71	7	0	core	Assembly Line	Geology; Mineral Fertilizers [r7:TF]	Medicine; Semi-Automatic Weapons
+TECH_STEEL	Steel	INDUSTRIAL	71	11	0	core	Assembly Line	Thermodynamics	Barbed Wire; Electricity; Bicycles; Semi-Automatic Weapons
+TECH_MARXISM	Marxism	INDUSTRIAL	71	15	0	core	Assembly Line	Journalism	Labor Unions; Realism
+TECH_POLYMERIZATION	Polymerization	INDUSTRIAL	71	17	0	core	Refining	Organic Chemistry	Motorized Transportation
+TECH_COMBUSTION	Combustion	INDUSTRIAL	71	19	0	core	Refining	Screw Propeller; Thermodynamics; Machine Tools	Water Sports; Motorized Transportation
+TECH_MEDICINE	Medicine	INDUSTRIAL	72	1	0	core	Modern Sanitation	Nitroglycerin; Anesthesia [r7:TM]	Criminology; Antibiotics; Refrigeration
+TECH_MORMON	Mormon	INDUSTRIAL	72	3	0	core	Agricultural Engineering		
+TECH_BARBED_WIRE	Barbed Wire	INDUSTRIAL	72	5	0	core	Agricultural Engineering	Steel	Foreign Policy; Trench Warfare
+TECH_LAWN_SPORTS	Lawn Sports	INDUSTRIAL	72	7	0	core	Agricultural Engineering	Team Sports	Modern Sports
+TECH_ELECTRICITY	Electricity	INDUSTRIAL	72	9	0	core	Steel	Gas Lighting; Electromagnetism [r7:TE]	Incandescent Lighting; Refrigeration; Telephone; Civil Engineering; Hydroelectricity
+TECH_BICYCLES	Bicycles	INDUSTRIAL	72	11	0	core	Steel	Vulcanization [r7:TG]	Motorized Transportation
+TECH_SEMI_AUTOMATIC_WEAPONS	Semi-Automatic Weapons	INDUSTRIAL	72	13	0	core	Steel	Military Science; Nitroglycerin	Imperialism
+TECH_LABOR_UNIONS	Labor Unions	INDUSTRIAL	72	15	0	core	Marxism		Women's Suffrage
+TECH_REALISM	Realism	INDUSTRIAL	72	17	0	core	Marxism	Romanticism	Impressionism
+TECH_WATER_SPORTS	Water Sports	INDUSTRIAL	72	19	0	core	Combustion		Extreme Sports
+TECH_CRIMINOLOGY	Criminology	INDUSTRIAL	73	1	0	core	Medicine	Journalism	Psychology
+TECH_ANTIBIOTICS	Antibiotics	INDUSTRIAL	73	3	0	core	Medicine	Synthetic Dyes [r7:TL]	Atomic Lifestyle
+TECH_INCANDESCENT_LIGHTING	Incandescent Lighting	INDUSTRIAL	73	5	0	core	Electricity		Motion Pictures; Motorized Transportation; X-Rays [r7:TM]
+TECH_REFRIGERATION	Refrigeration	INDUSTRIAL	73	7	0	core	Electricity	Food Preservation; Medicine	Atomic Lifestyle
+TECH_TELEPHONE	Telephone	INDUSTRIAL	73	9	0	core	Electricity	Telegraph	Management; Sound Recording [r7:TS]
+TECH_CIVIL_ENGINEERING	Civil Engineering	INDUSTRIAL	73	11	0	core	Electricity	Modern Sanitation; Elevators [r7:TA]	Standard Time [r7:TK]
+TECH_HYDROELECTRICITY	Hydroelectricity	INDUSTRIAL	73	13	0	core	Electricity		Alternating Current [r7:TE]
+TECH_IMPERIALISM	Imperialism	INDUSTRIAL	73	15	0	core	Semi-Automatic Weapons	Screw Propeller; Railroad	Artillery; Humanitarian Law [r7:TJ]
+TECH_WOMENS_SUFFRAGE	Women's Suffrage	INDUSTRIAL	73	17	0	core	Labor Unions		Atomic Lifestyle
+TECH_IMPRESSIONISM	Impressionism	INDUSTRIAL	73	19	0	core	Realism		Cubism; Expressionism
+TECH_PSYCHOLOGY	Psychology	INDUSTRIAL	75	1	0	core	Criminology	Archeology; Paleontology	Cubism; Compulsory Education; Expressionism
+TECH_MOTION_PICTURES	Motion Pictures	INDUSTRIAL	75	3	0	core	Incandescent Lighting	Sound Recording [r7:TS]	Animation; Propaganda; Television
+TECH_MOTORIZED_TRANSPORTATION	Motorized Transportation	INDUSTRIAL	75	5	0	core	Incandescent Lighting	Polymerization; Combustion; Bicycles	Motorsports; Mass Transit
+TECH_MANAGEMENT	Management	INDUSTRIAL	75	11	0	core	Standard Time [r7:TK]	Telephone; Typewriter [r7:TW]	Compulsory Education
+TECH_GYROCOMPASS	Gyrocompass	INDUSTRIAL	75	13	0	core	Alternating Current [r7:TE]	Screw Propeller	Submarine Warfare; Mechanical Computation [r7:TN]
+TECH_ARTILLERY	Artillery	INDUSTRIAL	75	15	0	core	Imperialism		Trench Warfare; Armored Vehicles
+TECH_FOREIGN_POLICY	Foreign Policy	INDUSTRIAL	75	17	0	core	Humanitarian Law [r7:TJ]	Barbed Wire	Globalization
+TECH_CUBISM	Cubism	INDUSTRIAL	76	1	0	core	Psychology	Impressionism	Modern Art
+TECH_ANIMATION	Animation	INDUSTRIAL	76	3	0	core	Motion Pictures		Pop Art
+TECH_MOTORSPORTS	Motorsports	INDUSTRIAL	76	5	0	core	Motorized Transportation		Extreme Sports
+TECH_MASS_TRANSIT	Mass Transit	INDUSTRIAL	76	7	0	core	Motorized Transportation	Alternating Current [r7:TE]	Atomic Lifestyle
+TECH_RADIO	Radio	INDUSTRIAL	76	9	0	core	Sound Recording [r7:TS]	Team Sports	Atomic Lifestyle
+TECH_COMPULSORY_EDUCATION	Compulsory Education	INDUSTRIAL	76	11	0	core	Management	Psychology; Pedagogy [r7:TU]	Atomic Lifestyle
+TECH_EXPRESSIONISM	Expressionism	INDUSTRIAL	76	19	0	core	Impressionism	Psychology	Modern Art
+TECH_ATOMIC_LIFESTYLE	Atomic Lifestyle	ATOMIC	77	9	0	core	Radio	Antibiotics; Refrigeration; Women's Suffrage; Mass Transit; Compulsory Education	Cao Dai; Abstract Mathematics; Propaganda; Industrialism; Trench Warfare; Flight; Jazz [r7:TS]; Cold Chain [r7:TH]
+TECH_CAO_DAI	Cao Dai	ATOMIC	78	1	0	core	Atomic Lifestyle		
+TECH_ABSTRACT_MATHEMATICS	Abstract Mathematics	ATOMIC	78	3	0	core	Atomic Lifestyle		Encryption Machines; Theory of Relativity
+TECH_PROPAGANDA	Propaganda	ATOMIC	78	7	0	core	Atomic Lifestyle	Motion Pictures	Communism; Fascism; Consumerism
+TECH_INDUSTRIALISM	Industrialism	ATOMIC	78	13	0	core	Atomic Lifestyle		Communism; Advanced Metallurgy; Applied Economics; Nitrogen Fixation [r7:TF]
+TECH_TRENCH_WARFARE	Trench Warfare	ATOMIC	78	15	0	core	Atomic Lifestyle	Mine Warfare; Barbed Wire; Artillery	Fascism; Automatic Weapons
+TECH_FLIGHT	Flight	ATOMIC	78	19	0	core	Atomic Lifestyle	Balloon; Aluminum Smelting [r7:TG]	Naval Flight; Zeppelins; Aviation
+TECH_ENCRYPTION_MACHINES	Encryption Machines	ATOMIC	79	1	0	core	Abstract Mathematics	Mechanical Computation [r7:TN]	Decryption Machines
+TECH_THEORY_OF_RELATIVITY	Theory of Relativity	ATOMIC	79	3	0	core	Abstract Mathematics		Quantum Physics; Cosmology
+TECH_COMMUNISM	Communism	ATOMIC	79	5	0	core	Propaganda	Industrialism	Guerrilla Warfare; Surrealism
+TECH_FASCISM	Fascism	ATOMIC	79	9	0	core	Propaganda	Trench Warfare	Guerrilla Warfare
+TECH_ADVANCED_METALLURGY	Advanced Metallurgy	ATOMIC	79	11	0	core	Industrialism	Aluminum Smelting [r7:TG]	Aviation; Armored Vehicles; Submarine Warfare; Fission; Electronics; Amphibious Warfare
+TECH_AUTOMATIC_WEAPONS	Automatic Weapons	ATOMIC	79	15	0	core	Trench Warfare		Guerrilla Warfare; Mechanized Warfare
+TECH_NAVAL_FLIGHT	Naval Flight	ATOMIC	79	17	0	core	Flight		Submarine Warfare; Coast Guard
+TECH_ZEPPELINS	Zeppelins	ATOMIC	79	19	0	core	Flight		Vertical Flight
+TECH_DECRYPTION_MACHINES	Decryption Machines	ATOMIC	80	1	0	core	Encryption Machines		Early Computing
+TECH_QUANTUM_PHYSICS	Quantum Physics	ATOMIC	80	3	0	core	Theory of Relativity	X-Rays [r7:TM]	Fission; Big Science [r7:TU]
+TECH_COSMOLOGY	Cosmology	ATOMIC	80	5	0	core	Theory of Relativity		Modern Physics
+TECH_CONSUMERISM	Consumerism	ATOMIC	80	7	0	core	Propaganda		Modern Art; Applied Economics; Mass Media
+TECH_AVIATION	Aviation	ATOMIC	80	9	0	core	Advanced Metallurgy	Flight	Rocketry; Radar; Tourism
+TECH_ARMORED_VEHICLES	Armored Vehicles	ATOMIC	80	11	0	core	Advanced Metallurgy	Artillery	Mechanized Warfare; Dieselpunk
+TECH_PLASTICS	Plastics	ATOMIC	80	13	0	core	Nitrogen Fixation [r7:TF]		Agrichemicals; Electronics; Highway Systems
+TECH_GUERRILLA_WARFARE	Guerrilla Warfare	ATOMIC	80	15	0	core	Automatic Weapons	Communism; Fascism	Biological Warfare; Counterculture; Modern Warfare
+TECH_SUBMARINE_WARFARE	Submarine Warfare	ATOMIC	80	17	0	core	Naval Flight	Gyrocompass; Advanced Metallurgy	Dieselpunk; Sonar
+TECH_COAST_GUARD	Coast Guard	ATOMIC	80	19	0	core	Naval Flight		Amphibious Warfare
+TECH_FISSION	Fission	ATOMIC	81	3	0	core	Quantum Physics	Advanced Metallurgy	Modern Physics
+TECH_MODERN_ART	Modern Art	ATOMIC	81	5	0	core	Consumerism	Cubism; Expressionism	Dada; Pop Art
+TECH_APPLIED_ECONOMICS	Applied Economics	ATOMIC	81	7	0	core	Consumerism	Industrialism	Logistics; Highway Systems; Franchises
+TECH_ROCKETRY	Rocketry	ATOMIC	81	9	0	core	Aviation		Jet Propulsion; Atompunk
+TECH_MECHANIZED_WARFARE	Mechanized Warfare	ATOMIC	81	11	0	core	Armored Vehicles	Automatic Weapons	Logistics; Advanced Aviation
+TECH_AGRICHEMICALS	Agrichemicals	ATOMIC	81	13	0	core	Plastics	Agricultural Engineering	Physical Chemistry; Green Revolution [r7:TF]
+TECH_ELECTRONICS	Electronics	ATOMIC	81	15	0	core	Plastics	Advanced Metallurgy	Modern Physics; Television; Sonar; Early Computing
+TECH_DIESELPUNK	Dieselpunk	ATOMIC	81	17	0	core	Submarine Warfare	Armored Vehicles	
+TECH_AMPHIBIOUS_WARFARE	Amphibious Warfare	ATOMIC	81	19	0	core	Coast Guard	Advanced Metallurgy	Modern Warfare
+TECH_MODERN_PHYSICS	Modern Physics	ATOMIC	82	1	0	core	Fission	Cosmology; Electronics	Advanced Aviation; Microwaves; Semiconductors
+TECH_DADA	Dada	ATOMIC	82	3	0	core	Modern Art		Surrealism
+TECH_LOGISTICS	Logistics	ATOMIC	82	5	0	core	Applied Economics	Mechanized Warfare	Containerization [r7:TQ]
+TECH_HIGHWAY_SYSTEMS	Highway Systems	ATOMIC	82	7	0	core	Applied Economics	Plastics	Manufacturing; Tourism
+TECH_FRANCHISES	Franchises	ATOMIC	82	9	0	core	Applied Economics	Cold Chain [r7:TH]	Scientology; Conglomerates
+TECH_PHYSICAL_CHEMISTRY	Physical Chemistry	ATOMIC	82	13	0	core	Agrichemicals		Manufacturing; Biological Warfare
+TECH_TELEVISION	Television	ATOMIC	82	15	0	core	Electronics	Motion Pictures	Personal Computers; Rock and Roll [r7:TS]
+TECH_SONAR	Sonar	ATOMIC	82	17	0	core	Electronics	Submarine Warfare	Radar; Deep Sea Exploration
+TECH_EARLY_COMPUTING	Early Computing	ATOMIC	82	19	0	core	Electronics	Decryption Machines	Advanced Rocketry; Information Theory [r7:TN]
+TECH_SURREALISM	Surrealism	ATOMIC	84	1	0	core	Dada	Communism	Postmodernism
+TECH_GLOBALIZATION	Globalization	ATOMIC	84	3	0	core	Containerization [r7:TQ]	Foreign Policy	Conglomerates; Postmodernism; Tourism; Human Rights [r7:TJ]; Green Revolution [r7:TF]
+TECH_MANUFACTURING	Manufacturing	ATOMIC	84	5	0	core	Containerization [r7:TQ]	Highway Systems; Physical Chemistry	Conglomerates; Jet Propulsion; Nuclear Power; Semiconductors
+TECH_SCIENTOLOGY	Scientology	ATOMIC	84	7	0	core	Franchises		
+TECH_BIOLOGICAL_WARFARE	Biological Warfare	ATOMIC	84	13	0	core	Physical Chemistry	Guerrilla Warfare	Molecular Biology; Astrobiology
+TECH_MASS_MEDIA	Mass Media	ATOMIC	84	15	0	core	Rock and Roll [r7:TS]	Consumerism	Pop Art; Microwaves; Modern Sports
+TECH_RADAR	Radar	ATOMIC	84	17	0	core	Sonar	Aviation	Advanced Aviation
+TECH_COMPUTER_SCIENCE	Computer Science	ATOMIC	84	19	0	core	Information Theory [r7:TN]		Semiconductors
+TECH_CONGLOMERATES	Conglomerates	ATOMIC	85	9	0	core	Franchises	Globalization; Manufacturing	Modern Health Care; Synthetic Fibers [r7:TL]
+TECH_ADVANCED_AVIATION	Advanced Aviation	ATOMIC	85	11	0	core	Mechanized Warfare	Modern Physics; Radar	Vertical Flight; Jet Propulsion
+TECH_POP_ART	Pop Art	ATOMIC	85	13	0	core	Mass Media	Animation; Modern Art	Postmodernism; Atompunk
+TECH_MICROWAVES	Microwaves	ATOMIC	85	15	0	core	Mass Media	Modern Physics	Radio Astronomy; Nuclear Power; Atomic Timekeeping [r7:TK]
+TECH_MODERN_SPORTS	Modern Sports	ATOMIC	85	17	0	core	Mass Media	Lawn Sports	Extreme Sports
+TECH_POSTMODERNISM	Postmodernism	ATOMIC	86	1	0	core	Surrealism	Globalization; Pop Art	Counterculture
+TECH_TOURISM	Tourism	ATOMIC	86	3	0	core	Globalization	Aviation; Highway Systems	Gastronomy; Legalized Gambling; Ecology
+TECH_MODERN_HEALTH_CARE	Modern Health Care	ATOMIC	86	7	0	core	Conglomerates	X-Rays [r7:TM]	Information Lifestyle; Organ Transplantation [r7:TM]
+TECH_VERTICAL_FLIGHT	Vertical Flight	ATOMIC	86	9	0	core	Advanced Aviation	Zeppelins	Astronautics
+TECH_JET_PROPULSION	Jet Propulsion	ATOMIC	86	11	0	core	Advanced Aviation	Rocketry; Manufacturing	Supersonic Flight; Advanced Rocketry
+TECH_RADIO_ASTRONOMY	Radio Astronomy	ATOMIC	86	13	0	core	Microwaves		Astrobiology; Astrogeology
+TECH_NUCLEAR_POWER	Nuclear Power	ATOMIC	86	15	0	core	Microwaves	Manufacturing; Big Science [r7:TU]	Atompunk; Deep Sea Exploration
+TECH_SEMICONDUCTORS	Semiconductors	ATOMIC	86	19	0	core	Computer Science	Modern Physics; Manufacturing	Solar Power; Personal Computers
+TECH_GASTRONOMY	Gastronomy	ATOMIC	87	1	0	core	Tourism		Hydroponics; Online Community
+TECH_LEGALIZED_GAMBLING	Legalized Gambling	ATOMIC	87	3	0	core	Tourism		Counterculture
+TECH_ECOLOGY	Ecology	ATOMIC	87	5	0	core	Tourism	Wildlife Conservation; Green Revolution [r7:TF]	Hydroponics; Recycling; Climate Models
+TECH_SUPERSONIC_FLIGHT	Supersonic Flight	ATOMIC	87	9	0	core	Jet Propulsion		Modern Warfare
+TECH_ADVANCED_ROCKETRY	Advanced Rocketry	ATOMIC	87	11	0	core	Jet Propulsion	Early Computing	Satellites; Guided Weapons
+TECH_ATOMPUNK	Atompunk	ATOMIC	87	13	0	core	Nuclear Power	Rocketry; Pop Art	
+TECH_DEEP_SEA_EXPLORATION	Deep Sea Exploration	ATOMIC	87	15	0	core	Nuclear Power	Sonar	Modern Seismology; Modern Warfare; Radiometric Dating [r7:TB]
+TECH_SOLAR_POWER	Solar Power	ATOMIC	87	17	0	core	Semiconductors		Satellites; Laser
+TECH_HYDROPONICS	Hydroponics	ATOMIC	88	1	0	core	Gastronomy	Ecology	Aquaculture
+TECH_COUNTERCULTURE	Counterculture	ATOMIC	88	3	0	core	Legalized Gambling	Guerrilla Warfare; Postmodernism	Minority Rights; Extreme Sports
+TECH_MOLECULAR_BIOLOGY	Molecular Biology	ATOMIC	88	7	0	core	Organ Transplantation [r7:TM]	Biological Warfare	Genetics
+TECH_SATELLITES	Satellites	ATOMIC	88	11	0	core	Advanced Rocketry	Solar Power	Astronautics; Climate Models
+TECH_MODERN_SEISMOLOGY	Modern Seismology	ATOMIC	88	15	0	core	Deep Sea Exploration		Earthquake Engineering [r7:TA]; Plate Tectonics [r7:TB]
+TECH_LASER	Laser	ATOMIC	88	17	0	core	Solar Power	Atomic Timekeeping [r7:TK]	Fiber Optics
+TECH_PERSONAL_COMPUTERS	Personal Computers	ATOMIC	88	19	0	core	Semiconductors	Television	Long-Range Forecasting; Packet Switching [r7:TW]
+TECH_MINORITY_RIGHTS	Minority Rights	ATOMIC	90	1	0	core	Counterculture	Human Rights [r7:TJ]	Urban Culture
+TECH_RECYCLING	Recycling	ATOMIC	90	5	0	core	Ecology		New Urbanism; Astro Environmental Systems
+TECH_MODERN_WARFARE	Modern Warfare	ATOMIC	90	9	0	core	Supersonic Flight	Guerrilla Warfare; Amphibious Warfare; Deep Sea Exploration	Guided Weapons
+TECH_ASTRONAUTICS	Astronautics	ATOMIC	90	11	0	core	Satellites	Vertical Flight	Astro Environmental Systems; Fire Suppression
+TECH_VOLCANOLOGY	Volcanology	ATOMIC	90	15	0	core	Plate Tectonics [r7:TB]		Composites; Astrogeology
+TECH_COMPUTER_NETWORKS	Computer Networks	ATOMIC	90	17	0	core	Packet Switching [r7:TW]		Microprocessor; Public-Key Cryptography [r7:TN]
+TECH_LONG_RANGE_FORECASTING	Long-Range Forecasting	ATOMIC	90	19	0	core	Personal Computers	Meteorology	Climate Models
+TECH_NEW_URBANISM	New Urbanism	ATOMIC	91	5	0	core	Recycling	Earthquake Engineering [r7:TA]	Urban Culture
+TECH_ASTRO_ENVIRONMENTAL_SYSTEMS	Astro Environmental Systems	ATOMIC	91	11	0	core	Astronautics	Recycling	Lunar Exploration; Space Stations
+TECH_FIRE_SUPPRESSION	Fire Suppression	ATOMIC	91	13	0	core	Astronautics		Space Stations
+TECH_MICROPROCESSOR	Microprocessor	ATOMIC	91	17	0	core	Computer Networks		3D Modelling; Robotics; Electronic Music [r7:TS]
+TECH_CLIMATE_MODELS	Climate Models	ATOMIC	91	19	0	core	Long-Range Forecasting	Ecology; Satellites	Chaos Theory
+TECH_EXTREME_SPORTS	Extreme Sports	ATOMIC	92	3	0	core	Counterculture	Water Sports; Motorsports; Modern Sports	Urban Culture
+TECH_GENETICS	Genetics	ATOMIC	92	7	0	core	Molecular Biology		Gene Manipulation
+TECH_GUIDED_WEAPONS	Guided Weapons	ATOMIC	92	9	0	core	Modern Warfare	Advanced Rocketry	Composites
+TECH_LUNAR_EXPLORATION	Lunar Exploration	ATOMIC	92	13	0	core	Astro Environmental Systems		Astrobiology; Astrogeology
+TECH_3D_MODELLING	3D Modelling	ATOMIC	92	19	0	core	Microprocessor		3D Printing
+TECH_URBAN_CULTURE	Urban Culture	ATOMIC	93	3	0	core	Extreme Sports	Minority Rights; New Urbanism; Electronic Music [r7:TS]	Information Lifestyle
+TECH_COMPOSITES	Composites	ATOMIC	93	9	0	core	Guided Weapons	Volcanology; Synthetic Fibers [r7:TL]	Information Lifestyle
+TECH_SPACE_STATIONS	Space Stations	ATOMIC	93	11	0	core	Astro Environmental Systems	Fire Suppression	Information Lifestyle
+TECH_ASTROBIOLOGY	Astrobiology	ATOMIC	93	13	0	core	Lunar Exploration	Biological Warfare; Radio Astronomy	Planetary Exploration
+TECH_ASTROGEOLOGY	Astrogeology	ATOMIC	93	15	0	core	Lunar Exploration	Radio Astronomy; Volcanology	Planetary Exploration
+TECH_ROBOTICS	Robotics	ATOMIC	93	17	0	core	Microprocessor		Information Lifestyle
+TECH_INFORMATION_LIFESTYLE	Information Lifestyle	INFORMATION	94	9	0	core	Composites	Modern Health Care; Urban Culture; Space Stations; Robotics	Stealth; Forensics; Gene Manipulation; Planetary Exploration; Fiber Optics; Fuel Cells; Superconductors; Chaos Theory; Aquaculture; Satellite Navigation [r7:TC]
+TECH_STEALTH	Stealth	INFORMATION	95	1	0	core	Information Lifestyle		Unmanned Air Vehicles
+TECH_FORENSICS	Forensics	INFORMATION	95	3	0	core	Information Lifestyle		Cyberwarfare
+TECH_GENE_MANIPULATION	Gene Manipulation	INFORMATION	95	5	0	core	Information Lifestyle	Genetics	Nanotechnology; Cloning; Conservation Biology [r7:TB]
+TECH_PLANETARY_EXPLORATION	Planetary Exploration	INFORMATION	95	7	0	core	Information Lifestyle	Astrobiology; Astrogeology	Ion Propulsion; Exoplanet Discovery
+TECH_FIBER_OPTICS	Fiber Optics	INFORMATION	95	11	0	core	Information Lifestyle	Laser	Hypertext [r7:TW]
+TECH_FUEL_CELLS	Fuel Cells	INFORMATION	95	13	0	core	Information Lifestyle		Ion Propulsion; Lithium-Ion Batteries [r7:TE]
+TECH_SUPERCONDUCTORS	Superconductors	INFORMATION	95	15	0	core	Information Lifestyle		Rare Earth Processing [r7:TG]
+TECH_CHAOS_THEORY	Chaos Theory	INFORMATION	95	17	0	core	Information Lifestyle	Climate Models	Communication Networks; Superstring Theory
+TECH_AQUACULTURE	Aquaculture	INFORMATION	95	19	0	core	Information Lifestyle	Hydroponics	Biomaterials; Lunar Bases; Conservation Biology [r7:TB]
+TECH_UNMANNED_AIR_VEHICLES	Unmanned Air Vehicles	INFORMATION	97	1	0	core	Stealth	Satellite Navigation [r7:TC]	Unmanned Naval Vehicles; Space Tourism; Precision Agriculture [r7:TF]
+TECH_NANOTECHNOLOGY	Nanotechnology	INFORMATION	97	3	0	core	Gene Manipulation		Biomaterials; Superstring Theory
+TECH_CLONING	Cloning	INFORMATION	97	5	0	core	Gene Manipulation		Genetic Biochemistry
+TECH_ION_PROPULSION	Ion Propulsion	INFORMATION	97	7	0	core	Planetary Exploration	Fuel Cells	Solar Propulsion
+TECH_EXOPLANET_DISCOVERY	Exoplanet Discovery	INFORMATION	97	9	0	core	Planetary Exploration		Asteroid Belt Probes
+TECH_COMMUNICATION_NETWORKS	Communication Networks	INFORMATION	97	11	0	core	Hypertext [r7:TW]	Chaos Theory	Knowledge Management; Cloud Computing; Cyberwarfare
+TECH_RENEWABLE_ENERGY	Renewable Energy	INFORMATION	97	13	0	core	Lithium-Ion Batteries [r7:TE]		Solar Propulsion; Ecological Engineering; Controlled Plasma; Biomechanical Harvesting; Grid Storage [r7:TE]
+TECH_MAGNETIC_LEVITATION	Magnetic Levitation	INFORMATION	97	15	0	core	Rare Earth Processing [r7:TG]		Flash Memory; Space Tourism; Controlled Plasma; Medical Imaging [r7:TM]
+TECH_UNMANNED_NAVAL_VEHICLES	Unmanned Naval Vehicles	INFORMATION	98	1	0	core	Unmanned Air Vehicles		Military Robotics
+TECH_BIOMATERIALS	Biomaterials	INFORMATION	98	3	0	core	Nanotechnology	Aquaculture	Ecological Engineering; Genetic Biochemistry; Organic Photonics; Smart Fabrics [r7:TL]
+TECH_SOLAR_PROPULSION	Solar Propulsion	INFORMATION	98	5	0	core	Ion Propulsion	Renewable Energy	Space Tourism
+TECH_KNOWLEDGE_MANAGEMENT	Knowledge Management	INFORMATION	98	9	0	core	Communication Networks		War Simulations; Derivatives; Bioinformatics; Neural Networks; Imaginary Physics; Media Psychology; Open Knowledge [r7:TU]
+TECH_CLOUD_COMPUTING	Cloud Computing	INFORMATION	98	11	0	core	Communication Networks		Virtual Reality; Online Community
+TECH_CYBERWARFARE	Cyberwarfare	INFORMATION	98	13	0	core	Communication Networks	Forensics; Public-Key Cryptography [r7:TN]	Media Psychology
+TECH_SUPERSTRING_THEORY	Superstring Theory	INFORMATION	98	17	0	core	Chaos Theory	Nanotechnology	Imaginary Physics
+TECH_ECOLOGICAL_ENGINEERING	Ecological Engineering	INFORMATION	99	1	0	core	Biomaterials	Renewable Energy; Conservation Biology [r7:TB]	Industrial Ecology
+TECH_GENETIC_BIOCHEMISTRY	Genetic Biochemistry	INFORMATION	99	3	0	core	Biomaterials	Cloning	Bioinformatics; Molecular Medicine; Biomechanical Harvesting
+TECH_WAR_SIMULATIONS	War Simulations	INFORMATION	99	7	0	core	Knowledge Management		Microwave Weaponry; Military Robotics
+TECH_DERIVATIVES	Derivatives	INFORMATION	99	9	0	core	Knowledge Management		Commercial Spaceflight; Direct Merchandising; Distributed Ledgers [r7:TP]
+TECH_VIRTUAL_REALITY	Virtual Reality	INFORMATION	99	11	0	core	Cloud Computing		3D Printing; Neural Networks; Genomic Encyclopedia; Wearable Computers
+TECH_ONLINE_COMMUNITY	Online Community	INFORMATION	99	13	0	core	Cloud Computing	Gastronomy	Open Knowledge [r7:TU]; Digital Rights [r7:TJ]
+TECH_FLASH_MEMORY	Flash Memory	INFORMATION	99	15	0	core	Magnetic Levitation		Smart Fabrics [r7:TL]
+TECH_BIOINFORMATICS	Bioinformatics	INFORMATION	101	1	0	core	Genetic Biochemistry	Knowledge Management	Genomic Encyclopedia; Biomathematics
+TECH_MOLECULAR_MEDICINE	Molecular Medicine	INFORMATION	101	3	0	core	Genetic Biochemistry	Medical Imaging [r7:TM]	Genomic Encyclopedia
+TECH_SPACE_TOURISM	Space Tourism	INFORMATION	101	5	0	core	Solar Propulsion	Unmanned Air Vehicles; Magnetic Levitation	Commercial Spaceflight
+TECH_3D_PRINTING	3D Printing	INFORMATION	101	9	0	core	Virtual Reality	3D Modelling	Rapid Prototyping
+TECH_NEURAL_NETWORKS	Neural Networks	INFORMATION	101	11	0	core	Virtual Reality	Knowledge Management	Machine Learning; Rapid Prototyping; Augmented Reality
+TECH_DIGITIZATION	Digitization	INFORMATION	101	13	0	core	Open Knowledge [r7:TU]		Media Psychology
+TECH_IMAGINARY_PHYSICS	Imaginary Physics	INFORMATION	101	17	0	core	Superstring Theory	Knowledge Management	Quantum Teleportation; Controlled Plasma; Metamaterials
+TECH_GENOMIC_ENCYCLOPEDIA	Genomic Encyclopedia	INFORMATION	102	1	0	core	Bioinformatics	Virtual Reality; Molecular Medicine; Open Knowledge [r7:TU]	Personalized Health; Cellular Agriculture [r7:TH]
+TECH_BIOMATHEMATICS	Biomathematics	INFORMATION	102	3	0	core	Bioinformatics		Personalized Health; Affective Algorithms
+TECH_MACHINE_LEARNING	Machine Learning	INFORMATION	102	11	0	core	Neural Networks	Open Knowledge [r7:TU]	Powered Exoskeleton; Grid Storage [r7:TE]; Precision Agriculture [r7:TF]
+TECH_MEDIA_PSYCHOLOGY	Media Psychology	INFORMATION	102	13	0	core	Digitization	Knowledge Management; Cyberwarfare	Virtual Society; Streaming Media [r7:TS]
+TECH_WEARABLE_COMPUTERS	Wearable Computers	INFORMATION	102	15	0	core	Smart Fabrics [r7:TL]	Lithium-Ion Batteries [r7:TE]; Virtual Reality	Commercial Spaceflight; Rapid Prototyping; Direct Merchandising; Organic Photonics; Digital Rights [r7:TJ]
+TECH_QUANTUM_TELEPORTATION	Quantum Teleportation	INFORMATION	102	17	0	core	Imaginary Physics		Invisibility
+TECH_CONTROLLED_PLASMA	Controlled Plasma	INFORMATION	102	19	0	core	Imaginary Physics	Renewable Energy; Magnetic Levitation	Microwave Weaponry; Fusion
+TECH_COMMERCIAL_SPACEFLIGHT	Commercial Spaceflight	INFORMATION	104	5	0	core	Space Tourism	Derivatives; Wearable Computers	Lunar Bases; Space Law [r7:TJ]
+TECH_RAPID_PROTOTYPING	Rapid Prototyping	INFORMATION	104	9	0	core	3D Printing	Neural Networks; Wearable Computers	Lunar Bases; Industrial Ecology; Metamaterials
+TECH_DIRECT_MERCHANDISING	Direct Merchandising	INFORMATION	104	13	0	core	Streaming Media [r7:TS]	Derivatives; Wearable Computers	Computational Sociology; Augmented Reality; Personalized Health
+TECH_ORGANIC_PHOTONICS	Organic Photonics	INFORMATION	104	15	0	core	Wearable Computers	Biomaterials	Biomechanical Harvesting; Augmented Reality
+TECH_VIRTUAL_SOCIETY	Virtual Society	INFORMATION	104	17	0	core	Digital Rights [r7:TJ]	Media Psychology	Autonomous Vehicles; Computational Sociology; Augmented Reality
+TECH_MICROWAVE_WEAPONRY	Microwave Weaponry	INFORMATION	104	19	0	core	Controlled Plasma	War Simulations	Railgun; Weaponized Lasers
+TECH_LUNAR_BASES	Lunar Bases	INFORMATION	105	5	0	core	Commercial Spaceflight	Aquaculture; Rapid Prototyping	Asteroid Belt Probes
+TECH_INDUSTRIAL_ECOLOGY	Industrial Ecology	INFORMATION	105	7	0	core	Rapid Prototyping	Ecological Engineering	Megacities
+TECH_METAMATERIALS	Metamaterials	INFORMATION	105	9	0	core	Rapid Prototyping	Imaginary Physics	Personalized Health; Microgenerators; Railgun
+TECH_AUTONOMOUS_VEHICLES	Autonomous Vehicles	INFORMATION	105	11	0	core	Precision Agriculture [r7:TF]	Virtual Society	Megacities; Affective Algorithms
+TECH_COMPUTATIONAL_SOCIOLOGY	Computational Sociology	INFORMATION	105	13	0	core	Direct Merchandising	Virtual Society	Affective Algorithms; Ubiquitous Computing
+TECH_BIOMECHANICAL_HARVESTING	Biomechanical Harvesting	INFORMATION	105	15	0	core	Organic Photonics	Renewable Energy; Genetic Biochemistry; Precision Agriculture [r7:TF]	Microgenerators
+TECH_AUGMENTED_REALITY	Augmented Reality	INFORMATION	105	17	0	core	Virtual Society	Neural Networks; Direct Merchandising; Organic Photonics	Brain-Machine Interface
+TECH_PERSONALIZED_HEALTH	Personalized Health	INFORMATION	106	3	0	core	Biomathematics	Genomic Encyclopedia; Direct Merchandising; Metamaterials	Bacterium Engineering; Replacement Organs; Brain-Machine Interface
+TECH_ASTEROID_BELT_PROBES	Asteroid Belt Probes	INFORMATION	106	5	0	core	Lunar Bases	Exoplanet Discovery	Asteroid Mining
+TECH_MEGACITIES	Megacities	INFORMATION	106	7	0	core	Industrial Ecology	Autonomous Vehicles	Marine Architecture; Disaster Robots
+TECH_AFFECTIVE_ALGORITHMS	Affective Algorithms	INFORMATION	106	11	0	core	Autonomous Vehicles	Biomathematics; Computational Sociology	Genesis Biology; Disaster Robots; Automated Traffic
+TECH_MICROGENERATORS	Microgenerators	INFORMATION	106	13	0	core	Biomechanical Harvesting	Metamaterials; Grid Storage [r7:TE]	Micromechanics; Powered Exoskeleton; Marine Architecture; Weaponized Lasers
+TECH_RAILGUN	Railgun	INFORMATION	106	19	0	core	Microwave Weaponry	Metamaterials	Coilgun
+TECH_ASTEROID_MINING	Asteroid Mining	INFORMATION	107	5	0	core	Asteroid Belt Probes	Space Law [r7:TJ]	Weaponized Lasers; Jovian Exploration; Graphene Alloys
+TECH_MICROMECHANICS	Micromechanics	INFORMATION	107	11	0	core	Microgenerators		Replacement Organs; Coilgun; Graphene Alloys; Brain-Machine Interface
+TECH_POWERED_EXOSKELETON	Powered Exoskeleton	INFORMATION	107	15	0	core	Microgenerators	Machine Learning	Military Robotics; Lunar Manufacturing
+TECH_BACTERIUM_ENGINEERING	Bacterium Engineering	INFORMATION	108	1	0	core	Personalized Health		Genesis Biology; Prototyped Pathogens
+TECH_REPLACEMENT_ORGANS	Replacement Organs	INFORMATION	108	3	0	core	Personalized Health	Micromechanics	Nanotech Lifestyle
+TECH_MARINE_ARCHITECTURE	Marine Architecture	INFORMATION	108	7	0	core	Megacities	Microgenerators	Nanotech Lifestyle
+TECH_WEAPONIZED_LASERS	Weaponized Lasers	INFORMATION	108	13	0	core	Microgenerators	Microwave Weaponry; Asteroid Mining	Electric Arc Weaponry
+TECH_MILITARY_ROBOTICS	Military Robotics	INFORMATION	108	15	0	core	Powered Exoskeleton	Unmanned Naval Vehicles; War Simulations	Disaster Robots
+TECH_COILGUN	Coilgun	INFORMATION	108	19	0	core	Railgun	Micromechanics	Jovian Exploration
+TECH_GENESIS_BIOLOGY	Genesis Biology	INFORMATION	109	1	0	core	Bacterium Engineering	Affective Algorithms	Nanotech Lifestyle; Liquid Metals; Gene Enhancement
+TECH_JOVIAN_EXPLORATION	Jovian Exploration	INFORMATION	109	5	0	core	Asteroid Mining	Coilgun	Advanced Environmental Systems; Mass Driver
+TECH_GRAPHENE_ALLOYS	Graphene Alloys	INFORMATION	109	9	0	core	Micromechanics	Asteroid Mining	Nanotech Lifestyle; Nano-Architecture; Advanced Environmental Systems; Liquid Metals; Fusion; Invisibility
+TECH_DISASTER_ROBOTS	Disaster Robots	INFORMATION	109	15	0	core	Military Robotics	Megacities; Affective Algorithms	Nanotech Lifestyle; Biometric Warfare; Automated Robotics
+TECH_BRAIN_MACHINE_INTERFACE	Brain-Machine Interface	INFORMATION	109	17	0	core	Augmented Reality	Personalized Health; Micromechanics	Nanotech Lifestyle
+TECH_NANOTECH_LIFESTYLE	Nanotech Lifestyle	NANOTECH	110	9	0	core	Genesis Biology; Graphene Alloys; Disaster Robots	Replacement Organs; Marine Architecture; Brain-Machine Interface	Nano-Architecture; Advanced Environmental Systems; Biometric Warfare; Thought Scanning; Liquid Metals; Fusion; Invisibility; Prototyped Pathogens; Ubiquitous Computing; Automated Traffic
+TECH_NANO_ARCHITECTURE	Nano-Architecture	NANOTECH	111	1	0	core	Nanotech Lifestyle	Graphene Alloys	Lunar Colonization
+TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS	Advanced Environmental Systems	NANOTECH	111	3	0	core	Nanotech Lifestyle	Jovian Exploration; Graphene Alloys	Lunar Colonization; Hypersonic Flight; In-Situ Resources [r7:TO]
+TECH_BIOMETRIC_WARFARE	Biometric Warfare	NANOTECH	111	5	0	core	Nanotech Lifestyle	Disaster Robots	Mass Surveillance; Warmachines
+TECH_THOUGHT_SCANNING	Thought Scanning	NANOTECH	111	7	0	core	Nanotech Lifestyle		Mass Surveillance; Ontological Engineering; Connectomics [r7:TM]
+TECH_LIQUID_METALS	Liquid Metals	NANOTECH	111	9	0	core	Nanotech Lifestyle	Genesis Biology; Graphene Alloys	Nanogenerators
+TECH_FUSION	Fusion	NANOTECH	111	11	0	core	Nanotech Lifestyle	Controlled Plasma; Graphene Alloys	Electric Arc Weaponry; Mass Driver
+TECH_INVISIBILITY	Invisibility	NANOTECH	111	13	0	core	Nanotech Lifestyle	Quantum Teleportation; Graphene Alloys	Holographics
+TECH_PROTOTYPED_PATHOGENS	Prototyped Pathogens	NANOTECH	111	15	0	core	Nanotech Lifestyle	Bacterium Engineering	Dystopia Pathogens
+TECH_UBIQUITOUS_COMPUTING	Ubiquitous Computing	NANOTECH	111	17	0	core	Nanotech Lifestyle	Computational Sociology	Mass Surveillance; Hypersonic Flight; Mesh Networks; Gene Enhancement
+TECH_AUTOMATED_TRAFFIC	Automated Traffic	NANOTECH	111	19	0	core	Nanotech Lifestyle	Affective Algorithms	Automated Robotics
+TECH_LUNAR_COLONIZATION	Lunar Colonization	NANOTECH	112	3	0	core	Advanced Environmental Systems	Nano-Architecture	Lunar Manufacturing; Megacorporations; Planetary Colonization
+TECH_MASS_SURVEILLANCE	Mass Surveillance	NANOTECH	112	5	0	core	Biometric Warfare	Thought Scanning; Ubiquitous Computing	Nanopunk; Media Hivemind; Synthetic Sentience
+TECH_NANOGENERATORS	Nanogenerators	NANOTECH	112	9	0	core	Liquid Metals		Holographics; Augmented Consumables; Nanopunk; Automated Robotics
+TECH_ELECTRIC_ARC_WEAPONRY	Electric Arc Weaponry	NANOTECH	112	11	0	core	Fusion	Weaponized Lasers	Acoustic Weaponry
+TECH_MASS_DRIVER	Mass Driver	NANOTECH	112	13	0	core	Fusion	Jovian Exploration	Acoustic Weaponry; Space Tethers [r7:TO]
+TECH_HYPERSONIC_FLIGHT	Hypersonic Flight	NANOTECH	112	15	0	core	Ubiquitous Computing	Advanced Environmental Systems	Nanopunk; Internal Shockwave Engine
+TECH_MESH_NETWORKS	Mesh Networks	NANOTECH	112	17	0	core	Ubiquitous Computing		Megacorporations; Holographics; Automated Robotics
+TECH_GENE_ENHANCEMENT	Gene Enhancement	NANOTECH	112	19	0	core	Ubiquitous Computing	Genesis Biology	Augmented Consumables; Mainstream Cloning; Gene Jurisprudence
+TECH_LUNAR_MANUFACTURING	Lunar Manufacturing	NANOTECH	113	1	0	core	Lunar Colonization	Powered Exoskeleton; In-Situ Resources [r7:TO]	Acoustophoresis
+TECH_MEGACORPORATIONS	Megacorporations	NANOTECH	113	3	0	core	Lunar Colonization	Mesh Networks; Distributed Ledgers [r7:TP]	Lunar Tourism; Media Hivemind
+TECH_PLANETARY_COLONIZATION	Planetary Colonization	NANOTECH	113	5	0	core	Lunar Colonization		Planetary Extraction; Planetary Trade
+TECH_HOLOGRAPHICS	Holographics	NANOTECH	113	7	0	core	Nanogenerators	Invisibility; Mesh Networks	Media Hivemind; Acoustophoresis; Plastic Electronics; Synthetic Sentience
+TECH_AUGMENTED_CONSUMABLES	Augmented Consumables	NANOTECH	113	9	0	core	Nanogenerators	Gene Enhancement; Cellular Agriculture [r7:TH]	Biopunk; Vertical Farming
+TECH_NANOPUNK	Nanopunk	NANOTECH	113	11	0	core	Nanogenerators	Mass Surveillance; Hypersonic Flight	
+TECH_ACOUSTIC_WEAPONRY	Acoustic Weaponry	NANOTECH	113	13	0	core	Electric Arc Weaponry	Mass Driver	Planetary Extraction; Acoustophoresis; Internal Shockwave Engine
+TECH_AUTOMATED_ROBOTICS	Automated Robotics	NANOTECH	113	15	0	core	Mesh Networks	Disaster Robots; Nanogenerators; Automated Traffic	Ontological Engineering; Synthetic Sentience; Warmachines
+TECH_MAINSTREAM_CLONING	Mainstream Cloning	NANOTECH	113	17	0	core	Gene Enhancement		Biopunk; Rapid Recuperation; De-Extinction [r7:TB]
+TECH_GENE_JURISPRUDENCE	Gene Jurisprudence	NANOTECH	113	19	0	core	Gene Enhancement		Synthetic Sentience; Rapid Recuperation
+TECH_LUNAR_TOURISM	Lunar Tourism	NANOTECH	114	1	0	core	Megacorporations		Magnetic Sails
+TECH_PLANETARY_EXTRACTION	Planetary Extraction	NANOTECH	114	3	0	core	Planetary Colonization	Acoustic Weaponry	Planetary Manufacturing; Helium-3 Mining [r7:TO]
+TECH_MEDIA_HIVEMIND	Media Hivemind	NANOTECH	114	5	0	core	Holographics	Mass Surveillance; Megacorporations	Automated Urbanization
+TECH_ACOUSTOPHORESIS	Acoustophoresis	NANOTECH	114	7	0	core	Holographics	Lunar Manufacturing; Acoustic Weaponry	Planetary Manufacturing; Electromagnetic Field Shielding
+TECH_PLASTIC_ELECTRONICS	Plastic Electronics	NANOTECH	114	9	0	core	Holographics		Electromagnetic Field Shielding; Nanoelectronics; Orbital Solar Power [r7:TE]
+TECH_BIOPUNK	Biopunk	NANOTECH	114	11	0	core	Augmented Consumables	Mainstream Cloning	
+TECH_INTERNAL_SHOCKWAVE_ENGINE	Internal Shockwave Engine	NANOTECH	114	13	0	core	Acoustic Weaponry	Hypersonic Flight	Magnetic Sails; Warmachines; Photon Thermodynamics
+TECH_ONTOLOGICAL_ENGINEERING	Ontological Engineering	NANOTECH	114	15	0	core	Automated Robotics	Thought Scanning	Automated Urbanization; Biomimetics; Novus Chemistry; Anti-Aging Medicine
+TECH_SYNTHETIC_SENTIENCE	Synthetic Sentience	NANOTECH	114	17	0	core	Gene Jurisprudence	Mass Surveillance; Holographics; Automated Robotics	Smart Drugs; Exocortex Networks; Synthetic Personhood [r7:TJ]
+TECH_MAGNETIC_SAILS	Magnetic Sails	NANOTECH	115	1	0	core	Lunar Tourism	Internal Shockwave Engine	Orbital Flight
+TECH_PLANETARY_MANUFACTURING	Planetary Manufacturing	NANOTECH	115	3	0	core	Planetary Extraction	Acoustophoresis	Interplanetary Internet [r7:TW]; Spin Gravity [r7:TO]
+TECH_ELECTROMAGNETIC_FIELD_SHIELDING	Electromagnetic Field Shielding	NANOTECH	115	7	0	core	Acoustophoresis	Plastic Electronics	Wireless Electricity
+TECH_NANOELECTRONICS	Nanoelectronics	NANOTECH	115	9	0	core	Plastic Electronics		Nanorobotics; Warmachines
+TECH_AUTOMATED_URBANIZATION	Automated Urbanization	NANOTECH	115	13	0	core	Ontological Engineering	Media Hivemind	Wireless Electricity; Advanced Computers; Vertical Farming
+TECH_BIOMIMETICS	Biomimetics	NANOTECH	115	15	0	core	Ontological Engineering		Droids; Superstrong Alloys; DNA Computing; De-Extinction [r7:TB]
+TECH_NOVUS_CHEMISTRY	Novus Chemistry	NANOTECH	115	17	0	core	Ontological Engineering		Photon Thermodynamics; Accelerated Germination; Amplified Wavelengths; Exocortex Networks; Skyroads
+TECH_RAPID_RECUPERATION	Rapid Recuperation	NANOTECH	115	19	0	core	Gene Jurisprudence	Mainstream Cloning	Anti-Aging Medicine; Bionics
+TECH_WIRELESS_ELECTRICITY	Wireless Electricity	NANOTECH	116	5	0	core	Electromagnetic Field Shielding	Automated Urbanization; Orbital Solar Power [r7:TE]	Photon Thermodynamics; Supersonic Rails; Accelerated Germination; Interactive Glass; Amplified Wavelengths; Exocortex Networks
+TECH_NANOROBOTICS	Nanorobotics	NANOTECH	116	7	0	core	Nanoelectronics		Photon Thermodynamics; Amplified Wavelengths; Planetary Economics; Nanomedicine [r7:TM]
+TECH_WARMACHINES	Warmachines	NANOTECH	116	9	0	core	Nanoelectronics	Biometric Warfare; Automated Robotics; Internal Shockwave Engine	Androids; Ion Beams
+TECH_ADVANCED_COMPUTERS	Advanced Computers	NANOTECH	116	11	0	core	Automated Urbanization		Photon Thermodynamics; Amplified Wavelengths; Droids; Superstrong Alloys; Environmental Economics; DNA Computing
+TECH_VERTICAL_FARMING	Vertical Farming	NANOTECH	116	13	0	core	Automated Urbanization	Augmented Consumables	Accelerated Germination
+TECH_ANTI_AGING_MEDICINE	Anti-Aging Medicine	NANOTECH	116	17	0	core	Rapid Recuperation	Ontological Engineering	Smart Drugs
+TECH_BIONICS	Bionics	NANOTECH	116	19	0	core	Rapid Recuperation		Droids; Exocortex Networks
+TECH_PHOTON_THERMODYNAMICS	Photon Thermodynamics	NANOTECH	117	1	0	core	Wireless Electricity	Internal Shockwave Engine; Novus Chemistry; Nanorobotics; Advanced Computers	Quantum Computing; Ion Beams; Orbital Flight
+TECH_SUPERSONIC_RAILS	Supersonic Rails	NANOTECH	117	3	0	core	Wireless Electricity		Skyroads
+TECH_ACCELERATED_GERMINATION	Accelerated Germination	NANOTECH	117	5	0	core	Wireless Electricity	Novus Chemistry; Vertical Farming	Designer Microbiology; Carbon Capture [r7:TB]
+TECH_INTERACTIVE_GLASS	Interactive Glass	NANOTECH	117	7	0	core	Wireless Electricity		Androids; Supercharged Crystallography
+TECH_AMPLIFIED_WAVELENGTHS	Amplified Wavelengths	NANOTECH	117	9	0	core	Nanorobotics	Novus Chemistry; Wireless Electricity; Advanced Computers	Quantum Computing; Ion Beams; Universal Translator
+TECH_DROIDS	Droids	NANOTECH	117	11	0	core	Advanced Computers	Biomimetics; Bionics	Synthetic Personhood [r7:TJ]
+TECH_SUPERSTRONG_ALLOYS	Superstrong Alloys	NANOTECH	117	13	0	core	Advanced Computers	Biomimetics	Ion Beams; Space Tethers [r7:TO]
+TECH_SMART_DRUGS	Smart Drugs	NANOTECH	117	17	0	core	Anti-Aging Medicine	Synthetic Sentience	Nanomedicine [r7:TM]
+TECH_EXOCORTEX_NETWORKS	Exocortex Networks	NANOTECH	117	19	0	core	Bionics	Synthetic Sentience; Novus Chemistry; Wireless Electricity; Connectomics [r7:TM]	Cyberimmunology
+TECH_SKYROADS	Skyroads	NANOTECH	119	3	0	core	Supersonic Rails	Novus Chemistry	Orbital Flight; Levitation; Battlefield Sports
+TECH_ENVIRONMENTAL_ECONOMICS	Environmental Economics	NANOTECH	119	5	0	core	Carbon Capture [r7:TB]	Advanced Computers	Planetary Economics; Electromagnetic Voltage; Hypothetical Biochemistry
+TECH_QUANTUM_COMPUTING	Quantum Computing	NANOTECH	119	9	0	core	Amplified Wavelengths	Photon Thermodynamics	Levitation; Battlefield Sports; Electromagnetic Voltage; Cybersocial Integration
+TECH_ANDROIDS	Androids	NANOTECH	119	11	0	core	Synthetic Personhood [r7:TJ]	Warmachines; Interactive Glass	Battlefield Sports; Universal Translator; Planetary Economics
+TECH_ION_BEAMS	Ion Beams	NANOTECH	119	13	0	core	Superstrong Alloys	Warmachines; Photon Thermodynamics; Amplified Wavelengths	Electromagnetic Voltage
+TECH_REGENERATIVE_MEDICINE	Regenerative Medicine	NANOTECH	119	17	0	core	Nanomedicine [r7:TM]		DNA Computing; Cyberimmunology
+TECH_ORBITAL_FLIGHT	Orbital Flight	NANOTECH	120	1	0	core	Skyroads	Magnetic Sails; Photon Thermodynamics; Space Tethers [r7:TO]	Cloaking; Lunar Trade
+TECH_LEVITATION	Levitation	NANOTECH	120	3	0	core	Skyroads	Quantum Computing	Unification Physics
+TECH_BATTLEFIELD_SPORTS	Battlefield Sports	NANOTECH	120	7	0	core	Androids	Skyroads; Quantum Computing	Binary Legislation
+TECH_UNIVERSAL_TRANSLATOR	Universal Translator	NANOTECH	120	9	0	core	Androids	Amplified Wavelengths	Cybersocial Integration; Personal Robots
+TECH_PLANETARY_ECONOMICS	Planetary Economics	NANOTECH	120	11	0	core	Androids	Nanorobotics; Environmental Economics; Interplanetary Internet [r7:TW]	Lunar Trade
+TECH_ELECTROMAGNETIC_VOLTAGE	Electromagnetic Voltage	NANOTECH	120	13	0	core	Ion Beams	Environmental Economics; Quantum Computing	Personal Robots; Supercharged Crystallography; Dystopia Pathogens; Cybernetics
+TECH_DNA_COMPUTING	DNA Computing	NANOTECH	120	15	0	core	Regenerative Medicine	Biomimetics; Advanced Computers	Designer Microbiology; Hypothetical Biochemistry; Dystopia Pathogens
+TECH_CYBERIMMUNOLOGY	Cyberimmunology	NANOTECH	120	17	0	core	Regenerative Medicine	Exocortex Networks	Designer Microbiology; Dystopia Pathogens; Cybernetics
+TECH_CLOAKING	Cloaking	NANOTECH	121	1	0	core	Orbital Flight		Transhuman Lifestyle; Unification Physics
+TECH_CYBERSOCIAL_INTEGRATION	Cybersocial Integration	NANOTECH	121	5	0	core	Universal Translator	Quantum Computing	Transhuman Lifestyle
+TECH_PERSONAL_ROBOTS	Personal Robots	NANOTECH	121	7	0	core	Universal Translator	Electromagnetic Voltage	Transhuman Lifestyle; Binary Legislation
+TECH_LUNAR_TRADE	Lunar Trade	NANOTECH	121	9	0	core	Planetary Economics	Orbital Flight; Helium-3 Mining [r7:TO]	Transhuman Lifestyle; Deep Space Colonies; Planetary Trade
+TECH_SUPERCHARGED_CRYSTALLOGRAPHY	Supercharged Crystallography	NANOTECH	121	11	0	core	Electromagnetic Voltage	Interactive Glass	Transhuman Lifestyle; Artificial Photosynthesis; Neuron Engineering
+TECH_DESIGNER_MICROBIOLOGY	Designer Microbiology	NANOTECH	121	13	0	core	DNA Computing	Accelerated Germination; Cyberimmunology	Transhuman Lifestyle; Artificial Photosynthesis; Synthetic Synesthesia; Neuron Engineering; Quadruple Helix
+TECH_HYPOTHETICAL_BIOCHEMISTRY	Hypothetical Biochemistry	NANOTECH	121	15	0	core	DNA Computing	Environmental Economics	Transhuman Lifestyle; Artificial Photosynthesis; Synthetic Synesthesia; Neuron Engineering; Quadruple Helix
+TECH_DYSTOPIA_PATHOGENS	Dystopia Pathogens	NANOTECH	121	17	0	core	DNA Computing	Prototyped Pathogens; Electromagnetic Voltage; Cyberimmunology	Apocalyptic Pathogens
+TECH_CYBERNETICS	Cybernetics	NANOTECH	121	19	0	core	Cyberimmunology	Electromagnetic Voltage	Transhuman Lifestyle
+TECH_TRANSHUMAN_LIFESTYLE	Transhuman Lifestyle	TRANSHUMAN	122	9	0	core	Cloaking; Personal Robots; Lunar Trade; Supercharged Crystallography; Designer Microbiology; Hypothetical Biochemistry	Cybersocial Integration; Cybernetics	Deep Space Colonies; Artificial Photosynthesis; Unification Physics; Binary Legislation; Synthetic Synesthesia; Neuron Engineering; Planetary Trade; Species Uplifting; Pulsar Navigation [r7:TC]; Ocean World Exploration [r7:TD]
+TECH_DEEP_SPACE_COLONIES	Deep Space Colonies	TRANSHUMAN	123	1	0	core	Transhuman Lifestyle	Spin Gravity [r7:TO]; Lunar Trade	Kuiper Belt Exploration
+TECH_ARTIFICIAL_PHOTOSYNTHESIS	Artificial Photosynthesis	TRANSHUMAN	123	3	0	core	Transhuman Lifestyle	Supercharged Crystallography; Designer Microbiology; Hypothetical Biochemistry	Kuiper Belt Exploration; Simulated Reality; Utopia Destiny; Novo Paleontology
+TECH_UNIFICATION_PHYSICS	Unification Physics	TRANSHUMAN	123	7	0	core	Transhuman Lifestyle	Levitation; Cloaking	Kuiper Belt Exploration; Hypermagnetics; Simulated Reality; Frost Beams; Binary Subconsciousness; Utopia Destiny
+TECH_BINARY_LEGISLATION	Binary Legislation	TRANSHUMAN	123	9	0	core	Transhuman Lifestyle	Battlefield Sports; Personal Robots	Simulated Reality; Binary Subconsciousness; Utopia Destiny
+TECH_SYNTHETIC_SYNESTHESIA	Synthetic Synesthesia	TRANSHUMAN	123	11	0	core	Transhuman Lifestyle	Designer Microbiology; Hypothetical Biochemistry	Simulated Reality; Binary Subconsciousness
+TECH_NEURON_ENGINEERING	Neuron Engineering	TRANSHUMAN	123	13	0	core	Transhuman Lifestyle	Supercharged Crystallography; Designer Microbiology; Hypothetical Biochemistry	Hypermagnetics; Simulated Reality; Binary Subconsciousness; Utopia Destiny; Novo Paleontology; Homo Superior
+TECH_PLANETARY_TRADE	Planetary Trade	TRANSHUMAN	123	15	0	core	Transhuman Lifestyle	Planetary Colonization; Lunar Trade	Weightless Flight
+TECH_SPECIES_UPLIFTING	Species Uplifting	TRANSHUMAN	123	17	0	core	Transhuman Lifestyle		Utopia Destiny; Novo Paleontology; Homo Superior; Quadruple Helix
+TECH_KUIPER_BELT_EXPLORATION	Kuiper Belt Exploration	TRANSHUMAN	124	1	0	core	Deep Space Colonies	Artificial Photosynthesis; Unification Physics; Pulsar Navigation [r7:TC]	Astrogation Constellation
+TECH_HYPERMAGNETICS	Hypermagnetics	TRANSHUMAN	124	3	0	core	Unification Physics	Neuron Engineering	Weightless Flight; Megastructure Engineering; Synergetics; Crystalpunk; Cryonics
+TECH_SIMULATED_REALITY	Simulated Reality	TRANSHUMAN	124	5	0	core	Unification Physics	Artificial Photosynthesis; Binary Legislation; Synthetic Synesthesia; Neuron Engineering	Megastructure Engineering; Synergetics; Cyberpunk; Social Calculus; Binary Semiotics
+TECH_FROST_BEAMS	Frost Beams	TRANSHUMAN	124	7	0	core	Unification Physics		Cryonics
+TECH_BINARY_SUBCONSCIOUSNESS	Binary Subconsciousness	TRANSHUMAN	124	9	0	core	Binary Legislation	Unification Physics; Synthetic Synesthesia; Neuron Engineering	Smart Dust; Social Calculus
+TECH_UTOPIA_DESTINY	Utopia Destiny	TRANSHUMAN	124	11	0	core	Binary Legislation	Artificial Photosynthesis; Unification Physics; Neuron Engineering; Species Uplifting	Social Calculus; Crystalpunk; Artificial Evolution
+TECH_NOVO_PALEONTOLOGY	Novo Paleontology	TRANSHUMAN	124	13	0	core	Neuron Engineering	Artificial Photosynthesis; Species Uplifting; De-Extinction [r7:TB]	Artificial Evolution
+TECH_HOMO_SUPERIOR	Homo Superior	TRANSHUMAN	124	17	0	core	Species Uplifting	Neuron Engineering	Cryonics; Binary Semiotics
+TECH_QUADRUPLE_HELIX	Quadruple Helix	TRANSHUMAN	124	19	0	core	Species Uplifting	Designer Microbiology; Hypothetical Biochemistry	Artificial Evolution
+TECH_WEIGHTLESS_FLIGHT	Weightless Flight	TRANSHUMAN	125	1	0	core	Hypermagnetics	Planetary Trade	Astrogation Constellation; Anti-Gravity Fields
+TECH_MEGASTRUCTURE_ENGINEERING	Megastructure Engineering	TRANSHUMAN	125	3	0	core	Hypermagnetics	Simulated Reality	Astrogation Constellation; Evolved Construction
+TECH_SYNERGETICS	Synergetics	TRANSHUMAN	125	5	0	core	Hypermagnetics	Simulated Reality	Astrogation Constellation; Anti-Gravity Fields; Mind Uploading; Optronics; Botanical Alchemy
+TECH_CYBERPUNK	Cyberpunk	TRANSHUMAN	125	7	0	core	Simulated Reality		
+TECH_SMART_DUST	Smart Dust	TRANSHUMAN	125	9	0	core	Binary Subconsciousness		Optronics; Evolved Construction; Nanomining; Programmable Matter [r7:TG]
+TECH_SOCIAL_CALCULUS	Social Calculus	TRANSHUMAN	125	11	0	core	Binary Subconsciousness	Simulated Reality; Utopia Destiny	Astrogation Constellation; Mind Uploading; Whole Brain Emulation
+TECH_CRYSTALPUNK	Crystalpunk	TRANSHUMAN	125	13	0	core	Utopia Destiny	Hypermagnetics	
+TECH_ARTIFICIAL_EVOLUTION	Artificial Evolution	TRANSHUMAN	125	15	0	core	Novo Paleontology	Utopia Destiny; Quadruple Helix	Mind Uploading; Evolved Construction; Botanical Alchemy; Nutraceutical Animals; Whole Brain Emulation
+TECH_CRYONICS	Cryonics	TRANSHUMAN	125	17	0	core	Homo Superior	Hypermagnetics; Frost Beams	Nutraceutical Animals
+TECH_BINARY_SEMIOTICS	Binary Semiotics	TRANSHUMAN	125	19	0	core	Homo Superior	Simulated Reality	Whole Brain Emulation
+TECH_ASTROGATION_CONSTELLATION	Astrogation Constellation	TRANSHUMAN	126	1	0	core	Weightless Flight	Kuiper Belt Exploration; Megastructure Engineering; Synergetics; Social Calculus	Orbital Megastructures; Frictionless Flight
+TECH_ANTI_GRAVITY_FIELDS	Anti-Gravity Fields	TRANSHUMAN	126	3	0	core	Weightless Flight	Synergetics	Orbital Megastructures; Shielding; Binary Psychokinesis
+TECH_MIND_UPLOADING	Mind Uploading	TRANSHUMAN	126	5	0	core	Synergetics	Social Calculus; Artificial Evolution	Technological Singularity; Comprehensive Cybernetics
+TECH_OPTRONICS	Optronics	TRANSHUMAN	126	7	0	core	Synergetics	Smart Dust	Shielding; Technological Singularity; Abyss Colonization
+TECH_EVOLVED_CONSTRUCTION	Evolved Construction	TRANSHUMAN	126	9	0	core	Smart Dust	Megastructure Engineering; Artificial Evolution	Orbital Megastructures; Shielding; Technological Singularity; Organic Cities; Abyss Colonization; Comprehensive Cybernetics
+TECH_BOTANICAL_ALCHEMY	Botanical Alchemy	TRANSHUMAN	126	15	0	core	Artificial Evolution	Synergetics	Organic Cities; Abyss Colonization; Nanomining; Artificial Life
+TECH_NUTRACEUTICAL_ANIMALS	Nutraceutical Animals	TRANSHUMAN	126	17	0	core	Artificial Evolution	Cryonics	Organic Cities; Artificial Life
+TECH_WHOLE_BRAIN_EMULATION	Whole Brain Emulation	TRANSHUMAN	126	19	0	core	Artificial Evolution	Social Calculus; Binary Semiotics	Technological Singularity; Artificial Life; Comprehensive Cybernetics
+TECH_ORBITAL_MEGASTRUCTURES	Orbital Megastructures	TRANSHUMAN	127	1	0	core	Astrogation Constellation	Anti-Gravity Fields; Evolved Construction	Photonic Satellites; Asteroid Extraction
+TECH_SHIELDING	Shielding	TRANSHUMAN	127	3	0	core	Anti-Gravity Fields	Optronics; Evolved Construction	Frictionless Flight; Advanced Shielding
+TECH_TECHNOLOGICAL_SINGULARITY	Technological Singularity	TRANSHUMAN	127	5	0	core	Mind Uploading	Optronics; Evolved Construction; Whole Brain Emulation	Animamaterials; Transhumanism; Knowledge Mercantilism; Artificial Nucleosynthesis; Sapientroids
+TECH_ORGANIC_CITIES	Organic Cities	TRANSHUMAN	127	7	0	core	Evolved Construction	Botanical Alchemy; Nutraceutical Animals	Gaia Ecology; Speculative Physiology; Mythological Bestiary
+TECH_ABYSS_COLONIZATION	Abyss Colonization	TRANSHUMAN	127	9	0	core	Evolved Construction	Optronics; Botanical Alchemy; Ocean World Exploration [r7:TD]	Gaia Ecology; Artificial Nucleosynthesis; Mythological Bestiary
+TECH_NANOMINING	Nanomining	TRANSHUMAN	127	11	0	core	Botanical Alchemy	Smart Dust	Animamaterials; Apocalyptic Pathogens; Gaia Ecology; Artificial Nucleosynthesis; Asteroid Extraction
+TECH_ARTIFICIAL_LIFE	Artificial Life	TRANSHUMAN	127	15	0	core	Whole Brain Emulation	Botanical Alchemy; Nutraceutical Animals	Animamaterials; Transhumanism; Apocalyptic Pathogens; Gaia Ecology; Speculative Physiology; Mythological Bestiary; Sapientroids
+TECH_COMPREHENSIVE_CYBERNETICS	Comprehensive Cybernetics	TRANSHUMAN	127	17	0	core	Whole Brain Emulation	Mind Uploading; Evolved Construction	Transhumanism; Knowledge Mercantilism; Apocalyptic Pathogens; Speculative Physiology; Mythological Bestiary; Sapientroids
+TECH_FRICTIONLESS_FLIGHT	Frictionless Flight	TRANSHUMAN	128	1	0	core	Shielding	Astrogation Constellation	Planetary Defenses; Comet Harvesting [r7:TO]
+TECH_ANIMAMATERIALS	Animamaterials	TRANSHUMAN	128	3	0	core	Technological Singularity	Nanomining; Artificial Life	Advanced Shielding; Advanced Warmachines; Photonic Satellites; Binary Psychokinesis
+TECH_TRANSHUMANISM	Transhumanism	TRANSHUMAN	128	5	0	core	Technological Singularity	Artificial Life; Comprehensive Cybernetics	Binary Psychokinesis
+TECH_KNOWLEDGE_MERCANTILISM	Knowledge Mercantilism	TRANSHUMAN	128	7	0	core	Technological Singularity	Comprehensive Cybernetics	Terra Computer
+TECH_APOCALYPTIC_PATHOGENS	Apocalyptic Pathogens	TRANSHUMAN	128	9	0	core	Nanomining	Dystopia Pathogens; Artificial Life; Comprehensive Cybernetics	Extraterrestrial Agriculture
+TECH_GAIA_ECOLOGY	Gaia Ecology	TRANSHUMAN	128	11	0	core	Nanomining	Organic Cities; Abyss Colonization; Artificial Life	Terra Computer; Thermal Negation; Closed Ecosystems [r7:TD]
+TECH_ARTIFICIAL_NUCLEOSYNTHESIS	Artificial Nucleosynthesis	TRANSHUMAN	128	13	0	core	Nanomining	Technological Singularity; Abyss Colonization	Advanced Shielding; Terra Computer
+TECH_SPECULATIVE_PHYSIOLOGY	Speculative Physiology	TRANSHUMAN	128	15	0	core	Artificial Life	Organic Cities; Comprehensive Cybernetics	Human Transmutation
+TECH_MYTHOLOGICAL_BESTIARY	Mythological Bestiary	TRANSHUMAN	128	17	0	core	Artificial Life	Organic Cities; Abyss Colonization; Comprehensive Cybernetics	Human Transmutation
+TECH_SAPIENTROIDS	Sapientroids	TRANSHUMAN	128	19	0	core	Comprehensive Cybernetics	Technological Singularity; Artificial Life	Advanced Warmachines; Terra Computer; Binary Psychokinesis; Human Transmutation
+TECH_ADVANCED_SHIELDING	Advanced Shielding	TRANSHUMAN	129	3	0	core	Animamaterials	Shielding; Artificial Nucleosynthesis	Thermal Negation; Nanoshielding
+TECH_ADVANCED_WARMACHINES	Advanced Warmachines	TRANSHUMAN	129	5	0	core	Animamaterials	Sapientroids	Planetary Defenses
+TECH_PHOTONIC_SATELLITES	Photonic Satellites	TRANSHUMAN	129	7	0	core	Animamaterials	Orbital Megastructures	Planetary Defenses; Molecular Scanning; Beamed Propulsion [r7:TD]
+TECH_TERRA_COMPUTER	Terra Computer	TRANSHUMAN	129	9	0	core	Knowledge Mercantilism	Gaia Ecology; Artificial Nucleosynthesis; Sapientroids	Nanomorphics; Sentient Earth; Weather Control
+TECH_BINARY_PSYCHOKINESIS	Binary Psychokinesis	TRANSHUMAN	129	17	0	core	Sapientroids	Anti-Gravity Fields; Animamaterials; Transhumanism	Nanomorphics; Sentient Earth
+TECH_HUMAN_TRANSMUTATION	Human Transmutation	TRANSHUMAN	129	19	0	core	Sapientroids	Speculative Physiology; Mythological Bestiary	Sentient Earth
+TECH_NANOMORPHICS	Nanomorphics	TRANSHUMAN	130	7	0	core	Terra Computer	Binary Psychokinesis; Programmable Matter [r7:TG]	Nanoshielding; Molecular Scanning
+TECH_THERMAL_NEGATION	Thermal Negation	TRANSHUMAN	130	13	0	core	Gaia Ecology	Advanced Shielding	Weather Control; Subterranean Exploration
+TECH_ASTEROID_EXTRACTION	Asteroid Extraction	TRANSHUMAN	131	1	0	core	Comet Harvesting [r7:TO]	Orbital Megastructures; Nanomining	Nuclear Pulse Propulsion
+TECH_PLANETARY_DEFENSES	Planetary Defenses	TRANSHUMAN	131	5	0	core	Advanced Warmachines	Frictionless Flight; Photonic Satellites	Solar Ordnance; Lunar Megastructures
+TECH_NANOSHIELDING	Nanoshielding	TRANSHUMAN	131	7	0	core	Nanomorphics	Advanced Shielding	Nano-Disassembly; Solar Ordnance
+TECH_SENTIENT_EARTH	Sentient Earth	TRANSHUMAN	131	9	0	core	Terra Computer	Binary Psychokinesis; Human Transmutation	Nano-Disassembly; Molecular Scanning
+TECH_WEATHER_CONTROL	Weather Control	TRANSHUMAN	131	13	0	core	Thermal Negation	Terra Computer	Nanotroids; Extraterrestrial Agriculture
+TECH_SUBTERRANEAN_EXPLORATION	Subterranean Exploration	TRANSHUMAN	131	15	0	core	Thermal Negation		Astroecology; Geosculpting
+TECH_NANO_DISASSEMBLY	Nano-Disassembly	TRANSHUMAN	132	7	0	core	Nanoshielding	Sentient Earth	Self-Replicating Machines [r7:TD]
+TECH_MOLECULAR_SCANNING	Molecular Scanning	TRANSHUMAN	132	9	0	core	Sentient Earth	Photonic Satellites; Nanomorphics	Extraterrestrial Agriculture
+TECH_SOLAR_ORDNANCE	Solar Ordnance	TRANSHUMAN	133	3	0	core	Planetary Defenses	Nanoshielding; Beamed Propulsion [r7:TD]	Nuclear Pulse Propulsion
+TECH_LUNAR_MEGASTRUCTURES	Lunar Megastructures	TRANSHUMAN	133	5	0	core	Planetary Defenses		Planetary Megastructures
+TECH_NUCLEAR_PULSE_PROPULSION	Nuclear Pulse Propulsion	TRANSHUMAN	134	3	0	core	Solar Ordnance	Asteroid Extraction	Galactic Lifestyle; Antimatter Production; Interstellar Travel
+TECH_PLANETARY_MEGASTRUCTURES	Planetary Megastructures	TRANSHUMAN	134	5	0	core	Lunar Megastructures	Self-Replicating Machines [r7:TD]	Galactic Lifestyle
+TECH_NANOTROIDS	Nanotroids	TRANSHUMAN	134	7	0	core	Self-Replicating Machines [r7:TD]	Weather Control	Galactic Lifestyle; Paraterraforming; Geosculpting
+TECH_EXTRATERRESTRIAL_AGRICULTURE	Extraterrestrial Agriculture	TRANSHUMAN	134	13	0	core	Molecular Scanning	Apocalyptic Pathogens; Weather Control; Closed Ecosystems [r7:TD]	Galactic Lifestyle
+TECH_GALACTIC_LIFESTYLE	Galactic Lifestyle	GALACTIC	135	9	0	core	Nuclear Pulse Propulsion; Nanotroids	Planetary Megastructures; Extraterrestrial Agriculture	Antimatter Production; Colony Arcology; Interstellar Travel; Paraterraforming; Astroecology; Geosculpting; Spacepunk; Launch Loops [r7:TD]
+TECH_ANTIMATTER_PRODUCTION	Antimatter Production	GALACTIC	136	1	0	core	Galactic Lifestyle	Nuclear Pulse Propulsion	Spacepunk; Atomic Scale Engineering
+TECH_COLONY_ARCOLOGY	Colony Arcology	GALACTIC	136	5	0	core	Galactic Lifestyle		Launch Arcology
+TECH_INTERSTELLAR_TRAVEL	Interstellar Travel	GALACTIC	124	9	1	core	Galactic Lifestyle	Nuclear Pulse Propulsion	
+TECH_PARATERRAFORMING	Paraterraforming	GALACTIC	136	11	0	core	Galactic Lifestyle	Nanotroids	Planetary Terraforming
+TECH_ASTROECOLOGY	Astroecology	GALACTIC	136	15	0	core	Galactic Lifestyle	Subterranean Exploration	Planetary Terraforming
+TECH_GEOSCULPTING	Geosculpting	GALACTIC	136	17	0	core	Galactic Lifestyle	Subterranean Exploration; Nanotroids	Planetary Terraforming
+TECH_LAUNCH_ARCOLOGY	Launch Arcology	GALACTIC	137	5	0	core	Colony Arcology	Launch Loops [r7:TD]	Atomic Scale Engineering; Fusion Spacecraft; Closed Economies
+TECH_SPACEPUNK	Spacepunk	GALACTIC	137	7	0	core	Galactic Lifestyle	Antimatter Production	
+TECH_PLANETARY_TERRAFORMING	Planetary Terraforming	GALACTIC	137	13	0	core	Astroecology	Paraterraforming; Geosculpting	Atomic Scale Engineering; Closed Economies; Cultural Evolution; Planetary Sunshades [r7:TD]
+TECH_ATOMIC_SCALE_ENGINEERING	Atomic Scale Engineering	GALACTIC	138	3	0	core	Launch Arcology	Antimatter Production; Planetary Terraforming	Precision Social Engineering; Nanomorphic Troids; Atomization Field
+TECH_FUSION_SPACECRAFT	Fusion Spacecraft	GALACTIC	138	9	0	core	Launch Arcology		Colony Governance; Cultural Evolution; Interstellar Communication; Generation Ships [r7:TD]
+TECH_CLOSED_ECONOMIES	Closed Economies	GALACTIC	138	15	0	core	Planetary Terraforming	Launch Arcology	Colony Governance; Lunar Terraforming; Precision Social Engineering
+TECH_COLONY_GOVERNANCE	Colony Governance	GALACTIC	139	5	0	core	Fusion Spacecraft	Closed Economies	Interstellar Colonization
+TECH_CULTURAL_EVOLUTION	Cultural Evolution	GALACTIC	139	7	0	core	Fusion Spacecraft	Planetary Terraforming	Cosmic Perspective
+TECH_LUNAR_TERRAFORMING	Lunar Terraforming	GALACTIC	139	11	0	core	Closed Economies	Planetary Sunshades [r7:TD]	Cosmic Perspective
+TECH_PRECISION_SOCIAL_ENGINEERING	Precision Social Engineering	GALACTIC	139	13	0	core	Closed Economies	Atomic Scale Engineering	Interstellar Communication; Data Archival
+TECH_NANOMORPHIC_TROIDS	Nanomorphic Troids	GALACTIC	140	1	0	core	Atomic Scale Engineering		Molecular Assembly; Planet Cracking
+TECH_ATOMIZATION_FIELD	Atomization Field	GALACTIC	140	3	0	core	Atomic Scale Engineering		Molecular Assembly; Teleportation; Weaponized Disintegration
+TECH_COSMIC_PERSPECTIVE	Cosmic Perspective	GALACTIC	140	11	0	core	Lunar Terraforming	Cultural Evolution	Interstellar Colonization; Data Archival; Planet Cracking; Planet Scouting; Gravitational Lensing [r7:TD]
+TECH_INTERSTELLAR_COMMUNICATION	Interstellar Communication	GALACTIC	128	13	1	core	Precision Social Engineering	Fusion Spacecraft	
+TECH_MOLECULAR_ASSEMBLY	Molecular Assembly	GALACTIC	141	3	0	core	Atomization Field	Nanomorphic Troids	Adaptive Architecture; Forge Worlds
+TECH_TELEPORTATION	Teleportation	GALACTIC	141	5	0	core	Atomization Field		Xenodiplomacy; Planet Scouting; Gravity Control
+TECH_WEAPONIZED_DISINTEGRATION	Weaponized Disintegration	GALACTIC	141	7	0	core	Atomization Field		Xenodiplomacy; Planet Cracking; Gerontocracy; Adaptive Architecture
+TECH_INTERSTELLAR_COLONIZATION	Interstellar Colonization	GALACTIC	129	9	1	core	Cosmic Perspective	Colony Governance	Interstellar Trade
+TECH_DATA_ARCHIVAL	Data Archival	GALACTIC	141	13	0	core	Precision Social Engineering	Cosmic Perspective	Interstellar Trade; Adaptive Radiation; ACNP Propulsion
+TECH_XENODIPLOMACY	Xenodiplomacy	GALACTIC	130	7	1	core	Weaponized Disintegration	Teleportation	
+TECH_INTERSTELLAR_TRADE	Interstellar Trade	GALACTIC	130	9	1	core	Interstellar Colonization	Data Archival	Forge Worlds
+TECH_PLANET_CRACKING	Planet Cracking	GALACTIC	142	11	0	core	Cosmic Perspective	Nanomorphic Troids; Weaponized Disintegration	Adaptive Architecture; Forge Worlds; Gravity Control; Antimatter Rockets; Planet Scanning
+TECH_PLANET_SCOUTING	Planet Scouting	GALACTIC	142	13	0	core	Cosmic Perspective	Teleportation; Generation Ships [r7:TD]; Gravitational Lensing [r7:TD]	Adaptive Architecture; Planet Scanning
+TECH_ADAPTIVE_RADIATION	Adaptive Radiation	GALACTIC	142	15	0	core	Data Archival		Gerontocracy; ACNP Propulsion; Posthumanism
+TECH_GERONTOCRACY	Gerontocracy	GALACTIC	143	1	0	core	Weaponized Disintegration	Adaptive Radiation	Ecosynthesis
+TECH_ADAPTIVE_ARCHITECTURE	Adaptive Architecture	GALACTIC	143	3	0	core	Weaponized Disintegration	Molecular Assembly; Planet Cracking; Planet Scouting	Star Lifting; Planet Engineering
+TECH_FORGE_WORLDS	Forge Worlds	GALACTIC	131	7	1	core	Interstellar Trade	Molecular Assembly; Planet Cracking	
+TECH_ACNP_PROPULSION	ACNP Propulsion	GALACTIC	143	9	0	core	Data Archival	Adaptive Radiation	Antimatter Rockets; Ecosynthesis; Advanced Seedships
+TECH_GRAVITY_CONTROL	Gravity Control	GALACTIC	143	13	0	core	Planet Cracking	Teleportation	Planet Engineering; Advanced Seedships; Weaponized Gravity Fields; Jovian Terraforming
+TECH_POSTHUMANISM	Posthumanism	GALACTIC	143	15	0	core	Adaptive Radiation		Ecosynthesis; Astroanthropology
+TECH_STAR_LIFTING	Star Lifting	GALACTIC	144	1	0	core	Adaptive Architecture	Statites [r7:TD]	Artificial Planets; Astroengineering; Kardashev Ascension
+TECH_ANTIMATTER_ROCKETS	Antimatter Rockets	GALACTIC	144	3	0	core	Planet Cracking	ACNP Propulsion	Weaponized Antimatter; Orbital Engineering; Singularity Stabilization
+TECH_PLANET_SCANNING	Planet Scanning	GALACTIC	144	5	0	core	Planet Cracking	Planet Scouting	Artificial Planets
+TECH_ECOSYNTHESIS	Ecosynthesis	GALACTIC	144	7	0	core	ACNP Propulsion	Gerontocracy; Posthumanism	Astroimperialism; Jovian Terraforming
+TECH_PLANET_ENGINEERING	Planet Engineering	GALACTIC	144	9	0	core	Gravity Control	Adaptive Architecture	Artificial Planets; Orbital Engineering; Singularity Stabilization; Astroengineering
+TECH_ADVANCED_SEEDSHIPS	Advanced Seedships	GALACTIC	132	11	1	core	Gravity Control	ACNP Propulsion	Astroimperialism; Transtangible Neutrino Accelerators
+TECH_WEAPONIZED_GRAVITY_FIELDS	Weaponized Gravity Fields	GALACTIC	144	13	0	core	Gravity Control		Singularity Stabilization
+TECH_ASTROANTHROPOLOGY	Astroanthropology	GALACTIC	144	15	0	core	Posthumanism		Astroimperialism
+TECH_WEAPONIZED_ANTIMATTER	Weaponized Antimatter	GALACTIC	145	1	0	core	Antimatter Rockets		Picotechnology; Megastrong Alloys
+TECH_ASTROIMPERIALISM	Astroimperialism	GALACTIC	133	3	1	core	Ecosynthesis	Advanced Seedships; Astroanthropology	Galactic Federation
+TECH_JOVIAN_TERRAFORMING	Jovian Terraforming	GALACTIC	145	5	0	core	Ecosynthesis	Gravity Control	Stellar Computing
+TECH_ARTIFICIAL_PLANETS	Artificial Planets	GALACTIC	145	7	0	core	Planet Engineering	Star Lifting; Planet Scanning	Picotechnology; Artificial Stars
+TECH_ORBITAL_ENGINEERING	Orbital Engineering	GALACTIC	145	9	0	core	Planet Engineering	Antimatter Rockets	Stellar Engine; Cosmic Lifestyle
+TECH_SINGULARITY_STABILIZATION	Singularity Stabilization	GALACTIC	145	11	0	core	Planet Engineering	Antimatter Rockets; Weaponized Gravity Fields	Megastrong Alloys; Transtangible Neutrino Accelerators; Wormhole Communications; Phasing
+TECH_ASTROENGINEERING	Astroengineering	GALACTIC	145	15	0	core	Planet Engineering	Star Lifting	Artificial Stars; Wormhole Communications; Stellar Computing; Kardashev Ascension
+TECH_PICOTECHNOLOGY	Picotechnology	GALACTIC	146	1	0	core	Weaponized Antimatter	Artificial Planets	Stellar Engine; Femtotechnology
+TECH_ARTIFICIAL_STARS	Artificial Stars	GALACTIC	146	3	0	core	Artificial Planets	Astroengineering	Stellar Engine
+TECH_MEGASTRONG_ALLOYS	Megastrong Alloys	GALACTIC	146	9	0	core	Singularity Stabilization	Weaponized Antimatter	Wormhole Traversal
+TECH_TRANSTANGIBLE_NEUTRINO_ACCELERATORS	Transtangible Neutrino Accelerators	GALACTIC	134	11	1	core	Singularity Stabilization	Advanced Seedships	Wormhole Traversal
+TECH_WORMHOLE_COMMUNICATIONS	Wormhole Communications	GALACTIC	134	13	1	core	Singularity Stabilization	Astroengineering	Wormhole Traversal; Galactic Federation
+TECH_STELLAR_COMPUTING	Stellar Computing	GALACTIC	146	17	0	core	Astroengineering	Jovian Terraforming	Neutrino Communications; Kardashev Ascension
+TECH_STELLAR_ENGINE	Stellar Engine	GALACTIC	147	3	0	core	Artificial Stars	Orbital Engineering; Picotechnology	Neutrino Communications; Directed Panspermia; Kardashev Ascension
+TECH_WORMHOLE_TRAVERSAL	Wormhole Traversal	GALACTIC	135	5	1	core	Megastrong Alloys	Transtangible Neutrino Accelerators; Wormhole Communications	Neutrino Communications; Folding Space; Species Amalgamation
+TECH_PHASING	Phasing	GALACTIC	147	9	0	core	Singularity Stabilization		Femtotechnology; Time Travel; Applied Relativity
+TECH_GALACTIC_FEDERATION	Galactic Federation	GALACTIC	135	11	1	core	Wormhole Communications	Astroimperialism	Species Amalgamation
+TECH_NEUTRINO_COMMUNICATIONS	Neutrino Communications	GALACTIC	136	3	1	core	Stellar Engine	Stellar Computing; Wormhole Traversal	Cosmic Lifestyle; Intergalactic Colonization; Extreme Energy Weapons
+TECH_FOLDING_SPACE	Folding Space	GALACTIC	136	11	1	core	Wormhole Traversal		Cosmic Lifestyle; Time Travel; Applied Relativity; Galactic Warfare; Space Creasing
+TECH_SPECIES_AMALGAMATION	Species Amalgamation	GALACTIC	136	15	1	core	Galactic Federation	Wormhole Traversal	Cosmic Lifestyle
+TECH_COSMIC_LIFESTYLE	Cosmic Lifestyle	COSMIC	137	9	1	core	Neutrino Communications; Folding Space	Orbital Engineering; Species Amalgamation	Femtotechnology; Time Travel; Applied Relativity; Galactic Warfare; Space Creasing; Directed Panspermia
+TECH_FEMTOTECHNOLOGY	Femtotechnology	COSMIC	138	3	1	core	Cosmic Lifestyle	Picotechnology; Phasing	Particle Genetics; Ultima Architecture; Ultracomputing; Galactic Engineering
+TECH_TIME_TRAVEL	Time Travel	COSMIC	138	5	1	core	Cosmic Lifestyle	Phasing; Folding Space	Gravitronics; Cultural Longevity
+TECH_APPLIED_RELATIVITY	Applied Relativity	COSMIC	138	7	1	core	Cosmic Lifestyle	Phasing; Folding Space	Ultima Architecture; Gravitronics; Galactic Engineering
+TECH_GALACTIC_WARFARE	Galactic Warfare	COSMIC	138	11	1	core	Cosmic Lifestyle	Folding Space	Extreme Energy Weapons; Galactic Ecology
+TECH_SPACE_CREASING	Space Creasing	COSMIC	138	13	1	core	Cosmic Lifestyle	Folding Space	Intergalactic Colonization
+TECH_DIRECTED_PANSPERMIA	Directed Panspermia	COSMIC	138	19	1	core	Cosmic Lifestyle	Stellar Engine	Particle Genetics; Cultural Longevity; Galactic Ecology
+TECH_PARTICLE_GENETICS	Particle Genetics	COSMIC	139	1	1	core	Femtotechnology	Directed Panspermia	Exotic Stars
+TECH_ULTIMA_ARCHITECTURE	Ultima Architecture	COSMIC	139	5	1	core	Femtotechnology	Applied Relativity	Extreme Energy Weapons; Wormhole Hivemind
+TECH_GRAVITRONICS	Gravitronics	COSMIC	139	9	1	core	Applied Relativity	Time Travel	Ultracomputing; Wormhole Hivemind; Immortality
+TECH_INTERGALACTIC_COLONIZATION	Intergalactic Colonization	COSMIC	139	17	1	core	Space Creasing	Neutrino Communications	Galactic Engineering; Wormhole Hivemind; Exotic Stars; Intergroup Travel
+TECH_CULTURAL_LONGEVITY	Cultural Longevity	COSMIC	139	19	1	core	Directed Panspermia	Time Travel	Immortality; Intergroup Travel
+TECH_ULTRACOMPUTING	Ultracomputing	COSMIC	140	3	1	core	Femtotechnology	Gravitronics	Unification Mathematics; Computronium Universe
+TECH_EXTREME_ENERGY_WEAPONS	Extreme Energy Weapons	COSMIC	140	7	1	core	Ultima Architecture	Neutrino Communications; Galactic Warfare	Exotic Stars; Intergalactic Empire
+TECH_GALACTIC_ECOLOGY	Galactic Ecology	COSMIC	140	15	1	core	Galactic Warfare	Directed Panspermia	Immortality
+TECH_GALACTIC_ENGINEERING	Galactic Engineering	COSMIC	140	17	1	core	Intergalactic Colonization	Femtotechnology; Applied Relativity	Galactiforming; Intergalactic Empire; Computronium Universe
+TECH_WORMHOLE_HIVEMIND	Wormhole Hivemind	COSMIC	141	5	1	core	Ultima Architecture	Gravitronics; Intergalactic Colonization	Zeptotechnology
+TECH_EXOTIC_STARS	Exotic Stars	COSMIC	141	7	1	core	Extreme Energy Weapons	Particle Genetics; Intergalactic Colonization	Zero-Point Energy; Zeptotechnology; Induced Supernova
+TECH_IMMORTALITY	Immortality	COSMIC	141	15	1	core	Galactic Ecology	Gravitronics; Cultural Longevity	Galactiforming; Intergalactic Empire
+TECH_INTERGROUP_TRAVEL	Intergroup Travel	COSMIC	141	19	1	core	Cultural Longevity	Intergalactic Colonization	Induced Supernova
+TECH_UNIFICATION_MATHEMATICS	Unification Mathematics	COSMIC	142	3	1	core	Ultracomputing		Zero-Point Energy; Dark Matter Engineering
+TECH_GALACTIFORMING	Galactiforming	COSMIC	142	13	1	core	Immortality	Galactic Engineering	Dark Matter Engineering
+TECH_INTERGALACTIC_EMPIRE	Intergalactic Empire	COSMIC	142	15	1	core	Immortality	Extreme Energy Weapons; Galactic Engineering	Induced Supernova
+TECH_COMPUTRONIUM_UNIVERSE	Computronium Universe	COSMIC	142	17	1	core	Galactic Engineering	Ultracomputing	Dark Matter Engineering
+TECH_ZERO_POINT_ENERGY	Zero-Point Energy	COSMIC	143	1	1	core	Unification Mathematics	Exotic Stars	Supersymmetric Particle Construction; Noogenesis; Macroscopic Superposition; Starpunk; Quantum Ramjet; Dark Energy Harvesting
+TECH_ZEPTOTECHNOLOGY	Zeptotechnology	COSMIC	143	11	1	core	Exotic Stars	Wormhole Hivemind	Supersymmetric Particle Construction; Reactionless Drive; Noogenesis; Electroweak Matter
+TECH_INDUCED_SUPERNOVA	Induced Supernova	COSMIC	143	19	1	core	Intergalactic Empire	Exotic Stars; Intergroup Travel	Megawormholes; Reactionless Drive
+TECH_DARK_MATTER_ENGINEERING	Dark Matter Engineering	COSMIC	144	7	1	core	Unification Mathematics	Galactiforming; Computronium Universe	Macroscopic Superposition; Electroweak Matter; Dark Energy Harvesting
+TECH_SUPERSYMMETRIC_PARTICLE_CONSTRUCTION	Supersymmetric Particle Construction	COSMIC	144	11	1	core	Zeptotechnology	Zero-Point Energy	Compact Wormholes
+TECH_MEGAWORMHOLES	Megawormholes	COSMIC	144	17	1	core	Induced Supernova		Intercluster Travel; Starpunk; Spacetime Economics
+TECH_REACTIONLESS_DRIVE	Reactionless Drive	COSMIC	144	19	1	core	Induced Supernova	Zeptotechnology	Compact Wormholes; Omega-Minus Engineering; Neutronium; Quantum Ramjet
+TECH_NOOGENESIS	Noogenesis	COSMIC	145	5	1	core	Zero-Point Energy	Zeptotechnology	Mensiokinesis; Fantasy Materials; Shapeshifting; Stable Time Loops; Luminal Beings
+TECH_MACROSCOPIC_SUPERPOSITION	Macroscopic Superposition	COSMIC	145	7	1	core	Dark Matter Engineering	Zero-Point Energy	Omega-Minus Engineering; Pure Information Society; Fantasy Materials
+TECH_ELECTROWEAK_MATTER	Electroweak Matter	COSMIC	145	13	1	core	Dark Matter Engineering	Zeptotechnology	Neutronium; Quantum Ramjet
+TECH_INTERCLUSTER_TRAVEL	Intercluster Travel	COSMIC	145	15	1	core	Megawormholes		Dark Energy Harvesting
+TECH_STARPUNK	Starpunk	COSMIC	145	17	1	core	Megawormholes	Zero-Point Energy	
+TECH_COMPACT_WORMHOLES	Compact Wormholes	COSMIC	145	19	1	core	Reactionless Drive	Supersymmetric Particle Construction	Spacetime Economics
+TECH_OMEGA_MINUS_ENGINEERING	Omega-Minus Engineering	COSMIC	146	9	1	core	Macroscopic Superposition	Reactionless Drive	Tachyon Communications
+TECH_PURE_INFORMATION_SOCIETY	Pure Information Society	COSMIC	146	11	1	core	Macroscopic Superposition		Shapeshifting; Grand Unification Biology; Cosmic Engineering; Transcendent Lifestyle
+TECH_NEUTRONIUM	Neutronium	COSMIC	146	13	1	core	Electroweak Matter	Reactionless Drive	Grand Unification Biology
+TECH_QUANTUM_RAMJET	Quantum Ramjet	COSMIC	146	15	1	core	Electroweak Matter	Zero-Point Energy; Reactionless Drive	Mensiokinesis; Stable Time Loops; Horizon Breaking
+TECH_DARK_ENERGY_HARVESTING	Dark Energy Harvesting	COSMIC	146	17	1	core	Intercluster Travel	Zero-Point Energy; Dark Matter Engineering	Cosmic Engineering; Luminal Beings
+TECH_SPACETIME_ECONOMICS	Spacetime Economics	COSMIC	146	19	1	core	Compact Wormholes	Megawormholes	Tachyon Communications; Controlled Inflation
+TECH_MENSIOKINESIS	Mensiokinesis	COSMIC	147	5	1	core	Noogenesis	Quantum Ramjet	Transcendent Lifestyle; String Manipulation; Panpsychism; Materialization
+TECH_FANTASY_MATERIALS	Fantasy Materials	COSMIC	147	7	1	core	Noogenesis	Macroscopic Superposition	Transcendent Lifestyle; Transdimensional Commerce
+TECH_SHAPESHIFTING	Shapeshifting	COSMIC	147	9	1	core	Pure Information Society	Noogenesis	Metaverse
+TECH_GRAND_UNIFICATION_BIOLOGY	Grand Unification Biology	COSMIC	147	11	1	core	Pure Information Society	Neutronium	Transcendent Lifestyle; Panpsychism
+TECH_STABLE_TIME_LOOPS	Stable Time Loops	COSMIC	147	13	1	core	Quantum Ramjet	Noogenesis	Transcendent Lifestyle; Dualflux Quantum Temporal Rift; String Manipulation
+TECH_COSMIC_ENGINEERING	Cosmic Engineering	COSMIC	147	15	1	core	Dark Energy Harvesting	Pure Information Society	Transcendent Lifestyle; Dualflux Quantum Temporal Rift; Horizon Breaking; String Manipulation
+TECH_LUMINAL_BEINGS	Luminal Beings	COSMIC	147	17	1	core	Dark Energy Harvesting	Noogenesis	Transcendent Lifestyle
+TECH_TACHYON_COMMUNICATIONS	Tachyon Communications	COSMIC	147	19	1	core	Spacetime Economics	Omega-Minus Engineering	Transcendent Lifestyle; Metaverse; Horizon Breaking; Transverse Euclidean Geometry; Transdimensional Commerce
+TECH_TRANSCENDENT_LIFESTYLE	Transcendent Lifestyle	TRANSCENDENT	148	9	1	core	Mensiokinesis; Fantasy Materials; Grand Unification Biology; Stable Time Loops; Cosmic Engineering; Tachyon Communications	Pure Information Society; Luminal Beings	Metaverse; Dualflux Quantum Temporal Rift; Horizon Breaking; String Manipulation
+TECH_METAVERSE	Metaverse	TRANSCENDENT	149	3	1	core	Transcendent Lifestyle	Shapeshifting; Tachyon Communications	Panpsychism
+TECH_DUALFLUX_QUANTUM_TEMPORAL_RIFT	Dualflux Quantum Temporal Rift	TRANSCENDENT	149	7	1	core	Transcendent Lifestyle	Stable Time Loops; Cosmic Engineering	Transverse Euclidean Geometry; Transdimensional Commerce
+TECH_HORIZON_BREAKING	Horizon Breaking	TRANSCENDENT	149	11	1	core	Transcendent Lifestyle	Quantum Ramjet; Cosmic Engineering; Tachyon Communications	Euclidean 5D-Space Geometry; Controlled Vacuum Collapse; Materialization; Endless Exploration
+TECH_STRING_MANIPULATION	String Manipulation	TRANSCENDENT	149	15	1	core	Transcendent Lifestyle	Mensiokinesis; Stable Time Loops; Cosmic Engineering	Hyperstructure Engineering; Controlled Inflation
+TECH_TRANSVERSE_EUCLIDEAN_GEOMETRY	Transverse Euclidean Geometry	TRANSCENDENT	150	7	1	core	Dualflux Quantum Temporal Rift	Tachyon Communications	Endogenous Euclidean Propulsion; Euclidean 5D-Space Geometry; Controlled Vacuum Collapse; Tesseract Construction
+TECH_TRANSDIMENSIONAL_COMMERCE	Transdimensional Commerce	TRANSCENDENT	150	9	1	core	Dualflux Quantum Temporal Rift	Fantasy Materials; Tachyon Communications	Materialization
+TECH_HYPERSTRUCTURE_ENGINEERING	Hyperstructure Engineering	TRANSCENDENT	150	17	1	core	String Manipulation		Tesseract Construction; Experimental Cosmology; Hyperintelligence
+TECH_CONTROLLED_INFLATION	Controlled Inflation	TRANSCENDENT	150	19	1	core	String Manipulation	Spacetime Economics	Endogenous Euclidean Propulsion; Controlled Vacuum Collapse
+TECH_PANPSYCHISM	Panpsychism	TRANSCENDENT	151	1	1	core	Metaverse	Mensiokinesis; Grand Unification Biology	Cosmic Governance; Hyperintelligence
+TECH_ENDOGENOUS_EUCLIDEAN_PROPULSION	Endogenous Euclidean Propulsion	TRANSCENDENT	151	3	1	core	Transverse Euclidean Geometry	Controlled Inflation	Hyperlanes; Time Reversal
+TECH_EUCLIDEAN_5D_SPACE_GEOMETRY	Euclidean 5D-Space Geometry	TRANSCENDENT	151	5	1	core	Transverse Euclidean Geometry	Horizon Breaking	3D Projections
+TECH_CONTROLLED_VACUUM_COLLAPSE	Controlled Vacuum Collapse	TRANSCENDENT	151	7	1	core	Transverse Euclidean Geometry	Horizon Breaking; Controlled Inflation	Experimental Cosmology; Entropy Reversal
+TECH_MATERIALIZATION	Materialization	TRANSCENDENT	151	11	1	core	Transdimensional Commerce	Mensiokinesis; Horizon Breaking	Cosmic Governance; Hyperintelligence
+TECH_ENDLESS_EXPLORATION	Endless Exploration	TRANSCENDENT	151	13	1	core	Horizon Breaking		Hyperlanes; Experimental Cosmology; Time Reversal; Cosmic Governance
+TECH_TESSERACT_CONSTRUCTION	Tesseract Construction	TRANSCENDENT	151	15	1	core	Hyperstructure Engineering	Transverse Euclidean Geometry	3D Projections; Brane Construction
+TECH_HYPERLANES	Hyperlanes	TRANSCENDENT	152	5	1	core	Endogenous Euclidean Propulsion	Endless Exploration	Brane Construction
+TECH_EXPERIMENTAL_COSMOLOGY	Experimental Cosmology	TRANSCENDENT	152	11	1	core	Controlled Vacuum Collapse	Hyperstructure Engineering; Endless Exploration	Decompactified Space; Multiverse Traversal; Parameter Tuning
+TECH_TIME_REVERSAL	Time Reversal	TRANSCENDENT	152	13	1	core	Endless Exploration	Endogenous Euclidean Propulsion	Entropy Reversal; Multiverse Traversal; Cosmic Warfare; Omnibenevolent Mandate
+TECH_COSMIC_GOVERNANCE	Cosmic Governance	TRANSCENDENT	152	15	1	core	Endless Exploration	Panpsychism; Materialization	Sentient Energy Fields; Cosmic Warfare; Parameter Tuning
+TECH_3D_PROJECTIONS	3D Projections	TRANSCENDENT	152	17	1	core	Tesseract Construction	Euclidean 5D-Space Geometry	Decompactified Space
+TECH_HYPERINTELLIGENCE	Hyperintelligence	TRANSCENDENT	153	3	1	core	Panpsychism	Hyperstructure Engineering; Materialization	Deities; Omnibenevolent Mandate
+TECH_ENTROPY_REVERSAL	Entropy Reversal	TRANSCENDENT	153	9	1	core	Controlled Vacuum Collapse	Time Reversal	Parameter Tuning; Spatial Transcendence
+TECH_SENTIENT_ENERGY_FIELDS	Sentient Energy Fields	TRANSCENDENT	153	15	1	core	Cosmic Governance		Spatial Transcendence
+TECH_DECOMPACTIFIED_SPACE	Decompactified Space	TRANSCENDENT	153	17	1	core	3D Projections	Experimental Cosmology	Brane Crossover
+TECH_BRANE_CONSTRUCTION	Brane Construction	TRANSCENDENT	154	5	1	core	Hyperlanes	Tesseract Construction	Brane Crossover
+TECH_MULTIVERSE_TRAVERSAL	Multiverse Traversal	TRANSCENDENT	154	11	1	core	Experimental Cosmology	Time Reversal	Brane Crossover; Spatial Transcendence
+TECH_COSMIC_WARFARE	Cosmic Warfare	TRANSCENDENT	154	13	1	core	Time Reversal	Cosmic Governance	Deities; Timeline Rectification
+TECH_DEITIES	Deities	TRANSCENDENT	155	1	1	core	Hyperintelligence	Cosmic Warfare	Alternate History Exploration; Atemporal Beings
+TECH_OMNIBENEVOLENT_MANDATE	Omnibenevolent Mandate	TRANSCENDENT	155	3	1	core	Hyperintelligence	Time Reversal	Timeline Rectification; Universal Singularity; Directed Cosmic Evolution
+TECH_PARAMETER_TUNING	Parameter Tuning	TRANSCENDENT	155	9	1	core	Entropy Reversal	Experimental Cosmology; Cosmic Governance	Manifold Colonization; Directed Cosmic Evolution
+TECH_BRANE_CROSSOVER	Brane Crossover	TRANSCENDENT	155	15	1	core	Multiverse Traversal	Decompactified Space; Brane Construction	Alternate History Exploration; Manifold Colonization
+TECH_SPATIAL_TRANSCENDENCE	Spatial Transcendence	TRANSCENDENT	155	17	1	core	Multiverse Traversal	Entropy Reversal; Sentient Energy Fields	Universal Singularity; Manifold Colonization; Atemporal Beings
+TECH_TIMELINE_RECTIFICATION	Timeline Rectification	TRANSCENDENT	156	3	1	core	Omnibenevolent Mandate	Cosmic Warfare	Ascension
+TECH_UNIVERSAL_SINGULARITY	Universal Singularity	TRANSCENDENT	156	7	1	core	Omnibenevolent Mandate	Spatial Transcendence	Subdimensional Universe; Ascension; Spiritual Realms
+TECH_ALTERNATE_HISTORY_EXPLORATION	Alternate History Exploration	TRANSCENDENT	156	11	1	core	Brane Crossover	Deities	Directed Cosmic Evolution; Multidimensional Time
+TECH_MANIFOLD_COLONIZATION	Manifold Colonization	TRANSCENDENT	156	13	1	core	Brane Crossover	Parameter Tuning; Spatial Transcendence	Subdimensional Universe; Transfinite Structures
+TECH_ATEMPORAL_BEINGS	Atemporal Beings	TRANSCENDENT	156	17	1	core	Spatial Transcendence	Deities	Spiritual Realms; Multidimensional Time; Transfinite Structures
+TECH_SUBDIMENSIONAL_UNIVERSE	Subdimensional Universe	TRANSCENDENT	157	7	1	core	Universal Singularity	Manifold Colonization	Transfinite Computation
+TECH_ASCENSION	Ascension	TRANSCENDENT	157	9	1	core	Universal Singularity	Timeline Rectification	Macroverse Traversal
+TECH_DIRECTED_COSMIC_EVOLUTION	Directed Cosmic Evolution	TRANSCENDENT	157	11	1	core	Alternate History Exploration	Omnibenevolent Mandate; Parameter Tuning	Reality Reprogramming; Archetypal Vector Spaces
+TECH_SPIRITUAL_REALMS	Spiritual Realms	TRANSCENDENT	157	13	1	core	Atemporal Beings	Universal Singularity	Archetypal Vector Spaces
+TECH_MULTIDIMENSIONAL_TIME	Multidimensional Time	TRANSCENDENT	157	15	1	core	Atemporal Beings	Alternate History Exploration	Nonstandard Mathematics; Macroverse Traversal
+TECH_TRANSFINITE_STRUCTURES	Transfinite Structures	TRANSCENDENT	157	19	1	core	Atemporal Beings	Manifold Colonization	Reality Reprogramming; Nonstandard Mathematics; Transfinite Computation
+TECH_REALITY_REPROGRAMMING	Reality Reprogramming	TRANSCENDENT	158	9	1	core	Directed Cosmic Evolution	Transfinite Structures	Alpha Point
+TECH_ARCHETYPAL_VECTOR_SPACES	Archetypal Vector Spaces	TRANSCENDENT	158	11	1	core	Directed Cosmic Evolution	Spiritual Realms	Simulation Awareness; Omega Point
+TECH_NONSTANDARD_MATHEMATICS	Nonstandard Mathematics	TRANSCENDENT	158	15	1	core	Multidimensional Time	Transfinite Structures	Simulation Awareness
+TECH_MACROVERSE_TRAVERSAL	Macroverse Traversal	TRANSCENDENT	158	17	1	core	Multidimensional Time	Ascension	Simulation Awareness; Omega Point
+TECH_TRANSFINITE_COMPUTATION	Transfinite Computation	TRANSCENDENT	158	19	1	core	Transfinite Structures	Subdimensional Universe	Alpha Point; Omega Point
+TECH_ALPHA_POINT	Alpha Point	TRANSCENDENT	159	7	1	core	Reality Reprogramming	Transfinite Computation	Simulation Analysis
+TECH_SIMULATION_AWARENESS	Simulation Awareness	TRANSCENDENT	159	9	1	core	Archetypal Vector Spaces	Nonstandard Mathematics; Macroverse Traversal	Simulation Analysis
+TECH_OMEGA_POINT	Omega Point	TRANSCENDENT	159	11	1	core	Archetypal Vector Spaces	Macroverse Traversal; Transfinite Computation	Simulation Analysis
+TECH_FUTURE_TECH	Simulation Analysis	FUTURE	160	9	1	core	Simulation Awareness	Alpha Point; Omega Point	
+TECH_DUMMY	|Dummy Tech	PREHISTORIC			1	core			
+TECH_KARDASHEV_ASCENSION	Kardashev Ascension	GALACTIC	149	9	0	core	Stellar Engine	Star Lifting; Stellar Computing; Astroengineering	
+TECH_HZ_SIGNALING	Signaling [r7:TW]	PREHISTORIC	11	7	0	hz	Fire Making	Prehistoric Music	Warfare
+TECH_HZ_OUTRIGGER_CANOES	Outrigger Canoes [r7:TQ]	PREHISTORIC	14	3	0	hz	Boat Building		Sailing
+TECH_HZ_BRICKMAKING	Brickmaking [r7:TA]	ANCIENT	21	5	0	hz	Agriculture		Masonry
+TECH_HZ_SPINNING	Spinning [r7:TL]	ANCIENT	21	7	0	hz	Agriculture		Textile Loom
+TECH_HZ_DAIRYING	Dairying [r7:TH]	ANCIENT	22	5	0	hz	Taxonomy	Pottery	Cuisine
+TECH_HZ_WAYFINDING	Wayfinding [r7:TC]	ANCIENT	23	3	0	hz	Sailing		Seafaring
+TECH_HZ_CHARCOAL_BURNING	Charcoal Burning [r7:TG]	ANCIENT	23	9	0	hz	Mining		Copper Working; Lime Mortar [r7:TA]
+TECH_HZ_OIL_PRESSING	Oil Pressing [r7:TH]	ANCIENT	24	7	0	hz	Orchards		Oil Lamps; Soap Making
+TECH_HZ_LIME_MORTAR	Lime Mortar [r7:TA]	ANCIENT	25	13	0	hz	Masonry	Charcoal Burning [r7:TG]	Sculpture
+TECH_HZ_TOKENS_AND_SEALS	Tokens and Seals [r7:TW]	ANCIENT	26	3	0	hz	Trade	Standardization	Writing; Abacus [r7:TN]
+TECH_HZ_CARAVAN_TRADE	Caravan Trade [r7:TP]	ANCIENT	26	5	0	hz	Trade	Camelid Domestication; Salt Processing	Piracy; Spice Trade
+TECH_HZ_GLAZING	Glazing [r7:TG]	ANCIENT	26	9	0	hz	Metal Casting		Glass Blowing
+TECH_HZ_DYEING	Dyeing [r7:TL]	ANCIENT	26	11	0	hz	Textile Loom	Fermentation	Sericulture; Leisure
+TECH_HZ_ABACUS	Abacus [r7:TN]	ANCIENT	27	3	0	hz	Tokens and Seals [r7:TW]		Mathematics
+TECH_HZ_SURGERY	Surgery [r7:TM]	ANCIENT	28	1	0	hz	Soap Making	Metal Casting	Ancient Medicine
+TECH_HZ_TERRACE_FARMING	Terrace Farming [r7:TF]	ANCIENT	28	3	0	hz	Irrigation	Masonry	Crop Rotation
+TECH_HZ_THE_ARCH	The Arch [r7:TA]	ANCIENT	28	9	0	hz	Sculpture		Road Building
+TECH_HZ_SCRIBAL_SCHOOLS	Scribal Schools [r7:TU]	ANCIENT	31	11	0	hz	Monotheism	Priesthood	Monarchy; Treaties [r7:TJ]
+TECH_HZ_TREATIES	Treaties [r7:TJ]	ANCIENT	32	13	0	hz	Scribal Schools [r7:TU]		Diplomacy
+TECH_HZ_WATER_CLOCKS	Water Clocks [r7:TK]	ANCIENT	32	19	0	hz	Astrology	Plumbing; Sundial	Ancient Machinery
+TECH_HZ_GEOGRAPHY	Geography [r7:TC]	CLASSICAL	37	7	0	hz	Calendar		Geocentrism
+TECH_HZ_QANATS	Qanats [r7:TA]	CLASSICAL	37	11	0	hz	City Planning	Hydraulic Mining	Canal Systems
+TECH_HZ_MONSOON_SAILING	Monsoon Sailing [r7:TQ]	CLASSICAL	38	5	0	hz	Spice Trade		Drug Trade; Lateen Sail [r7:TQ]
+TECH_HZ_THE_CODEX	The Codex [r7:TW]	CLASSICAL	38	7	0	hz	Calligraphy		Aesthetics
+TECH_HZ_ACADEMIES	Academies [r7:TU]	CLASSICAL	38	17	0	hz	Meritocracy	Athletics	Philosophy
+TECH_HZ_NATURAL_HISTORY	Natural History [r7:TB]	CLASSICAL	40	17	0	hz	Philosophy		Floristry; Weather Lore
+TECH_HZ_CITIZENSHIP	Citizenship [r7:TJ]	CLASSICAL	40	19	0	hz	Philosophy		Civil Service
+TECH_HZ_POSITIONAL_NOTATION	Positional Notation [r7:TN]	MEDIEVAL	44	5	0	hz	Medieval Lifestyle		Banking; Algebra
+TECH_HZ_LATEEN_SAIL	Lateen Sail [r7:TQ]	MEDIEVAL	44	15	0	hz	Medieval Lifestyle	Monsoon Sailing [r7:TQ]	Commercial Whaling; Full-Rigged Ships [r7:TQ]
+TECH_HZ_HORSE_COLLAR	Horse Collar [r7:TF]	MEDIEVAL	45	15	0	hz	Smithing	Horse Breeding	Crop Rotation; Agricultural Tools
+TECH_HZ_BLAST_FURNACE	Blast Furnace [r7:TG]	MEDIEVAL	45	19	0	hz	Smithing	Waterwheels	Metallurgy
+TECH_HZ_PILGRIMAGE	Pilgrimage [r7:TC]	MEDIEVAL	46	5	0	hz	Papacy		Chivalry; Infirmaries [r7:TM]
+TECH_HZ_COMMON_LAW	Common Law [r7:TJ]	MEDIEVAL	46	13	0	hz	Executions	Feudalism	Charters; Parliaments
+TECH_HZ_INFIRMARIES	Infirmaries [r7:TM]	MEDIEVAL	47	5	0	hz	Pilgrimage [r7:TC]	Ancient Medicine	Plague Medicine
+TECH_HZ_DISTILLATION	Distillation [r7:TH]	MEDIEVAL	48	7	0	hz	Alchemy		Invention
+TECH_HZ_MONASTICISM	Monasticism [r7:TU]	MEDIEVAL	48	9	0	hz	Stained Glass	Theology	Polyphony [r7:TS]; Woodblock Printing [r7:TW]
+TECH_HZ_SPINNING_WHEEL	Spinning Wheel [r7:TL]	MEDIEVAL	48	13	0	hz	Guilds		Paper
+TECH_HZ_POLYPHONY	Polyphony [r7:TS]	MEDIEVAL	49	7	0	hz	Monasticism [r7:TU]		Acoustics; Opera [r7:TS]
+TECH_HZ_WOODBLOCK_PRINTING	Woodblock Printing [r7:TW]	MEDIEVAL	50	9	0	hz	Monasticism [r7:TU]	Paper	Education
+TECH_HZ_BILLS_OF_EXCHANGE	Bills of Exchange [r7:TP]	MEDIEVAL	50	17	0	hz	Paper	Usury	Banking
+TECH_HZ_SUGAR_REFINING	Sugar Refining [r7:TH]	MEDIEVAL	52	13	0	hz	Education	Agricultural Tools	Colonialism
+TECH_HZ_DOUBLE_ENTRY_BOOKKEEPING	Double-Entry Bookkeeping [r7:TP]	RENAISSANCE	54	11	0	hz	Renaissance Lifestyle	Banking	Corporation
+TECH_HZ_FULL_RIGGED_SHIPS	Full-Rigged Ships [r7:TQ]	RENAISSANCE	54	13	0	hz	Renaissance Lifestyle	Lateen Sail [r7:TQ]	Colonialism
+TECH_HZ_MAP_PROJECTION	Map Projection [r7:TC]	RENAISSANCE	55	13	0	hz	Astrolabe	Cartography	Navigation
+TECH_HZ_OPERA	Opera [r7:TS]	RENAISSANCE	55	19	0	hz	Oil Painting	Polyphony [r7:TS]	Romanticism
+TECH_HZ_REFORMATION	Reformation [r7:TU]	RENAISSANCE	57	9	0	hz	Divine Right	Printing Press	Critical Thought
+TECH_HZ_COFFEEHOUSES	Coffeehouses [r7:TH]	RENAISSANCE	57	15	0	hz	Colonialism		Corporation; Enlightenment
+TECH_HZ_PHYSIC_GARDENS	Physic Gardens [r7:TB]	RENAISSANCE	57	17	0	hz	Colonialism		Botany
+TECH_HZ_PENDULUM_CLOCK	Pendulum Clock [r7:TK]	RENAISSANCE	59	7	0	hz	Heliocentrism		Physics
+TECH_HZ_CANAL_LOCKS	Canal Locks [r7:TA]	RENAISSANCE	59	17	0	hz	Mercantilism		Geology
+TECH_HZ_PROBABILITY	Probability [r7:TN]	RENAISSANCE	60	7	0	hz	Scientific Method		Statistics
+TECH_HZ_LAW_OF_NATIONS	Law of Nations [r7:TJ]	RENAISSANCE	60	9	0	hz	Social Contract		Enlightenment
+TECH_HZ_LOGARITHMS	Logarithms [r7:TN]	RENAISSANCE	60	13	0	hz	Scientific Method		Calculus
+TECH_HZ_SCIENTIFIC_SOCIETIES	Scientific Societies [r7:TU]	RENAISSANCE	60	15	0	hz	Scientific Method		Microbiology; Physics
+TECH_HZ_CENTRAL_BANKING	Central Banking [r7:TP]	RENAISSANCE	60	17	0	hz	Stock Brokering		Economics
+TECH_HZ_ENCYCLOPEDISM	Encyclopedism [r7:TU]	RENAISSANCE	62	7	0	hz	Enlightenment		Representative Democracy
+TECH_HZ_ATMOSPHERIC_ENGINE	Atmospheric Engine [r7:TE]	RENAISSANCE	63	13	0	hz	Physics	Coal Mining	Hot Air Balloon; Coke Smelting [r7:TG]
+TECH_HZ_MARINE_CHRONOMETER	Marine Chronometer [r7:TK]	RENAISSANCE	63	19	0	hz	Physics		Geodesy [r7:TC]
+TECH_HZ_SELECTIVE_BREEDING	Selective Breeding [r7:TF]	RENAISSANCE	64	1	0	hz	Zoology		Agricultural Engineering
+TECH_HZ_COKE_SMELTING	Coke Smelting [r7:TG]	RENAISSANCE	64	11	0	hz	Atmospheric Engine [r7:TE]	Geology	Steam Power
+TECH_HZ_SCIENTIFIC_EXPEDITIONS	Scientific Expeditions [r7:TB]	RENAISSANCE	64	17	0	hz	Sextant	Botany	Marine Biology
+TECH_HZ_GEODESY	Geodesy [r7:TC]	RENAISSANCE	64	19	0	hz	Marine Chronometer [r7:TK]		Military Science
+TECH_HZ_SEMAPHORE_LINES	Semaphore Lines [r7:TW]	RENAISSANCE	65	7	0	hz	Nationalism		Telegraph
+TECH_HZ_RESEARCH_UNIVERSITIES	Research Universities [r7:TU]	INDUSTRIAL	67	7	0	hz	Industrial Lifestyle		Organic Chemistry; Voltaic Pile [r7:TE]
+TECH_HZ_VACCINATION	Vaccination [r7:TM]	INDUSTRIAL	67	11	0	hz	Industrial Lifestyle	Zoology	Modern Sanitation
+TECH_HZ_OCEANOGRAPHY	Oceanography [r7:TQ]	INDUSTRIAL	68	3	0	hz	Marine Biology		Wildlife Conservation; Meteorology
+TECH_HZ_VOLTAIC_PILE	Voltaic Pile [r7:TE]	INDUSTRIAL	68	7	0	hz	Research Universities [r7:TU]	Biology	Electromagnetism [r7:TE]
+TECH_HZ_JACQUARD_LOOM	Jacquard Loom [r7:TL]	INDUSTRIAL	68	9	0	hz	Steam Power		Gas Lighting; Machine Tools
+TECH_HZ_ADVERTISING	Advertising [r7:TP]	INDUSTRIAL	69	1	0	hz	Journalism		Telegraph
+TECH_HZ_PEDAGOGY	Pedagogy [r7:TU]	INDUSTRIAL	69	5	0	hz	Emancipation	Romanticism	Compulsory Education
+TECH_HZ_GERM_THEORY	Germ Theory [r7:TM]	INDUSTRIAL	69	11	0	hz	Food Preservation	Microbiology	Modern Sanitation
+TECH_HZ_ELECTROMAGNETISM	Electromagnetism [r7:TE]	INDUSTRIAL	69	13	0	hz	Thermodynamics	Voltaic Pile [r7:TE]	Telegraph; Electricity; Aluminum Smelting [r7:TG]
+TECH_HZ_SYNTHETIC_DYES	Synthetic Dyes [r7:TL]	INDUSTRIAL	70	7	0	hz	Gas Lighting	Organic Chemistry	Antibiotics
+TECH_HZ_MINERAL_FERTILIZERS	Mineral Fertilizers [r7:TF]	INDUSTRIAL	70	9	0	hz	Gas Lighting	Organic Chemistry	Agricultural Engineering; Nitroglycerin
+TECH_HZ_ALUMINUM_SMELTING	Aluminum Smelting [r7:TG]	INDUSTRIAL	70	13	0	hz	Electromagnetism [r7:TE]		Flight; Advanced Metallurgy
+TECH_HZ_VULCANIZATION	Vulcanization [r7:TG]	INDUSTRIAL	70	15	0	hz	Organic Chemistry		Bicycles
+TECH_HZ_ANESTHESIA	Anesthesia [r7:TM]	INDUSTRIAL	70	17	0	hz	Organic Chemistry		Medicine
+TECH_HZ_TYPEWRITER	Typewriter [r7:TW]	INDUSTRIAL	71	9	0	hz	Assembly Line		Management
+TECH_HZ_ELEVATORS	Elevators [r7:TA]	INDUSTRIAL	71	13	0	hz	Assembly Line		Civil Engineering
+TECH_HZ_XRAYS	X-Rays [r7:TM]	INDUSTRIAL	74	7	0	hz	Incandescent Lighting		Quantum Physics; Modern Health Care
+TECH_HZ_SOUND_RECORDING	Sound Recording [r7:TS]	INDUSTRIAL	74	9	0	hz	Telephone		Motion Pictures; Radio
+TECH_HZ_STANDARD_TIME	Standard Time [r7:TK]	INDUSTRIAL	74	11	0	hz	Civil Engineering	Telegraph; Railroad	Management
+TECH_HZ_ALTERNATING_CURRENT	Alternating Current [r7:TE]	INDUSTRIAL	74	13	0	hz	Hydroelectricity		Gyrocompass; Mass Transit
+TECH_HZ_HUMANITARIAN_LAW	Humanitarian Law [r7:TJ]	INDUSTRIAL	74	17	0	hz	Imperialism	Journalism	Foreign Policy
+TECH_HZ_MECHANICAL_COMPUTATION	Mechanical Computation [r7:TN]	INDUSTRIAL	76	13	0	hz	Gyrocompass		Encryption Machines
+TECH_HZ_JAZZ	Jazz [r7:TS]	ATOMIC	78	9	0	hz	Atomic Lifestyle		Rock and Roll [r7:TS]
+TECH_HZ_COLD_CHAIN	Cold Chain [r7:TH]	ATOMIC	78	11	0	hz	Atomic Lifestyle		Franchises
+TECH_HZ_NITROGEN_FIXATION	Nitrogen Fixation [r7:TF]	ATOMIC	79	13	0	hz	Industrialism		Plastics
+TECH_HZ_BIG_SCIENCE	Big Science [r7:TU]	ATOMIC	81	1	0	hz	Quantum Physics		Nuclear Power
+TECH_HZ_CONTAINERIZATION	Containerization [r7:TQ]	ATOMIC	83	5	0	hz	Logistics		Globalization; Manufacturing
+TECH_HZ_ROCK_AND_ROLL	Rock and Roll [r7:TS]	ATOMIC	83	15	0	hz	Television	Jazz [r7:TS]	Mass Media; Electronic Music [r7:TS]
+TECH_HZ_INFORMATION_THEORY	Information Theory [r7:TN]	ATOMIC	83	19	0	hz	Early Computing		Computer Science
+TECH_HZ_HUMAN_RIGHTS	Human Rights [r7:TJ]	ATOMIC	85	5	0	hz	Globalization		Minority Rights
+TECH_HZ_GREEN_REVOLUTION	Green Revolution [r7:TF]	ATOMIC	85	7	0	hz	Globalization	Agrichemicals	Ecology
+TECH_HZ_SYNTHETIC_FIBERS	Synthetic Fibers [r7:TL]	ATOMIC	86	5	0	hz	Conglomerates		Composites
+TECH_HZ_ATOMIC_TIMEKEEPING	Atomic Timekeeping [r7:TK]	ATOMIC	86	17	0	hz	Microwaves		Laser; Satellite Navigation [r7:TC]
+TECH_HZ_ORGAN_TRANSPLANTATION	Organ Transplantation [r7:TM]	ATOMIC	87	7	0	hz	Modern Health Care		Molecular Biology
+TECH_HZ_RADIOMETRIC_DATING	Radiometric Dating [r7:TB]	ATOMIC	88	13	0	hz	Deep Sea Exploration		Plate Tectonics [r7:TB]
+TECH_HZ_EARTHQUAKE_ENGINEERING	Earthquake Engineering [r7:TA]	ATOMIC	89	13	0	hz	Modern Seismology		New Urbanism
+TECH_HZ_PLATE_TECTONICS	Plate Tectonics [r7:TB]	ATOMIC	89	15	0	hz	Modern Seismology	Radiometric Dating [r7:TB]	Volcanology
+TECH_HZ_PACKET_SWITCHING	Packet Switching [r7:TW]	ATOMIC	89	17	0	hz	Personal Computers		Computer Networks
+TECH_HZ_PUBLIC_KEY_CRYPTOGRAPHY	Public-Key Cryptography [r7:TN]	ATOMIC	91	15	0	hz	Computer Networks		Cyberwarfare; Distributed Ledgers [r7:TP]
+TECH_HZ_ELECTRONIC_MUSIC	Electronic Music [r7:TS]	ATOMIC	92	15	0	hz	Microprocessor	Rock and Roll [r7:TS]	Urban Culture
+TECH_HZ_SATELLITE_NAVIGATION	Satellite Navigation [r7:TC]	INFORMATION	95	9	0	hz	Information Lifestyle	Atomic Timekeeping [r7:TK]	Unmanned Air Vehicles
+TECH_HZ_HYPERTEXT	Hypertext [r7:TW]	INFORMATION	96	11	0	hz	Fiber Optics		Communication Networks
+TECH_HZ_LITHIUM_ION_BATTERIES	Lithium-Ion Batteries [r7:TE]	INFORMATION	96	13	0	hz	Fuel Cells		Renewable Energy; Wearable Computers
+TECH_HZ_RARE_EARTH_PROCESSING	Rare Earth Processing [r7:TG]	INFORMATION	96	15	0	hz	Superconductors		Magnetic Levitation
+TECH_HZ_CONSERVATION_BIOLOGY	Conservation Biology [r7:TB]	INFORMATION	96	19	0	hz	Aquaculture	Gene Manipulation	Ecological Engineering
+TECH_HZ_MEDICAL_IMAGING	Medical Imaging [r7:TM]	INFORMATION	98	19	0	hz	Magnetic Levitation		Molecular Medicine
+TECH_HZ_DISTRIBUTED_LEDGERS	Distributed Ledgers [r7:TP]	INFORMATION	100	7	0	hz	Derivatives	Public-Key Cryptography [r7:TN]	Megacorporations
+TECH_HZ_OPEN_KNOWLEDGE	Open Knowledge [r7:TU]	INFORMATION	100	13	0	hz	Online Community	Knowledge Management	Digitization; Genomic Encyclopedia; Machine Learning
+TECH_HZ_SMART_FABRICS	Smart Fabrics [r7:TL]	INFORMATION	100	15	0	hz	Flash Memory	Biomaterials	Wearable Computers
+TECH_HZ_CELLULAR_AGRICULTURE	Cellular Agriculture [r7:TH]	INFORMATION	103	1	0	hz	Genomic Encyclopedia		Augmented Consumables
+TECH_HZ_GRID_STORAGE	Grid Storage [r7:TE]	INFORMATION	103	7	0	hz	Machine Learning	Renewable Energy	Microgenerators
+TECH_HZ_PRECISION_AGRICULTURE	Precision Agriculture [r7:TF]	INFORMATION	103	11	0	hz	Machine Learning	Unmanned Air Vehicles	Autonomous Vehicles; Biomechanical Harvesting
+TECH_HZ_STREAMING_MEDIA	Streaming Media [r7:TS]	INFORMATION	103	13	0	hz	Media Psychology		Direct Merchandising
+TECH_HZ_DIGITAL_RIGHTS	Digital Rights [r7:TJ]	INFORMATION	103	17	0	hz	Wearable Computers	Online Community	Virtual Society
+TECH_HZ_SPACE_LAW	Space Law [r7:TJ]	INFORMATION	105	1	0	hz	Commercial Spaceflight		Asteroid Mining
+TECH_HZ_IN_SITU_RESOURCES	In-Situ Resources [r7:TO]	NANOTECH	112	1	0	hz	Advanced Environmental Systems		Lunar Manufacturing
+TECH_HZ_CONNECTOMICS	Connectomics [r7:TM]	NANOTECH	112	7	0	hz	Thought Scanning		Exocortex Networks
+TECH_HZ_HELIUM3_MINING	Helium-3 Mining [r7:TO]	NANOTECH	115	5	0	hz	Planetary Extraction		Lunar Trade
+TECH_HZ_ORBITAL_SOLAR_POWER	Orbital Solar Power [r7:TE]	NANOTECH	115	11	0	hz	Plastic Electronics		Wireless Electricity
+TECH_HZ_INTERPLANETARY_INTERNET	Interplanetary Internet [r7:TW]	NANOTECH	116	1	0	hz	Planetary Manufacturing		Planetary Economics
+TECH_HZ_SPIN_GRAVITY	Spin Gravity [r7:TO]	NANOTECH	116	3	0	hz	Planetary Manufacturing		Deep Space Colonies
+TECH_HZ_DE_EXTINCTION	De-Extinction [r7:TB]	NANOTECH	116	15	0	hz	Biomimetics	Mainstream Cloning	Novo Paleontology
+TECH_HZ_CARBON_CAPTURE	Carbon Capture [r7:TB]	NANOTECH	118	5	0	hz	Accelerated Germination		Environmental Economics
+TECH_HZ_SYNTHETIC_PERSONHOOD	Synthetic Personhood [r7:TJ]	NANOTECH	118	11	0	hz	Droids	Synthetic Sentience	Androids
+TECH_HZ_SPACE_TETHERS	Space Tethers [r7:TO]	NANOTECH	118	15	0	hz	Superstrong Alloys	Mass Driver	Orbital Flight
+TECH_HZ_NANOMEDICINE	Nanomedicine [r7:TM]	NANOTECH	118	17	0	hz	Smart Drugs	Nanorobotics	Regenerative Medicine
+TECH_HZ_PULSAR_NAVIGATION	Pulsar Navigation [r7:TC]	TRANSHUMAN	123	5	0	hz	Transhuman Lifestyle		Kuiper Belt Exploration
+TECH_HZ_OCEAN_WORLDS	Ocean World Exploration [r7:TD]	TRANSHUMAN	123	19	0	hz	Transhuman Lifestyle		Abyss Colonization
+TECH_HZ_PROGRAMMABLE_MATTER	Programmable Matter [r7:TG]	TRANSHUMAN	126	11	0	hz	Smart Dust		Nanomorphics
+TECH_HZ_COMET_HARVESTING	Comet Harvesting [r7:TO]	TRANSHUMAN	129	1	0	hz	Frictionless Flight		Asteroid Extraction
+TECH_HZ_CLOSED_ECOSYSTEMS	Closed Ecosystems [r7:TD]	TRANSHUMAN	129	15	0	hz	Gaia Ecology		Extraterrestrial Agriculture
+TECH_HZ_BEAMED_PROPULSION	Beamed Propulsion [r7:TD]	TRANSHUMAN	130	3	0	hz	Photonic Satellites		Solar Ordnance; Statites [r7:TD]
+TECH_HZ_SELF_REPLICATING_MACHINES	Self-Replicating Machines [r7:TD]	TRANSHUMAN	133	7	0	hz	Nano-Disassembly		Planetary Megastructures; Nanotroids
+TECH_HZ_LAUNCH_LOOPS	Launch Loops [r7:TD]	GALACTIC	136	3	0	hz	Galactic Lifestyle		Launch Arcology; Statites [r7:TD]
+TECH_HZ_STATITES	Statites [r7:TD]	GALACTIC	137	3	0	hz	Launch Loops [r7:TD]	Beamed Propulsion [r7:TD]	Star Lifting
+TECH_HZ_PLANETARY_SUNSHADES	Planetary Sunshades [r7:TD]	GALACTIC	138	13	0	hz	Planetary Terraforming		Lunar Terraforming
+TECH_HZ_GENERATION_SHIPS	Generation Ships [r7:TD]	GALACTIC	139	9	0	hz	Fusion Spacecraft		Planet Scouting
+TECH_HZ_GRAVITATIONAL_LENSING	Gravitational Lensing [r7:TD]	GALACTIC	141	15	0	hz	Cosmic Perspective		Planet Scouting

@@ -1,0 +1,8 @@
+file sizes: 10326016 / 10326016
+TimeDateStamp: 6af97ac8 / 6afc294d; CheckSum: 00000000 / 00000000
+.text    va 00001000/00001000 vsize 7765050/7765050 raw 7766016/7766016: 1257 differing bytes first at section offset 0x1660
+.rdata   va 00769000/00769000 vsize 1277457/1277457 raw 1277952/1277952: 1510 differing bytes first at section offset 0x47b12
+.data    va 008a1000/008a1000 vsize 607824/607824 raw 475136/475136: 39 differing bytes first at section offset 0x5c693
+.rsrc    va 00936000/00936000 vsize 80528/80528 raw 81920/81920: 0 differing bytes 
+.reloc   va 0094a000/0094a000 vsize 716880/716880 raw 720896/720896: 252 differing bytes first at section offset 0x5d348
+RESULT: 3058 bytes differ

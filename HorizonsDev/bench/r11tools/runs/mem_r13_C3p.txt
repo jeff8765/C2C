@@ -1,0 +1,1691 @@
+# memwatch11 r13_C3p start 2026-12-05 16:29:34
+16:29:46 +12.0 game pid 30460 (handle True)
+16:29:46 +12.0 ws 33 private 20 virtual 179 largest-free 2046 free 3916
+16:29:48 +14.8 ws 32 private 21 virtual 175 largest-free 2046 free 3920
+16:29:50 +16.8 ws 33 private 22 virtual 177 largest-free 2046 free 3918
+16:29:52 +18.8 ws 34 private 23 virtual 181 largest-free 2046 free 3914
+16:29:54 +20.8 ws 34 private 23 virtual 181 largest-free 2046 free 3914
+16:29:56 +22.9 ws 35 private 24 virtual 181 largest-free 2046 free 3914
+16:29:58 +24.9 ws 35 private 24 virtual 181 largest-free 2046 free 3914
+16:30:00 +26.9 ws 36 private 24 virtual 181 largest-free 2046 free 3914
+16:30:02 +28.9 ws 36 private 24 virtual 191 largest-free 2046 free 3904
+16:30:04 +30.9 ws 44 private 33 virtual 519 largest-free 2046 free 3576
+16:30:06 +32.9 ws 46 private 35 virtual 519 largest-free 2046 free 3576
+16:30:08 +34.9 ws 59 private 42 virtual 1453 largest-free 1790 free 2642
+16:30:10 +36.9 ws 105 private 64 virtual 1513 largest-free 1790 free 2582
+16:30:12 +38.9 ws 248 private 220 virtual 1669 largest-free 1790 free 2426
+16:30:14 +40.9 ws 276 private 240 virtual 1794 largest-free 1790 free 2301
+16:30:17 +42.9 ws 389 private 356 virtual 1841 largest-free 1790 free 2254
+16:30:19 +45.0 ws 494 private 472 virtual 1925 largest-free 1790 free 2170
+16:30:21 +47.0 ws 500 private 471 virtual 1945 largest-free 1790 free 2150
+16:30:23 +49.0 ws 460 private 426 virtual 1897 largest-free 1790 free 2198
+16:30:25 +51.0 ws 578 private 548 virtual 2009 largest-free 1790 free 2086
+16:30:27 +53.1 ws 581 private 552 virtual 2034 largest-free 1789 free 2061
+16:30:29 +55.1 ws 581 private 567 virtual 2081 largest-free 1790 free 2014
+16:30:31 +57.1 ws 586 private 616 virtual 2020 largest-free 1790 free 2075
+16:30:33 +59.2 ws 635 private 702 virtual 2398 largest-free 1508 free 1697
+16:30:35 +61.2 ws 656 private 715 virtual 2414 largest-free 1508 free 1680
+16:30:37 +63.2 ws 658 private 717 virtual 2414 largest-free 1508 free 1680
+16:30:39 +65.3 ws 658 private 717 virtual 2414 largest-free 1508 free 1680
+16:30:41 +67.3 LOG INIT 2026-12-05 16:30:40
+16:30:41 +67.3 ws 798 private 858 virtual 2549 largest-free 1397 free 1546
+16:30:43 +69.3 ws 800 private 860 virtual 2549 largest-free 1397 free 1546
+16:30:45 +71.4 ws 800 private 860 virtual 2549 largest-free 1397 free 1546
+16:30:47 +73.4 ws 800 private 860 virtual 2549 largest-free 1397 free 1546
+16:30:49 +75.4 ws 800 private 860 virtual 2549 largest-free 1397 free 1546
+16:30:51 +77.5 ws 800 private 860 virtual 2549 largest-free 1397 free 1546
+16:30:53 +79.5 ws 979 private 973 virtual 2668 largest-free 1349 free 1427
+16:30:55 +81.6 LOG START NEW turn=0 map=C2C_Sol 88x88 plots=7744 world=WORLDSIZE_DUEL speed=GAMESPEED_NORMAL era=C2C_ERA_PREHISTORIC players=8 cities=0 units=4 buildings=7842 unitTypes=2417
+16:30:55 +81.6 ws 994 private 983 virtual 2687 largest-free 1334 free 1408
+16:30:57 +83.6 LOG P 0 begin (turn 1) @14.09
+16:30:57 +83.6 LOG P 0 end 0.53 @14.61
+16:30:57 +83.6 LOG P 0 begin (turn 2) @15.09
+16:30:57 +83.6 LOG P 0 end 0.03 @15.12
+16:30:57 +83.6 ws 1108 private 1085 virtual 2752 largest-free 1270 free 1343
+16:30:59 +85.6 LOG LOADFILE request 1 (interface focused: True): C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r13\be
+16:30:59 +85.6 LOG P 0 begin (turn 3) @15.59
+16:30:59 +85.6 LOG P 0 end 0.01 @15.60
+16:30:59 +85.6 ws 1000 private 974 virtual 2708 largest-free 1255 free 1387
+16:31:01 +87.7 LOG START LOAD turn=146 map=C2C_Sol 164x164 plots=26896 world=WORLDSIZE_GIANT speed=GAMESPEED_SNAIL era=C2C_ERA_PREHISTORIC players=24 cities=19 units=894 buildings=7842 unitTypes=2417
+16:31:01 +87.7 LOG AUTOPLAY set for player 0
+16:31:01 +87.7 LOG LOADED @18.11
+16:31:01 +87.7 LOG SCENARIO loaded C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r13\bench\scenarios\r13_C2p_road.py
+16:31:01 +87.7 LOG SCENARIO onStart done in 0.30 s
+16:31:01 +87.7 ws 1203 private 1179 virtual 2826 largest-free 1191 free 1269
+16:31:03 +89.7 ws 1146 private 1122 virtual 2842 largest-free 1191 free 1253
+16:31:05 +91.8 ws 1270 private 1247 virtual 2918 largest-free 1112 free 1177
+16:31:07 +93.8 LOG P 0 begin (turn 147) @24.53
+16:31:07 +93.8 LOG P 0 end 0.01 @24.54
+16:31:07 +93.8 ws 1282 private 1259 virtual 2936 largest-free 1096 free 1159
+16:31:09 +95.9 ws 1306 private 1282 virtual 2942 largest-free 1096 free 1153
+16:31:11 +97.9 LOG T 146 4.123 players=24 cities=19 units=895 pop=19 gold=25091 score=131
+16:31:11 +97.9 LOG P 0 begin (turn 148) @28.71
+16:31:11 +97.9 LOG P 0 end 0.01 @28.72
+16:31:12 +97.9 ws 1319 private 1295 virtual 2974 largest-free 1064 free 1121
+16:31:14 +100.0 ws 1327 private 1300 virtual 2974 largest-free 1064 free 1121
+16:31:16 +102.0 LOG T 147 3.554 players=24 cities=19 units=895 pop=19 gold=25081 score=132
+16:31:16 +102.0 LOG P 0 begin (turn 149) @32.31
+16:31:16 +102.0 LOG P 0 end 0.01 @32.32
+16:31:16 +102.0 ws 1332 private 1306 virtual 2970 largest-free 1064 free 1125
+16:31:18 +104.1 LOG T 148 3.048 players=24 cities=19 units=897 pop=19 gold=25046 score=132
+16:31:18 +104.1 LOG P 0 begin (turn 150) @35.39
+16:31:18 +104.1 LOG P 0 end 0.01 @35.41
+16:31:18 +104.1 ws 1341 private 1313 virtual 2970 largest-free 1064 free 1125
+16:31:20 +106.1 ws 1344 private 1316 virtual 2986 largest-free 1049 free 1109
+16:31:22 +108.2 LOG T 149 3.078 players=24 cities=19 units=900 pop=19 gold=25336 score=132
+16:31:22 +108.2 LOG P 0 begin (turn 151) @38.53
+16:31:22 +108.2 LOG P 0 end 0.01 @38.54
+16:31:22 +108.2 ws 1360 private 1333 virtual 2986 largest-free 1049 free 1109
+16:31:24 +110.2 LOG T 150 3.185 players=24 cities=19 units=898 pop=19 gold=25326 score=132
+16:31:24 +110.2 LOG P 0 begin (turn 152) @41.77
+16:31:24 +110.2 LOG P 0 end 0.01 @41.78
+16:31:24 +110.2 ws 1369 private 1343 virtual 3001 largest-free 1033 free 1093
+16:31:26 +112.3 ws 1375 private 1348 virtual 3017 largest-free 1017 free 1078
+16:31:28 +114.3 LOG T 151 3.970 players=24 cities=19 units=898 pop=19 gold=24947 score=132
+16:31:28 +114.3 LOG P 0 begin (turn 153) @45.79
+16:31:28 +114.3 LOG P 0 end 0.01 @45.81
+16:31:28 +114.3 ws 1394 private 1367 virtual 3033 largest-free 1001 free 1062
+16:31:30 +116.4 ws 1394 private 1368 virtual 3033 largest-free 1001 free 1062
+16:31:32 +118.4 LOG T 152 3.769 players=24 cities=19 units=900 pop=19 gold=24828 score=135
+16:31:32 +118.4 LOG P 0 begin (turn 154) @49.66
+16:31:32 +118.4 LOG P 0 end 0.01 @49.67
+16:31:32 +118.4 ws 1398 private 1372 virtual 3033 largest-free 1001 free 1062
+16:31:34 +120.5 ws 1398 private 1372 virtual 3033 largest-free 1001 free 1062
+16:31:36 +122.5 LOG T 153 3.278 players=24 cities=19 units=903 pop=19 gold=24709 score=135
+16:31:36 +122.5 LOG P 0 begin (turn 155) @53.03
+16:31:36 +122.5 LOG P 0 end 0.01 @53.05
+16:31:36 +122.5 ws 1398 private 1372 virtual 3033 largest-free 1001 free 1062
+16:31:38 +124.6 LOG T 154 3.022 players=24 cities=19 units=903 pop=19 gold=24699 score=135
+16:31:38 +124.6 LOG P 0 begin (turn 156) @56.13
+16:31:38 +124.6 LOG P 0 end 0.01 @56.14
+16:31:38 +124.6 ws 1399 private 1372 virtual 3033 largest-free 1001 free 1062
+16:31:40 +126.6 ws 1399 private 1372 virtual 3033 largest-free 1001 free 1062
+16:31:42 +128.7 LOG T 155 2.916 players=24 cities=19 units=914 pop=19 gold=24689 score=135
+16:31:42 +128.7 LOG P 0 begin (turn 157) @59.09
+16:31:42 +128.7 LOG P 0 end 0.02 @59.11
+16:31:42 +128.7 ws 1399 private 1373 virtual 3033 largest-free 1001 free 1062
+16:31:44 +130.8 LOG T 156 2.629 players=24 cities=19 units=919 pop=19 gold=24679 score=135
+16:31:44 +130.8 LOG P 0 begin (turn 158) @61.73
+16:31:44 +130.8 LOG P 0 end 0.01 @61.75
+16:31:44 +130.8 ws 1399 private 1373 virtual 3033 largest-free 1001 free 1062
+16:31:46 +132.8 LOG T 157 3.231 players=24 cities=19 units=922 pop=19 gold=24644 score=135
+16:31:46 +132.8 ws 1399 private 1373 virtual 3033 largest-free 1001 free 1062
+16:31:48 +134.9 LOG P 0 begin (turn 159) @65.02
+16:31:48 +134.9 LOG P 0 end 0.01 @65.03
+16:31:48 +134.9 ws 1401 private 1374 virtual 3033 largest-free 1001 free 1062
+16:31:50 +136.9 LOG T 158 3.235 players=24 cities=19 units=926 pop=19 gold=24525 score=135
+16:31:50 +136.9 LOG P 0 begin (turn 160) @68.33
+16:31:50 +136.9 LOG P 0 end 0.03 @68.36
+16:31:50 +136.9 ws 1401 private 1375 virtual 3033 largest-free 1001 free 1062
+16:31:53 +139.0 ws 1401 private 1375 virtual 3033 largest-free 1001 free 1062
+16:31:55 +141.0 LOG T 159 3.378 players=24 cities=19 units=927 pop=19 gold=24465 score=135
+16:31:55 +141.0 LOG P 0 begin (turn 161) @71.78
+16:31:55 +141.0 LOG P 0 end 0.01 @71.79
+16:31:55 +141.0 ws 1401 private 1375 virtual 3033 largest-free 1001 free 1062
+16:31:57 +143.1 ws 1401 private 1375 virtual 3033 largest-free 1001 free 1062
+16:31:59 +145.1 LOG T 160 3.592 players=24 cities=19 units=928 pop=19 gold=24455 score=135
+16:31:59 +145.1 LOG P 0 begin (turn 162) @75.39
+16:31:59 +145.1 LOG P 0 end 0.01 @75.41
+16:31:59 +145.1 ws 1403 private 1376 virtual 3033 largest-free 1001 free 1062
+16:32:01 +147.2 LOG T 161 3.319 players=24 cities=19 units=932 pop=19 gold=24336 score=135
+16:32:01 +147.2 LOG P 0 begin (turn 163) @78.75
+16:32:01 +147.2 LOG P 0 end 0.01 @78.77
+16:32:01 +147.2 ws 1403 private 1376 virtual 3031 largest-free 1001 free 1064
+16:32:03 +149.2 ws 1403 private 1376 virtual 3031 largest-free 1001 free 1064
+16:32:05 +151.3 LOG T 162 3.127 players=24 cities=19 units=933 pop=19 gold=24330 score=135
+16:32:05 +151.3 LOG P 0 begin (turn 164) @82.00
+16:32:05 +151.3 LOG P 0 end 0.01 @82.01
+16:32:05 +151.3 ws 1403 private 1376 virtual 3031 largest-free 1001 free 1064
+16:32:07 +153.4 LOG T 163 3.325 players=24 cities=19 units=933 pop=19 gold=24324 score=135
+16:32:07 +153.4 ws 1405 private 1379 virtual 3033 largest-free 1001 free 1062
+16:32:09 +155.4 LOG P 0 begin (turn 165) @85.32
+16:32:09 +155.4 LOG P 0 end 0.01 @85.33
+16:32:09 +155.4 ws 1403 private 1376 virtual 3031 largest-free 1001 free 1064
+16:32:11 +157.5 LOG T 164 2.801 players=24 cities=19 units=935 pop=19 gold=24318 score=135
+16:32:11 +157.5 LOG P 0 begin (turn 166) @88.19
+16:32:11 +157.5 LOG P 0 end 0.01 @88.20
+16:32:11 +157.5 ws 1404 private 1377 virtual 3031 largest-free 1001 free 1064
+16:32:13 +159.5 ws 1404 private 1377 virtual 3031 largest-free 1001 free 1064
+16:32:15 +161.6 LOG T 165 3.569 players=24 cities=19 units=936 pop=19 gold=24313 score=137
+16:32:15 +161.6 LOG P 0 begin (turn 167) @91.80
+16:32:15 +161.6 LOG P 0 end 0.01 @91.81
+16:32:15 +161.6 ws 1404 private 1377 virtual 3031 largest-free 1001 free 1064
+16:32:17 +163.6 LOG T 166 3.281 players=24 cities=19 units=939 pop=19 gold=24308 score=137
+16:32:17 +163.6 LOG P 0 begin (turn 168) @95.15
+16:32:17 +163.6 LOG P 0 end 0.01 @95.16
+16:32:17 +163.6 ws 1404 private 1377 virtual 3031 largest-free 1001 free 1064
+16:32:19 +165.7 LOG T 167 2.708 players=24 cities=19 units=938 pop=19 gold=24304 score=137
+16:32:19 +165.7 ws 1404 private 1377 virtual 3031 largest-free 1001 free 1064
+16:32:21 +167.7 LOG P 0 begin (turn 169) @97.97
+16:32:21 +167.7 LOG P 0 end 0.01 @97.98
+16:32:21 +167.7 ws 1404 private 1377 virtual 3031 largest-free 1001 free 1064
+16:32:23 +169.8 LOG T 168 2.618 players=24 cities=19 units=945 pop=19 gold=24191 score=137
+16:32:23 +169.8 LOG P 0 begin (turn 170) @100.64
+16:32:23 +169.8 LOG P 0 end 0.01 @100.65
+16:32:23 +169.8 ws 1404 private 1377 virtual 3029 largest-free 1001 free 1066
+16:32:25 +171.8 LOG T 169 2.074 players=24 cities=19 units=951 pop=19 gold=24188 score=137
+16:32:25 +171.8 LOG P 0 begin (turn 171) @102.70
+16:32:25 +171.8 LOG P 0 end 0.01 @102.72
+16:32:25 +171.8 ws 1404 private 1377 virtual 3029 largest-free 1001 free 1066
+16:32:27 +173.9 LOG T 170 1.756 players=24 cities=19 units=959 pop=19 gold=24065 score=137
+16:32:27 +173.9 LOG P 0 begin (turn 172) @104.57
+16:32:27 +173.9 LOG P 0 end 0.06 @104.63
+16:32:27 +173.9 ws 1404 private 1377 virtual 3029 largest-free 1001 free 1066
+16:32:29 +176.0 LOG T 171 2.443 players=24 cities=19 units=959 pop=19 gold=24062 score=140
+16:32:29 +176.0 LOG P 0 begin (turn 173) @107.09
+16:32:29 +176.0 LOG P 0 end 0.01 @107.10
+16:32:30 +176.0 ws 1404 private 1377 virtual 3029 largest-free 1001 free 1066
+16:32:32 +178.0 LOG T 172 1.727 players=24 cities=19 units=955 pop=19 gold=24059 score=140
+16:32:32 +178.0 LOG P 0 begin (turn 174) @108.83
+16:32:32 +178.0 LOG P 0 end 0.01 @108.84
+16:32:32 +178.0 ws 1404 private 1377 virtual 3029 largest-free 1001 free 1066
+16:32:34 +180.1 LOG T 173 2.322 players=24 cities=19 units=957 pop=19 gold=24034 score=142
+16:32:34 +180.1 LOG P 0 begin (turn 175) @111.31
+16:32:34 +180.1 LOG P 0 end 0.01 @111.32
+16:32:34 +180.1 ws 1404 private 1377 virtual 3029 largest-free 1001 free 1066
+16:32:36 +182.1 LOG T 174 2.206 players=24 cities=19 units=964 pop=19 gold=24034 score=142
+16:32:36 +182.1 LOG P 0 begin (turn 176) @113.52
+16:32:36 +182.1 LOG P 0 end 0.01 @113.53
+16:32:36 +182.1 ws 1400 private 1373 virtual 3029 largest-free 1001 free 1066
+16:32:38 +184.2 LOG T 175 2.123 players=24 cities=19 units=966 pop=19 gold=24034 score=142
+16:32:38 +184.2 LOG P 0 begin (turn 177) @115.67
+16:32:38 +184.2 LOG P 0 end 0.01 @115.68
+16:32:38 +184.2 ws 1400 private 1373 virtual 3029 largest-free 1001 free 1066
+16:32:40 +186.2 LOG T 176 2.152 players=24 cities=19 units=961 pop=19 gold=24009 score=143
+16:32:40 +186.2 LOG P 0 begin (turn 178) @117.90
+16:32:40 +186.2 LOG P 0 end 0.01 @117.91
+16:32:40 +186.2 ws 1401 private 1374 virtual 3029 largest-free 1001 free 1066
+16:32:42 +188.3 LOG T 177 2.409 players=24 cities=19 units=961 pop=19 gold=23984 score=144
+16:32:42 +188.3 ws 1401 private 1374 virtual 3030 largest-free 1001 free 1065
+16:32:44 +190.3 LOG P 0 begin (turn 179) @120.39
+16:32:44 +190.3 LOG P 0 end 0.06 @120.45
+16:32:44 +190.3 ws 1401 private 1374 virtual 3029 largest-free 1001 free 1066
+16:32:46 +192.4 LOG T 178 2.355 players=24 cities=19 units=963 pop=19 gold=24109 score=146
+16:32:46 +192.4 LOG P 0 begin (turn 180) @122.76
+16:32:46 +192.4 LOG P 0 end 0.01 @122.77
+16:32:46 +192.4 ws 1401 private 1374 virtual 3029 largest-free 1001 free 1066
+16:32:48 +194.5 LOG T 179 2.448 players=24 cities=19 units=966 pop=19 gold=24079 score=146
+16:32:48 +194.5 LOG P 0 begin (turn 181) @125.26
+16:32:48 +194.5 LOG P 0 end 0.01 @125.27
+16:32:48 +194.5 ws 1401 private 1374 virtual 3029 largest-free 1001 free 1066
+16:32:50 +196.5 LOG T 180 1.877 players=24 cities=19 units=961 pop=19 gold=24049 score=146
+16:32:50 +196.5 LOG P 0 begin (turn 182) @127.18
+16:32:50 +196.5 LOG P 0 end 0.46 @127.64
+16:32:50 +196.5 ws 1401 private 1374 virtual 3029 largest-free 1001 free 1066
+16:32:52 +198.6 LOG T 181 2.396 players=24 cities=19 units=966 pop=19 gold=24019 score=146
+16:32:52 +198.6 LOG P 0 begin (turn 183) @129.68
+16:32:52 +198.6 LOG P 0 end 0.02 @129.70
+16:32:52 +198.6 ws 1401 private 1374 virtual 3029 largest-free 1001 free 1066
+16:32:54 +200.6 LOG T 182 2.359 players=24 cities=19 units=971 pop=19 gold=24061 score=146
+16:32:54 +200.6 LOG P 0 begin (turn 184) @132.05
+16:32:54 +200.6 LOG P 0 end 0.01 @132.06
+16:32:54 +200.6 ws 1403 private 1376 virtual 3029 largest-free 1001 free 1066
+16:32:56 +202.7 LOG T 183 2.315 players=24 cities=19 units=977 pop=19 gold=24005 score=147
+16:32:56 +202.7 ws 1403 private 1376 virtual 3029 largest-free 1001 free 1066
+16:32:58 +204.7 LOG P 0 begin (turn 185) @134.45
+16:32:58 +204.7 LOG P 0 end 0.02 @134.48
+16:32:58 +204.7 LOG T 184 2.227 players=24 cities=19 units=977 pop=19 gold=24004 score=147
+16:32:58 +204.7 ws 1405 private 1377 virtual 3032 largest-free 1001 free 1063
+16:33:00 +206.8 LOG P 0 begin (turn 186) @136.73
+16:33:00 +206.8 LOG P 0 end 0.01 @136.74
+16:33:00 +206.8 LOG T 185 2.177 players=24 cities=19 units=982 pop=19 gold=23978 score=147
+16:33:00 +206.8 ws 1402 private 1374 virtual 3028 largest-free 1001 free 1067
+16:33:02 +208.8 LOG P 0 begin (turn 187) @138.93
+16:33:02 +208.8 LOG P 0 end 0.01 @138.94
+16:33:02 +208.8 LOG T 186 2.045 players=24 cities=19 units=983 pop=19 gold=23977 score=147
+16:33:02 +208.8 ws 1402 private 1374 virtual 3028 largest-free 1001 free 1067
+16:33:04 +210.9 LOG P 0 begin (turn 188) @141.05
+16:33:04 +210.9 LOG P 0 end 0.07 @141.12
+16:33:05 +210.9 ws 1403 private 1376 virtual 3029 largest-free 1001 free 1066
+16:33:07 +213.0 LOG T 187 2.432 players=24 cities=19 units=981 pop=19 gold=23976 score=147
+16:33:07 +213.0 LOG P 0 begin (turn 189) @143.58
+16:33:07 +213.0 LOG P 0 end 0.01 @143.59
+16:33:07 +213.0 ws 1403 private 1376 virtual 3029 largest-free 1001 free 1066
+16:33:09 +215.0 LOG T 188 2.357 players=24 cities=19 units=983 pop=19 gold=23866 score=147
+16:33:09 +215.0 LOG P 0 begin (turn 190) @145.96
+16:33:09 +215.0 LOG P 0 end 0.01 @145.97
+16:33:09 +215.0 ws 1403 private 1375 virtual 3028 largest-free 1001 free 1067
+16:33:11 +217.1 LOG T 189 1.954 players=24 cities=19 units=984 pop=19 gold=23865 score=148
+16:33:11 +217.1 LOG P 0 begin (turn 191) @147.95
+16:33:11 +217.1 LOG P 0 end 0.01 @147.96
+16:33:11 +217.1 ws 1404 private 1376 virtual 3028 largest-free 1001 free 1067
+16:33:13 +219.1 LOG T 190 2.104 players=24 cities=19 units=985 pop=19 gold=23814 score=148
+16:33:13 +219.1 LOG P 0 begin (turn 192) @150.16
+16:33:13 +219.1 LOG P 0 end 0.01 @150.18
+16:33:13 +219.1 ws 1404 private 1376 virtual 3028 largest-free 1001 free 1067
+16:33:15 +221.2 LOG T 191 1.871 players=24 cities=19 units=987 pop=19 gold=23813 score=148
+16:33:15 +221.2 LOG P 0 begin (turn 193) @152.03
+16:33:15 +221.2 LOG P 0 end 0.01 @152.04
+16:33:15 +221.2 ws 1404 private 1376 virtual 3028 largest-free 1001 free 1067
+16:33:17 +223.2 LOG T 192 2.432 players=24 cities=19 units=990 pop=19 gold=23788 score=148
+16:33:17 +223.2 LOG P 0 begin (turn 194) @154.50
+16:33:17 +223.2 LOG P 0 end 0.01 @154.51
+16:33:17 +223.2 ws 1404 private 1376 virtual 3028 largest-free 1001 free 1067
+16:33:19 +225.3 LOG T 193 2.285 players=24 cities=19 units=988 pop=19 gold=23787 score=150
+16:33:19 +225.3 LOG P 0 begin (turn 195) @156.84
+16:33:19 +225.3 LOG P 0 end 0.01 @156.85
+16:33:19 +225.3 ws 1404 private 1376 virtual 3028 largest-free 1001 free 1067
+16:33:21 +227.3 LOG T 194 1.922 players=24 cities=19 units=984 pop=19 gold=23551 score=150
+16:33:21 +227.3 LOG P 0 begin (turn 196) @158.86
+16:33:21 +227.3 LOG P 0 end 0.06 @158.92
+16:33:21 +227.3 ws 1404 private 1376 virtual 3028 largest-free 1001 free 1067
+16:33:23 +229.4 ws 1404 private 1376 virtual 3028 largest-free 1001 free 1067
+16:33:25 +231.4 LOG T 195 3.106 players=24 cities=19 units=987 pop=19 gold=23549 score=150
+16:33:25 +231.4 LOG P 0 begin (turn 197) @162.02
+16:33:25 +231.4 LOG P 0 end 0.02 @162.04
+16:33:25 +231.4 ws 1404 private 1376 virtual 3028 largest-free 1001 free 1067
+16:33:27 +233.5 LOG T 196 3.136 players=24 cities=19 units=995 pop=19 gold=23522 score=151
+16:33:27 +233.5 ws 1401 private 1373 virtual 3028 largest-free 1001 free 1067
+16:33:29 +235.5 LOG P 0 begin (turn 198) @165.21
+16:33:29 +235.5 LOG P 0 end 0.06 @165.27
+16:33:29 +235.5 ws 1393 private 1366 virtual 3028 largest-free 1001 free 1067
+16:33:31 +237.6 LOG T 197 3.328 players=24 cities=19 units=996 pop=19 gold=23520 score=151
+16:33:31 +237.6 LOG P 0 begin (turn 199) @168.58
+16:33:31 +237.6 LOG P 0 end 0.05 @168.63
+16:33:31 +237.6 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:33:33 +239.7 LOG T 198 2.941 players=24 cities=19 units=997 pop=19 gold=23519 score=151
+16:33:33 +239.7 ws 1395 private 1368 virtual 3031 largest-free 1001 free 1064
+16:33:35 +241.7 LOG P 0 begin (turn 200) @171.61
+16:33:35 +241.7 LOG P 0 end 0.01 @171.63
+16:33:35 +241.7 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:33:37 +243.8 LOG T 199 3.190 players=24 cities=19 units=993 pop=19 gold=23518 score=151
+16:33:37 +243.8 LOG P 0 begin (turn 201) @174.86
+16:33:37 +243.8 LOG P 0 end 0.01 @174.88
+16:33:37 +243.8 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:33:39 +245.8 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:33:41 +247.9 LOG T 200 4.271 players=24 cities=19 units=993 pop=19 gold=23517 score=152
+16:33:41 +247.9 LOG P 0 begin (turn 202) @179.20
+16:33:41 +247.9 LOG P 0 end 0.01 @179.21
+16:33:42 +247.9 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:33:44 +250.0 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:33:46 +252.0 LOG T 201 3.461 players=24 cities=19 units=994 pop=19 gold=23491 score=152
+16:33:46 +252.0 LOG P 0 begin (turn 203) @182.73
+16:33:46 +252.0 LOG P 0 end 0.01 @182.74
+16:33:46 +252.0 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:33:48 +254.1 LOG T 202 3.492 players=24 cities=19 units=998 pop=19 gold=23465 score=155
+16:33:48 +254.1 ws 1392 private 1364 virtual 3026 largest-free 1001 free 1068
+16:33:50 +256.1 LOG P 0 begin (turn 204) @186.19
+16:33:50 +256.1 LOG P 0 end 0.01 @186.20
+16:33:50 +256.1 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:33:52 +258.2 LOG T 203 3.978 players=24 cities=19 units=993 pop=19 gold=23464 score=157
+16:33:52 +258.2 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1066
+16:33:54 +260.2 LOG P 0 begin (turn 205) @190.31
+16:33:54 +260.2 LOG P 0 end 0.01 @190.32
+16:33:54 +260.2 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:33:56 +262.3 LOG T 204 3.102 players=24 cities=19 units=1006 pop=19 gold=25839 score=158
+16:33:56 +262.3 LOG P 0 begin (turn 206) @193.42
+16:33:56 +262.3 LOG P 0 end 0.07 @193.50
+16:33:56 +262.3 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:33:58 +264.4 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:34:00 +266.4 LOG T 205 3.349 players=24 cities=19 units=1005 pop=19 gold=25838 score=158
+16:34:00 +266.4 LOG P 0 begin (turn 207) @196.84
+16:34:00 +266.4 LOG P 0 end 0.01 @196.85
+16:34:00 +266.4 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:34:02 +268.5 LOG T 206 2.911 players=24 cities=19 units=1004 pop=19 gold=25812 score=159
+16:34:02 +268.5 LOG P 0 begin (turn 208) @199.81
+16:34:02 +268.5 LOG P 0 end 0.01 @199.82
+16:34:02 +268.5 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:34:04 +270.5 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:34:06 +272.6 LOG T 207 3.322 players=24 cities=19 units=1012 pop=19 gold=25786 score=159
+16:34:06 +272.6 LOG P 0 begin (turn 209) @203.20
+16:34:06 +272.6 LOG P 0 end 0.03 @203.23
+16:34:06 +272.6 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:34:08 +274.6 LOG T 208 2.832 players=24 cities=19 units=1013 pop=19 gold=25760 score=160
+16:34:08 +274.6 LOG P 0 begin (turn 210) @206.03
+16:34:08 +274.6 LOG P 0 end 0.06 @206.09
+16:34:08 +274.6 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:34:10 +276.7 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:34:12 +278.7 LOG T 209 3.388 players=24 cities=19 units=1020 pop=19 gold=25614 score=160
+16:34:12 +278.7 LOG P 0 begin (turn 211) @209.42
+16:34:12 +278.7 LOG P 0 end 0.01 @209.43
+16:34:12 +278.7 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:34:14 +280.8 LOG T 210 3.006 players=24 cities=19 units=1021 pop=19 gold=25625 score=160
+16:34:14 +280.8 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:34:16 +282.8 LOG P 0 begin (turn 212) @212.56
+16:34:16 +282.8 LOG P 0 end 0.01 @212.57
+16:34:16 +282.8 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:34:18 +284.9 LOG T 211 3.075 players=24 cities=19 units=1021 pop=19 gold=25624 score=160
+16:34:18 +284.9 LOG P 0 begin (turn 213) @215.67
+16:34:18 +284.9 LOG P 0 end 0.01 @215.68
+16:34:19 +284.9 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:34:21 +287.0 ws 1393 private 1365 virtual 3028 largest-free 1001 free 1067
+16:34:23 +289.0 LOG T 212 3.615 players=24 cities=19 units=1021 pop=19 gold=25383 score=160
+16:34:23 +289.0 LOG P 0 begin (turn 214) @219.30
+16:34:23 +289.0 LOG P 0 end 0.01 @219.31
+16:34:23 +289.0 ws 1394 private 1366 virtual 3028 largest-free 1001 free 1067
+16:34:25 +291.1 LOG T 213 2.979 players=24 cities=19 units=1021 pop=19 gold=25382 score=160
+16:34:25 +291.1 LOG P 0 begin (turn 215) @222.34
+16:34:25 +291.1 LOG P 0 end 0.01 @222.35
+16:34:25 +291.1 ws 1394 private 1366 virtual 3028 largest-free 1001 free 1067
+16:34:27 +293.1 ws 1394 private 1366 virtual 3028 largest-free 1001 free 1067
+16:34:29 +295.2 LOG T 214 3.215 players=24 cities=19 units=1017 pop=19 gold=25141 score=160
+16:34:29 +295.2 LOG P 0 begin (turn 216) @225.64
+16:34:29 +295.2 LOG P 0 end 0.01 @225.65
+16:34:29 +295.2 ws 1394 private 1366 virtual 3028 largest-free 1001 free 1067
+16:34:31 +297.3 LOG T 215 3.242 players=24 cities=19 units=1014 pop=19 gold=25140 score=160
+16:34:31 +297.3 LOG P 0 begin (turn 217) @228.91
+16:34:31 +297.3 LOG P 0 end 0.01 @228.92
+16:34:31 +297.3 ws 1394 private 1366 virtual 3028 largest-free 1001 free 1067
+16:34:33 +299.3 ws 1394 private 1366 virtual 3028 largest-free 1001 free 1067
+16:34:35 +301.4 LOG T 216 2.928 players=24 cities=19 units=1016 pop=19 gold=25139 score=160
+16:34:35 +301.4 LOG P 0 begin (turn 218) @231.95
+16:34:35 +301.4 LOG P 0 end 0.01 @231.96
+16:34:35 +301.4 ws 1394 private 1366 virtual 3028 largest-free 1001 free 1067
+16:34:37 +303.4 LOG T 217 3.131 players=24 cities=19 units=1018 pop=19 gold=25138 score=160
+16:34:37 +303.4 LOG P 0 begin (turn 219) @235.11
+16:34:37 +303.4 LOG P 0 end 0.01 @235.12
+16:34:37 +303.4 ws 1394 private 1366 virtual 3028 largest-free 1001 free 1067
+16:34:39 +305.5 ws 1394 private 1366 virtual 3028 largest-free 1001 free 1067
+16:34:41 +307.5 LOG T 218 3.351 players=24 cities=19 units=1018 pop=19 gold=25137 score=160
+16:34:41 +307.5 LOG P 0 begin (turn 220) @238.54
+16:34:41 +307.5 LOG P 0 end 0.01 @238.55
+16:34:41 +307.5 ws 1394 private 1366 virtual 3028 largest-free 1001 free 1067
+16:34:43 +309.6 ws 1394 private 1366 virtual 3028 largest-free 1001 free 1067
+16:34:45 +311.6 LOG T 219 3.275 players=24 cities=19 units=1012 pop=19 gold=25136 score=161
+16:34:45 +311.6 LOG P 0 begin (turn 221) @241.87
+16:34:45 +311.6 LOG P 0 end 0.01 @241.88
+16:34:45 +311.6 ws 1394 private 1366 virtual 3028 largest-free 1001 free 1067
+16:34:47 +313.7 LOG T 220 3.180 players=24 cities=19 units=1010 pop=19 gold=25135 score=161
+16:34:47 +313.7 LOG P 0 begin (turn 222) @245.12
+16:34:47 +313.7 LOG P 0 end 0.01 @245.13
+16:34:47 +313.7 ws 1396 private 1368 virtual 3029 largest-free 1001 free 1066
+16:34:49 +315.8 ws 1396 private 1368 virtual 3029 largest-free 1001 free 1066
+16:34:51 +317.8 LOG T 221 2.929 players=24 cities=19 units=1011 pop=19 gold=25135 score=162
+16:34:51 +317.8 LOG P 0 begin (turn 223) @248.05
+16:34:51 +317.8 LOG P 0 end 0.01 @248.07
+16:34:51 +317.8 ws 1398 private 1369 virtual 3045 largest-free 985 free 1050
+16:34:53 +319.9 LOG T 222 3.558 players=24 cities=19 units=1009 pop=19 gold=25109 score=162
+16:34:53 +319.9 ws 1399 private 1370 virtual 3045 largest-free 985 free 1050
+16:34:55 +321.9 LOG P 0 begin (turn 224) @251.66
+16:34:55 +321.9 LOG P 0 end 0.02 @251.68
+16:34:56 +321.9 ws 1399 private 1370 virtual 3045 largest-free 985 free 1050
+16:34:58 +324.0 LOG T 223 3.209 players=24 cities=19 units=1009 pop=19 gold=25082 score=163
+16:34:58 +324.0 LOG P 0 begin (turn 225) @254.92
+16:34:58 +324.0 LOG P 0 end 0.02 @254.94
+16:34:58 +324.0 ws 1399 private 1370 virtual 3045 largest-free 985 free 1050
+16:35:00 +326.0 ws 1399 private 1370 virtual 3045 largest-free 985 free 1050
+16:35:02 +328.1 LOG T 224 3.380 players=24 cities=19 units=1015 pop=19 gold=25079 score=163
+16:35:02 +328.1 LOG P 0 begin (turn 226) @258.36
+16:35:02 +328.1 LOG P 0 end 0.01 @258.37
+16:35:02 +328.1 ws 1399 private 1371 virtual 3045 largest-free 985 free 1050
+16:35:04 +330.1 LOG T 225 3.000 players=24 cities=19 units=1021 pop=19 gold=25076 score=163
+16:35:04 +330.1 LOG P 0 begin (turn 227) @261.46
+16:35:04 +330.1 LOG P 0 end 0.07 @261.54
+16:35:04 +330.1 ws 1400 private 1371 virtual 3045 largest-free 985 free 1050
+16:35:06 +332.2 ws 1400 private 1371 virtual 3045 largest-free 985 free 1050
+16:35:08 +334.2 LOG T 226 3.563 players=24 cities=19 units=1023 pop=19 gold=25048 score=165
+16:35:08 +334.2 LOG P 0 begin (turn 228) @265.02
+16:35:08 +334.2 LOG P 0 end 0.01 @265.03
+16:35:08 +334.2 ws 1400 private 1371 virtual 3045 largest-free 985 free 1050
+16:35:10 +336.3 LOG T 227 2.917 players=24 cities=19 units=1020 pop=19 gold=25045 score=165
+16:35:10 +336.3 ws 1400 private 1371 virtual 3045 largest-free 985 free 1050
+16:35:12 +338.4 LOG P 0 begin (turn 229) @268.07
+16:35:12 +338.4 LOG P 0 end 0.01 @268.08
+16:35:12 +338.4 ws 1400 private 1371 virtual 3045 largest-free 985 free 1050
+16:35:14 +340.4 LOG T 228 3.087 players=24 cities=19 units=1026 pop=19 gold=25042 score=165
+16:35:14 +340.4 LOG P 0 begin (turn 230) @271.23
+16:35:14 +340.4 LOG P 0 end 0.13 @271.36
+16:35:14 +340.4 ws 1400 private 1371 virtual 3045 largest-free 985 free 1050
+16:35:16 +342.5 ws 1400 private 1371 virtual 3045 largest-free 985 free 1050
+16:35:18 +344.5 LOG T 229 4.126 players=24 cities=19 units=1029 pop=19 gold=24989 score=165
+16:35:18 +344.5 LOG P 0 begin (turn 231) @275.34
+16:35:18 +344.5 LOG P 0 end 0.01 @275.35
+16:35:18 +344.5 ws 1401 private 1372 virtual 3045 largest-free 985 free 1050
+16:35:20 +346.6 LOG T 230 2.970 players=24 cities=19 units=1030 pop=19 gold=24986 score=165
+16:35:20 +346.6 ws 1403 private 1374 virtual 3048 largest-free 985 free 1047
+16:35:22 +348.6 LOG P 0 begin (turn 232) @278.50
+16:35:22 +348.6 LOG P 0 end 0.01 @278.51
+16:35:22 +348.6 ws 1401 private 1372 virtual 3045 largest-free 985 free 1050
+16:35:24 +350.7 LOG T 231 3.958 players=24 cities=19 units=1032 pop=19 gold=24958 score=165
+16:35:24 +350.7 ws 1401 private 1372 virtual 3045 largest-free 985 free 1050
+16:35:26 +352.8 LOG P 0 begin (turn 233) @282.52
+16:35:26 +352.8 LOG P 0 end 0.01 @282.53
+16:35:26 +352.8 ws 1401 private 1372 virtual 3045 largest-free 985 free 1050
+16:35:28 +354.8 LOG T 232 3.577 players=24 cities=19 units=1040 pop=19 gold=24955 score=165
+16:35:28 +354.8 LOG P 0 begin (turn 234) @286.09
+16:35:28 +354.8 LOG P 0 end 0.01 @286.10
+16:35:28 +354.8 ws 1401 private 1372 virtual 3045 largest-free 985 free 1050
+16:35:31 +356.9 ws 1401 private 1372 virtual 3045 largest-free 985 free 1050
+16:35:33 +359.0 LOG T 233 3.467 players=24 cities=19 units=1041 pop=19 gold=24927 score=165
+16:35:33 +359.0 LOG P 0 begin (turn 235) @289.67
+16:35:33 +359.0 LOG P 0 end 0.01 @289.69
+16:35:33 +359.0 ws 1401 private 1372 virtual 3045 largest-free 985 free 1050
+16:35:35 +361.0 ws 1401 private 1372 virtual 3045 largest-free 985 free 1050
+16:35:37 +363.1 LOG T 234 3.670 players=24 cities=19 units=1040 pop=19 gold=24924 score=165
+16:35:37 +363.1 LOG P 0 begin (turn 236) @293.55
+16:35:37 +363.1 LOG P 0 end 0.01 @293.56
+16:35:37 +363.1 ws 1401 private 1372 virtual 3045 largest-free 985 free 1050
+16:35:39 +365.2 ws 1401 private 1372 virtual 3045 largest-free 985 free 1050
+16:35:41 +367.2 LOG T 235 4.073 players=24 cities=19 units=1048 pop=19 gold=24896 score=165
+16:35:41 +367.2 LOG P 0 begin (turn 237) @297.58
+16:35:41 +367.2 LOG P 0 end 0.01 @297.60
+16:35:41 +367.2 ws 1401 private 1372 virtual 3045 largest-free 985 free 1050
+16:35:43 +369.3 LOG T 236 3.427 players=24 cities=19 units=1044 pop=19 gold=24893 score=165
+16:35:43 +369.3 ws 1401 private 1372 virtual 3061 largest-free 970 free 1034
+16:35:45 +371.4 LOG P 0 begin (turn 238) @301.05
+16:35:45 +371.4 LOG P 0 end 0.07 @301.12
+16:35:45 +371.4 ws 1401 private 1372 virtual 3061 largest-free 970 free 1034
+16:35:47 +373.4 ws 1401 private 1372 virtual 3061 largest-free 970 free 1034
+16:35:49 +375.5 LOG T 237 5.722 players=24 cities=19 units=1052 pop=19 gold=24890 score=165
+16:35:49 +375.5 LOG P 0 begin (turn 239) @306.90
+16:35:49 +375.5 LOG P 0 end 0.01 @306.92
+16:35:49 +375.5 ws 1401 private 1372 virtual 3061 largest-free 970 free 1034
+16:35:51 +377.6 ws 1401 private 1372 virtual 3061 largest-free 970 free 1034
+16:35:53 +379.7 LOG T 238 4.180 players=24 cities=19 units=1052 pop=19 gold=24888 score=165
+16:35:53 +379.7 LOG P 0 begin (turn 240) @311.09
+16:35:53 +379.7 LOG P 0 end 0.01 @311.10
+16:35:53 +379.7 ws 1401 private 1372 virtual 3061 largest-free 970 free 1034
+16:35:55 +381.7 ws 1401 private 1372 virtual 3061 largest-free 970 free 1034
+16:35:57 +383.8 LOG T 239 4.581 players=24 cities=19 units=1051 pop=19 gold=24886 score=166
+16:35:57 +383.8 ws 1403 private 1375 virtual 3064 largest-free 970 free 1031
+16:35:59 +385.9 LOG P 0 begin (turn 241) @315.76
+16:35:59 +385.9 LOG P 0 end 0.01 @315.77
+16:35:59 +385.9 ws 1401 private 1372 virtual 3061 largest-free 970 free 1034
+16:36:01 +387.9 LOG T 240 4.278 players=24 cities=19 units=1058 pop=19 gold=24884 score=167
+16:36:02 +387.9 ws 1401 private 1372 virtual 3062 largest-free 970 free 1033
+16:36:04 +390.0 LOG P 0 begin (turn 242) @320.05
+16:36:04 +390.0 LOG P 0 end 0.01 @320.06
+16:36:04 +390.0 ws 1401 private 1372 virtual 3061 largest-free 970 free 1034
+16:36:06 +392.1 ws 1401 private 1372 virtual 3061 largest-free 970 free 1034
+16:36:08 +394.1 LOG T 241 4.817 players=24 cities=19 units=1059 pop=19 gold=24882 score=167
+16:36:08 +394.1 LOG P 0 begin (turn 243) @325.01
+16:36:08 +394.1 LOG P 0 end 0.01 @325.02
+16:36:08 +394.1 ws 1401 private 1372 virtual 3061 largest-free 970 free 1034
+16:36:10 +396.2 ws 1401 private 1372 virtual 3061 largest-free 970 free 1034
+16:36:12 +398.3 LOG T 242 4.336 players=24 cities=19 units=1060 pop=19 gold=24880 score=167
+16:36:12 +398.3 LOG P 0 begin (turn 244) @329.49
+16:36:12 +398.3 LOG P 0 end 0.02 @329.50
+16:36:12 +398.3 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:14 +400.4 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:16 +402.4 LOG T 243 5.321 players=24 cities=19 units=1061 pop=19 gold=24853 score=167
+16:36:16 +402.4 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:18 +404.5 LOG P 0 begin (turn 245) @334.75
+16:36:18 +404.5 LOG P 0 end 0.01 @334.76
+16:36:18 +404.5 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:20 +406.6 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:22 +408.6 LOG T 244 5.201 players=24 cities=19 units=1062 pop=19 gold=24851 score=169
+16:36:22 +408.6 LOG P 0 begin (turn 246) @339.95
+16:36:22 +408.6 LOG P 0 end 0.01 @339.97
+16:36:22 +408.6 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:24 +410.7 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:26 +412.7 LOG T 245 4.476 players=24 cities=19 units=1069 pop=19 gold=24799 score=169
+16:36:26 +412.7 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:28 +414.8 LOG P 0 begin (turn 247) @344.53
+16:36:28 +414.8 LOG P 0 end 0.01 @344.55
+16:36:28 +414.8 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:30 +416.9 LOG T 246 4.582 players=24 cities=19 units=1069 pop=19 gold=24797 score=169
+16:36:30 +416.9 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:32 +419.0 LOG P 0 begin (turn 248) @349.25
+16:36:32 +419.0 LOG P 0 end 0.01 @349.27
+16:36:33 +419.0 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:35 +421.0 LOG T 247 4.108 players=24 cities=19 units=1077 pop=19 gold=24795 score=170
+16:36:35 +421.0 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:37 +423.1 LOG P 0 begin (turn 249) @353.39
+16:36:37 +423.1 LOG P 0 end 0.01 @353.40
+16:36:37 +423.1 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:39 +425.2 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:41 +427.2 LOG T 248 4.341 players=24 cities=19 units=1070 pop=19 gold=24793 score=170
+16:36:41 +427.2 LOG P 0 begin (turn 250) @357.78
+16:36:41 +427.2 LOG P 0 end 0.01 @357.79
+16:36:41 +427.2 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:43 +429.3 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:45 +431.4 LOG T 249 4.305 players=24 cities=19 units=1069 pop=19 gold=24791 score=170
+16:36:45 +431.4 LOG P 0 begin (turn 251) @362.11
+16:36:45 +431.4 LOG P 0 end 0.02 @362.13
+16:36:45 +431.4 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:47 +433.4 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:49 +435.5 LOG T 250 3.872 players=24 cities=19 units=1063 pop=19 gold=24789 score=170
+16:36:49 +435.5 LOG P 0 begin (turn 252) @366.10
+16:36:49 +435.5 LOG P 0 end 0.01 @366.11
+16:36:49 +435.5 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:51 +437.5 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:53 +439.6 LOG T 251 4.881 players=24 cities=19 units=1063 pop=19 gold=24762 score=172
+16:36:53 +439.6 LOG P 0 begin (turn 253) @371.01
+16:36:53 +439.6 LOG P 0 end 0.01 @371.02
+16:36:53 +439.6 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:55 +441.7 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:57 +443.7 LOG T 252 3.717 players=24 cities=19 units=1069 pop=19 gold=24760 score=172
+16:36:57 +443.7 LOG P 0 begin (turn 254) @374.74
+16:36:57 +443.7 LOG P 0 end 0.01 @374.75
+16:36:57 +443.7 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:36:59 +445.8 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:01 +447.8 LOG T 253 3.564 players=24 cities=19 units=1059 pop=19 gold=24758 score=172
+16:37:01 +447.8 LOG P 0 begin (turn 255) @378.34
+16:37:01 +447.8 LOG P 0 end 0.01 @378.35
+16:37:01 +447.8 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:03 +449.9 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:05 +451.9 LOG T 254 4.031 players=24 cities=19 units=1056 pop=19 gold=24731 score=173
+16:37:05 +451.9 LOG P 0 begin (turn 256) @382.49
+16:37:05 +451.9 LOG P 0 end 0.01 @382.50
+16:37:06 +451.9 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:08 +454.0 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:10 +456.1 LOG T 255 3.794 players=24 cities=19 units=1056 pop=19 gold=24411 score=174
+16:37:10 +456.1 LOG P 0 begin (turn 257) @386.31
+16:37:10 +456.1 LOG P 0 end 0.01 @386.32
+16:37:10 +456.1 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:12 +458.1 LOG T 256 3.672 players=24 cities=19 units=1055 pop=19 gold=24408 score=175
+16:37:12 +458.1 ws 1404 private 1376 virtual 3064 largest-free 970 free 1031
+16:37:14 +460.2 LOG P 0 begin (turn 258) @390.04
+16:37:14 +460.2 LOG P 0 end 0.01 @390.06
+16:37:14 +460.2 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:16 +462.2 LOG T 257 3.391 players=24 cities=19 units=1056 pop=19 gold=24404 score=175
+16:37:16 +462.2 LOG P 0 begin (turn 259) @393.49
+16:37:16 +462.2 LOG P 0 end 0.01 @393.50
+16:37:16 +462.2 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:18 +464.3 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:20 +466.3 LOG T 258 3.508 players=24 cities=19 units=1053 pop=19 gold=24400 score=175
+16:37:20 +466.3 LOG P 0 begin (turn 260) @397.07
+16:37:20 +466.3 LOG P 0 end 0.01 @397.08
+16:37:20 +466.3 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:22 +468.4 LOG T 259 2.798 players=24 cities=19 units=1052 pop=19 gold=24396 score=175
+16:37:22 +468.4 LOG P 0 begin (turn 261) @399.90
+16:37:22 +468.4 LOG P 0 end 0.01 @399.91
+16:37:22 +468.4 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:24 +470.5 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:26 +472.5 LOG T 260 3.706 players=24 cities=19 units=1057 pop=19 gold=24342 score=175
+16:37:26 +472.5 LOG P 0 begin (turn 262) @403.72
+16:37:26 +472.5 LOG P 0 end 0.01 @403.73
+16:37:26 +472.5 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:28 +474.6 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:30 +476.7 LOG T 261 3.969 players=24 cities=19 units=1060 pop=19 gold=24338 score=175
+16:37:30 +476.7 LOG P 0 begin (turn 263) @407.74
+16:37:30 +476.7 LOG P 0 end 0.01 @407.75
+16:37:30 +476.7 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:32 +478.7 ws 1402 private 1373 virtual 3061 largest-free 970 free 1034
+16:37:34 +480.8 LOG T 262 5.031 players=24 cities=19 units=1067 pop=19 gold=24308 score=175
+16:37:34 +480.8 ws 1402 private 1373 virtual 3059 largest-free 970 free 1036
+16:37:36 +482.8 LOG P 0 begin (turn 264) @413.20
+16:37:36 +482.8 LOG P 0 end 0.01 @413.22
+16:37:36 +482.8 ws 1405 private 1376 virtual 3060 largest-free 970 free 1035
+16:37:38 +484.9 LOG T 263 3.936 players=24 cities=19 units=1066 pop=19 gold=24253 score=175
+16:37:39 +484.9 ws 1406 private 1377 virtual 3062 largest-free 970 free 1033
+16:37:41 +487.0 LOG P 0 begin (turn 265) @417.00
+16:37:41 +487.0 LOG P 0 end 0.01 @417.02
+16:37:41 +487.0 ws 1405 private 1376 virtual 3060 largest-free 970 free 1035
+16:37:43 +489.1 LOG T 264 3.980 players=24 cities=19 units=1070 pop=19 gold=24223 score=175
+16:37:43 +489.1 ws 1407 private 1378 virtual 3062 largest-free 970 free 1033
+16:37:45 +491.1 LOG P 0 begin (turn 266) @421.02
+16:37:45 +491.1 LOG P 0 end 0.01 @421.03
+16:37:45 +491.1 ws 1405 private 1376 virtual 3060 largest-free 970 free 1035
+16:37:47 +493.2 LOG T 265 3.429 players=24 cities=19 units=1066 pop=19 gold=24218 score=175
+16:37:47 +493.2 LOG P 0 begin (turn 267) @424.71
+16:37:47 +493.2 LOG P 0 end 0.02 @424.72
+16:37:47 +493.2 ws 1405 private 1376 virtual 3060 largest-free 970 free 1035
+16:37:49 +495.3 ws 1405 private 1376 virtual 3060 largest-free 970 free 1035
+16:37:51 +497.3 LOG T 266 4.418 players=24 cities=19 units=1064 pop=19 gold=23988 score=175
+16:37:51 +497.3 ws 1405 private 1376 virtual 3060 largest-free 970 free 1035
+16:37:53 +499.4 LOG P 0 begin (turn 268) @429.15
+16:37:53 +499.4 LOG P 0 end 0.02 @429.16
+16:37:53 +499.4 ws 1406 private 1377 virtual 3060 largest-free 970 free 1035
+16:37:55 +501.5 ws 1406 private 1377 virtual 3060 largest-free 970 free 1035
+16:37:57 +503.5 LOG T 267 4.862 players=24 cities=19 units=1076 pop=19 gold=23983 score=176
+16:37:57 +503.5 LOG P 0 begin (turn 269) @434.12
+16:37:57 +503.5 LOG P 0 end 0.01 @434.13
+16:37:57 +503.5 ws 1407 private 1378 virtual 3060 largest-free 970 free 1035
+16:37:59 +505.6 ws 1408 private 1378 virtual 3060 largest-free 970 free 1035
+16:38:01 +507.7 LOG T 268 4.499 players=24 cities=19 units=1082 pop=19 gold=23869 score=176
+16:38:01 +507.7 LOG P 0 begin (turn 270) @438.69
+16:38:01 +507.7 LOG P 0 end 0.01 @438.70
+16:38:01 +507.7 ws 1408 private 1378 virtual 3060 largest-free 970 free 1035
+16:38:03 +509.7 ws 1408 private 1378 virtual 3060 largest-free 970 free 1035
+16:38:05 +511.8 LOG T 269 4.224 players=24 cities=19 units=1079 pop=19 gold=23839 score=176
+16:38:05 +511.8 LOG P 0 begin (turn 271) @443.00
+16:38:05 +511.8 LOG P 0 end 0.01 @443.01
+16:38:05 +511.8 ws 1408 private 1378 virtual 3060 largest-free 970 free 1035
+16:38:07 +513.9 ws 1408 private 1378 virtual 3060 largest-free 970 free 1035
+16:38:09 +515.9 LOG T 270 3.280 players=24 cities=19 units=1074 pop=19 gold=23834 score=176
+16:38:09 +515.9 LOG P 0 begin (turn 272) @446.29
+16:38:09 +515.9 LOG P 0 end 0.01 @446.30
+16:38:10 +515.9 ws 1408 private 1378 virtual 3060 largest-free 970 free 1035
+16:38:12 +518.0 LOG T 271 3.752 players=24 cities=19 units=1070 pop=19 gold=23830 score=179
+16:38:12 +518.0 ws 1407 private 1377 virtual 3058 largest-free 970 free 1037
+16:38:14 +520.0 LOG P 0 begin (turn 273) @450.17
+16:38:14 +520.0 LOG P 0 end 0.02 @450.19
+16:38:14 +520.0 ws 1408 private 1378 virtual 3060 largest-free 970 free 1035
+16:38:16 +522.1 LOG T 272 3.300 players=24 cities=19 units=1075 pop=19 gold=23826 score=180
+16:38:16 +522.1 LOG P 0 begin (turn 274) @453.49
+16:38:16 +522.1 LOG P 0 end 0.01 @453.50
+16:38:16 +522.1 ws 1408 private 1379 virtual 3060 largest-free 970 free 1035
+16:38:18 +524.2 ws 1408 private 1379 virtual 3060 largest-free 970 free 1035
+16:38:20 +526.2 LOG T 273 3.104 players=24 cities=19 units=1078 pop=19 gold=23822 score=180
+16:38:20 +526.2 LOG P 0 begin (turn 275) @456.71
+16:38:20 +526.2 LOG P 0 end 0.01 @456.73
+16:38:20 +526.2 ws 1408 private 1379 virtual 3060 largest-free 970 free 1035
+16:38:22 +528.3 ws 1408 private 1379 virtual 3060 largest-free 970 free 1035
+16:38:24 +530.3 LOG T 274 3.937 players=24 cities=19 units=1082 pop=19 gold=23818 score=180
+16:38:24 +530.3 LOG P 0 begin (turn 276) @460.76
+16:38:24 +530.3 LOG P 0 end 0.01 @460.78
+16:38:24 +530.3 ws 1409 private 1379 virtual 3060 largest-free 970 free 1035
+16:38:26 +532.4 LOG T 275 3.820 players=24 cities=19 units=1085 pop=19 gold=23814 score=180
+16:38:26 +532.4 ws 1409 private 1379 virtual 3058 largest-free 970 free 1037
+16:38:28 +534.5 LOG P 0 begin (turn 277) @464.79
+16:38:28 +534.5 LOG P 0 end 0.06 @464.85
+16:38:28 +534.5 ws 1409 private 1379 virtual 3060 largest-free 970 free 1035
+16:38:30 +536.6 ws 1409 private 1379 virtual 3060 largest-free 970 free 1035
+16:38:32 +538.7 LOG T 276 5.010 players=24 cities=19 units=1083 pop=19 gold=23785 score=180
+16:38:32 +538.7 LOG P 0 begin (turn 278) @469.87
+16:38:32 +538.7 LOG P 0 end 0.03 @469.90
+16:38:32 +538.7 ws 1410 private 1380 virtual 3060 largest-free 970 free 1035
+16:38:34 +540.7 ws 1410 private 1380 virtual 3060 largest-free 970 free 1035
+16:38:36 +542.8 LOG T 277 4.049 players=24 cities=19 units=1079 pop=19 gold=23781 score=181
+16:38:36 +542.8 LOG P 0 begin (turn 279) @473.99
+16:38:36 +542.8 LOG P 0 end 0.01 @474.01
+16:38:36 +542.8 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:38:38 +544.9 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:38:40 +546.9 LOG T 278 4.024 players=24 cities=19 units=1082 pop=19 gold=23777 score=181
+16:38:40 +546.9 LOG P 0 begin (turn 280) @478.06
+16:38:40 +546.9 LOG P 0 end 0.06 @478.12
+16:38:41 +546.9 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:38:43 +549.0 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:38:45 +551.0 LOG T 279 3.747 players=24 cities=19 units=1081 pop=19 gold=23773 score=181
+16:38:45 +551.0 LOG P 0 begin (turn 281) @482.00
+16:38:45 +551.0 LOG P 0 end 0.02 @482.02
+16:38:45 +551.0 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:38:47 +553.1 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:38:49 +555.2 LOG T 280 4.044 players=24 cities=19 units=1077 pop=19 gold=23769 score=182
+16:38:49 +555.2 LOG P 0 begin (turn 282) @486.02
+16:38:49 +555.2 LOG P 0 end 0.01 @486.03
+16:38:49 +555.2 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:38:51 +557.2 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:38:53 +559.3 LOG T 281 3.899 players=24 cities=19 units=1076 pop=19 gold=23740 score=183
+16:38:53 +559.3 LOG P 0 begin (turn 283) @489.97
+16:38:53 +559.3 LOG P 0 end 0.06 @490.03
+16:38:53 +559.3 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:38:55 +561.3 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:38:57 +563.4 LOG T 282 3.734 players=24 cities=19 units=1077 pop=19 gold=23736 score=185
+16:38:57 +563.4 LOG P 0 begin (turn 284) @493.83
+16:38:57 +563.4 LOG P 0 end 0.01 @493.85
+16:38:57 +563.4 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:38:59 +565.5 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:39:01 +567.5 LOG T 283 3.934 players=24 cities=19 units=1077 pop=19 gold=23707 score=185
+16:39:01 +567.5 LOG P 0 begin (turn 285) @497.87
+16:39:01 +567.5 LOG P 0 end 0.01 @497.88
+16:39:01 +567.5 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:39:03 +569.6 LOG T 284 3.245 players=24 cities=19 units=1078 pop=19 gold=23702 score=185
+16:39:03 +569.6 LOG P 0 begin (turn 286) @501.27
+16:39:03 +569.6 LOG P 0 end 0.01 @501.28
+16:39:03 +569.6 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:39:05 +571.7 ws 1411 private 1381 virtual 3060 largest-free 970 free 1035
+16:39:07 +573.7 LOG T 285 4.164 players=24 cities=19 units=1080 pop=19 gold=23672 score=185
+16:39:07 +573.7 ws 1411 private 1381 virtual 3061 largest-free 970 free 1034
+16:39:09 +575.8 LOG P 0 begin (turn 287) @505.45
+16:39:09 +575.8 LOG P 0 end 0.01 @505.46
+16:39:09 +575.8 ws 1411 private 1381 virtual 3061 largest-free 970 free 1034
+16:39:11 +577.8 LOG T 286 4.037 players=24 cities=19 units=1082 pop=20 gold=23509 score=189
+16:39:11 +577.8 LOG P 0 begin (turn 288) @509.54
+16:39:11 +577.8 ws 1411 private 1381 virtual 3061 largest-free 970 free 1034
+16:39:13 +579.9 LOG P 0 end 0.01 @509.55
+16:39:13 +579.9 ws 1411 private 1381 virtual 3061 largest-free 970 free 1034
+16:39:16 +582.0 LOG T 287 3.104 players=24 cities=19 units=1084 pop=20 gold=23505 score=190
+16:39:16 +582.0 LOG P 0 begin (turn 289) @512.78
+16:39:16 +582.0 LOG P 0 end 0.01 @512.79
+16:39:16 +582.0 ws 1411 private 1381 virtual 3061 largest-free 970 free 1034
+16:39:18 +584.0 ws 1411 private 1381 virtual 3061 largest-free 970 free 1034
+16:39:20 +586.1 LOG T 288 3.544 players=24 cities=19 units=1088 pop=20 gold=23501 score=191
+16:39:20 +586.1 LOG P 0 begin (turn 290) @516.37
+16:39:20 +586.1 LOG P 0 end 0.01 @516.39
+16:39:20 +586.1 ws 1412 private 1382 virtual 3061 largest-free 970 free 1034
+16:39:22 +588.1 LOG T 289 3.526 players=24 cities=19 units=1088 pop=20 gold=23472 score=191
+16:39:22 +588.1 ws 1413 private 1383 virtual 3062 largest-free 970 free 1033
+16:39:24 +590.2 LOG P 0 begin (turn 291) @519.97
+16:39:24 +590.2 LOG P 0 end 0.01 @519.98
+16:39:24 +590.2 ws 1413 private 1383 virtual 3061 largest-free 970 free 1034
+16:39:26 +592.2 ws 1413 private 1383 virtual 3061 largest-free 970 free 1034
+16:39:28 +594.3 ws 1413 private 1383 virtual 3061 largest-free 970 free 1034
+16:39:30 +596.4 LOG T 290 7.991 players=24 cities=19 units=1088 pop=20 gold=23468 score=191
+16:39:30 +596.4 ws 1413 private 1383 virtual 3061 largest-free 970 free 1034
+16:39:32 +598.4 LOG P 0 begin (turn 292) @528.09
+16:39:32 +598.4 LOG P 0 end 0.05 @528.14
+16:39:32 +598.4 ws 1420 private 1386 virtual 3061 largest-free 970 free 1034
+16:39:34 +600.5 LOG T 291 2.982 players=24 cities=19 units=1080 pop=20 gold=23464 score=193
+16:39:34 +600.5 LOG P 0 begin (turn 293) @531.15
+16:39:34 +600.5 LOG P 0 end 0.01 @531.16
+16:39:34 +600.5 ws 1420 private 1386 virtual 3061 largest-free 970 free 1034
+16:39:36 +602.5 LOG T 292 2.986 players=24 cities=19 units=1080 pop=20 gold=23434 score=194
+16:39:36 +602.5 LOG P 0 begin (turn 294) @534.24
+16:39:36 +602.5 ws 1420 private 1386 virtual 3061 largest-free 970 free 1034
+16:39:38 +604.6 LOG P 0 end 0.01 @534.26
+16:39:38 +604.6 ws 1421 private 1387 virtual 3061 largest-free 970 free 1034
+16:39:40 +606.7 LOG T 293 2.866 players=24 cities=19 units=1084 pop=20 gold=23429 score=194
+16:39:40 +606.7 LOG P 0 begin (turn 295) @537.20
+16:39:40 +606.7 LOG P 0 end 0.01 @537.21
+16:39:40 +606.7 ws 1421 private 1387 virtual 3061 largest-free 970 free 1034
+16:39:42 +608.7 LOG T 294 2.331 players=24 cities=20 units=1081 pop=20 gold=23424 score=194
+16:39:42 +608.7 LOG P 0 begin (turn 296) @539.57
+16:39:42 +608.7 LOG P 0 end 0.02 @539.59
+16:39:42 +608.7 ws 1421 private 1387 virtual 3061 largest-free 970 free 1034
+16:39:44 +610.8 LOG T 295 2.657 players=24 cities=20 units=1085 pop=20 gold=23419 score=194
+16:39:44 +610.8 LOG P 0 begin (turn 297) @542.23
+16:39:44 +610.8 LOG P 0 end 0.01 @542.24
+16:39:44 +610.8 ws 1421 private 1387 virtual 3061 largest-free 970 free 1034
+16:39:46 +612.8 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:39:48 +614.9 LOG T 296 2.875 players=24 cities=20 units=1085 pop=20 gold=23415 score=195
+16:39:48 +614.9 LOG P 0 begin (turn 298) @545.25
+16:39:48 +614.9 LOG P 0 end 0.01 @545.26
+16:39:48 +614.9 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:39:50 +617.0 LOG T 297 2.529 players=24 cities=20 units=1088 pop=20 gold=23386 score=195
+16:39:50 +617.0 LOG P 0 begin (turn 299) @547.84
+16:39:50 +617.0 LOG P 0 end 0.03 @547.87
+16:39:51 +617.0 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:39:53 +619.0 LOG T 298 2.720 players=24 cities=20 units=1087 pop=20 gold=23382 score=195
+16:39:53 +619.0 LOG P 0 begin (turn 300) @550.62
+16:39:53 +619.0 LOG P 0 end 0.01 @550.63
+16:39:53 +619.0 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:39:55 +621.1 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:39:57 +623.1 LOG T 299 2.995 players=24 cities=20 units=1089 pop=20 gold=23378 score=196
+16:39:57 +623.1 LOG P 0 begin (turn 301) @553.68
+16:39:57 +623.1 LOG P 0 end 0.01 @553.69
+16:39:57 +623.1 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:39:59 +625.2 LOG T 300 2.532 players=24 cities=20 units=1087 pop=20 gold=23601 score=196
+16:39:59 +625.2 LOG P 0 begin (turn 302) @556.20
+16:39:59 +625.2 LOG P 0 end 0.01 @556.21
+16:39:59 +625.2 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:01 +627.2 LOG T 301 2.408 players=24 cities=20 units=1086 pop=20 gold=23597 score=196
+16:40:01 +627.2 LOG P 0 begin (turn 303) @558.71
+16:40:01 +627.2 LOG P 0 end 0.01 @558.72
+16:40:01 +627.2 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:03 +629.3 LOG T 302 2.613 players=24 cities=20 units=1083 pop=20 gold=23593 score=196
+16:40:03 +629.3 ws 1422 private 1388 virtual 3066 largest-free 970 free 1029
+16:40:05 +631.4 LOG P 0 begin (turn 304) @561.36
+16:40:05 +631.4 LOG P 0 end 0.01 @561.37
+16:40:05 +631.4 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:07 +633.4 LOG T 303 2.563 players=24 cities=20 units=1083 pop=20 gold=23565 score=197
+16:40:07 +633.4 LOG P 0 begin (turn 305) @564.04
+16:40:07 +633.4 LOG P 0 end 0.01 @564.06
+16:40:07 +633.4 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:09 +635.5 LOG T 304 2.717 players=24 cities=20 units=1084 pop=20 gold=23562 score=199
+16:40:09 +635.5 LOG P 0 begin (turn 306) @566.70
+16:40:09 +635.5 LOG P 0 end 0.01 @566.72
+16:40:09 +635.5 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:11 +637.6 LOG T 305 2.217 players=24 cities=20 units=1086 pop=20 gold=23559 score=199
+16:40:11 +637.6 LOG P 0 begin (turn 307) @569.00
+16:40:11 +637.6 LOG P 0 end 0.01 @569.02
+16:40:11 +637.6 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:13 +639.6 LOG T 306 2.331 players=24 cities=20 units=1090 pop=20 gold=23372 score=200
+16:40:13 +639.6 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:15 +641.7 LOG P 0 begin (turn 308) @571.40
+16:40:15 +641.7 LOG P 0 end 0.01 @571.41
+16:40:15 +641.7 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:17 +643.7 LOG T 307 3.187 players=24 cities=20 units=1096 pop=20 gold=23344 score=201
+16:40:17 +643.7 LOG P 0 begin (turn 309) @574.62
+16:40:17 +643.7 LOG P 0 end 0.01 @574.63
+16:40:17 +643.7 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:19 +645.8 LOG T 308 2.414 players=24 cities=20 units=1089 pop=21 gold=23798 score=206
+16:40:19 +645.8 LOG P 0 begin (turn 310) @577.08
+16:40:19 +645.8 LOG P 0 end 0.01 @577.09
+16:40:19 +645.8 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:21 +647.8 LOG T 309 2.583 players=24 cities=20 units=1090 pop=21 gold=23768 score=206
+16:40:21 +647.8 ws 1423 private 1389 virtual 3065 largest-free 970 free 1030
+16:40:23 +649.9 LOG P 0 begin (turn 311) @579.78
+16:40:23 +649.9 LOG P 0 end 0.01 @579.79
+16:40:24 +649.9 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:26 +652.0 LOG T 310 2.554 players=24 cities=20 units=1088 pop=21 gold=23738 score=206
+16:40:26 +652.0 LOG P 0 begin (turn 312) @582.36
+16:40:26 +652.0 LOG P 0 end 0.01 @582.37
+16:40:26 +652.0 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:28 +654.0 LOG T 311 2.536 players=24 cities=20 units=1091 pop=21 gold=23733 score=207
+16:40:28 +654.0 LOG P 0 begin (turn 313) @584.93
+16:40:28 +654.0 LOG P 0 end 0.01 @584.95
+16:40:28 +654.0 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:30 +656.1 LOG T 312 2.227 players=24 cities=20 units=1092 pop=21 gold=23729 score=207
+16:40:30 +656.1 LOG P 0 begin (turn 314) @587.22
+16:40:30 +656.1 LOG P 0 end 0.01 @587.24
+16:40:30 +656.1 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:32 +658.1 LOG T 313 2.743 players=24 cities=20 units=1096 pop=21 gold=23701 score=208
+16:40:32 +658.1 ws 1423 private 1389 virtual 3065 largest-free 970 free 1030
+16:40:34 +660.2 LOG P 0 begin (turn 315) @590.08
+16:40:34 +660.2 LOG P 0 end 0.01 @590.09
+16:40:34 +660.2 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:36 +662.3 LOG T 314 2.567 players=24 cities=20 units=1102 pop=21 gold=23648 score=209
+16:40:36 +662.3 LOG P 0 begin (turn 316) @592.72
+16:40:36 +662.3 LOG P 0 end 0.02 @592.73
+16:40:36 +662.3 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:38 +664.3 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:40 +666.4 LOG T 315 4.255 players=24 cities=20 units=1106 pop=21 gold=23621 score=210
+16:40:40 +666.4 LOG P 0 begin (turn 317) @597.00
+16:40:40 +666.4 LOG P 0 end 0.01 @597.01
+16:40:40 +666.4 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:42 +668.5 ws 1421 private 1387 virtual 3062 largest-free 970 free 1033
+16:40:44 +670.5 LOG T 316 3.996 players=24 cities=20 units=1107 pop=21 gold=23620 score=210
+16:40:44 +670.5 LOG P 0 begin (turn 318) @601.04
+16:40:44 +670.5 LOG P 0 end 0.02 @601.06
+16:40:44 +670.5 ws 1417 private 1383 virtual 3062 largest-free 970 free 1033
+16:40:46 +672.6 LOG T 317 3.516 players=24 cities=20 units=1099 pop=21 gold=23619 score=210
+16:40:46 +672.6 ws 1418 private 1384 virtual 3066 largest-free 970 free 1029
+16:40:48 +674.6 LOG P 0 begin (turn 319) @604.64
+16:40:48 +674.6 LOG P 0 end 0.02 @604.65
+16:40:48 +674.6 ws 1417 private 1383 virtual 3062 largest-free 970 free 1033
+16:40:50 +676.7 LOG T 318 3.785 players=24 cities=20 units=1105 pop=21 gold=23618 score=210
+16:40:50 +676.7 ws 1417 private 1383 virtual 3062 largest-free 970 free 1033
+16:40:52 +678.8 LOG P 0 begin (turn 320) @608.46
+16:40:52 +678.8 LOG P 0 end 0.01 @608.48
+16:40:52 +678.8 ws 1417 private 1383 virtual 3062 largest-free 970 free 1033
+16:40:54 +680.8 LOG T 319 3.874 players=24 cities=20 units=1109 pop=21 gold=23617 score=210
+16:40:54 +680.8 LOG P 0 begin (turn 321) @612.38
+16:40:54 +680.8 LOG P 0 end 0.01 @612.39
+16:40:54 +680.8 ws 1417 private 1383 virtual 3062 largest-free 970 free 1033
+16:40:56 +682.9 ws 1417 private 1383 virtual 3060 largest-free 970 free 1035
+16:40:58 +684.9 LOG T 320 3.884 players=24 cities=20 units=1106 pop=21 gold=23616 score=210
+16:40:58 +684.9 LOG P 0 begin (turn 322) @616.35
+16:40:58 +684.9 LOG P 0 end 0.01 @616.36
+16:40:59 +684.9 ws 1417 private 1383 virtual 3060 largest-free 970 free 1035
+16:41:01 +687.0 ws 1417 private 1383 virtual 3060 largest-free 970 free 1035
+16:41:03 +689.1 LOG T 321 3.823 players=24 cities=20 units=1110 pop=21 gold=23615 score=210
+16:41:03 +689.1 LOG P 0 begin (turn 323) @620.18
+16:41:03 +689.1 LOG P 0 end 0.01 @620.19
+16:41:03 +689.1 ws 1417 private 1383 virtual 3060 largest-free 970 free 1035
+16:41:05 +691.1 ws 1417 private 1383 virtual 3060 largest-free 970 free 1035
+16:41:07 +693.2 LOG T 322 3.760 players=24 cities=20 units=1114 pop=21 gold=23589 score=210
+16:41:07 +693.2 LOG P 0 begin (turn 324) @624.09
+16:41:07 +693.2 LOG P 0 end 0.01 @624.10
+16:41:07 +693.2 ws 1417 private 1383 virtual 3060 largest-free 970 free 1035
+16:41:09 +695.2 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:11 +697.3 LOG T 323 3.842 players=24 cities=20 units=1119 pop=21 gold=23563 score=210
+16:41:11 +697.3 LOG P 0 begin (turn 325) @627.92
+16:41:11 +697.3 LOG P 0 end 0.01 @627.93
+16:41:11 +697.3 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:13 +699.4 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:15 +701.4 LOG T 324 3.815 players=24 cities=20 units=1123 pop=21 gold=23538 score=210
+16:41:15 +701.4 LOG P 0 begin (turn 326) @631.80
+16:41:15 +701.4 LOG P 0 end 0.01 @631.81
+16:41:15 +701.4 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:17 +703.5 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:19 +705.6 LOG T 325 4.675 players=24 cities=20 units=1118 pop=21 gold=23539 score=210
+16:41:19 +705.6 LOG P 0 begin (turn 327) @636.58
+16:41:19 +705.6 LOG P 0 end 0.01 @636.59
+16:41:19 +705.6 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:21 +707.6 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:23 +709.7 LOG T 326 3.963 players=24 cities=20 units=1119 pop=21 gold=23515 score=210
+16:41:23 +709.7 LOG P 0 begin (turn 328) @640.61
+16:41:23 +709.7 LOG P 0 end 0.01 @640.62
+16:41:23 +709.7 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:25 +711.8 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:27 +713.8 LOG T 327 4.116 players=24 cities=20 units=1123 pop=21 gold=23516 score=211
+16:41:27 +713.8 LOG P 0 begin (turn 329) @644.78
+16:41:27 +713.8 LOG P 0 end 0.01 @644.79
+16:41:27 +713.8 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:30 +715.9 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:32 +718.0 LOG T 328 4.316 players=24 cities=20 units=1129 pop=21 gold=23293 score=212
+16:41:32 +718.0 LOG P 0 begin (turn 330) @649.09
+16:41:32 +718.0 LOG P 0 end 0.01 @649.10
+16:41:32 +718.0 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:34 +720.0 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:36 +722.1 LOG T 329 3.767 players=24 cities=20 units=1127 pop=21 gold=23296 score=212
+16:41:36 +722.1 LOG P 0 begin (turn 331) @652.95
+16:41:36 +722.1 LOG P 0 end 0.01 @652.96
+16:41:36 +722.1 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:38 +724.2 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:40 +726.2 LOG T 330 4.591 players=24 cities=20 units=1124 pop=21 gold=23299 score=212
+16:41:40 +726.2 LOG P 0 begin (turn 332) @657.65
+16:41:40 +726.2 LOG P 0 end 0.01 @657.66
+16:41:40 +726.2 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:42 +728.3 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:44 +730.3 LOG T 331 4.078 players=24 cities=20 units=1129 pop=21 gold=23302 score=212
+16:41:44 +730.3 LOG P 0 begin (turn 333) @661.75
+16:41:44 +730.3 LOG P 0 end 0.01 @661.77
+16:41:44 +730.3 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:46 +732.4 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:48 +734.5 LOG T 332 3.628 players=24 cities=20 units=1129 pop=21 gold=23281 score=212
+16:41:48 +734.5 LOG P 0 begin (turn 334) @665.46
+16:41:48 +734.5 LOG P 0 end 0.01 @665.47
+16:41:48 +734.5 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:50 +736.5 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:52 +738.6 LOG T 333 4.004 players=24 cities=20 units=1131 pop=21 gold=23260 score=212
+16:41:52 +738.6 LOG P 0 begin (turn 335) @669.54
+16:41:52 +738.6 LOG P 0 end 0.01 @669.55
+16:41:52 +738.6 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:54 +740.7 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:56 +742.7 LOG T 334 3.758 players=24 cities=20 units=1127 pop=21 gold=23264 score=212
+16:41:56 +742.7 LOG P 0 begin (turn 336) @673.33
+16:41:56 +742.7 LOG P 0 end 0.02 @673.35
+16:41:56 +742.7 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:41:58 +744.8 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:00 +746.8 LOG T 335 4.535 players=24 cities=20 units=1132 pop=21 gold=23268 score=213
+16:42:00 +746.8 LOG P 0 begin (turn 337) @677.88
+16:42:00 +746.8 LOG P 0 end 0.01 @677.90
+16:42:00 +746.8 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:03 +748.9 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:05 +751.0 LOG T 336 3.843 players=24 cities=20 units=1132 pop=21 gold=23271 score=213
+16:42:05 +751.0 LOG P 0 begin (turn 338) @681.79
+16:42:05 +751.0 LOG P 0 end 0.01 @681.80
+16:42:05 +751.0 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:07 +753.0 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:09 +755.1 LOG T 337 4.362 players=24 cities=20 units=1137 pop=21 gold=23274 score=214
+16:42:09 +755.1 LOG P 0 begin (turn 339) @686.23
+16:42:09 +755.1 LOG P 0 end 0.03 @686.26
+16:42:09 +755.1 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:11 +757.2 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:13 +759.2 LOG T 338 4.287 players=24 cities=20 units=1137 pop=21 gold=23252 score=214
+16:42:13 +759.2 LOG P 0 begin (turn 340) @690.56
+16:42:13 +759.2 LOG P 0 end 0.01 @690.57
+16:42:13 +759.2 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:15 +761.3 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:17 +763.3 LOG T 339 4.175 players=24 cities=20 units=1132 pop=22 gold=22976 score=219
+16:42:17 +763.3 LOG P 0 begin (turn 341) @694.79
+16:42:17 +763.3 LOG P 0 end 0.05 @694.84
+16:42:17 +763.3 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:19 +765.4 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:21 +767.5 LOG T 340 3.845 players=24 cities=20 units=1136 pop=22 gold=22953 score=219
+16:42:21 +767.5 LOG P 0 begin (turn 342) @698.65
+16:42:21 +767.5 LOG P 0 end 0.07 @698.71
+16:42:21 +767.5 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:23 +769.5 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:25 +771.6 LOG T 341 4.343 players=24 cities=20 units=1138 pop=22 gold=22955 score=219
+16:42:25 +771.6 LOG P 0 begin (turn 343) @703.13
+16:42:25 +771.6 LOG P 0 end 0.01 @703.15
+16:42:25 +771.6 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:27 +773.6 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:29 +775.7 LOG T 342 3.514 players=24 cities=20 units=1139 pop=22 gold=22957 score=219
+16:42:29 +775.7 LOG P 0 begin (turn 344) @706.68
+16:42:29 +775.7 LOG P 0 end 0.63 @707.31
+16:42:29 +775.7 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:31 +777.8 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:33 +779.8 LOG T 343 4.886 players=24 cities=20 units=1145 pop=22 gold=22959 score=220
+16:42:33 +779.8 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:35 +781.9 LOG P 0 begin (turn 345) @711.61
+16:42:35 +781.9 LOG P 0 end 0.07 @711.68
+16:42:36 +781.9 ws 1418 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:38 +784.0 LOG T 344 4.361 players=24 cities=20 units=1146 pop=22 gold=22937 score=220
+16:42:38 +784.0 ws 1418 private 1383 virtual 3059 largest-free 970 free 1036
+16:42:40 +786.0 LOG P 0 begin (turn 346) @716.15
+16:42:40 +786.0 LOG P 0 end 0.01 @716.16
+16:42:40 +786.0 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:42 +788.1 LOG T 345 4.252 players=24 cities=20 units=1146 pop=22 gold=22915 score=220
+16:42:42 +788.1 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:44 +790.2 LOG P 0 begin (turn 347) @720.44
+16:42:44 +790.2 LOG P 0 end 0.01 @720.45
+16:42:44 +790.2 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:46 +792.2 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:48 +794.3 LOG T 346 4.200 players=24 cities=20 units=1148 pop=22 gold=22893 score=220
+16:42:48 +794.3 LOG P 0 begin (turn 348) @724.65
+16:42:48 +794.3 LOG P 0 end 0.01 @724.66
+16:42:48 +794.3 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:50 +796.3 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:52 +798.4 LOG T 347 4.115 players=24 cities=20 units=1146 pop=22 gold=22870 score=220
+16:42:52 +798.4 LOG P 0 begin (turn 349) @728.81
+16:42:52 +798.4 LOG P 0 end 0.01 @728.82
+16:42:52 +798.4 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:54 +800.4 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:56 +802.5 LOG T 348 4.419 players=24 cities=20 units=1146 pop=22 gold=22872 score=221
+16:42:56 +802.5 LOG P 0 begin (turn 350) @733.41
+16:42:56 +802.5 LOG P 0 end 0.01 @733.43
+16:42:56 +802.5 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:42:58 +804.6 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:43:00 +806.6 LOG T 349 4.713 players=24 cities=20 units=1153 pop=22 gold=22849 score=221
+16:43:00 +806.6 LOG P 0 begin (turn 351) @738.12
+16:43:00 +806.6 LOG P 0 end 0.01 @738.13
+16:43:00 +806.6 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:43:02 +808.7 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:43:04 +810.8 LOG T 350 4.450 players=24 cities=20 units=1146 pop=22 gold=22850 score=222
+16:43:04 +810.8 ws 1421 private 1387 virtual 3061 largest-free 970 free 1034
+16:43:06 +812.8 LOG P 0 begin (turn 352) @742.65
+16:43:06 +812.8 LOG P 0 end 0.08 @742.72
+16:43:06 +812.8 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:43:09 +814.9 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:43:11 +817.0 LOG T 351 5.381 players=24 cities=20 units=1142 pop=22 gold=22825 score=222
+16:43:11 +817.0 LOG P 0 begin (turn 353) @748.12
+16:43:11 +817.0 LOG P 0 end 0.01 @748.13
+16:43:11 +817.0 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:43:13 +819.0 ws 1419 private 1384 virtual 3060 largest-free 970 free 1035
+16:43:15 +821.1 LOG T 352 4.800 players=24 cities=20 units=1143 pop=22 gold=22825 score=223
+16:43:15 +821.1 ws 1421 private 1387 virtual 3061 largest-free 970 free 1034
+16:43:17 +823.2 LOG P 0 begin (turn 354) @752.98
+16:43:17 +823.2 LOG P 0 end 0.01 @752.99
+16:43:17 +823.2 ws 1419 private 1385 virtual 3060 largest-free 970 free 1035
+16:43:19 +825.2 ws 1419 private 1385 virtual 3060 largest-free 970 free 1035
+16:43:21 +827.3 LOG T 353 4.955 players=24 cities=20 units=1147 pop=22 gold=22825 score=223
+16:43:21 +827.3 LOG P 0 begin (turn 355) @758.08
+16:43:21 +827.3 LOG P 0 end 0.05 @758.13
+16:43:21 +827.3 ws 1421 private 1386 virtual 3060 largest-free 970 free 1035
+16:43:23 +829.3 ws 1421 private 1386 virtual 3060 largest-free 970 free 1035
+16:43:25 +831.4 LOG T 354 5.045 players=24 cities=20 units=1151 pop=22 gold=22800 score=224
+16:43:25 +831.4 ws 1421 private 1386 virtual 3060 largest-free 970 free 1035
+16:43:27 +833.5 LOG P 0 begin (turn 356) @763.16
+16:43:27 +833.5 LOG P 0 end 0.01 @763.17
+16:43:27 +833.5 ws 1421 private 1386 virtual 3060 largest-free 970 free 1035
+16:43:29 +835.5 ws 1421 private 1386 virtual 3060 largest-free 970 free 1035
+16:43:31 +837.6 LOG T 355 5.153 players=24 cities=20 units=1154 pop=22 gold=22600 score=224
+16:43:31 +837.6 LOG P 0 begin (turn 357) @768.33
+16:43:31 +837.6 LOG P 0 end 0.70 @769.03
+16:43:31 +837.6 ws 1421 private 1386 virtual 3060 largest-free 970 free 1035
+16:43:33 +839.7 ws 1421 private 1386 virtual 3060 largest-free 970 free 1035
+16:43:35 +841.7 LOG T 356 5.069 players=24 cities=20 units=1155 pop=22 gold=22575 score=224
+16:43:35 +841.7 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:43:37 +843.8 LOG P 0 begin (turn 358) @773.55
+16:43:37 +843.8 LOG P 0 end 0.06 @773.60
+16:43:37 +843.8 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:43:39 +845.8 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:43:41 +847.9 LOG T 357 4.978 players=24 cities=20 units=1158 pop=22 gold=22550 score=224
+16:43:41 +847.9 LOG P 0 begin (turn 359) @778.70
+16:43:41 +847.9 LOG P 0 end 0.01 @778.71
+16:43:42 +847.9 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:43:44 +850.0 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:43:46 +852.1 LOG T 358 5.147 players=24 cities=20 units=1167 pop=23 gold=22526 score=228
+16:43:46 +852.1 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:43:48 +854.1 LOG P 0 begin (turn 360) @783.84
+16:43:48 +854.1 LOG P 0 end 0.01 @783.86
+16:43:48 +854.1 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:43:50 +856.2 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:43:52 +858.2 LOG T 359 4.577 players=24 cities=20 units=1166 pop=23 gold=22527 score=228
+16:43:52 +858.2 LOG P 0 begin (turn 361) @788.50
+16:43:52 +858.2 LOG P 0 end 0.01 @788.51
+16:43:52 +858.2 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:43:54 +860.3 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:43:56 +862.4 LOG T 360 4.781 players=24 cities=20 units=1165 pop=23 gold=22503 score=230
+16:43:56 +862.4 LOG P 0 begin (turn 362) @793.35
+16:43:56 +862.4 LOG P 0 end 0.01 @793.36
+16:43:56 +862.4 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:43:58 +864.4 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:00 +866.5 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:02 +868.6 LOG T 361 5.363 players=24 cities=20 units=1163 pop=23 gold=22479 score=231
+16:44:02 +868.6 LOG P 0 begin (turn 363) @798.83
+16:44:02 +868.6 LOG P 0 end 0.01 @798.84
+16:44:02 +868.6 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:04 +870.6 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:06 +872.7 LOG T 362 5.510 players=24 cities=20 units=1167 pop=23 gold=22480 score=232
+16:44:06 +872.7 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:08 +874.8 LOG P 0 begin (turn 364) @804.45
+16:44:08 +874.8 LOG P 0 end 0.01 @804.46
+16:44:08 +874.8 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:10 +876.8 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:12 +878.9 LOG T 363 5.603 players=24 cities=20 units=1168 pop=23 gold=22431 score=233
+16:44:12 +878.9 LOG P 0 begin (turn 365) @810.05
+16:44:12 +878.9 LOG P 0 end 0.01 @810.06
+16:44:12 +878.9 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:15 +880.9 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:17 +883.0 LOG T 364 3.716 players=24 cities=20 units=1166 pop=23 gold=22407 score=234
+16:44:17 +883.0 LOG P 0 begin (turn 366) @813.94
+16:44:17 +883.0 LOG P 0 end 0.01 @813.96
+16:44:17 +883.0 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:19 +885.1 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:21 +887.1 LOG T 365 4.011 players=24 cities=20 units=1168 pop=23 gold=22383 score=234
+16:44:21 +887.1 LOG P 0 begin (turn 367) @818.01
+16:44:21 +887.1 LOG P 0 end 0.01 @818.02
+16:44:21 +887.1 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:23 +889.2 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:25 +891.2 LOG T 366 4.744 players=24 cities=20 units=1160 pop=23 gold=22359 score=234
+16:44:25 +891.2 LOG P 0 begin (turn 368) @822.88
+16:44:25 +891.2 LOG P 0 end 0.01 @822.89
+16:44:25 +891.2 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:27 +893.3 ws 1421 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:29 +895.4 LOG T 367 4.422 players=24 cities=20 units=1159 pop=23 gold=22359 score=235
+16:44:29 +895.4 ws 1423 private 1389 virtual 3062 largest-free 970 free 1033
+16:44:31 +897.4 LOG P 0 begin (turn 369) @827.34
+16:44:31 +897.4 LOG P 0 end 0.01 @827.35
+16:44:31 +897.4 ws 1422 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:33 +899.5 ws 1422 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:35 +901.5 LOG T 368 4.414 players=24 cities=20 units=1159 pop=23 gold=22359 score=235
+16:44:35 +901.5 LOG P 0 begin (turn 370) @831.87
+16:44:35 +901.5 LOG P 0 end 0.02 @831.88
+16:44:35 +901.5 ws 1422 private 1387 virtual 3060 largest-free 970 free 1035
+16:44:37 +903.6 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:44:39 +905.7 LOG T 369 4.958 players=24 cities=20 units=1158 pop=23 gold=22334 score=235
+16:44:39 +905.7 LOG P 0 begin (turn 371) @836.93
+16:44:39 +905.7 LOG P 0 end 0.01 @836.95
+16:44:39 +905.7 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:44:41 +907.7 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:44:43 +909.8 LOG T 370 4.625 players=24 cities=20 units=1161 pop=23 gold=22094 score=236
+16:44:43 +909.8 ws 1425 private 1391 virtual 3061 largest-free 970 free 1034
+16:44:45 +911.9 LOG P 0 begin (turn 372) @841.66
+16:44:45 +911.9 LOG P 0 end 0.01 @841.67
+16:44:45 +911.9 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:44:48 +913.9 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:44:50 +916.0 LOG T 371 4.904 players=24 cities=20 units=1161 pop=23 gold=22094 score=236
+16:44:50 +916.0 LOG P 0 begin (turn 373) @846.64
+16:44:50 +916.0 LOG P 0 end 0.01 @846.65
+16:44:50 +916.0 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:44:52 +918.0 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:44:54 +920.1 LOG T 372 5.057 players=24 cities=20 units=1161 pop=23 gold=22093 score=236
+16:44:54 +920.1 LOG P 0 begin (turn 374) @851.78
+16:44:54 +920.1 LOG P 0 end 0.01 @851.80
+16:44:54 +920.1 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:44:56 +922.2 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:44:58 +924.2 LOG T 373 4.141 players=24 cities=20 units=1165 pop=23 gold=22067 score=236
+16:44:58 +924.2 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:00 +926.3 LOG P 0 begin (turn 375) @855.98
+16:45:00 +926.3 LOG P 0 end 0.01 @856.00
+16:45:00 +926.3 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:02 +928.3 LOG T 374 4.135 players=24 cities=20 units=1164 pop=23 gold=22066 score=236
+16:45:02 +928.3 ws 1424 private 1389 virtual 3061 largest-free 970 free 1034
+16:45:04 +930.4 LOG P 0 begin (turn 376) @860.23
+16:45:04 +930.4 LOG P 0 end 0.06 @860.29
+16:45:04 +930.4 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:06 +932.5 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:08 +934.6 LOG T 375 5.035 players=24 cities=20 units=1166 pop=23 gold=22065 score=237
+16:45:08 +934.6 LOG P 0 begin (turn 377) @865.34
+16:45:08 +934.6 LOG P 0 end 0.02 @865.35
+16:45:08 +934.6 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:10 +936.6 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:12 +938.7 LOG T 376 4.544 players=24 cities=20 units=1169 pop=23 gold=22064 score=238
+16:45:12 +938.7 LOG P 0 begin (turn 378) @869.94
+16:45:12 +938.7 LOG P 0 end 0.01 @869.96
+16:45:12 +938.7 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:14 +940.7 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:16 +942.8 LOG T 377 3.647 players=24 cities=20 units=1170 pop=23 gold=22063 score=238
+16:45:16 +942.8 LOG P 0 begin (turn 379) @873.63
+16:45:16 +942.8 LOG P 0 end 0.01 @873.64
+16:45:16 +942.8 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:18 +944.9 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:20 +946.9 LOG T 378 3.596 players=24 cities=20 units=1168 pop=23 gold=22037 score=239
+16:45:20 +946.9 LOG P 0 begin (turn 380) @877.29
+16:45:20 +946.9 LOG P 0 end 0.01 @877.30
+16:45:21 +946.9 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:23 +949.0 LOG T 379 3.620 players=24 cities=20 units=1163 pop=23 gold=22011 score=239
+16:45:23 +949.0 ws 1425 private 1391 virtual 3062 largest-free 970 free 1033
+16:45:25 +951.1 LOG P 0 begin (turn 381) @880.96
+16:45:25 +951.1 LOG P 0 end 0.01 @880.97
+16:45:25 +951.1 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:27 +953.1 LOG T 380 4.222 players=24 cities=20 units=1163 pop=25 gold=22010 score=246
+16:45:27 +953.1 ws 1422 private 1387 virtual 3058 largest-free 970 free 1037
+16:45:29 +955.2 LOG P 0 begin (turn 382) @885.28
+16:45:29 +955.2 LOG P 0 end 0.01 @885.29
+16:45:29 +955.2 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:31 +957.2 LOG T 381 4.141 players=24 cities=20 units=1160 pop=25 gold=22009 score=247
+16:45:31 +957.2 ws 1422 private 1387 virtual 3058 largest-free 970 free 1037
+16:45:33 +959.3 LOG P 0 begin (turn 383) @889.44
+16:45:33 +959.3 LOG P 0 end 0.01 @889.45
+16:45:33 +959.3 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:35 +961.4 LOG T 382 3.672 players=24 cities=20 units=1160 pop=25 gold=22008 score=247
+16:45:35 +961.4 ws 1424 private 1389 virtual 3061 largest-free 970 free 1034
+16:45:37 +963.4 LOG P 0 begin (turn 384) @893.24
+16:45:37 +963.4 LOG P 0 end 0.02 @893.26
+16:45:37 +963.4 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:39 +965.5 LOG T 383 3.603 players=24 cities=20 units=1161 pop=25 gold=22007 score=247
+16:45:39 +965.5 LOG P 0 begin (turn 385) @896.85
+16:45:39 +965.5 LOG P 0 end 0.01 @896.87
+16:45:39 +965.5 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:41 +967.6 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:43 +969.6 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:45 +971.7 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:47 +973.8 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:49 +975.8 LOG T 384 10.372 players=24 cities=20 units=1152 pop=25 gold=22006 score=248
+16:45:49 +975.8 LOG P 0 begin (turn 386) @907.37
+16:45:49 +975.8 LOG P 0 end 0.03 @907.40
+16:45:49 +975.8 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:51 +977.9 ws 1423 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:53 +979.9 LOG T 385 3.105 players=24 cities=20 units=1150 pop=25 gold=21740 score=248
+16:45:53 +979.9 LOG P 0 begin (turn 387) @910.52
+16:45:53 +979.9 LOG P 0 end 0.04 @910.56
+16:45:54 +979.9 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:56 +982.0 LOG T 386 2.926 players=24 cities=20 units=1149 pop=26 gold=21499 score=251
+16:45:56 +982.0 LOG P 0 begin (turn 388) @913.55
+16:45:56 +982.0 LOG P 0 end 0.09 @913.65
+16:45:56 +982.0 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:45:58 +984.1 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:46:00 +986.1 LOG T 387 3.195 players=24 cities=20 units=1152 pop=26 gold=21159 score=252
+16:46:00 +986.1 LOG P 0 begin (turn 389) @916.74
+16:46:00 +986.1 LOG P 0 end 0.01 @916.76
+16:46:00 +986.1 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:46:02 +988.2 LOG T 388 2.961 players=24 cities=20 units=1152 pop=26 gold=21103 score=252
+16:46:02 +988.2 LOG P 0 begin (turn 390) @919.73
+16:46:02 +988.2 LOG P 0 end 0.01 @919.75
+16:46:02 +988.2 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:46:04 +990.2 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:46:06 +992.3 LOG T 389 3.237 players=24 cities=20 units=1149 pop=26 gold=21101 score=253
+16:46:06 +992.3 LOG P 0 begin (turn 391) @923.03
+16:46:06 +992.3 LOG P 0 end 0.01 @923.05
+16:46:06 +992.3 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:46:08 +994.4 LOG T 390 3.345 players=24 cities=20 units=1144 pop=26 gold=21075 score=253
+16:46:08 +994.4 ws 1423 private 1389 virtual 3061 largest-free 970 free 1034
+16:46:10 +996.4 LOG P 0 begin (turn 392) @926.49
+16:46:10 +996.4 LOG P 0 end 0.07 @926.56
+16:46:10 +996.4 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:46:12 +998.5 LOG T 391 3.073 players=24 cities=20 units=1142 pop=26 gold=21050 score=254
+16:46:12 +998.5 LOG P 0 begin (turn 393) @929.60
+16:46:12 +998.5 LOG P 0 end 0.01 @929.61
+16:46:12 +998.5 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:46:14 +1000.6 LOG T 392 3.111 players=24 cities=20 units=1142 pop=26 gold=21050 score=255
+16:46:14 +1000.6 ws 1422 private 1387 virtual 3058 largest-free 970 free 1037
+16:46:16 +1002.6 LOG P 0 begin (turn 394) @932.86
+16:46:16 +1002.6 LOG P 0 end 0.01 @932.87
+16:46:16 +1002.6 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:46:18 +1004.7 LOG T 393 3.157 players=24 cities=20 units=1146 pop=26 gold=21000 score=256
+16:46:18 +1004.7 LOG P 0 begin (turn 395) @936.00
+16:46:18 +1004.7 LOG P 0 end 0.01 @936.01
+16:46:18 +1004.7 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:46:20 +1006.8 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:46:22 +1008.8 LOG T 394 3.353 players=24 cities=20 units=1145 pop=26 gold=20975 score=256
+16:46:22 +1008.8 LOG P 0 begin (turn 396) @939.44
+16:46:22 +1008.8 LOG P 0 end 0.01 @939.46
+16:46:22 +1008.8 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:46:24 +1010.9 LOG T 395 2.883 players=24 cities=21 units=1151 pop=26 gold=20975 score=256
+16:46:24 +1010.9 LOG P 0 begin (turn 397) @942.34
+16:46:24 +1010.9 LOG P 0 end 0.06 @942.41
+16:46:24 +1010.9 ws 1424 private 1388 virtual 3060 largest-free 970 free 1035
+16:46:26 +1012.9 LOG T 396 2.755 players=24 cities=21 units=1150 pop=26 gold=20975 score=256
+16:46:27 +1012.9 ws 1422 private 1387 virtual 3058 largest-free 970 free 1037
+16:46:29 +1015.0 LOG P 0 begin (turn 398) @945.18
+16:46:29 +1015.0 LOG P 0 end 0.01 @945.20
+16:46:29 +1015.0 ws 1424 private 1389 virtual 3060 largest-free 970 free 1035
+16:46:31 +1017.1 LOG T 397 2.691 players=24 cities=21 units=1152 pop=26 gold=20950 score=256
+16:46:31 +1017.1 LOG P 0 begin (turn 399) @947.91
+16:46:31 +1017.1 LOG P 0 end 0.01 @947.93
+16:46:31 +1017.1 ws 1424 private 1389 virtual 3060 largest-free 970 free 1035
+16:46:33 +1019.1 LOG T 398 2.851 players=24 cities=21 units=1157 pop=26 gold=20950 score=257
+16:46:33 +1019.1 LOG P 0 begin (turn 400) @950.85
+16:46:33 +1019.1 ws 1424 private 1389 virtual 3060 largest-free 970 free 1035
+16:46:35 +1021.2 LOG P 0 end 0.01 @950.86
+16:46:35 +1021.2 ws 1424 private 1389 virtual 3060 largest-free 970 free 1035
+16:46:37 +1023.3 LOG T 399 2.930 players=24 cities=21 units=1155 pop=26 gold=20950 score=257
+16:46:37 +1023.3 LOG P 0 begin (turn 401) @953.81
+16:46:37 +1023.3 LOG P 0 end 0.01 @953.82
+16:46:37 +1023.3 ws 1424 private 1389 virtual 3060 largest-free 970 free 1035
+16:46:39 +1025.3 LOG T 400 2.663 players=24 cities=21 units=1151 pop=26 gold=20926 score=257
+16:46:39 +1025.3 LOG P 0 begin (turn 402) @956.53
+16:46:39 +1025.3 LOG P 0 end 0.01 @956.55
+16:46:39 +1025.3 ws 1425 private 1390 virtual 3060 largest-free 970 free 1035
+16:46:41 +1027.4 ws 1425 private 1390 virtual 3060 largest-free 970 free 1035
+16:46:43 +1029.5 LOG T 401 3.123 players=24 cities=21 units=1152 pop=26 gold=20877 score=257
+16:46:43 +1029.5 LOG P 0 begin (turn 403) @959.78
+16:46:43 +1029.5 LOG P 0 end 0.01 @959.79
+16:46:43 +1029.5 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:46:45 +1031.5 LOG T 402 3.306 players=24 cities=21 units=1157 pop=27 gold=20854 score=261
+16:46:45 +1031.5 LOG P 0 begin (turn 404) @963.18
+16:46:45 +1031.5 LOG P 0 end 0.01 @963.20
+16:46:45 +1031.5 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:46:47 +1033.6 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:46:49 +1035.6 LOG T 403 3.051 players=24 cities=21 units=1166 pop=28 gold=20831 score=264
+16:46:49 +1035.6 LOG P 0 begin (turn 405) @966.28
+16:46:49 +1035.6 LOG P 0 end 0.01 @966.29
+16:46:49 +1035.6 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:46:51 +1037.7 LOG T 404 2.778 players=24 cities=21 units=1165 pop=28 gold=20808 score=265
+16:46:51 +1037.7 LOG P 0 begin (turn 406) @969.08
+16:46:51 +1037.7 LOG P 0 end 0.01 @969.09
+16:46:51 +1037.7 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:46:53 +1039.8 LOG T 405 2.619 players=24 cities=21 units=1165 pop=28 gold=20561 score=265
+16:46:53 +1039.8 ws 1427 private 1392 virtual 3078 largest-free 954 free 1017
+16:46:55 +1041.8 LOG P 0 begin (turn 407) @971.77
+16:46:55 +1041.8 LOG P 0 end 0.01 @971.78
+16:46:55 +1041.8 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:46:57 +1043.9 LOG T 406 3.497 players=24 cities=21 units=1172 pop=28 gold=20564 score=265
+16:46:57 +1043.9 LOG P 0 begin (turn 408) @975.24
+16:46:57 +1043.9 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:46:59 +1046.0 LOG P 0 end 0.64 @975.88
+16:47:00 +1046.0 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:02 +1048.0 LOG T 407 3.141 players=24 cities=21 units=1169 pop=28 gold=20543 score=265
+16:47:02 +1048.0 LOG P 0 begin (turn 409) @978.47
+16:47:02 +1048.0 LOG P 0 end 0.06 @978.53
+16:47:02 +1048.0 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:04 +1050.1 LOG T 408 2.908 players=24 cities=21 units=1170 pop=28 gold=20472 score=265
+16:47:04 +1050.1 LOG P 0 begin (turn 410) @981.45
+16:47:04 +1050.1 LOG P 0 end 0.01 @981.46
+16:47:04 +1050.1 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:06 +1052.1 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:08 +1054.2 LOG T 409 3.000 players=24 cities=21 units=1162 pop=28 gold=20476 score=265
+16:47:08 +1054.2 LOG P 0 begin (turn 411) @984.57
+16:47:08 +1054.2 LOG P 0 end 0.01 @984.58
+16:47:08 +1054.2 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:10 +1056.3 LOG T 410 3.888 players=24 cities=21 units=1158 pop=28 gold=20405 score=267
+16:47:10 +1056.3 ws 1424 private 1389 virtual 3074 largest-free 954 free 1021
+16:47:12 +1058.3 LOG P 0 begin (turn 412) @988.46
+16:47:12 +1058.3 LOG P 0 end 0.01 @988.47
+16:47:12 +1058.3 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:14 +1060.4 LOG T 411 3.718 players=24 cities=21 units=1161 pop=28 gold=20409 score=267
+16:47:14 +1060.4 ws 1428 private 1392 virtual 3078 largest-free 954 free 1017
+16:47:16 +1062.5 LOG P 0 begin (turn 413) @992.30
+16:47:16 +1062.5 LOG P 0 end 0.01 @992.32
+16:47:16 +1062.5 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:18 +1064.5 LOG T 412 3.208 players=24 cities=21 units=1157 pop=28 gold=20414 score=267
+16:47:18 +1064.5 LOG P 0 begin (turn 414) @995.50
+16:47:18 +1064.5 LOG P 0 end 0.06 @995.56
+16:47:18 +1064.5 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:20 +1066.6 LOG T 413 2.943 players=24 cities=21 units=1154 pop=28 gold=20419 score=267
+16:47:20 +1066.6 ws 1427 private 1392 virtual 3078 largest-free 954 free 1017
+16:47:22 +1068.7 LOG P 0 begin (turn 415) @998.56
+16:47:22 +1068.7 LOG P 0 end 0.01 @998.57
+16:47:22 +1068.7 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:24 +1070.7 LOG T 414 3.698 players=24 cities=21 units=1154 pop=28 gold=20424 score=267
+16:47:24 +1070.7 LOG P 0 begin (turn 416) @1002.39
+16:47:24 +1070.7 LOG P 0 end 0.01 @1002.40
+16:47:24 +1070.7 ws 1425 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:26 +1072.8 ws 1425 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:28 +1074.8 LOG T 415 3.635 players=24 cities=21 units=1157 pop=28 gold=20179 score=268
+16:47:28 +1074.8 LOG P 0 begin (turn 417) @1005.97
+16:47:28 +1074.8 LOG P 0 end 0.01 @1005.98
+16:47:28 +1074.8 ws 1425 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:31 +1076.9 ws 1425 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:33 +1079.0 LOG T 416 3.369 players=24 cities=21 units=1160 pop=28 gold=20133 score=269
+16:47:33 +1079.0 LOG P 0 begin (turn 418) @1009.39
+16:47:33 +1079.0 LOG P 0 end 0.01 @1009.40
+16:47:33 +1079.0 ws 1425 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:35 +1081.0 LOG T 417 3.680 players=24 cities=21 units=1155 pop=28 gold=20137 score=269
+16:47:35 +1081.0 ws 1425 private 1390 virtual 3076 largest-free 954 free 1018
+16:47:37 +1083.1 LOG P 0 begin (turn 419) @1013.24
+16:47:37 +1083.1 LOG P 0 end 0.07 @1013.32
+16:47:37 +1083.1 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:39 +1085.2 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:41 +1087.3 LOG T 418 4.534 players=24 cities=21 units=1163 pop=28 gold=20141 score=269
+16:47:41 +1087.3 LOG P 0 begin (turn 420) @1017.77
+16:47:41 +1087.3 LOG P 0 end 0.01 @1017.78
+16:47:41 +1087.3 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:43 +1089.3 LOG T 419 3.717 players=24 cities=21 units=1161 pop=28 gold=20145 score=270
+16:47:43 +1089.3 ws 1424 private 1389 virtual 3074 largest-free 954 free 1021
+16:47:45 +1091.4 LOG P 0 begin (turn 421) @1021.56
+16:47:45 +1091.4 LOG P 0 end 0.01 @1021.57
+16:47:45 +1091.4 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:47 +1093.4 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:49 +1095.5 LOG T 420 4.172 players=24 cities=21 units=1157 pop=28 gold=20149 score=270
+16:47:49 +1095.5 LOG P 0 begin (turn 422) @1025.82
+16:47:49 +1095.5 LOG P 0 end 0.02 @1025.85
+16:47:49 +1095.5 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:51 +1097.6 LOG T 421 3.325 players=24 cities=21 units=1155 pop=28 gold=20153 score=270
+16:47:51 +1097.6 LOG P 0 begin (turn 423) @1029.16
+16:47:51 +1097.6 LOG P 0 end 0.01 @1029.17
+16:47:51 +1097.6 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:53 +1099.6 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:55 +1101.7 LOG T 422 2.999 players=24 cities=21 units=1157 pop=28 gold=20157 score=270
+16:47:55 +1101.7 LOG P 0 begin (turn 424) @1032.23
+16:47:55 +1101.7 LOG P 0 end 0.01 @1032.24
+16:47:55 +1101.7 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:47:57 +1103.8 LOG T 423 3.324 players=24 cities=21 units=1153 pop=28 gold=20136 score=270
+16:47:57 +1103.8 ws 1428 private 1393 virtual 3076 largest-free 954 free 1019
+16:47:59 +1105.8 LOG P 0 begin (turn 425) @1035.66
+16:47:59 +1105.8 LOG P 0 end 0.02 @1035.68
+16:47:59 +1105.8 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:48:01 +1107.9 LOG T 424 3.725 players=24 cities=21 units=1156 pop=28 gold=20115 score=271
+16:48:01 +1107.9 LOG P 0 begin (turn 426) @1039.38
+16:48:01 +1107.9 LOG P 0 end 0.01 @1039.39
+16:48:01 +1107.9 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:48:04 +1109.9 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:48:06 +1112.0 LOG T 425 3.175 players=24 cities=21 units=1162 pop=28 gold=20118 score=271
+16:48:06 +1112.0 LOG P 0 begin (turn 427) @1042.60
+16:48:06 +1112.0 LOG P 0 end 0.01 @1042.61
+16:48:06 +1112.0 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:48:08 +1114.1 LOG T 426 3.501 players=24 cities=21 units=1163 pop=28 gold=20121 score=274
+16:48:08 +1114.1 ws 1426 private 1390 virtual 3077 largest-free 954 free 1018
+16:48:10 +1116.2 LOG P 0 begin (turn 428) @1046.20
+16:48:10 +1116.2 LOG P 0 end 0.01 @1046.21
+16:48:10 +1116.2 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:48:12 +1118.2 LOG T 427 3.486 players=24 cities=21 units=1161 pop=28 gold=20074 score=275
+16:48:12 +1118.2 LOG P 0 begin (turn 429) @1049.75
+16:48:12 +1118.2 LOG P 0 end 0.01 @1049.76
+16:48:12 +1118.2 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:48:14 +1120.3 ws 1426 private 1390 virtual 3076 largest-free 954 free 1019
+16:48:16 +1122.3 LOG T 428 3.580 players=24 cities=21 units=1164 pop=28 gold=20053 score=275
+16:48:16 +1122.3 LOG P 0 begin (turn 430) @1053.37
+16:48:16 +1122.3 LOG P 0 end 0.01 @1053.39
+16:48:16 +1122.3 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:18 +1124.4 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:20 +1126.5 LOG T 429 3.586 players=24 cities=21 units=1161 pop=28 gold=19882 score=275
+16:48:20 +1126.5 LOG P 0 begin (turn 431) @1057.07
+16:48:20 +1126.5 LOG P 0 end 0.02 @1057.09
+16:48:20 +1126.5 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:22 +1128.5 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:24 +1130.6 LOG T 430 3.839 players=24 cities=21 units=1162 pop=28 gold=19811 score=276
+16:48:24 +1130.6 LOG P 0 begin (turn 432) @1060.91
+16:48:24 +1130.6 LOG P 0 end 0.01 @1060.93
+16:48:24 +1130.6 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:26 +1132.7 LOG T 431 3.346 players=24 cities=21 units=1162 pop=29 gold=19576 score=279
+16:48:26 +1132.7 LOG P 0 begin (turn 433) @1064.35
+16:48:26 +1132.7 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:28 +1134.7 LOG P 0 end 0.64 @1064.99
+16:48:28 +1134.7 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:30 +1136.8 LOG T 432 4.553 players=24 cities=21 units=1162 pop=29 gold=19581 score=280
+16:48:30 +1136.8 ws 1425 private 1390 virtual 3075 largest-free 954 free 1020
+16:48:32 +1138.9 LOG P 0 begin (turn 434) @1068.91
+16:48:32 +1138.9 LOG P 0 end 0.03 @1068.93
+16:48:32 +1138.9 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:34 +1140.9 LOG T 433 3.743 players=24 cities=21 units=1158 pop=29 gold=19535 score=281
+16:48:35 +1140.9 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:37 +1143.0 LOG P 0 begin (turn 435) @1072.74
+16:48:37 +1143.0 LOG P 0 end 0.01 @1072.75
+16:48:37 +1143.0 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:39 +1145.1 LOG T 434 3.493 players=24 cities=21 units=1160 pop=30 gold=19514 score=284
+16:48:39 +1145.1 LOG P 0 begin (turn 436) @1076.28
+16:48:39 +1145.1 LOG P 0 end 0.01 @1076.29
+16:48:39 +1145.1 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:41 +1147.1 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:43 +1149.2 LOG T 435 3.468 players=24 cities=21 units=1160 pop=30 gold=19518 score=285
+16:48:43 +1149.2 LOG P 0 begin (turn 437) @1079.88
+16:48:43 +1149.2 LOG P 0 end 0.01 @1079.89
+16:48:43 +1149.2 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:45 +1151.3 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:47 +1153.3 LOG T 436 3.750 players=24 cities=21 units=1156 pop=30 gold=19497 score=285
+16:48:47 +1153.3 LOG P 0 begin (turn 438) @1083.71
+16:48:47 +1153.3 LOG P 0 end 0.01 @1083.72
+16:48:47 +1153.3 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:49 +1155.4 LOG T 437 3.584 players=24 cities=21 units=1155 pop=30 gold=19476 score=286
+16:48:49 +1155.4 ws 1428 private 1393 virtual 3076 largest-free 954 free 1019
+16:48:51 +1157.5 LOG P 0 begin (turn 439) @1087.28
+16:48:51 +1157.5 LOG P 0 end 0.06 @1087.34
+16:48:51 +1157.5 ws 1426 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:53 +1159.5 LOG T 438 3.541 players=24 cities=21 units=1158 pop=30 gold=19479 score=287
+16:48:53 +1159.5 LOG P 0 begin (turn 440) @1090.88
+16:48:53 +1159.5 LOG P 0 end 0.07 @1090.95
+16:48:53 +1159.5 ws 1427 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:55 +1161.6 ws 1427 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:57 +1163.7 LOG T 439 3.562 players=24 cities=21 units=1155 pop=30 gold=19482 score=287
+16:48:57 +1163.7 LOG P 0 begin (turn 441) @1094.52
+16:48:57 +1163.7 LOG P 0 end 0.01 @1094.53
+16:48:57 +1163.7 ws 1427 private 1391 virtual 3076 largest-free 954 free 1019
+16:48:59 +1165.7 LOG T 440 3.306 players=24 cities=21 units=1155 pop=30 gold=19485 score=287
+16:48:59 +1165.7 ws 1425 private 1390 virtual 3074 largest-free 954 free 1021
+16:49:01 +1167.8 LOG P 0 begin (turn 442) @1097.91
+16:49:01 +1167.8 LOG P 0 end 0.01 @1097.92
+16:49:01 +1167.8 ws 1427 private 1391 virtual 3076 largest-free 954 free 1019
+16:49:03 +1169.8 LOG T 441 3.411 players=24 cities=21 units=1153 pop=30 gold=19442 score=287
+16:49:03 +1169.8 LOG P 0 begin (turn 443) @1101.34
+16:49:03 +1169.8 LOG P 0 end 0.01 @1101.35
+16:49:03 +1169.8 ws 1427 private 1391 virtual 3076 largest-free 954 free 1019
+16:49:05 +1171.9 ws 1427 private 1391 virtual 3076 largest-free 954 free 1019
+16:49:08 +1174.0 LOG T 442 3.184 players=24 cities=21 units=1157 pop=30 gold=19450 score=288
+16:49:08 +1174.0 LOG P 0 begin (turn 444) @1104.57
+16:49:08 +1174.0 LOG P 0 end 0.01 @1104.59
+16:49:08 +1174.0 ws 1427 private 1391 virtual 3076 largest-free 954 free 1019
+16:49:10 +1176.0 LOG T 443 3.080 players=24 cities=21 units=1150 pop=30 gold=19218 score=288
+16:49:10 +1176.0 ws 1427 private 1391 virtual 3076 largest-free 954 free 1019
+16:49:12 +1178.1 LOG P 0 begin (turn 445) @1107.77
+16:49:12 +1178.1 LOG P 0 end 0.01 @1107.78
+16:49:12 +1178.1 ws 1427 private 1391 virtual 3076 largest-free 954 free 1019
+16:49:14 +1180.1 LOG T 444 3.305 players=24 cities=21 units=1157 pop=30 gold=19201 score=288
+16:49:14 +1180.1 LOG P 0 begin (turn 446) @1111.15
+16:49:14 +1180.1 LOG P 0 end 0.01 @1111.16
+16:49:14 +1180.1 ws 1427 private 1391 virtual 3076 largest-free 954 free 1019
+16:49:16 +1182.2 ws 1427 private 1391 virtual 3076 largest-free 954 free 1019
+16:49:18 +1184.3 LOG T 445 3.805 players=24 cities=21 units=1159 pop=30 gold=19210 score=290
+16:49:18 +1184.3 LOG P 0 begin (turn 447) @1114.97
+16:49:18 +1184.3 LOG P 0 end 0.02 @1115.00
+16:49:18 +1184.3 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:20 +1186.3 LOG T 446 2.813 players=24 cities=21 units=1155 pop=30 gold=19220 score=290
+16:49:20 +1186.3 LOG P 0 begin (turn 448) @1117.87
+16:49:20 +1186.3 LOG P 0 end 0.01 @1117.88
+16:49:20 +1186.3 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:22 +1188.4 LOG T 447 2.794 players=24 cities=21 units=1150 pop=30 gold=19205 score=290
+16:49:22 +1188.4 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:24 +1190.5 LOG P 0 begin (turn 449) @1120.68
+16:49:24 +1190.5 LOG P 0 end 0.01 @1120.69
+16:49:24 +1190.5 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:26 +1192.5 LOG T 448 3.520 players=24 cities=21 units=1148 pop=30 gold=19165 score=290
+16:49:26 +1192.5 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:28 +1194.6 LOG P 0 begin (turn 450) @1124.26
+16:49:28 +1194.6 LOG P 0 end 0.01 @1124.28
+16:49:28 +1194.6 LOG T 449 2.540 players=24 cities=21 units=1152 pop=30 gold=19174 score=291
+16:49:28 +1194.6 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:30 +1196.6 LOG P 0 begin (turn 451) @1126.89
+16:49:30 +1196.6 LOG P 0 end 0.01 @1126.90
+16:49:30 +1196.6 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:32 +1198.7 LOG T 450 2.737 players=24 cities=21 units=1157 pop=30 gold=19134 score=291
+16:49:32 +1198.7 LOG P 0 begin (turn 452) @1129.66
+16:49:32 +1198.7 LOG P 0 end 0.01 @1129.67
+16:49:32 +1198.7 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:34 +1200.8 LOG T 451 2.346 players=24 cities=21 units=1160 pop=30 gold=19144 score=291
+16:49:34 +1200.8 LOG P 0 begin (turn 453) @1132.12
+16:49:34 +1200.8 LOG P 0 end 0.01 @1132.13
+16:49:34 +1200.8 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:36 +1202.8 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:38 +1204.9 LOG T 452 3.346 players=24 cities=21 units=1159 pop=30 gold=19154 score=292
+16:49:38 +1204.9 LOG P 0 begin (turn 454) @1135.44
+16:49:38 +1204.9 LOG P 0 end 0.01 @1135.45
+16:49:38 +1204.9 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:40 +1206.9 LOG T 453 2.801 players=24 cities=21 units=1163 pop=30 gold=19114 score=292
+16:49:40 +1206.9 LOG P 0 begin (turn 455) @1138.37
+16:49:40 +1206.9 LOG P 0 end 0.01 @1138.38
+16:49:41 +1206.9 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:43 +1209.0 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:45 +1211.1 LOG T 454 3.574 players=24 cities=21 units=1166 pop=31 gold=19042 score=296
+16:49:45 +1211.1 LOG P 0 begin (turn 456) @1142.00
+16:49:45 +1211.1 LOG P 0 end 0.01 @1142.01
+16:49:45 +1211.1 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:47 +1213.1 LOG T 455 2.929 players=24 cities=21 units=1168 pop=31 gold=18904 score=296
+16:49:47 +1213.1 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:49 +1215.2 LOG P 0 begin (turn 457) @1144.97
+16:49:49 +1215.2 LOG P 0 end 0.01 @1144.98
+16:49:49 +1215.2 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:51 +1217.3 LOG T 456 2.726 players=24 cities=21 units=1164 pop=32 gold=18866 score=299
+16:49:51 +1217.3 LOG P 0 begin (turn 458) @1147.78
+16:49:51 +1217.3 LOG P 0 end 0.01 @1147.79
+16:49:51 +1217.3 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:53 +1219.3 LOG T 457 2.848 players=24 cities=21 units=1164 pop=32 gold=18853 score=299
+16:49:53 +1219.3 LOG P 0 begin (turn 459) @1150.64
+16:49:53 +1219.3 LOG P 0 end 0.01 @1150.65
+16:49:53 +1219.3 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:55 +1221.4 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:57 +1223.5 LOG T 458 3.008 players=24 cities=21 units=1164 pop=32 gold=18790 score=299
+16:49:57 +1223.5 LOG P 0 begin (turn 460) @1153.70
+16:49:57 +1223.5 LOG P 0 end 0.02 @1153.73
+16:49:57 +1223.5 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:49:59 +1225.5 LOG T 459 3.383 players=24 cities=21 units=1169 pop=32 gold=18802 score=300
+16:49:59 +1225.5 LOG P 0 begin (turn 461) @1157.17
+16:49:59 +1225.5 LOG P 0 end 0.01 @1157.19
+16:49:59 +1225.5 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:01 +1227.6 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:03 +1229.7 LOG T 460 3.159 players=24 cities=21 units=1169 pop=32 gold=18813 score=303
+16:50:03 +1229.7 LOG P 0 begin (turn 462) @1160.38
+16:50:03 +1229.7 LOG P 0 end 0.02 @1160.41
+16:50:03 +1229.7 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:05 +1231.7 LOG T 461 2.937 players=24 cities=21 units=1168 pop=32 gold=18824 score=303
+16:50:05 +1231.7 LOG P 0 begin (turn 463) @1163.39
+16:50:05 +1231.7 LOG P 0 end 0.01 @1163.40
+16:50:05 +1231.7 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:07 +1233.8 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:09 +1235.9 LOG T 462 2.958 players=24 cities=21 units=1176 pop=32 gold=18835 score=303
+16:50:09 +1235.9 LOG P 0 begin (turn 464) @1166.42
+16:50:09 +1235.9 LOG P 0 end 0.01 @1166.44
+16:50:09 +1235.9 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:11 +1237.9 LOG T 463 2.822 players=24 cities=21 units=1175 pop=32 gold=18846 score=305
+16:50:11 +1237.9 LOG P 0 begin (turn 465) @1169.24
+16:50:11 +1237.9 LOG P 0 end 0.08 @1169.32
+16:50:12 +1237.9 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:14 +1240.0 LOG T 464 2.922 players=24 cities=21 units=1180 pop=32 gold=18856 score=305
+16:50:14 +1240.0 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:16 +1242.0 LOG P 0 begin (turn 466) @1172.28
+16:50:16 +1242.0 LOG P 0 end 0.01 @1172.30
+16:50:16 +1242.0 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:18 +1244.1 LOG T 465 3.297 players=24 cities=21 units=1179 pop=32 gold=18866 score=306
+16:50:18 +1244.1 LOG P 0 begin (turn 467) @1175.65
+16:50:18 +1244.1 LOG P 0 end 0.01 @1175.66
+16:50:18 +1244.1 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:20 +1246.2 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:22 +1248.2 LOG T 466 3.186 players=24 cities=21 units=1186 pop=32 gold=18875 score=306
+16:50:22 +1248.2 LOG P 0 begin (turn 468) @1178.92
+16:50:22 +1248.2 LOG P 0 end 0.06 @1178.99
+16:50:22 +1248.2 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:24 +1250.3 LOG T 467 2.777 players=24 cities=21 units=1189 pop=32 gold=18859 score=306
+16:50:24 +1250.3 LOG P 0 begin (turn 469) @1181.69
+16:50:24 +1250.3 LOG P 0 end 0.01 @1181.71
+16:50:24 +1250.3 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:26 +1252.3 LOG T 468 2.787 players=24 cities=21 units=1189 pop=32 gold=18818 score=306
+16:50:26 +1252.3 ws 1426 private 1390 virtual 3074 largest-free 954 free 1021
+16:50:28 +1254.4 LOG P 0 begin (turn 470) @1184.53
+16:50:28 +1254.4 LOG P 0 end 0.01 @1184.54
+16:50:28 +1254.4 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:30 +1256.5 LOG T 469 3.209 players=24 cities=21 units=1195 pop=33 gold=18827 score=310
+16:50:30 +1256.5 LOG P 0 begin (turn 471) @1187.82
+16:50:30 +1256.5 LOG P 0 end 0.01 @1187.83
+16:50:30 +1256.5 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:32 +1258.5 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:34 +1260.6 LOG T 470 3.018 players=24 cities=21 units=1197 pop=33 gold=18811 score=310
+16:50:34 +1260.6 LOG P 0 begin (turn 472) @1190.91
+16:50:34 +1260.6 LOG P 0 end 0.01 @1190.92
+16:50:34 +1260.6 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:36 +1262.7 LOG T 471 3.266 players=24 cities=22 units=1199 pop=33 gold=18820 score=310
+16:50:36 +1262.7 LOG P 0 begin (turn 473) @1194.19
+16:50:36 +1262.7 LOG P 0 end 0.01 @1194.21
+16:50:36 +1262.7 ws 1427 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:38 +1264.7 LOG T 472 2.643 players=24 cities=22 units=1201 pop=33 gold=18804 score=310
+16:50:38 +1264.7 ws 1426 private 1390 virtual 3074 largest-free 954 free 1021
+16:50:40 +1266.8 LOG P 0 begin (turn 474) @1196.93
+16:50:40 +1266.8 LOG P 0 end 0.01 @1196.94
+16:50:40 +1266.8 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:42 +1268.9 LOG T 473 3.661 players=24 cities=22 units=1204 pop=33 gold=18813 score=311
+16:50:42 +1268.9 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:44 +1270.9 LOG P 0 begin (turn 475) @1200.67
+16:50:44 +1270.9 LOG P 0 end 0.01 @1200.69
+16:50:45 +1270.9 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:47 +1273.0 LOG T 474 2.876 players=24 cities=22 units=1203 pop=33 gold=18822 score=311
+16:50:47 +1273.0 LOG P 0 begin (turn 476) @1203.66
+16:50:47 +1273.0 LOG P 0 end 0.01 @1203.67
+16:50:47 +1273.0 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:49 +1275.1 LOG T 475 3.031 players=24 cities=22 units=1196 pop=33 gold=18805 score=310
+16:50:49 +1275.1 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:51 +1277.1 LOG P 0 begin (turn 477) @1206.79
+16:50:51 +1277.1 LOG P 0 end 0.01 @1206.80
+16:50:51 +1277.1 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:53 +1279.2 LOG T 476 3.611 players=24 cities=23 units=1201 pop=33 gold=19124 score=311
+16:50:53 +1279.2 LOG P 0 begin (turn 478) @1210.36
+16:50:53 +1279.2 LOG P 0 end 0.50 @1210.85
+16:50:53 +1279.2 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:55 +1281.2 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:57 +1283.3 LOG T 477 3.706 players=24 cities=23 units=1202 pop=33 gold=19132 score=311
+16:50:57 +1283.3 LOG P 0 begin (turn 479) @1214.15
+16:50:57 +1283.3 LOG P 0 end 0.03 @1214.18
+16:50:57 +1283.3 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:50:59 +1285.4 LOG T 478 2.981 players=24 cities=23 units=1203 pop=33 gold=19115 score=311
+16:50:59 +1285.4 ws 1429 private 1393 virtual 3076 largest-free 954 free 1019
+16:51:01 +1287.4 LOG P 0 begin (turn 480) @1217.24
+16:51:01 +1287.4 LOG P 0 end 0.01 @1217.25
+16:51:01 +1287.4 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:03 +1289.5 LOG T 479 3.620 players=24 cities=23 units=1200 pop=33 gold=19003 score=313
+16:51:03 +1289.5 LOG P 0 begin (turn 481) @1220.90
+16:51:03 +1289.5 LOG P 0 end 0.02 @1220.91
+16:51:03 +1289.5 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:05 +1291.6 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:07 +1293.6 LOG T 480 3.109 players=24 cities=23 units=1198 pop=33 gold=19011 score=313
+16:51:07 +1293.6 LOG P 0 begin (turn 482) @1224.02
+16:51:07 +1293.6 LOG P 0 end 0.01 @1224.03
+16:51:07 +1293.6 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:09 +1295.7 LOG T 481 3.233 players=24 cities=23 units=1200 pop=33 gold=18994 score=313
+16:51:09 +1295.7 LOG P 0 begin (turn 483) @1227.32
+16:51:09 +1295.7 LOG P 0 end 0.01 @1227.33
+16:51:09 +1295.7 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:11 +1297.8 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:13 +1299.8 LOG T 482 3.467 players=24 cities=23 units=1209 pop=33 gold=19002 score=313
+16:51:13 +1299.8 LOG P 0 begin (turn 484) @1230.82
+16:51:13 +1299.8 LOG P 0 end 0.01 @1230.83
+16:51:13 +1299.8 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:15 +1301.9 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:17 +1304.0 LOG T 483 4.456 players=24 cities=23 units=1215 pop=33 gold=19009 score=313
+16:51:17 +1304.0 LOG P 0 begin (turn 485) @1235.38
+16:51:17 +1304.0 LOG P 0 end 0.01 @1235.39
+16:51:18 +1304.0 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:20 +1306.0 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:22 +1308.1 LOG T 484 3.436 players=24 cities=23 units=1214 pop=33 gold=19016 score=314
+16:51:22 +1308.1 LOG P 0 begin (turn 486) @1238.84
+16:51:22 +1308.1 LOG P 0 end 0.01 @1238.85
+16:51:22 +1308.1 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:24 +1310.2 LOG T 485 3.028 players=24 cities=23 units=1217 pop=34 gold=19023 score=317
+16:51:24 +1310.2 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:26 +1312.2 LOG P 0 begin (turn 487) @1241.92
+16:51:26 +1312.2 LOG P 0 end 0.01 @1241.93
+16:51:26 +1312.2 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:28 +1314.3 LOG T 486 3.506 players=24 cities=23 units=1220 pop=34 gold=19005 score=317
+16:51:28 +1314.3 LOG P 0 begin (turn 488) @1245.48
+16:51:28 +1314.3 LOG P 0 end 0.01 @1245.49
+16:51:28 +1314.3 ws 1428 private 1392 virtual 3076 largest-free 954 free 1019
+16:51:30 +1316.3 LOG T 487 2.835 players=24 cities=23 units=1219 pop=34 gold=18987 score=317
+16:51:30 +1316.3 ws 1429 private 1394 virtual 3077 largest-free 954 free 1018
+16:51:32 +1318.4 LOG P 0 begin (turn 489) @1248.41
+16:51:32 +1318.4 LOG P 0 end 0.02 @1248.43
+16:51:32 +1318.4 ws 1429 private 1393 virtual 3076 largest-free 954 free 1019
+16:51:34 +1320.5 LOG T 488 3.934 players=24 cities=23 units=1215 pop=34 gold=18944 score=317
+16:51:34 +1320.5 LOG DONE R13P done
+16:51:34 +1320.5 ws 1425 private 1389 virtual 3074 largest-free 954 free 1021
+16:51:36 +1322.5 LOG P 0 begin (turn 490) @1252.67
+16:51:36 +1322.5 LOG P 0 end 0.01 @1252.69
+16:51:36 +1322.5 game process ended
+SUMMARY run r13_C3p
+SUMMARY markers (s after watcher start): game process 12, INIT 67, START NEW 82, LOADFILE 86, START LOAD 88, LOADED 88, DONE 1320
+SUMMARY watcher start -> INIT (main menu: XML + Python loaded): 67 s
+SUMMARY INIT -> START NEW: 14 s; LOADFILE request -> START LOAD (save load): 2 s; START LOAD -> LOADED: 0 s
+SUMMARY memory at the last sample (+1320 s): working set 1425 MB, private 1389 MB, VIRTUAL 3074 MB, largest free 954 MB, free 1021 MB
+SUMMARY peak virtual 3078 MB (+1040 s); smallest largest-free block 954 MB (+1029 s); 636 samples

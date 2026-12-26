@@ -1,0 +1,21 @@
+# cross-batch upgrade edges between round-8 unit batches, applied in ONE link pass after all unit batches are done
+# (the edge is written on the FROM unit, in the FROM batch's generator; Types by display name until confirmed)
+# from_batch	from_unit	to_batch	to_unit	status	note
+MA	UNIT_HZ_ROAD_BUILDERS	MB	UNIT_HZ_ASSARTERS	wanted	Classical worker -> Medieval worker (MB confirmed the Type)
+MB	Survey Barque	MC	UNIT_HZ_SURVEY_SHIP	confirmed	explorer ship x64 -> x68
+MB	Horse Artillery	MC	UNIT_HZ_RIFLED_FIELD_GUN	confirmed	Renaissance light gun x59 -> x71 (MC's wish)
+MB	Grain Barge	MC	-	none	MC: Tramp Steamer cannot deliver food - no fit
+MB	Sappers	MC	-	none	stays on Light Artillery (MC offered its Rifled Field Gun; declined: a gun is not an engineer)
+MB	Pontoon Train	MC	-	none	stays on Industrial Era Worker
+MC	Detective Squad	MD	-	none	already upgrades into the live SWAT Team x95; MD's police (Drone Patrol) is x119
+VP	CIVIC_HZ_BEYOND_THE_CRADLE	DV	(seedships, Departure Halls)	wanted	civic link, not a unit edge: add DV's seedship / hall Types to the destiny civic once DV is staged
+# reviewer r8-rev-units, 2026-11-15 (final list for the unit batches MA MB MC MD MS MU; REVIEW_<B>.md has the reasons)
+# RULE for every link: the target must sit at a LATER column than the source. A city cannot train a unit when all its
+# upgrade targets are available to it (CvCity::canTrain, CvCity.cpp 2301; allUpgradesAvailable 2026-2130), so a target
+# at the same or an earlier column hides the source from the build list (found in MU: REVIEW_MU findings 1-4).
+MB	UNIT_HZ_PACKET_SHIP	MC	UNIT_HZ_TRAMP_STEAMER	wanted	merchant ship x63 -> steam tramp x68; closes Clipper x61 -> Packet x63 -> Tramp x68 -> Liberty x80 (both trade-mission ships, MERCHANT)
+MA	UNIT_HZ_HORSE_TRANSPORT	MB	-	none	MB has no Medieval transport between x45 and x52; stays on the live Cog
+MA	UNIT_HZ_CORVUS_GALLEY	MB	-	none	MB has no Medieval war galley; stays on the live Galleass
+MD	(all 16)	-	-	none	every MD unit already lands on a live successor or ends its line; MC's Long-Range Patrol and Detective Squad reach MD's Quadruped Scout and Drone Patrol through live units
+MS	(all 26)	-	-	none	space lines are internal to MS plus its own merges on live hulls
+MU	(all 18)	-	-	none	culture units are leaves; their own upgrade targets are corrected inside MU (REVIEW_MU)

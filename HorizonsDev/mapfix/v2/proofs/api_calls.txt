@@ -1,0 +1,92 @@
+Engine API used by C2C_Sol.py
+
+binding = where the DLL source of the installed build (c2c_src/at_2024_09) exposes the method to Python;
+dll = how often the name occurs as a NUL-delimited string in the installed CvGameCoreDLL.dll (>= 1 expected).
+
+class            method                     args used args C++  dll  binding                              lines / doc
+CvBonusInfo      getMaxLatitude             0         0         1    CyInfoInterface2.cpp:208             lines 609 | int ()
+CvBonusInfo      getMinLatitude             0         0         1    CyInfoInterface2.cpp:207             lines 612 | int ()
+CvInfoBase       getType                    0         0         1    CyInfoInterface1.cpp:19              lines 1188 | string ()
+CyFractal        fracInit                   7         -         -    (EXE)                                lines 672,673
+CyFractal        getHeight                  2         -         -    (EXE)                                lines 692,697,712
+CyFractal        getHeightFromPercent       1         -         -    (EXE)                                lines 674,675,676,677,678
+CyGame           countCivPlayersAlive       0         0         1    CyGameInterface.cpp:46               lines 1097 | int ()
+CyGame           getMapRand                 0         0         1    CyGameInterface.cpp:231              lines 935 | 
+CyGlobalContext  getBonusInfo               1         1         1    CvPythonGlobalContextLoader.cpp:48   lines 608 | (BonusID) - CvInfo for BonusID
+CyGlobalContext  getDefineINT               1         1         1    CvPythonGlobalContextLoader.cpp:163  lines 932 | int ( string szName )
+CyGlobalContext  getFeatureInfo             1         1         1    CvPythonGlobalContextLoader.cpp:54   lines 1188 | (FeatureID) - CvInfo for FeatureID
+CyGlobalContext  getGame                    0         0         1    CvPythonGlobalContextLoader.cpp:29   lines 935,1097 | () - CyGame()
+CyGlobalContext  getInfoTypeForString       1         1-2       1    CvPythonGlobalContextLoader.cpp:295  lines 799,984,1175,1175,1175 | 
+CyGlobalContext  getMap                     0         0         1    CvPythonGlobalContextLoader.cpp:30   lines 918,1073,1113,1159 | () - CyMap()
+CyGlobalContext  getNumBonusInfos           0         0         1    CvPythonGlobalContextLoader.cpp:47   lines 607 | () - Total Bonus Infos XML\\Terrain\\CIV4BonusInfos.xml
+CyGlobalContext  getPlayer                  1         1         1    CvPythonGlobalContextLoader.cpp:33   lines 1092,1115 | (iPlayer) - iPlayer instance
+CyMap            getCustomMapOption         1         1         1    CyMapInterface.cpp:72                lines 540,629 | CustomMapOptionTypes () - user defined map setting at this option id
+CyMap            getGridHeight              0         0         1    CyMapInterface.cpp:53                lines 540,626 | int () - the height of the map, in plots
+CyMap            getGridWidth               0         0         1    CyMapInterface.cpp:52                lines 540,625 | int () - the width of the map, in plots
+CyMap            getLandPlots               0         0         1    CyMapInterface.cpp:55                lines 1081 | int () - total land plots
+CyMap            getNumAreas                0         0         1    CyMapInterface.cpp:84                lines 1097 | int () - total areas
+CyMap            plot                       2         2         1    CyMapInterface.cpp:80                lines 939 | CyPlot (iX,iY) - get CyPlot at (iX,iY)
+CyMap            sPlot                      2         2         1    CyMapInterface.cpp:81                lines 924,945,1001,1079,1121,1181 | CyPlot (iX,iY) - static - get CyPlot at (iX,iY)
+CyMap            setClimateZone             2         2         1    CyMapInterface.cpp:104               lines 1166,1169,1172 | void (int y, ClimateZoneType eClimate)
+CyPlayer         AI_updateFoundValues       1         1         1    CvPythonPlayerLoader.cpp:153         lines 1115 | void (bool bStartingLoc)
+CyPlayer         startingPlotRange          0         0         1    CvPythonPlayerLoader.cpp:21          lines 1092 | int ()
+CyPlot           canHaveFeature             1         1         1    CvPythonPlotLoader.cpp:59            lines 1002 | bool (int /*FeatureTypes*/ eFeature)
+CyPlot           getFeatureType             0         0         1    CvPythonPlotLoader.cpp:100           lines 1187 | int ()
+CyPlot           getFoundValue              1         1         1    CvPythonPlotLoader.cpp:127           lines 1128 | int (int /*PlayerTypes*/ eIndex)
+CyPlot           getRiverID                 0         0         1    CvPythonPlotLoader.cpp:111           lines 929 | int ()
+CyPlot           getTerrainType             0         0         1    CvPythonPlotLoader.cpp:98            lines 1184 | int ()
+CyPlot           isLake                     0         0         1    CvPythonPlotLoader.cpp:23            lines 1182 | bool ()
+CyPlot           isNOfRiver                 0         0         1    CvPythonPlotLoader.cpp:81            lines 925 | bool ()
+CyPlot           isPeak                     0         0         1    CvPythonPlotLoader.cpp:96            lines 1125 | bool ()
+CyPlot           isRiver                    0         0         1    CvPythonPlotLoader.cpp:27            lines 940 | bool ()
+CyPlot           isStartingPlot             0         0         1    CvPythonPlotLoader.cpp:79            lines 1122 | bool ()
+CyPlot           isWOfRiver                 0         0         1    CvPythonPlotLoader.cpp:83            lines 927 | bool ()
+CyPlot           isWater                    0         0         1    CvPythonPlotLoader.cpp:93            lines 940,945,1079,1125,1182 | bool ()
+CyPlot           setFeatureType             2         2         1    CvPythonPlotLoader.cpp:101           lines 1003 | void (int /*FeatureTypes*/ eNewValue, int iVariety)
+CyPlot           setNOfRiver                2         2         1    CvPythonPlotLoader.cpp:82            lines 926 | void (bool bNewValue, CardinalDirectionTypes eRiverDir)
+CyPlot           setPlotType                3         3         1    CvPythonPlotLoader.cpp:97            lines 950 | void (PlotTypes eNewValue, bool bRecalculate, bool bRebuildGraphics)
+CyPlot           setRiverID                 1         1         1    CvPythonPlotLoader.cpp:112           lines 930 | void (int)
+CyPlot           setTerrainType             3         3         1    CvPythonPlotLoader.cpp:99            lines 1192 | void (TerrainTypes eNewValue, bool bRecalculate, bool bRebuildGraphics)
+CyPlot           setWOfRiver                2         2         1    CvPythonPlotLoader.cpp:84            lines 928 | void (bool bNewValue, CardinalDirectionTypes eRiverDir)
+CyRandom         get                        2         1-2       1    CyRandomInterface.cpp:15             lines 549,550,550 | 
+
+Enum members used (CyEnumsInterface.cpp of the same source; dll = NUL-delimited string count):
+  CardinalDirectionTypes   NO_CARDINALDIRECTION         in source: True  dll: 1
+  ClimateZoneTypes         CLIMATE_ZONE_POLAR           in source: True  dll: 1
+  ClimateZoneTypes         CLIMATE_ZONE_TEMPERATE       in source: True  dll: 1
+  ClimateZoneTypes         CLIMATE_ZONE_TROPICAL        in source: True  dll: 1
+  PlotTypes                PLOT_HILLS                   in source: True  dll: 1
+  PlotTypes                PLOT_LAND                    in source: True  dll: 1
+  PlotTypes                PLOT_OCEAN                   in source: True  dll: 1
+  PlotTypes                PLOT_PEAK                    in source: True  dll: 1
+  WorldSizeTypes           WORLDSIZE_DUEL               in source: True  dll: 1
+  WorldSizeTypes           WORLDSIZE_HUGE               in source: True  dll: 1
+  WorldSizeTypes           WORLDSIZE_LARGE              in source: True  dll: 1
+  WorldSizeTypes           WORLDSIZE_SMALL              in source: True  dll: 1
+  WorldSizeTypes           WORLDSIZE_STANDARD           in source: True  dll: 1
+  WorldSizeTypes           WORLDSIZE_TINY               in source: True  dll: 1
+
+Other names from CvPythonExtensions: NiTextOut (EXE-side, unchanged BtS; also used by C2C_Donut.py and CvMapGeneratorUtil-based scripts), false (EXE-side constant, as in the original script)
+
+CvMapGeneratorUtil.py (installed copy) - members the script relies on:
+  FractalWorld       __init__, initFractal, iNumPlotsX, iNumPlotsY, mapRand, iFlags, fracXExp, fracYExp, continentsFrac, hillsFrac, peaksFrac, seaLevelChange, hillGroupOneBase, hillGroupOneRange, hillGroupTwoBase, hillGroupTwoRange, peakPercent -> all present
+  TerrainGenerator   __init__, generateTerrainAtPlot, getLatitudeAtPlot, GC, iWidth, iHeight, mapRand -> all present
+  FeatureGenerator   __init__, addFeatures, addFeaturesAtPlot, getLatitudeAtPlot, GC, map, mapRand, iGridW -> all present
+  placeC2CBonuses()  present
+
+Functions of the script the DLL calls by name (Cy::call_override / call_optional in the DLL source):
+  getGridSize                  CvMap.cpp:177
+  getTopLatitude               CvMap.cpp:206
+  getBottomLatitude            CvMap.cpp:207
+  getWrapX                     CvMap.cpp:235
+  getWrapY                     CvMap.cpp:236
+  generatePlotTypes            CvMapGenerator.cpp:893
+  generateTerrainTypes         CvMapGenerator.cpp:910
+  addLakes                     CvMapGenerator.cpp:203, CvMapGenerator.cpp:216
+  addFeatures                  CvMapGenerator.cpp:540
+  afterGeneration              CvMapGenerator.cpp:929
+  findStartingPlot             CvPlayer.cpp:2129
+  minStartingDistanceModifier  CvPlayer.cpp:2013
+  deliberately NOT defined (DLL default runs): addRivers, addBonuses, addGoodies, assignStartingPlots, normalize* -> confirmed absent
+
+RESULT: every engine call is bound in the DLL source with a matching argument count and present in the installed DLL

@@ -1,0 +1,3 @@
+type	clone	tech	iCost	iWorkRate	iMoves	upgrades	extra_builds	art_clone	art_scale	plan_note
+UNIT_HZ_MUD_MILL	UNIT_HZ_HERRING_BUSS	TECH_HZ_WINDMILL_DRAINAGE	400	275	3	UNIT_WORKBOAT_MODERN	BUILD_HZ_EMPOLDER	ART_DEF_UNIT_HZ_HERRING_BUSS	-	units.tsv row 1; Windmill Drainage is column 60 in tech_types_KT.tsv (the plan said 65): window to Workboat (Modern) 80 = 20 columns
+UNIT_HZ_SUCTION_DREDGER	UNIT_HZ_BUCKET_DREDGER	TECH_HZ_SOIL_MECHANICS	900	375	4	UNIT_HZ_PLATFORM_SUPPLY_VESSEL	BUILD_HZ_LAND_FILL BUILD_HZ_EMPOLDER	ART_DEF_UNIT_HZ_BUCKET_DREDGER	0.36	units.tsv row 2; Soil Mechanics is column 101 in tech_types_KT.tsv (the plan said 98): window to Platform Supply Vessel 115 = 14 columns

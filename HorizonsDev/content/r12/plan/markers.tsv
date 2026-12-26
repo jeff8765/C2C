@@ -1,0 +1,18 @@
+code	type	scope	counter	threshold	placed_where	why_a_real_city_can_meet_it
+CH3	BUILDING_HZ_MARK_CHANNELS_3	city	channel segments dug whose edge lies inside the city's work radius, + feeds	3	the city	3 segments = 4,500 build time: one Worker 250 Snail turns, four Workers 63; the cap is 8 edges per city
+CH6	BUILDING_HZ_MARK_CHANNELS_6	city	same	6	the city	inside the cap of 8; the example city of section A
+CN2	BUILDING_HZ_MARK_CANAL_2	city	canal tiles (Barge or Ship Canal improvements) inside the radius, + feeds	2	the city	a two-tile isthmus cut; a live canal wonder in the city feeds 1-2
+CN4	BUILDING_HZ_MARK_CANAL_4	city	same	4	the city	a real inland canal: four tiles from the coast
+RC3	BUILDING_HZ_MARK_RECLAIMED_3	city	plots turned from water to land by Empolder or Land Fill inside the radius, + feeds	3	the city	any coastal city with three shallow plots that hold no resource
+RC6	BUILDING_HZ_MARK_RECLAIMED_6	city	same	6	the city	a bay city; 6 x 2,000 time
+RS1	BUILDING_HZ_MARK_RESERVOIR_1	city	reservoir plots flooded inside the radius, + feeds	1	the city	one riverside plot
+RS2	BUILDING_HZ_MARK_RESERVOIR_2	city	same	2	the city	inside the 3-plot lake cap, or two separate reservoirs
+LV2	BUILDING_HZ_MARK_LEVELLED_2	city	hills plots levelled by Cut and Fill inside the radius	2	the city	two hills in the radius
+EM_CH12	BUILDING_HZ_MARK_EMPIRE_CHANNELS_12	empire	all channel segments of the player, + feeds	12	every city of the player	2 cities with 6, or 4 with 3
+EM_CH30	BUILDING_HZ_MARK_EMPIRE_CHANNELS_30	empire	same	30	every city	5 cities with 6: a third of a 16-city empire
+EM_CN4	BUILDING_HZ_MARK_EMPIRE_CANAL_4	empire	all canal tiles, + feeds	4	every city	one four-tile canal or two cuts
+EM_CN10	BUILDING_HZ_MARK_EMPIRE_CANAL_10	empire	same	10	every city	held in reserve: no wonder of this plan asks for it
+EM_RC8	BUILDING_HZ_MARK_EMPIRE_RECLAIMED_8	empire	all reclaimed plots, + feeds	8	every city	three coastal cities
+EM_RC20	BUILDING_HZ_MARK_EMPIRE_RECLAIMED_20	empire	same	20	every city	a deliberate programme: 20 x 1,500-2,000 time
+EM_RS3	BUILDING_HZ_MARK_EMPIRE_RESERVOIR_3	empire	all reservoir plots, + feeds	3	every city	three river cities
+EM_RS8	BUILDING_HZ_MARK_EMPIRE_RESERVOIR_8	empire	same	8	every city	held in reserve

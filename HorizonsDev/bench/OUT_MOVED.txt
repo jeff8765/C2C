@@ -1,0 +1,10 @@
+bench\out - what is where (r10-bench, 2026-11-17, S6 launch time)
+
+* Every bench run up to 2026-11-17 18:50 (14,105 files) was moved OUT of the mod folder to
+      C:\Users\jeffr\HorizonsStore\bench_out_until_2026-11-17
+  (same drive, so it was a rename; nothing was deleted).  This bench\out holds only the S6 runs of that evening
+  (s6_std, s6_gig, s6_gig2, lt_step1-4) and whatever runs come after.
+* HorizonsDev\backups is moved TEMPORARILY to C:\Users\jeffr\HorizonsStore\backups - see HorizonsDev\backups_MOVED.txt.
+* The launch-time fix itself: the folder HorizonsDev carries the HIDDEN attribute (attrib +h, set 2026-11-17 19:21).
+  The game skips hidden folders when it walks the mod folder at start: "CIV Init" -> "Mod Loaded" took 17 s with it
+  hidden against 141-156 s without (ENGINE_RC3_RUN.md, "S6 launch time").  Undo: attrib -h "<mod>\HorizonsDev".

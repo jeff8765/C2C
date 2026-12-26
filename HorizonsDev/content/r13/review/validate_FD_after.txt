@@ -1,0 +1,18 @@
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+---- summary ----
+files: 4  (BuildingInfo x1, EventInfo x1, EventTriggerInfo x1, TEXT x1)
+new buildings: 10 (WW 8, NW 2, regular 0); events: 50; triggers: 24; text keys: 138
+other staged batches read for cross-batch references: 227 (131 Types, 18308 text keys)
+round 11: judged against the installed game (R11-BASE, hz_refs_r11_installed.json); 0 round-11 technologies (no plan or draft yet); batches FD; cut-off live column 34; 37 rules (validate_r11.py --rules)
+part A: ERRORS 0, WARNINGS 0
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+ERRORS: 0  WARNINGS: 0
+round 13 note: R13-ICE / R13-STORY 34 cut-off lines not counted: FD entries gated by the Ice Age marker, triggers gated by a DT hook
+round 13 note: 11 R11-F4 lines on the shared Types (terrain, markers) not counted
+round 13 note: 24 Python hooks are added by DT's core patch (wrappers_DT.py) - known

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons module, batch WT: gives the WT builds to the live workers of Mars and the Moon (and the -->
+<!-- Construction Ship, which carries colony builds on both). Merge entries: Type, Builds (the lists are -->
+<!-- united by CvUnitInfo::copyNonDefaults) and FormationType restated as FORMATION_TYPE_DEFAULT (the live -->
+<!-- value of all three; read() leaves it empty otherwise). None of the three units has CivilizationNames, -->
+<!-- ExtraHoverText or attack / defense combat modifiers. Do not add other tags: a restated tag replaces the live value. -->
+<Civ4UnitInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4UnitSchema.xml">
+	<UnitInfos>
+		<UnitInfo>
+			<Type>UNIT_MARTIAN_WORKER</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_PIONEER_CRUST</BuildType>
+				<BuildType>BUILD_HZ_TUNDRA_MEADOW</BuildType>
+				<BuildType>BUILD_HZ_BOREAL_WOODLAND</BuildType>
+				<BuildType>BUILD_HZ_CRATER_LAKE</BuildType>
+				<BuildType>BUILD_HZ_OPEN_AIR_TOWNSHIP</BuildType>
+				<BuildType>BUILD_HZ_FROST_HARDY_ORCHARD</BuildType>
+				<BuildType>BUILD_HZ_OPEN_SKY_FIELDS</BuildType>
+				<BuildType>BUILD_HZ_STEPPE_FARMSTEAD</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_LUNAR_WORKER</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_PIONEER_CRUST</BuildType>
+				<BuildType>BUILD_HZ_TUNDRA_MEADOW</BuildType>
+				<BuildType>BUILD_HZ_BOREAL_WOODLAND</BuildType>
+				<BuildType>BUILD_HZ_CRATER_LAKE</BuildType>
+				<BuildType>BUILD_HZ_OPEN_AIR_TOWNSHIP</BuildType>
+				<BuildType>BUILD_HZ_FROST_HARDY_ORCHARD</BuildType>
+				<BuildType>BUILD_HZ_REGOLITH_GARDENS</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_CONSTRUCTION_SHIP</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_PIONEER_CRUST</BuildType>
+				<BuildType>BUILD_HZ_TUNDRA_MEADOW</BuildType>
+				<BuildType>BUILD_HZ_BOREAL_WOODLAND</BuildType>
+				<BuildType>BUILD_HZ_CRATER_LAKE</BuildType>
+				<BuildType>BUILD_HZ_OPEN_AIR_TOWNSHIP</BuildType>
+				<BuildType>BUILD_HZ_FROST_HARDY_ORCHARD</BuildType>
+				<BuildType>BUILD_HZ_OPEN_SKY_FIELDS</BuildType>
+				<BuildType>BUILD_HZ_STEPPE_FARMSTEAD</BuildType>
+				<BuildType>BUILD_HZ_REGOLITH_GARDENS</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+	</UnitInfos>
+</Civ4UnitInfos>

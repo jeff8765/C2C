@@ -1,0 +1,5 @@
+r = layTo(1)
+say('layTo(1): laid %d failed %d fields %d' % r)
+rr = HzSunward._peek()
+say('places %d stage %d; %s' % (rr['n'], rr['st'], beamLine()))
+say('beamPoints(1, 1, %d) = %d' % (rr['n'], HzSunward.beamPoints(1, 1, rr['n'])))

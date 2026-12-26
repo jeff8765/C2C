@@ -1,0 +1,23 @@
+spike19 recipe (2026-12-08, engineer r16-eng): THROWAWAY engine for ONE bench load test (round 16 "Sun Room",
+HorizonsDev/content/r16/GROW_PLAN_R16.md part E, DECISIONS_R16 26-27). Paper: HorizonsDev/content/r16/grow/ENGINE_SPIKE.md.
+NEVER for play. Swapped in only by the bench for its run, rebuilt18 back before the bench ends its turn.
+
+  = rebuilt18 + item S1: a 164-wide Earth map grows EAST by k columns (k = the text of the marker file
+    C:/Users/jeffr/HorizonsStore/bench/grow_spike.on, 1..36) while the save is read; without the marker the code path
+    is rebuilt18's. Log: C:/Users/jeffr/HorizonsStore/bench/grow_spike.log.
+base: C:/Users/jeffr/HorizonsStore/engine/c2cbuild18/Sources (read-only rebuilt18 source, DLL sha1 436ee9b6258d)
+then: python apply_patches19spike.py --src=<copy>/Sources   (copies in scripts/, with r19spikepatch.py and build19spike.sh)
+proof: fresh copy of c2cbuild18/Sources + the script = c2cbuild19spike/Sources (diff -rq: 0 differing); 5 files changed
+       (CvMap.cpp, CvMap.h, CvPlot.cpp, CvPlot.h, CvGame.cpp; +162 / -2 lines, spike19.patch against rebuilt18);
+       no new virtual function, no new data member, no save-format change
+tree: robocopy c2cbuild18 -> C:/Users/jeffr/HorizonsStore/engine/c2cbuild19spike (*.log excluded), Build/unity/Unity*.cpp
+      deleted; FBuild found the moved database and did a clean build
+build: bash build19spike.sh 19spike, 09:52:05-10:20:54 (28 min 47 s, clean), exit=0; the only compiler warning is the
+       C4244 in CvPlayer.cpp(7229) that rebuilt18's own full build has too; LNK4089 as rebuilt18
+code check (PDB, grow/engine/offline/symsize.ps1): CvMap::read 1242 -> 1655 bytes, CvGame::onFinalInitialized 944 -> 976;
+       new CvMap::hzSpikeGrowFinish 817, CvPlot::hzSpikeGrowInit 111; CvPlot::read 9852, CvPlot::write 11651,
+       CvMap::write 1264, CvMap::setup 784, CvPlot::setArea 89, CvPlot::recalculateBaseYield 286, CvGame::doTurn 2228,
+       CvUnit::read 30750, CvCityAI::getBuildingCommerceValue 3577 = rebuilt18
+interface: engine/pecompare.py vs rebuilt18 -> exports 1302 = 1302, ordinals equal; imports equal but msvcr71 fscanf (new);
+       "compatible at the interface level". DLL 10,461,184 bytes = rebuilt18. verify_dll.py NOT run (it closes Steam).
+result: sha1.txt. NOT installed. Not run in the game.

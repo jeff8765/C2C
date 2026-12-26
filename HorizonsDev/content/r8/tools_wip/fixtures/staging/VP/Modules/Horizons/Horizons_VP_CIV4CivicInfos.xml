@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4CivicInfos>
+  <CivicInfos>
+    <CivicInfo>
+      <CivicOptionType>CIVICOPTION_HZ_PURPOSE</CivicOptionType>
+      <Type>CIVIC_HZ_FIX_ENDURANCE</Type>
+      <Description>TXT_KEY_CIVIC_HZ_FIX_ENDURANCE</Description>
+      <Civilopedia>TXT_KEY_CIVIC_HZ_FIX_ENDURANCE_PEDIA</Civilopedia>
+      <Strategy>TXT_KEY_CIVIC_HZ_FIX_ENDURANCE_STRATEGY</Strategy>
+      <Button>Art/Interface/Buttons/Horizons/hz_civic_fix_endurance.dds</Button>
+    </CivicInfo>
+    <CivicInfo>
+      <CivicOptionType>CIVICOPTION_HZ_PURPOSE</CivicOptionType>
+      <Type>CIVIC_HZ_FIX_STRIVING</Type>
+      <Description>TXT_KEY_CIVIC_HZ_FIX_STRIVING</Description>
+      <Civilopedia>TXT_KEY_CIVIC_HZ_FIX_STRIVING_PEDIA</Civilopedia>
+      <Strategy>TXT_KEY_CIVIC_HZ_FIX_STRIVING_STRATEGY</Strategy>
+      <Button>Art/Interface/Buttons/Horizons/hz_civic_fix_striving.dds</Button>
+      <TechPrereq>TECH_HZ_PLAYING_CARDS</TechPrereq>
+      <iAnarchyLength>1</iAnarchyLength>
+      <Upkeep>UPKEEP_LOW</Upkeep>
+      <iCivicHappiness>1</iCivicHappiness>
+      <iAIWeight>3</iAIWeight>
+    </CivicInfo>
+  </CivicInfos>
+</Civ4CivicInfos>

@@ -1,0 +1,640 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, round 11 batch UM: unit art defines. Every model, animation and shadow is an existing one; only Type and Button are new -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- Sherden Guard: clone of ART_DEF_UNIT_HZ_SICKLE_SWORDSMAN (model Art/Units/Babylon_Sparth/heavy_swordsman/SumerSwordsmanfinal.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_SHERDEN_GUARD</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_sherden_guard.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Babylon_Sparth/heavy_swordsman/SumerSwordsmanfinal.nif</NIF>
+			<KFM>Art/Units/Unique/Roman/Praetorian/Praetorian.kfm</KFM>
+			<SHADERNIF>Art/Units/Babylon_Sparth/heavy_swordsman/SumerSwordsmanfinal.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- The Ten Thousand: clone of ART_DEF_UNIT_GREEK_PHALANX (model Art/Units/Spearman/Spearman.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_TEN_THOUSAND</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_ten_thousand.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Spearman/Spearman.nif</NIF>
+			<KFM>Art/Units/Spearman/Spearman.kfm</KFM>
+			<SHADERNIF>Art/Units/Spearman/Spearman_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Companion Cavalry: clone of ART_DEF_UNIT_LIGHT_CAVALRY (model Art/Units/Charlemagne_LightCavalry/LightCavalry.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_COMPANION_CAVALRY</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_companion_cavalry.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/Units/Charlemagne_LightCavalry/LightCavalry.nif</NIF>
+			<KFM>Art/Units/Charlemagne_LightCavalry/LightCavalry.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Tenth Legion: clone of ART_DEF_UNIT_ROME_PRAETORIAN (model Art/Units/Unique/Roman/Praetorian/Praetorian.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_TENTH_LEGION</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_tenth_legion.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Unique/Roman/Praetorian/Praetorian.nif</NIF>
+			<KFM>Art/Units/Unique/Roman/Praetorian/Praetorian.kfm</KFM>
+			<SHADERNIF>Art/Units/Unique/Roman/Praetorian/Praetorian_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Varangian Guard: clone of ART_DEF_UNIT_VIKING_BESERKER (model Art/Units/Viking_Berserker/Berserker.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_VARANGIAN_GUARD</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_varangian_guard.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Viking_Berserker/Berserker.nif</NIF>
+			<KFM>Art/Units/Viking_Berserker/Berserker.kfm</KFM>
+			<SHADERNIF>Art/Units/Viking_Berserker/Berserker_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Catalan Company: clone of ART_DEF_UNIT_SKIRMISHER (model Art/Units/skirmisher/javelineer_fx.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_CATALAN_COMPANY</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_catalan_company.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/skirmisher/javelineer_fx.nif</NIF>
+			<KFM>Art/Units/Mongolian_JavelinThrower/Mongolian_JavelinThrower.kfm</KFM>
+			<SHADERNIF>Art/Units/skirmisher/javelineer_fx.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- White Company: clone of ART_DEF_UNIT_LONGBOWMAN (model Art/Units/Longbowman/Longbowman.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_WHITE_COMPANY</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_white_company.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Longbowman/Longbowman.nif</NIF>
+			<KFM>Art/Units/Longbowman/Longbowman.kfm</KFM>
+			<SHADERNIF>Art/Units/Longbowman/Longbowman.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Knights Templar: clone of ART_DEF_UNIT_KNIGHT (model Art/Units/Knight/Knight.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_KNIGHTS_TEMPLAR</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_knights_templar.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/Units/Knight/Knight.nif</NIF>
+			<KFM>Art/Units/Knight/Knight.kfm</KFM>
+			<SHADERNIF>Art/Units/Knight/Knight_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Streltsy: clone of ART_DEF_UNIT_ARQUEBUSIER (model Art/Units/Musketman/Musketman.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_STRELTSY</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_streltsy.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Musketman/Musketman.nif</NIF>
+			<KFM>Art/Units/Musketman/Musketman.kfm</KFM>
+			<SHADERNIF>Art/Units/Musketman/Musketman_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Black Bands: clone of ART_DEF_UNIT_ARQUEBUSIER (model Art/Units/Musketman/Musketman.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_BLACK_BANDS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_black_bands.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Musketman/Musketman.nif</NIF>
+			<KFM>Art/Units/Musketman/Musketman.kfm</KFM>
+			<SHADERNIF>Art/Units/Musketman/Musketman_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Ironsides: clone of ART_DEF_UNIT_CUIRASSIER (model Art/Units/currassier/russiancossack_fx.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_IRONSIDES</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_ironsides.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/currassier/russiancossack_fx.nif</NIF>
+			<KFM>Art/Units/Unique/Russia/Cossack/RussianCossack.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>HorseBip Spine1</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Bow Street Runners: clone of ART_DEF_UNIT_CITY_GUARD (model Art/Units/City_Guard/ImperialMusketSpainishRegular.blend.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_BOW_STREET_RUNNERS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_bow_street_runners.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/City_Guard/ImperialMusketSpainishRegular.blend.nif</NIF>
+			<KFM>Art/Units/Musketman/Musketman.kfm</KFM>
+			<SHADERNIF>Art/Units/City_Guard/ImperialMusketSpainishRegular.blend.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Rogers' Rangers: clone of ART_DEF_UNIT_SHARPSHOOTER (model Art/Units/sharpshooter/davycrockett.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_ROGERS_RANGERS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_rogers_rangers.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/sharpshooter/davycrockett.nif</NIF>
+			<KFM>Art/Units/Unique_Ethiopia_OromoWarrior/Ethiopian_OromoWarrior.kfm</KFM>
+			<SHADERNIF>Art/Units/sharpshooter/davycrockett.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Wild Geese: clone of ART_DEF_UNIT_FRENCH_MUSKETEER (model Art/Units/Unique/French/Musketeer/Musketeer.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_WILD_GEESE</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_wild_geese.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Unique/French/Musketeer/Musketeer.nif</NIF>
+			<KFM>Art/Units/Unique/French/Musketeer/Musketeer.kfm</KFM>
+			<SHADERNIF>Art/Units/Unique/French/Musketeer/Musketeer_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Hakkapeliitta: clone of ART_DEF_UNIT_DRAGOON (model Art/Units/Dragoon/Light_Dragoon.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_HAKKAPELIITTA</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_hakkapeliitta.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/Units/Dragoon/Light_Dragoon.nif</NIF>
+			<KFM>Art/Units/Dragoon/Light_Dragoon.kfm</KFM>
+			<SHADERNIF>Art/Units/Dragoon/Light_Dragoon.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>HorseBip Spine1</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Mysore Rocket Corps: clone of ART_DEF_UNIT_ANCIENT_ROCKETEER (model Art/Units/Cannons/Rocketeer/chokunu_fx.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_MYSORE_ROCKET_CORPS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_mysore_rocket_corps.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Cannons/Rocketeer/chokunu_fx.nif</NIF>
+			<KFM>Art/Units/Unique/China/Chokonu/ChoKuNu.kfm</KFM>
+			<SHADERNIF>Art/Units/Cannons/Rocketeer/chokunu_fx.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode></ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.5</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Expedition of the Thousand: clone of ART_DEF_UNIT_HZ_BRITISH_LEGION (model Art/Units/Unique/England/Redcoat/RedCoat.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_THE_THOUSAND</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_the_thousand.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Unique/England/Redcoat/RedCoat.nif</NIF>
+			<KFM>Art/Units/Unique/England/Redcoat/RedCoat.kfm</KFM>
+			<SHADERNIF>Art/Units/Unique/England/Redcoat/RedCoat_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Zouaves: clone of ART_DEF_UNIT_RIFLEMAN (model Art/Units/Rifleman/Rifleman.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_ZOUAVES</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_zouaves.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Rifleman/Rifleman.nif</NIF>
+			<KFM>Art/Units/Rifleman/Rifleman.kfm</KFM>
+			<SHADERNIF>Art/Units/Rifleman/Rifleman_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Scots Greys: clone of ART_DEF_UNIT_DRAGOON (model Art/Units/Dragoon/Light_Dragoon.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_SCOTS_GREYS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_scots_greys.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/Units/Dragoon/Light_Dragoon.nif</NIF>
+			<KFM>Art/Units/Dragoon/Light_Dragoon.kfm</KFM>
+			<SHADERNIF>Art/Units/Dragoon/Light_Dragoon.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>HorseBip Spine1</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Old Guard: clone of ART_DEF_UNIT_FRENCH_MUSKETEER (model Art/Units/Unique/French/Musketeer/Musketeer.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_OLD_GUARD</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_old_guard.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Unique/French/Musketeer/Musketeer.nif</NIF>
+			<KFM>Art/Units/Unique/French/Musketeer/Musketeer.kfm</KFM>
+			<SHADERNIF>Art/Units/Unique/French/Musketeer/Musketeer_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Berdan's Sharpshooters: clone of ART_DEF_UNIT_SNIPER (model Art/Units/Rifleman/Rifleman.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_BERDANS_SHARPSHOOTERS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_berdans_sharpshooters.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Rifleman/Rifleman.nif</NIF>
+			<KFM>Art/Units/Rifleman/Rifleman.kfm</KFM>
+			<SHADERNIF>Art/Units/Rifleman/Rifleman_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Buffalo Soldiers: clone of ART_DEF_UNIT_CAVALRY (model Art/Units/Cavalry/Cavalry.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_BUFFALO_SOLDIERS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_buffalo_soldiers.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Cavalry/Cavalry.nif</NIF>
+			<KFM>Art/Units/Cavalry/Cavalry.kfm</KFM>
+			<SHADERNIF>Art/Units/Cavalry/Cavalry_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>HorseBip Spine1</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Rough Riders: clone of ART_DEF_UNIT_HZ_MOUNTED_RIFLES (model Art/Units/Outlaw/cavalry_fx.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_ROUGH_RIDERS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_rough_riders.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Outlaw/cavalry_fx.nif</NIF>
+			<KFM>Art/Units/cavalry/cavalry.kfm</KFM>
+			<SHADERNIF>Art/Units/Outlaw/cavalry_fx.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>HorseBip Spine1</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Harlem Hellfighters: clone of ART_DEF_UNIT_TRENCH_INFANTRY (model Art/Units/scenario/ww1_soldier/ww1_soldier.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_HARLEM_HELLFIGHTERS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_harlem_hellfighters.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/scenario/ww1_soldier/ww1_soldier.nif</NIF>
+			<KFM>Art/Units/scenario/ww1_soldier/ww1_soldier.kfm</KFM>
+			<SHADERNIF>Art/Units/scenario/ww1_soldier/ww1_soldier.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Lafayette Escadrille: clone of ART_DEF_UNIT_EARLY_FIGHTER (model Art/Units/scenario/sopwith_camel/sopwith_camel.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_LAFAYETTE_ESCADRILLE</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_lafayette_escadrille.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/scenario/sopwith_camel/sopwith_camel.nif</NIF>
+			<KFM>Art/Units/scenario/sopwith_camel/sopwith_camel.kfm</KFM>
+			<SHADERNIF>Art/Units/scenario/sopwith_camel/sopwith_camel.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/FighterShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.75</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<PatrolSound>AS3D_UN_FIGHTER_PATROL</PatrolSound>
+			<SelectionSound>AS3D_UN_FIGHTER_COMMAND_PATROL</SelectionSound>
+			<ActionSound>AS3D_UN_FIGHTER_COMMAND_PATROL</ActionSound>
+		</UnitArtInfo>
+		<!-- International Brigades: clone of ART_DEF_UNIT_INFANTRY (model Art/Units/Infantry/Infantry.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_INTERNATIONAL_BRIGADES</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_international_brigades.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Infantry/Infantry.nif</NIF>
+			<KFM>Art/Units/Infantry/Infantry.kfm</KFM>
+			<SHADERNIF>Art/Units/Infantry/Infantry_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Chindits: clone of ART_DEF_UNIT_GUERILLA (model Art/Units/partisan/Marines_FX.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_CHINDITS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_chindits.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/partisan/Marines_FX.nif</NIF>
+			<KFM>Art/Units/marine/Marines.kfm</KFM>
+			<SHADERNIF>Art/Units/partisan/Marines_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Night Witches: clone of ART_DEF_UNIT_EARLY_FIGHTER (model Art/Units/scenario/sopwith_camel/sopwith_camel.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_NIGHT_WITCHES</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_night_witches.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/scenario/sopwith_camel/sopwith_camel.nif</NIF>
+			<KFM>Art/Units/scenario/sopwith_camel/sopwith_camel.kfm</KFM>
+			<SHADERNIF>Art/Units/scenario/sopwith_camel/sopwith_camel.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/FighterShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.75</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<PatrolSound>AS3D_UN_FIGHTER_PATROL</PatrolSound>
+			<SelectionSound>AS3D_UN_FIGHTER_COMMAND_PATROL</SelectionSound>
+			<ActionSound>AS3D_UN_FIGHTER_COMMAND_PATROL</ActionSound>
+		</UnitArtInfo>
+		<!-- Flying Tigers: clone of ART_DEF_UNIT_P51_MUSTANG (model Art/Units/planes/propeller_fighter/P51.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_FLYING_TIGERS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_flying_tigers.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/planes/propeller_fighter/P51.nif</NIF>
+			<KFM>Art/Units/JetFighter/JetFighter.kfm</KFM>
+			<SHADERNIF>Art/Units/planes/propeller_fighter/P51.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/FighterShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.75</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fBankRate>0.35</fBankRate>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<PatrolSound>AS3D_UN_FIGHTER_PATROL</PatrolSound>
+			<SelectionSound>AS3D_UN_FIGHTER_COMMAND_PATROL</SelectionSound>
+			<ActionSound>AS3D_UN_FIGHTER_COMMAND_PATROL</ActionSound>
+		</UnitArtInfo>
+		<!-- Desert Rats: clone of ART_DEF_UNIT_TANK (model Art/Units/Tank/Tank.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_DESERT_RATS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_desert_rats.dds</Button>
+			<fScale>0.48</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/Units/Tank/Tank.nif</NIF>
+			<KFM>Art/Units/Tank/Tank.kfm</KFM>
+			<SHADERNIF>Art/Units/Tank/Tank_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/TankShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<TrailDefinition>
+				<Texture>Art/Shared/tanktread.dds</Texture>
+				<fWidth>0.8</fWidth>
+				<fLength>180.0</fLength>
+				<fTaper>0.0</fTaper>
+				<fFadeStartTime>0.2</fFadeStartTime>
+				<fFadeFalloff>0.35</fFadeFalloff>
+			</TrailDefinition>
+			<fBattleDistance>0.5</fBattleDistance>
+			<fRangedDeathTime>0.12</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_TANK</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_TANK</AudioRunTypeEnd>
+			</AudioRunSounds>
+			<SelectionSound>AS3D_UN_TANK_FORT</SelectionSound>
+			<ActionSound>AS3D_UN_TANK_FORT</ActionSound>
+		</UnitArtInfo>
+		<!-- No. 303 Squadron: clone of ART_DEF_UNIT_P51_MUSTANG (model Art/Units/planes/propeller_fighter/P51.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_NO_303_SQUADRON</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_no_303_squadron.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/planes/propeller_fighter/P51.nif</NIF>
+			<KFM>Art/Units/JetFighter/JetFighter.kfm</KFM>
+			<SHADERNIF>Art/Units/planes/propeller_fighter/P51.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/FighterShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.75</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fBankRate>0.35</fBankRate>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<PatrolSound>AS3D_UN_FIGHTER_PATROL</PatrolSound>
+			<SelectionSound>AS3D_UN_FIGHTER_COMMAND_PATROL</SelectionSound>
+			<ActionSound>AS3D_UN_FIGHTER_COMMAND_PATROL</ActionSound>
+		</UnitArtInfo>
+		<!-- Tuskegee Airmen: clone of ART_DEF_UNIT_P51_MUSTANG (model Art/Units/planes/propeller_fighter/P51.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_TUSKEGEE_AIRMEN</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_tuskegee_airmen.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/planes/propeller_fighter/P51.nif</NIF>
+			<KFM>Art/Units/JetFighter/JetFighter.kfm</KFM>
+			<SHADERNIF>Art/Units/planes/propeller_fighter/P51.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/FighterShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.75</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fBankRate>0.35</fBankRate>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<PatrolSound>AS3D_UN_FIGHTER_PATROL</PatrolSound>
+			<SelectionSound>AS3D_UN_FIGHTER_COMMAND_PATROL</SelectionSound>
+			<ActionSound>AS3D_UN_FIGHTER_COMMAND_PATROL</ActionSound>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

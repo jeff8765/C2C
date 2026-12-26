@@ -1,0 +1,14 @@
+===== TQ
+-- gen rc=0
+   HZ_RIBEIRA_DAS_NAUS                  WW TECH_HZ_FULL_RIGGED_SHIPS  cost  2460  pedia 129 words  strat 31 words
+   HZ_OCEANOGRAPHIC_MUSEUM_MONACO       WW TECH_HZ_OCEANOGRAPHY       cost  3930  pedia 129 words  strat 22 words
+   HZ_PORT_OF_ROTTERDAM                 WW TECH_HZ_CONTAINERIZATION   cost  6780  pedia 120 words  strat 27 words
+   HZ_TRINITY_HOUSE                     NW TECH_HZ_FULL_RIGGED_SHIPS  cost   820  pedia 128 words  strat 35 words
+-- verify rc=0
+   buildings 13 (ordinary 8, WW 4, NW 1); technologies 6
+   VERIFY TQ: 0 problems
+-- validate rc=0
+   new buildings: 13 (WW 4, NW 1, regular 8); events: 0; triggers: 0; text keys: 63
+   other staged batches read for cross-batch references: 77 (2809 Types, 6995 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

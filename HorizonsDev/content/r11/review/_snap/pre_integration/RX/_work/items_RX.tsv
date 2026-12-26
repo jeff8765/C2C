@@ -1,0 +1,14 @@
+kind	type	name	tech	and_techs	cost	cost_col	cats	summary
+REG	BUILDING_HZ_HISTOLOGY_LABORATORY	Histology Laboratory	TECH_HZ_CELL_THEORY		870	70	MAPCATEGORY_EARTH	+3 research, +1 health, disease -10, education 4
+WW	BUILDING_HZ_VIRCHOW_PATHOLOGICAL_MUSEUM	Virchow's Pathological Museum	TECH_HZ_CELL_THEORY		5220	70	MAPCATEGORY_EARTH	+4 health, +8 research, +4 culture, 2 Doctor slots, Great Doctor points, disease -30, education 8, tourism 3; needs pop 8 and a Histology Laboratory
+REG	BUILDING_HZ_HALL_OF_EVOLUTION	Hall of Evolution	TECH_HZ_NATURAL_SELECTION		870	70	MAPCATEGORY_EARTH	+2 research, +3 culture, education 3, tourism 3
+WW	BUILDING_HZ_DOWN_HOUSE	Down House	TECH_HZ_NATURAL_SELECTION		5220	70	MAPCATEGORY_EARTH	+2 happy, +10 research, +4 culture, 2 Scientist slots, Great Scientist points, education 10, tourism 4; needs pop 8 and a Hall of Evolution
+REG	BUILDING_HZ_PLANT_BREEDING_STATION	Plant Breeding Station	TECH_HZ_MENDELIAN_INHERITANCE		870	70	MAPCATEGORY_EARTH	+2 food, +2 research, education 2
+WW	BUILDING_HZ_MENDELS_GARDEN	Mendel's Garden	TECH_HZ_MENDELIAN_INHERITANCE		5220	70	MAPCATEGORY_EARTH	+1 happy, +4 food, +8 research, +4 culture, Great Scientist points, education 8, tourism 3; needs pop 8 and a Plant Breeding Station
+NW	BUILDING_HZ_CAPSTONE_HELIX	John Innes Horticultural Institution	TECH_HZ_MENDELIAN_INHERITANCE		1740	70	MAPCATEGORY_EARTH	capstone: every Histology Laboratory and Plant Breeding Station +1 research; Great Scientist points, Tradition of the Helix for units trained here; needs 2 Histology Laboratories and 2 Plant Breeding Stations
+REG	BUILDING_HZ_SEQUENCING_CENTRE	Sequencing Centre	TECH_HZ_DNA_SEQUENCING		1685	85	MAPCATEGORY_EARTH	+5 research, +1 health, disease -10, education 4; needs power
+WW	BUILDING_HZ_SANGER_CENTRE	The Sanger Centre	TECH_HZ_DNA_SEQUENCING		10110	85	MAPCATEGORY_EARTH	+2 health, +19 research, +3 culture, +10 percent research, 2 Scientist slots, Great Scientist points, education 12; needs pop 10, power and a Sequencing Centre
+REG	BUILDING_HZ_GENE_THERAPY_CLINIC	Gene Therapy Clinic	TECH_HZ_GENOME_EDITING		2985	98	MAPCATEGORY_EARTH	+3 health, +5 research, disease -15; needs power
+REG	BUILDING_HZ_CONTAINMENT_INSECTARY	Containment Insectary	TECH_HZ_GENE_DRIVES		7805	122	MAPCATEGORY_EARTH	+2 health, +6 research, disease -25
+REG	BUILDING_HZ_REGOLITH_BIOREACTOR	Regolith Bioreactor	TECH_HZ_EXTREMOPHILE_ENGINEERING		7805	122	MAPCATEGORY_CISLUNAR,MAPCATEGORY_SOLAR_SYSTEM	space: +3 health, +6 production, +12 research, air pollution -20
+REG	BUILDING_HZ_PERCHLORATE_BIOREMEDIATION_PLANT	Perchlorate Bioremediation Plant	TECH_HZ_EXTREMOPHILE_ENGINEERING		7805	122	MAPCATEGORY_MARTIAN	Mars: +2 health, +5 production, +10 gold, +8 research, water pollution -15

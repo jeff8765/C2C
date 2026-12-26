@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4ImprovementInfos>
+  <ImprovementInfos>
+    <ImprovementInfo>
+      <Type>IMPROVEMENT_HZ_FIX_SALTPAN</Type>
+      <Description>TXT_KEY_BUILD_HZ_FIX_SALTPAN</Description>
+      <Civilopedia>TXT_KEY_IMPROVEMENT_HZ_FIX_SALTPAN_PEDIA</Civilopedia>
+      <ArtDefineTag>ART_DEF_IMPROVEMENT_FARM</ArtDefineTag>
+      <PrereqTech>TECH_HZ_PLAYING_CARDS</PrereqTech>
+      <TerrainMakesValids>
+        <TerrainMakesValid>
+          <TerrainType>TERRAIN_COAST</TerrainType>
+          <bMakesValid>1</bMakesValid>
+        </TerrainMakesValid>
+      </TerrainMakesValids>
+      <YieldChanges>
+        <iYieldChange>1</iYieldChange>
+        <iYieldChange>0</iYieldChange>
+        <iYieldChange>1</iYieldChange>
+      </YieldChanges>
+    </ImprovementInfo>
+    <ImprovementInfo>
+      <Type>IMPROVEMENT_VENUS_AERIAL_FARM</Type>
+      <TerrainMakesValids>
+        <TerrainMakesValid>
+          <TerrainType>TERRAIN_GREEN_MARS</TerrainType>
+          <bMakesValid>1</bMakesValid>
+        </TerrainMakesValid>
+      </TerrainMakesValids>
+    </ImprovementInfo>
+  </ImprovementInfos>
+</Civ4ImprovementInfos>

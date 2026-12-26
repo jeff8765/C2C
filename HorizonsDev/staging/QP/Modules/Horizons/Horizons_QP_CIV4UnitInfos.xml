@@ -1,0 +1,1865 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons module, batch QP: round 4 "Curiosities" - travelling players. Nine troupes (Prehistoric to Transhuman), each with ONE action, MISSION_HZ_PERFORM: a show in an own city (culture, temporary happiness, the troupe settles as a free specialist) or in the city of a civilization at peace (gold for the owner, culture and temporary happiness for the host, +1 attitude). The unit is used up (default bKill of the Action). Human toy: UNITAI_MERCHANT only, which the AI never trains. -->
+<Civ4UnitInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4UnitSchema.xml">
+	<UnitInfos>
+		<!-- Bone-Flute Band (Prehistoric): TECH_CELEBRATION -> obsolete with TECH_FOLK_MUSIC; trained with BUILDING_MUSIC_HUT / BUILDING_DANCE_HUT / BUILDING_DANCE_HALL; leaves no resident (culture and happy turns only); models: shaman with a frame drum (model of the Tengri missionary) and two Ice Age band members (models of the Ancestral Band) -->
+		<UnitInfo>
+			<Type>UNIT_HZ_BONE_FLUTE_BAND</Type>
+			<Special>SPECIALUNIT_PEOPLE</Special>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_ENTERTAINER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_FOOT</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_PARTY</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_MEDIUM</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+			</MapCategoryTypes>
+			<DefaultUnitAI>UNITAI_MERCHANT</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_BONE_FLUTE_BAND</Description>
+			<Help>TXT_KEY_UNIT_HZ_BONE_FLUTE_BAND_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_BONE_FLUTE_BAND_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_CULTURE</Advisor>
+			<bRivalTerritory>1</bRivalTerritory>
+			<UnitUpgrades>
+				<UnitType>UNIT_HZ_EPIC_SINGERS</UnitType>
+			</UnitUpgrades>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_MERCHANT</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_MUSIC_HUT</BuildingType>
+				<BuildingType>BUILDING_DANCE_HUT</BuildingType>
+				<BuildingType>BUILDING_DANCE_HALL</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_CELEBRATION</PrereqTech>
+			<ObsoleteTech>TECH_FOLK_MUSIC</ObsoleteTech>
+			<iCost>60</iCost>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>2</iBaseUpkeep>
+			<iMoves>2</iMoves>
+			<iAsset>1</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>3</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>3</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_BONE_FLUTE_BAND</EarlyArtDefineTag>
+				</UnitMeshGroup>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_BAND_FEMALE</EarlyArtDefineTag>
+				</UnitMeshGroup>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_BAND_MALE</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_HZ_PERFORM</MissionType>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_HOME</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>0</iCommerce>
+								<iCommerce>0</iCommerce>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>30</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpHomeBoneFluteBand</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return False
+										if city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return
+										city.changeHappinessTimer(merryTurns())
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										return u"+" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns; then the players move on to the next town"
+									except:
+										return u"a merry city"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_TOUR</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>30</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpTourBoneFluteBand</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def showCulture():
+									gc = CyGlobalContext()
+									return 30 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return False
+										if city.isNPC() or city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										if CyGlobalContext().getTeam(unit.getTeam()).isAtWarWith(city.getTeam()):
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return
+										iHost = city.getOwner()
+										iGuest = unit.getOwner()
+										city.changeCulture(iHost, showCulture(), True)
+										city.changeHappinessTimer(merryTurns())
+										host = CyGlobalContext().getPlayer(iHost)
+										if 1 > host.AI_getAttitudeExtra(iGuest):
+											host.AI_changeAttitudeExtra(iGuest, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"the host city gains " + str(showCulture()) + u" culture and +" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and CyGlobalContext().getPlayer(city.getOwner()).AI_getAttitudeExtra(unit.getOwner()) >= 1:
+											return sText + u"; shows cannot raise its ruler's opinion of you any further"
+										return sText + u"; its ruler's opinion of you rises by 1"
+									except:
+										return u"the host city celebrates"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+		<!-- Epic Singers (Ancient): TECH_FOLK_MUSIC -> obsolete with TECH_DRAMA; trained with BUILDING_MUSIC_HUT / BUILDING_DANCE_HUT / BUILDING_DANCE_HALL / BUILDING_PUPPET_THEATER / BUILDING_STORYTELLER; leaves no resident (culture and happy turns only); models: hooded singer (Story Teller model) and a robed companion (Greek-style Entertainer model) -->
+		<UnitInfo>
+			<Type>UNIT_HZ_EPIC_SINGERS</Type>
+			<Special>SPECIALUNIT_PEOPLE</Special>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_ENTERTAINER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_FOOT</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_PARTY</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_MEDIUM</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+			</MapCategoryTypes>
+			<DefaultUnitAI>UNITAI_MERCHANT</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_EPIC_SINGERS</Description>
+			<Help>TXT_KEY_UNIT_HZ_EPIC_SINGERS_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_EPIC_SINGERS_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_CULTURE</Advisor>
+			<bRivalTerritory>1</bRivalTerritory>
+			<UnitUpgrades>
+				<UnitType>UNIT_HZ_THESPIAN_WAGON</UnitType>
+			</UnitUpgrades>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_MERCHANT</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_MUSIC_HUT</BuildingType>
+				<BuildingType>BUILDING_DANCE_HUT</BuildingType>
+				<BuildingType>BUILDING_DANCE_HALL</BuildingType>
+				<BuildingType>BUILDING_PUPPET_THEATER</BuildingType>
+				<BuildingType>BUILDING_STORYTELLER</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_FOLK_MUSIC</PrereqTech>
+			<ObsoleteTech>TECH_DRAMA</ObsoleteTech>
+			<iCost>90</iCost>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>2</iBaseUpkeep>
+			<iMoves>2</iMoves>
+			<iAsset>2</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>2</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>2</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_EPIC_SINGERS</EarlyArtDefineTag>
+				</UnitMeshGroup>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_ENTERTAINER_GREEK</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_HZ_PERFORM</MissionType>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_HOME</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>0</iCommerce>
+								<iCommerce>0</iCommerce>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>45</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpHomeEpicSingers</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return False
+										if city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return
+										city.changeHappinessTimer(merryTurns())
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										return u"+" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns; then the players move on to the next town"
+									except:
+										return u"a merry city"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_TOUR</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>45</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpTourEpicSingers</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def showCulture():
+									gc = CyGlobalContext()
+									return 45 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return False
+										if city.isNPC() or city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										if CyGlobalContext().getTeam(unit.getTeam()).isAtWarWith(city.getTeam()):
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return
+										iHost = city.getOwner()
+										iGuest = unit.getOwner()
+										city.changeCulture(iHost, showCulture(), True)
+										city.changeHappinessTimer(merryTurns())
+										host = CyGlobalContext().getPlayer(iHost)
+										if 1 > host.AI_getAttitudeExtra(iGuest):
+											host.AI_changeAttitudeExtra(iGuest, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"the host city gains " + str(showCulture()) + u" culture and +" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and CyGlobalContext().getPlayer(city.getOwner()).AI_getAttitudeExtra(unit.getOwner()) >= 1:
+											return sText + u"; shows cannot raise its ruler's opinion of you any further"
+										return sText + u"; its ruler's opinion of you rises by 1"
+									except:
+										return u"the host city celebrates"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+		<!-- Thespian Wagon (Classical): TECH_DRAMA -> obsolete with TECH_CHIVALRY; trained with BUILDING_THEATRE / BUILDING_DRAMA_SCHOOL / BUILDING_ODEON; leaves no resident (culture and happy turns only); models: horse-drawn wagon (Industrial Worker model) and an actor walking beside it -->
+		<UnitInfo>
+			<Type>UNIT_HZ_THESPIAN_WAGON</Type>
+			<Special>SPECIALUNIT_PEOPLE</Special>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_ENTERTAINER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_FOOT</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_PARTY</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_MEDIUM</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+			</MapCategoryTypes>
+			<DefaultUnitAI>UNITAI_MERCHANT</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_THESPIAN_WAGON</Description>
+			<Help>TXT_KEY_UNIT_HZ_THESPIAN_WAGON_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_THESPIAN_WAGON_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_CULTURE</Advisor>
+			<bRivalTerritory>1</bRivalTerritory>
+			<UnitUpgrades>
+				<UnitType>UNIT_HZ_TROUBADOURS</UnitType>
+			</UnitUpgrades>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_MERCHANT</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_THEATRE</BuildingType>
+				<BuildingType>BUILDING_DRAMA_SCHOOL</BuildingType>
+				<BuildingType>BUILDING_ODEON</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_DRAMA</PrereqTech>
+			<ObsoleteTech>TECH_CHIVALRY</ObsoleteTech>
+			<iCost>200</iCost>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>3</iBaseUpkeep>
+			<iMoves>2</iMoves>
+			<iAsset>3</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>2</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>2</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_THESPIAN_WAGON</EarlyArtDefineTag>
+				</UnitMeshGroup>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_ENTERTAINER_GREEK</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_HZ_PERFORM</MissionType>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_HOME</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>0</iCommerce>
+								<iCommerce>0</iCommerce>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>100</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpHomeThespianWagon</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return False
+										if city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return
+										city.changeHappinessTimer(merryTurns())
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										return u"+" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns; then the players move on to the next town"
+									except:
+										return u"a merry city"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_TOUR</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>100</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpTourThespianWagon</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def showCulture():
+									gc = CyGlobalContext()
+									return 100 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return False
+										if city.isNPC() or city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										if CyGlobalContext().getTeam(unit.getTeam()).isAtWarWith(city.getTeam()):
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return
+										iHost = city.getOwner()
+										iGuest = unit.getOwner()
+										city.changeCulture(iHost, showCulture(), True)
+										city.changeHappinessTimer(merryTurns())
+										host = CyGlobalContext().getPlayer(iHost)
+										if 1 > host.AI_getAttitudeExtra(iGuest):
+											host.AI_changeAttitudeExtra(iGuest, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"the host city gains " + str(showCulture()) + u" culture and +" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and CyGlobalContext().getPlayer(city.getOwner()).AI_getAttitudeExtra(unit.getOwner()) >= 1:
+											return sText + u"; shows cannot raise its ruler's opinion of you any further"
+										return sText + u"; its ruler's opinion of you rises by 1"
+									except:
+										return u"the host city celebrates"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+		<!-- Troubadours (Medieval): TECH_CHIVALRY -> obsolete with TECH_FREE_ARTISTRY; trained with BUILDING_BARDIC_CIRCLE / BUILDING_MUSIC_SCHOOL / BUILDING_ODEON; settles as SPECIALIST_ARTIST (cap 3 per city); models: cloaked minstrel (Middle Eastern Bard model) and a performer (Great Artist model) -->
+		<UnitInfo>
+			<Type>UNIT_HZ_TROUBADOURS</Type>
+			<Special>SPECIALUNIT_PEOPLE</Special>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_ENTERTAINER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_FOOT</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_PARTY</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_MEDIUM</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+			</MapCategoryTypes>
+			<DefaultUnitAI>UNITAI_MERCHANT</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_TROUBADOURS</Description>
+			<Help>TXT_KEY_UNIT_HZ_TROUBADOURS_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_TROUBADOURS_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_CULTURE</Advisor>
+			<bRivalTerritory>1</bRivalTerritory>
+			<UnitUpgrades>
+				<UnitType>UNIT_HZ_COMMEDIA_TROUPE</UnitType>
+			</UnitUpgrades>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_MERCHANT</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_BARDIC_CIRCLE</BuildingType>
+				<BuildingType>BUILDING_MUSIC_SCHOOL</BuildingType>
+				<BuildingType>BUILDING_ODEON</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_CHIVALRY</PrereqTech>
+			<ObsoleteTech>TECH_FREE_ARTISTRY</ObsoleteTech>
+			<iCost>360</iCost>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>3</iBaseUpkeep>
+			<iMoves>2</iMoves>
+			<iAsset>3</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>2</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>2</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_TROUBADOURS</EarlyArtDefineTag>
+				</UnitMeshGroup>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_ENTERTAINER</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_HZ_PERFORM</MissionType>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_HOME</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>0</iCommerce>
+								<iCommerce>0</iCommerce>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>180</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpHomeTroubadours</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def residents(city):
+									gc = CyGlobalContext()
+									iCount = 0
+									for szSpecialist in ['SPECIALIST_ARTIST','SPECIALIST_CELEBRITY']:
+										iSpecialist = gc.getInfoTypeForString(szSpecialist)
+										if iSpecialist != -1:
+											iCount = iCount + city.getAddedFreeSpecialistCount(iSpecialist)
+									return iCount
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return False
+										if city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return
+										city.changeHappinessTimer(merryTurns())
+										iSpecialist = CyGlobalContext().getInfoTypeForString('SPECIALIST_ARTIST')
+										if iSpecialist != -1 and 3 > residents(city):
+											city.changeFreeSpecialistCount(iSpecialist, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"+" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and residents(city) >= 3:
+											return sText + u"; three troupes already live here, so the players move on"
+										return sText + u"; the players stay on as a resident Artist"
+									except:
+										return u"a merry city"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_TOUR</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>180</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpTourTroubadours</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def showCulture():
+									gc = CyGlobalContext()
+									return 180 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return False
+										if city.isNPC() or city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										if CyGlobalContext().getTeam(unit.getTeam()).isAtWarWith(city.getTeam()):
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return
+										iHost = city.getOwner()
+										iGuest = unit.getOwner()
+										city.changeCulture(iHost, showCulture(), True)
+										city.changeHappinessTimer(merryTurns())
+										host = CyGlobalContext().getPlayer(iHost)
+										if 1 > host.AI_getAttitudeExtra(iGuest):
+											host.AI_changeAttitudeExtra(iGuest, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"the host city gains " + str(showCulture()) + u" culture and +" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and CyGlobalContext().getPlayer(city.getOwner()).AI_getAttitudeExtra(unit.getOwner()) >= 1:
+											return sText + u"; shows cannot raise its ruler's opinion of you any further"
+										return sText + u"; its ruler's opinion of you rises by 1"
+									except:
+										return u"the host city celebrates"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+		<!-- Commedia Troupe (Renaissance): TECH_FREE_ARTISTRY -> obsolete with TECH_ROMANTICISM; trained with BUILDING_THEATRE / BUILDING_DRAMA_SCHOOL / BUILDING_CARNIVAL; settles as SPECIALIST_ARTIST (cap 3 per city); models: two players (Great Artist model) and their cart (Industrial Worker wagon) -->
+		<UnitInfo>
+			<Type>UNIT_HZ_COMMEDIA_TROUPE</Type>
+			<Special>SPECIALUNIT_PEOPLE</Special>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_ENTERTAINER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_FOOT</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_PARTY</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_MEDIUM</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+			</MapCategoryTypes>
+			<DefaultUnitAI>UNITAI_MERCHANT</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_COMMEDIA_TROUPE</Description>
+			<Help>TXT_KEY_UNIT_HZ_COMMEDIA_TROUPE_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_COMMEDIA_TROUPE_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_CULTURE</Advisor>
+			<bRivalTerritory>1</bRivalTerritory>
+			<UnitUpgrades>
+				<UnitType>UNIT_HZ_CIRCUS_CARAVAN</UnitType>
+			</UnitUpgrades>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_MERCHANT</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_THEATRE</BuildingType>
+				<BuildingType>BUILDING_DRAMA_SCHOOL</BuildingType>
+				<BuildingType>BUILDING_CARNIVAL</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_FREE_ARTISTRY</PrereqTech>
+			<ObsoleteTech>TECH_ROMANTICISM</ObsoleteTech>
+			<iCost>410</iCost>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>4</iBaseUpkeep>
+			<iMoves>2</iMoves>
+			<iAsset>4</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>3</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>3</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>2</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_COMMEDIA_TROUPE</EarlyArtDefineTag>
+				</UnitMeshGroup>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_WORKER_WAGON</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_HZ_PERFORM</MissionType>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_HOME</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>0</iCommerce>
+								<iCommerce>0</iCommerce>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>200</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpHomeCommediaTroupe</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def residents(city):
+									gc = CyGlobalContext()
+									iCount = 0
+									for szSpecialist in ['SPECIALIST_ARTIST','SPECIALIST_CELEBRITY']:
+										iSpecialist = gc.getInfoTypeForString(szSpecialist)
+										if iSpecialist != -1:
+											iCount = iCount + city.getAddedFreeSpecialistCount(iSpecialist)
+									return iCount
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return False
+										if city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return
+										city.changeHappinessTimer(merryTurns())
+										iSpecialist = CyGlobalContext().getInfoTypeForString('SPECIALIST_ARTIST')
+										if iSpecialist != -1 and 3 > residents(city):
+											city.changeFreeSpecialistCount(iSpecialist, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"+" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and residents(city) >= 3:
+											return sText + u"; three troupes already live here, so the players move on"
+										return sText + u"; the players stay on as a resident Artist"
+									except:
+										return u"a merry city"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_TOUR</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>205</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpTourCommediaTroupe</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def showCulture():
+									gc = CyGlobalContext()
+									return 200 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return False
+										if city.isNPC() or city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										if CyGlobalContext().getTeam(unit.getTeam()).isAtWarWith(city.getTeam()):
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return
+										iHost = city.getOwner()
+										iGuest = unit.getOwner()
+										city.changeCulture(iHost, showCulture(), True)
+										city.changeHappinessTimer(merryTurns())
+										host = CyGlobalContext().getPlayer(iHost)
+										if 1 > host.AI_getAttitudeExtra(iGuest):
+											host.AI_changeAttitudeExtra(iGuest, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"the host city gains " + str(showCulture()) + u" culture and +" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and CyGlobalContext().getPlayer(city.getOwner()).AI_getAttitudeExtra(unit.getOwner()) >= 1:
+											return sText + u"; shows cannot raise its ruler's opinion of you any further"
+										return sText + u"; its ruler's opinion of you rises by 1"
+									except:
+										return u"the host city celebrates"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+		<!-- Circus Caravan (Industrial): TECH_ROMANTICISM -> obsolete with TECH_ELECTRONICS; trained with BUILDING_CARNIVAL / BUILDING_HIPPODROME; settles as SPECIALIST_CELEBRITY (cap 3 per city); models: covered wagon train (Pioneer model), a rider (Horseman model) and a ringmaster (Celebrity model) -->
+		<UnitInfo>
+			<Type>UNIT_HZ_CIRCUS_CARAVAN</Type>
+			<Special>SPECIALUNIT_PEOPLE</Special>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_ENTERTAINER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_FOOT</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_PARTY</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_MEDIUM</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+			</MapCategoryTypes>
+			<DefaultUnitAI>UNITAI_MERCHANT</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_CIRCUS_CARAVAN</Description>
+			<Help>TXT_KEY_UNIT_HZ_CIRCUS_CARAVAN_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_CIRCUS_CARAVAN_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_CULTURE</Advisor>
+			<bRivalTerritory>1</bRivalTerritory>
+			<UnitUpgrades>
+				<UnitType>UNIT_HZ_TOURING_BAND</UnitType>
+			</UnitUpgrades>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_MERCHANT</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_CARNIVAL</BuildingType>
+				<BuildingType>BUILDING_HIPPODROME</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_ROMANTICISM</PrereqTech>
+			<ObsoleteTech>TECH_ELECTRONICS</ObsoleteTech>
+			<iCost>620</iCost>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>5</iBaseUpkeep>
+			<iMoves>2</iMoves>
+			<iAsset>5</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>3</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>3</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_CIRCUS_CARAVAN</EarlyArtDefineTag>
+				</UnitMeshGroup>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HORSEMAN</EarlyArtDefineTag>
+				</UnitMeshGroup>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_CELEBRITY</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_HZ_PERFORM</MissionType>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_HOME</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>0</iCommerce>
+								<iCommerce>0</iCommerce>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>300</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpHomeCircusCaravan</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def residents(city):
+									gc = CyGlobalContext()
+									iCount = 0
+									for szSpecialist in ['SPECIALIST_ARTIST','SPECIALIST_CELEBRITY']:
+										iSpecialist = gc.getInfoTypeForString(szSpecialist)
+										if iSpecialist != -1:
+											iCount = iCount + city.getAddedFreeSpecialistCount(iSpecialist)
+									return iCount
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return False
+										if city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return
+										city.changeHappinessTimer(merryTurns())
+										iSpecialist = CyGlobalContext().getInfoTypeForString('SPECIALIST_CELEBRITY')
+										if iSpecialist != -1 and 3 > residents(city):
+											city.changeFreeSpecialistCount(iSpecialist, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"+" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and residents(city) >= 3:
+											return sText + u"; three troupes already live here, so the players move on"
+										return sText + u"; the players stay on as a resident Celebrity"
+									except:
+										return u"a merry city"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_TOUR</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>310</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpTourCircusCaravan</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def showCulture():
+									gc = CyGlobalContext()
+									return 300 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return False
+										if city.isNPC() or city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										if CyGlobalContext().getTeam(unit.getTeam()).isAtWarWith(city.getTeam()):
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return
+										iHost = city.getOwner()
+										iGuest = unit.getOwner()
+										city.changeCulture(iHost, showCulture(), True)
+										city.changeHappinessTimer(merryTurns())
+										host = CyGlobalContext().getPlayer(iHost)
+										if 1 > host.AI_getAttitudeExtra(iGuest):
+											host.AI_changeAttitudeExtra(iGuest, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"the host city gains " + str(showCulture()) + u" culture and +" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and CyGlobalContext().getPlayer(city.getOwner()).AI_getAttitudeExtra(unit.getOwner()) >= 1:
+											return sText + u"; shows cannot raise its ruler's opinion of you any further"
+										return sText + u"; its ruler's opinion of you rises by 1"
+									except:
+										return u"the host city celebrates"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+		<!-- Touring Band (Atomic): TECH_ELECTRONICS -> obsolete with TECH_HOLOGRAPHICS; trained with BUILDING_JAZZ_CLUB / BUILDING_NIGHT_CLUB / BUILDING_DANCE_HALL / BUILDING_RECORDING_STUDIO / BUILDING_MAJOR_LEAGUE_STADIUM; settles as SPECIALIST_CELEBRITY (cap 3 per city); models: three modern performers (Celebrity, Middle Eastern Celebrity and modern Entertainer models) -->
+		<UnitInfo>
+			<Type>UNIT_HZ_TOURING_BAND</Type>
+			<Special>SPECIALUNIT_PEOPLE</Special>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_ENTERTAINER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_FOOT</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_PARTY</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_MEDIUM</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+			</MapCategoryTypes>
+			<DefaultUnitAI>UNITAI_MERCHANT</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_TOURING_BAND</Description>
+			<Help>TXT_KEY_UNIT_HZ_TOURING_BAND_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_TOURING_BAND_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_CULTURE</Advisor>
+			<bRivalTerritory>1</bRivalTerritory>
+			<UnitUpgrades>
+				<UnitType>UNIT_HZ_HOLOGRAM_REVUE</UnitType>
+			</UnitUpgrades>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_MERCHANT</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_JAZZ_CLUB</BuildingType>
+				<BuildingType>BUILDING_NIGHT_CLUB</BuildingType>
+				<BuildingType>BUILDING_DANCE_HALL</BuildingType>
+				<BuildingType>BUILDING_RECORDING_STUDIO</BuildingType>
+				<BuildingType>BUILDING_MAJOR_LEAGUE_STADIUM</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_HZ_ROCK_AND_ROLL</PrereqTech><!-- hz-rehome r7: was TECH_ELECTRONICS -->
+			<ObsoleteTech>TECH_HOLOGRAPHICS</ObsoleteTech>
+			<iCost>1050</iCost>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>6</iBaseUpkeep>
+			<iMoves>3</iMoves>
+			<iAsset>6</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>3</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>3</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_TOURING_BAND</EarlyArtDefineTag>
+				</UnitMeshGroup>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_CELEBRITY_MEAST</EarlyArtDefineTag>
+				</UnitMeshGroup>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_ENTERTAINER_MODERN</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_HZ_PERFORM</MissionType>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_HOME</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>0</iCommerce>
+								<iCommerce>0</iCommerce>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>500</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpHomeTouringBand</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def residents(city):
+									gc = CyGlobalContext()
+									iCount = 0
+									for szSpecialist in ['SPECIALIST_ARTIST','SPECIALIST_CELEBRITY']:
+										iSpecialist = gc.getInfoTypeForString(szSpecialist)
+										if iSpecialist != -1:
+											iCount = iCount + city.getAddedFreeSpecialistCount(iSpecialist)
+									return iCount
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return False
+										if city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return
+										city.changeHappinessTimer(merryTurns())
+										iSpecialist = CyGlobalContext().getInfoTypeForString('SPECIALIST_CELEBRITY')
+										if iSpecialist != -1 and 3 > residents(city):
+											city.changeFreeSpecialistCount(iSpecialist, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"+" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and residents(city) >= 3:
+											return sText + u"; three troupes already live here, so the players move on"
+										return sText + u"; the players stay on as a resident Celebrity"
+									except:
+										return u"a merry city"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_TOUR</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>525</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpTourTouringBand</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def showCulture():
+									gc = CyGlobalContext()
+									return 500 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return False
+										if city.isNPC() or city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										if CyGlobalContext().getTeam(unit.getTeam()).isAtWarWith(city.getTeam()):
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return
+										iHost = city.getOwner()
+										iGuest = unit.getOwner()
+										city.changeCulture(iHost, showCulture(), True)
+										city.changeHappinessTimer(merryTurns())
+										host = CyGlobalContext().getPlayer(iHost)
+										if 1 > host.AI_getAttitudeExtra(iGuest):
+											host.AI_changeAttitudeExtra(iGuest, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"the host city gains " + str(showCulture()) + u" culture and +" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and CyGlobalContext().getPlayer(city.getOwner()).AI_getAttitudeExtra(unit.getOwner()) >= 1:
+											return sText + u"; shows cannot raise its ruler's opinion of you any further"
+										return sText + u"; its ruler's opinion of you rises by 1"
+									except:
+										return u"the host city celebrates"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+		<!-- Hologram Revue (Nanotech): TECH_HOLOGRAPHICS -> obsolete with nothing; trained with BUILDING_HOLOGRAPHIC_THEATER / BUILDING_VIRTUAL_REALITY_THEATER / BUILDING_HIGH_TECH_CULTURAL_ENRICHMENT / BUILDING_HOLODECK; settles as SPECIALIST_CELEBRITY (cap 3 per city); models: stage technician (Android Worker model) and a star (Celebrity model) -->
+		<UnitInfo>
+			<Type>UNIT_HZ_HOLOGRAM_REVUE</Type>
+			<Special>SPECIALUNIT_PEOPLE</Special>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_ENTERTAINER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_FOOT</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_PARTY</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_MEDIUM</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+			</MapCategoryTypes>
+			<DefaultUnitAI>UNITAI_MERCHANT</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_HOLOGRAM_REVUE</Description>
+			<Help>TXT_KEY_UNIT_HZ_HOLOGRAM_REVUE_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_HOLOGRAM_REVUE_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_CULTURE</Advisor>
+			<bRivalTerritory>1</bRivalTerritory>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_MERCHANT</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_HOLOGRAPHIC_THEATER</BuildingType>
+				<BuildingType>BUILDING_VIRTUAL_REALITY_THEATER</BuildingType>
+				<BuildingType>BUILDING_HIGH_TECH_CULTURAL_ENRICHMENT</BuildingType>
+				<BuildingType>BUILDING_HOLODECK</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_HOLOGRAPHICS</PrereqTech>
+			<iCost>3000</iCost>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>8</iBaseUpkeep>
+			<iMoves>3</iMoves>
+			<iAsset>8</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>2</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>2</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_HOLOGRAM_REVUE</EarlyArtDefineTag>
+				</UnitMeshGroup>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_CELEBRITY</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_HZ_PERFORM</MissionType>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_HOME</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>0</iCommerce>
+								<iCommerce>0</iCommerce>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>1500</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpHomeHologramRevue</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def residents(city):
+									gc = CyGlobalContext()
+									iCount = 0
+									for szSpecialist in ['SPECIALIST_ARTIST','SPECIALIST_CELEBRITY']:
+										iSpecialist = gc.getInfoTypeForString(szSpecialist)
+										if iSpecialist != -1:
+											iCount = iCount + city.getAddedFreeSpecialistCount(iSpecialist)
+									return iCount
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return False
+										if city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return
+										city.changeHappinessTimer(merryTurns())
+										iSpecialist = CyGlobalContext().getInfoTypeForString('SPECIALIST_CELEBRITY')
+										if iSpecialist != -1 and 3 > residents(city):
+											city.changeFreeSpecialistCount(iSpecialist, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"+" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and residents(city) >= 3:
+											return sText + u"; three troupes already live here, so the players move on"
+										return sText + u"; the players stay on as a resident Celebrity"
+									except:
+										return u"a merry city"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_TOUR</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>1500</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpTourHologramRevue</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def showCulture():
+									gc = CyGlobalContext()
+									return 1500 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return False
+										if city.isNPC() or city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										if CyGlobalContext().getTeam(unit.getTeam()).isAtWarWith(city.getTeam()):
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return
+										iHost = city.getOwner()
+										iGuest = unit.getOwner()
+										city.changeCulture(iHost, showCulture(), True)
+										city.changeHappinessTimer(merryTurns())
+										host = CyGlobalContext().getPlayer(iHost)
+										if 1 > host.AI_getAttitudeExtra(iGuest):
+											host.AI_changeAttitudeExtra(iGuest, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"the host city gains " + str(showCulture()) + u" culture and +" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and CyGlobalContext().getPlayer(city.getOwner()).AI_getAttitudeExtra(unit.getOwner()) >= 1:
+											return sText + u"; shows cannot raise its ruler's opinion of you any further"
+										return sText + u"; its ruler's opinion of you rises by 1"
+									except:
+										return u"the host city celebrates"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+		<!-- Zero-G Acrobats (Transhuman): TECH_WEIGHTLESS_FLIGHT -> obsolete with nothing; trained with BUILDING_FB6_ZERO_G_GAMES_ARENA / BUILDING_FB6_HOLOGRAPHIC_AMPHITHEATRE; settles as SPECIALIST_CELEBRITY (cap 3 per city); models: the troupe's shuttle (model of the live space settlers) -->
+		<UnitInfo>
+			<Type>UNIT_HZ_ZERO_G_ACROBATS</Type>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_ENTERTAINER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_SOLAR_SAIL_SPACESHIP</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_PILOTING</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_SOLO</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_HUGE</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_SPACECRAFT</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_CISLUNAR</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_SOLAR_SYSTEM</MapCategoryType>
+			</MapCategoryTypes>
+			<TerrainImpassableTypes>
+				<TerrainType>TERRAIN_SUN</TerrainType>
+			</TerrainImpassableTypes>
+			<DefaultUnitAI>UNITAI_MERCHANT</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_ZERO_G_ACROBATS</Description>
+			<Help>TXT_KEY_UNIT_HZ_ZERO_G_ACROBATS_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_ZERO_G_ACROBATS_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_CULTURE</Advisor>
+			<bCanMoveAllTerrain>1</bCanMoveAllTerrain>
+			<bCanMoveImpassable>1</bCanMoveImpassable>
+			<bIgnoreTerrainCost>1</bIgnoreTerrainCost>
+			<bRivalTerritory>1</bRivalTerritory>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_MERCHANT</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_FB6_ZERO_G_GAMES_ARENA</BuildingType>
+				<BuildingType>BUILDING_FB6_HOLOGRAPHIC_AMPHITHEATRE</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_WEIGHTLESS_FLIGHT</PrereqTech>
+			<iCost>5600</iCost>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>11</iBaseUpkeep>
+			<iMoves>24</iMoves>
+			<iAsset>10</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>1</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>1</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_ZERO_G_ACROBATS</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_HZ_PERFORM</MissionType>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_HOME</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>0</iCommerce>
+								<iCommerce>0</iCommerce>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>2800</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpHomeZeroGAcrobats</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def residents(city):
+									gc = CyGlobalContext()
+									iCount = 0
+									for szSpecialist in ['SPECIALIST_ARTIST','SPECIALIST_CELEBRITY']:
+										iSpecialist = gc.getInfoTypeForString(szSpecialist)
+										if iSpecialist != -1:
+											iCount = iCount + city.getAddedFreeSpecialistCount(iSpecialist)
+									return iCount
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return False
+										if city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										gc = CyGlobalContext()
+										iTerrain = plot.getTerrainType()
+										if iTerrain == -1:
+											return False
+										if iTerrain not in [gc.getInfoTypeForString('TERRAIN_'+t) for t in ['CISLUNAR_SPACE','INNER_SOLAR_SYSTEM','OUTER_SOLAR_SYSTEM','TRANSNEPTUNIAN_SPACE']]:
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return
+										city.changeHappinessTimer(merryTurns())
+										iSpecialist = CyGlobalContext().getInfoTypeForString('SPECIALIST_CELEBRITY')
+										if iSpecialist != -1 and 3 > residents(city):
+											city.changeFreeSpecialistCount(iSpecialist, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"+" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and residents(city) >= 3:
+											return sText + u"; three troupes already live here, so the players move on"
+										return sText + u"; the players stay on as a resident Celebrity"
+									except:
+										return u"a merry city"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+						<Outcome>
+							<OutcomeType>OUTCOME_HZ_PERFORM_TOUR</OutcomeType>
+							<iChance>100</iChance>
+							<Commerces>
+								<iCommerce>
+									<Adapt>
+										<ID>ADAPT_DEFAULT</ID>
+										<Constant>2800</Constant>
+									</Adapt>
+								</iCommerce>
+							</Commerces>
+							<PythonName>HzQpTourZeroGAcrobats</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def merryTurns():
+									gc = CyGlobalContext()
+									iTurns = 10 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+									if iTurns > 2:
+										return iTurns
+									return 2
+								def showCulture():
+									gc = CyGlobalContext()
+									return 2800 * gc.getGameSpeedInfo(gc.getGame().getGameSpeedType()).getSpeedPercent() // 100
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return False
+										if city.isNPC() or city.isDisorder() or city.isOccupation():
+											return False
+										if city.getHappinessTimer() > 0:
+											return False
+										if CyGlobalContext().getTeam(unit.getTeam()).isAtWarWith(city.getTeam()):
+											return False
+										gc = CyGlobalContext()
+										iTerrain = plot.getTerrainType()
+										if iTerrain == -1:
+											return False
+										if iTerrain not in [gc.getInfoTypeForString('TERRAIN_'+t) for t in ['CISLUNAR_SPACE','INNER_SOLAR_SYSTEM','OUTER_SOLAR_SYSTEM','TRANSNEPTUNIAN_SPACE']]:
+											return False
+										return True
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() == unit.getOwner():
+											return
+										iHost = city.getOwner()
+										iGuest = unit.getOwner()
+										city.changeCulture(iHost, showCulture(), True)
+										city.changeHappinessTimer(merryTurns())
+										host = CyGlobalContext().getPlayer(iHost)
+										if 1 > host.AI_getAttitudeExtra(iGuest):
+											host.AI_changeAttitudeExtra(iGuest, 1)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									try:
+										sText = u"the host city gains " + str(showCulture()) + u" culture and +" + str(CyGlobalContext().getDefineINT('TEMP_HAPPY')) + u" happiness for " + str(merryTurns()) + u" turns"
+										city = plot.getPlotCity()
+										if city is not None and CyGlobalContext().getPlayer(city.getOwner()).AI_getAttitudeExtra(unit.getOwner()) >= 1:
+											return sText + u"; shows cannot raise its ruler's opinion of you any further"
+										return sText + u"; its ruler's opinion of you rises by 1"
+									except:
+										return u"the host city celebrates"
+								def getAIValue(unit, plot):
+									return 0
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+	</UnitInfos>
+</Civ4UnitInfos>

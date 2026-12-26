@@ -1,0 +1,27 @@
+## round 14 (stage run), run r14_T6a: 510 buildings listed; (civilization, building) pairs standing at the start 0
+era	buildable (new pairs, ever)	built (new pairs)	share built
+Classical	268	2	0.7 %
+Medieval	511	19	3.7 %
+Renaissance	624	3	0.5 %
+Industrial	651	6	0.9 %
+Atomic	1316	2	0.2 %
+Information	451	0	0.0 %
+eras 2-7	3821	32	0.8 %
+
+## installed buildings of eras 2-7 (no-stage run), run r14_T6b: 3200 buildings listed; (civilization, building) pairs standing at the start 555
+era	buildable (new pairs, ever)	built (new pairs)	share built
+Classical	1330	66	5.0 %
+Medieval	1809	130	7.2 %
+Renaissance	2146	78	3.6 %
+Industrial	2474	147	5.9 %
+Atomic	2081	25	1.2 %
+Information	834	8	1.0 %
+eras 2-7	10674	454	4.3 %
+
+## turn time (from the "P n begin (turn T)" stamps; first turn and scan turns left out: 126 turns compared)
+stage run r14_T6a: mean 12.48 s, median 12.21 s
+no stage  r14_T6b: mean 11.81 s, median 11.56 s
+difference (stage - no stage): mean +0.67 s (+5.7 %), median of per-turn differences +0.77 s
+  turns 1888-1957: stage 11.33 s, no stage 11.04 s (+0.29 s)
+  turns 1958-2027: stage 12.65 s, no stage 12.24 s (+0.41 s)
+  turns 2028-2097: stage 13.47 s, no stage 12.15 s (+1.32 s)

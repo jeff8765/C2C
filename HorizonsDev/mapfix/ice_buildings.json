@@ -1,0 +1,603 @@
+{
+ "BUILDING_FB5_AEROSTAT_ANCHORAGE": [
+  {
+   "file": "Modules\\FutureBuildings\\FutureBuildings5_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_JUPITER",
+    "TERRAIN_SATURN",
+    "TERRAIN_URANUS",
+    "TERRAIN_NEPTUNE"
+   ],
+   "ands": [],
+   "cats": [
+    "JOVIAN"
+   ],
+   "tech": "TECH_HYPERSONIC_FLIGHT",
+   "cost": "3255",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_FB5_CLOUD_DECK_HABITAT": [
+  {
+   "file": "Modules\\FutureBuildings\\FutureBuildings5_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_JUPITER",
+    "TERRAIN_SATURN",
+    "TERRAIN_URANUS",
+    "TERRAIN_NEPTUNE"
+   ],
+   "ands": [],
+   "cats": [
+    "JOVIAN"
+   ],
+   "tech": "TECH_NANO_ARCHITECTURE",
+   "cost": "3755",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_FB5_HELIUM_THREE_SCOOP": [
+  {
+   "file": "Modules\\FutureBuildings\\FutureBuildings5_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_JUPITER",
+    "TERRAIN_SATURN",
+    "TERRAIN_URANUS",
+    "TERRAIN_NEPTUNE"
+   ],
+   "ands": [],
+   "cats": [
+    "JOVIAN"
+   ],
+   "tech": "TECH_FUSION",
+   "cost": "4655",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_FB5_JOVIAN_AEROSTAT_ARCOLOGY": [
+  {
+   "file": "Modules\\FutureBuildings\\FutureBuildings5_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_JUPITER",
+    "TERRAIN_SATURN",
+    "TERRAIN_URANUS",
+    "TERRAIN_NEPTUNE"
+   ],
+   "ands": [],
+   "cats": [
+    "JOVIAN"
+   ],
+   "tech": "TECH_ORGANIC_CITIES",
+   "cost": "9455",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_FB5_METALLIC_HYDROGEN_TAP": [
+  {
+   "file": "Modules\\FutureBuildings\\FutureBuildings5_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_JUPITER",
+    "TERRAIN_SATURN",
+    "TERRAIN_URANUS",
+    "TERRAIN_NEPTUNE"
+   ],
+   "ands": [],
+   "cats": [
+    "JOVIAN"
+   ],
+   "tech": "TECH_ATOMIC_SCALE_ENGINEERING",
+   "cost": "13255",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_FB5_NITROGEN_GEYSER_STATION": [
+  {
+   "file": "Modules\\FutureBuildings\\FutureBuildings5_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_TRITON"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_CRYONICS",
+   "cost": "6055",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_DEEP_SPACE_BIOFORMING_STUDIO": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_MERCURY",
+    "TERRAIN_ASTEROID_SURFACE",
+    "TERRAIN_CALLISTO",
+    "TERRAIN_EUROPA",
+    "TERRAIN_GANYMEDE",
+    "TERRAIN_IO",
+    "TERRAIN_ENCELADUS",
+    "TERRAIN_UMBRIEL",
+    "TERRAIN_TRITON",
+    "TERRAIN_KUIPER_BELT_OBJECT"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_HUMAN_TRANSMUTATION",
+   "cost": "1867",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_JOVIAN_FUSION_CANDLE": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_JUPITER",
+    "TERRAIN_SATURN",
+    "TERRAIN_URANUS",
+    "TERRAIN_NEPTUNE"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_ORBITAL_ENGINEERING",
+   "cost": "10707",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_JOVIAN_ANTIMATTER_HARVESTER": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_JUPITER",
+    "TERRAIN_SATURN",
+    "TERRAIN_URANUS",
+    "TERRAIN_NEPTUNE"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_ANTIMATTER_PRODUCTION",
+   "cost": "4123",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_MIRANDA_BASE_JUMPING": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_UMBRIEL"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_FUSION_SPACECRAFT",
+   "cost": "5111",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_NEPTUNE_CHANDELIER_CITY": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_NEPTUNE"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_ADAPTIVE_ARCHITECTURE",
+   "cost": "8676",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_NEPTUNE_ORBITAL_RING": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_NEPTUNE"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_PLANET_CRACKING",
+   "cost": "23432",
+   "maxg": "",
+   "maxp": "1",
+   "force": ""
+  }
+ ],
+ "BUILDING_NEPTUNE_VOLATILE_MINE": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_NEPTUNE"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_PLANET_CRACKING",
+   "cost": "7810",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_NEPTUNE_WIND_TURBINE": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_NEPTUNE"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_ADVANCED_WARMACHINES",
+   "cost": "1867",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_URANIAN_LUNAR_HEATING": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_UMBRIEL"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_SHIELDING",
+   "cost": "1452",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_URANIAN_LUNAR_MAGNETIC_FIELD": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_UMBRIEL"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_PLANETARY_DEFENSES",
+   "cost": "2363",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_DEEP_SPACE_ORBITAL_BASE": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_MERCURY",
+    "TERRAIN_ASTEROID_SURFACE",
+    "TERRAIN_CALLISTO",
+    "TERRAIN_EUROPA",
+    "TERRAIN_GANYMEDE",
+    "TERRAIN_IO",
+    "TERRAIN_ENCELADUS",
+    "TERRAIN_UMBRIEL",
+    "TERRAIN_TRITON",
+    "TERRAIN_KUIPER_BELT_OBJECT"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_KUIPER_BELT_EXPLORATION",
+   "cost": "959",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_DEEP_SPACE_SOLAR_ARRAY_OUTER_SOLAR_SYSTEM": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_OUTER_SOLAR_SYSTEM",
+    "TERRAIN_JUPITER",
+    "TERRAIN_SATURN",
+    "TERRAIN_URANUS",
+    "TERRAIN_NEPTUNE",
+    "TERRAIN_EUROPA",
+    "TERRAIN_INNER_SOLAR_SYSTEM",
+    "TERRAIN_MERCURY",
+    "TERRAIN_ASTEROID_SURFACE"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_DEEP_SPACE_COLONIES",
+   "cost": "823",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_DEEP_SPACE_SOLAR_ARRAY_TRANSNEPTUNIAN": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_TRANSNEPTUNIAN_SPACE",
+    "TERRAIN_KUIPER_BELT_OBJECT",
+    "TERRAIN_OUTER_SOLAR_SYSTEM",
+    "TERRAIN_JUPITER",
+    "TERRAIN_SATURN",
+    "TERRAIN_URANUS",
+    "TERRAIN_NEPTUNE",
+    "TERRAIN_EUROPA",
+    "TERRAIN_INNER_SOLAR_SYSTEM",
+    "TERRAIN_MERCURY",
+    "TERRAIN_ASTEROID_SURFACE"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_SOLAR_ORDNANCE",
+   "cost": "2959",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_TERRAFORMED_NEPTUNE": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_NEPTUNE"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_JOVIAN_TERRAFORMING",
+   "cost": "42829",
+   "maxg": "1",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_TERRAFORMED_OBERON": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_UMBRIEL"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_LUNAR_TERRAFORMING",
+   "cost": "22747",
+   "maxg": "1",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_TERRAFORMED_TITANIA": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_UMBRIEL"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_LUNAR_TERRAFORMING",
+   "cost": "22747",
+   "maxg": "1",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_TERRAFORMED_TRITON": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_TRITON"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_LUNAR_TERRAFORMING",
+   "cost": "22747",
+   "maxg": "1",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_TERRAFORMED_URANUS": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_URANUS"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_JOVIAN_TERRAFORMING",
+   "cost": "42829",
+   "maxg": "1",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_TRITON_COLONY": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_TRITON"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_KUIPER_BELT_EXPLORATION",
+   "cost": "959",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_TRITON_GEOTHERMAL_POWER_PLANT": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_TRITON"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_ASTROGATION_CONSTELLATION",
+   "cost": "1272",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_TRITON_HEAT_RING": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_TRITON"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_ADVANCED_SHIELDING",
+   "cost": "1867",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_TRITON_MILITARY_BASE": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_TRITON"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_LAUNCH_ARCOLOGY",
+   "cost": "18377",
+   "maxg": "1",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_UMBRIEL_COLONY": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_UMBRIEL"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_KUIPER_BELT_EXPLORATION",
+   "cost": "959",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_URANIAN_SF6_GENERATOR": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_UMBRIEL"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_ARTIFICIAL_NUCLEOSYNTHESIS",
+   "cost": "1650",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_URANUS_FLOATING_CITY": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_URANUS"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_COLONY_ARCOLOGY",
+   "cost": "4123",
+   "maxg": "",
+   "maxp": "",
+   "force": ""
+  }
+ ],
+ "BUILDING_URANUS_HELIUM_3_MINE": [
+  {
+   "file": "Modules\\Pepper2000\\P2K_CIV4BuildingInfos.xml",
+   "ors": [
+    "TERRAIN_URANUS"
+   ],
+   "ands": [],
+   "cats": [
+    "SOLAR_SYSTEM"
+   ],
+   "tech": "TECH_NUCLEAR_PULSE_PROPULSION",
+   "cost": "9926",
+   "maxg": "",
+   "maxp": "1",
+   "force": ""
+  }
+ ]
+}

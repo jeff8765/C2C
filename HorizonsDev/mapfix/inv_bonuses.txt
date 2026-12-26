@@ -1,0 +1,101 @@
+﻿
+==============================================================================================================
+BONUSES that list any space terrain (all *BonusInfos*.xml), with placement tags
+==============================================================================================================
+
+BONUS_ABANDONED_CIVILIZATION   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml]
+    tags: iPlacementOrder=9, iConstAppearance=35, iTilesPer=32, iMinAreaSize=3, bArea=1, bFlatlands=1, bNormalize=1, TechReveal=TECH_ECOSYNTHESIS, rands=25+25+25+25, yield=0/0/3
+    TerrainBooleans (no feature): ORION_ARM,MILKY_WAY,STAR_CLUSTER
+    FeatureBooleans: MINI_NEPTUNE,SUPER_EARTH,DESERT_PLANET,OCEAN_PLANET ON FeatureTerrain: TRANSTELLAR_SPACE
+    -> eligible terrains that C2C_Sol places (feature-less): NONE
+    -> lists an ice-giant terrain: no
+
+BONUS_ABANDONED_MEGASTRUCTURE   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml]
+    tags: iPlacementOrder=9, iConstAppearance=35, iTilesPer=32, iMinAreaSize=3, bArea=1, bFlatlands=1, bNormalize=1, TechReveal=TECH_ARTIFICIAL_STARS, rands=25+25+25+25, yield=0/0/3
+    TerrainBooleans (no feature): LOCAL_GROUP,VIRGO_SUPERCLUSTER,OBSERVABLE_UNIVERSE,DISTANT_COSMOS
+    -> eligible terrains that C2C_Sol places (feature-less): NONE
+    -> lists an ice-giant terrain: no
+
+BONUS_EXOTIC_LIFEFORMS   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml]
+    tags: iPlacementOrder=9, iConstAppearance=35, iTilesPer=32, iMinAreaSize=3, bArea=1, bFlatlands=1, bNormalize=1, TechReveal=TECH_ENDLESS_EXPLORATION, rands=25+25+25+25, yield=0/0/3
+    TerrainBooleans (no feature): OBSERVABLE_UNIVERSE,INTERGALACTIC_VOID,DISTANT_COSMOS
+    -> eligible terrains that C2C_Sol places (feature-less): NONE
+    -> lists an ice-giant terrain: no
+
+BONUS_EXTRATERRESTRIAL_MICROBES   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml]
+    tags: iPlacementOrder=9, iConstAppearance=35, iTilesPer=32, iMinAreaSize=3, bArea=1, bFlatlands=1, bNormalize=1, TechReveal=TECH_JOVIAN_EXPLORATION, rands=25+25+25+25, yield=1/1/1
+    TerrainBooleans (no feature): TITAN,EUROPA,ENCELADUS,MARTIAN_ICE,MARTIAN_PERMAFROST,MARTIAN_DESERT,MARTIAN_DUNES,MARTIAN_BARREN,MARTIAN_PLAINS,MARTIAN_ROCKY
+    -> eligible terrains that C2C_Sol places (feature-less): TITAN,EUROPA,ENCELADUS,MARTIAN_ICE,MARTIAN_PERMAFROST,MARTIAN_DESERT,MARTIAN_DUNES,MARTIAN_BARREN,MARTIAN_PLAINS,MARTIAN_ROCKY
+    -> lists an ice-giant terrain: no
+
+BONUS_MARTIAN_BLUEBERRIES   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml]
+    tags: iPlacementOrder=9, iConstAppearance=35, iTilesPer=32, iMinAreaSize=3, bArea=1, bFlatlands=1, bNormalize=1, TechReveal=TECH_PLANETARY_EXTRACTION, rands=25+25+25+25, yield=0/3/0
+    TerrainBooleans (no feature): MARTIAN_ICE,MARTIAN_PERMAFROST,MARTIAN_DESERT,MARTIAN_DUNES,MARTIAN_BARREN,MARTIAN_PLAINS,MARTIAN_ROCKY
+    -> eligible terrains that C2C_Sol places (feature-less): MARTIAN_ICE,MARTIAN_PERMAFROST,MARTIAN_DESERT,MARTIAN_DUNES,MARTIAN_BARREN,MARTIAN_PLAINS,MARTIAN_ROCKY
+    -> lists an ice-giant terrain: no
+
+BONUS_METALLIC_ASTEROID   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml]
+    tags: iPlacementOrder=9, iConstAppearance=35, iTilesPer=32, iMinAreaSize=3, bArea=1, bFlatlands=1, bNormalize=1, TechReveal=TECH_ASTEROID_BELT_PROBES, rands=25+25+25+25, yield=0/3/0
+    TerrainBooleans (no feature): ASTEROID_SURFACE,KUIPER_BELT_OBJECT
+    FeatureBooleans: OORT_CLOUD,ASTEROIDS ON FeatureTerrain: INNER_SOLAR_SYSTEM,OUTER_SOLAR_SYSTEM,TRANSNEPTUNIAN_SPACE,TRANSTELLAR_SPACE
+    -> eligible terrains that C2C_Sol places (feature-less): ASTEROID_SURFACE,KUIPER_BELT_OBJECT
+    -> lists an ice-giant terrain: no
+
+BONUS_ORGANIC_VOLATILES   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml]
+    tags: iPlacementOrder=9, iConstAppearance=35, iTilesPer=32, iMinAreaSize=3, bArea=1, bFlatlands=1, bNormalize=1, TechReveal=TECH_ASTEROID_BELT_PROBES, rands=25+25+25+25, yield=3/0/0
+    TerrainBooleans (no feature): ASTEROID_SURFACE,KUIPER_BELT_OBJECT
+    FeatureBooleans: OORT_CLOUD,ASTEROIDS ON FeatureTerrain: INNER_SOLAR_SYSTEM,OUTER_SOLAR_SYSTEM,TRANSNEPTUNIAN_SPACE,TRANSTELLAR_SPACE
+    -> eligible terrains that C2C_Sol places (feature-less): ASTEROID_SURFACE,KUIPER_BELT_OBJECT
+    -> lists an ice-giant terrain: no
+
+BONUS_XENOFAUNA   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml]
+    tags: iPlacementOrder=9, iConstAppearance=35, iTilesPer=32, iMinAreaSize=3, bArea=1, bFlatlands=1, bNormalize=1, TechReveal=TECH_PLANET_SCOUTING, rands=25+25+25+25, yield=3/0/0
+    TerrainBooleans (no feature): ORION_ARM,MILKY_WAY,STAR_CLUSTER
+    FeatureBooleans: MINI_NEPTUNE,SUPER_EARTH,DESERT_PLANET,OCEAN_PLANET ON FeatureTerrain: TRANSTELLAR_SPACE
+    -> eligible terrains that C2C_Sol places (feature-less): NONE
+    -> lists an ice-giant terrain: no
+
+BONUS_XENOFLORA   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml]
+    tags: iPlacementOrder=9, iConstAppearance=35, iTilesPer=32, iMinAreaSize=3, bArea=1, bFlatlands=1, bNormalize=1, TechReveal=TECH_PLANET_SCOUTING, rands=25+25+25+25, yield=3/0/0
+    TerrainBooleans (no feature): ORION_ARM,MILKY_WAY,STAR_CLUSTER
+    FeatureBooleans: MINI_NEPTUNE,SUPER_EARTH,DESERT_PLANET,OCEAN_PLANET ON FeatureTerrain: TRANSTELLAR_SPACE
+    -> eligible terrains that C2C_Sol places (feature-less): NONE
+    -> lists an ice-giant terrain: no
+
+BONUS_CARBON_DIOXIDE_ICE   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml]
+    tags: iPlacementOrder=9, iConstAppearance=100, iTilesPer=332, iMinAreaSize=3, bHills=1, bFlatlands=1, bNoRiverSide=1, bNormalize=1, TechReveal=TECH_ASTROGEOLOGY, rands=25+25+25+25
+    TerrainBooleans (no feature): LUNAR_HIGHLAND
+    -> eligible terrains that C2C_Sol places (feature-less): LUNAR_HIGHLAND
+    -> lists an ice-giant terrain: no
+
+BONUS_HELIUM_3   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml]
+    tags: iPlacementOrder=9, iConstAppearance=100, iTilesPer=64, iMinAreaSize=3, bFlatlands=1, bNoRiverSide=1, bNormalize=1, TechReveal=TECH_ASTROGEOLOGY, rands=25+25+25+25, yield=0/1/0
+    TerrainBooleans (no feature): LUNAR_REGOLITH,LUNAR_MARE,LUNAR_RILLE
+    -> eligible terrains that C2C_Sol places (feature-less): LUNAR_REGOLITH,LUNAR_MARE,LUNAR_RILLE
+    -> lists an ice-giant terrain: no
+
+BONUS_QUANTONIUM_CRYSTALS   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml]
+    tags: iPlacementOrder=9, iConstAppearance=100, iTilesPer=128, iMinAreaSize=3, bHills=1, bFlatlands=1, bNoRiverSide=1, bNormalize=1, TechReveal=TECH_3D_PROJECTIONS, rands=25+25+25+25, yield=0/0/5
+    TerrainBooleans (no feature): HYPERSPACE
+    -> eligible terrains that C2C_Sol places (feature-less): NONE
+    -> lists an ice-giant terrain: no
+
+BONUS_IRON_ORE   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml; XML\Terrain\CIV4BonusInfos.xml]
+    tags: iPlacementOrder=1, iConstAppearance=400, iTilesPer=400, iMinAreaSize=3, bHills=1, bFlatlands=1, bPeaks=1, TechReveal=TECH_MINING, iUniqueRange=8, rands=25+25+25+25, yield=0/3/0
+    TerrainBooleans (no feature): LUNAR_HIGHLAND,LUNAR_DOME,ROCKY,BADLAND,JAGGED,BARREN,DESERT,SCRUB,DUNES,PLAINS,GRASSLAND,LUSH,TAIGA,TUNDRA,PERMAFROST,ICE
+    -> eligible terrains that C2C_Sol places (feature-less): LUNAR_HIGHLAND,LUNAR_DOME
+    -> lists an ice-giant terrain: no
+
+BONUS_TITANIUM_ORE   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml; XML\Terrain\CIV4BonusInfos.xml]
+    tags: iPlacementOrder=4, iConstAppearance=200, iTilesPer=168, iMinAreaSize=3, bHills=1, bFlatlands=1, bPeaks=1, bNormalize=1, TechReveal=TECH_ADVANCED_METALLURGY, iUniqueRange=3, rands=25+25+25+25, yield=0/2/1
+    TerrainBooleans (no feature): LUNAR_HIGHLAND,LUNAR_DOME,ROCKY,BADLAND,JAGGED,BARREN,DESERT,SCRUB,DUNES,PLAINS,GRASSLAND,LUSH,TAIGA,TUNDRA,PERMAFROST,ICE
+    -> eligible terrains that C2C_Sol places (feature-less): LUNAR_HIGHLAND,LUNAR_DOME
+    -> lists an ice-giant terrain: no
+
+BONUS_BAUXITE_ORE   [Modules\Pepper2000\P2K_CIV4BonusInfos.xml; XML\Terrain\CIV4BonusInfos.xml]
+    tags: iPlacementOrder=3, iConstAppearance=300, iTilesPer=500, iMinAreaSize=3, bHills=1, bFlatlands=1, bPeaks=1, TechReveal=TECH_INDUSTRIALISM, iUniqueRange=6, rands=50+50+50+50, yield=0/2/1
+    TerrainBooleans (no feature): LUNAR_HIGHLAND,LUNAR_DOME,ROCKY,BADLAND,JAGGED,BARREN,DESERT,SCRUB,DUNES,PLAINS,GRASSLAND,LUSH,MUDDY,MARSH,TAIGA,TUNDRA,PERMAFROST,ICE
+    -> eligible terrains that C2C_Sol places (feature-less): LUNAR_HIGHLAND,LUNAR_DOME
+    -> lists an ice-giant terrain: no
+
+bonuses listing a space terrain: 15

@@ -1,0 +1,11 @@
+real state: dirty True, game_pid 8996, game_ctime 134394295037069221
+fake state written: same pid, creation time 1 s off, no open run
+  finish (fake state): a game not started by the bench is running - left alone (pid [8996])
+  finish (fake state): state {'dirty': False, 'last': 'fixproof_b', 'game_pid': 8996, 'game_ctime': 134394295027069221} running [] foreign [8996]
+game pid 8996 still running after finish with the fake state: True
+real state put back
+  finish (real state): note: the engine rewrote its scratch file WorldBuilder\WBQuickSave.CivBeyondSwordWBSave
+  finish (real state): restored single\auto\AutoSave_Initial_BC-200000.CivBeyondSwordSave
+  finish (real state): settings restored; saves checked: 16 files, 0 new, 2 changed, 0 missing
+  finish (real state): state {'dirty': False, 'last': 'fixproof_b'} running [] foreign []
+game pid 8996 running after finish with the real state: False

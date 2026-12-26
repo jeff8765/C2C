@@ -1,0 +1,109 @@
+PASS  sandbox made
+PASS  the sandbox runs rebuilt14 and holds Acts II + III (JK VK VL)
+    wonder models in the sandbox: 17
+    | === round 12: acts I,II,III - staged and wanted: KA KB KT KS KE KP KX VK VL JK
+    | === staging snapshot taken (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\assemble_staging_snapshot): stagin
+    | === round 12 re-homes (tools/rehome_r12.py apply)
+    | apply: 3 lines written, 0 refused (ledger content\r12\rehome_applied_r12.tsv)
+    | === round 12 weave: techweave.py emit
+    | === round 12 weave: techweave.py verify
+    | === round 12 guide pages
+    | assembly complete - next: python tools/integrate.py install
+    | === staging put back to the state before the assembly (end of the assembly): 5 paths (restored KZ\notes_KZ.md, restored KZ\XML\GameText\Modules\Horizons\Horizons_KZ_CIV4GameText.xml, restored PH\Modules\Horizon
+PASS  A1 assemble --r12-acts=I,II,III --dll rebuilt15 exit 0
+    |   will replace: Modules\Horizons\Horizons_CIV4ArtDefines_Building.xml
+    |   will replace: Modules\Horizons\Horizons_CIV4ArtDefines_Movie.xml
+    |   will replace: Modules\Horizons\Horizons_PH_CIV4BuildingInfos.xml
+    |   will replace: Modules\Horizons\Horizons_TX_CIV4TechInfos.xml
+    |   will replace: Modules\Horizons\Horizons_WN_CIV4BuildInfos.xml
+    |   will replace: Modules\Horizons\Horizons_WN_CIV4ImprovementInfos.xml
+    |   will replace: XML\GameText\Modules\Horizons\Horizons_KZ_CIV4GameText.xml
+    | files: 6646  {'same': 6415, 'CHANGE': 7, 'new': 224}  (same = size and time stamp of final's copy; check --deep compares every byte, as the end of an install does)
+    |   LD (apply_core_patch_ld.py check): ok
+    |   AY (apply_core_patch_ay.py check): ok
+    |   TX (apply_core_patch_tx.py check): ok
+    |   DA (apply_core_patch_da.py check): ok
+    |   BA (apply_core_patch_ba.py check): ok
+    |   GX (apply_core_patch_gx.py check): ok
+    |   GX (apply_core_patch_r10.py check): ok
+    |   GU (apply_core_patch_gu.py check): ok
+    |   LG (apply_core_patch_lg.py check): ok
+    |   KA (apply_core_patch_r12.py check): ok
+    |   KA (apply_core_patch_r12defs.py check): ok
+    |   KP (apply_core_patch_kp.py check): ok
+    |   JK (apply_core_patch_jk.py check): ok
+    |   engine unit: in use rebuilt14 (sha1 dcd90ab698c5); record before round 10 rebuilt7g, round 10 uses rebuilt14 (C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scr
+    | round 12 Act I: final/ carries KA KB KT KS KE KP KX; installed -
+    | round 12 Act II: final/ carries VK VL; installed VK VL
+    | round 12 Act III: final/ carries JK; installed JK
+    |   generation installed: r11; final/ carries: r12 (round-7 archive ok)
+PASS  C1 check --dll rebuilt15 exit 0, no "!!!"
+    | tech unit preflight ok (scratch copy): check, apply, apply again, revert; 540 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 517 of them; core file 1106602 -> 11356
+    | engine unit: rebuilt14 in use now (sha1 dcd90ab698c5); round 10 will use rebuilt15 (copied into engine/dll from content/r10/engine/dll)
+    | engine unit (round 12 Act I): rebuilt14 in use now (sha1 dcd90ab698c5); Act I will use rebuilt15 (copyable)
+    | round 12: final/ carries KA KB KT KS KE KP KX VK VL JK (acts I,II,III); installed now: VK VL JK
+    | tech unit: the installed core patch is not what final/ gives - taking it off before the files change
+    | round-11 state: 5 files of the round-11 game archived before round 12 replaces them (C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx\backups_r11
+    | engine unit: variant rebuilt15: copied from C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\engine\dll\rebuilt15 (sha1
+    | engine unit: rebuilt15 in use (before round 10: rebuilt7g, written down in C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx\backups_r10_engine.js
+    | installed 231 files (0 mod files replaced with backup, 7 pack files refreshed)
+    | core patch LD (apply_core_patch_ld.py): already applied
+    | core patch AY (apply_core_patch_ay.py):
+    | core patch TX (apply_core_patch_tx.py):
+    | core patch DA (apply_core_patch_da.py):
+    | Assets/Python/Contrib/HzTapestry.py: patched (pack file, no backup)
+    | core patch BA (apply_core_patch_ba.py):
+    | Assets/Python/Contrib/HzTapestry.py: patched (pack file, no backup)
+    | core patch GX (apply_core_patch_gx.py):
+    | core patch GX (apply_core_patch_r10.py):
+    | core patch GU (apply_core_patch_gu.py):
+    | core patch LG (apply_core_patch_lg.py):
+    | Assets/Python/Contrib/HzTapestry.py: patched (pack file, no backup)
+    | core patch KA (apply_core_patch_r12.py):
+    | Assets/XML/Schema/C2C_CIV4UnitSchema.xml: patched (backup C2C_CIV4UnitSchema.xml.pre-horizons.bak created)
+    | core patch KA (apply_core_patch_r12defs.py):
+    | core patch KP (apply_core_patch_kp.py):
+    | Assets/Python/EntryPoints/CvRandomEventInterface.py: patched (existing backup kept)
+    | Assets/Config/init.xml: patched (existing backup kept)
+    | core patch JK (apply_core_patch_jk.py):
+    | core patch tables (core_patch.py AP AQ):
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+PASS  I1 install --dll rebuilt15 exit 0
+PASS  I1 DLL = rebuilt15, tech unit r12, schema patched
+PASS  I1 re-homes in the game copy (WN improvement + build, PH) and KZ links Dikes and Sluices
+PASS  I1 KP's init.xml line beside JK's, KP's wrapper in CvRandomEventInterface.py, JK's 4 blocks kept
+PASS  I1 the defines in the module file, NOT in GlobalDefinesAlt.xml (switch off)
+PASS  I1 Act II models still in the shared art define
+    | files: 6646  {'same': 6646}  (every file compared byte for byte)
+    | round 12 Act I: final/ carries KA KB KT KS KE KP KX; installed KA KB KT KS KE KP KX
+    | round 12 Act II: final/ carries VK VL; installed VK VL
+    | round 12 Act III: final/ carries JK; installed JK
+    |   generation installed: r12; final/ carries: r12 (round-7 archive ok)
+PASS  V1 check --deep exit 0, every file same, no "!!!", installed = JK KA KB KE KP KS KT KX VK VL
+PASS  I2 a second install: installed 0 files
+    | tech unit: taking the core patch off (before the round-12 Act I files go and round 11's unit comes back)
+    |   core tech file reverted by apply_core_patch_techs.py: its original, 1106602 bytes, sha256 009688077074; backup removed
+    | core patch KA (apply_core_patch_r12.py): revert
+    |     backup identical to the reverted file: removed
+    | core patch KA (apply_core_patch_r12defs.py): revert
+    | Assets/XML/GlobalDefinesAlt.xml: nothing to revert
+    | core patch KP (apply_core_patch_kp.py): revert
+    |     backup kept (it differs from the reverted file: other patches of the pack)
+    |     backup kept (it differs from the reverted file: other patches of the pack)
+    | engine unit: rebuilt14 in use again (as before round 12 Act I)
+    | tech unit: the archived round-11 unit comes back (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\tools\tech_units\r11
+    |   tech unit preflight ok (scratch copy): check, apply, apply again, revert; 518 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 501 of them; core file 1106602 -> 113
+    |   tech unit swapped: r11 (518 technologies), core tech file sha 6c693afdeff9
+    | removed 26 files of batches KA KB KT KS KE KP KX, 85 art-define entries, 196 pictures (start a new game afterwards)
+    | NOTE: saves made while round 12 Act I was installed hold round-12 technology, building, build, improvement, feature and unit Types and CANNOT be loaded after this removal. Acts II (models) and III (the History 
+PASS  R1 remove KA KB KT KS KE KP KX exit 0
+PASS  R1 DLL back to rebuilt14, tech unit r11, schema / GlobalDefinesAlt / init / event interface back
+PASS  R1 Acts II + III untouched (installed JK VK VL; art define, CvMainInterface, HzHistory the start bytes)
+        ? Assets/Config/init.xml (same size, time 1796202512 -> 1796232811, not hashed on both sides)
+        ? Assets/CvGameCoreDLL.dll (same size, time 1796205743 -> 1796232811, not hashed on both sides)
+    fingerprint: added 0, removed 0, changed 0, unchanged 6728, touched (same bytes, other time) 10, time differs without a hash 2
+PASS  R1 fingerprint 0 / 0 / 0 against the start
+PASS  I3 install again exit 0, tech unit r12, DLL rebuilt15
+PASS  V2 check --deep exit 0, no "!!!"
+
+ALL PASS

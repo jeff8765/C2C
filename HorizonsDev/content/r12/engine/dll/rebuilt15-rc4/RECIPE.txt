@@ -1,0 +1,12 @@
+rebuilt15-rc4 recipe (2026-12-02, engine engineer): rc3 + earthai item A5 only (the works slot: a map work the city AI chose is built; DECISIONS_R12 23.2, ENGINE_BUILD_R15.md 6e)
+base: C:\Users\jeffr\HorizonsStore\engine\c2cbuild14\Sources (read-only rebuilt14 source)
+then, in this order: python <script> --src=<copy>/Sources for apply_patches15perf.py, apply_patches15earth.py, apply_patches15earthai.py
+       (copies in scripts/; earthai now ends with A5 (16 edits, all in CvUnitAI.cpp); perf, earth, r15patch.py, build15.sh byte-identical to rc3's)
+proof: fresh copy of c2cbuild14\Sources + the three scripts = c2cbuild15\Sources: 857 files, 0 differing (38 files changed
+       against rebuilt14, +2,337 / -40 lines; A5 alone +207 / -2 in CvUnitAI.cpp); re-run after the build with the copies in scripts/
+build: bash build15.sh 15rc4 in C:\Users\jeffr\HorizonsStore\engine\c2cbuild15, 16:30-17:33 (incremental: only Unity15.obj, the unity
+       object holding CvUnitAI.cpp, recompiled; link 63 min), exit=0, no compiler warning, LNK4089 as rebuilt14
+interface: engine\pecompare.py vs rebuilt14 -> "compatible at the interface level" (exports 1302 = 1302; imports as rc3)
+save format: unchanged (no new serialized data); no XML tag, no Python API change
+debug: define HZ_MAPWORK_AI_LOG > 0 -> Logs\HzMapWorkAI.log (needs LoggingEnabled = 1 in the ini); rc4 adds "... SLOT unit ID" lines
+result: sha1.txt. NOT installed.

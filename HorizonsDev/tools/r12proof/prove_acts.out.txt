@@ -1,0 +1,161 @@
+﻿    |   backups/r8_state -> backups_r8_state
+    |   backups/r9_state -> backups_r9_state
+    |   backups/r10_state -> backups_r10_state
+    |   + 38 round-12 files (Config, the build schema); the governor installer in C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\acts\sbx\HorizonsDev\governor
+PASS  sandbox made
+PASS  the sandbox is the round-11 game without any round-12 file (no stage was copied)
+PASS  check on the sandbox with the installed final: exit 0, every file same
+    |   final/strata: the plot-art file names 42 models, 16 of them pack models - all in final/
+    |   art-define overrides (decision 40): 5 live art defines replaced by Horizons_GX_ArtOverrides_CIV4ArtDefines_Improvement.xml (from content\r10\engine\gfx\artdefine_overrides.tsv): ARCHEOLOGICAL_SITE, FOSSIL_DIG_SITE, GROUNDWATER_WELL, MODERN_WINDMILL, SEA_MILL
+    |   KFM rule (decision 40): 45 ArtRefs of the plot-art file, each with a KFM exactly when its art define has one (art-define overrides applied)
+    |   LG: final/Assets/Python/Contrib/HzTapestry.py: LG's two insertions applied (after DA's and BA's)
+    |   great-person names: 750 unique names, each with its name text and its _PEDIA text
+    | gathered 1026 files into C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\acts\final_a\Assets
+PASS  gather --r12-acts=II exit 0
+    | packed: 3758 icons, 1002 splashes, 464 event pictures, 29 leader pictures, 20 flags, 112 alias pictures
+    | DXT pictures: 0 compressed, 1541 taken from the cache art\prod\.packcache
+    | religion buttons: 6 greyed _D twins
+PASS  pack --skyline=VK exit 0
+    |   final/strata: the plot-art file names 42 models, 16 of them pack models - all in final/
+    |   art-define overrides (decision 40): 5 live art defines replaced by Horizons_GX_ArtOverrides_CIV4ArtDefines_Improvement.xml (from content\r10\engine\gfx\artdefine_overrides.tsv): ARCHEOLOGICAL_SITE, FOSSIL_DIG_SITE, GROUNDWATER_WELL, MODERN_WINDMILL, SEA_MILL
+    |   KFM rule (decision 40): 45 ArtRefs of the plot-art file, each with a KFM exactly when its art define has one (art-define overrides applied)
+    |   LG: final/Assets/Python/Contrib/HzTapestry.py: LG's two insertions applied (after DA's and BA's)
+    |   great-person names: 750 unique names, each with its name text and its _PEDIA text
+    | gathered 1029 files into C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\acts\final_b\Assets
+PASS  gather --r12-acts=II,III exit 0
+    final_a against the sandbox: files: 6389  {'same': 6382, 'CHANGE': 1, 'new': 6}  (same = size and time stamp ; ['will replace: Modules\\Horizons\\Horizons_CIV4ArtDefines_Building.xml']
+PASS  final_a replaces only the shared building art define (+ adds the six models)
+    | Assets/Python/EntryPoints/CvCultureLinkInterface.py  (LF)  unchanged
+    |     AP CIVILIZATION_HZ_VIETNAM            in block
+    |     AP CIVILIZATION_HZ_MAJAPAHIT          in block
+    |     AP CIVILIZATION_HZ_CHOLA              in block
+    |     AP CIVILIZATION_HZ_NUBIA              in block
+    |     AP CIVILIZATION_HZ_SWAHILI            in block
+    |     AP CIVILIZATION_HZ_KONGO              in block
+    |     AP CIVILIZATION_HZ_PHOENICIA          in block
+    |     AP CIVILIZATION_HZ_ARMENIA            in block
+    |     AQ CIVILIZATION_HZ_GEORGIA            in block
+    |     AQ CIVILIZATION_HZ_HUNGARY            in block
+    |     AQ CIVILIZATION_HZ_VENICE             in block
+    |     AQ CIVILIZATION_HZ_HUNS               in block
+    |     AQ CIVILIZATION_HZ_MAPUCHE            in block
+    |     AQ CIVILIZATION_HZ_SHAWNEE            in block
+    |     AQ CIVILIZATION_HZ_HAITI              in block
+    |     AQ CIVILIZATION_HZ_GRAN_COLOMBIA      in block
+    | Assets/Python/Contrib/DynamicCivNames.py  (LF)  unchanged
+    |     AP LEADER_HZ_TRUNG_TRAC               in block
+    |     AP LEADER_HZ_AMANIRENAS               in block
+    |     AQ LEADER_HZ_TAMAR                    in block
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135164 bytes, sha256 6c693afdeff9; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6389 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 518 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install Act II exit 0
+PASS  the art define carries the three models
+PASS  check --deep after Act II: exit 0, every file same, Act II installed VK
+    | Assets/Python/EntryPoints/CvCultureLinkInterface.py  (LF)  unchanged
+    |     AP CIVILIZATION_HZ_VIETNAM            in block
+    |     AP CIVILIZATION_HZ_MAJAPAHIT          in block
+    |     AP CIVILIZATION_HZ_CHOLA              in block
+    |     AP CIVILIZATION_HZ_NUBIA              in block
+    |     AP CIVILIZATION_HZ_SWAHILI            in block
+    |     AP CIVILIZATION_HZ_KONGO              in block
+    |     AP CIVILIZATION_HZ_PHOENICIA          in block
+    |     AP CIVILIZATION_HZ_ARMENIA            in block
+    |     AQ CIVILIZATION_HZ_GEORGIA            in block
+    |     AQ CIVILIZATION_HZ_HUNGARY            in block
+    |     AQ CIVILIZATION_HZ_VENICE             in block
+    |     AQ CIVILIZATION_HZ_HUNS               in block
+    |     AQ CIVILIZATION_HZ_MAPUCHE            in block
+    |     AQ CIVILIZATION_HZ_SHAWNEE            in block
+    |     AQ CIVILIZATION_HZ_HAITI              in block
+    |     AQ CIVILIZATION_HZ_GRAN_COLOMBIA      in block
+    | Assets/Python/Contrib/DynamicCivNames.py  (LF)  unchanged
+    |     AP LEADER_HZ_TRUNG_TRAC               in block
+    |     AP LEADER_HZ_AMANIRENAS               in block
+    |     AQ LEADER_HZ_TAMAR                    in block
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135164 bytes, sha256 6c693afdeff9; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6392 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 518 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install Acts II + III exit 0, JK patched
+PASS  JK blocks in (4 + 1), governor kept
+PASS  check --deep after II + III: exit 0; Act III installed JK; JK script applied
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135164 bytes, sha256 6c693afdeff9; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6392 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 518 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  a second install: installed 0 files
+    | core patch JK (apply_core_patch_jk.py): revert
+    | mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\acts\sbx
+    | Assets/Python/Screens/CvMainInterface.py: JK blocks removed
+    |     backup identical to the reverted file: removed
+    | Assets/Config/init.xml: JK blocks removed
+    |     backup identical to the reverted file: removed
+    |   removed Assets\Python\Contrib\HzHistory.py
+    |   removed Assets\Python\Contrib\HzHistoryData.py
+    |   removed Assets\Python\Contrib\HzHistoryText.py
+    | removed 0 files of batches JK (start a new game afterwards)
+PASS  remove JK exit 0
+PASS  JK blocks out, governor kept
+        t Assets/Python/Contrib/HzAtlas.py (same bytes, time 1796181494 -> 1796181675)
+        t Assets/Python/Contrib/HzTapestry.py (same bytes, time 1796181495 -> 1796181675)
+        t Assets/Python/Screens/CvMainInterface.py (same bytes, time 1796061191 -> 1796181702)
+        ? Assets/Config/init.xml (same size, time 1794424333 -> 1796181702, not hashed on both sides)
+    fingerprint: added 0, removed 0, changed 0, unchanged 6700, touched (same bytes, other time) 3, time differs without a hash 1
+PASS  the game = the Act II state (fingerprint 0 / 0 / 0)
+    |   skyline: Horizons_CIV4ArtDefines_Building.xml: 3 wonder models taken out of their art defines (VK)
+    |   removed 6 art files shipped by the batches (Assets/art)
+    | round-11 state: files of the round-11 game put back (C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\acts\sbx\backups_r11_state)
+    |   Modules/Horizons/Horizons_CIV4ArtDefines_Building.xml: already as round 11 had it
+    | removed 0 files of batches VK (start a new game afterwards)
+PASS  remove VK exit 0; models out of the art define first; round-11 files back
+PASS  no model left in the art define
+        t Assets/Python/Contrib/HzAtlas.py (same bytes, time 1795977152 -> 1796181675)
+        t Assets/Python/Contrib/HzTapestry.py (same bytes, time 1795977154 -> 1796181675)
+        t Assets/Python/Screens/CvMainInterface.py (same bytes, time 1796061191 -> 1796181702)
+        ? Assets/Config/init.xml (same size, time 1794424333 -> 1796181702, not hashed on both sides)
+    fingerprint: added 0, removed 0, changed 0, unchanged 6694, touched (same bytes, other time) 3, time differs without a hash 1
+PASS  the game = the start (fingerprint 0 / 0 / 0)
+PASS  the three watched files are the start bytes
+    |     AP LEADER_HZ_AMANIRENAS               in block
+    |     AQ LEADER_HZ_TAMAR                    in block
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135164 bytes, sha256 6c693afdeff9; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6392 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 518 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install II + III at once exit 0
+    |   removed Assets\Python\Contrib\HzHistory.py
+    |   removed Assets\Python\Contrib\HzHistoryData.py
+    |   removed Assets\Python\Contrib\HzHistoryText.py
+    | round-11 state: files of the round-11 game put back (C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\acts\sbx\backups_r11_state)
+    |   Modules/Horizons/Horizons_CIV4ArtDefines_Building.xml: already as round 11 had it
+    | removed 0 files of batches VK JK (start a new game afterwards)
+PASS  remove VK JK exit 0
+        t Assets/Python/Contrib/HzAtlas.py (same bytes, time 1795977152 -> 1796181768)
+        t Assets/Python/Contrib/HzTapestry.py (same bytes, time 1795977154 -> 1796181769)
+        t Assets/Python/Screens/CvMainInterface.py (same bytes, time 1796061191 -> 1796181799)
+        ? Assets/Config/init.xml (same size, time 1794424333 -> 1796181799, not hashed on both sides)
+    fingerprint: added 0, removed 0, changed 0, unchanged 6694, touched (same bytes, other time) 3, time differs without a hash 1
+PASS  the game = the start (fingerprint 0 / 0 / 0)
+    | remove REFUSED: round 12 is installed (VK JK) - remove round 12 first:
+    |   python tools/integrate.py remove VK JK
+    | then the earlier round. Nothing was changed.
+PASS  remove of a round-11 batch while round 12 is installed: REFUSED
+    | tech unit preflight ok (scratch copy): check, apply, apply again, revert; 518 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 501 of them; core file 1106602 -> 1135164 bytes; every prerequisite resolves; revert = original bytes
+    | engine unit: rebuilt14 in use now (sha1 dcd90ab698c5); round 10 will use rebuilt14 (present in engine/dll)
+    | install REFUSED: round-12 batches JK are installed but final/ does not carry them - remove them first (python tools/integrate.py remove JK) or assemble with their act. Nothing was changed.
+PASS  install of a final without JK while JK is installed: REFUSED
+    |   !!! engine unit: rebuilt7g could not be put back - run "python tools/integrate.py engine use rebuilt7g"
+    | uninstall: 21 files restored, 19 folders / files removed (the HorizonsDev folder is left alone)
+    | tech unit: not installed: 944 core technologies, no module tech file, core file unpatched (no backup)
+    | NOTE: a game saved after any team owned or queued a round-7 technology cannot be loaded now that the technologies are gone ("Unreadable Save Game"). Saves from before round 7 and new games are fine.
+    | NOTE: saves made while round 8 was installed hold round-8 technology, unit, building and other Types and CANNOT be loaded after this removal (for units a hard load error; tombstones are not built). Saves from before the round-8 install and new games are fine.
+    | NOTE: saves made while round 9 was installed hold round-9 building, resource and improvement Types; treat them as NOT loadable after this removal (not tested in the game). Saves from before the round-9 install and new games are fine.
+    | NOTE: saves made while round 10 was installed hold round-10 improvement Types and tiles with several improvements; treat them as NOT loadable after this removal (not tested in the game). Saves from before the round-10 install and new games are fine.
+    | NOTE: saves made while round 11 was installed hold round-11 technology, building, unit, civic and other Types and CANNOT be loaded after this removal (for units a hard load error). Saves from before the round-11 install and new games are fine.
+PASS  uninstall exit 0; JK reverted by its script before the backups
+PASS  after uninstall: no JK block, the governor blocks still there (no stale backup restored)
+PASS  CvMainInterface.py = the start bytes (governor state kept)
+
+ALL PASS

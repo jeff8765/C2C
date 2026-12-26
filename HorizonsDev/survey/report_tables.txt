@@ -1,0 +1,61 @@
+TABLE 1 - per era (live buildings, attributed to era of <PrereqTech>)
+era | enabled techs | WW total | WW great Earth | WW group Earth | WW culture | WW corpHQ/unbuildable | WW space | NW total | NW Earth buildable | NW space | NW unbuildable | REG total | REG Earth buildable | REG space buildable | REG unbuildable | zero-Earth-bldg techs (truly empty) | techs w/o any WW/NW | techs w/o real Earth wonder
+(no PrereqTech) | - | 26 | 12 | 5 | 3 | 5 | 1 | 19 | 3 | 0 | 16 | 499 | 195 | 0 | 304 | - | - | -
+Prehistoric | 98 | 83 | 16 | 18 | 49 | 0 | 0 | 15 | 13 | 0 | 2 | 413 | 346 | 0 | 67 | 13 (8) | 56 | 68
+Ancient | 94 | 187 | 38 | 3 | 145 | 1 | 0 | 20 | 11 | 0 | 9 | 444 | 391 | 0 | 53 | 17 (6) | 45 | 68
+Classical | 59 | 132 | 53 | 15 | 64 | 0 | 0 | 15 | 12 | 0 | 3 | 195 | 166 | 0 | 29 | 13 (4) | 25 | 33
+Medieval | 54 | 121 | 43 | 9 | 69 | 0 | 0 | 21 | 21 | 0 | 0 | 122 | 101 | 0 | 21 | 5 (2) | 19 | 21
+Renaissance | 59 | 104 | 40 | 7 | 57 | 0 | 0 | 14 | 13 | 0 | 1 | 154 | 133 | 0 | 21 | 4 (3) | 19 | 28
+Industrial | 67 | 65 | 38 | 0 | 12 | 15 | 0 | 23 | 21 | 0 | 2 | 279 | 236 | 0 | 43 | 8 (5) | 28 | 33
+Atomic | 102 | 96 | 82 | 2 | 4 | 8 | 0 | 27 | 26 | 0 | 1 | 343 | 310 | 0 | 33 | 10 (7) | 42 | 44
+Information | 79 | 46 | 46 | 0 | 0 | 0 | 0 | 23 | 23 | 0 | 0 | 236 | 212 | 0 | 24 | 4 (3) | 48 | 48
+Nanotech | 85 | 26 | 22 | 0 | 0 | 0 | 4 | 19 | 11 | 8 | 0 | 413 | 212 | 189 | 12 | 3 (3) | 54 | 58
+Transhuman | 76 | 46 | 20 | 0 | 1 | 0 | 25 | 35 | 28 | 7 | 0 | 381 | 140 | 228 | 13 | 3 (2) | 33 | 49
+Stellar | 51 | 62 | 17 | 0 | 0 | 0 | 45 | 36 | 21 | 15 | 0 | 354 | 133 | 206 | 15 | 2 (1) | 12 | 31
+TOTAL | 824 | 994 | 427 | 59 | 404 | 29 | 75 | 267 | 203 | 30 | 34 | 3833 | 2575 | 623 | 635 | 82 (44) | 381 | 481
+check WW: great+group+culture+hq+space = 994 vs 994
+
+TABLE 2 - iCost p25 / median / p75 (live, buildable, Earth) + tech cost
+era | gridX | tech iCost median | REG | NW | WW great (x6 rule) | WW group | WW culture
+Prehistoric | 1-18 | 17 | 30 / 45 / 80 (n=346) | 112 / 172 / 184 (n=13) | 399 / 516 / 624 (n=16) | 40 / 202 / 407 (n=18) | 372 / 444 / 552 (n=49)
+Ancient | 19-31 | 187 | 139 / 153 / 160 (n=391) | 336 / 400 / 432 (n=11) | 876 / 1008 / 1152 (n=38) | 472 / 472 / 486 (n=3) | 792 / 876 / 1008 (n=145)
+Classical | 32-40 | 554 | 234 / 243 / 270 (n=166) | 432 / 450 / 468 (n=12) | 1350 / 1458 / 1566 (n=53) | 882 / 900 / 936 (n=15) | 1296 / 1350 / 1458 (n=64)
+Medieval | 41-49 | 1445 | 320 / 332 / 356 (n=101) | 664 / 664 / 688 (n=21) | 1860 / 1992 / 2208 (n=43) | 1280 / 1472 / 1520 (n=9) | 1800 / 1992 / 2064 (n=69)
+Renaissance | 50-60 | 3074 | 440 / 495 / 535 (n=133) | 880 / 950 / 1030 (n=13) | 2640 / 2850 / 3330 (n=40) | 1700 / 2320 / 2320 (n=7) | 2640 / 2730 / 3210 (n=57)
+Industrial | 61-70 | 6673 | 710 / 770 / 830 (n=236) | 1310 / 1540 / 1660 (n=21) | 4620 / 4800 / 4935 (n=38) | - | 3780 / 3930 / 4260 (n=12)
+Atomic | 71-85 | 11908 | 1080 / 1280 / 1410 (n=310) | 2085 / 2510 / 2788 (n=26) | 6780 / 7380 / 8070 (n=82) | 4120 / 4120 / 4120 (n=2) | 5700 / 5820 / 5940 (n=4)
+Information | 86-98 | 23650 | 2080 / 2305 / 2625 (n=212) | 4010 / 4810 / 5010 (n=23) | 11550 / 13230 / 15750 (n=46) | - | -
+Nanotech | 99-109 | 41539 | 3385 / 3805 / 4315 (n=212) | 6910 / 7330 / 8630 (n=11) | 20520 / 23340 / 24870 (n=22) | - | -
+Transhuman | 110-122 | 72474 | 5455 / 5905 / 6405 (n=140) | 11685 / 12310 / 12810 (n=28) | 32730 / 34680 / 38430 (n=20) | - | 30330 / 30330 / 30330 (n=1)
+Stellar | 123-137 | 154284 | 11855 / 14655 / 22755 (n=133) | 23510 / 26310 / 39510 (n=21) | 60930 / 84930 / 141330 (n=17) | - | -
+
+TABLE 3 - zero-Earth-building techs, compact (! = nothing indirect either)
+Prehistoric (13): !Nomadism [x1]; !Scraping [x6]; !Chopping [x6]; !Piercing [x6]; !Sharpening [x7]; !Composite Tools [x9]; Raft Building [x10 TechTypes:1]; !Nocturnalism [x14 auto:1]; Shamanism [x14 religion]; Druidic Traditions [x14 religion]; !Slavery [x15 auto:6]; Tengriism [x17 religion]; Megafauna Domestication [x18 special:34]
+Ancient (17): Taxonomy [x21 special:16]; !Exploration [x23]; !Naval Warfare [x23]; Mesopotamism [x23 religion]; Kemetism [x24 religion]; Yoruba [x26 religion]; Shinto [x28 religion]; Ngaiism [x28 religion]; !Matriarchy [x28]; Andeanism [x28 religion]; !Resurrection [x28 auto:2]; !Patriarchy [x29]; Zoroastrianism [x30 religion]; !Karma [x30 auto:2]; Canaanism [x30 religion]; Hinduism [x31 religion]; Judaism [x31 religion]
+Classical (13): Classical Lifestyle [x32 special:12,auto:4]; Rodnovera [x33 religion]; Asatru [x34 religion]; !Geometry [x34]; !Cryptography [x34]; Buddhism [x34 religion]; Hellenism [x35 religion]; Naghualism [x36 religion]; !Ancient Ballistics [x36]; !Meritocracy [x36]; Confucianism [x37 religion]; Taoism [x38 religion]; Jainism [x39 religion]
+Medieval (5): !Medieval Lifestyle [x41 auto:4]; Christianity [x43 religion]; Islam [x44 religion]; Voodoo [x44 religion]; !Clockpunk [x49]
+Renaissance (4): !Renaissance Lifestyle [x50 auto:4]; Sikhism [x52 religion]; !Weather Forecasting [x53]; !Hot Air Balloon [x59]
+Industrial (8): !Industrial Lifestyle [x61 auto:4]; Baha'i [x62 religion]; !Steampunk [x63]; !Nitroglycerin [x66]; Mormon [x67 religion]; Semi-Automatic Weapons [x67 TechTypes:1,auto:1]; !Gyrocompass [x69]; !Cubism [x70]
+Atomic (10): !Atomic Lifestyle [x71 auto:3]; Cao Dai [x72 religion]; !Naval Flight [x73]; !Zeppelins [x73]; !Submarine Warfare [x74]; !Dieselpunk [x75]; !Sonar [x76]; Early Computing [x76 TechTypes:1,auto:1]; Scientology [x77 religion]; !Atompunk [x80]
+Information (4): !Information Lifestyle [x86 auto:3]; !Stealth [x87]; Controlled Plasma [x92 TechTypes:1]; !Coilgun [x97]
+Nanotech (3): !Advanced Environmental Systems [x100 TechTypes:2,space:14,auto:2]; !Nanopunk [x102]; !Biopunk [x103]
+Transhuman (3): !Cyberpunk [x113]; Crystalpunk [x113 special:5]; !Lunar Megastructures [x121 space:7,auto:1]
+Stellar (2): Spacepunk [x125 special:4]; !Astroengineering [x133 space:5,auto:1]
+
+TABLE 4 - densest / emptiest: enabled techs with the most Earth 'great' WW on one PrereqTech
+  Aesthetics (Classical x38): 12 WW  [Akshardham; Behistun Inscription; Bezeklik Caves; The Erechtheum; The Ishtar Gate; Itsukushima Shrine; Kotoku-in; Meenakshi Temple; The Necromanteion; The Parth]
+  Megacities (Information x95): 8 WW  [Chuo Shinkansen; Delhi-Mumbai Industrial Corridor; Dubai World Central; Hudson Yards; Jeddah Tower; King Abdullah Economic City; Belt and Road Initiative; Songd]
+  Divine Right (Renaissance x53): 7 WW  [Alhambra; Capuchin Crypt; Great Mosque of Desert; El Escorial; Spiral Minaret; Temple of Heaven; Versailles]
+  Globalization (Atomic x77): 7 WW  [Aon Center; Azadi Tower; Transamerica Tower; World Tower; United Nations; Willis Tower; World Trade Center]
+  Cave Dwelling (Prehistoric x1): 6 WW  [PC Cave of Altamira; PC Blombos Cave; PC Bluefish Caves; PC Charlie Lake Cave; PC Klasies River Caves; PC Pedra Furada]
+  Ship Building (Classical x33): 6 WW  [Freya Sanctuary; Heimdall Sanctuary; Loki Sanctuary; Thor Sanctuary; Astrological Influence of Aquarius; Astrological Influence of Capricorn]
+  Education (Medieval x48): 6 WW  [Blue Mosque; Dosan Seowon; Salon; The Brihadeeswarar Temple; Palace of Potala; Sultan Qaboos Grand Mosque]
+  Mass Media (Atomic x77): 6 WW  [Cannes Film Festival; Capitol Records Tower; CN Tower; Tokyo Tower; World News Network; Zizkov Television Tower]
+  Megalith Construction (Prehistoric x18): 5 WW  [Gobekli Tepe; Hill of Tara; Ha'amonga 'a Maui; Moai Statues; Stonehenge]
+  Masonry (Ancient x24): 5 WW  [Catacombs of Kom el Shoqafa; Cheomseongdae; Chichen Itza; Labyrinth of Knossos; Mesa Verde]
+  Dualism (Ancient x27): 5 WW  [Apadana Palace; Brazen Bull; Hammurabi Stele of Laws; The Hanging Gardens; Nimrud Palace]
+  Mathematics (Classical x33): 5 WW  [Archimede's Workshop; Tlaloc's Altar; Great Wall of China; Nazca Lines; Plato's Academy]
+
+gridX columns (enabled techs) with no Earth great/group WW and no Earth NW on any tech of the column:
+  x2(Preh,2 techs), x4(Preh,6 techs), x6(Preh,6 techs), x19(Anci,1 techs), x22(Anci,8 techs), x32(Clas,1 techs), x41(Medi,1 techs), x50(Rena,1 techs), x61(Indu,1 techs), x71(Atom,1 techs), x86(Info,1 techs), x91(Info,7 techs), x96(Info,3 techs), x99(Nano,1 techs), x110(Tran,1 techs), x120(Tran,2 techs), x121(Tran,2 techs), x123(Stel,1 techs), x125(Stel,3 techs), x130(Stel,3 techs)
+columns with no Earth great/group WW (NW may exist): 33 of 136 columns: x2, x3, x4, x5, x6, x14, x19, x22, x25, x32, x41, x50, x61, x64, x66, x71, x86, x91, x94, x96, x99, x109, x110, x111, x116, x118, x120, x121, x123, x125, x127, x130, x132

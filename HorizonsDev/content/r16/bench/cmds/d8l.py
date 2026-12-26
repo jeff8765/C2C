@@ -1,0 +1,1 @@
+say('KEPT_SUN %d; replay epilogue %s' % (GC.getTeam(0).getBuildingCount(T('BUILDING_HZ_KEPT_SUN')), [asc(GC.getGame().getReplayMessageText(i))[:90] for i in xrange(GC.getGame().getNumReplayMessages()) if GC.getGame().getReplayMessageText(i).find('Sun') >= 0][-3:]))

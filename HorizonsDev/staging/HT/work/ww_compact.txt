@@ -1,0 +1,489 @@
+
+# GOLDEN_GATE_BRIDGE [x69 MOTORIZED_TRANSPORTATION cost 4980]
+  iConquestProb=100 ; PrereqTech=T_MOTORIZED_TRANSPORTATION ; TechTypes=(T_CIVIL_ENGINEERING) ; iPrereqPopulation=7 ; bRiver=1 ; Bonus=B_STEEL_WARES ; 
+  PrereqOrBuildings=(LARGE_STEEL_ARCH_BRIDGE SMALL_SUSPENSION_BRIDGE LARGE_SUSPENSION_BRIDGE TELEPORT_BOOTH) ; ObsoleteTech=T_TELEPORTATION ; iHappiness=1 ; CommerceChanges=(-20 0 10) ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; 
+  iGreatPeopleRateChange=3 ; iDefense=-5 ; iRiverDefensePenalty=45 ; iTradeRoutes=1 ; iTradeRouteModifier=50 ; FreeBuilding=LARGE_STEEL_ARCH_BRIDGE ; iHurryCostModifier=100 ; PropertyManipulators=(( P_TOURISM 10)) ; 
+
+# GRAUMANS_CHINESE_THEATRE [x69 MOTION_PICTURES cost 4980]
+  bCenterInCity=1 ; PrereqTech=T_MOTION_PICTURES ; iPrereqPopulation=7 ; PrereqInCityBuildings=(MOVIE_THEATRE) ; iHappiness=3 ; CommerceChanges=(10 0 10) ; SpecialistCounts=((SP_ARTIST 1) (SP_CELEBRITY 1)) ; 
+  GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=3 ; FreeBuilding=MOVIE_THEATRE ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; PropertyManipulators=(( P_TOURISM 10)) ; 
+
+# HOLLYWOOD [x69 MOTION_PICTURES cost 4980]
+  PrereqTech=T_MOTION_PICTURES ; iPrereqPopulation=7 ; PrereqInCityBuildings=(MOVIE_STUDIO) ; CommerceModifiers=(0 0 12) ; ExtraFreeBonuses=((B_HIT_MOVIES 6)) ; FreeSpecialistCounts=((SP_CELEBRITY 5)) ; 
+  GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; iAsset=18 ; Flavors=((F_GROWTH 10)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bTeamShare=1 ; bNukeImmune=1 ; 
+
+# HQ_CIVILIZED_JEWELERS_INC [x69 MOTION_PICTURES cost None]
+  SpecialBuildingType=SPECIALCORPORATION_HQ ; PrereqTech=T_MOTION_PICTURES ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; CommerceChanges=(0 0 2) ; CommerceChangeDoubleTimes=(0 0 1000) ; 
+  GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=1 ; FoundsCorporation=CORPORATION_7 ; GlobalCorporationCommerce=CORPORATION_7 ; iAsset=8 ; iConquestProb=100 ; bNukeImmune=1 ; 
+
+# HQ_RED_CURTAINS [x69 MOTION_PICTURES cost None]
+  SpecialBuildingType=SPECIALCORPORATION_HQ ; PrereqTech=T_MOTION_PICTURES ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; iHappiness=2 ; CommerceChanges=(2 0 2) ; 
+  CommerceChangeDoubleTimes=(0 0 1000) ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; FoundsCorporation=CORPORATION_RED ; GlobalCorporationCommerce=CORPORATION_RED ; iAsset=8 ; iConquestProb=100 ; bNukeImmune=1 ; 
+
+# RIVER_ROUGE_COMPLEX [x69 MOTORIZED_TRANSPORTATION cost 4980]
+  ObsoleteTech=T_SKYROADS ; PrereqTech=T_MOTORIZED_TRANSPORTATION ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; bRiver=1 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iHealth=-5 ; 
+  iAsset=10 ; SpecialistCounts=((SP_ENGINEER 3)) ; PrereqInCityBuildings=(FACTORY) ; BonusYieldModifiers=((B_COAL (0 10)) (B_IRON_WARES (0 20)) (B_OIL (0 10)) (B_ALUMINUM_WARES (0 5)) (B_COPPER_WARES (0 5)) (B_RUBBER (0 10))) ; 
+  iPrereqPopulation=7 ; PropertyManipulators=(( P_AIR_POLLUTION 15)) ; YieldModifiers=(0 40) ; 
+
+# BONNEVILLE_SPEEDWAY [x70 MOTORSPORTS cost 5220]
+  bCenterInCity=1 ; PrereqTech=T_MOTORSPORTS ; Bonus=B_AUTOMOBILES ; PrereqOrTerrain=((TR_SALT_FLATS 1)) ; ObsoleteTech=T_TELEPORTATION ; iHappiness=1 ; CommerceChanges=(3 3 3) ; SpecialistCounts=((SP_ENGINEER 1)) ; 
+  GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; FreePromoTypes=((PR_SPEED)) ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; PropertyManipulators=(( P_TOURISM 3)) ; 
+
+# CHILEHAUS [x70 EXPRESSIONISM cost 5220]
+  PrereqTech=T_EXPRESSIONISM ; iConquestProb=100 ; CommerceChanges=(5 0 7) ; SpecialistCounts=((SP_ARTIST 2)) ; GreatPeopleUnitType=UNIT_GREAT_STATESMAN ; iGreatPeopleRateChange=2 ; 
+  GlobalBuildingProductionModifiers=((MODERN_OFFICES 10)) ; iPrereqPopulation=3 ; PropertyManipulators=(( P_TOURISM 8)) ; 
+
+# CRISTO_REDENTOR [x70 RADIO cost 5220]
+  PrereqTech=T_RADIO ; iPrereqPopulation=3 ; CommerceChanges=(0 0 5) ; CommerceChangeDoubleTimes=(0 0 1000) ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; iAnarchyModifier=-100 ; iAsset=5 ; iPower=10 ; 
+  iConquestProb=100 ; iHurryCostModifier=100 ; bTeamShare=1 ; bNukeImmune=1 ; PropertyManipulators=(( P_TOURISM 6)) ; 
+
+# DISNEYLAND [x70 ANIMATION cost 5220]
+  bPrereqPower=1 ; iPrereqPopulation=7 ; PrereqTech=T_ANIMATION ; TechTypes=(T_CIVIL_ENGINEERING) ; PrereqBonuses=(B_CEMENT) ; iHurryCostModifier=100 ; FreeBuilding=EFFECT_DISNEYLAND ; iHappinessPercentPerPopulation=20 ; 
+  iAreaHappiness=2 ; CommerceChanges=(0 0 15) ; CommerceChangeDoubleTimes=(0 0 100) ; CommerceModifiers=(5) ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; PropertyManipulators=(( P_TOURISM 15)) ; iAsset=10 ; 
+  iConquestProb=100 ; bNukeImmune=1 ; 
+
+# EIFFEL_TOWER [x70 RADIO cost 5220]
+  PrereqTech=T_RADIO ; TechTypes=(T_CIVIL_ENGINEERING) ; iPrereqPopulation=7 ; PrereqOrBuildings=(SMELTER_STEEL ADVANCED_IRONWORKS METALS_MEGACOMPLEX) ; CommerceChanges=(0 0 6) ; CommerceChangeDoubleTimes=(0 0 1000) ; 
+  TechCommerceChanges=((T_TOURISM (700))) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; FreeBuilding=BROADCAST_TOWER ; iAsset=16 ; Flavors=((F_CULTURE 10)) ; iConquestProb=100 ; iHurryCostModifier=200 ; 
+  bTeamShare=1 ; bNukeImmune=1 ; PropertyManipulators=(( P_TOURISM 6)) ; 
+
+# HQ_MOONBEAN_COFFEE [x70 MASS_TRANSIT cost None]
+  SpecialBuildingType=SPECIALCORPORATION_HQ ; PrereqTech=T_MASS_TRANSIT ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; CommerceChanges=(0 0 2) ; CommerceChangeDoubleTimes=(0 0 1000) ; 
+  GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=1 ; FoundsCorporation=CORPORATION_MOONBEAN ; GlobalCorporationCommerce=CORPORATION_MOONBEAN ; iAsset=8 ; iConquestProb=100 ; bNukeImmune=1 ; 
+
+# LOTUS_TEMPLE [x70 RADIO cost 5220]
+  ReligionType=RELIGION_BAHAI ; PrereqTech=T_RADIO ; GreatPeopleUnitType=UNIT_PROPHET ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=200 ; iConquestProb=100 ; iStateReligionHappiness=2 ; iAsset=15 ; 
+  CommerceChanges=(0 0 10) ; FreeSpecialistCounts=((SP_PRIEST 1)) ; BonusProductionModifiers=((B_MARBLE 100)) ; PrereqInCityBuildings=(BAHAI_DAR_BE_MEHR) ; PropertyManipulators=(( P_TOURISM 10)) ; 
+
+# CULTURE_MALAYSIAN [x72 INDUSTRIALISM cost 5700]
+  bNoLimit=1 ; SpecialBuildingType=SPECIALC2C_CULTURE ; PrereqInCityBuildings=(C_AC_ASIAN C_L_ASIAN) ; PrereqTech=T_INDUSTRIALISM ; RawVicinityBonus=B_COCONUT ; CommerceChanges=(0 0 1) ; ExtraFreeBonuses=((B_MALAYSIAN 1)) ; 
+  iConquestProb=100 ; iHurryCostModifier=200 ; bNukeImmune=1 ; 
+
+# CULTURE_TAIWANESE [x72 INDUSTRIALISM cost 5700]
+  bNoLimit=1 ; SpecialBuildingType=SPECIALC2C_CULTURE ; PrereqTech=T_INDUSTRIALISM ; bWater=1 ; RawVicinityBonus=B_PAPAYA ; PrereqInCityBuildings=(C_AC_ASIAN C_L_ASIAN) ; CommerceChanges=(0 0 1) ; 
+  ExtraFreeBonuses=((B_TAIWANESE 1)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bNukeImmune=1 ; 
+
+# FERMATS_LAST_THEOREM [x72 ABSTRACT_MATHEMATICS cost 5700]
+  iConquestProb=100 ; PrereqTech=T_ABSTRACT_MATHEMATICS ; CommerceChanges=(0 20 5) ; FreeSpecialistCounts=((SP_SCIENTIST 1)) ; PrereqInCityBuildings=(MATHEMATICS_DEPARTMENT) ; 
+
+# GODELS_INCOMPLETENESS_THEOREMS [x72 ABSTRACT_MATHEMATICS cost 5700]
+  iConquestProb=100 ; PrereqTech=T_ABSTRACT_MATHEMATICS ; CommerceChanges=(0 25) ; FreeSpecialistCounts=((SP_SCIENTIST 1)) ; PrereqInCityBuildings=(MATHEMATICS_DEPARTMENT) ; 
+
+# HILBERTS_PROBLEMS [x72 ABSTRACT_MATHEMATICS cost 5700]
+  iConquestProb=100 ; PrereqTech=T_ABSTRACT_MATHEMATICS ; CommerceChanges=(0 25) ; FreeSpecialistCounts=((SP_SCIENTIST 1)) ; PrereqInCityBuildings=(MATHEMATICS_DEPARTMENT) ; 
+
+# HQ_FASHION_HOUSE [x72 INDUSTRIALISM cost None]
+  SpecialBuildingType=SPECIALCORPORATION_HQ ; PrereqTech=T_INDUSTRIALISM ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; CommerceChanges=(0 0 2) ; CommerceChangeDoubleTimes=(0 0 1000) ; 
+  GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=1 ; FoundsCorporation=CORPORATION_FASHION ; GlobalCorporationCommerce=CORPORATION_FASHION ; iAsset=8 ; iConquestProb=100 ; bNukeImmune=1 ; 
+
+# HQ_WONKA_CONFECTIONERIES [x72 INDUSTRIALISM cost None]
+  SpecialBuildingType=SPECIALCORPORATION_HQ ; PrereqTech=T_INDUSTRIALISM ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; CommerceChanges=(0 0 2) ; CommerceChangeDoubleTimes=(0 0 1000) ; 
+  GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=1 ; FoundsCorporation=CORPORATION_WONKA ; GlobalCorporationCommerce=CORPORATION_WONKA ; iAsset=8 ; iConquestProb=100 ; bNukeImmune=1 ; 
+
+# LAXMINARAYAN_TEMPLE [x72 INDUSTRIALISM cost 5700]
+  bCenterInCity=1 ; PrereqTech=T_INDUSTRIALISM ; iPrereqPopulation=3 ; PrereqOrBuildings=(HINDU_TEMPLE BUDDHIST_TEMPLE) ; CommerceChanges=(0 0 8) ; GlobalBuildingExtraCommerces=((HINDU_TEMPLE (5 0 5)) (BUDDHIST_TEMPLE (5 0 5))) ; 
+  SpecialistCounts=((SP_PRIEST 1)) ; GreatPeopleUnitType=UNIT_PROPHET ; iGreatPeopleRateChange=2 ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; PropertyManipulators=(( P_TOURISM 8)) ; 
+
+# MAGINOT_LINE [x72 TRENCH_WARFARE cost 5700]
+  ObsoleteTech=T_METAMATERIALS ; PrereqTech=T_TRENCH_WARFARE ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iAsset=10 ; 
+  FreeAreaBuilding=BARRICADES ; 
+
+# BELL_LABS [x73 ENCRYPTION_MACHINES cost 5940]
+  iConquestProb=100 ; PrereqTech=T_ENCRYPTION_MACHINES ; ObsoleteTech=T_EXOCORTEX_NETWORKS ; CommerceChanges=(-10 18) ; 
+  TechCommerceChanges=((T_EARLY_COMPUTING (0 700)) (T_TELEVISION (0 700)) (T_LASER (0 700)) (T_COMPUTER_SCIENCE (0 700)) (T_MICROPROCESSOR (0 700)) (T_RADIO_ASTRONOMY (0 700)) (T_COMPUTER_NETWORKS (0 700)) (T_ELECTRONICS (0 700)) (T_SOLAR_POWER (0 700)) (T_COMMUNICATION_NETWORKS (0 800))) ; 
+  FreeSpecialistCounts=((SP_SCIENTIST 1)) ; PrereqInCityBuildings=(TELEPHONE_NETWORK) ; PrereqBonuses=(B_PUNCH_CARDS B_DISKETTES B_FLASH_MEMORY_DEVICES) ; bPrereqPower=1 ; 
+
+# BERLIN_WALL [x73 AUTOMATIC_WEAPONS cost 5940]
+  iConquestProb=100 ; PrereqTech=T_AUTOMATIC_WEAPONS ; TechTypes=(T_FASCISM) ; Bonus=B_STEEL_WARES ; PrereqBonuses=(B_CEMENT) ; FreeBuilding=CEMENT_BARRIER ; GreatPeopleUnitType=UNIT_GREAT_SPY ; iGreatPeopleRateChange=2 ; 
+  iHurryCostModifier=100 ; iRevIdxNational=40 ; iAsset=10 ; CommerceChanges=(0 0 4 25) ; CommerceChangeDoubleTimes=(0 0 1000) ; iPrereqPopulation=7 ; PrereqAndCivics=((CIVIC_CLOSED_BORDERS 1)) ; bRequiresActiveCivics=1 ; 
+  PropertyManipulators=(( P_TOURISM 6)) ; 
+
+# CULTURE_KONJO [x73 COMMUNISM cost 5940]
+  bNoLimit=1 ; SpecialBuildingType=SPECIALC2C_CULTURE ; PrereqTech=T_COMMUNISM ; RawVicinityBonus=B_BANANA ; PrereqOrTerrain=((TR_PEAK 1)) ; PrereqInCityBuildings=(C_AC_AFRICAN C_L_AFRICAN) ; CommerceChanges=(0 0 1) ; 
+  ExtraFreeBonuses=((B_KONJAN 1)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bNukeImmune=1 ; 
+
+# CULTURE_SOVIET [x73 COMMUNISM cost 5940]
+  bNoLimit=1 ; SpecialBuildingType=SPECIALC2C_CULTURE ; PrereqTech=T_COMMUNISM ; RawVicinityBonus=B_NATURAL_GAS ; PrereqOrTerrain=((TR_TAIGA 1)) ; 
+  PrereqOrFeature=((FE_FOREST_YOUNG 1) (FE_FOREST 1) (FE_FOREST_ANCIENT 1) (FE_FOREST_BURNT 1)) ; PrereqInCityBuildings=(C_AC_EUROPEAN C_L_EUROPEAN) ; CommerceChanges=(0 0 1) ; ExtraFreeBonuses=((B_SOVIET 1)) ; iConquestProb=100 ; 
+  iHurryCostModifier=200 ; bNukeImmune=1 ; 
+
+# EINSTEINS_LABORATORY [x73 THEORY_OF_RELATIVITY cost 5940]
+  PrereqTech=T_THEORY_OF_RELATIVITY ; iPrereqPopulation=7 ; PrereqInCityBuildings=(UNIVERSITY) ; ObsoleteTech=T_SUPERSTRING_THEORY ; CommerceChanges=(-50 22 4) ; FreeSpecialistCounts=((SP_SCIENTIST 2)) ; 
+  SpecialistYieldChanges=((SP_SCIENTIST (0 1))) ; GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=2 ; iAsset=12 ; Flavors=((F_SCIENCE 10)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bTeamShare=1 ; bNukeImmune=1 ; 
+  PropertyManipulators=(( P_EDUCATION 10) ( P_TOURISM 4)) ; 
+
+# MT_RUSHMORE [x73 FASCISM cost 5940]
+  PrereqTech=T_FASCISM ; PrereqOrTerrain=((TR_PEAK 1)) ; BonusProductionModifiers=((B_STONE 100)) ; CommerceChanges=(0 0 4) ; CommerceChangeDoubleTimes=(0 0 1000) ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=1 ; 
+  iGlobalWarWearinessModifier=-25 ; iAsset=8 ; iPower=4 ; Flavors=((F_MILITARY 10)) ; iConquestProb=100 ; iHurryCostModifier=100 ; PropertyManipulators=(( P_TOURISM 4)) ; 
+
+# PALACE_OF_THE_SOVIETS [x73 COMMUNISM cost 5940]
+  PrereqTech=T_COMMUNISM ; Bonus=B_STEEL_WARES ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iGlobalMaintenanceModifier=-25 ; 
+  iRevIdxNational=-10 ; iAsset=10 ; CommerceChanges=(0 0 6) ; CommerceChangeDoubleTimes=(0 0 1000) ; BuildingHappinessChanges=((SOCIAL_JUSTICE_ORGANIZATION 2) (WELFARE_OFFICE 1) (PLANNING_OFFICE 1) (CHURCH_OF_THE_STATE 1)) ; 
+  iPrereqPopulation=7 ; PrereqAndCivics=((CIVIC_MARXIST 1)) ; bRequiresActiveCivics=1 ; PropertyManipulators=(( P_TOURISM 6)) ; 
+
+# THE_KREMLIN [x73 COMMUNISM cost 5940]
+  PrereqTech=T_COMMUNISM ; iPrereqPopulation=7 ; ObsoleteTech=T_FIBER_OPTICS ; BonusProductionModifiers=((B_STONE 100)) ; SpecialistCounts=((SP_SPY 2)) ; GreatPeopleUnitType=UNIT_GREAT_SPY ; iGreatPeopleRateChange=2 ; 
+  iGlobalHurryModifier=-33 ; iAsset=16 ; Flavors=((F_MILITARY 8) (F_ESPIONAGE 5)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bTeamShare=1 ; bNukeImmune=1 ; 
+
+# CHURCH_TURING_THESIS [x74 DECRYPTION_MACHINES cost 6180]
+  iConquestProb=100 ; PrereqTech=T_DECRYPTION_MACHINES ; CommerceChanges=(0 20) ; YieldChanges=(0 4) ; FreeSpecialistCounts=((SP_ENGINEER 1)) ; PrereqInCityBuildings=(MATHEMATICS_DEPARTMENT) ; 
+
+# EMPIRE_STATE_BUILDING [x74 PLASTICS cost 6180]
+  PrereqTech=T_PLASTICS ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iTradeRouteModifier=50 ; iAsset=15 ; CommerceChanges=(0 0 8) ; 
+  SpecialistCounts=((SP_MERCHANT 2)) ; PrereqInCityBuildings=(SKYSCRAPER) ; PropertyManipulators=(( P_TOURISM 8)) ; bPrereqPower=1 ; 
+
+# MADISON_AVENUE [x74 CONSUMERISM cost 6180]
+  ObsoleteTech=T_ANDROIDS ; PrereqTech=T_CONSUMERISM ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iAsset=10 ; CommerceChanges=(0 0 6) ; 
+  CommerceChangeDoubleTimes=(0 0 1000) ; CommerceModifiers=(12) ; SpecialistCounts=((SP_ARTIST 2) (SP_MERCHANT 2)) ; PrereqAmountBuildings=((ADVERTISING_AGENCY 6)) ; PrereqInCityBuildings=(SKYSCRAPER) ; 
+  SpecialistYieldChanges=((SP_ARTIST (0 0 1))) ; GlobalBuildingExtraCommerces=((ADVERTISING_AGENCY (2 0 2)) (BAZAAR (1)) (GROCER (1)) (MARKET (1)) (SHOPPING_DISTRICT (2)) (SUPERMARKET (2)) (MALL (2)) (HYPERMARKET (4))) ; 
+  PropertyManipulators=(( P_TOURISM 6)) ; bPrereqPower=1 ; 
+
+# MA_ACCADEMIA_AERONAUTICA [x74 AVIATION cost 4120]
+  SpecialBuildingType=SPECIALGROUP_ELITE_MILITARY_ACADEMIES ; PrereqTech=T_AVIATION ; iPrereqPopulation=15 ; iLevelPrereq=12 ; PrereqInCityBuildings=(MILITARY_ACADEMY) ; BonusProductionModifiers=((B_STONE 100)) ; 
+  GreatPeopleUnitType=UNIT_GREAT_GENERAL ; iGreatPeopleRateChange=4 ; DomainFreeExperiences=((D_AIR 6)) ; iAsset=8 ; iPower=8 ; Flavors=((F_MILITARY 10)) ; iConquestProb=100 ; iHurryCostModifier=100 ; 
+  PropertyManipulators=(( P_EDUCATION 25)) ; 
+
+# MA_ROYAL_AIR_FORCE_ACADEMY [x74 AVIATION cost 4120]
+  SpecialBuildingType=SPECIALGROUP_ELITE_MILITARY_ACADEMIES ; PrereqTech=T_AVIATION ; iPrereqPopulation=15 ; iLevelPrereq=12 ; PrereqInCityBuildings=(MILITARY_ACADEMY) ; BonusProductionModifiers=((B_STONE 100)) ; 
+  GreatPeopleUnitType=UNIT_GREAT_GENERAL ; iGreatPeopleRateChange=6 ; DomainFreeExperiences=((D_AIR 4)) ; iAsset=8 ; iPower=8 ; Flavors=((F_MILITARY 10)) ; iConquestProb=100 ; iHurryCostModifier=100 ; 
+  PropertyManipulators=(( P_EDUCATION 25)) ; 
+
+# WILLOW_RUN [x74 AVIATION cost 6180]
+  ObsoleteTech=T_LUNAR_MANUFACTURING ; PrereqTech=T_AVIATION ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iHealth=-3 ; iAsset=10 ; 
+  SpecialistCounts=((SP_ENGINEER 2)) ; DomainProductionModifiers=((D_AIR 10)) ; PrereqInCityBuildings=(FACTORY) ; iPrereqPopulation=7 ; PropertyManipulators=(( P_AIR_POLLUTION 10)) ; bPrereqPower=1 ; YieldModifiers=(0 25) ; 
+
+# ATOMIUM [x75 FISSION cost 6480]
+  PrereqTech=T_FISSION ; iConquestProb=100 ; CommerceChanges=(0 0 6) ; BonusHappinessChanges=((B_URANIUM 2)) ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; SpecialistYieldChanges=((SP_SCIENTIST (0 1))) ; 
+  SpecialistCommerceChanges=((SP_ENGINEER (0 1))) ; iPrereqPopulation=7 ; PropertyManipulators=(( P_TOURISM 10)) ; 
+
+# BAUHAUS_SCHOOL [x75 MODERN_ART cost 6480]
+  iConquestProb=100 ; ObsoleteTech=T_METAMATERIALS ; PrereqTech=T_MODERN_ART ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; iHurryCostModifier=100 ; iAsset=10 ; CommerceChanges=(0 0 10) ; 
+  CommerceChangeDoubleTimes=(0 0 1000) ; SpecialistCounts=((SP_ARTIST 3)) ; SpecialistYieldChanges=((SP_ARTIST (0 2))) ; SpecialistCommerceChanges=((SP_ENGINEER (0 0 2)) (SP_GREAT_ENGINEER (0 0 2))) ; iPrereqPopulation=7 ; 
+  PrereqOrBuildings=(ENGINEERING_SCHOOL UNIVERSITY) ; PropertyManipulators=(( P_TOURISM 10)) ; 
+
+# COIT_TOWER [x75 MODERN_ART cost 6480]
+  ObsoleteTech=T_MEGASTRUCTURE_ENGINEERING ; PrereqTech=T_MODERN_ART ; PrereqBonuses=(B_CEMENT) ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iAsset=10 ; 
+  CommerceChanges=(0 0 8) ; CommerceChangeDoubleTimes=(0 0 1000) ; BuildingHappinessChanges=((FIRE_BRIGADE 1) (FIRE_STATION 1) (FIRE_HANGAR 1) (FIRE_DOCK 1)) ; iPrereqPopulation=7 ; Properties=((P_FLAMMABILITY -20)) ; 
+  GlobalBuildingExtraCommerces=((FIRE_BRIGADE (0 0 4)) (FIRE_STATION (0 0 4)) (FIRE_DOCK (0 0 4)) (FIRE_HANGAR (0 0 4))) ; PropertyManipulators=(( P_TOURISM 8)) ; 
+
+# GETTY_CENTER [x75 MODERN_ART cost 6480]
+  bCenterInCity=1 ; PrereqTech=T_MODERN_ART ; iPrereqPopulation=7 ; PrereqInCityBuildings=(MUSEUM ART_GALLERY) ; iHappiness=3 ; CommerceChanges=(10 0 10) ; SpecialistCounts=((SP_ARTIST 3)) ; GreatPeopleUnitType=UNIT_ARTIST ; 
+  iGreatPeopleRateChange=3 ; FreeBuilding=ART_GALLERY ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; PropertyManipulators=(( P_TOURISM 10)) ; 
+
+# HQ_ALUMINUM_CO [x75 ROCKETRY cost None]
+  SpecialBuildingType=SPECIALCORPORATION_HQ ; PrereqTech=T_ROCKETRY ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; CommerceChanges=(0 0 2) ; CommerceChangeDoubleTimes=(0 0 1000) ; 
+  GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=1 ; FoundsCorporation=CORPORATION_6 ; GlobalCorporationCommerce=CORPORATION_6 ; iAsset=8 ; iConquestProb=100 ; bNukeImmune=1 ; 
+
+# ROCK_N_ROLL [x75 ELECTRONICS cost 6480]
+  PrereqTech=T_ELECTRONICS ; iPrereqPopulation=3 ; CommerceModifiers=(0 0 10) ; ExtraFreeBonuses=((B_HIT_SINGLES 6)) ; SpecialistYieldChanges=((SP_CELEBRITY (0 0 1))) ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; 
+  iAsset=18 ; Flavors=((F_GROWTH 10)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bTeamShare=1 ; bNukeImmune=1 ; 
+
+# CABARET_VOLTAIRE [x76 DADA cost 6780]
+  ObsoleteTech=T_COMMUNICATION_NETWORKS ; PrereqTech=T_DADA ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iHappiness=-1 ; iAsset=10 ; 
+  CommerceChanges=(0 0 8) ; CommerceChangeDoubleTimes=(0 0 1000) ; FreeSpecialistCounts=((SP_ARTIST 2)) ; iRevIdxLocal=10 ; PropertyManipulators=(( P_TOURISM 8)) ; 
+
+# HQ_MAPSTER [x76 EARLY_COMPUTING cost None]
+  SpecialBuildingType=SPECIALCORPORATION_HQ ; PrereqTech=T_EARLY_COMPUTING ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; CommerceChanges=(0 0 0 6) ; GreatPeopleUnitType=UNIT_GREAT_SPY ; 
+  iGreatPeopleRateChange=1 ; FoundsCorporation=CORPORATION_MAPSTER ; GlobalCorporationCommerce=CORPORATION_MAPSTER ; iAsset=8 ; iConquestProb=100 ; bNukeImmune=1 ; 
+
+# HQ_ULTIMATE_SOLDIERS [x76 LOGISTICS cost None]
+  SpecialBuildingType=SPECIALCORPORATION_HQ ; PrereqTech=T_LOGISTICS ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; GreatPeopleUnitType=UNIT_GREAT_GENERAL ; iGreatPeopleRateChange=1 ; 
+  FoundsCorporation=CORPORATION_ULTSOLDIER ; GlobalCorporationCommerce=CORPORATION_ULTSOLDIER ; iAsset=8 ; iConquestProb=100 ; bNukeImmune=1 ; 
+
+# ROUTE_66 [x76 HIGHWAY_SYSTEMS cost 6780]
+  ObsoleteTech=T_SKYROADS ; PrereqTech=T_HIGHWAY_SYSTEMS ; Bonus=B_CEMENT ; PrereqBonuses=(B_OIL B_TAR) ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; 
+  iConquestProb=100 ; iTradeRoutes=3 ; iTradeRouteModifier=50 ; iAsset=10 ; 
+
+# STANDARD_MODEL [x76 MODERN_PHYSICS cost 6780]
+  iConquestProb=100 ; PrereqTech=T_MODERN_PHYSICS ; CommerceChanges=(0 25) ; FreeBuilding=PHYSICS_LAB ; 
+  TechCommerceChanges=((T_IMAGINARY_PHYSICS (0 800)) (T_QUANTUM_TELEPORTATION (0 800)) (T_SUPERSTRING_THEORY (0 800)) (T_UNIFICATION_PHYSICS (0 1000))) ; FreeSpecialistCounts=((SP_SCIENTIST 1)) ; 
+  PrereqInCityBuildings=(PHYSICS_LAB) ; 
+
+# THE_PENTAGON [x76 LOGISTICS cost 6780]
+  PrereqTech=T_LOGISTICS ; iPrereqPopulation=7 ; PrereqAmountBuildings=((MILITARY_BASE 4)) ; GreatPeopleUnitType=UNIT_GREAT_SPY ; iGreatPeopleRateChange=2 ; iGlobalExperience=2 ; iAsset=20 ; 
+  Flavors=((F_MILITARY 10) (F_ESPIONAGE 2)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bTeamShare=1 ; bNukeImmune=1 ; 
+
+# AON_CENTER [x77 GLOBALIZATION cost 7080]
+  PrereqTech=T_GLOBALIZATION ; ObsoleteTech=T_TELEPORTATION ; iPrereqPopulation=7 ; Bonus=B_CEMENT ; PrereqBonuses=(B_STEEL_WARES) ; PrereqInCityBuildings=(SKYSCRAPER) ; PrereqOrBuildings=(GAS_STATION TELEPORT_BOOTH) ; 
+  CommerceChanges=(0 0 8) ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; FreeBuilding=GAS_STATION ; iAsset=20 ; Flavors=((F_GOLD 10)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bTeamShare=1 ; 
+  bNukeImmune=1 ; PropertyManipulators=(( P_TOURISM 8)) ; bPrereqPower=1 ; 
+
+# AZADI_TOWER [x77 GLOBALIZATION cost 7080]
+  bCenterInCity=1 ; PrereqTech=T_GLOBALIZATION ; iPrereqPopulation=7 ; PrereqInCityBuildings=(MUSEUM) ; iHappiness=1 ; CommerceChanges=(0 0 8) ; 
+  BonusCommercePercentChanges=((B_TABLETS (0 0 100)) (B_POTTERY (0 0 100)) (B_SCULPTURES (0 0 100)) (B_ANCIENT_RELICS (0 0 100))) ; SpecialistCounts=((SP_ENGINEER 1)) ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; 
+  iGreatPeopleRateChange=2 ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; PropertyManipulators=(( P_TOURISM 8)) ; 
+
+# CANNES_FILM_FESTIVAL [x77 MASS_MEDIA cost 7080]
+  PrereqTech=T_MASS_MEDIA ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iAsset=10 ; CommerceModifiers=(0 0 12) ; 
+  PrereqAmountBuildings=((MOVIE_STUDIO 1)) ; iPrereqPopulation=7 ; 
+  GlobalBuildingExtraCommerces=((MOVIE_THEATRE (0 0 5)) (VIRTUAL_REALITY_THEATER (0 0 5)) (HIGH_T_CULTURAL_ENRICHMENT (0 0 5)) (BROADCAST_TOWER (0 0 2)) (COMMUNICATION_TOWER (0 0 2)) (NETWORK_NODE (0 0 2))) ; 
+  PrereqNotInCityBuildings=(HOLLYWOOD) ; 
+
+# CAPITOL_RECORDS_TOWER [x77 MASS_MEDIA cost 7080]
+  bCenterInCity=1 ; PrereqTech=T_MASS_MEDIA ; iPrereqPopulation=7 ; PrereqInCityBuildings=(RECORDING_STUDIO) ; iHappiness=3 ; CommerceChanges=(0 10 10) ; SpecialistCounts=((SP_ARTIST 1) (SP_CELEBRITY 1)) ; 
+  GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=3 ; FreeBuilding=RECORDING_STUDIO ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; PropertyManipulators=(( P_TOURISM 8)) ; bPrereqPower=1 ; 
+
+# CN_TOWER [x77 MASS_MEDIA cost 7080]
+  PrereqTech=T_MASS_MEDIA ; iPrereqPopulation=13 ; PrereqAmountBuildings=((NATIONAL_TV_STATION 1)) ; BonusProductionModifiers=((B_ALUMINUM_WARES 100)) ; CommerceChanges=(0 0 2) ; CommerceChangeDoubleTimes=(0 0 1000) ; 
+  GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=1 ; iGlobalWarWearinessModifier=-75 ; iAsset=8 ; iPower=4 ; Flavors=((F_MILITARY 10)) ; iConquestProb=100 ; iHurryCostModifier=100 ; bNukeImmune=1 ; 
+  PropertyManipulators=(( P_TOURISM 2)) ; bPrereqPower=1 ; 
+
+# DALI_THEATRE_AND_MUSEUM [x77 SURREALISM cost 7080]
+  PrereqTech=T_SURREALISM ; iConquestProb=100 ; CommerceChanges=(0 0 10) ; PrereqInCityBuildings=(THEATRE) ; SpecialistCounts=((SP_ARTIST 2)) ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=4 ; iPrereqPopulation=3 ; 
+  PropertyManipulators=(( P_TOURISM 15)) ; 
+
+# FOUR_COLOR_THEOREM [x77 COMPUTER_SCIENCE cost 7080]
+  iConquestProb=100 ; PrereqTech=T_COMPUTER_SCIENCE ; CommerceChanges=(0 20) ; YieldChanges=(0 4) ; FreeSpecialistCounts=((SP_SCIENTIST 1)) ; PrereqInCityBuildings=(MATHEMATICS_DEPARTMENT) ; 
+
+# FRAUNHOFER_SOCIETY [x77 MANUFACTURING cost 7080]
+  iConquestProb=100 ; PrereqTech=T_MANUFACTURING ; CommerceChanges=(0 10) ; YieldChanges=(0 20) ; 
+  TechYieldChanges=((T_RENEWABLE_ENERGY (0 800)) (T_MACHINE_LEARNING (0 800)) (T_COMPOSITES (0 700)) (T_RAPID_PROTOTYPING (0 800)) (T_NANOTECHNOLOGY (0 800)) (T_SOLAR_POWER (0 700))) ; 
+  PrereqInCityBuildings=(MANUFACTURING_PLANT LABORATORY) ; 
+
+# TOKYO_TOWER [x77 MASS_MEDIA cost 7080]
+  PrereqTech=T_MASS_MEDIA ; Bonus=B_STEEL_WARES ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iAsset=10 ; CommerceModifiers=(0 0 12) ; 
+  BuildingHappinessChanges=((BROADCAST_TOWER 2) (COMMUNICATION_TOWER 2) (NETWORK_NODE 2)) ; PrereqInCityBuildings=(SKYSCRAPER) ; iLineOfSight=2 ; iPrereqPopulation=7 ; bPrereqPower=1 ; 
+
+# TRANSAMERICA_TOWER [x77 GLOBALIZATION cost 7080]
+  PrereqTech=T_GLOBALIZATION ; iPrereqPopulation=7 ; Bonus=B_CEMENT ; PrereqBonuses=(B_STEEL_WARES) ; PrereqInCityBuildings=(SKYSCRAPER) ; PrereqOrBuildings=(INSURANCE_OFFICE BLOCKCHAIN_FINANCIAL_SERVICES) ; 
+  CommerceChanges=(0 0 8) ; GlobalCommerceModifiers=(5) ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; FreeBuilding=INSURANCE_OFFICE ; iAsset=20 ; Flavors=((F_GOLD 10)) ; iConquestProb=100 ; 
+  iHurryCostModifier=200 ; bTeamShare=1 ; bNukeImmune=1 ; PropertyManipulators=(( P_TOURISM 8)) ; bPrereqPower=1 ; 
+
+# UNITED_NATIONS [x77 GLOBALIZATION cost 7080]
+  PrereqTech=T_GLOBALIZATION ; iPrereqPopulation=7 ; iTeamsPrereq=3 ; PrereqInCityBuildings=(SKYSCRAPER) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; VictoryPrereq=VICTORY_DIPLOMATIC ; 
+  DiploVoteType=DIPLOVOTE_UN ; bForceTeamVoteEligible=1 ; iAsset=20 ; iConquestProb=100 ; iHurryCostModifier=300 ; bTeamShare=1 ; bNukeImmune=1 ; bPrereqPower=1 ; 
+
+# WILLIS_TOWER [x77 GLOBALIZATION cost 7080]
+  PrereqTech=T_GLOBALIZATION ; iPrereqPopulation=7 ; Bonus=B_CEMENT ; PrereqBonuses=(B_STEEL_WARES) ; PrereqInCityBuildings=(SKYSCRAPER) ; PrereqOrBuildings=(DEPARTMENT_STORE HYPERMARKET) ; CommerceChanges=(0 0 8) ; 
+  GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; FreeBuilding=DEPARTMENT_STORE ; iAsset=20 ; Flavors=((F_GOLD 10)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bTeamShare=1 ; bNukeImmune=1 ; 
+  PropertyManipulators=(( P_TOURISM 8)) ; bPrereqPower=1 ; 
+
+# WORLD_NEWS_NETWORK [x77 MASS_MEDIA cost 7080]
+  PrereqTech=T_MASS_MEDIA ; iPrereqPopulation=7 ; PrereqInCityBuildings=(PRESS_AGENCY) ; CommerceChanges=(0 0 6) ; CommerceChangeDoubleTimes=(0 0 100) ; FreeSpecialistCounts=((SP_CELEBRITY 1)) ; GreatPeopleUnitType=UNIT_SCIENTIST ; 
+  iGreatPeopleRateChange=2 ; iAnarchyModifier=-25 ; iGlobalWarWearinessModifier=-10 ; FreeBuilding=PRESS_AGENCY ; iAsset=12 ; Flavors=((F_GOLD 10)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bTeamShare=1 ; bNukeImmune=1 ; 
+  PropertyManipulators=(( P_EDUCATION 15)) ; 
+
+# WORLD_TOWER [x77 GLOBALIZATION cost 7080]
+  PrereqTech=T_GLOBALIZATION ; iPrereqPopulation=7 ; Bonus=B_CEMENT ; PrereqBonuses=(B_STEEL_WARES) ; PrereqAmountBuildings=((CONSTRUCTION_FIRM 3)) ; PrereqInCityBuildings=(SKYSCRAPER CONSTRUCTION_FIRM) ; CommerceChanges=(10 0 8) ; 
+  CommerceChangeDoubleTimes=(1000) ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; FreeBuilding=CONSTRUCTION_FIRM ; iAsset=20 ; Flavors=((F_GOLD 10)) ; iConquestProb=100 ; iHurryCostModifier=200 ; 
+  bTeamShare=1 ; bNukeImmune=1 ; PropertyManipulators=(( P_TOURISM 6)) ; bPrereqPower=1 ; 
+
+# WORLD_TRADE_CENTER [x77 GLOBALIZATION cost 7080]
+  PrereqTech=T_GLOBALIZATION ; iPrereqPopulation=7 ; Bonus=B_CEMENT ; PrereqBonuses=(B_STEEL_WARES) ; CommerceChanges=(6) ; CommerceChangeDoubleTimes=(1000) ; GlobalCommerceModifiers=(5) ; GreatPeopleUnitType=UNIT_MERCHANT ; 
+  iGreatPeopleRateChange=2 ; iAsset=20 ; Flavors=((F_GOLD 10)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bTeamShare=1 ; bNukeImmune=1 ; 
+
+# ZIZKOV_TELEVISION_TOWER [x77 MASS_MEDIA cost 7080]
+  PrereqTech=T_MASS_MEDIA ; GreatPeopleUnitType=UNIT_GREAT_SPY ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iAsset=12 ; iPower=8 ; CommerceChanges=(0 0 4) ; 
+  CommerceChangeDoubleTimes=(0 0 1000) ; GlobalCommerceModifiers=(0 0 0 10) ; 
+
+# BANK_OF_CHINA_TOWER [x78 CONGLOMERATES cost 7380]
+  iConquestProb=100 ; PrereqTech=T_CONGLOMERATES ; Bonus=B_STEEL_WARES ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; iHurryCostModifier=100 ; iHappiness=-2 ; iTradeRouteModifier=50 ; iAsset=10 ; 
+  CommerceChanges=(0 0 4) ; CommerceChangeDoubleTimes=(0 0 1000) ; PrereqInCityBuildings=(SKYSCRAPER) ; iPrereqPopulation=13 ; GlobalBuildingExtraCommerces=((BANK (5))) ; PropertyManipulators=(( P_TOURISM 4)) ; bPrereqPower=1 ; 
+
+# BIRDS_NEST_STADIUM [x78 MODERN_SPORTS cost 7380]
+  PrereqTech=T_MODERN_SPORTS ; iPrereqPopulation=13 ; iHealth=1 ; iHappiness=10 ; CommerceChanges=(10 0 10) ; CommerceChangeDoubleTimes=(0 0 1000) ; iGlobalHappiness=1 ; SpecialistCounts=((SP_ARTIST 3)) ; 
+  GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=1 ; bGoldenAge=1 ; iAsset=8 ; Flavors=((F_GROWTH 10)) ; iConquestProb=100 ; iHurryCostModifier=50 ; bNukeImmune=1 ; PropertyManipulators=(( P_TOURISM 10)) ; 
+
+# BURJ_AL_ARAB [x78 CONGLOMERATES cost 7380]
+  PrereqTech=T_CONGLOMERATES ; PrereqInCityBuildings=(SKYSCRAPER) ; iHappiness=1 ; PlotYieldChanges=((PLOT_OCEAN (0 0 2))) ; CommerceChanges=(0 0 4) ; CommerceChangeDoubleTimes=(0 0 1000) ; SpecialistCounts=((SP_MERCHANT 2)) ; 
+  FreeSpecialistCounts=((SP_MERCHANT 1)) ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; iCoastalTradeRoutes=1 ; iAsset=10 ; Flavors=((F_GOLD 10) (F_PRODUCTION 10)) ; iConquestProb=100 ; 
+  iHurryCostModifier=100 ; bTeamShare=1 ; bNukeImmune=1 ; PropertyManipulators=(( P_TOURISM 4)) ; bPrereqPower=1 ; 
+
+# BURJ_KHALIFA [x78 CONGLOMERATES cost 7380]
+  PrereqTech=T_CONGLOMERATES ; iPrereqPopulation=7 ; Bonus=B_CEMENT ; PrereqBonuses=(B_STEEL_WARES) ; PrereqInCityBuildings=(SKYSCRAPER) ; iHappiness=1 ; CommerceChanges=(0 0 8) ; SpecialistCounts=((SP_MERCHANT 2)) ; 
+  FreeSpecialistCounts=((SP_MERCHANT 1)) ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; iCoastalTradeRoutes=1 ; iAsset=20 ; Flavors=((F_GOLD 10)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bTeamShare=1 ; 
+  bNukeImmune=1 ; PropertyManipulators=(( P_TOURISM 8)) ; bPrereqPower=1 ; 
+
+# HUMPHREY_METRODOME [x78 MODERN_SPORTS cost 7380]
+  iConquestProb=100 ; PrereqTech=T_MODERN_SPORTS ; ObsoleteTech=T_NANOTROIDS ; iPrereqPopulation=7 ; PrereqInCityBuildings=(MAJOR_LEAGUE_STADIUM) ; iHealth=1 ; iHappiness=10 ; CommerceChanges=(10 0 10) ; 
+  GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=1 ; FreeBuilding=SOFTBALL_FIELD ; iAsset=5 ; iPower=4 ; PropertyManipulators=(( P_TOURISM 6)) ; 
+
+# KINGDOM_CENTRE [x78 CONGLOMERATES cost 7380]
+  PrereqTech=T_CONGLOMERATES ; iPrereqPopulation=7 ; Bonus=B_CEMENT ; PrereqBonuses=(B_STEEL_WARES) ; PrereqInCityBuildings=(SKYSCRAPER) ; iHappiness=1 ; CommerceChanges=(0 0 8) ; CommerceChangeDoubleTimes=(0 0 1000) ; 
+  SpecialistCounts=((SP_MERCHANT 2)) ; FreeSpecialistCounts=((SP_MERCHANT 1)) ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; iCoastalTradeRoutes=1 ; iAsset=20 ; Flavors=((F_GOLD 10)) ; iConquestProb=100 ; 
+  iHurryCostModifier=200 ; bTeamShare=1 ; bNukeImmune=1 ; PropertyManipulators=(( P_TOURISM 8)) ; bPrereqPower=1 ; 
+
+# NATIONAL_NIGHT_OF_HOCKEY [x78 MODERN_SPORTS cost 7380]
+  PrereqTech=T_MODERN_SPORTS ; ObsoleteTech=T_BINARY_PSYCHOKINESIS ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iAsset=10 ; CommerceModifiers=(12 0 6) ; 
+  BuildingHappinessChanges=((BROADCAST_TOWER 1) (COMMUNICATION_TOWER 1) (NETWORK_NODE 1) (HOCKEY_RINK 1) (ATHLETIC_MEGACOMPLEX 1)) ; PrereqInCityBuildings=(NATIONAL_SPORTS_LEAGUE) ; iPrereqPopulation=7 ; 
+  PrereqOrBuildings=(HOCKEY_RINK ATHLETIC_MEGACOMPLEX) ; GlobalBuildingExtraCommerces=((HOCKEY_RINK (2)) (ATHLETIC_MEGACOMPLEX (2))) ; bPrereqPower=1 ; 
+
+# WARHOLS_FACTORY [x78 POP_ART cost 7380]
+  iConquestProb=100 ; PrereqTech=T_POP_ART ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; iHurryCostModifier=100 ; iHealth=-1 ; iAsset=10 ; CommerceChanges=(0 0 10) ; CommerceChangeDoubleTimes=(0 0 1000) ; 
+  BonusHealthChanges=((B_HIT_SINGLES -1)) ; iPrereqPopulation=7 ; GlobalBuildingExtraCommerces=((ART_GALLERY (2)) (ART_PATRONAGE (2))) ; GlobalBuildingProductionModifiers=((ART_GALLERY 10) (ART_PATRONAGE 10)) ; 
+  LocalSpecialistCommerceChanges=((SP_ARTIST (0 0 4)) (SP_GREAT_ARTIST (0 0 4))) ; PropertyManipulators=(( P_TOURISM 6)) ; 
+
+# CORAL_CASTLE [x79 TOURISM cost 7680]
+  bCenterInCity=1 ; PrereqTech=T_TOURISM ; iPrereqPopulation=7 ; 
+  PrereqOrFeature=((FE_CORAL_REEF 1) (FE_CORAL_REEF_BEACON 1) (FE_CORAL_REEF_LIGHTHOUSE 1) (FE_PLATY_GREAT_BARRIER 1) (FE_GREAT_BARRIER_REEF_BEACON 1) (FE_GREAT_BARRIER_REEF_LIGHTHOUSE 1)) ; iHappiness=1 ; CommerceChanges=(0 0 5) ; 
+  SpecialistCounts=((SP_MERCHANT 1)) ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=1 ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; PropertyManipulators=(( P_TOURISM 5)) ; 
+
+# HQ_ADVENTURE_TOURS [x79 TOURISM cost None]
+  SpecialBuildingType=SPECIALCORPORATION_HQ ; PrereqTech=T_TOURISM ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; CommerceChanges=(2 0 2) ; CommerceChangeDoubleTimes=(0 0 1000) ; 
+  GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=1 ; FoundsCorporation=CORPORATION_ADVENTURE ; GlobalCorporationCommerce=CORPORATION_ADVENTURE ; iAsset=8 ; iConquestProb=100 ; bNukeImmune=1 ; 
+
+# HQ_MILEHIGH_TRAVELS_INTERNATIONAL [x79 TOURISM cost None]
+  SpecialBuildingType=SPECIALCORPORATION_HQ ; PrereqTech=T_TOURISM ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; CommerceChanges=(2 0 2) ; CommerceChangeDoubleTimes=(0 0 1000) ; 
+  GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=1 ; FoundsCorporation=CORPORATION_MILEHIGH ; GlobalCorporationCommerce=CORPORATION_MILEHIGH ; iAsset=8 ; iConquestProb=100 ; bNukeImmune=1 ; 
+
+# HQ_SAFARI_HUNTERS [x79 TOURISM cost None]
+  SpecialBuildingType=SPECIALCORPORATION_HQ ; PrereqTech=T_TOURISM ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; CommerceChanges=(2) ; GreatPeopleUnitType=UNIT_GREAT_GENERAL ; 
+  iGreatPeopleRateChange=1 ; FoundsCorporation=CORPORATION_SAFARI ; GlobalCorporationCommerce=CORPORATION_SAFARI ; iAsset=8 ; iConquestProb=100 ; bNukeImmune=1 ; 
+
+# LONDON_EYE [x79 TOURISM cost 7680]
+  ObsoleteTech=T_MEGASTRUCTURE_ENGINEERING ; PrereqTech=T_TOURISM ; Bonus=B_STEEL_WARES ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iHappiness=2 ; 
+  iAsset=10 ; CommerceChanges=(0 0 8) ; CommerceChangeDoubleTimes=(0 0 1000) ; CommerceModifiers=(12) ; SpecialistYieldChanges=((SP_ENGINEER (0 0 2))) ; iLineOfSight=1 ; iPrereqPopulation=7 ; bPrereqPower=1 ; 
+  PropertyManipulators=(( P_TOURISM 8)) ; 
+
+# PORTLAND_BUILDING [x79 POSTMODERNISM cost 7680]
+  iConquestProb=100 ; PrereqTech=T_POSTMODERNISM ; CommerceChanges=(10 0 10) ; FreeSpecialistCounts=((SP_ARTIST 2)) ; 
+
+# SETI_PROGRAM [x79 RADIO_ASTRONOMY cost 7680]
+  PrereqTech=T_RADIO_ASTRONOMY ; TechTypes=(T_EARLY_COMPUTING) ; iPrereqPopulation=7 ; PrereqAmountBuildings=((RADIO_TELESCOPE 1)) ; BonusProductionModifiers=((B_ALUMINUM_WARES 100)) ; CommerceChanges=(0 8) ; 
+  CommerceChangeDoubleTimes=(0 100) ; SpecialistCounts=((SP_SCIENTIST 1)) ; GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=2 ; iSpaceProductionModifier=50 ; GlobalBuildingProductionModifiers=((LABORATORY 10)) ; 
+  iAsset=20 ; Flavors=((F_SCIENCE 10)) ; iConquestProb=100 ; iHurryCostModifier=300 ; bTeamShare=1 ; bNukeImmune=1 ; 
+
+# SINGAPORE_FLYER [x79 TOURISM cost 7680]
+  bCenterInCity=1 ; PrereqTech=T_TOURISM ; iPrereqPopulation=7 ; bPrereqPower=1 ; PrereqBonuses=(B_STEEL_WARES) ; ObsoleteTech=T_MEGASTRUCTURE_ENGINEERING ; iHappiness=2 ; CommerceChanges=(0 0 8) ; CommerceModifiers=(12) ; 
+  SpecialistCounts=((SP_MERCHANT 1)) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; PropertyManipulators=(( P_TOURISM 8)) ; 
+
+# SNOWCASTLE_OF_KEMI [x79 TOURISM cost 7680]
+  PrereqTech=T_TOURISM ; Bonus=B_FURNITURE ; iMinLatitude=9 ; PrereqOrTerrain=((TR_TAIGA 1) (TR_ICE 1)) ; CommerceModifiers=(50) ; CommerceChanges=(0 0 6) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=6 ; iAsset=10 ; 
+  iPower=3 ; Flavors=((F_GOLD 10)) ; iConquestProb=100 ; PropertyManipulators=(( P_TOURISM 6)) ; 
+
+# TAIPEI_101 [x79 POSTMODERNISM cost 7680]
+  PrereqTech=T_POSTMODERNISM ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iTeamsPrereq=4 ; iHealth=1 ; iAreaHealth=1 ; iAsset=15 ; 
+  CommerceChanges=(0 0 8) ; SpecialistCounts=((SP_MERCHANT 2)) ; PrereqInCityBuildings=(SKYSCRAPER) ; PropertyManipulators=(( P_TOURISM 8)) ; bPrereqPower=1 ; 
+
+# WALK_OF_FAME [x79 TOURISM cost 7680]
+  PrereqTech=T_TOURISM ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iAsset=10 ; CommerceChanges=(0 0 12) ; CommerceChangeDoubleTimes=(0 0 1000) ; 
+  SpecialistYieldChanges=((SP_ARTIST (0 0 2)) (SP_GREAT_ARTIST (0 0 5)) (SP_CELEBRITY (0 0 2))) ; iPrereqPopulation=13 ; PrereqOrBuildings=(BROADWAY HOLLYWOOD ROCK_N_ROLL WORLD_NEWS_NETWORK NATIONAL_TV_STATION) ; 
+  PropertyManipulators=(( P_TOURISM 12)) ; 
+
+# CIRCUS_CIRCUS_CASINO [x80 LEGALIZED_GAMBLING cost 8070]
+  bCenterInCity=1 ; PrereqTech=T_LEGALIZED_GAMBLING ; iPrereqPopulation=7 ; bPrereqPower=1 ; PrereqOrTerrain=((TR_DESERT 1) (TR_DUNES 1)) ; PrereqInCityBuildings=(CASINO) ; ReplacementBuildings=(ORDINANCE_GAMBLING_BAN) ; 
+  iHappiness=3 ; CommerceChanges=(0 0 8) ; CommerceModifiers=(12) ; SpecialistCounts=((SP_MERCHANT 1)) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; 
+  PropertyManipulators=(( P_CRIME 10) ( P_TOURISM 8)) ; 
+
+# LAS_VEGAS_STRIP [x80 LEGALIZED_GAMBLING cost 8070]
+  PrereqTech=T_LEGALIZED_GAMBLING ; PrereqOrTerrain=((TR_DESERT 1) (TR_DUNES 1)) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iAsset=10 ; 
+  CommerceChanges=(0 0 8) ; CommerceChangeDoubleTimes=(0 0 1000) ; CommerceModifiers=(25) ; FreeSpecialistCounts=((SP_CELEBRITY 3)) ; PrereqInCityBuildings=(CIRCUS_CIRCUS_CASINO LUXOR_CASINO) ; iPrereqPopulation=7 ; 
+  PropertyManipulators=(( P_CRIME 20)) ; GlobalBuildingExtraCommerces=((CASINO (2))) ; PrereqNotInCityBuildings=(MONTE_CARLO) ; bPrereqPower=1 ; ReplacementBuildings=(ORDINANCE_GAMBLING_BAN) ; PropertyManipulators=(( P_TOURISM 8)) ; 
+
+# LUXOR_CASINO [x80 LEGALIZED_GAMBLING cost 8070]
+  bCenterInCity=1 ; PrereqTech=T_LEGALIZED_GAMBLING ; iPrereqPopulation=7 ; bPrereqPower=1 ; PrereqOrTerrain=((TR_DESERT 1) (TR_DUNES 1)) ; PrereqInCityBuildings=(CASINO) ; ReplacementBuildings=(ORDINANCE_GAMBLING_BAN) ; 
+  iHappiness=3 ; CommerceChanges=(0 0 8) ; CommerceModifiers=(12) ; SpecialistCounts=((SP_MERCHANT 1)) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; 
+  PropertyManipulators=(( P_CRIME 10) ( P_TOURISM 8)) ; 
+
+# MISSION_TO_CHALLENGER_DEEP [x80 DEEP_SEA_EXPLORATION cost 8070]
+  iConquestProb=100 ; PrereqTech=T_DEEP_SEA_EXPLORATION ; iPrereqPopulation=13 ; bWater=1 ; iMinAreaSize=10 ; PrereqBonuses=(B_NANOTUBES B_TITANIUM_WARES B_STEEL_WARES) ; PrereqInCityBuildings=(DEEP_SEA_LAB) ; 
+  CommerceChanges=(0 10) ; SpecialistCounts=((SP_SCIENTIST 2)) ; GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=1 ; iFreeTechs=1 ; iHurryCostModifier=100 ; 
+
+# MONTE_CARLO [x80 LEGALIZED_GAMBLING cost 8070]
+  PrereqTech=T_LEGALIZED_GAMBLING ; PrereqBonuses=(B_CEMENT B_MARBLE B_STEEL_WARES) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iAsset=10 ; 
+  CommerceChanges=(0 0 10) ; CommerceChangeDoubleTimes=(0 0 1000) ; CommerceModifiers=(12) ; BonusProductionModifiers=((B_GOLD_WARES 100)) ; BuildingHappinessChanges=((CASINO 1)) ; iPrereqPopulation=7 ; 
+  GlobalBuildingExtraCommerces=((CASINO (0 0 4))) ; PrereqNotInCityBuildings=(LAS_VEGAS_STRIP) ; ReplacementBuildings=(ORDINANCE_GAMBLING_BAN) ; PropertyManipulators=(( P_TOURISM 10)) ; 
+
+# SPACE_NEEDLE [x80 SUPERSONIC_FLIGHT cost 8070]
+  iConquestProb=100 ; PrereqTech=T_SUPERSONIC_FLIGHT ; CommerceChanges=(5 0 5) ; GlobalBuildingExtraCommerces=((FACTORY_JET_ENGINES (3)) (FACTORY_AIRCRAFT (3)) (MILITARY_INDUSTRIAL_COMPLEX (6))) ; 
+  FreeSpecialistCounts=((SP_ENGINEER 2)) ; PrereqOrBuildings=(FACTORY_AIRCRAFT MILITARY_INDUSTRIAL_COMPLEX) ; 
+
+# SPUTNIK [x80 ADVANCED_ROCKETRY cost 8070]
+  iConquestProb=100 ; PrereqTech=T_ADVANCED_ROCKETRY ; UnitProductionModifiers=((UNIT_SATELLITE 10)) ; CommerceChanges=(-2 0 0 25) ; iGlobalHappiness=1 ; GlobalBuildingExtraCommerces=((COMMUNICATIONS_SATELLITE (3))) ; 
+  PrereqInCityBuildings=(EFFECT_LAUNCH_SITE) ; 
+
+# STRATOSPHERE_CASINO [x80 LEGALIZED_GAMBLING cost 8070]
+  bCenterInCity=1 ; PrereqTech=T_LEGALIZED_GAMBLING ; iPrereqPopulation=7 ; bPrereqPower=1 ; PrereqOrTerrain=((TR_DESERT 1) (TR_DUNES 1)) ; PrereqInCityBuildings=(CASINO) ; ReplacementBuildings=(ORDINANCE_GAMBLING_BAN) ; 
+  iHappiness=3 ; CommerceChanges=(0 0 8) ; CommerceModifiers=(12) ; SpecialistCounts=((SP_MERCHANT 1)) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=2 ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; 
+  PropertyManipulators=(( P_CRIME 10) ( P_TOURISM 8)) ; 
+
+# WORLD_WIDE_FUND_FOR_NATURE [x80 ECOLOGY cost 8070]
+  bCenterInCity=1 ; PrereqTech=T_ECOLOGY ; iPrereqPopulation=7 ; PrereqOrBuildings=(NATIONAL_ZOO NATIONAL_AQUARIUM) ; iHappiness=1 ; CommerceChanges=(0 0 5) ; 
+  GlobalBuildingExtraCommerces=((ZOO (0 5)) (AQUARIUM (0 5)) (STATE_PARK (0 5)) (COASTAL_PRESERVE (0 5))) ; SpecialistCounts=((SP_SCIENTIST 1)) ; GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=2 ; iAsset=10 ; 
+  iConquestProb=100 ; iHurryCostModifier=100 ; 
+
+# BURNING_MAN [x81 COUNTERCULTURE cost 8460]
+  iConquestProb=100 ; PrereqTech=T_COUNTERCULTURE ; PrereqOrTerrain=((TR_DESERT 1)) ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; iHurryCostModifier=100 ; iAsset=10 ; CommerceChanges=(0 0 10) ; 
+  CommerceChangeDoubleTimes=(0 0 1000) ; Properties=((P_FLAMMABILITY 25)) ; PropertyManipulators=(( P_TOURISM 10)) ; 
+
+# CERN_ACCELERATOR [x81 LASER cost 8460]
+  bCenterInCity=1 ; PrereqTech=T_LASER ; iPrereqPopulation=7 ; bPrereqPower=1 ; PrereqInCityBuildings=(ACCELERATOR) ; CommerceChanges=(-35 10) ; SpecialistCounts=((SP_ENGINEER 1) (SP_SCIENTIST 1)) ; 
+  GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=3 ; FreeBuilding=ACCELERATOR ; iAsset=10 ; iConquestProb=100 ; iHurryCostModifier=100 ; PropertyManipulators=(( P_EDUCATION 15)) ; 
+
+# DARPA [x81 SATELLITES cost 8460]
+  iConquestProb=100 ; PrereqTech=T_SATELLITES ; CommerceChanges=(-10 20) ; 
+  TechCommerceChanges=((T_AUTONOMOUS_VEHICLES (0 800)) (T_COMPUTER_NETWORKS (0 700)) (T_DISASTER_ROBOTS (0 800)) (T_MILITARY_ROBOTICS (0 800)) (T_BRAIN_MACHINE_INTERFACE (0 800))) ; FreeSpecialistCounts=((SP_SCIENTIST 1)) ; 
+  PrereqInCityBuildings=(LABORATORY MILITARY_BASE) ; 
+
+# PROJECT_MERCURY [x81 SATELLITES cost 8460]
+  iConquestProb=100 ; PrereqTech=T_SATELLITES ; CommerceChanges=(0 10) ; GlobalBuildingExtraCommerces=((ROCKET_FUEL_REFINERY (0 10)) (CHEMICALS_DISTRICT (0 10))) ; PrereqInCityBuildings=(EFFECT_LAUNCH_SITE) ; 
+
+# WOODSTOCK [x81 COUNTERCULTURE cost 8460]
+  PrereqTech=T_COUNTERCULTURE ; GreatPeopleUnitType=UNIT_ARTIST ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iGlobalHappiness=1 ; iRevIdxNational=10 ; iAsset=10 ; 
+  CommerceChanges=(0 0 15) ; CommerceChangeDoubleTimes=(0 0 1000) ; BonusHappinessChanges=((B_HIT_SINGLES 1)) ; BonusProductionModifiers=((B_HIT_SINGLES 50)) ; PropertyManipulators=(( P_TOURISM 10)) ; 
+
+# AMNESTY_INTERNATIONAL [x82 MINORITY_RIGHTS cost 8850]
+  iConquestProb=100 ; PrereqTech=T_MINORITY_RIGHTS ; iGlobalHappiness=1 ; PrereqInCityBuildings=(MODERN_OFFICES) ; iRevIdxLocal=1 ; bPrereqPower=1 ; 
+
+# BAIKONUR_COSMODROME [x82 ASTRONAUTICS cost 8850]
+  iConquestProb=100 ; PrereqTech=T_ASTRONAUTICS ; CommerceChanges=(0 7 5 5) ; GlobalBuildingProductionModifiers=((MILITARY_SPACEPORT 10)) ; PrereqInCityBuildings=(EFFECT_LAUNCH_SITE) ; PropertyManipulators=(( P_TOURISM 1)) ; 
+
+# CARHENGE [x82 RECYCLING cost 8850]
+  PrereqTech=T_RECYCLING ; iPrereqPopulation=3 ; Bonus=B_AUTOMOBILES ; iGlobalHealth=1 ; iGlobalHappiness=1 ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; FreeBuilding=RECYCLING_CENTER ; iAsset=20 ; 
+  Flavors=((F_GROWTH 10)) ; iConquestProb=100 ; iHurryCostModifier=200 ; bTeamShare=1 ; bNukeImmune=1 ; 
+
+# SILICON_VALLEY [x82 COMPUTER_NETWORKS cost 8850]
+  PrereqTech=T_COMPUTER_NETWORKS ; iPrereqPopulation=7 ; Bonus=B_MICROCHIPS ; GlobalCommerceModifiers=(0 5) ; SpecialistCounts=((SP_SCIENTIST 1)) ; GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=2 ; 
+  FreeBuilding=COMPUTER_NETWORK ; iAsset=20 ; Flavors=((F_SCIENCE 10)) ; iConquestProb=100 ; iHurryCostModifier=300 ; bTeamShare=1 ; bNukeImmune=1 ; 
+
+# AMUNDSEN_SCOTT_SOUTH_POLE_STATION [x83 CLIMATE_MODELS cost 9240]
+  iConquestProb=100 ; PrereqTech=T_CLIMATE_MODELS ; PrereqOrFeature=((FE_ICE 1)) ; CommerceChanges=(0 20 5) ; TechCommerceChanges=((T_EXOPLANET_DISCOVERY (0 800)) (T_IMAGINARY_PHYSICS (0 800))) ; 
+
+# PROJECT_GEMINI [x83 ASTRO_ENVIRONMENTAL_SYSTEMS cost 9240]
+  iConquestProb=100 ; PrereqTech=T_ASTRO_ENVIRONMENTAL_SYSTEMS ; CommerceChanges=(0 10) ; GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=2 ; FreeSpecialistCounts=((SP_ENGINEER 3)) ; 
+  PrereqInCityBuildings=(EFFECT_LAUNCH_SITE) ; 
+
+# SEASIDE [x83 NEW_URBANISM cost 9240]
+  iConquestProb=100 ; PrereqTech=T_NEW_URBANISM ; CommerceChanges=(20) ; FreeBuilding=MIXED_USE_DEVELOPMENT ; PrereqInCityBuildings=(MIXED_USE_DEVELOPMENT) ; 
+
+# SVALBARD_GLOBAL_SEED_VAULT [x84 GENETICS cost 9630]
+  ObsoleteTech=T_EXTRATERRESTRIAL_AGRICULTURE ; PrereqTech=T_GENETICS ; PrereqOrTerrain=((TR_TAIGA 1) (TR_TUNDRA 1) (TR_ICE 1)) ; GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=2 ; iHurryAngerModifier=-50 ; 
+  bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iMinLatitude=8 ; iAsset=10 ; Bonus=B_REFRIGERATORS ; SpecialistYieldChanges=((SP_SCIENTIST (1))) ; 
+
+# X_GAMES [x84 EXTREME_SPORTS cost 9630]
+  iConquestProb=100 ; PrereqTech=T_EXTREME_SPORTS ; iPrereqPopulation=7 ; PrereqAmountBuildings=((MAJOR_LEAGUE_STADIUM 2)) ; iHappiness=3 ; CommerceModifiers=(15 0 10) ; iAsset=15 ; iPower=4 ; 
+  Flavors=((F_GROWTH 8) (F_GOLD 9) (F_CULTURE 8)) ; 
+
+# MIR [x85 SPACE_STATIONS cost 10110]
+  iConquestProb=100 ; PrereqTech=T_SPACE_STATIONS ; CommerceChanges=(-5 8 0 2) ; GlobalBuildingProductionModifiers=((CISLUNAR_DOCKING_BAY 10)) ; PrereqAmountBuildings=((JET_PROPULSION_LABORATORY 1)) ; 
+
+# SKYLAB [x85 SPACE_STATIONS cost 10110]
+  iConquestProb=100 ; PrereqTech=T_SPACE_STATIONS ; CommerceChanges=(-3 10) ; GlobalBuildingProductionModifiers=((CISLUNAR_INFLATABLE_HABITAT 10)) ; PrereqAmountBuildings=((JET_PROPULSION_LABORATORY 1)) ; 
+
+# THE_MOTHERLAND_CALLS [x85 COMPOSITES cost 10110]
+  PrereqTech=T_COMPOSITES ; FreePromoTypes=((PR_PATRIOTIC1)) ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; iConquestProb=100 ; iAsset=16 ; iPower=8 ; 
+  CommerceChanges=(0 0 5) ; CommerceChangeDoubleTimes=(0 0 1000) ; Flavors=((F_MILITARY 10)) ; PropertyManipulators=(( P_TOURISM 5)) ; 
+
+# ARXIV [x87 CHAOS_THEORY cost 11070]
+  iConquestProb=100 ; PrereqTech=T_CHAOS_THEORY ; CommerceChanges=(0 20) ; YieldChanges=(0 4) ; FreeBuilding=MATHEMATICS_DEPARTMENT ; PrereqInCityBuildings=(MATHEMATICS_DEPARTMENT COMPUTER_NETWORK) ; bPrereqPower=1 ; 
+
+# BIOSPHERE_2 [x87 CHAOS_THEORY cost 11070]
+  iConquestProb=100 ; PrereqTech=T_CHAOS_THEORY ; ObsoleteTech=T_WEATHER_CONTROL ; CommerceChanges=(0 20 10) ; YieldChanges=(4) ; iHappiness=-1 ; GlobalBuildingProductionModifiers=((CISLUNAR_CONTROL_SYSTEM 10)) ; 
+  PrereqInCityBuildings=(CLIMATOLOGY_LAB) ; bPrereqPower=1 ; 
+
+# CASSINI_HUYGENS [x87 PLANETARY_EXPLORATION cost 11070]
+  iConquestProb=100 ; PrereqTech=T_PLANETARY_EXPLORATION ; CommerceChanges=(0 12 2) ; GlobalBuildingExtraCommerces=((ENCELADUS_RESUPPLY_BASE (0 10))) ; PrereqAmountBuildings=((JET_PROPULSION_LABORATORY 1)) ; 
+
+# GALILEO [x87 PLANETARY_EXPLORATION cost 11070]
+  iConquestProb=100 ; PrereqTech=T_PLANETARY_EXPLORATION ; CommerceChanges=(0 10 3) ; GlobalBuildingExtraCommerces=((IO_BASE (0 10))) ; PrereqAmountBuildings=((JET_PROPULSION_LABORATORY 1)) ; 
+
+# MARINER_PROGRAM [x87 PLANETARY_EXPLORATION cost 11070]
+  iConquestProb=100 ; PrereqTech=T_PLANETARY_EXPLORATION ; CommerceChanges=(0 8 3) ; GlobalBuildingExtraCommerces=((SPACE_COLONY_VENUS (0 5))) ; PrereqAmountBuildings=((JET_PROPULSION_LABORATORY 1)) ; 
+
+# MARS_SCIENCE_LABORATORY [x87 PLANETARY_EXPLORATION cost 11070]
+  iConquestProb=100 ; PrereqTech=T_PLANETARY_EXPLORATION ; CommerceChanges=(0 10 5) ; GlobalBuildingExtraCommerces=((MARTIAN_GEOLOGY_LAB (0 5))) ; PrereqAmountBuildings=((JET_PROPULSION_LABORATORY 1)) ; 
+  PropertyManipulators=(( P_EDUCATION 3)) ; 
+
+# VOYAGER_PROGRAM [x87 PLANETARY_EXPLORATION cost 11070]
+  iConquestProb=100 ; PrereqTech=T_PLANETARY_EXPLORATION ; CommerceChanges=(-1 8 8) ; GlobalBuildingExtraCommerces=((PLANETARIUM (0 0 5))) ; PrereqAmountBuildings=((JET_PROPULSION_LABORATORY 1)) ; 
+  PropertyManipulators=(( P_EDUCATION 3)) ; 

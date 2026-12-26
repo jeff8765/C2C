@@ -1,0 +1,57 @@
+# memwatch11 r14_T9a start 2026-12-06 06:13:58
+06:14:11 +12.0 game pid 44780 (handle True)
+06:14:11 +12.0 ws 34 private 20 virtual 181 largest-free 2046 free 3914
+06:14:13 +15.1 ws 33 private 21 virtual 175 largest-free 2046 free 3920
+06:14:15 +17.1 ws 34 private 22 virtual 177 largest-free 2046 free 3918
+06:14:17 +19.1 ws 34 private 22 virtual 177 largest-free 2046 free 3918
+06:14:19 +21.1 ws 35 private 23 virtual 181 largest-free 2046 free 3914
+06:14:21 +23.1 ws 35 private 23 virtual 181 largest-free 2046 free 3914
+06:14:23 +25.1 ws 35 private 24 virtual 181 largest-free 2046 free 3914
+06:14:25 +27.1 ws 36 private 24 virtual 181 largest-free 2046 free 3914
+06:14:27 +29.1 ws 36 private 24 virtual 181 largest-free 2046 free 3914
+06:14:29 +31.1 ws 36 private 25 virtual 189 largest-free 2046 free 3906
+06:14:31 +33.1 ws 44 private 33 virtual 519 largest-free 2046 free 3576
+06:14:33 +35.1 ws 46 private 35 virtual 519 largest-free 2046 free 3576
+06:14:35 +37.1 ws 60 private 42 virtual 1453 largest-free 1790 free 2642
+06:14:37 +39.2 ws 107 private 65 virtual 1514 largest-free 1790 free 2581
+06:14:39 +41.2 ws 258 private 230 virtual 1667 largest-free 1790 free 2428
+06:14:41 +43.2 ws 272 private 235 virtual 1794 largest-free 1790 free 2301
+06:14:43 +45.2 ws 391 private 359 virtual 1841 largest-free 1790 free 2254
+06:14:45 +47.2 ws 485 private 458 virtual 1925 largest-free 1790 free 2170
+06:14:47 +49.2 ws 475 private 442 virtual 1941 largest-free 1790 free 2154
+06:14:49 +51.3 ws 467 private 433 virtual 1913 largest-free 1790 free 2182
+06:14:51 +53.3 ws 586 private 557 virtual 2009 largest-free 1790 free 2086
+06:14:53 +55.3 ws 589 private 559 virtual 2025 largest-free 1790 free 2070
+06:14:55 +57.4 ws 597 private 627 virtual 2167 largest-free 1703 free 1928
+06:14:57 +59.4 ws 592 private 579 virtual 2094 largest-free 1790 free 2001
+06:14:59 +61.4 ws 601 private 629 virtual 2230 largest-free 1641 free 1865
+06:15:01 +63.5 ws 647 private 715 virtual 2414 largest-free 1508 free 1681
+06:15:03 +65.5 ws 657 private 722 virtual 2422 largest-free 1508 free 1673
+06:15:05 +67.5 ws 670 private 730 virtual 2435 largest-free 1508 free 1660
+06:15:07 +69.6 ws 670 private 730 virtual 2435 largest-free 1508 free 1660
+06:15:09 +71.6 ws 768 private 829 virtual 2531 largest-free 1444 free 1564
+06:15:11 +73.7 LOG INIT 2026-12-06 06:15:10
+06:15:11 +73.7 ws 823 private 885 virtual 2586 largest-free 1397 free 1509
+06:15:13 +75.7 ws 826 private 887 virtual 2586 largest-free 1397 free 1509
+06:15:16 +77.8 ws 826 private 887 virtual 2586 largest-free 1397 free 1509
+06:15:18 +79.8 ws 826 private 887 virtual 2586 largest-free 1397 free 1509
+06:15:20 +81.9 ws 826 private 887 virtual 2586 largest-free 1397 free 1509
+06:15:22 +83.9 ws 826 private 887 virtual 2586 largest-free 1397 free 1509
+06:15:24 +86.0 ws 826 private 887 virtual 2586 largest-free 1397 free 1509
+06:15:26 +88.0 ws 826 private 887 virtual 2584 largest-free 1397 free 1511
+06:15:28 +90.0 ws 826 private 887 virtual 2584 largest-free 1397 free 1511
+06:15:30 +92.1 ws 826 private 887 virtual 2584 largest-free 1397 free 1511
+06:15:32 +94.1 ws 829 private 890 virtual 2584 largest-free 1397 free 1511
+06:15:34 +96.2 ws 832 private 893 virtual 2584 largest-free 1397 free 1511
+06:15:36 +98.2 LOG START NEW turn=0 map=C2C_Sol 112x112 plots=12544 world=WORLDSIZE_SMALL speed=GAMESPEED_NORMAL era=C2C_ERA_PREHISTORIC players=12 cities=0 units=12 buildings=8352 unitTypes=2417
+06:15:36 +98.2 LOG SCENARIO loaded C:/Program Files (x86)/Steam/steamapps/common/Sid Meier's Civilization IV Beyond the Sword/Beyond the Sword/Mods/Caveman2Cosmos/HorizonsDev/content/r14/bench/scenarios/r14_T23_census.p
+06:15:36 +98.2 ws 1041 private 1036 virtual 2729 largest-free 1317 free 1366
+06:15:38 +100.3 LOG DONE R14C done
+06:15:38 +100.3 LOG SCENARIO onStart done in 0.55 s
+06:15:38 +100.3 game process ended
+SUMMARY run r14_T9a
+SUMMARY markers (s after watcher start): game process 12, INIT 74, START NEW 98, DONE 100
+SUMMARY watcher start -> INIT (main menu: XML + Python loaded): 74 s
+SUMMARY INIT -> START NEW: 25 s; LOADFILE request -> START LOAD (save load): -; START LOAD -> LOADED: -
+SUMMARY memory at the last sample (+98 s): working set 1041 MB, private 1036 MB, VIRTUAL 2729 MB, largest free 1317 MB, free 1366 MB
+SUMMARY peak virtual 2729 MB (+98 s); smallest largest-free block 1317 MB (+98 s); 43 samples

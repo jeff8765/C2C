@@ -1,0 +1,17 @@
+rebuilt15-rc2 recipe (2026-12-01, r12-eng): rebuilt14 + apply_patches15perf.py (P0-P9, PY) + apply_patches15earth.py (E1-E8)
++ apply_patches15earthai.py (A1-A3), the scripts as changed for DECISIONS_R12 18 (copies in scripts/).
+Against rc1: (1) decision 18.1 - Flood Reservoir refused only when a CARDINAL neighbour that needs a river side (city plot, or an
+improvement in any layer with bRequiresRiverSide) has a river on its side towards the plot and no other river side left
+(earth E4, CvPlot::hzCanReshape, helpers hzNeedsRiverSide / hzRiverSidesExcept); (2) decision 18.6 - the map-work AI and its
+vetoes use isHumanPlayer(true) (a seat under AI autoplay counts as human) and plan NO map work on such a seat's land while
+autoplay runs (earthai A1: hzMapWorkValue, hzConsiderMapWorks, the improvement loop of AI_findBestImprovementForPlot).
+base: C:\Users\jeffr\HorizonsStore\engine\c2cbuild14\Sources (read-only rebuilt14 source)
+then, in this order: python <script> --src=<copy>/Sources  for apply_patches15perf.py, apply_patches15earth.py, apply_patches15earthai.py
+proof: fresh copy of c2cbuild14\Sources + the three scripts in scripts/ = c2cbuild15\Sources: 857 files, 0 differing
+       (38 files changed against rebuilt14, +2,077 / -38 lines); scripts/ = content\r12\engine\ byte for byte
+build: bash build15.sh 15rc2 in C:\Users\jeffr\HorizonsStore\engine\c2cbuild15, 21:49-22:35, exit=0; warnings as rebuilt14
+       (C4244 CvPlayer.cpp, LNK4089). build15rc2_aborted_FinalRelease.log = a first start at 21:44 on a tree the scripts had
+       NOT been applied to (a PowerShell variable clash: $s / $S); stopped during the link, nothing kept from it.
+interface: engine\pecompare.py vs rebuilt14 -> exports / imports equal, "compatible at the interface level"
+content: the schema lines of ENGINE_BUILD_R15.md section 3 must be in place before XML uses PlotTypeChange / iRiverChannel.
+result: sha1.txt. NOT installed.

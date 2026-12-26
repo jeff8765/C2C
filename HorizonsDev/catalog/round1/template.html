@@ -1,0 +1,569 @@
+<title>Horizons Catalogue</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one column under sticky section tabs; every catalogue view is a grid of entries keyed by an era colour scale that runs from ochre (Prehistoric) to violet (Stellar). */
+:root{
+  --bg:#eef0f3; --surface:#fafbfc; --raise:#ffffff; --ink:#171d28; --muted:#566173; --line:#d3d9e1;
+  --accent:#3046c8; --accent-ink:#ffffff; --accent-soft:#dfe4fb;
+  --ww:#7a5200; --ww-bg:#f5e6bf; --nw:#0a655a; --nw-bg:#cdece6; --bd:#465064; --bd-bg:#e2e6ed;
+  --era-s:58%; --era-l:42%;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Instrument Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --r:10px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1219; --surface:#151b25; --raise:#1b2230; --ink:#e7eaf0; --muted:#9ba6b6; --line:#2a3445;
+    --accent:#97a7ff; --accent-ink:#0e1219; --accent-soft:#232c52;
+    --ww:#f0c665; --ww-bg:#3a2d0d; --nw:#6fd9c8; --nw-bg:#0f3731; --bd:#b8c1d0; --bd-bg:#262f3e;
+    --era-l:64%; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1219; --surface:#151b25; --raise:#1b2230; --ink:#e7eaf0; --muted:#9ba6b6; --line:#2a3445;
+  --accent:#97a7ff; --accent-ink:#0e1219; --accent-soft:#232c52;
+  --ww:#f0c665; --ww-bg:#3a2d0d; --nw:#6fd9c8; --nw-bg:#0f3731; --bd:#b8c1d0; --bd-bg:#262f3e;
+  --era-l:64%; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(1.9rem,4.5vw,2.9rem);font-weight:700;letter-spacing:-.02em}
+h2{font-size:1.45rem;font-weight:700;letter-spacing:-.01em}
+h3{font-size:1.06rem;font-weight:700}
+h4{font-family:var(--f-body);font-size:.95rem;font-weight:600;margin:1em 0 .2em}
+p{margin:0}
+a{color:var(--accent)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.num{font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}
+.label{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+
+.top{padding-block:28px 14px;display:flex;flex-direction:column;gap:8px}
+.top p{max-width:68ch;color:var(--muted)}
+.status{display:inline-flex;flex-wrap:wrap;gap:6px 14px;font-size:.86rem;color:var(--muted)}
+.status b{color:var(--ink);font-weight:600}
+
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:thin}
+.tabs a{flex:none;padding:11px 12px 9px;text-decoration:none;color:var(--muted);font-weight:500;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs a:hover{color:var(--ink)}
+.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
+.tabs a span{font-size:.78rem;color:var(--muted);margin-left:5px;font-variant-numeric:tabular-nums}
+
+main{padding-block:22px 64px}
+.view{display:flex;flex-direction:column;gap:22px}
+.lead{max-width:70ch;color:var(--muted)}
+.sec{display:flex;flex-direction:column;gap:12px}
+
+/* overview */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.tile{background:var(--surface);padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.tile b{font-family:var(--f-display);font-size:2rem;line-height:1;font-variant-numeric:tabular-nums}
+.tile span{font-size:.86rem;color:var(--muted)}
+.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.strip figure{margin:0;position:relative}
+.strip img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px;background:var(--line)}
+.strip figcaption{font-size:.74rem;color:var(--muted);padding-top:4px;line-height:1.25}
+@media (max-width:640px){.strip{grid-template-columns:repeat(2,1fr)}.strip figure:nth-child(5){display:none}}
+.colls{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.coll{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:4px}
+.coll:hover{border-color:var(--accent)}
+.coll h3{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.coll h3 span{font-family:var(--f-body);font-size:.8rem;color:var(--accent);font-weight:600;white-space:nowrap}
+.coll p{font-size:.9rem;color:var(--muted)}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:7px 12px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:600}
+tbody tr:last-child td{border-bottom:0}
+tfoot td{font-weight:600;border-top:1px solid var(--line);border-bottom:0}
+
+.era{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.era i{width:9px;height:9px;border-radius:50%;background:hsl(var(--h) var(--era-s) var(--era-l));flex:none}
+
+/* controls */
+.controls{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.row{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.row > .label{min-width:74px}
+.chip{border:1px solid var(--line);background:var(--raise);border-radius:999px;padding:4px 12px;cursor:pointer;font-size:.86rem;font-weight:500;white-space:nowrap}
+.chip:hover{border-color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.chip span{opacity:.7;margin-left:5px;font-variant-numeric:tabular-nums}
+input[type=search],select{font:inherit;color:var(--ink);background:var(--raise);border:1px solid var(--line);border-radius:8px;padding:7px 10px;min-width:0}
+input[type=search]{flex:1 1 220px}
+.count{font-size:.86rem;color:var(--muted)}
+
+/* icons */
+.ic{display:inline-block;flex:none;border-radius:8px;background-image:url(img/icons.webp);background-repeat:no-repeat;background-color:var(--line)}
+.ic-none{background-image:none;border:1px dashed var(--line);background-color:transparent}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px;align-items:start}
+@media (max-width:400px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card-h{display:flex;gap:12px;align-items:flex-start;min-width:0}
+.card-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:.82rem;color:var(--muted);align-items:center}
+.tag{font-size:.7rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;border-radius:4px;padding:1px 6px;white-space:nowrap}
+.tag-WW{color:var(--ww);background:var(--ww-bg)} .tag-NW{color:var(--nw);background:var(--nw-bg)} .tag-B{color:var(--bd);background:var(--bd-bg)}
+.cost{text-align:right;flex:none;line-height:1.1}
+.cost b{display:block;font-family:var(--f-display);font-size:1.1rem;font-variant-numeric:tabular-nums}
+.cost span{font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
+.strat{font-size:.9rem;color:var(--muted)}
+ul.eff{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px;font-size:.92rem}
+ul.eff li{padding-left:14px;position:relative}
+ul.eff li::before{content:"";position:absolute;left:1px;top:.62em;width:6px;height:2px;background:var(--accent)}
+details{border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;font-size:.86rem;font-weight:600;color:var(--accent);list-style-position:inside}
+details[open] > summary{margin-bottom:10px}
+dl.kv{display:grid;grid-template-columns:max-content 1fr;gap:5px 12px;margin:0;font-size:.88rem}
+dl.kv dt{color:var(--muted)}
+dl.kv dd{margin:0;min-width:0}
+dl.kv ul{margin:0;padding-left:16px}
+.splash{margin:12px 0 0}
+.splash img,.zoom{cursor:zoom-in}
+.splash img{display:block;width:100%;aspect-ratio:3/2;border-radius:6px;background:var(--line)}
+.splash figcaption{font-size:.76rem;color:var(--muted);padding-top:4px}
+.pedia{font-size:.88rem;color:var(--muted);margin-top:10px;display:flex;flex-direction:column;gap:8px}
+.pedia ul{margin:0;padding-left:18px}
+.pedia h4{color:var(--ink);margin:.4em 0 0}
+.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--r)}
+
+/* legacy sets, goods */
+.rows{display:flex;flex-direction:column;gap:12px}
+.rowcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px}
+@media (max-width:760px){.rowcard{grid-template-columns:1fr}}
+.rowcard > div{display:flex;flex-direction:column;gap:10px;min-width:0}
+.members{display:flex;flex-direction:column;gap:8px}
+.member{display:flex;gap:10px;align-items:center;min-width:0}
+.member div{min-width:0;display:flex;flex-direction:column;line-height:1.3}
+.member small{color:var(--muted);font-size:.8rem}
+.linkbtn{background:none;border:0;padding:0;color:var(--accent);cursor:pointer;font-weight:600;text-align:left;text-decoration:underline;text-decoration-color:transparent}
+.linkbtn:hover{text-decoration-color:currentColor}
+.anchor{color:var(--nw);font-weight:600}
+.chain{display:grid;grid-template-columns:max-content 1fr;gap:6px 12px;font-size:.9rem}
+.chain dt{color:var(--muted)}
+.chain dd{margin:0;display:flex;flex-direction:column;gap:3px;min-width:0}
+
+/* events */
+.ev{display:grid;grid-template-columns:128px minmax(0,1fr);gap:14px}
+@media (max-width:520px){.ev{grid-template-columns:1fr}.ev > img{width:128px}}
+.ev > img{width:128px;height:128px;border-radius:8px;background:var(--line);display:block}
+.ev-body{display:flex;flex-direction:column;gap:8px;min-width:0}
+.quote{font-size:.92rem;border-left:2px solid var(--line);padding-left:12px;color:var(--muted)}
+ol.choices{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:.92rem}
+ol.choices b{font-weight:600}
+ol.choices ul{margin:2px 0 0;padding-left:16px;color:var(--muted);font-size:.88rem}
+
+/* units */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.stats div{background:var(--raise);padding:7px 10px;display:flex;flex-direction:column;min-width:0}
+.stats b{font-variant-numeric:tabular-nums;font-size:.95rem}
+.stats span{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+
+/* map */
+.mapgrid{display:grid;grid-template-columns:minmax(0,760px) minmax(240px,1fr);gap:20px;align-items:start}
+@media (max-width:980px){.mapgrid{grid-template-columns:1fr}}
+canvas{display:block;width:100%;height:auto;border-radius:var(--r);background:#07080d}
+.legend{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:4px 12px;font-size:.84rem}
+.legend span{display:flex;align-items:center;gap:7px}
+.legend i{width:12px;height:12px;border-radius:3px;flex:none;border:1px solid var(--line)}
+.plain{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;max-width:75ch}
+
+/* guide */
+.pages{display:flex;flex-direction:column;gap:8px}
+.page{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px 14px}
+.page summary{font-size:1rem;color:var(--ink);font-family:var(--f-display);font-weight:700}
+.page .pedia{max-width:75ch;color:var(--ink);font-size:.93rem}
+.hints{columns:2 340px;column-gap:28px;margin:0;padding-left:20px;font-size:.9rem}
+.hints li{break-inside:avoid;margin-bottom:6px}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.gal figure{margin:0;min-width:0}
+.gal img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px;background:var(--line)}
+.gal.sq{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.gal.sq img{aspect-ratio:1}
+.gal figcaption{font-size:.8rem;padding-top:4px;line-height:1.3}
+.gal figcaption small{color:var(--muted);display:block}
+.sheet{max-width:100%;border-radius:var(--r);border:1px solid var(--line);background:var(--surface);display:block}
+
+/* notes */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+code{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:.86em;background:var(--bd-bg);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:20;background:rgba(5,7,12,.9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));cursor:zoom-out}
+.lb img{max-width:100%;max-height:calc(100% - 48px);border-radius:6px}
+.lb p{color:#e7eaf0;font-size:.92rem;text-align:center}
+@media (prefers-reduced-motion:no-preference){.coll,.chip{transition:border-color .15s}}
+</style>
+
+<header class="top wrap">
+  <span class="label">Caveman2Cosmos content pack</span>
+  <h1>Horizons Catalogue</h1>
+  <p>Everything the Horizons pack adds to the mod: wonders and buildings for every era, the ice giants, space-age trade goods, events, ships, a rebuilt Sol map and the painted artwork. Stats are read from the installed game files.</p>
+  <div class="status"><span><b>Installed</b> 10 November 2026</span><span><b>Checked</b> every file passes static validation</span><span><b>Not yet</b> run in the game</span></div>
+</header>
+
+<nav class="tabs" aria-label="Sections"><div class="wrap" id="tabs"></div></nav>
+
+<main class="wrap">
+  <section class="view" id="v-overview"></section>
+  <section class="view" id="v-buildings" hidden>
+    <div class="controls">
+      <div class="row"><input type="search" id="q" placeholder="Search name, technology or effect" aria-label="Search buildings">
+        <select id="f-era" aria-label="Era"></select>
+        <select id="f-sort" aria-label="Sort order"><option value="era">Sort by era</option><option value="name">Sort by name</option><option value="cost">Cost, low to high</option><option value="costd">Cost, high to low</option></select></div>
+      <div class="row" id="f-cls"><span class="label">Kind</span></div>
+      <div class="row" id="f-coll"><span class="label">Collection</span></div>
+    </div>
+    <div class="count" id="b-count"></div>
+    <div class="grid" id="b-grid"></div>
+  </section>
+  <section class="view" id="v-legacy" hidden></section>
+  <section class="view" id="v-goods" hidden></section>
+  <section class="view" id="v-events" hidden></section>
+  <section class="view" id="v-units" hidden></section>
+  <section class="view" id="v-map" hidden></section>
+  <section class="view" id="v-guide" hidden></section>
+  <section class="view" id="v-art" hidden></section>
+  <section class="view" id="v-notes" hidden></section>
+</main>
+<div class="lb" id="lb" hidden><img alt=""><p></p></div>
+
+<script type="application/json" id="hz-data">__DATA__</script>
+<script>
+(function(){
+'use strict';
+var D = JSON.parse(document.getElementById('hz-data').textContent);
+var HUE = [22,38,54,88,132,162,186,206,226,252,282];
+var CLS = {WW:'World Wonder', NW:'National Wonder', B:'Building'};
+var COLL = {history:'Wonders of the ages', legacy:'Legacy sets', ice:'Uranus and Neptune', trade:'Trade goods'};
+var BIX = {}; D.buildings.forEach(function(b, i){ BIX[b.id] = b; b._o = i; b._s = (b.n+' '+b.tech+' '+b.strat+' '+b.eff.join(' ')+' '+b.req.join(' ')+' '+b.where.join(' ')).toLowerCase(); });
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+function fmt(n){ return Number(n).toLocaleString('en-US'); }
+function icon(ix, size){
+  if (ix < 0) return '<span class="ic ic-none" style="width:'+size+'px;height:'+size+'px"></span>';
+  var c = D.icons.cols;
+  return '<span class="ic" aria-hidden="true" style="width:'+size+'px;height:'+size+'px;background-size:'+(c*size)+'px auto;background-position:-'+((ix%c)*size)+'px -'+(Math.floor(ix/c)*size)+'px"></span>';
+}
+function era(i){ return '<span class="era" style="--h:'+HUE[i]+'"><i></i>'+D.eras[i]+'</span>'; }
+function li(a){ return a.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join(''); }
+function count(f){ return D.buildings.filter(f).length; }
+
+/* ---------- building card ---------- */
+function card(b){
+  var kv = '<dt>Built on</dt><dd>'+esc(b.where.join(', '))+'</dd>';
+  if (b.req.length) kv += '<dt>Requires</dt><dd><ul>'+li(b.req)+'</ul></dd>';
+  kv += '<dt>Obsolete</dt><dd>'+(b.obs ? 'with '+esc(b.obs) : 'never')+'</dd>';
+  if (b.notes.length) kv += '<dt>Notes</dt><dd><ul>'+li(b.notes)+'</ul></dd>';
+  var sp = b.sp ? '<figure class="splash"><img data-src="img/s/'+b.sp+'.jpg" data-cap="'+esc(b.n)+'" alt="Painting shown when '+esc(b.n)+' is completed" width="720" height="480"><figcaption>Painting shown when the wonder is completed</figcaption></figure>' : '';
+  return '<article class="card" id="c-'+b.id+'"><div class="card-h">'+icon(b.ic,56)+
+    '<div class="card-t"><h3>'+esc(b.n)+'</h3><div class="meta"><span class="tag tag-'+b.cls+'">'+CLS[b.cls]+'</span>'+era(b.era)+'<span>'+esc(b.tech)+'</span></div></div>'+
+    '<div class="cost"><b>'+fmt(b.cost)+'</b><span>cost</span></div></div>'+
+    '<p class="strat">'+b.strat+'</p>'+
+    (b.eff.length ? '<ul class="eff">'+li(b.eff)+'</ul>' : '')+
+    '<details><summary>Requirements and history</summary><dl class="kv">'+kv+'</dl>'+sp+'<div class="pedia">'+b.pedia+'</div></details></article>';
+}
+
+/* ---------- buildings view ---------- */
+var st = {q:'', cls:'all', coll:'all', era:'all', sort:'era'};
+function chips(host, key, opts){
+  var h = document.getElementById(host);
+  opts.forEach(function(o){
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.id = host+'-'+o[0];
+    b.innerHTML = esc(o[1])+'<span>'+o[2]+'</span>'; b.dataset.v = o[0];
+    b.addEventListener('click', function(){ st[key] = o[0]; renderBuildings(); });
+    h.appendChild(b);
+  });
+}
+function syncControls(){
+  ['f-cls','f-coll'].forEach(function(host){
+    var key = host === 'f-cls' ? 'cls' : 'coll';
+    Array.prototype.forEach.call(document.getElementById(host).querySelectorAll('.chip'), function(b){ b.setAttribute('aria-pressed', String(b.dataset.v === st[key])); });
+  });
+  document.getElementById('q').value = st.q; document.getElementById('f-era').value = st.era; document.getElementById('f-sort').value = st.sort;
+}
+function filtered(){
+  var q = st.q.trim().toLowerCase();
+  var r = D.buildings.filter(function(b){
+    return (st.cls === 'all' || b.cls === st.cls) && (st.coll === 'all' || b.coll === st.coll) && (st.era === 'all' || b.era === +st.era) && (!q || b._s.indexOf(q) >= 0);
+  });
+  if (st.sort === 'name') r.sort(function(a,b){ return a.n.localeCompare(b.n); });
+  else if (st.sort === 'cost') r.sort(function(a,b){ return a.cost - b.cost || a._o - b._o; });
+  else if (st.sort === 'costd') r.sort(function(a,b){ return b.cost - a.cost || a._o - b._o; });
+  return r;
+}
+function renderBuildings(){
+  syncControls();
+  var r = filtered();
+  document.getElementById('b-count').textContent = r.length + ' of ' + D.buildings.length + ' entries';
+  document.getElementById('b-grid').innerHTML = r.length ? r.map(card).join('') : '<div class="empty">Nothing matches these filters. Clear the search box or pick another era.</div>';
+}
+function setupBuildings(){
+  chips('f-cls', 'cls', [['all','All',D.buildings.length],['WW','World Wonders',count(function(b){return b.cls==='WW';})],['NW','National Wonders',count(function(b){return b.cls==='NW';})],['B','Buildings',count(function(b){return b.cls==='B';})]]);
+  chips('f-coll', 'coll', [['all','All',D.buildings.length]].concat(Object.keys(COLL).map(function(k){ return [k, COLL[k], count(function(b){return b.coll===k;})]; })));
+  var sel = document.getElementById('f-era');
+  sel.innerHTML = '<option value="all">All eras</option>' + D.eras.map(function(e,i){ return '<option value="'+i+'">'+e+' ('+count(function(b){return b.era===i;})+')</option>'; }).join('');
+  sel.addEventListener('change', function(){ st.era = sel.value; renderBuildings(); });
+  document.getElementById('f-sort').addEventListener('change', function(e){ st.sort = e.target.value; renderBuildings(); });
+  var t; document.getElementById('q').addEventListener('input', function(e){ clearTimeout(t); var v = e.target.value; t = setTimeout(function(){ st.q = v; var r = filtered(); document.getElementById('b-count').textContent = r.length + ' of ' + D.buildings.length + ' entries'; document.getElementById('b-grid').innerHTML = r.length ? r.map(card).join('') : '<div class="empty">Nothing matches these filters. Clear the search box or pick another era.</div>'; }, 120); });
+  renderBuildings();
+}
+var pending = null;
+function gotoBuilding(id){
+  var b = BIX[id]; if (!b) return;
+  st = {q:b.n, cls:'all', coll:'all', era:'all', sort:'era'}; pending = id;
+  if (location.hash === '#buildings') show('buildings'); else location.hash = 'buildings';
+}
+function blink(id){ return '<button type="button" class="linkbtn" data-goto="'+id+'">'+esc(BIX[id].n)+'</button>'; }
+
+/* ---------- overview ---------- */
+function overview(){
+  var ww = count(function(b){return b.cls==='WW';}), nw = count(function(b){return b.cls==='NW';}), bb = count(function(b){return b.cls==='B';});
+  var choices = D.events.reduce(function(a,e){ return a + e.choices.length; }, 0);
+  var tiles = [[ww,'World Wonders'],[nw,'National Wonders'],[bb,'ordinary buildings'],[D.bonuses.length,'trade goods'],[D.events.length,'events'],[D.units.length,'units'],[D.pages.length,'Civilopedia pages'],[413,'painted art files']];
+  var picks = ['BUILDING_HZ_LAETOLI_FOOTPRINTS','BUILDING_HZ_WINDMILLS_OF_NASHTIFAN','BUILDING_HZ_BROOKLYN_BRIDGE','BUILDING_HZ_CHAIN_HOME'].filter(function(x){ return BIX[x] && BIX[x].sp; }).map(function(x){ return BIX[x]; });
+  var ice = D.buildings.filter(function(b){ return b.coll==='ice' && b.sp; })[0]; if (ice) picks.push(ice);
+  var strip = picks.map(function(b){ return '<figure><img class="zoom" src="img/s/'+b.sp+'.jpg" data-cap="'+esc(b.n)+'" alt="'+esc(b.n)+'" width="720" height="480"><figcaption>'+esc(b.n)+'<br>'+D.eras[b.era]+'</figcaption></figure>'; }).join('');
+  var colls = [
+    ['buildings','history','Wonders of the ages', count(function(b){return b.coll==='history';})+' entries', count(function(b){return b.coll==='history'&&b.cls==='WW';})+' World Wonders and '+count(function(b){return b.coll==='history'&&b.cls==='B';})+' ordinary buildings from the Prehistoric era to the Information era, most on a technology that had no wonder of its own.'],
+    ['legacy',null,'Legacy sets', D.sets.length+' sets', 'National Wonders that can only be built by a civilization that owns a particular group of World Wonders.'],
+    ['buildings','ice','Uranus and Neptune', count(function(b){return b.coll==='ice';})+' entries', 'Buildings for cities at the two ice giants and their moons Umbriel and Triton, including two World Wonders and two National Wonders.'],
+    ['goods',null,'Trade goods of the Solar System', D.bonuses.length+' goods', 'Manufactured resources made in space or on Earth, with '+count(function(b){return b.coll==='trade';})+' buildings that produce them, ship them home and use them.'],
+    ['events',null,'Events', D.events.length+' events', choices+' choices in all: milestones of settling the Solar System, hazards and windfalls of space cities, and events tied to wonders.'],
+    ['units',null,'Ships and defenders', D.units.length+' units', 'Four freighters that carry production and food between space cities, and four units that defend colonies.'],
+    ['map',null,'Sol map, revision 2', '152 × 152 on Standard', 'The Sol map script was rebuilt: it generates without crashing, places all four giant planets with their moons, and keeps rivers on Earth.'],
+    ['guide',null,'Guide and hints', D.pages.length+' pages, '+D.hints.length+' hints', 'Twelve Civilopedia pages explain the Sol endgame step by step; seven more list the contents of the pack.'],
+    ['art',null,'Artwork', '228 icons, 150 paintings', 'A unique icon for every building, trade good and unit, a painting for every wonder, and a picture for every event.']
+  ].map(function(c){ return '<a class="coll" href="#'+c[0]+'"'+(c[1]?' data-coll="'+c[1]+'"':'')+'><h3>'+c[2]+'<span>'+c[3]+'</span></h3><p>'+c[4]+'</p></a>'; }).join('');
+  var rows = D.eras.map(function(e,i){
+    var a = count(function(b){return b.era===i&&b.cls==='WW';}), n = count(function(b){return b.era===i&&b.cls==='NW';}), o = count(function(b){return b.era===i&&b.cls==='B';});
+    return '<tr><td>'+era(i)+'</td><td>'+a+'</td><td>'+n+'</td><td>'+o+'</td><td>'+(a+n+o)+'</td></tr>';
+  }).join('');
+  return '<div class="tiles">'+tiles.map(function(t){ return '<div class="tile"><b>'+t[0]+'</b><span>'+t[1]+'</span></div>'; }).join('')+'</div>'+
+    '<div class="strip">'+strip+'</div>'+
+    '<div class="sec"><h2>What the pack contains</h2><div class="colls">'+colls+'</div></div>'+
+    '<div class="sec"><h2>New buildings by era</h2><p class="lead">The era is that of the technology that unlocks each entry. The Stellar era is the last era of this build of the mod.</p>'+
+    '<div class="tablebox"><table><thead><tr><th>Era</th><th>World Wonders</th><th>National Wonders</th><th>Buildings</th><th>Total</th></tr></thead><tbody>'+rows+'</tbody><tfoot><tr><td>All eras</td><td>'+ww+'</td><td>'+nw+'</td><td>'+bb+'</td><td>'+D.buildings.length+'</td></tr></tfoot></table></div></div>';
+}
+
+/* ---------- legacy sets ---------- */
+function legacy(){
+  var rows = D.sets.map(function(s){
+    var b = BIX[s.id];
+    var mem = s.members.map(function(m){
+      var note = !m.own ? 'Wonder that was already in the mod' : (m.obs ? D.eras[m.era]+' era · obsolete with '+esc(m.obs) : '<span class="anchor">'+D.eras[m.era]+' era · never obsolete</span>');
+      return '<div class="member">'+icon(m.ic,40)+'<div>'+(m.own ? blink(m.id) : '<b>'+esc(m.n)+'</b>')+'<small>'+note+'</small></div></div>';
+    }).join('');
+    return '<article class="rowcard"><div><div class="card-h">'+icon(b.ic,56)+'<div class="card-t"><h3>'+esc(b.n)+'</h3><div class="meta"><span class="tag tag-NW">National Wonder</span>'+era(b.era)+'<span>'+esc(b.tech)+'</span></div></div><div class="cost"><b>'+fmt(b.cost)+'</b><span>cost</span></div></div>'+
+      '<p class="strat">'+b.strat+'</p><ul class="eff">'+li(b.eff)+'</ul></div>'+
+      '<div><span class="label">World Wonders you must own</span><div class="members">'+mem+'</div></div></article>';
+  }).join('');
+  return '<p class="lead">A legacy set rewards a civilization for collecting related World Wonders. A member that has gone obsolete for you is no longer required, so every set keeps one member that never goes obsolete; without it the reward would become free for everyone.</p><div class="rows">'+rows+'</div>';
+}
+
+/* ---------- trade goods ---------- */
+function goods(){
+  var rows = D.bonuses.map(function(g){
+    var fx = [];
+    if (g.health) fx.push((g.health>0?'+':'−')+Math.abs(g.health)+' health in every city connected to it');
+    if (g.happy) fx.push((g.happy>0?'+':'−')+Math.abs(g.happy)+' happiness in every city connected to it');
+    function bl(ids){ return ids.map(function(id){ var b = BIX[id]; return '<span>'+blink(id)+' <span class="muted">· '+esc(b.where.join(', '))+' · '+esc(b.tech)+'</span></span>'; }).join(''); }
+    return '<article class="rowcard"><div><div class="card-h">'+icon(g.ic,56)+'<div class="card-t"><h3>'+esc(g.n)+'</h3><div class="meta"><span class="tag tag-B">Manufactured good</span>'+era(g.era)+'<span>revealed by '+esc(g.reveal)+'</span></div></div></div>'+
+      (fx.length ? '<ul class="eff">'+li(fx)+'</ul>' : '')+
+      '<details><summary>Background</summary><div class="pedia">'+g.pedia+'</div></details></div>'+
+      '<div><dl class="chain"><dt>Made by</dt><dd>'+bl(g.makers)+'</dd><dt>Used by</dt><dd>'+bl(g.users)+'</dd></dl></div></article>';
+  }).join('');
+  return '<p class="lead">None of these goods appear on the map. Each is produced by a building, becomes available to every connected city, and unlocks or strengthens other buildings. Whether a good made in a space city reaches Earth cities without a terminal building has not been tested in the game.</p><div class="rows">'+rows+'</div>';
+}
+
+/* ---------- events ---------- */
+var EK = {chronicle:'Sol Chronicle milestone', hazard:'Hazard or windfall', wonder:'Wonder event'};
+var evf = 'all';
+function events(){
+  var chipsH = [['all','All',D.events.length]].concat(Object.keys(EK).map(function(k){ return [k, EK[k]+'s', D.events.filter(function(e){return e.kind===k;}).length]; }))
+    .map(function(o){ return '<button type="button" class="chip" id="ev-'+o[0]+'" data-ev="'+o[0]+'" aria-pressed="'+(evf===o[0])+'">'+o[1]+'<span>'+o[2]+'</span></button>'; }).join('');
+  var cards = D.events.filter(function(e){ return evf==='all' || e.kind===evf; }).map(function(e){
+    var when = e.weight === -1 ? 'Fires once, as soon as you own the building' : 'Random, weight '+e.weight+(e.recurring ? ', can repeat' : ', happens once');
+    var kv = '<dt>Trigger</dt><dd>'+esc((e.req.length>1?'A city with one of: ':'A city with: ')+e.req.join(', '))+(e.minpop?' and population '+e.minpop+' or more':'')+'</dd><dt>Timing</dt><dd>'+when+(e.obs.length?'; stops after '+esc(e.obs.join(', ')):'')+'</dd>';
+    var ch = e.choices.map(function(c){ return '<li><b>'+c.t+'</b>'+(c.eff.length?'<ul>'+li(c.eff)+'</ul>':'<ul><li>No effect</li></ul>')+'</li>'; }).join('');
+    return '<article class="card"><div class="ev"><img class="zoom" loading="lazy" src="img/e/'+e.art+'.jpg" data-cap="'+esc(e.title)+'" alt="Picture for the event '+esc(e.title)+'" width="256" height="256">'+
+      '<div class="ev-body"><h3>'+esc(e.title)+'</h3><div class="meta"><span class="tag tag-'+(e.kind==='chronicle'?'NW':e.kind==='wonder'?'WW':'B')+'">'+EK[e.kind]+'</span></div>'+
+      '<dl class="kv">'+kv+'</dl></div></div><p class="quote">'+e.text+'</p><ol class="choices">'+ch+'</ol></article>';
+  }).join('');
+  return '<p class="lead">Events appear unless the game is set up without random events. Milestones fire the first time you reach a stage of settling the Solar System; the others are drawn at random among cities that have the listed building. Each picture is shown in the event popup.</p><div class="row">'+chipsH+'</div><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr))">'+cards+'</div>';
+}
+
+/* ---------- units ---------- */
+function units(){
+  var cards = D.units.map(function(u){
+    var stats = u.stats.map(function(s){ return '<div><b>'+esc(s[1])+'</b><span>'+esc(s[0])+'</span></div>'; }).join('');
+    var kv = '<dt>Technology</dt><dd>'+esc(u.tech)+'</dd><dt>Where</dt><dd>'+esc(u.where.join(', '))+'</dd>'+
+      (u.built.length ? '<dt>Built in</dt><dd>A city with '+esc(u.built.join('; '))+'</dd>' : '<dt>Built in</dt><dd>Any city on those bodies</dd>')+
+      (u.flags.length ? '<dt>Abilities</dt><dd>'+esc(u.flags.join(', '))+'</dd>' : '');
+    return '<article class="card"><div class="card-h">'+icon(u.ic,56)+'<div class="card-t"><h3>'+esc(u.n)+'</h3><div class="meta"><span class="tag tag-B">'+esc(u.kind)+' unit</span>'+era(u.era)+'</div></div></div>'+
+      '<div class="stats">'+stats+'</div>'+(u.help ? '<div class="pedia" style="margin:0;color:inherit">'+u.help+'</div>' : '')+'<dl class="kv">'+kv+'</dl>'+
+      '<details><summary>Background</summary><div class="pedia">'+u.pedia+'</div></details></article>';
+  }).join('');
+  return '<p class="lead">All eight units are built in space cities. The icons are new; the 3D models are reused from models that already ship with the game and the mod, and how they look on the map has not been checked in the game.</p><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr))">'+cards+'</div>';
+}
+
+/* ---------- Sol map ---------- */
+var PAL = [
+  [' ','#1b4f8c','Ocean'],['#','#5b9b49','Land'],['r','#4fae86','Land beside a river'],['h','#8d9150','Hills'],['^','#b9b4a8','Peak'],['L','#4d8fe0','Lake'],
+  ['o','#6d60b8','Orbit ring'],[',','#1b2346','Cislunar space'],['.','#131730','Inner system'],[':','#0d1020','Outer system'],[';','#090a12','Beyond Neptune'],['%','#2b3558','Oort cloud'],
+  ['*','#ffcb33','Sun'],['m','#a49c94','Mercury'],['V','#e2b265','Venus'],['M','#c9ccd2','Moon'],['R','#c5563b','Mars'],['I','#f2f6fa','Martian polar ice'],
+  ['J','#d9a066','Jupiter'],['S','#e3cf8f','Saturn'],['U','#8fd6d9','Uranus'],['N','#4072e2','Neptune'],
+  ['i','#e6d94a','Io'],['e','#d9cfc0','Europa'],['g','#a08f7a','Ganymede'],['c','#70675d','Callisto'],['T','#d98e2b','Titan'],['~','#5b3e1f','Methane sea'],['n','#eff6ff','Enceladus'],['u','#7b808a','Umbriel'],['t','#d9b8c4','Triton'],
+  ['a','#77726c','Asteroids'],['A','#9b9081','Asteroid surface'],['K','#8fb0c0','Kuiper belt object'],['=','#b8a98a','Planetary ring'],['@','#d0d0d0','Small moon'],['x','#8c9099','Crater'],['X','#8c9099',null],['s','#b46c6c','Sednoid'],['$','#ffffff','Capital']
+];
+function drawMap(){
+  var cv = document.getElementById('solmap'); if (!cv || cv.dataset.done) return; cv.dataset.done = '1';
+  var rows = D.map, n = rows.length, c = 5; cv.width = n*c; cv.height = n*c;
+  var g = cv.getContext('2d'), col = {}, sum = {};
+  PAL.forEach(function(p){ col[p[0]] = p[1]; });
+  for (var y=0; y<n; y++) for (var x=0; x<n; x++){
+    var ch = rows[y].charAt(x);
+    if (ch === 'a' || ch === '@' || ch === 's'){ g.fillStyle = '#10142a'; g.fillRect(x*c,y*c,c,c); g.fillStyle = col[ch]; g.fillRect(x*c+1,y*c+1,c-2,c-2); }
+    else { g.fillStyle = col[ch] || '#ff00ff'; g.fillRect(x*c,y*c,c,c); }
+    var k = (ch==='h'||ch==='r'||ch==='^') ? '#' : ch;
+    if (!sum[k]) sum[k] = [0,0,0]; sum[k][0] += x; sum[k][1] += y; sum[k][2]++;
+  }
+  var names = {'*':'Sun','m':'Mercury','V':'Venus','#':'Earth','M':'Moon','R':'Mars','J':'Jupiter','S':'Saturn','U':'Uranus','N':'Neptune','T':'Titan'};
+  g.font = '600 13px "Instrument Sans","Segoe UI",sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+  Object.keys(names).forEach(function(k){ var s = sum[k]; if (!s) return; var px = (s[0]/s[2]+.5)*c, py = (s[1]/s[2]+.5)*c;
+    g.lineWidth = 3.5; g.strokeStyle = 'rgba(5,7,12,.85)'; g.strokeText(names[k],px,py); g.fillStyle = '#ffffff'; g.fillText(names[k],px,py); });
+}
+function mapView(){
+  var legend = PAL.filter(function(p){ return p[2]; }).map(function(p){ return '<span><i style="background:'+p[1]+'"></i>'+p[2]+'</span>'; }).join('');
+  var sizes = [['Duel','88 × 88','7,744','1,508'],['Tiny','120 × 120','14,400','3,436'],['Small','136 × 136','18,496','4,716'],['Standard','152 × 152','23,104','6,172'],['Large','168 × 168','28,224','7,788'],['Huge','184 × 184','33,856','9,572'],['Giant','200 × 200','40,000','11,572'],['Gigantic','216 × 216','46,656','13,740']]
+    .map(function(r){ return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td></tr>'; }).join('');
+  return '<p class="lead">The map script <code>PrivateMaps/C2C_Sol.py</code> was replaced by revision 2. The picture is a real map from the new script: Standard size, seed 1, generated inside the game\'s own Python 2.4 interpreter against a port of the game\'s map code. It has not yet been generated by the game itself.</p>'+
+    '<div class="mapgrid"><div class="sec"><canvas id="solmap" role="img" aria-label="Generated Sol map: Earth in the centre inside an orbit ring, the Moon to the north-east, the Sun to the west, and one giant planet in each corner"></canvas><div class="legend">'+legend+'</div></div>'+
+    '<div class="sec"><h3>Size by world size</h3><div class="tablebox"><table><thead><tr><th>World size</th><th>Grid</th><th>Plots</th><th>Earth disc</th></tr></thead><tbody>'+sizes+'</tbody></table></div>'+
+    '<p class="muted" style="font-size:.88rem">Earth\'s disc has as many plots as a normal map of the same world size, within 2%. The whole map is 37 to 51% of the size the old script asked for.</p>'+
+    '<h3>What revision 2 fixes</h3><ul class="plain">'+
+    '<li>Map generation crashed at plot generation, because one fractal was never initialised.</li>'+
+    '<li>Uranus and Neptune had no plots at any size, and Saturn was cut off by the map edge. Each giant now sits whole in its own corner.</li>'+
+    '<li>Rivers and lakes appeared in space. Rivers are now kept on Earth, and lakes are made on Earth only.</li>'+
+    '<li>Mars had no polar ice. It now has a cap at each pole.</li>'+
+    '<li>Moons were single random plots and were often missing. Each moon is now its own small disc beside its planet.</li>'+
+    '<li>Placing starting positions could loop forever. The script now makes one pass with a fallback.</li>'+
+    '<li>Latitude was 0 on every plot, which broke resource placement by latitude.</li></ul>'+
+    '<h3>New in space</h3><ul class="plain">'+
+    '<li>An orbit ring between the ocean rim and cislunar space, impassable to ordinary units.</li>'+
+    '<li>Titan is large enough for a city and has methane seas.</li>'+
+    '<li>Asteroids, planetary rings around Saturn and Uranus, small moons, lunar craters, sednoids and the Oort cloud are placed as features.</li>'+
+    '<li>A setup option, Earth size, trades room between Earth and the inner system.</li></ul></div></div>';
+}
+
+/* ---------- guide ---------- */
+function guide(){
+  function pg(grp){ return D.pages.filter(function(p){ return p.grp===grp; }).map(function(p){ return '<details class="page"><summary>'+esc(p.t)+'</summary><div class="pedia">'+p.h+'</div></details>'; }).join(''); }
+  return '<p class="lead">These pages are in the game under Civilopedia, Concepts. Open one to read it as the game shows it.</p>'+
+    '<div class="sec"><h2>The Sol endgame guide</h2><div class="pages">'+pg('PD')+'</div></div>'+
+    '<div class="sec"><h2>Contents of the pack</h2><div class="pages">'+pg('XX')+'</div></div>'+
+    '<div class="sec"><h2>Loading-screen hints</h2><ol class="hints">'+D.hints.map(function(h){ return '<li>'+h+'</li>'; }).join('')+'</ol></div>';
+}
+
+/* ---------- artwork ---------- */
+function art(){
+  function fig(src, name, sub){ return '<figure><img class="zoom" loading="lazy" src="'+src+'" data-cap="'+esc(name)+'" alt="'+esc(name)+'" width="720" height="480"><figcaption>'+esc(name)+(sub?'<small>'+sub+'</small>':'')+'</figcaption></figure>'; }
+  var own = D.buildings.filter(function(b){ return b.sp; });
+  var a = own.map(function(b){ return fig('img/s/'+b.sp+'.jpg', b.n, CLS[b.cls]+' · '+D.eras[b.era]); }).join('');
+  var f = D.fb.map(function(x){ return fig('img/s/'+x.id+'.jpg', x.n, x.cls==='WW'?'World Wonder':'National Wonder'); }).join('');
+  var e = D.events.map(function(x){ return '<figure><img class="zoom" loading="lazy" src="img/e/'+x.art+'.jpg" data-cap="'+esc(x.title)+'" alt="'+esc(x.title)+'" width="256" height="256"><figcaption>'+esc(x.title)+'</figcaption></figure>'; }).join('');
+  return '<p class="lead">All artwork was painted by a procedural painter written for this pack, one scene per picture. In the game the paintings are 720 × 480, the event pictures 256 × 256 and the icons 64 × 64. Select a picture to enlarge it.</p>'+
+    '<div class="sec"><h2>Wonder paintings</h2><p class="muted">'+own.length+' paintings, one for every World Wonder and National Wonder in the pack, shown when the wonder is completed.</p><div class="gal">'+a+'</div></div>'+
+    '<div class="sec"><h2>Paintings for older wonders</h2><p class="muted">'+D.fb.length+' wonders from the earlier FutureBuildings module had no completion picture. Each now has one.</p><div class="gal">'+f+'</div></div>'+
+    '<div class="sec"><h2>Event pictures</h2><div class="gal sq">'+e+'</div></div>'+
+    '<div class="sec"><h2>Icons</h2><p class="muted">'+D.icons.n+' icons: every building, trade good and unit has its own.</p><img class="sheet" loading="lazy" src="img/icons.webp" alt="Sheet of all 228 icons" width="1024" height="960"></div>';
+}
+
+/* ---------- notes ---------- */
+function notes(){
+  return '<div class="cols">'+
+  '<div class="sec"><h2>How to read the stats</h2><ul class="plain">'+
+    '<li>Cost is the base production cost in the game files, before game speed and difficulty scale it.</li>'+
+    '<li>Effect lines are translated from the tags in the building files. The sentence under each name is the strategy text the game shows.</li>'+
+    '<li>Research, gold, culture and espionage are flat amounts per turn unless a line shows a percentage.</li>'+
+    '<li>A World Wonder can be built once in the world, a National Wonder once per civilization.</li></ul></div>'+
+  '<div class="sec"><h2>Status</h2><ul class="plain">'+
+    '<li>Installed on 10 November 2026 as the module <code>Assets/Modules/Horizons</code>, with '+fmt(D.textKeys)+' text entries.</li>'+
+    '<li>Every file passes the static validator with no errors, and all 413 art paths resolve.</li>'+
+    '<li>Nothing has been run in the game: the first load, the map, the art, the event popups and the unit models are untested.</li>'+
+    '<li>A new game is required after installing or removing the pack.</li></ul></div>'+
+  '<div class="sec"><h2>Existing files that changed</h2><p class="muted">Each has a backup beside it ending in <code>.pre-horizons.bak</code>.</p><ul class="plain">'+
+    '<li><code>Assets/Modules/MLF_CIV4ModularLoadingControls.xml</code> registers the module.</li>'+
+    '<li><code>Assets/Modules/Pepper2000/P2K_CIV4BuildingInfos.xml</code>: the Solar Dyson Sphere now needs three McKendree Cylinders and the Dyson Swarm Coordinator five at every world size. Before, the numbers grew with world size.</li>'+
+    '<li>Three FutureBuildings building files: 26 older wonders gained a completion painting.</li>'+
+    '<li><code>PrivateMaps/C2C_Sol.py</code> was replaced by revision 2.</li></ul>'+
+    '<p>To remove the pack, run <code>python HorizonsDev\\tools\\integrate.py uninstall</code> from the mod folder, then start a new game.</p></div>'+
+  '<div class="sec"><h2>First run in the game</h2><ol class="plain">'+
+    '<li>Start the mod. An XML popup at load means a schema error in a Horizons file. The Civilopedia Concepts list should show Horizons 1 to 7 and Sol 01 to 12.</li>'+
+    '<li>Custom Game with the C2C_Sol script at Standard size. The map must generate, with four giants and no rivers outside Earth.</li>'+
+    '<li>Complete any Horizons World Wonder in WorldBuilder: the painting should appear and the icon should be unique.</li>'+
+    '<li>Give one civilization every member of a legacy set: its National Wonder should become buildable.</li>'+
+    '<li>Found a city beside Uranus or on Umbriel: the ice-giant buildings should appear in the build list.</li>'+
+    '<li>Build a producer such as the Polar Crater Ice Mine: the good should appear and its consumer unlock.</li>'+
+    '<li>With events on, the first cislunar colony should raise a Sol Chronicle popup with its picture.</li>'+
+    '<li>Build a Cargo Tug in one space city and deliver it in another.</li>'+
+    '<li>On a Large or bigger map, check that the Dyson Sphere asks for three cylinders and the Coordinator for five.</li></ol></div>'+
+  '<div class="sec"><h2>Open design questions</h2><p class="muted">Found while building the pack and left unchanged.</p><ul class="plain">'+
+    '<li>Kardashev Ascension, the last technology, costs 180 million research at Normal speed. That is 32 times the technology before it and about as much as the whole Stellar era. A base cost of 750,000 to 1,000,000 instead of 6,000,000 would match the earlier intent of about 20 turns.</li>'+
+    '<li>The Space Race victory is still enabled and can be won an era before the Dyson Swarm. The Scientific victory can no longer be won, because its gate needs buildings on disabled technologies. The Mastery victory overrides the swarm.</li>'+
+    '<li>Titan cities cannot host a Swarm Collector, and on Luna only a wonder qualifies.</li>'+
+    '<li>Percentage bonuses to food and production do not multiply the flat yields of buildings.</li>'+
+    '<li>Older events that grant a share of research can overflow on the last technology.</li></ul></div>'+
+  '</div>';
+}
+
+/* ---------- routing ---------- */
+var VIEWS = [['overview','Overview',''],['buildings','Buildings and wonders',D.buildings.length],['legacy','Legacy sets',D.sets.length],['goods','Trade goods',D.bonuses.length],['events','Events',D.events.length],['units','Units',D.units.length],['map','Sol map',''],['guide','Guide',D.pages.length],['art','Artwork',''],['notes','Notes','']];
+var BUILD = {overview:overview, legacy:legacy, goods:goods, events:events, units:units, map:mapView, guide:guide, art:art, notes:notes};
+var built = {};
+document.getElementById('tabs').innerHTML = VIEWS.map(function(v){ return '<a href="#'+v[0]+'" id="tab-'+v[0]+'">'+v[1]+(v[2]!==''?'<span>'+v[2]+'</span>':'')+'</a>'; }).join('');
+function show(name){
+  if (!VIEWS.some(function(v){ return v[0]===name; })) name = 'overview';
+  VIEWS.forEach(function(v){
+    document.getElementById('v-'+v[0]).hidden = v[0] !== name;
+    var t = document.getElementById('tab-'+v[0]);
+    if (v[0]===name) t.setAttribute('aria-current','page'); else t.removeAttribute('aria-current');
+  });
+  if (name === 'buildings'){ if (!built.buildings){ built.buildings = 1; setupBuildings(); } else renderBuildings(); }
+  else if (!built[name]){ built[name] = 1; document.getElementById('v-'+name).innerHTML = BUILD[name](); }
+  if (name === 'map') drawMap();
+  var tab = document.getElementById('tab-'+name); if (tab.scrollIntoView) tab.scrollIntoView({block:'nearest', inline:'nearest'});
+  if (name === 'buildings' && pending){
+    var el = document.getElementById('c-'+pending); pending = null;
+    if (el){ var d = el.querySelector('details'); if (d) d.open = true; el.scrollIntoView({block:'start'}); return; }
+  }
+}
+window.addEventListener('hashchange', function(){ var had = pending; show(location.hash.slice(1)); if (!had) window.scrollTo(0, 0); });
+document.addEventListener('click', function(e){
+  var t = e.target;
+  var go = t.closest && t.closest('[data-goto]'); if (go){ gotoBuilding(go.dataset.goto); return; }
+  var co = t.closest && t.closest('a[data-coll]'); if (co){ st = {q:'', cls:'all', coll:co.dataset.coll, era:'all', sort:'era'}; return; }
+  var ev = t.closest && t.closest('[data-ev]'); if (ev){ evf = ev.dataset.ev; document.getElementById('v-events').innerHTML = events(); return; }
+  var lb = document.getElementById('lb');
+  if (!lb.hidden){ lb.hidden = true; return; }
+  if (t.tagName === 'IMG' && (t.classList.contains('zoom') || (t.parentNode && t.parentNode.classList.contains('splash')))){
+    lb.querySelector('img').src = t.currentSrc || t.src; lb.querySelector('img').alt = t.alt; lb.querySelector('p').textContent = t.dataset.cap || ''; lb.hidden = false;
+  }
+});
+document.addEventListener('keydown', function(e){ if (e.key === 'Escape') document.getElementById('lb').hidden = true; });
+document.addEventListener('toggle', function(e){
+  var d = e.target; if (!d.open || !d.querySelectorAll) return;
+  Array.prototype.forEach.call(d.querySelectorAll('img[data-src]'), function(im){ im.src = im.dataset.src; im.removeAttribute('data-src'); });
+}, true);
+show(location.hash.slice(1) || 'overview');
+})();
+</script>

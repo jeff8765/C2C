@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, batch MU (round 8): unit art defines. Every model, animation and shadow is an existing one; only the buttons are new -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- Viet Minh Artillery: clone of ART_DEF_UNIT_ARTILLERY (model Art/Units/Artillery/Artillery.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_VIET_MINH_ARTILLERY</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_viet_minh_artillery.dds</Button>
+			<fScale>0.65</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Artillery/Artillery.nif</NIF>
+			<KFM>Art/Units/Artillery/Artillery.kfm</KFM>
+			<SHADERNIF>Art/Units/Artillery/Artillery_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/ArtilleryShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<TrailDefinition>
+				<Texture>Art/Shared/wheeltread.dds</Texture>
+				<fWidth>0.9</fWidth>
+				<fLength>180.0</fLength>
+				<fTaper>0.0</fTaper>
+				<fFadeStartTime>0.2</fFadeStartTime>
+				<fFadeFalloff>0.35</fFadeFalloff>
+			</TrailDefinition>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_ARTILLERY</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_ARTILLERY</AudioRunTypeEnd>
+			</AudioRunSounds>
+			<SelectionSound>AS3D_UN_ARTILLERY_FORT</SelectionSound>
+			<ActionSound>AS3D_UN_ARTILLERY_FORT</ActionSound>
+		</UnitArtInfo>
+		<!-- Velaikkarar: clone of ART_DEF_UNIT_HEAVY_SWORDSMAN_INDIA (model Art/Units/Indian_Sparth/heavy_swordsman/IndianRajputHeavyInfantryLatePaddedPlate.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_VELAIKKARAR</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_velaikkarar.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Indian_Sparth/heavy_swordsman/IndianRajputHeavyInfantryLatePaddedPlate.nif</NIF>
+			<KFM>Art/Units/swordsman/swordsman.kfm</KFM>
+			<SHADERNIF>Art/Units/Indian_Sparth/heavy_swordsman/IndianRajputHeavyInfantryLatePaddedPlate.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Makurian Archer: clone of ART_DEF_UNIT_LONGBOWMAN_NUBIA (model Art/Units/Nubia_Sparth/Longbowman/ethiopianlongbowmanfinalx.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_MAKURIAN_ARCHER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_makurian_archer.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Nubia_Sparth/Longbowman/ethiopianlongbowmanfinalx.nif</NIF>
+			<KFM>Art/Units/Longbowman/Longbowman.kfm</KFM>
+			<SHADERNIF>Art/Units/Nubia_Sparth/Longbowman/ethiopianlongbowmanfinalx.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Mtepe: clone of ART_DEF_UNIT_COG (model Art/Units/ships/cog/ee2_cogge.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_MTEPE</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_mtepe.dds</Button>
+			<fScale>0.20</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/Units/ships/cog/ee2_cogge.nif</NIF>
+			<KFM>Art/Units/ships/cog/ee2_cogge.kfm</KFM>
+			<SHADERNIF>Art/Units/ships/cog/ee2_cogge.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/GalleyShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.5</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<TrailDefinition>
+				<Texture>Art/Shared/water_ship_wake.dds</Texture>
+				<fWidth>1</fWidth>
+				<fLength>180.0</fLength>
+				<fTaper>1</fTaper>
+				<fFadeStartTime>.2</fFadeStartTime>
+				<fFadeFalloff>0.35</fFadeFalloff>
+			</TrailDefinition>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>.2</fBankRate>
+			<fExchangeAngle>25.0</fExchangeAngle>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_OCEAN1</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_OCEAN1</AudioRunTypeEnd>
+			</AudioRunSounds>
+			<SelectionSound>AS3D_UN_OCEAN_END1</SelectionSound>
+			<ActionSound>AS3D_UN_OCEAN_END1</ActionSound>
+		</UnitArtInfo>
+		<!-- Kongo Shieldbearer: clone of ART_DEF_UNIT_SWORDSMAN_AFRICAN (model Art/Units/African_Sparth/swordsman/african_swordsman_fx.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_KONGO_SHIELDBEARER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_kongo_shieldbearer.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/African_Sparth/swordsman/african_swordsman_fx.nif</NIF>
+			<KFM>Art/Units/Swordsman/Swordsman.kfm</KFM>
+			<SHADERNIF>Art/Units/African_Sparth/swordsman/african_swordsman_fx.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.28</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Phoenician Round Ship: clone of ART_DEF_UNIT_GALLEY_MEAST (model Art/Units/Middle_Eastern_Sparth/galley/hanseatic_ship.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_PHOENICIAN_ROUND_SHIP</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_phoenician_round_ship.dds</Button>
+			<fScale>0.19</fScale>
+			<fInterfaceScale>0.6</fInterfaceScale>
+			<NIF>Art/Units/Middle_Eastern_Sparth/galley/hanseatic_ship.nif</NIF>
+			<KFM>Art/Units/Galley/Galley.kfm</KFM>
+			<SHADERNIF>Art/Units/Middle_Eastern_Sparth/galley/hanseatic_ship.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/GalleyShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<TrailDefinition>
+				<Texture>Art/Shared/water_ship_wake.dds</Texture>
+				<fWidth>1</fWidth>
+				<fLength>180.0</fLength>
+				<fTaper>1</fTaper>
+				<fFadeStartTime>.2</fFadeStartTime>
+				<fFadeFalloff>0.35</fFadeFalloff>
+			</TrailDefinition>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>.2</fBankRate>
+			<fExchangeAngle>25.0</fExchangeAngle>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_OCEAN1</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_OCEAN1</AudioRunTypeEnd>
+			</AudioRunSounds>
+			<SelectionSound>AS3D_UN_OCEAN_END1</SelectionSound>
+			<ActionSound>AS3D_UN_OCEAN_END1</ActionSound>
+		</UnitArtInfo>
+		<!-- Fedayi: clone of ART_DEF_UNIT_PARTISAN_MEAST (model Art/Units/Middle_Eastern_Sparth/partisan/rifleman.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_FEDAYI</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_fedayi.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Middle_Eastern_Sparth/partisan/rifleman.nif</NIF>
+			<KFM>Art/Units/Rifleman/Rifleman.kfm</KFM>
+			<SHADERNIF>Art/Units/Middle_Eastern_Sparth/partisan/rifleman.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Aragvian Highlander: clone of ART_DEF_UNIT_MUSKETMAN_MEAST (model Art/Units/Middle_Eastern_Sparth/musketman/TravancoreMusketmanShirt.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_ARAGVIAN_HIGHLANDER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_aragvian_highlander.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Middle_Eastern_Sparth/musketman/TravancoreMusketmanShirt.nif</NIF>
+			<KFM>Art/Units/musketman/musketman.kfm</KFM>
+			<SHADERNIF>Art/Units/Middle_Eastern_Sparth/musketman/TravancoreMusketmanShirt.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Black Army Handgunner: clone of ART_DEF_UNIT_ARQUEBUSIER (model Art/Units/Musketman/Musketman.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_BLACK_ARMY_HANDGUNNER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_black_army_handgunner.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Musketman/Musketman.nif</NIF>
+			<KFM>Art/Units/Musketman/Musketman.kfm</KFM>
+			<SHADERNIF>Art/Units/Musketman/Musketman_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Stradiot: clone of ART_DEF_UNIT_LIGHT_CAVALRY (model Art/Units/Charlemagne_LightCavalry/LightCavalry.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_STRADIOT</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_stradiot.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/Units/Charlemagne_LightCavalry/LightCavalry.nif</NIF>
+			<KFM>Art/Units/Charlemagne_LightCavalry/LightCavalry.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Hunnic Siege Tower: clone of ART_DEF_UNIT_SIEGE_TOWER (model Art/Units/Siege_Tower/Siege_Tower.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_HUNNIC_SIEGE_TOWER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_hunnic_siege_tower.dds</Button>
+			<fScale>0.20</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Siege_Tower/Siege_Tower.nif</NIF>
+			<KFM>Art/Units/Siege_Tower/Siege_Tower.kfm</KFM>
+			<SHADERNIF>Art/Units/Siege_Tower/Siege_Tower_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>SiegeTower_Main_Bone</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<TrailDefinition>
+				<Texture>Art/Shared/wheeltread.dds</Texture>
+				<fWidth>1.0</fWidth>
+				<fLength>180.0</fLength>
+				<fTaper>0.0</fTaper>
+				<fFadeStartTime>0.2</fFadeStartTime>
+				<fFadeFalloff>0.35</fFadeFalloff>
+			</TrailDefinition>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<fExchangeAngle>-38.0</fExchangeAngle>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Mapuche Lancer: clone of ART_DEF_UNIT_LANCER_SOUTH_AMERICA (model Art/Units/South_American_Sparth/lancer/Winged Hussar.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_MAPUCHE_LANCER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_mapuche_lancer.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/South_American_Sparth/lancer/Winged Hussar.nif</NIF>
+			<KFM>Art/Units/unique/mongol/keshik/mongelkeshik.kfm</KFM>
+			<SHADERNIF>Art/Units/South_American_Sparth/lancer/Winged Hussar.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>HorseBip Spine1</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Cacos: clone of ART_DEF_UNIT_HAITIAN_REBEL (model Art/Units/unique/haiti/rebel/Haitian.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_CACOS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_cacos.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/unique/haiti/rebel/Haitian.nif</NIF>
+			<KFM>Art/Units/Unique/England/Redcoat/RedCoat.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- British Legion: clone of ART_DEF_UNIT_ENGLISH_REDCOAT (model Art/Units/Unique/England/Redcoat/RedCoat.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_BRITISH_LEGION</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_british_legion.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Unique/England/Redcoat/RedCoat.nif</NIF>
+			<KFM>Art/Units/Unique/England/Redcoat/RedCoat.kfm</KFM>
+			<SHADERNIF>Art/Units/Unique/England/Redcoat/RedCoat_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Scythian Scale Rider: clone of ART_DEF_UNIT_SAKA_CATAPHRACT (model Art/Units/Unique/Massagetae/saka_cataphract/IndianAncientIndoSakaHeavyCavalry.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_SCYTHIAN_SCALE_RIDER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_scythian_scale_rider.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/Units/Unique/Massagetae/saka_cataphract/IndianAncientIndoSakaHeavyCavalry.nif</NIF>
+			<KFM>Art/Units/Charlemagne_LightCavalry/LightCavalry.kfm</KFM>
+			<SHADERNIF>Art/Units/Unique/Massagetae/saka_cataphract/IndianAncientIndoSakaHeavyCavalry.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Tibetan Mail Lancer: clone of ART_DEF_UNIT_HEAVY_PIKEMAN_MONGOL (model Art/Units/Mongol_Sparth/heavy_pikeman/mongolpikeman.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_TIBETAN_MAIL_LANCER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_tibetan_mail_lancer.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Mongol_Sparth/heavy_pikeman/mongolpikeman.nif</NIF>
+			<KFM>Art/Units/Pikeman/Pikeman.kfm</KFM>
+			<SHADERNIF>Art/Units/Mongol_Sparth/heavy_pikeman/mongolpikeman.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Kosynierzy: clone of ART_DEF_UNIT_PIKEMAN_RUSSIAN (model Art/Units/Russian_Sparth/pikeman/KievanRusPikeman.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_KOSYNIERZY</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_kosynierzy.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Russian_Sparth/pikeman/KievanRusPikeman.nif</NIF>
+			<KFM>Art/Units/Charlemagne_HeavySpearman/HeavySpearman.kfm</KFM>
+			<SHADERNIF>Art/Units/Russian_Sparth/pikeman/KievanRusPikeman.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Iyoba's Guard: clone of ART_DEF_UNIT_MACEMAN_AFRICAN (model Art/Units/african_sparth/heavy_maceman/maceman_african_fx.nif), new Type and Button only -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_IYOBAS_GUARD</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_iyobas_guard.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/african_sparth/heavy_maceman/maceman_african_fx.nif</NIF>
+			<KFM>Art/Units/Unique_NativeAmerica_DogSoldier/Dogsoldier.kfm</KFM>
+			<SHADERNIF>Art/Units/african_sparth/heavy_maceman/maceman_african_fx.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

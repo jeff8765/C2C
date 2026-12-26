@@ -1,0 +1,725 @@
+<?xml version="1.0"?>
+<!-- Horizons round 10 "Strata" (DLL rebuilt8): MERGE entries tagging live improvements with the layer tags.
+     Written by HorizonsDev\content\r10\engine\core2\make_layer_merge.py from LAYERS_R10.tsv. Each entry: Type, the live
+     PropertyManipulators restated verbatim where the improvement has them, then bSecondaryLayer / LandUseMarks /
+     RefusedLandUseMarks. Needs the rebuilt8 DLL and the schema lines of core1\xml\C2C_CIV4TerrainSchema.xml. -->
+<Civ4ImprovementInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4TerrainSchema.xml">
+	<ImprovementInfos>
+		<!-- IMPROVEMENT_WINDMILL (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_WINDMILL</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_MODERN_WINDMILL (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_MODERN_WINDMILL</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_WATERMILL (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_WATERMILL</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATERWORKS</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HYDRO_DAM (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HYDRO_DAM</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATERWORKS</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_WOODEN_WATCHTOWER (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_WOODEN_WATCHTOWER</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_STONE_WATCHTOWER (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_STONE_WATCHTOWER</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_STEEL_WATCHTOWER (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_STEEL_WATCHTOWER</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_RADAR_TOWER (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_RADAR_TOWER</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_RADIO_TOWER (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_RADIO_TOWER</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_GROUNDWATER_WELL (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_GROUNDWATER_WELL</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATERWORKS</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_SOLAR_PANELS (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_SOLAR_PANELS</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_SOLAR</LandUseMark>
+			</LandUseMarks>
+			<RefusedLandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+				<LandUseMark>LANDUSE_PASTURE</LandUseMark>
+				<LandUseMark>LANDUSE_WOODLAND</LandUseMark>
+				<LandUseMark>LANDUSE_PRESERVE</LandUseMark>
+			</RefusedLandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_ARCHEOLOGICAL_SITE (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_ARCHEOLOGICAL_SITE</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_FOSSIL_DIG_SITE (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_FOSSIL_DIG_SITE</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_SEA_MILL (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_SEA_MILL</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WIND_SEA</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_TIDAL_HARNESS (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_TIDAL_HARNESS</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATERWORKS</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_TIDE_MILL (complementary; live entries: Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_TIDE_MILL</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATERWORKS</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_AQUATIC_ANTI_AIR_DEFENSE (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_AQUATIC_ANTI_AIR_DEFENSE</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_COLONY_SOLAR_ARRAY (complementary; live entries: Modules\Pepper2000\P2K_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_COLONY_SOLAR_ARRAY</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_SOLAR</LandUseMark>
+			</LandUseMarks>
+			<RefusedLandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+				<LandUseMark>LANDUSE_PASTURE</LandUseMark>
+				<LandUseMark>LANDUSE_WOODLAND</LandUseMark>
+			</RefusedLandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_SPACE_SOLAR_ARRAY (complementary; live entries: Modules\Pepper2000\P2K_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_SPACE_SOLAR_ARRAY</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_SPACE_COLLECTOR</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_SOLAR_CONCENTRATOR (complementary; live entries: Modules\Pepper2000\P2K_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_SOLAR_CONCENTRATOR</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_SPACE_COLLECTOR</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_MIRROR_SWARM (complementary; live entries: Modules\Horizons\Horizons_OT_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_MIRROR_SWARM</Type>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_SPACE_COLLECTOR</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_FARM (primary with marks; live entries: core); PropertyManipulators restated from core -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_FARM</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_WATER_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>1</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_SEED_CAMP (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_SEED_CAMP</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_ORCHARD (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_ORCHARD</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_FRUIT_PICKING_CAMP (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_FRUIT_PICKING_CAMP</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_FRUIT_GATHERING_CAMP (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_FRUIT_GATHERING_CAMP</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_WINERY (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_WINERY</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_GRAPE_PICKING_CAMP (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_GRAPE_PICKING_CAMP</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_GRAPE_GATHERING_CAMP (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_GRAPE_GATHERING_CAMP</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_PLANTATION (primary with marks; live entries: core, Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml); PropertyManipulators restated from Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_PLANTATION</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_WATER_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>1</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_PLANT_PICKING_CAMP (primary with marks; live entries: core, Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_PLANT_PICKING_CAMP</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_PLANT_GATHERING_CAMP (primary with marks; live entries: core, Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_PLANT_GATHERING_CAMP</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_SILK_FARM (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_SILK_FARM</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_MUSHROOM_GATHERER (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_MUSHROOM_GATHERER</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_THATCH_CUTTER (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_THATCH_CUTTER</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_OPEN_SKY_FIELDS (primary with marks; live entries: Modules\Horizons\Horizons_WT_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_OPEN_SKY_FIELDS</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_STEPPE_FARMSTEAD (primary with marks; live entries: Modules\Horizons\Horizons_WT_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_STEPPE_FARMSTEAD</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_FROST_HARDY_ORCHARD (primary with marks; live entries: Modules\Horizons\Horizons_WT_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_FROST_HARDY_ORCHARD</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_REGOLITH_GARDENS (primary with marks; live entries: Modules\Horizons\Horizons_WT_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_REGOLITH_GARDENS</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_TUNDRA_MEADOW (primary with marks; live entries: Modules\Horizons\Horizons_WT_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_TUNDRA_MEADOW</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_PASTURE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_MARTIAN_FARM (primary with marks; live entries: Modules\Pepper2000\P2K_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_MARTIAN_FARM</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_CROPLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_PASTURE (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_PASTURE</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_PASTURE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_NOMADIC_HERD (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_NOMADIC_HERD</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_PASTURE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_REINDEER_CAMP (primary with marks; live entries: Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_REINDEER_CAMP</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_PASTURE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_WOOD_GATHERER (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_WOOD_GATHERER</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WOODLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_LUMBERJACK (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_LUMBERJACK</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WOODLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_LUMBERMILL (primary with marks; live entries: core); PropertyManipulators restated from core -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_LUMBERMILL</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_AIR_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>1</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WOODLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_TREEFARM (primary with marks; live entries: core); PropertyManipulators restated from core -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_TREEFARM</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_AIR_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>-5</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WOODLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HYBRID_FOREST (primary with marks; live entries: core); PropertyManipulators restated from core -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HYBRID_FOREST</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_AIR_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>-5</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WOODLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_JUNGLE_CAMP (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_JUNGLE_CAMP</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WOODLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_BOREAL_WOODLAND (primary with marks; live entries: Modules\Horizons\Horizons_WT_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_BOREAL_WOODLAND</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WOODLAND</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_FOREST_PRESERVE (primary with marks; live entries: core); PropertyManipulators restated from core -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_FOREST_PRESERVE</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_AIR_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>-5</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WOODLAND</LandUseMark>
+				<LandUseMark>LANDUSE_PRESERVE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_NATURE_PRESERVE (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_NATURE_PRESERVE</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_PRESERVE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_WILDLIFE_SANCTUARY (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_WILDLIFE_SANCTUARY</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_PRESERVE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HUNTING_PRESERVE (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HUNTING_PRESERVE</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_PRESERVE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_MARINE_PRESERVE (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_MARINE_PRESERVE</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_PRESERVE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_MINE (primary with marks; live entries: core, Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml); PropertyManipulators restated from Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_MINE</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_WATER_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>1</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_MINING</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_SHAFT_MINE (primary with marks; live entries: core, Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml); PropertyManipulators restated from Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_SHAFT_MINE</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_WATER_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>2</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_MINING</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_MODERN_MINE (primary with marks; live entries: core, Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml); PropertyManipulators restated from Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_MODERN_MINE</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_WATER_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>3</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_MINING</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_CORE_MINE (primary with marks; live entries: core, Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml); PropertyManipulators restated from Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_CORE_MINE</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_WATER_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>3</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_MINING</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_EARLY_MOUNTAIN_MINE (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_EARLY_MOUNTAIN_MINE</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_MINING</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_MOUNTAIN_MINE (primary with marks; live entries: core); PropertyManipulators restated from core -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_MOUNTAIN_MINE</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_WATER_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>2</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_MINING</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_QUARRY (primary with marks; live entries: core, Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml); PropertyManipulators restated from Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_QUARRY</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_WATER_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>1</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_MINING</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_EARLY_QUARRY (primary with marks; live entries: core, Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_EARLY_QUARRY</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_MINING</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_COTTAGE (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_COTTAGE</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_SETTLEMENT</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HAMLET (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HAMLET</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_SETTLEMENT</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_VILLAGE (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_VILLAGE</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_SETTLEMENT</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_TOWN (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_TOWN</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_SETTLEMENT</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_SUBURBS (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_SUBURBS</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_SETTLEMENT</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_OPEN_AIR_TOWNSHIP (primary with marks; live entries: Modules\Horizons\Horizons_WT_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_OPEN_AIR_TOWNSHIP</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_SETTLEMENT</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_FISHING_BOATS (primary with marks; live entries: core, Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_FISHING_BOATS</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATER_SURFACE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_WHALING_BOATS (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_WHALING_BOATS</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATER_SURFACE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_WHALING_SHIPS (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_WHALING_SHIPS</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATER_SURFACE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HARVEST_KELP (primary with marks; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HARVEST_KELP</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATER_SURFACE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_NORI_FARM (primary with marks; live entries: Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml); PropertyManipulators restated from Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_NORI_FARM</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_WATER_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>-2</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATER_SURFACE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_KELP_FARM (primary with marks; live entries: Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml); PropertyManipulators restated from Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_KELP_FARM</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_WATER_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>-4</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATER_SURFACE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_MUSSEL_BOUCHOTS (primary with marks; live entries: Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml); PropertyManipulators restated from Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_MUSSEL_BOUCHOTS</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_WATER_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>-2</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATER_SURFACE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_SHELLFISH_PARKS (primary with marks; live entries: Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml); PropertyManipulators restated from Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_SHELLFISH_PARKS</Type>
+			<PropertyManipulators>
+				<PropertySource>
+					<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+					<PropertyType>PROPERTY_WATER_POLLUTION</PropertyType>
+					<GameObjectType>GAMEOBJECT_PLOT</GameObjectType>
+					<RelationType>RELATION_NEAR</RelationType>
+					<iDistance>1</iDistance>
+					<iAmountPerTurn>-3</iAmountPerTurn>
+				</PropertySource>
+			</PropertyManipulators>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATER_SURFACE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_FISH_WEIR (primary with marks; live entries: Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_FISH_WEIR</Type>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATER_SURFACE</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+	</ImprovementInfos>
+</Civ4ImprovementInfos>

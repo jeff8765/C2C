@@ -1,0 +1,26 @@
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+== Modules\Horizons\Horizons_YA_CIV4BuildingInfos.xml
+  ERROR [BUILDING_HZ_NILOMETER_OF_RODA] R13-EPOCH a YA BuildingInfo names no epoch marker BUILDING_HZ_MARK_EPOCH_<id> in a Prereq tag
+  ERROR [BUILDING_HZ_TEMPLE_OF_RAMESSES_III] R13-EPOCH a YA BuildingInfo names no epoch marker BUILDING_HZ_MARK_EPOCH_<id> in a Prereq tag
+  ERROR [BUILDING_HZ_SUMMIT_STATION] R13-EPOCH a YA BuildingInfo names no epoch marker BUILDING_HZ_MARK_EPOCH_<id> in a Prereq tag
+  ERROR [BUILDING_HZ_HOHENHEIM_ACADEMY] R13-EPOCH a YA BuildingInfo names no epoch marker BUILDING_HZ_MARK_EPOCH_<id> in a Prereq tag
+
+---- summary ----
+files: 4  (BuildingInfo x1, EventInfo x1, EventTriggerInfo x1, TEXT x1)
+new buildings: 12 (WW 8, NW 2, regular 2); events: 64; triggers: 30; text keys: 170
+other staged batches read for cross-batch references: 227 (109 Types, 18276 text keys)
+round 11: judged against the installed game (R11-BASE, hz_refs_r11_installed.json); 0 round-11 technologies (no plan or draft yet); batches YA; cut-off live column 34; 37 rules (validate_r11.py --rules)
+round 11 note: the installed Horizons module is newer than hz_refs_r11_installed.json: run python tools\build_refs_r11.py
+round 11 note: the installed Horizons module is newer than hz_refs_r9_installed.json: run python build_refs_r9.py
+part A: ERRORS 4, WARNINGS 0
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+ERRORS: 4  WARNINGS: 0
+round 13 note: R13-ICE / R13-STORY 30 cut-off lines not counted: FD entries gated by the Ice Age marker, triggers gated by a DT hook
+round 13 note: 13 R11-F4 lines on the shared Types (terrain, markers) not counted
+round 13 note: 30 Python hooks are added by DT's core patch (wrappers_DT.py) - known

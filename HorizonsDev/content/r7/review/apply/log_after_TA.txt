@@ -1,0 +1,14 @@
+===== TA
+-- gen rc=0
+     TECH TECH_HZ_CANAL_LOCKS                pedia 179 w  quote 202 ch
+     TECH TECH_HZ_ELEVATORS                  pedia 180 w  quote 165 ch
+     TECH TECH_HZ_EARTHQUAKE_ENGINEERING     pedia 168 w  quote 140 ch
+   written: 7 techs, 15 buildings (9 REG, 5 WW, 1 NW), 28 art rows, 3 re-homes, 12 names, 2 hints
+-- verify rc=0
+   verify_ta: 15 buildings (REG 9, WW 5, NW 1), 7 technologies, 73 text keys, 28 art rows
+   verify_ta: 0 errors
+-- validate rc=0
+   new buildings: 15 (WW 5, NW 1, regular 9); events: 0; triggers: 0; text keys: 73
+   other staged batches read for cross-batch references: 77 (2807 Types, 6985 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

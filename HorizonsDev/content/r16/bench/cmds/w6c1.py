@@ -1,0 +1,6 @@
+hookCost()
+do(clean)
+do(tabTimed, 'tab0_1920')
+wait(3)
+shot('tabk0_1920', False)
+do(tabClose)

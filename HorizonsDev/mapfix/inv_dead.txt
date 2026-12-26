@@ -1,0 +1,45 @@
+﻿building entries scanned: 5403
+
+LIVE buildings whose PrereqOrTerrain lists ONLY space terrains that C2C_Sol.py never places (name list references T()):
+  STAR_CLUSTER                                                             4  e.g. HYADES_STAR_CLUSTER_COLONY, INTERSTELLAR_STELLAR_SAIL_NETWORK, NGC_6811_COLONY, INTERSTELLAR_STAR_CLUSTER_COLONY
+  METHANE_OCEAN                                                            2  e.g. FB5_KRAKEN_MARE_PORT, FB5_TITAN_SHORELINE_PROMENADE
+  RED_DWARF                                                                2  e.g. GLIESE_163C_COLONY, INTERSTELLAR_BASE_TIDALLY_LOCKED_PLANET
+  ORION_ARM                                                                2  e.g. KEPLER_186F_COLONY, KEPLER_22B_COLONY
+  SUN_LIKE_STAR                                                            1  e.g. HD_85512B_COLONY
+  total: 11
+
+NOTE: Uranus/Umbriel/Neptune/Triton are *referenced* by the script (so not in the list above) but receive 0 plots; see inv_buildings.txt
+
+LIVE buildings with PrereqOrFeature on a P2K space feature (the Sol map places no space features):
+  OORT_CLOUD                                                     5  e.g. OORT_CLOUD_HILLS_COLONY, OORT_CLOUD_BASE, OORT_CLOUD_DEUTERIUM_MINE, OORT_CLOUD_COMET_DISASSEMBLY, OORT_CLOUD_SOLAR_ARRAY
+  ASTEROIDS                                                      2  e.g. CISLUNAR_ASTEROID_MINE, ASTEROID_BELT_ASTRONOMICAL_TELESCOPE
+  SEDNOID                                                        2  e.g. PLANET_NINE_COLONY, SEDNA_COLONY
+  PLANETARY_RING                                                 2  e.g. SATURN_RING_HOTEL, SATURN_RING_ICE_MINE
+  CRATER_LARGE,CRATER_MEDIUM,CRATER_SMALL                        1  e.g. LUNAR_OBSERVATORY
+  SMALL_MOON                                                     1  e.g. RHEA_MILITARY_BASE
+  BLACK_HOLE,SUPERMASSIVE_BLACK_HOLE                             1  e.g. INTERSTELLAR_BLACKHOLE_JETSTREAM_PLANT
+  CARBON_PLANET                                                  1  e.g. INTERSTELLAR_BASE_CARBON_PLANET
+  CHTHONIAN_PLANET                                               1  e.g. INTERSTELLAR_BASE_CHTHONIAN_PLANET
+  DESERT_PLANET                                                  1  e.g. INTERSTELLAR_BASE_DESERT_PLANET
+  MINI_NEPTUNE                                                   1  e.g. INTERSTELLAR_BASE_MINI_NEPTUNE
+  OCEAN_PLANET                                                   1  e.g. INTERSTELLAR_BASE_OCEAN_PLANET
+  SUPER_EARTH                                                    1  e.g. INTERSTELLAR_BASE_SUPER_EARTH
+  HOT_JUPITER                                                    1  e.g. INTERSTELLAR_BASE_SUPER_JUPITER
+  total: 21
+
+Improvements whose ONLY validators are space features/bonuses (no TerrainMakesValid):
+  IMPROVEMENT_ASTEROID_MINE                feat=['FEATURE_ASTEROIDS'] bonus=['BONUS_METALLIC_ASTEROID', 'BONUS_ORGANIC_VOLATILES'] tech=TECH_ASTEROID_MINING
+  IMPROVEMENT_BLUE_SUPERGIANT_COLONY       feat=['FEATURE_BLUE_SUPERGIANT'] bonus=[] tech=TECH_ARTIFICIAL_STARS
+  IMPROVEMENT_TERRAFORMED_PLANET           feat=['FEATURE_CARBON_PLANET', 'FEATURE_CHTHONIAN_PLANET', 'FEATURE_DESERT_PLANET', 'FEATURE_ROGUE_PLANET', 'FEATURE_SUPER_EARTH', 'FEATURE_OCEAN_PLANET', 'FEATURE_HOT_JUPITER', 'FEATURE_MINI_NEPTUNE'] bonus=['BONUS_XENOFLORA', 'BONUS_XENOFAUNA'] tech=TECH_ECOSYNTHESIS
+  IMPROVEMENT_HELIOFORMED_BROWN_DWARF      feat=['FEATURE_BROWN_DWARF'] bonus=[] tech=TECH_ARTIFICIAL_STARS
+
+Improvements with FeatureMakesValid on P2K features (all):
+  IMPROVEMENT_TERRAFORM_NEUTRON_STAR       feat=['FEATURE_BLUE_SUPERGIANT'] terr=['STAR_CLUSTER']
+  IMPROVEMENT_ASTEROID_MINE                feat=['FEATURE_ASTEROIDS'] terr=[]
+  IMPROVEMENT_BLUE_SUPERGIANT_COLONY       feat=['FEATURE_BLUE_SUPERGIANT'] terr=[]
+  IMPROVEMENT_JOVIAN_LUNAR_BASE            feat=['FEATURE_SMALL_MOON'] terr=['IO', 'GANYMEDE', 'EUROPA', 'CALLISTO', 'TITAN', 'ENCELADUS', 'UMBRIEL', 'TRITON']
+  IMPROVEMENT_JOVIAN_LUNAR_ARCOLOGY        feat=['FEATURE_SMALL_MOON'] terr=['IO', 'GANYMEDE', 'EUROPA', 'CALLISTO', 'TITAN', 'ENCELADUS', 'UMBRIEL', 'TRITON']
+  IMPROVEMENT_PARATERRAFORMED_ASTEROID     feat=['FEATURE_SEDNOID', 'FEATURE_PLANETARY_RING', 'FEATURE_OORT_CLOUD', 'FEATURE_ASTEROIDS'] terr=['ASTEROID_SURFACE', 'KUIPER_BELT_OBJECT']
+  IMPROVEMENT_TERRAFORMED_PLANET           feat=['FEATURE_CARBON_PLANET', 'FEATURE_CHTHONIAN_PLANET', 'FEATURE_DESERT_PLANET', 'FEATURE_ROGUE_PLANET', 'FEATURE_SUPER_EARTH', 'FEATURE_OCEAN_PLANET', 'FEATURE_HOT_JUPITER', 'FEATURE_MINI_NEPTUNE'] terr=[]
+  IMPROVEMENT_HELIOFORMED_BROWN_DWARF      feat=['FEATURE_BROWN_DWARF'] terr=[]
+  IMPROVEMENT_INTERGALACTIC_COLONY         feat=['FEATURE_DWARF_GALAXY', 'FEATURE_GALAXY'] terr=['VIRGO_SUPERCLUSTER']

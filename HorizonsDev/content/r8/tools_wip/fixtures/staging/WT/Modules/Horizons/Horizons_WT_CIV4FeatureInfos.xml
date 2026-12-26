@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4FeatureInfos>
+  <FeatureInfos>
+    <FeatureInfo>
+      <Type>FEATURE_HZ_FIX_LICHEN</Type>
+      <Description>TXT_KEY_FEATURE_HZ_FIX_LICHEN</Description>
+      <Civilopedia>TXT_KEY_FEATURE_HZ_FIX_LICHEN_PEDIA</Civilopedia>
+      <ArtDefineTag>ART_DEF_FEATURE_VERY_TALL_GRASS</ArtDefineTag>
+      <YieldChanges>
+        <iYieldChange>1</iYieldChange>
+        <iYieldChange>0</iYieldChange>
+        <iYieldChange>0</iYieldChange>
+      </YieldChanges>
+      <iMovement>0</iMovement>
+      <iSeeThrough>1</iSeeThrough>
+      <iAppearance>-1</iAppearance>
+      <iGrowth>2000</iGrowth>
+      <TerrainBooleans>
+        <TerrainBoolean>
+          <TerrainType>TERRAIN_GREEN_MARS</TerrainType>
+          <bTerrain>1</bTerrain>
+        </TerrainBoolean>
+      </TerrainBooleans>
+    </FeatureInfo>
+  </FeatureInfos>
+</Civ4FeatureInfos>

@@ -1,0 +1,16 @@
+--- a/Assets/XML/GameInfo/CIV4GameOptionInfos.xml
++++ b/Assets/XML/GameInfo/CIV4GameOptionInfos.xml
+@@ -716,5 +716,13 @@
+ 			<bDefault>0</bDefault>
+ 			<bVisible>1</bVisible>
+ 		</GameOptionInfo>
++		<!-- Horizons round 10 "Strata" (DLL rebuilt8): must stay the LAST GameOptionInfo (enum order, CvEnums.h) -->
++		<GameOptionInfo>
++			<Type>GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS</Type>
++			<Description>TXT_KEY_GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS</Description>
++			<Help>TXT_KEY_GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS_HELP</Help>
++			<bDefault>1</bDefault>
++			<bVisible>1</bVisible>
++		</GameOptionInfo>
+ 	</GameOptionInfos>
+ </Civ4GameOptionInfos>

@@ -1,0 +1,30 @@
+source C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\Assets\XML\Buildings\CIV4PlotLSystem.xml
+table C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r10\LAYERS_R10.tsv (21 complementary Types)
+out C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r10\engine\gfx\out\Assets\XML\Buildings\CIV4PlotLSystem.xml (1032403 bytes, well-formed)
+
+generic production: 19 complementary Types excluded
+production (unnamed): complementary Types taken out: IMPROVEMENT_WINDMILL,IMPROVEMENT_WATERMILL
+production LandImprovementProd: complementary Types taken out: IMPROVEMENT_WINDMILL,IMPROVEMENT_WATERMILL
+
+type	home	translate	scale	art	placeholder	note
+WINDMILL	NE	4,4	-	live ArtRefs x2		
+MODERN_WINDMILL	NE	4,4	-	art define ART_DEF_IMPROVEMENT_MODERN_WINDMILL: Art/Structures/Improvements/WindMill/windmill_mod.nif		the "Wind Turbine"; refuses nothing, shares with farms and with solar
+WATERMILL	C	0.8,3.8	0.6	art define ART_DEF_IMPROVEMENT_WATERMILL: Art/Structures/Improvements/WaterMill/WaterMill.nif	PLACEHOLDER	PLACEHOLDER: live model (68 x 80, centre -21,5) shrunk into N
+HYDRO_DAM	C	-0.6,3.9	0.35	art define ART_DEF_IMPROVEMENT_HYDRO_DAM: Art/Structures/Improvements/HydroPlant/watermill.nif	PLACEHOLDER	PLACEHOLDER: live model (147 wide, centre 26,5) shrunk into N
+WOODEN_WATCHTOWER	NW	-4,4	1.5	art define ART_DEF_IMPROVEMENT_WOODEN_WATCHTOWER: Art/Structures/Improvements/Woodentower/wooden_tower.blend.nif		raw model 42 high: 1.5 = about the stone tower at 0.7 (64)
+STONE_WATCHTOWER	NW	-4,4	0.7	art define ART_DEF_IMPROVEMENT_STONE_WATCHTOWER: Art/Structures/Improvements/stone_tower/watchtower_eu.blend.nif		
+STEEL_WATCHTOWER	NW	-4,4	0.7	art define ART_DEF_IMPROVEMENT_STEEL_WATCHTOWER: Art/Structures/Improvements/stone_tower/watchtower_eu.blend.nif		
+RADAR_TOWER	NW	-4,4	0.45	art define ART_DEF_IMPROVEMENT_RADAR_TOWER: Art/Structures/Improvements/radar/Radar.nif		raw dish row 143 wide: 0.45 = 64 wide (ENGINE_MAP_GFX C)
+RADIO_TOWER	NW	-3.6,5.1	1.4	art define ART_DEF_IMPROVEMENT_RADIO_TOWER: Art/terrain/Improvements/RadioTower/RadioTower.nif		raw 44 high, authored off-centre (SW): translate compensates
+GROUNDWATER_WELL	C	-3.3,0.6	0.8	art define ART_DEF_IMPROVEMENT_GROUNDWATER_WELL: Art/Structures/Improvements/OilWell/OilWell.nif		OilWell.nif is authored in the NE corner (centre 63,64): moved to N
+SOLAR_PANELS	BAND	0,-4	0.45	art define ART_DEF_IMPROVEMENT_SOLAR_PANELS: Art/Structures/Improvements/Solar/soltown.nif	PLACEHOLDER	rung 1 of the solar ladder; terrain widened (guide 3)
+ARCHEOLOGICAL_SITE	C	0,3.8	0.4	art define ART_DEF_IMPROVEMENT_ARCHEOLOGICAL_SITE: Art/Structures/Improvements/ForestPreserve/ForestPreserve.nif	PLACEHOLDER	PLACEHOLDER: ForestPreserve.nif (plot-filling) shrunk into N
+FOSSIL_DIG_SITE	C	0,3.8	0.4	art define ART_DEF_IMPROVEMENT_FOSSIL_DIG_SITE: Art/Structures/Improvements/ForestPreserve/ForestPreserve.nif	PLACEHOLDER	PLACEHOLDER: ForestPreserve.nif (plot-filling) shrunk into N
+SEA_MILL	NE	4,4	-	art define ART_DEF_IMPROVEMENT_SEA_MILL: Art/Structures/Improvements/WindMill/windmill_mod.nif		
+TIDAL_HARNESS	C	0.6,3.7	0.5	art define ART_DEF_IMPROVEMENT_TIDAL_HARNESS: Art/Structures/Improvements/Tidal Harness/Tidal.nif	PLACEHOLDER	PLACEHOLDER: Tidal.nif (106 x 107, centre -18,10) shrunk into N
+HZ_TIDE_MILL	C	0.8,3.8	0.6	art define ART_DEF_IMPROVEMENT_HZ_TIDE_MILL: Art/Structures/Improvements/WaterMill/WaterMill.nif	PLACEHOLDER	PLACEHOLDER: its art define names WaterMill.nif, placed as the watermill
+AQUATIC_ANTI_AIR_DEFENSE	NW	-4,4	0.7	art define ART_DEF_IMPROVEMENT_AQUATIC_ANTI_AIR_DEFENSE: Art/Structures/Improvements/Anti-Air Defense/SquadronDefense.nif		no acts-as-city flag, so allowed (core G3)
+COLONY_SOLAR_ARRAY	BAND	0,-4	0.45	art define ART_DEF_IMPROVEMENT_SOLAR_PANELS: Art/Structures/Improvements/Solar/soltown.nif	PLACEHOLDER	lunar / Martian / Venusian ground: shares with Lunar and Martian mines, habitats, hydroponics
+SPACE_SOLAR_ARRAY	BAND	0,-4	0.45	art define ART_DEF_IMPROVEMENT_SPACE_SOLAR_PANELS: Art/Structures/Improvements/Solar/soltown.nif	PLACEHOLDER	PENDING the megacity re-measure (decision 16): falls back to primary if a space tile gets too rich
+SOLAR_CONCENTRATOR	BAND	0,-4	0.45	art define ART_DEF_IMPROVEMENT_SPACE_SOLAR_PANELS: Art/Structures/Improvements/Solar/soltown.nif	PLACEHOLDER	PENDING as above
+HZ_MIRROR_SWARM	BAND	0,-4	0.45	art define ART_DEF_IMPROVEMENT_HZ_MIRROR_SWARM: Art/Structures/Improvements/Solar/soltown.nif	PLACEHOLDER	PENDING as above

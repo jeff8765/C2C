@@ -1,0 +1,13 @@
+===== TH
+-- gen rc=0
+     WW  col 53  HZ_CAFE_PROCOPE                    TECH_HZ_COFFEEHOUSES             2640  pedia 138 w, strategy 32 w
+     WW  col 72  HZ_RUNGIS_MARKET                   TECH_HZ_COLD_CHAIN               5700  pedia 144 w, strategy 32 w
+     NW  col 49  HZ_LES_HALLES                      TECH_HZ_SUGAR_REFINING            760  pedia 155 w, strategy 39 w
+   no problems
+-- verify rc=0
+   verify_th: 0 problems (14 buildings, 7 technologies, 70 texts)
+-- validate rc=0
+   new buildings: 14 (WW 4, NW 1, regular 9); events: 0; triggers: 0; text keys: 70
+   other staged batches read for cross-batch references: 77 (2808 Types, 6988 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

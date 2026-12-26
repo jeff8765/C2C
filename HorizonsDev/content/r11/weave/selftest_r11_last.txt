@@ -1,0 +1,25 @@
+selftest_r11 - round 11 rules of techweave.py check (cut-off column 24)
+PASS  P0 the carried plan alone (= round 8) passes                     0 violations
+PASS  P1 a valid round-11 tech in column > 24 passes every rule        x=42 y=17 OR ['TECH_HZ_NATURAL_HISTORY'], required by [('TECH_MUSICAL_NOTATION', 'c', None)]
+PASS  P2 a round-11 tech whose arrow comes from a ROUND-8 tech passes (declared on the round-11 side only) x=64 y=1 OR ['TECH_HZ_HORSE_RACING']
+PASS  S1 round-11 tech at column 22 (<= 24) -> cutoff                  2 cutoff lines: [cutoff] TECH_HZ_SELFTEST_V24 (round 11) stands in column 22 - nothing of round 11 at column 24 or earlier
+PASS  S2 round-11 column after old 18 (live 19) -> cutoff (columns 1-24 keep numbers) 45 cutoff lines, e.g. ['[cutoff] round-11 column 18+ stands at x=19 - no column at or before live column 24']
+PASS  S3 core tech TECH_IDEOGRAMS (column 20) gains a prerequisite -> cutoff [cutoff] TECH_IDEOGRAMS (column 20 <= 24) changes its prerequisites: OR ['TECH_SEDENTARY_LIFESTYLE'] AND ['TECH_HZ_SELFTEST_V'], without round 11 OR [
+PASS  S4 round-11 column after old 27 (inside the Ancient) -> column   [column] round-11 column 27+ (after old column 27) is inside the ANCIENT era - round 11 inserts columns only at era ends
+PASS  S5 a round-8 row gains an AND -> frozen                          ["[frozen] TECH_HZ_BALL_GAMES (round 8, frozen): and is 'TECH_LEISURE TECH_LANGUAGE', r8_frozen has 'TECH_LEISURE'"]
+PASS  S6 a round-8 row relabelled round 11 -> frozen                   ['[frozen] TECH_HZ_BALL_GAMES is a round-8 Type but its row says round 11']
+PASS  S7 a round-8 row missing -> frozen                               ['[frozen] the round-8 Type TECH_HZ_BALL_GAMES is missing from the plan']
+PASS  S7b a round-7 row with another cost -> frozen (round 7 freeze still in force) ["[frozen] TECH_HZ_SPINNING (round 7, frozen): cost is '1', round 7 has '96'"]
+PASS  P3 x_new of frozen rows may change (a round-11 column after old 31 moves 279 rows) 0 freeze violations
+PASS  S8 round-11 required_by names the round-8 tech TECH_HZ_PLAYING_CARDS -> frozen ["[frozen] TECH_HZ_SELFTEST_V: required_by names the round-8 tech TECH_HZ_PLAYING_CARDS - earlier rounds' rows are frozen; name a core dependent"]
+PASS  S9 round-11 form b takes round-8 TECH_HZ_PROVINCIAL_ADMINISTRATION out of TECH_PAVED_ROADS -> frozen ["[frozen] TECH_HZ_SELFTEST_V: form b would take the earlier round's tech TECH_HZ_PROVINCIAL_ADMINISTRATION out of TECH_PAVED_ROADS"]
+PASS  O1 two OR prerequisites -> or                                    ['[or] TECH_HZ_SELFTEST_V has 2 OR prerequisites (exactly one wanted)']
+PASS  O2 arrow longer than 8 columns -> arrow                          ['[arrow] TECH_HZ_SELFTEST_V: arrow from TECH_ORCHARDS spans 19 columns (max 8)']
+PASS  O3 required by nothing -> required                               ['[required] TECH_HZ_SELFTEST_V is required by no tech']
+PASS  O4 wrong cost -> cost                                            ['[cost] TECH_HZ_SELFTEST_V: cost 7, the column rule gives 824']
+PASS  O5 an occupied cell -> cell                                      ["[cell] cell (42, 3) is shared by ['TECH_JAINISM', 'TECH_HZ_SELFTEST_V']"]
+PASS  O6 row 4 (even) -> cell                                          ['[cell] TECH_HZ_SELFTEST_V: row 4 is not one of the ten rows (odd 1..19)']
+PASS  P4 cost layers: round 8's 31+ keeps 374, round 11's 31+2 = 387 lies between it and old 32 (401) rounds 8 / 11
+PASS  P5 two round-11 columns after old 70 (round 8 has four there): round 8 keeps [7975, 8241, 8516, 8800], round 11 gets [8897, 8995] 
+
+SELFTEST R11: 22 of 22 pass

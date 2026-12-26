@@ -1,0 +1,57 @@
+
+# POLLUTION_BLACKENED_SKIES [REG x-1  cost None live=True EARTH] SpecialBuildings
+  iHealth=-10 ; iHappiness=-10 ; YieldChanges=(-20 -10 -30) ; iGlobalHealth=-2 ; PlotYieldChanges=((PLOT_OCEAN (-10))) ; PropertyManipulators=(( P_DISEASE 15) ( P_TOURISM -10)) ; iConquestProb=100 ; bNukeImmune=1 ; 
+
+# PLANNING_OFFICE [REG x73 COMMUNISM cost 990 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_COMMUNISM ; PrereqInCityBuildings=(MODERN_OFFICES) ; PrereqAndCivics=((CIVIC_PLANNED 1)) ; bRequiresActiveCivics=1 ; YieldModifiers=(0 20) ; iDCMAirbombMission=3 ; iMaintenanceModifier=-5 ; 
+  iAsset=3 ; Flavors=((F_GOLD 6) (F_PRODUCTION 6)) ; bPrereqPower=1 ; costmods=2/0/1/1 ; 
+
+# WELFARE_OFFICE [REG x67 LABOR_UNIONS cost 770 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_LABOR_UNIONS ; PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT MODERN_OFFICES) ; PrereqOrCivics=((CIVIC_SOCIALIZED 1) (CIVIC_ECO_FRIENDLY 1)) ; bRequiresActiveCivics=1 ; iHealth=2 ; 
+  iHappiness=1 ; CommerceModifiers=(-10) ; iMaintenanceModifier=-1 ; iAsset=3 ; Flavors=((F_GROWTH 10)) ; costmods=1/0/1/1 ; 
+
+# DISTRICT_OFFICE [REG x60 REPRESENTATIVE_DEMOCRACY cost 580 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_REPRESENTATIVE_DEMOCRACY ; PrereqAndCivics=((CIVIC_DEMOCRACY 1)) ; bRequiresActiveCivics=1 ; iHappiness=1 ; iMaintenanceModifier=-8 ; iWarWearinessModifier=25 ; iAsset=3 ; 
+  Flavors=((F_GOLD 8) (F_GROWTH 8)) ; costmods=1/0/1/1 ; 
+
+# RADIO_TELESCOPE [NW x79 RADIO_ASTRONOMY cost 2560 live=True EARTH] NationalWonders
+  iMaxPlayerInstances=1 ; PrereqTech=T_RADIO_ASTRONOMY ; iPrereqPopulation=3 ; Bonus=B_ALUMINUM_WARES ; PrereqBonuses=(B_COPPER_WIRES B_FIBER_OPTIC_CABLES) ; PrereqAmountBuildings=((UNIVERSITY 4)) ; 
+  PrereqInCityBuildings=(UNIVERSITY) ; iHurryCostModifier=100 ; Advisor=SCIENCE ; CommerceChanges=(-20 5) ; SpecialistCounts=((SP_SCIENTIST 1)) ; iSpaceProductionModifier=20 ; PropertyManipulators=(( P_EDUCATION 6)) ; 
+  GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=2 ; iAsset=8 ; Flavors=((F_SCIENCE 10)) ; bNeverCapture=1 ; costmods=3/0/2/2 ; 
+
+# NATIONAL_AIRCRAFT_MUSEUM [NW x72 FLIGHT cost 1900 live=True EARTH] NationalWonders
+  iMaxPlayerInstances=1 ; PrereqTech=T_FLIGHT ; iPrereqPopulation=13 ; Bonus=B_AIRCRAFT ; iHurryCostModifier=100 ; Advisor=ECONOMY ; CommerceModifiers=(0 0 1) ; PropertyManipulators=(( P_EDUCATION 10)) ; 
+  TechCommerceChanges=((T_ZEPPELINS (0 0 700)) (T_AVIATION (0 0 700)) (T_ROCKETRY (0 0 700)) (T_ADVANCED_ROCKETRY (0 0 700)) (T_ADVANCED_AVIATION (0 0 700)) (T_NAVAL_FLIGHT (0 0 700)) (T_JET_PROPULSION (0 0 700)) (T_VERTICAL_FLIGHT (0 0 700)) (T_ASTRONAUTICS (0 0 700)) (T_SUPERSONIC_FLIGHT (0 0 700)) (T_STEALTH (0 0 800)) (T_UNMANNED_AIR_VEHICLES (0 0 800)) (T_HYPERSONIC_FLIGHT (0 0 900)) (T_SKYROADS (0 0 900)) (T_ORBITAL_FLIGHT (0 0 900))) ; 
+  GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; bNeverCapture=1 ; costmods=3/0/2/1 ; 
+
+# FACTORY_TIRES [REG x69 MOTORIZED_TRANSPORTATION cost 830 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_MOTORIZED_TRANSPORTATION ; ObsoleteTech=T_NANOROBOTICS ; ReplacementBuildings=(MANUFACTURING_DISTRICT) ; ObsoletesToBuilding=MANUFACTURING_DISTRICT ; 
+  PrereqBonuses=(B_SYNTHETIC_RUBBER B_VULCANIZED_RUBBER) ; PrereqInCityBuildings=(FACTORY) ; iHealth=-2 ; YieldChanges=(0 3) ; CommerceChanges=(3) ; ExtraFreeBonuses=((B_TIRES 1)) ; iHurryCostModifier=100 ; 
+  Properties=((P_FLAMMABILITY 5)) ; PropertyManipulators=(( P_AIR_POLLUTION 5)) ; costmods=3/0/1/1 ; 
+
+# HIGH_SCHOOL [REG x70 COMPULSORY_EDUCATION cost 870 live=True EARTH] Regular
+  Advisor=SCIENCE ; PrereqTech=T_COMPULSORY_EDUCATION ; ObsoleteTech=T_MIND_UPLOADING ; ReplacementBuildings=(HOLOGRAPHIC_SCHOOL) ; ObsoletesToBuilding=HOLOGRAPHIC_SCHOOL ; PrereqOrBuildings=(ELEMENTARY_SCHOOL) ; 
+  CommerceChanges=(0 10 2) ; BonusCommercePercentChanges=((B_CALCULATORS (0 100)) (B_PENCILS (0 100)) (B_COMPUTERS (0 100))) ; iDCMAirbombMission=2 ; iAsset=3 ; Flavors=((F_SCIENCE 10) (F_CULTURE 3)) ; iConquestProb=33 ; 
+  PropertyManipulators=(( P_EDUCATION 20)) ; costmods=2/1/1/1 ; 
+
+# CITY_COLLEGE [REG x70 COMPULSORY_EDUCATION cost 870 live=True EARTH] Regular
+  Advisor=SCIENCE ; PrereqTech=T_COMPULSORY_EDUCATION ; ObsoleteTech=T_MIND_UPLOADING ; ReplacementBuildings=(HOLOGRAPHIC_SCHOOL) ; ObsoletesToBuilding=HOLOGRAPHIC_SCHOOL ; PrereqOrBuildings=(HIGH_SCHOOL) ; 
+  CommerceChanges=(0 10 3) ; BonusCommercePercentChanges=((B_CALCULATORS (0 100)) (B_PENCILS (0 100)) (B_COMPUTERS (0 100))) ; iDCMAirbombMission=2 ; iAsset=3 ; Flavors=((F_SCIENCE 10) (F_CULTURE 3)) ; iConquestProb=33 ; 
+  PropertyManipulators=(( P_EDUCATION 20)) ; costmods=3/0/1/1 ; 
+
+# CENTERS_FOR_DISEASE_CONTROL [NW x79 MODERN_HEALTH_CARE cost 2560 live=True EARTH] NationalWonders
+  iMaxPlayerInstances=1 ; PrereqTech=T_MODERN_HEALTH_CARE ; iPrereqPopulation=7 ; PrereqAmountBuildings=((LABORATORY 3)) ; PrereqInCityBuildings=(LABORATORY) ; PrereqOrBuildings=(HOSPITAL HEALTHCARE_MEGACOMPLEX) ; 
+  iHurryCostModifier=100 ; Advisor=SCIENCE ; SpecialistCounts=((SP_SCIENTIST 2)) ; PropertyManipulators=(( P_DISEASE -25)) ; iGlobalHealth=2 ; iGlobalHappiness=1 ; GreatPeopleUnitType=UNIT_SCIENTIST ; 
+  iGreatPeopleRateChange=2 ; iAsset=8 ; Flavors=((F_GROWTH 10)) ; bNeverCapture=1 ; costmods=2/0/2/2 ; 
+
+# MANHATTAN_PROJECT [NW x75 FISSION cost 2160 live=True EARTH] NationalWonders
+  iMaxPlayerInstances=1 ; PrereqTech=T_FISSION ; iPrereqPopulation=3 ; PrereqBonuses=(B_URANIUM B_HEAVY_WATER) ; PrereqOrBuildings=(MILITARY_AIRBASE AEROSPACE_COMPLEX) ; PrereqInCityBuildings=(UNIVERSITY) ; 
+  iHurryCostModifier=100 ; Advisor=SCIENCE ; iHealth=-1 ; CommerceModifiers=(0 5) ; SpecialistCounts=((SP_SCIENTIST 1)) ; bAllowsNukes=1 ; bDCMNukesOkay=1 ; iAsset=6 ; Flavors=((F_SCIENCE 10)) ; bNeverCapture=1 ; 
+  bNukeImmune=1 ; costmods=3/0/2/2 ; 
+
+# COMMUNICATIONS_SATELLITE [REG x88 COMMUNICATION_NETWORKS cost 1925 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_COMMUNICATION_NETWORKS ; PrereqOrBuildings=(EFFECT_LAUNCH_SITE COMMERCIAL_SPACEPORT) ; CommerceChanges=(1) ; bOrbital=1 ; iAsset=6 ; Flavors=((F_GROWTH 10)) ; costmods=3/1/2/2 ; 
+
+# SPACE_STATION [REG x85 SPACE_STATIONS cost 1685 live=True EARTH] Regular
+  Advisor=SCIENCE ; PrereqTech=T_SPACE_STATIONS ; bOrbitalInfrastructure=1 ; bOrbital=1 ; YieldChanges=(0 0 8) ; TechYieldChanges=((T_SPACE_TOURISM (0 0 800)) (T_ASTEROID_MINING (0 0 800))) ; 
+  PrereqInCityBuildings=(EFFECT_LAUNCH_SITE) ; costmods=1/1/1/1 ; 

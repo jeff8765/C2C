@@ -1,0 +1,48 @@
+type	class	name	tech	col	cost_col	era	iCost	plan_iCost	gates	value	per1000	era_median	ratio	effect
+BUILDING_HZ_BAHR_YUSSEF	WW	Bahr Yussef	TECH_IRRIGATION	27	26	Ancient	960	960	AND CH3	12.9	13.40	12.45	1.08	food 4, river plots +1 food, +2 health, 10 percent food kept, Great Engineer 3
+BUILDING_HZ_SENNACHERIBS_CANAL	WW	Sennacherib's Canal	TECH_PLUMBING	30	29	Ancient	1104	1104	AND CH6	18.2	16.44	12.45	1.32	provides fresh water, production 6, river plots +2 commerce, +3 health, culture 5
+BUILDING_HZ_MARIB_DAM	WW	Marib Dam	TECH_HZ_EARTHEN_DAMS	34	31	Ancient	1200	1200	AND RS1	19.4	16.12	12.45	1.30	food 4, Lake Shore +2 food, Lake +1 food, +25 percent food, +2 health, +1 trade route
+BUILDING_HZ_ZHENGGUO_CANAL	WW	Zhengguo Canal	TECH_HZ_DIVERSION_WEIRS	42	38	Classical	1566	1566	AND EM_CH12; river	16.7	10.69	7.97	1.34	river plots +2 food, +20 percent production, gold 6, Great Engineer 3; river
+BUILDING_HZ_CANAL_OF_THE_PHARAOHS	WW	Canal of the Pharaohs	TECH_HZ_ARTIFICIAL_HARBORS	45	40	Classical	1680	1680	AND CN2; coast (area 10+)	13.6	8.10	7.97	1.02	+2 trade routes, +50 percent trade route yield, gold 8, culture 3; coast
+BUILDING_HZ_HOHOKAM_CANALS	WW	Hohokam Canals	TECH_CROP_ROTATION	50	44	Medieval	1920	1920	AND CH6; desert / dunes / scrub nearby	17.2	8.98	6.71	1.34	Desert, Dunes and Scrub +1 food, river plots +1 food, +3 health; desert vicinity
+BUILDING_HZ_DIKE_OF_NEZAHUALCOYOTL	WW	Dike of Nezahualcoyotl	TECH_HZ_DIKES_AND_SLUICES	52	45	Medieval	1992	1992	OR RC3+RS1	16.5	8.28	6.71	1.23	food 3, Marsh and Lake Shore +1 food, +2 health, culture 6
+BUILDING_HZ_NAVIGLIO_GRANDE	WW	Naviglio Grande	TECH_HZ_FLASH_LOCKS	59	49	Medieval	2280	2136	AND CN2	16.2	7.09	6.71	1.06	+2 trade routes, production 6 +15 percent, river plots +1 commerce
+BUILDING_HZ_WESTFRIESE_OMRINGDIJK	WW	Westfriese Omringdijk	TECH_HZ_FRONTIER_SETTLEMENT	58	49	Medieval	2280	2280	AND RC6	18.9	8.29	6.71	1.23	Marsh +1 food +1 production +1 commerce, +3 health, -20 percent maintenance, Great Engineer 2
+BUILDING_HZ_BEEMSTER_POLDER	WW	Beemster Polder	TECH_HZ_WINDMILL_DRAINAGE	60	49	Medieval	2280	2640	AND RC3+EM_RC8	18.9	8.29	6.71	1.24	Marsh +2 food +1 commerce, gold 6 +10 percent, Great Merchant 2
+BUILDING_HZ_BEDFORD_LEVEL	WW	Bedford Level	TECH_HZ_RIVER_HYDRAULICS	69	56	Renaissance	2970	2970	AND CH6+RC3	13.0	4.38	4.07	1.08	river plots +1 food, Marsh +2 food, +15 percent food
+BUILDING_HZ_UPPER_RHINE_CORRECTION	WW	The Upper Rhine Correction	TECH_HZ_RIVER_REGULATION	77	60	Renaissance	3480	3480	AND CH6+EM_CH12; river	14.7	4.22	4.07	1.04	river plots +2 commerce, +2 health, +2 trade routes; river
+BUILDING_HZ_MANCHESTER_SHIP_CANAL	WW	Manchester Ship Canal	TECH_HZ_STEAM_DREDGING	81	64	Industrial	4080	4080	AND CN2	24.3	5.96	5.63	1.06	+3 trade routes, +50 percent trade route yield, +20 percent production
+BUILDING_HZ_KIEL_CANAL	WW	Kiel Canal	TECH_HZ_SHIP_CANALS	86	68	Industrial	4800	4800	AND CN4; coast (area 10+)	28.4	5.92	5.63	1.05	+3 trade routes, gold 22, ships built 25 percent faster; coast
+BUILDING_HZ_GEZIRA_SCHEME	WW	Gezira Scheme	TECH_HZ_PERENNIAL_IRRIGATION	95	70	Industrial	5220	5220	AND CH6+RS1; river	36.5	6.98	5.63	1.24	river plots +2 food, +25 percent food, gold 18, Great Engineer 2; river
+BUILDING_HZ_ASWAN_HIGH_DAM	WW	Aswan High Dam	TECH_HZ_SOIL_MECHANICS	101	76	Atomic	6780	5940	AND RS2; river	43.6	6.43	5.24	1.23	food 12 +20 percent, Lake Shore +2 food +1 commerce, Great Engineer 2; river
+BUILDING_HZ_GRAND_COULEE_DAM	WW	Grand Coulee Dam	TECH_HZ_RIVER_BASIN_PLANNING	103	77	Atomic	7080	6780	AND RS2+CH3; river	46.3	6.55	5.24	1.25	production 20 +15 percent, river plots +2 food, Great Engineer 2; river
+BUILDING_HZ_ALL_AMERICAN_CANAL	WW	All-American Canal	TECH_HZ_DESERT_RECLAMATION	108	81	Atomic	8460	8460	AND CH6; desert / dunes / scrub nearby	51.2	6.05	5.24	1.15	Desert, Dunes and Scrub +2 food +1 production +1 commerce, river plots +2 food, Great Engineer 2
+BUILDING_HZ_THAMES_BARRIER	WW	Thames Barrier	TECH_HZ_CIVIL_DEFENSE	111	84	Atomic	9630	9630	OR RC3+CH6	50.9	5.29	5.24	1.01	+4 health, +3 happiness, gold 20, -20 percent maintenance
+BUILDING_HZ_FLEVOLAND_POLDERS	WW	Flevoland Polders	TECH_HZ_NEW_TOWNS	117	85	Atomic	10110	10110	AND RC6+EM_RC20	56.3	5.57	5.24	1.06	food 18 +25 percent, Marsh +2 food +1 production +1 commerce, Great Engineer 2
+BUILDING_HZ_SAND_MOTOR	WW	The Sand Motor	TECH_HZ_BUILDING_WITH_NATURE	117	85	Atomic	10110	12630	AND RC3; coast (area 10+)	54.9	5.43	5.24	1.04	Coast +2 food +1 commerce, +4 health, -20 percent maintenance, Great Engineer 2; coast
+BUILDING_HZ_MOSE	WW	MOSE	TECH_ECOLOGICAL_ENGINEERING	125	90	Information	12630	12630	OR CN2+RC3; coast (area 10+)	44.1	3.50	3.49	1.00	culture 15 +25 percent, gold 12, +2 happiness; coast
+BUILDING_HZ_CHEK_LAP_KOK	WW	Chek Lap Kok	TECH_MARINE_ARCHITECTURE	134	97	Information	17190	17190	AND RC6+LV2; coast (area 10+)	64.0	3.72	3.49	1.07	+4 trade routes, +50 percent trade route yield, gold 30, Great Merchant 2; coast
+BUILDING_HZ_RHINE_MAIN_DANUBE_CANAL	WW	Rhine-Main-Danube Canal	TECH_HZ_SUPPLY_CHAINS	137	98	Information	17910	17910	AND CN4+CH6; river	65.6	3.66	3.49	1.05	+4 trade routes, +50 percent trade route yield, river plots +4 commerce, gold 20, Great Merchant 2; river
+BUILDING_HZ_CANAL_INSPECTORATE	NW	Canal Inspectorate	TECH_WRITING	29	28	Ancient	352	352	AND EM_CH12	9.0	25.67	12.45	2.06	workers 15 percent faster (all cities), river plots +1 food, gold 4, Great Engineer 2
+BUILDING_HZ_TRIBUNAL_OF_WATERS	NW	Tribunal of Waters	TECH_HZ_COMMON_LAW	50	44	Medieval	640	640	AND EM_CH30	13.2	20.70	6.71	3.09	+1 gold on every Irrigation Canals (and its successor River Administration) of the empire, +1 happiness, culture 2
+BUILDING_HZ_WATER_BOARD	NW	Water Board	TECH_HZ_DIKES_AND_SLUICES	52	45	Medieval	664	664	AND EM_RC8	8.8	13.20	6.71	1.97	workers 10 percent faster (all cities), Marsh +1 food, -20 percent maintenance, gold 3, Great Engineer 1
+BUILDING_HZ_CANAL_COMMISSION	NW	Canal Commission	TECH_HZ_CANAL_LOCKS	67	55	Renaissance	950	950	AND EM_CN4	12.3	12.95	4.07	3.18	+1 gold on every Canal Basin (and its successor River Administration) of the empire, +1 trade route
+BUILDING_HZ_HYDRAULICS_LABORATORY	NW	Hydraulics Laboratory	TECH_HZ_SOIL_MECHANICS	101	76	Atomic	2260	1980	AND EM_CH12+EM_RC8+EM_RS3	24.4	10.77	5.24	2.06	research 15 +15 percent, workers 10 percent faster (all cities)
+BUILDING_HZ_RIVER_BASIN_AUTHORITY	NW	River Basin Authority	TECH_HZ_RIVER_BASIN_PLANNING	103	77	Atomic	2360	2260	AND EM_RS3	34.9	14.79	5.24	2.82	+2 gold on every Hydro Plant (and its successor Renewable Megacomplex) of the empire, +2 health, +10 percent production
+BUILDING_HZ_MARK_CHANNELS_3	MARKER	3 channel segments in this city's radius	-	-	-	-	-1	-	city CH >= 3	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_CHANNELS_6	MARKER	6 channel segments in this city's radius	-	-	-	-	-1	-	city CH >= 6	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_CANAL_2	MARKER	2 canal tiles in this city's radius	-	-	-	-	-1	-	city CN >= 2	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_CANAL_4	MARKER	4 canal tiles in this city's radius	-	-	-	-	-1	-	city CN >= 4	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_RECLAIMED_3	MARKER	3 reclaimed plots in this city's radius	-	-	-	-	-1	-	city RC >= 3	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_RECLAIMED_6	MARKER	6 reclaimed plots in this city's radius	-	-	-	-	-1	-	city RC >= 6	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_RESERVOIR_1	MARKER	1 reservoir plot in this city's radius	-	-	-	-	-1	-	city RS >= 1	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_RESERVOIR_2	MARKER	2 reservoir plots in this city's radius	-	-	-	-	-1	-	city RS >= 2	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_LEVELLED_2	MARKER	2 levelled hills in this city's radius	-	-	-	-	-1	-	city LV >= 2	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_EMPIRE_CHANNELS_12	MARKER	12 channel segments in your empire	-	-	-	-	-1	-	empire CH >= 12	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_EMPIRE_CHANNELS_30	MARKER	30 channel segments in your empire	-	-	-	-	-1	-	empire CH >= 30	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_EMPIRE_CANAL_4	MARKER	4 canal tiles in your empire	-	-	-	-	-1	-	empire CN >= 4	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_EMPIRE_CANAL_10	MARKER	10 canal tiles in your empire	-	-	-	-	-1	-	empire CN >= 10	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_EMPIRE_RECLAIMED_8	MARKER	8 reclaimed plots in your empire	-	-	-	-	-1	-	empire RC >= 8	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_EMPIRE_RECLAIMED_20	MARKER	20 reclaimed plots in your empire	-	-	-	-	-1	-	empire RC >= 20	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_EMPIRE_RESERVOIR_3	MARKER	3 reservoir plots in your empire	-	-	-	-	-1	-	empire RS >= 3	-	-	-	-	hidden marker (no effect)
+BUILDING_HZ_MARK_EMPIRE_RESERVOIR_8	MARKER	8 reservoir plots in your empire	-	-	-	-	-1	-	empire RS >= 8	-	-	-	-	hidden marker (no effect)

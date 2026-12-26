@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons round 10 probe (rebuilt8-gfxprobe), check (g) ONLY: a graphical-only dummy feature whose model is the
+     stone watchtower. It is never placed on a plot: the probe DLL shows it as a SECOND feature entity at a real plot
+     (CyPlot.setDebugVisualFeature). iAppearance -1 keeps the map generator away from it. STAGED FOR THE PROBE RUN
+     ONLY - delete this file and Horizons_ZP_CIV4ArtDefines_Feature.xml after the run. -->
+<Civ4FeatureInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4TerrainSchema.xml">
+	<FeatureInfos>
+		<FeatureInfo>
+			<Type>FEATURE_HZ_PROBE_WATCHTOWER</Type>
+			<Description>TXT_KEY_IMPROVEMENT_STONE_WATCHTOWER</Description>
+			<Civilopedia>TXT_KEY_IMPROVEMENT_OBSERVATION_POST_PEDIA</Civilopedia>
+			<ArtDefineTag>ART_DEF_FEATURE_HZ_PROBE_WATCHTOWER</ArtDefineTag>
+			<YieldChanges>
+				<iYieldChange>0</iYieldChange>
+				<iYieldChange>0</iYieldChange>
+				<iYieldChange>0</iYieldChange>
+			</YieldChanges>
+			<iMovement>0</iMovement>
+			<iSeeThrough>1</iSeeThrough>
+			<iAppearance>-1</iAppearance>
+			<bNoCity>1</bNoCity>
+			<bNoImprovement>1</bNoImprovement>
+			<bNoBonus>1</bNoBonus>
+			<bNukeImmune>1</bNukeImmune>
+			<TerrainBooleans>
+				<TerrainBoolean>
+					<TerrainType>TERRAIN_GRASSLAND</TerrainType>
+					<bTerrain>1</bTerrain>
+				</TerrainBoolean>
+			</TerrainBooleans>
+		</FeatureInfo>
+	</FeatureInfos>
+</Civ4FeatureInfos>

@@ -1,0 +1,12 @@
+rebuilt8-ctl1 = control C1 of decision 28 (agent r10-eng-core1, 2026-11-17): C0 + one unused int at the end of CvPlot
+base: HZ\engine\c2c\Sources, git a08cb8cc67b509a897408a6435780fb7ddaaf4e1 (tag v44.BETA.8419) + rounds 1-7 as in the canonical tree
+scripts, in this order:
+  9641eea0cf9702945dc098d29432001282759adf  engine/apply_patches7g.py
+  9c30b5009f07436c391c2e8cde6794534978505b  content/r10/engine/apply_patches8ctl1.py   (sizeof(CvPlot) 544 -> 548, nothing else)
+build: dll\rebuilt8-ctl1\build.sh ctl1 (FinalRelease, FBuild -j6, deploy not run), FULL build in scratchpad\c2cbuildctl1,
+       01:47:43 - 02:20:50, exit=0, warnings CvPlayer.cpp(7226) C4244 + LNK4089 (the set of every full build)
+result:
+  6093cb127a37584c6a697bff2111e3ea924cf1eb *CvGameCoreDLL.dll   (10,326,016 bytes)
+  89a826abaef65a44771f375750c888fe2ae10732 *CvGameCoreDLL.pdb
+NOT for any release: a layout probe only.
+copies of the scripts: scripts\

@@ -1,0 +1,14 @@
+rebuilt8-rc1 recipe (agent r10-eng-core1, 2026-11-16)
+base: HZ\engine\c2c\Sources, git a08cb8cc67b509a897408a6435780fb7ddaaf4e1 (tag v44.BETA.8419) + rounds 1-7 as in the canonical tree
+scripts, in this order, each run as: python <script> --src=<copy>\Sources
+  9641eea0cf9702945dc098d29432001282759adf  engine/apply_patches7g.py
+  5700239e31afacbc00b2187df923b7c0f26d1478  content/r10/engine/apply_patches8core1.py
+  1284266d9e485ab768c6bae54fad6a4f241de737  content/r10/engine/apply_patches8core2.py
+  559cb8867cebf8ac4adf49b0eaf8e45656b50606  content/r10/engine/apply_patches8ai.py
+  251dc7b06f1a29c167876d1c1aecc99009bee4ec  content/r10/engine/apply_patches8gfx.py
+(engine/apply_patches7.py is already in the canonical tree: 8abe998bc8c99dc8b5ed6c937cbf8c7f65874b8a)
+build: dll\rebuilt8-rc1\build8.sh 8rc1 (FinalRelease, FBuild -j6, deploy not run)
+result:
+  b6d48e32b9b9434852cf685b1df647917aada549 *CvGameCoreDLL.dll
+  ec99febf98cc25e3604066e0e021aa157222e5fc *CvGameCoreDLL.pdb
+copies of the five scripts exactly as used: dll\rebuilt8-rc1\scripts\ (core2 was changed afterwards for rc2)

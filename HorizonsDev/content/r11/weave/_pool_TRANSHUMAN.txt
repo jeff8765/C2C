@@ -1,0 +1,102 @@
+era TRANSHUMAN columns 154-170, round-11 columns [167, 168, 169, 170]
+free clean cells: 159:13 163:17,19 164:15,17,19 165:1,15,17,19 166:1,11,15,17,19 167:1,5,9,11,13,15,17,19 168:1,5,9,11,13,15,17,19 169:1,3,5,7,11,13,15,17,19 170:1,3,5,7,11,13,15,17,19
+-- sources (x y name type) within 8 of x=167
+  159  1 Orbital Megastructures             TECH_ORBITAL_MEGASTRUCTURES
+  159  3 Shielding                          TECH_SHIELDING
+  159  5 Technological Singularity          TECH_TECHNOLOGICAL_SINGULARITY
+  159  7 Organic Cities                     TECH_ORGANIC_CITIES
+  159  9 Abyss Colonization                 TECH_ABYSS_COLONIZATION
+  159 11 Nanomining                         TECH_NANOMINING
+  159 15 Artificial Life                    TECH_ARTIFICIAL_LIFE
+  159 17 Comprehensive Cybernetics          TECH_COMPREHENSIVE_CYBERNETICS
+  159 19 Deep-Time Semiotics                TECH_HZ_DEEP_TIME_SEMIOTICS (r8)
+  160  1 Frictionless Flight                TECH_FRICTIONLESS_FLIGHT
+  160  3 Animamaterials                     TECH_ANIMAMATERIALS
+  160  5 Transhumanism                      TECH_TRANSHUMANISM
+  160  7 Knowledge Mercantilism             TECH_KNOWLEDGE_MERCANTILISM
+  160  9 Apocalyptic Pathogens              TECH_APOCALYPTIC_PATHOGENS
+  160 11 Gaia Ecology                       TECH_GAIA_ECOLOGY
+  160 13 Artificial Nucleosynthesis         TECH_ARTIFICIAL_NUCLEOSYNTHESIS
+  160 15 Speculative Physiology             TECH_SPECULATIVE_PHYSIOLOGY
+  160 17 Mythological Bestiary              TECH_MYTHOLOGICAL_BESTIARY
+  160 19 Sapientroids                       TECH_SAPIENTROIDS
+  161  1 Comet Harvesting                   TECH_HZ_COMET_HARVESTING (r7)
+  161  3 Advanced Shielding                 TECH_ADVANCED_SHIELDING
+  161  5 Advanced Warmachines               TECH_ADVANCED_WARMACHINES
+  161  7 Photonic Satellites                TECH_PHOTONIC_SATELLITES
+  161  9 Terra Computer                     TECH_TERRA_COMPUTER
+  161 15 Closed Ecosystems                  TECH_HZ_CLOSED_ECOSYSTEMS (r7)
+  161 17 Binary Psychokinesis               TECH_BINARY_PSYCHOKINESIS
+  161 19 Human Transmutation                TECH_HUMAN_TRANSMUTATION
+  162  3 Beamed Propulsion                  TECH_HZ_BEAMED_PROPULSION (r7)
+  162  7 Nanomorphics                       TECH_NANOMORPHICS
+  162 11 Directed-Energy Deflection         TECH_HZ_DIRECTED_ENERGY_DEFLECTION (r8)
+  162 13 Thermal Negation                   TECH_THERMAL_NEGATION
+  162 15 Ecopoiesis                         TECH_HZ_ECOPOIESIS (r8)
+  162 17 Habitat Biosecurity                TECH_HZ_HABITAT_BIOSECURITY (r8)
+  162 19 Value Alignment                    TECH_HZ_VALUE_ALIGNMENT (r8)
+  163  1 Asteroid Extraction                TECH_ASTEROID_EXTRACTION
+  163  3 Orbital Debris Remediation         TECH_HZ_ORBITAL_DEBRIS_REMEDIATION (r8)
+  163  5 Planetary Defenses                 TECH_PLANETARY_DEFENSES
+  163  7 Nanoshielding                      TECH_NANOSHIELDING
+  163  9 Sentient Earth                     TECH_SENTIENT_EARTH
+  163 11 Assisted Migration                 TECH_HZ_ASSISTED_MIGRATION (r8)
+  163 13 Weather Control                    TECH_WEATHER_CONTROL
+  163 15 Subterranean Exploration           TECH_SUBTERRANEAN_EXPLORATION
+  164  1 Interstellar Precursors            TECH_HZ_INTERSTELLAR_PRECURSORS (r8)
+  164  7 Nano-Disassembly                   TECH_NANO_DISASSEMBLY
+  164  9 Molecular Scanning                 TECH_MOLECULAR_SCANNING
+  164 11 Gossamer Structures                TECH_HZ_GOSSAMER_STRUCTURES (r8)
+  164 13 Planetary Climate Engineering      TECH_HZ_PLANETARY_CLIMATE_ENGINEERING (r8)
+  165  3 Solar Ordnance                     TECH_SOLAR_ORDNANCE
+  165  5 Lunar Megastructures               TECH_LUNAR_MEGASTRUCTURES
+  165  7 Self-Replicating Machines          TECH_HZ_SELF_REPLICATING_MACHINES (r7)
+  166  3 Nuclear Pulse Propulsion           TECH_NUCLEAR_PULSE_PROPULSION
+  166  5 Planetary Megastructures           TECH_PLANETARY_MEGASTRUCTURES
+  166  7 Nanotroids                         TECH_NANOTROIDS
+  166  9 Mercury Disassembly                TECH_HZ_MERCURY_DISASSEMBLY (r8)
+  166 13 Extraterrestrial Agriculture       TECH_EXTRATERRESTRIAL_AGRICULTURE
+-- dependents (x name type ands) in 171-188
+  172 Antimatter Production              TECH_ANTIMATTER_PRODUCTION           ands 1
+  172 Colony Arcology                    TECH_COLONY_ARCOLOGY                 ands 1
+  172 Paraterraforming                   TECH_PARATERRAFORMING                ands 2
+  172 Astroecology                       TECH_ASTROECOLOGY                    ands 3
+  172 Geosculpting                       TECH_GEOSCULPTING                    ands 2
+  173 Launch Arcology                    TECH_LAUNCH_ARCOLOGY                 ands 2
+  173 Planetary Terraforming             TECH_PLANETARY_TERRAFORMING          ands 4
+  174 Atomic Scale Engineering           TECH_ATOMIC_SCALE_ENGINEERING        ands 2
+  174 Fusion Spacecraft                  TECH_FUSION_SPACECRAFT               ands 0
+  174 Closed Economies                   TECH_CLOSED_ECONOMIES                ands 1
+  175 Cultural Evolution                 TECH_CULTURAL_EVOLUTION              ands 3
+  175 Lunar Terraforming                 TECH_LUNAR_TERRAFORMING              ands 1
+  175 Precision Social Engineering       TECH_PRECISION_SOCIAL_ENGINEERING    ands 2
+  176 Nanomorphic Troids                 TECH_NANOMORPHIC_TROIDS              ands 0
+  176 Atomization Field                  TECH_ATOMIZATION_FIELD               ands 0
+  176 Cosmic Perspective                 TECH_COSMIC_PERSPECTIVE              ands 4
+  177 Molecular Assembly                 TECH_MOLECULAR_ASSEMBLY              ands 2
+  177 Teleportation                      TECH_TELEPORTATION                   ands 0
+  177 Weaponized Disintegration          TECH_WEAPONIZED_DISINTEGRATION       ands 0
+  177 Data Archival                      TECH_DATA_ARCHIVAL                   ands 3
+  178 Planet Cracking                    TECH_PLANET_CRACKING                 ands 3
+  178 Planet Scouting                    TECH_PLANET_SCOUTING                 ands 4
+  178 Adaptive Radiation                 TECH_ADAPTIVE_RADIATION              ands 1
+  179 Gerontocracy                       TECH_GERONTOCRACY                    ands 1
+  179 Adaptive Architecture              TECH_ADAPTIVE_ARCHITECTURE           ands 4
+  179 ACNP Propulsion                    TECH_ACNP_PROPULSION                 ands 1
+  179 Gravity Control                    TECH_GRAVITY_CONTROL                 ands 1
+  179 Posthumanism                       TECH_POSTHUMANISM                    ands 1
+  180 Star Lifting                       TECH_STAR_LIFTING                    ands 3
+  180 Antimatter Rockets                 TECH_ANTIMATTER_ROCKETS              ands 1
+  180 Planet Scanning                    TECH_PLANET_SCANNING                 ands 1
+  180 Ecosynthesis                       TECH_ECOSYNTHESIS                    ands 3
+  180 Planet Engineering                 TECH_PLANET_ENGINEERING              ands 4
+  181 Weaponized Antimatter              TECH_WEAPONIZED_ANTIMATTER           ands 0
+  181 Jovian Terraforming                TECH_JOVIAN_TERRAFORMING             ands 1
+  181 Artificial Planets                 TECH_ARTIFICIAL_PLANETS              ands 2
+  181 Orbital Engineering                TECH_ORBITAL_ENGINEERING             ands 2
+  181 Astroengineering                   TECH_ASTROENGINEERING                ands 3
+  182 Picotechnology                     TECH_PICOTECHNOLOGY                  ands 1
+  182 Artificial Stars                   TECH_ARTIFICIAL_STARS                ands 1
+  182 Stellar Computing                  TECH_STELLAR_COMPUTING               ands 1
+  183 Stellar Engine                     TECH_STELLAR_ENGINE                  ands 4
+  185 Kardashev Ascension                TECH_KARDASHEV_ASCENSION             ands 4

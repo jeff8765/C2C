@@ -1,0 +1,14 @@
+--- base/Assets/XML/Schema/C2C_CIV4TerrainSchema.xml
++++ pkg/Assets/XML/Schema/C2C_CIV4TerrainSchema.xml
+@@ -654,4 +654,5 @@
+ 	<ElementType name="iPillageGold" content="textOnly" dt:type="int"/>
+ 	<ElementType name="bOutsideBorders" content="textOnly" dt:type="boolean"/>
++	<ElementType name="bSecondaryLayer" content="textOnly" dt:type="boolean"/>
+ 	<ElementType name="bMilitaryStructure" content="textOnly" dt:type="boolean"/>
+ 	<ElementType name="bPlacesBonus" content="textOnly" dt:type="boolean"/>
+@@ -703,4 +704,5 @@
+ 		<element type="Categories" minOccurs="0"/>
+ 		<element type="ArtDefineTag" minOccurs="0"/>
++		<element type="bSecondaryLayer" minOccurs="0"/>
+ 		<element type="PrereqNatureYields" minOccurs="0"/>
+ 		<element type="YieldChanges" minOccurs="0"/>

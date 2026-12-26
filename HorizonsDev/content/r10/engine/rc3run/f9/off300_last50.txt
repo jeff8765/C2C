@@ -1,0 +1,50 @@
+PY EndPlayerTurn          CvEventManager.onEndPlayerTurn                                   4200     0.182   0.0005
+PY BeginActivePlayerTurn  MoreCiv4lerts.onBeginActivePlayerTurn                             301     0.160   0.0010
+PY unitCreated            CvEventManager.onUnitCreated                                     4790     0.155   0.0009
+PY greatPersonBorn        GreatPersonBornDisplay.onGreatPersonBorn                          222     0.132   0.0081
+PY unitBuilt              UnitNameEventManager.onUnitBuilt                                 1964     0.123   0.0010
+PY cityBuildingBuilding   Civ4lerts.onCityBuildingBuilding                                14470     0.102   0.0005
+PY BeginPlayerTurn        DynamicCivNames.onBeginPlayerTurn                                4200     0.101   0.0008
+PY BeginPlayerTurn        CvEventManager.onBeginPlayerTurn                                 4200     0.092   0.0002
+PY gameUpdate             HorizonsBench.onGameUpdate                                       6727     0.079   0.0002
+PY combatResult           CvEventManager.onCombatResult                                    1656     0.077   0.0049
+PY BeginPlayerTurn        AIAutoPlay.onBeginPlayerTurn                                     4200     0.075   0.0022
+PY unitBuilt              CvEventManager.onUnitBuilt                                       1964     0.072   0.0005
+PY unitBuilt              InitMilitaryPromos.onUnitBuilt                                   1964     0.054   0.0005
+PY GameStart              HorizonsBench.onGameStart                                           1     0.050   0.0500
+PY BeginGameTurn          CvEventManager.onBeginGameTurn                                    301     0.047   0.0093
+PY gameUpdate             DealUtil.onGameUpdate                                            6727     0.044   0.0002
+PY EndPlayerTurn          AIAutoPlay.onEndPlayerTurn                                       4200     0.044   0.0002
+PY cityBuildingUnit       Civ4lerts.onCityBuildingUnit                                     4708     0.042   0.0002
+PY BeginPlayerTurn        BugUtil.doHotSeatCheck                                           4200     0.041   0.0002
+PY EndPlayerTurn          HorizonsBench.onEndPlayerTurn                                    4200     0.031   0.0002
+PY cityBuilt              DynamicCivNames.onCityBuilt                                        46     0.026   0.0064
+PY BeginPlayerTurn        HorizonsBench.onBeginPlayerTurn                                  4200     0.019   0.0002
+PY unitKilled             CvEventManager.onUnitKilled                                      1759     0.018   0.0002
+PY gameUpdate             CvEventManager.onGameUpdate                                      6727     0.016   0.0002
+PY BeginActivePlayerTurn  ReminderEventManager.onBeginActivePlayerTurn                      301     0.015   0.0002
+PY gameUpdate             BugUtil.doDeferredCalls                                          6727     0.014   0.0002
+PY cityBuilt              CvEventManager.onCityBuilt                                         46     0.013   0.0025
+PY techAcquired           CvEventManager.onTechAcquired                                     108     0.010   0.0004
+PY changeWar              Civ4lerts.onChangeWar                                              94     0.009   0.0002
+PY combatResult           Partisan.onCombatResult                                          1656     0.008   0.0002
+PY cityAcquired           CvEnhancedTechConquestEventManager.onCityAcquired                   7     0.006   0.0015
+PY cityBuilt              MoreCiv4lerts.OnCityBuilt                                          46     0.006   0.0005
+PY vassalState            DynamicCivNames.onVassalState                                       3     0.002   0.0007
+PY ModNetMessage          ANewDawnSettings.onModNetMessage                                   88     0.002   0.0002
+PLAYERS (id, name, turns, total s, max s, cities, units)
+PL   3 Chief Head Hunter          300   282.076    4.194   14   592
+PL   6 Mehmed II                  300   128.975    2.199    7   240
+PL   1 Henry VIII                 300   117.895    2.460    5   221
+PL   0 bench                      300   115.984    3.966    4   282
+PL   7 Pacal II                   300    91.290    2.085    4   144
+PL   4 Ragnar                     300    86.683    1.622    1    14
+PL   2 Alexander                  300    84.366    1.479    3   139
+PL   5 Sejong                     300    67.783    1.955    4   127
+PL  50 Barbarian                  300     3.417    0.119    3    33
+PL  40 The Green Man              300     0.221    0.004    0   107
+PL  42 The Green Man              300     0.179    0.002    0    25
+PL  41 The Green Man              300     0.168    0.001    0    21
+PL  43 Barbarian                  300     0.163    0.001    0     0
+PL  49 Neanderthals               300     0.153    0.002    0     0
+DONE turn limit

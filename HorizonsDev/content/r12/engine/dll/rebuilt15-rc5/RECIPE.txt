@@ -1,0 +1,11 @@
+rebuilt15-rc5 recipe (2026-12-02, engine engineer): rc4 + earthai item A6 only (no worker-AI routine takes a map work or a canal outside the valuation hook and the works slot; DECISIONS_R12 24.1, ENGINE_BUILD_R15.md 6f)
+base: C:\Users\jeffr\HorizonsStore\engine\c2cbuild14\Sources (read-only rebuilt14 source)
+then, in this order: python <script> --src=<copy>/Sources for apply_patches15perf.py, apply_patches15earth.py, apply_patches15earthai.py
+       (copies in scripts/; earthai now ends with A6 (8 edits: CvUnitAI.cpp +34 / -1, CvWorkerService.cpp +4); perf, earth, r15patch.py, build15.sh byte-identical to rc4's)
+proof: fresh copy of c2cbuild14\Sources + the three scripts = c2cbuild15\Sources: 857 files, 0 differing (39 files changed
+       against rebuilt14, +2,375 / -41 lines); re-run after the build with the copies in scripts/
+build: bash build15.sh 15rc5 in C:\Users\jeffr\HorizonsStore\engine\c2cbuild15, 19:44-20:30 (incremental: Unity15.obj (CvUnitAI.cpp) and
+       Unity17.obj (CvWorkerService.cpp) recompiled; total 45 min 46 s), exit=0, no compiler warning, LNK4089 as rebuilt14
+interface: engine\pecompare.py vs rebuilt14 and vs rc4 -> "compatible at the interface level" (exports 1302 = 1302; imports as rc4)
+save format: unchanged; no XML tag, no Python API change
+result: sha1.txt. NOT installed.

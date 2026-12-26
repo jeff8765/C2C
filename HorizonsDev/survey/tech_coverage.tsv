@@ -1,0 +1,825 @@
+Type	EnglishName	Era	iGridX	iGridY	iCost	n_live_buildings_total	n_earth_buildable_regular	n_WW	n_NW	n_earth_buildable_all(REG+WW+NW)	n_WW_earth_buildable	n_WW_earth_buildable_nonCulture	n_WW_culture	n_WW_group	n_NW_earth_buildable	n_space_only_buildable	n_not_buildable	n_TechTypes_or_GOM_refs(other PrereqTech)	n_gated_via_SpecialBuilding	FoundsReligion	n_gated_via_that_religion	n_indirect_earth_buildable	TrulyEmpty(no direct or indirect Earth building)	WW_names(nonCulture)	NW_names
+TECH_CAVE_DWELLING	Cave Dwelling	PREHISTORIC	1	1	3	12	2	7	0	9	7	6	1	6	0	0	3	0	0		0	0	0	PC Cave of Altamira; PC Blombos Cave; PC Bluefish Caves; PC Charlie Lake Cave; PC Klasies River Caves; PC Pedra Furada	
+TECH_NOMADISM	Nomadism	PREHISTORIC	1	9	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_LANGUAGE	Language	PREHISTORIC	1	17	3	23	22	0	0	22	0	0	0	0	0	0	1	0	0		0	0	0		
+TECH_SCAVENGING	Scavenging	PREHISTORIC	2	5	4	8	8	0	0	8	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_GATHERING	Gathering	PREHISTORIC	2	13	4	14	14	0	0	14	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_TRAILS	Trails	PREHISTORIC	3	3	5	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_DECEPTION	Deception	PREHISTORIC	3	5	5	3	2	0	0	2	0	0	0	0	0	0	1	0	0		0	0	0		
+TECH_TOOL_MAKING	Tool Making	PREHISTORIC	3	7	5	2	2	0	0	2	0	0	0	0	0	0	0	2	0		0	2	0		
+TECH_HERBALISM	Herbalism	PREHISTORIC	3	11	5	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CONTROLLED_FIRE	Controlled Fire	PREHISTORIC	3	13	5	2	1	0	1	2	0	0	0	0	1	0	0	2	0		0	1	0		Captured Fire
+TECH_WEAVING	Weaving	PREHISTORIC	3	15	5	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ORAL_TRADITION	Oral Tradition	PREHISTORIC	3	17	5	7	5	0	0	5	0	0	0	0	0	0	2	0	15		0	15	0		
+TECH_SHELTER_BUILDING	Shelter Building	PREHISTORIC	4	1	7	4	1	0	0	1	0	0	0	0	0	0	3	13	0		0	11	0		
+TECH_COOPERATION	Cooperation	PREHISTORIC	4	5	7	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_HARD_HAMMER_PERCUSSION	Hard-Hammer Percussion	PREHISTORIC	4	7	7	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PERSISTENCE_HUNTING	Persistence Hunting	PREHISTORIC	4	9	7	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_BASKETRY	Basketry	PREHISTORIC	4	15	7	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PREHISTORIC_MUSIC	Prehistoric Music	PREHISTORIC	4	17	7	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_BINDING	Binding	PREHISTORIC	5	1	9	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_COUNTING	Counting	PREHISTORIC	5	3	9	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SOFT_HAMMER_PERCUSSION	Soft-Hammer Percussion	PREHISTORIC	5	5	9	3	2	0	0	2	0	0	0	0	0	0	1	0	0		0	0	0		
+TECH_GROUND_STONE	Ground Stone	PREHISTORIC	5	7	9	5	5	0	0	5	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_RITUALISM	Ritualism	PREHISTORIC	5	11	9	5	4	1	0	5	1	0	1	0	0	0	0	1	0		0	1	0		
+TECH_COOKING	Cooking	PREHISTORIC	5	13	9	6	3	0	0	3	0	0	0	0	0	0	3	1	0		0	1	0		
+TECH_PREHISTORIC_DANCE	Prehistoric Dance	PREHISTORIC	5	17	9	13	5	0	1	6	0	0	0	0	1	0	7	0	0		0	0	0		Bull Leaping
+TECH_SCRAPING	Scraping	PREHISTORIC	6	3	11	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_CHOPPING	Chopping	PREHISTORIC	6	5	11	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_PIERCING	Piercing	PREHISTORIC	6	7	11	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_TRAPPING	Trapping	PREHISTORIC	6	9	11	8	8	0	0	8	0	0	0	0	0	0	0	1	0		0	1	0		
+TECH_NATURAL_PIGMENTS	Natural Pigments	PREHISTORIC	6	11	11	9	9	0	0	9	0	0	0	0	0	0	0	1	0		0	1	0		
+TECH_CULTURAL_IDENTITY	Cultural Identity	PREHISTORIC	6	17	11	4	2	0	1	2	0	0	0	0	0	0	2	0	0		0	0	0		Tradition - Military Standard (Mascot)
+TECH_SEWING	Sewing	PREHISTORIC	7	1	13	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_BARK_WORKING	Bark Working	PREHISTORIC	7	3	13	2	1	0	0	1	0	0	0	0	0	0	1	0	0		0	0	0		
+TECH_SKINNING	Skinning	PREHISTORIC	7	5	13	5	2	2	0	4	2	2	0	2	0	0	1	0	0		0	0	0	LL Kilgii Gwaay; LL McCallum	
+TECH_CARVING	Carving	PREHISTORIC	7	7	13	5	4	1	0	5	1	1	0	0	0	0	0	0	0		0	0	0	Venus of Willendorf	
+TECH_SHARPENING	Sharpening	PREHISTORIC	7	9	13	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_POISON_CRAFTING	Poison Crafting	PREHISTORIC	7	11	13	5	4	1	0	5	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_DRYING	Drying	PREHISTORIC	7	13	13	2	2	0	0	2	0	0	0	0	0	0	0	2	0		0	2	0		
+TECH_GAMES	Games	PREHISTORIC	7	15	13	6	6	0	0	6	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_TRAP_FISHING	Trap Fishing	PREHISTORIC	8	1	15	13	11	1	0	12	1	0	1	0	0	0	1	0	0		0	0	0		
+TECH_ADHESIVES	Adhesives	PREHISTORIC	8	3	15	2	2	0	0	2	0	0	0	0	0	0	0	1	0		0	1	0		
+TECH_BONE_WORKING	Bone Working	PREHISTORIC	8	5	15	6	3	1	0	4	1	1	0	1	0	0	2	0	0		0	0	0	LL Blackwater Draw	
+TECH_FLINT_KNAPPING	Flint Knapping	PREHISTORIC	8	9	15	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_TRACKING	Tracking	PREHISTORIC	8	11	15	31	27	3	0	30	3	0	3	0	0	0	1	0	0		0	0	0		
+TECH_PETROGLYPHS	Petroglyphs	PREHISTORIC	8	17	15	4	2	1	0	3	1	1	0	0	0	0	1	0	0		0	0	0	Lascaux Paints	
+TECH_PERSONAL_ADORNMENTS	Personal Adornments	PREHISTORIC	9	3	17	5	4	1	0	5	1	1	0	0	0	0	0	0	0		0	0	0	Jade Death Mask Carver	
+TECH_COMPOSITE_TOOLS	Composite Tools	PREHISTORIC	9	5	17	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_SIMPLE_WOOD_WORKING	Simple Wood Working	PREHISTORIC	9	7	17	7	6	0	0	6	0	0	0	0	0	0	1	0	0		0	0	0		
+TECH_MICROLITH	Microlith	PREHISTORIC	9	9	17	1	0	0	1	1	0	0	0	0	1	0	0	0	0		0	0	0		Microlith Workshop
+TECH_NATUROPATHY	Naturopathy	PREHISTORIC	9	13	17	6	5	0	0	5	0	0	0	0	0	0	1	0	0		0	0	0		
+TECH_THEFT	Theft	PREHISTORIC	9	15	17	2	1	0	0	1	0	0	0	0	0	0	1	0	0		0	0	0		
+TECH_CONDUCT	Conduct	PREHISTORIC	9	17	17	5	3	0	0	3	0	0	0	0	0	0	2	0	0		0	0	0		
+TECH_SPEAR_MAKING	Spear Making	PREHISTORIC	10	1	20	1	0	1	0	1	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_BEAD_MAKING	Bead Making	PREHISTORIC	10	3	20	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_RAFT_BUILDING	Raft Building	PREHISTORIC	10	5	20	0	0	0	0	0	0	0	0	0	0	0	0	1	0		0	1	0		
+TECH_FIRE_MAKING	Fire Making	PREHISTORIC	10	7	20	4	3	0	1	4	0	0	0	0	1	0	0	1	0		0	1	0		Great Bonfire
+TECH_AXE_MAKING	Axe Making	PREHISTORIC	10	9	20	4	0	4	0	4	4	1	3	1	0	0	0	0	0		0	0	0	LL Cactus Hill	
+TECH_PORTABLE_SHELTERS	Portable Shelters	PREHISTORIC	10	11	20	3	1	0	0	1	0	0	0	0	0	0	2	0	0		0	0	0		
+TECH_TATTOOS	Tattoos	PREHISTORIC	10	13	20	3	2	1	0	3	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_CEREMONIAL_BURIAL	Ceremonial Burial	PREHISTORIC	10	15	20	13	13	0	0	13	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SPEARFISHING	Spearfishing	PREHISTORIC	11	1	23	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_HEAT_TREATMENT	Heat Treatment	PREHISTORIC	11	3	23	2	1	1	0	2	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_TANNING	Tanning	PREHISTORIC	11	5	23	3	3	0	0	3	0	0	0	0	0	0	0	1	0		0	1	0		
+TECH_WOODWORKING	Woodworking	PREHISTORIC	11	9	23	6	4	1	0	5	1	0	1	0	0	0	1	0	0		0	0	0		
+TECH_STONE_BUILDING	Stone Building	PREHISTORIC	11	11	23	2	0	1	0	1	1	1	0	1	0	0	1	0	0		0	0	0	LL Meadowcroft Rockshelter	
+TECH_BARTER	Barter	PREHISTORIC	11	17	23	11	6	5	0	11	5	1	4	0	0	0	0	0	0		0	0	0	Fine Stoneware Carvers	
+TECH_SLASH_AND_BURN	Slash-and-Burn	PREHISTORIC	12	5	26	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CARPENTRY	Carpentry	PREHISTORIC	12	9	26	9	8	0	0	8	0	0	0	0	0	0	1	0	0		0	0	0		
+TECH_ATLATL_MAKING	Atlatl Making	PREHISTORIC	12	11	26	1	0	1	0	1	1	1	0	1	0	0	0	0	0		0	0	0	Ancient Way of the Wind	
+TECH_PICTOGRAPHS	Pictographs	PREHISTORIC	12	17	26	2	1	1	0	2	1	1	0	0	0	0	0	0	0		0	0	0	Emu Egg Carver	
+TECH_BOAT_BUILDING	Boat Building	PREHISTORIC	13	1	30	3	2	1	0	3	1	1	0	1	0	0	0	0	0		0	0	0	Ancient Way of the Waves	
+TECH_OBSIDIAN_WEAPONS	Obsidian Weapons	PREHISTORIC	13	3	30	9	0	9	0	9	9	1	8	1	0	0	0	0	0		0	0	0	Ancient Way of the Warrior	
+TECH_ARITHMETIC	Arithmetic	PREHISTORIC	13	7	30	2	1	0	1	2	0	0	0	0	1	0	0	0	0		0	0	0		Aerial Basket Ropeways
+TECH_TRIBALISM	Tribalism	PREHISTORIC	13	9	30	6	2	1	0	3	1	1	0	1	0	0	3	0	0		0	0	0	LL Monte Verde	
+TECH_HUNTING	Hunting	PREHISTORIC	13	11	30	6	1	3	1	4	3	1	2	1	0	0	2	0	0		0	0	0	Ancient Way of the Wild	Tradition - Hunter
+TECH_ANIMISM	Animism	PREHISTORIC	13	17	30	3	2	1	0	3	1	1	0	1	0	0	0	0	0		0	0	0	LL Richardson Island	
+TECH_FISHING	Fishing	PREHISTORIC	14	1	34	20	18	1	0	19	1	0	1	0	0	0	1	1	0		0	1	0		
+TECH_EARTH_OVEN	Earth Oven	PREHISTORIC	14	5	34	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CHIEFDOM	Chiefdom	PREHISTORIC	14	9	34	3	2	0	1	3	0	0	0	0	1	0	0	0	0		0	0	0		Chief's Funeral Pyre
+TECH_NOCTURNALISM	Nocturnalism	PREHISTORIC	14	11	34	1	0	0	0	0	0	0	0	0	0	0	1	0	0		0	0	1		
+TECH_SHAMANISM	Shamanism	PREHISTORIC	14	15	34	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_SHAMANISM	22	21	0		
+TECH_DRUIDIC_TRADITIONS	Druidic Traditions	PREHISTORIC	14	19	34	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_DRUIDIC_TRADITIONS	55	54	0		
+TECH_HARPOON_MAKING	Harpoon Making	PREHISTORIC	15	1	39	7	5	2	0	7	2	0	2	0	0	0	0	0	0		0	0	0		
+TECH_WARFARE	Warfare	PREHISTORIC	15	7	39	5	3	2	0	5	2	1	1	0	0	0	0	0	0		0	0	0	Ikhanda	
+TECH_ANIMAL_HUSBANDRY	Animal Husbandry	PREHISTORIC	15	9	39	17	9	0	0	9	0	0	0	0	0	0	8	0	0		0	0	0		
+TECH_SLAVERY	Slavery	PREHISTORIC	15	11	39	6	0	0	0	0	0	0	0	0	0	0	6	0	0		0	0	1		
+TECH_CELEBRATION	Celebration	PREHISTORIC	15	17	39	6	0	4	1	5	4	4	0	0	1	0	1	0	0		0	0	0	Grand Earth Festival; Grand Fire Festival; Grand Marine Festival; Grand Sky Festival	Fertility Festival
+TECH_CANINE_DOMESTICATION	Canine Domestication	PREHISTORIC	16	3	45	12	6	2	0	8	2	0	2	0	0	0	4	0	0		0	0	0		
+TECH_FELINE_DOMESTICATION	Feline Domestication	PREHISTORIC	16	5	45	4	2	1	0	3	1	1	0	0	0	0	1	0	0		0	0	0	Animal Trainer (Big Cat)	
+TECH_POULTRY_DOMESTICATION	Poultry Domestication	PREHISTORIC	16	7	45	27	25	0	0	25	0	0	0	0	0	0	2	0	0		0	0	0		
+TECH_ELEPHANT_DOMESTICATION	Elephant Domestication	PREHISTORIC	16	11	45	3	2	0	1	3	0	0	0	0	1	0	0	1	0		0	1	0		Central Breeder - Elephant
+TECH_CAMELID_DOMESTICATION	Camelid Domestication	PREHISTORIC	16	13	45	8	4	2	2	8	2	0	2	0	2	0	0	1	0		0	1	0		Central Breeder - Camel; Central Breeder - Llama
+TECH_EQUINE_DOMESTICATION	Equine Domestication	PREHISTORIC	16	15	45	8	5	1	2	8	1	0	1	0	2	0	0	0	0		0	0	0		Central Breeder - Donkey; Central Breeder - Horse
+TECH_ANIMAL_RIDING	Animal Riding	PREHISTORIC	17	13	52	16	4	12	0	16	12	1	11	1	0	0	0	1	0		0	1	0	Ancient Way of the Centaur	
+TECH_TENGRIISM	Tengriism	PREHISTORIC	17	15	52	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_TENGRIISM	7	6	0		
+TECH_MYSTICISM	Mysticism	PREHISTORIC	17	17	52	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MEGALITH_CONSTRUCTION	Megalith Construction	PREHISTORIC	18	9	60	12	5	6	1	12	6	5	1	0	1	0	0	0	0		0	0	0	Gobekli Tepe; Hill of Tara; Ha'amonga 'a Maui; Moai Statues; Stonehenge	Log Roller System
+TECH_MEGAFAUNA_DOMESTICATION	Megafauna Domestication	PREHISTORIC	18	13	60	0	0	0	0	0	0	0	0	0	0	0	0	0	34		0	16	0		
+TECH_SEDENTARY_LIFESTYLE	Sedentary Lifestyle	ANCIENT	19	9	74	15	1	0	0	1	0	0	0	0	0	0	14	0	10		0	10	0		
+TECH_IDEOGRAMS	Ideograms	ANCIENT	20	3	84	4	2	2	0	4	2	2	0	0	0	0	0	0	0		0	0	0	Cleopatra's Needle; Library of Nineveh	
+TECH_ARCHERY	Archery	ANCIENT	20	5	84	14	1	12	1	14	12	1	11	1	1	0	0	0	0		0	0	0	Ancient Way of the Feather	Great Holmegaard Hunt
+TECH_AGRICULTURE	Agriculture	ANCIENT	20	9	84	18	14	2	0	16	2	0	2	0	0	0	2	0	0		0	0	0		
+TECH_COMMUNITY	Community	ANCIENT	20	17	84	2	1	1	0	2	1	1	0	1	0	0	0	0	0		0	0	0	Ancient Way of the Fist	
+TECH_TAXONOMY	Taxonomy	ANCIENT	21	3	96	0	0	0	0	0	0	0	0	0	0	0	0	0	16		0	16	0		
+TECH_POTTERY	Pottery	ANCIENT	21	9	96	15	2	10	1	13	10	1	9	0	1	0	2	0	0		0	0	0	Great Bath of Mohenjo-daro	Strategic Grain Reserve
+TECH_BREAD_MAKING	Bread Making	ANCIENT	21	11	96	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CONSCIOUSNESS	Consciousness	ANCIENT	21	13	96	2	1	1	0	2	1	1	0	1	0	0	0	0	0		0	0	0	Ancient Way of the Shadows	
+TECH_FOLK_MUSIC	Folk Music	ANCIENT	21	15	96	8	2	6	0	8	6	0	6	0	0	0	0	1	0		0	1	0		
+TECH_FOLK_DANCE	Folk Dance	ANCIENT	21	17	96	3	2	1	0	3	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_CASTE_SYSTEM	Caste System	ANCIENT	21	19	96	1	0	1	0	1	1	0	1	0	0	0	0	1	0		0	1	0		
+TECH_FUNGICULTURE	Fungiculture	ANCIENT	22	1	110	21	21	0	0	21	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_APICULTURE	Apiculture	ANCIENT	22	3	110	4	3	0	0	3	0	0	0	0	0	0	1	0	0		0	0	0		
+TECH_SAILING	Sailing	ANCIENT	22	7	110	19	8	8	2	16	8	0	8	0	0	0	3	1	0		0	1	0		Tradition - Naval Mascot; Tradition - Sea Hunting
+TECH_MINING	Mining	ANCIENT	22	9	110	18	17	1	0	18	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_THE_WHEEL	The Wheel	ANCIENT	22	11	110	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_POLYTHEISM	Polytheism	ANCIENT	22	13	110	13	9	3	0	12	3	0	3	0	0	0	1	1	0		0	1	0		
+TECH_ANCESTOR_WORSHIP	Ancestor Worship	ANCIENT	22	17	110	2	1	1	0	2	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_SACRIFICE_CULT	Sacrifice Cult	ANCIENT	22	19	110	9	3	4	0	7	4	0	4	0	0	0	2	1	0		0	1	0		
+TECH_ORCHARDS	Orchards	ANCIENT	23	1	126	54	54	0	0	54	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_EXPLORATION	Exploration	ANCIENT	23	5	126	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_NAVAL_WARFARE	Naval Warfare	ANCIENT	23	7	126	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_CHARIOTRY	Chariotry	ANCIENT	23	11	126	4	2	2	0	4	2	1	1	0	0	0	0	0	0		0	0	0	Circus Maximus	
+TECH_STANDARDIZATION	Standardization	ANCIENT	23	13	126	2	1	0	1	1	0	0	0	0	0	0	1	0	0		0	0	0		The National Standard of Measurement
+TECH_MESOPOTAMISM	Mesopotamism	ANCIENT	23	15	126	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_MESOPOTAMISM	14	13	0		
+TECH_HERITAGE	Heritage	ANCIENT	23	17	126	19	9	0	0	9	0	0	0	0	0	0	10	0	0		0	0	0		
+TECH_MUMMIFICATION	Mummification	ANCIENT	23	19	126	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_FERMENTATION	Fermentation	ANCIENT	24	1	144	13	9	4	0	13	4	0	4	0	0	0	0	0	0		0	0	0		
+TECH_STARGAZING	Stargazing	ANCIENT	24	3	144	2	1	1	0	2	1	1	0	0	0	0	0	1	0		0	1	0	Serpent Mound	
+TECH_NEGOTIATION	Negotiation	ANCIENT	24	5	144	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_COPPER_WORKING	Copper Working	ANCIENT	24	9	144	25	3	21	1	25	21	1	20	0	1	0	0	0	0		0	0	0	Cahokia Mounds	National Smelter - Copper
+TECH_PULLEY	Pulley	ANCIENT	24	11	144	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MASONRY	Masonry	ANCIENT	24	13	144	34	18	13	0	31	13	5	8	0	0	0	3	0	0		0	0	0	Catacombs of Kom el Shoqafa; Cheomseongdae; Chichen Itza; Labyrinth of Knossos; Mesa Verde	
+TECH_LEAD_WORKING	Lead Working	ANCIENT	24	15	144	5	4	0	1	5	0	0	0	0	1	0	0	0	0		0	0	0		National Smelter - Lead
+TECH_BOARD_GAMES	Board Games	ANCIENT	24	17	144	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_KEMETISM	Kemetism	ANCIENT	24	19	144	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_KEMETISM	11	10	0		
+TECH_FOLK_MEDICINE	Folk Medicine	ANCIENT	25	1	164	3	1	1	0	2	1	0	1	0	0	0	1	0	0		0	0	0		
+TECH_OIL_LAMPS	Oil Lamps	ANCIENT	25	3	164	4	3	1	0	4	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_TRADE	Trade	ANCIENT	25	5	164	43	23	15	0	38	15	0	15	0	0	0	5	1	0		0	1	0		
+TECH_PLOUGH	Plough	ANCIENT	25	7	164	17	13	2	0	15	2	0	2	0	0	0	2	0	0		0	0	0		
+TECH_METAL_CASTING	Metal Casting	ANCIENT	25	9	164	11	7	2	2	11	2	0	2	0	2	0	0	0	0		0	0	0		National Smelter - Gold; National Smelter - Silver
+TECH_TEXTILE_LOOM	Textile Loom	ANCIENT	25	11	164	2	1	0	0	1	0	0	0	0	0	0	1	0	0		0	0	0		
+TECH_SALT_PROCESSING	Salt Processing	ANCIENT	25	15	164	6	5	1	0	6	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_CEREMONY	Ceremony	ANCIENT	25	17	164	4	4	0	0	4	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SOAP_MAKING	Soap Making	ANCIENT	26	1	187	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PIRACY	Piracy	ANCIENT	26	5	187	2	1	1	0	2	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_IRRIGATION	Irrigation	ANCIENT	26	7	187	27	27	0	0	27	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SERICULTURE	Sericulture	ANCIENT	26	11	187	30	30	0	0	30	0	0	0	0	0	0	0	1	0		0	1	0		
+TECH_SCULPTURE	Sculpture	ANCIENT	26	13	187	4	1	3	0	3	2	2	0	0	0	0	1	1	0		0	1	0	The Great Pyramid; The Great Sphinx; Effect - Valley of the Kings	
+TECH_YORUBA	Yoruba	ANCIENT	26	15	187	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_YORUBA	6	5	0		
+TECH_PRIESTHOOD	Priesthood	ANCIENT	26	17	187	5	1	3	1	5	3	2	1	0	1	0	0	0	42		0	42	0	Ark of the Covenant; Petra	Temple of Isis
+TECH_FALCONRY	Falconry	ANCIENT	26	19	187	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_GARDENING	Gardening	ANCIENT	27	5	213	16	16	0	0	16	0	0	0	0	0	0	0	2	0		0	2	0		
+TECH_LEISURE	Leisure	ANCIENT	27	7	213	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ORNAMENTATION	Ornamentation	ANCIENT	27	11	213	6	4	2	0	6	2	2	0	0	0	0	0	0	0		0	0	0	Harappan Fake Gems; Nok Sculpture Workshop	
+TECH_DUALISM	Dualism	ANCIENT	27	13	213	11	1	10	0	11	10	5	5	0	0	0	0	0	0		0	0	0	Apadana Palace; Brazen Bull; Hammurabi Stele of Laws; The Hanging Gardens; Nimrud Palace	
+TECH_ORATORY	Oratory	ANCIENT	27	15	213	2	1	0	0	1	0	0	0	0	0	0	1	0	0		0	0	0		
+TECH_DIVINATION	Divination	ANCIENT	27	17	213	3	2	1	0	3	1	1	0	0	0	0	0	0	0		0	0	0	The Oracle	
+TECH_CANDLE_MAKING	Candle Making	ANCIENT	27	19	213	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SHINTO	Shinto	ANCIENT	28	3	242	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_SHINTO	6	5	0		
+TECH_SPECIALIZATION	Specialization	ANCIENT	28	5	242	3	1	0	1	1	0	0	0	0	0	0	2	0	0		0	0	0		Tradition - Work Ethic
+TECH_SUNDIAL	Sundial	ANCIENT	28	7	242	2	1	1	0	2	1	1	0	0	0	0	0	1	0		0	1	0	Gate of the Sun	
+TECH_FURNITURE_MAKING	Furniture Making	ANCIENT	28	9	242	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_WRITING	Writing	ANCIENT	28	11	242	15	4	8	2	13	8	2	6	0	1	0	2	0	12		0	0	0	Temple of Ptah; Temple of Toth	Temple of Osiris; Spy Network
+TECH_NGAIISM	Ngaiism	ANCIENT	28	13	242	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_NGAIISM	8	7	0		
+TECH_MATRIARCHY	Matriarchy	ANCIENT	28	15	242	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_ANDEANISM	Andeanism	ANCIENT	28	17	242	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_ANDEANISM	6	5	0		
+TECH_RESURRECTION	Resurrection	ANCIENT	28	19	242	2	0	0	1	0	0	0	0	0	0	0	2	0	0		0	0	1		National Belief (Resurrection)
+TECH_LOCKS	Locks	ANCIENT	29	1	274	3	1	1	0	2	1	0	1	0	0	0	1	0	0		0	0	0		
+TECH_BRONZE_WORKING	Bronze Working	ANCIENT	29	3	274	31	7	21	2	29	21	2	19	0	1	0	2	0	0		0	0	0	The Colossus; Nara's Giant Buddha	National Smelter - Tin; Tradition - Archery
+TECH_PLUMBING	Plumbing	ANCIENT	29	5	274	3	2	0	1	3	0	0	0	0	1	0	0	0	0		0	0	0		Department of Water
+TECH_GEARS	Gears	ANCIENT	29	7	274	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Antikythera Mechanism	
+TECH_CUISINE	Cuisine	ANCIENT	29	9	274	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MONOTHEISM	Monotheism	ANCIENT	29	11	274	3	0	3	0	3	3	2	1	0	0	0	0	0	0		0	0	0	Masada; Pergamon Altar	
+TECH_VETERINARY_MEDICINE	Veterinary Medicine	ANCIENT	29	13	274	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PATRIARCHY	Patriarchy	ANCIENT	29	15	274	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_MAGIC	Magic	ANCIENT	29	17	274	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SEAFARING	Seafaring	ANCIENT	30	1	309	9	4	5	0	9	5	1	4	0	0	0	0	0	0		0	0	0	The Great Lighthouse	
+TECH_BRASS_WORKING	Brass Working	ANCIENT	30	3	309	4	4	0	0	4	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CENTRAL_HEATING	Central Heating	ANCIENT	30	5	309	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_HYDRAULIC_MINING	Hydraulic Mining	ANCIENT	30	7	309	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Las Medulas	
+TECH_SCRIPTURES	Scriptures	ANCIENT	30	9	309	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ZOROASTRIANISM	Zoroastrianism	ANCIENT	30	13	309	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_ZOROASTRIANISM	11	8	0		
+TECH_KARMA	Karma	ANCIENT	30	15	309	2	0	0	1	0	0	0	0	0	0	0	2	0	0		0	0	1		National Belief (Karma)
+TECH_CANAANISM	Canaanism	ANCIENT	30	17	309	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_CANAANISM	4	3	0		
+TECH_ASTROLOGY	Astrology	ANCIENT	30	19	309	2	2	0	0	2	0	0	0	0	0	0	0	12	0		0	12	0		
+TECH_CLOUD_PATTERNS	Cloud Patterns	ANCIENT	31	1	348	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_LINGUISTICS	Linguistics	ANCIENT	31	3	348	2	0	2	0	2	2	0	2	0	0	0	0	0	0		0	0	0		
+TECH_GLASS_BLOWING	Glass Blowing	ANCIENT	31	5	348	3	2	1	0	3	1	1	0	0	0	0	0	1	0		0	1	0	Red and Black Ware Painter	
+TECH_HINDUISM	Hinduism	ANCIENT	31	7	348	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_HINDUISM	10	9	0		
+TECH_JUDAISM	Judaism	ANCIENT	31	9	348	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_JUDAISM	7	6	0		
+TECH_MONARCHY	Monarchy	ANCIENT	31	11	348	12	4	7	1	12	7	4	3	0	1	0	0	0	0		0	0	0	Abu Simbel; Cyrus Cylinder; Tomb of Cyrus; Terracotta Army	Treasury
+TECH_REINCARNATION	Reincarnation	ANCIENT	31	15	348	4	2	0	1	2	0	0	0	0	0	0	2	0	0		0	0	0		National Belief (Reincarnation)
+TECH_CLASSICAL_LIFESTYLE	Classical Lifestyle	CLASSICAL	32	11	401	4	0	0	0	0	0	0	0	0	0	0	4	0	12		0	12	0		
+TECH_SHIP_BUILDING	Ship Building	CLASSICAL	33	1	448	13	2	11	0	13	11	6	5	2	0	0	0	10	0		0	10	0	Freya Sanctuary; Heimdall Sanctuary; Loki Sanctuary; Thor Sanctuary; Astrological Influence of Aquarius; Astrological Influence of Capricorn	
+TECH_ARISTOCRACY	Aristocracy	CLASSICAL	33	3	448	1	0	1	0	1	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_MILITARY_TRAINING	Military Training	CLASSICAL	33	5	448	16	5	7	2	14	7	4	3	2	2	0	2	1	0		0	1	0	Sun Tzu's Art of War; Ekal Masharti; Astrological Influence of Cancer; Astrological Influence of Leo	Temple of Seth; Triumph Column
+TECH_IRON_WORKING	Iron Working	CLASSICAL	33	7	448	17	8	7	2	17	7	1	6	0	2	0	0	0	0		0	0	0	Terra Sigillata Workshop	National Smelter - Iron; National Smelter - Platinum
+TECH_MATHEMATICS	Mathematics	CLASSICAL	33	9	448	10	3	7	0	10	7	5	2	0	0	0	0	0	4		0	4	0	Archimede's Workshop; Tlaloc's Altar; Great Wall of China; Nazca Lines; Plato's Academy	
+TECH_CURRENCY	Currency	CLASSICAL	33	11	448	4	2	0	0	2	0	0	0	0	0	0	2	1	0		0	1	0		
+TECH_MAIL	Mail	CLASSICAL	33	13	448	2	1	0	1	2	0	0	0	0	1	0	0	0	0		0	0	0		National Courier System
+TECH_ALPHABET	Alphabet	CLASSICAL	33	15	448	2	0	1	0	1	1	0	1	0	0	0	1	0	0		0	0	0		
+TECH_RODNOVERA	Rodnovera	CLASSICAL	33	17	448	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_RODNOVERA	4	3	0		
+TECH_MEDITATION	Meditation	CLASSICAL	33	19	448	9	3	6	0	9	6	1	5	0	0	0	0	2	20		0	22	0	Famen Temple	
+TECH_ASATRU	Asatru	CLASSICAL	34	1	499	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_ASATRU	9	8	0		
+TECH_HORSE_BREEDING	Horse Breeding	CLASSICAL	34	3	499	8	0	8	0	8	8	2	6	2	0	0	0	0	0		0	0	0	Astrological Influence of Pisces; Astrological Influence of Sagittarius	
+TECH_ANCIENT_MACHINERY	Ancient Machinery	CLASSICAL	34	5	499	5	1	4	0	5	4	4	0	4	0	0	0	0	0		0	0	0	Astrological Influence of Gemini; Astrological Influence of Libra; Astrological Influence of Taurus; Astrological Influence of Virgo	
+TECH_ATHLETICS	Athletics	CLASSICAL	34	7	499	1	1	0	0	1	0	0	0	0	0	0	0	2	0		0	2	0		
+TECH_GEOMETRY	Geometry	CLASSICAL	34	9	499	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_ROAD_BUILDING	Road Building	CLASSICAL	34	11	499	3	2	1	0	3	1	1	0	0	0	0	0	9	0		0	9	0	Silk Road	
+TECH_CRYPTOGRAPHY	Cryptography	CLASSICAL	34	13	499	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_LITERATURE	Literature	CLASSICAL	34	15	499	13	2	6	3	11	6	3	3	0	3	0	2	0	0		0	0	0	Aesop's Fables; The Great Library; Ho Trai Library	National Archives; Heroic Epic; National Epic
+TECH_CODE_OF_LAWS	Code of Laws	CLASSICAL	34	17	499	15	5	4	1	9	4	3	1	3	0	0	6	0	0		0	0	0	EU Harvard University; EU University of Bologna; EU University of Salamanca	Achievement (Safety)
+TECH_BUDDHISM	Buddhism	CLASSICAL	34	19	499	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_BUDDHISM	8	7	0		
+TECH_MOUNTED_ARCHERY	Mounted Archery	CLASSICAL	35	1	554	7	0	7	0	7	7	0	7	0	0	0	0	0	0		0	0	0		
+TECH_STIRRUP	Stirrup	CLASSICAL	35	3	554	4	1	3	0	4	3	0	3	0	0	0	0	0	0		0	0	0		
+TECH_COMBAT_SPORTS	Combat Sports	CLASSICAL	35	5	554	4	3	0	1	4	0	0	0	0	1	0	0	2	0		0	2	0		Statue of Champion
+TECH_HELLENISM	Hellenism	CLASSICAL	35	7	554	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_HELLENISM	9	8	0		
+TECH_CALENDAR	Calendar	CLASSICAL	35	9	554	6	0	5	1	6	5	5	0	0	1	0	0	2	0		0	2	0	Temple of Ah Cacao; Pyramid of the Moon; Pyramid of the Sun; Mausoleum of Maussollos; Pyramid of the Magician	Royal Tomb
+TECH_CITY_PLANNING	City Planning	CLASSICAL	35	11	554	9	5	2	1	8	2	2	0	0	1	0	1	0	0		0	0	0	Phidias Statue Workshop; Great Zimbabwe	Forbidden Palace
+TECH_CONSTRUCTION	Construction	CLASSICAL	35	13	554	6	1	5	0	6	5	4	1	0	0	0	0	4	0		0	4	0	Flavian Amphitheatre; Hadrian's Wall; Olympic Games; Solomon's Temple	
+TECH_LAW_ENFORCEMENT	Law Enforcement	CLASSICAL	35	15	554	3	1	2	0	3	2	2	0	2	0	0	0	0	0		0	0	0	Astrological Influence of Aries; Astrological Influence of Scorpio	
+TECH_DIPLOMACY	Diplomacy	CLASSICAL	35	17	554	3	2	1	0	3	1	1	0	0	0	0	0	0	0		0	0	0	Temple of Artemis	
+TECH_DEMOCRACY	Democracy	CLASSICAL	35	19	554	5	4	1	0	5	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_NAGHUALISM	Naghualism	CLASSICAL	36	3	614	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_NAGHUALISM	9	8	0		
+TECH_SPICE_TRADE	Spice Trade	CLASSICAL	36	5	614	32	29	3	0	32	3	0	3	0	0	0	0	0	0		0	0	0		
+TECH_CALLIGRAPHY	Calligraphy	CLASSICAL	36	9	614	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ANCIENT_BALLISTICS	Ancient Ballistics	CLASSICAL	36	13	614	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_CONCRETE	Concrete	CLASSICAL	36	15	614	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ANCIENT_MEDICINE	Ancient Medicine	CLASSICAL	36	17	614	7	2	2	2	5	2	1	1	0	1	0	2	0	0		0	0	0	Hippocratic Oath	Foundling Hospital; Achievement (Medical)
+TECH_MERITOCRACY	Meritocracy	CLASSICAL	36	19	614	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_DRUG_TRADE	Drug Trade	CLASSICAL	37	5	679	10	10	0	0	10	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CANAL_SYSTEMS	Canal Systems	CLASSICAL	37	11	679	9	4	5	0	9	5	3	2	0	0	0	0	2	0		0	2	0	Baray; Hammam; Pont du Gard	
+TECH_SIEGE_WARFARE	Siege Warfare	CLASSICAL	37	13	679	9	3	6	0	9	6	0	6	0	0	0	0	1	0		0	1	0		
+TECH_WATERPROOF_CONCRETE	Waterproof Concrete	CLASSICAL	37	15	679	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PHILOSOPHY	Philosophy	CLASSICAL	37	17	679	3	1	2	0	3	2	1	1	0	0	0	0	0	0		0	0	0	Angkor Wat	
+TECH_CONFUCIANISM	Confucianism	CLASSICAL	37	19	679	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_CONFUCIANISM	6	5	0		
+TECH_AESTHETICS	Aesthetics	CLASSICAL	38	7	749	28	9	16	1	25	16	12	4	0	0	0	3	1	0		0	1	0	Akshardham; Behistun Inscription; Bezeklik Caves; The Erechtheum; The Ishtar Gate; Itsukushima Shrine; Kotoku-in; Meenakshi Temple; The Necromanteion; The Parthenon; Shwedagon Paya; Tumen Amugulang Palace	Tradition - Aesthetic Appreciation
+TECH_INSURANCE	Insurance	CLASSICAL	38	9	749	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_TAOISM	Taoism	CLASSICAL	38	15	749	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_TAOISM	7	6	0		
+TECH_JAINISM	Jainism	CLASSICAL	39	3	824	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_JAINISM	4	3	0		
+TECH_DRAMA	Drama	CLASSICAL	39	5	824	4	3	1	0	4	1	1	0	0	0	0	0	0	0		0	0	0	Theatre of Dionysus	
+TECH_FLORISTRY	Floristry	CLASSICAL	39	7	824	20	20	0	0	20	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MOSAIC_WORKING	Mosaic Working	CLASSICAL	39	9	824	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SANITATION	Sanitation	CLASSICAL	39	11	824	17	7	1	0	8	1	1	0	0	0	0	9	0	0		0	0	0	Pir-e Naraki	
+TECH_MACHINERY	Machinery	CLASSICAL	39	13	824	10	10	0	0	10	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_WEATHER_LORE	Weather Lore	CLASSICAL	39	19	824	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MUSICAL_NOTATION	Musical Notation	CLASSICAL	40	3	904	5	3	2	0	5	2	0	2	0	0	0	0	0	19		0	19	0		
+TECH_POETRY	Poetry	CLASSICAL	40	5	904	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PAVED_ROADS	Paved Roads	CLASSICAL	40	9	904	2	1	1	0	2	1	1	0	0	0	0	0	0	0		0	0	0	Via Appia	
+TECH_WATERWHEELS	Waterwheels	CLASSICAL	40	13	904	6	3	3	0	6	3	3	0	0	0	0	0	0	0		0	0	0	Hierapolis Sawmill; Su Song's Workshop; Wang Zhen's Workshop	
+TECH_GEOCENTRISM	Geocentrism	CLASSICAL	40	19	904	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Almagest	
+TECH_MEDIEVAL_LIFESTYLE	Medieval Lifestyle	MEDIEVAL	41	9	1040	4	0	0	0	0	0	0	0	0	0	0	4	0	0		0	0	1		
+TECH_THEOLOGY	Theology	MEDIEVAL	42	1	1132	15	2	13	0	15	13	4	9	0	0	0	0	1	0		0	1	0	El Camino de Santiago; Hagia Sophia; House of Wisdom; Holy See Library	
+TECH_ENGINEERING	Engineering	MEDIEVAL	42	7	1132	16	10	6	0	16	6	4	2	0	0	0	0	1	0		0	1	0	Edinburgh Castle; Six Harmonies Pagoda; Krak des Chevaliers; Muiderslot Castle	
+TECH_CIVIL_SERVICE	Civil Service	MEDIEVAL	42	9	1132	10	4	4	1	9	4	0	4	0	1	0	1	0	0		0	0	0		Guild (Servants)
+TECH_FIRE_BRIGADES	Fire Brigades	MEDIEVAL	42	11	1132	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SMITHING	Smithing	MEDIEVAL	42	13	1132	6	1	4	1	6	4	0	4	0	1	0	0	0	0		0	0	0		Guild (Blacksmiths)
+TECH_VASSALAGE	Vassalage	MEDIEVAL	42	17	1132	2	0	2	0	2	2	1	1	0	0	0	0	0	0		0	0	0	Himeji Samurai Castle	
+TECH_FUNDAMENTALISM	Fundamentalism	MEDIEVAL	43	1	1230	4	0	3	0	3	3	3	0	0	0	0	1	0	0		0	0	0	Alamut; King's Crusade; Hellsmouth Sanctuary	
+TECH_PAPACY	Papacy	MEDIEVAL	43	3	1230	2	0	2	0	2	2	2	0	0	0	0	0	0	0		0	0	0	Aachen Cathedral; Apostolic Palace	
+TECH_CHRISTIANITY	Christianity	MEDIEVAL	43	5	1230	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_CHRISTIANITY	9	8	0		
+TECH_SURVEYING	Surveying	MEDIEVAL	43	9	1230	10	1	0	2	3	0	0	0	0	2	0	7	0	0		0	0	0		Guild (Carpenters); Guild (Woodcutters)
+TECH_EXECUTIONS	Executions	MEDIEVAL	43	11	1230	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_RUDDER	Rudder	MEDIEVAL	43	13	1230	2	0	1	1	2	1	0	1	0	1	0	0	0	0		0	0	0		Guild (Fishmongers)
+TECH_FEUDALISM	Feudalism	MEDIEVAL	43	17	1230	17	5	11	0	16	11	4	7	0	0	0	1	0	0		0	0	0	Changdeokgung; Matsumoto Castle; Seti Pir; Topkapi Palace	
+TECH_ISLAM	Islam	MEDIEVAL	44	1	1334	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_ISLAM	10	8	0		
+TECH_VOODOO	Voodoo	MEDIEVAL	44	3	1334	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_VOODOO	5	4	0		
+TECH_ALCHEMY	Alchemy	MEDIEVAL	44	7	1334	10	5	4	1	10	4	3	1	3	1	0	0	1	0		0	1	0	DW - Champagne; DW - Vintage Red; DW - Vintage White	Guild (Apothecaries)
+TECH_ARCHITECTURE	Architecture	MEDIEVAL	44	11	1334	5	0	4	1	5	4	3	1	0	1	0	0	0	0		0	0	0	Leaning Tower of Pisa; Porcelain Tower; Saint Mark's Basilica	Guild (Masons)
+TECH_WINDMILLS	Windmills	MEDIEVAL	44	15	1334	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CROP_ROTATION	Crop Rotation	MEDIEVAL	44	17	1334	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_YEOMANRY	Yeomanry	MEDIEVAL	44	19	1334	4	2	2	0	4	2	0	2	0	0	0	0	0	0		0	0	0		
+TECH_RAT_CATCHING	Rat Catching	MEDIEVAL	45	3	1445	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_STAINED_GLASS	Stained Glass	MEDIEVAL	45	9	1445	4	1	1	2	4	1	1	0	0	2	0	0	0	0		0	0	0	Notre Dame	Guild (Glassblowers); Guild (Potters)
+TECH_OPTICS	Optics	MEDIEVAL	45	11	1445	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_GUILDS	Guilds	MEDIEVAL	45	13	1445	13	11	2	0	13	2	1	1	0	0	0	0	0	21		0	21	0	Piazza San Marco	
+TECH_AGRICULTURAL_TOOLS	Agricultural Tools	MEDIEVAL	45	15	1445	7	4	0	3	7	0	0	0	0	3	0	0	0	0		0	0	0		Guild (Bakers); Guild (Grocers); Guild (Victuallers)
+TECH_USURY	Usury	MEDIEVAL	45	17	1445	12	6	1	1	8	1	0	1	0	1	0	4	0	0		0	0	0		Guild (Merchants)
+TECH_HERALDRY	Heraldry	MEDIEVAL	45	19	1445	11	0	9	2	11	9	0	9	0	2	0	0	0	0		0	0	0		Guild (Drapers); Guild (Tailors)
+TECH_PLAGUE_MEDICINE	Plague Medicine	MEDIEVAL	46	3	1563	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_INVENTION	Invention	MEDIEVAL	46	5	1563	7	3	3	1	7	3	1	2	0	1	0	0	0	0		0	0	0	Leonardo's Workshop	Guild (Artisans)
+TECH_COMMERCIAL_WHALING	Commercial Whaling	MEDIEVAL	46	11	1563	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PAPER	Paper	MEDIEVAL	46	13	1563	4	2	1	1	4	1	1	0	0	1	0	0	0	0		0	0	0	University of Sankore	Guild (Printers)
+TECH_MARTIAL_ARTS	Martial Arts	MEDIEVAL	46	17	1563	4	2	2	0	4	2	2	0	0	0	0	0	0	0		0	0	0	Shaolin Temple; Hawaiian Surfboard Carver	
+TECH_ARMOR_CRAFTING	Armor Crafting	MEDIEVAL	46	19	1563	9	0	9	0	9	9	0	9	0	0	0	0	0	0		0	0	0		
+TECH_CLOCKWORKS	Clockworks	MEDIEVAL	47	1	1688	3	2	1	0	3	1	1	0	0	0	0	0	0	0		0	0	0	Big Ben	
+TECH_ARMORED_CAVALRY	Armored Cavalry	MEDIEVAL	47	3	1688	9	0	8	1	9	8	0	8	0	1	0	0	0	0		0	0	0		Guild (Hostlers)
+TECH_TORTURE	Torture	MEDIEVAL	47	7	1688	9	9	0	0	9	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PERSPECTIVE	Perspective	MEDIEVAL	47	11	1688	2	1	1	0	2	1	1	0	0	0	0	0	0	0		0	0	0	Sistine Chapel	
+TECH_CARTOGRAPHY	Cartography	MEDIEVAL	47	13	1688	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CHARTERS	Charters	MEDIEVAL	47	15	1688	2	0	2	0	2	2	2	0	0	0	0	0	0	0		0	0	0	Scarborough Fair; Troyes Trade Fair	
+TECH_CRUCIBLE_STEEL	Crucible Steel	MEDIEVAL	47	19	1688	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CHIVALRY	Chivalry	MEDIEVAL	48	3	1820	3	0	3	0	3	3	1	2	0	0	0	0	0	0		0	0	0	Blarney Castle	
+TECH_MOUNTAINEERING	Mountaineering	MEDIEVAL	48	5	1820	2	1	1	0	2	1	1	0	0	0	0	0	0	0		0	0	0	Machu Picchu	
+TECH_WARRANTS_AND_DECREES	Warrants and Decrees	MEDIEVAL	48	7	1820	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_EDUCATION	Education	MEDIEVAL	48	9	1820	13	2	10	0	12	10	6	4	0	0	0	1	0	15		0	15	0	Blue Mosque; Dosan Seowon; Salon; The Brihadeeswarar Temple; Palace of Potala; Sultan Qaboos Grand Mosque	
+TECH_PARLIAMENTS	Parliaments	MEDIEVAL	48	15	1820	6	6	0	0	6	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_BANKING	Banking	MEDIEVAL	48	17	1820	8	1	3	2	6	3	3	0	3	2	0	2	0	0		0	0	0	EU Oxford University; EU University of Edinburgh; EU University of Murcia	Guild (Goldsmiths); National Mint
+TECH_COAL_MINING	Coal Mining	MEDIEVAL	48	19	1820	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CLOCKPUNK	Clockpunk	MEDIEVAL	49	1	1960	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_TOURNAMENTS	Tournaments	MEDIEVAL	49	3	1960	3	1	1	1	3	1	1	0	0	1	0	0	0	0		0	0	0	Field of the Cloth of Gold	King's Tournament
+TECH_COMPASS	Compass	MEDIEVAL	49	5	1960	3	1	2	0	3	2	1	1	0	0	0	0	0	0		0	0	0	Marco Polo's Embassy	
+TECH_ACOUSTICS	Acoustics	MEDIEVAL	49	7	1960	2	1	1	0	2	1	1	0	0	0	0	0	0	0		0	0	0	J.S. Bach's Cathedral	
+TECH_ANATOMY	Anatomy	MEDIEVAL	49	9	1960	5	2	3	0	5	3	3	0	3	0	0	0	0	0		0	0	0	EU Montpellier University; EU University of Barcelona; EU University of Coimbra	
+TECH_ALGEBRA	Algebra	MEDIEVAL	49	11	1960	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Great Mosque of Djenné	
+TECH_RENAISSANCE_LIFESTYLE	Renaissance Lifestyle	RENAISSANCE	50	9	2208	4	0	0	0	0	0	0	0	0	0	0	4	0	0		0	0	1		
+TECH_PRINTING_PRESS	Printing Press	RENAISSANCE	51	5	2364	6	5	1	0	6	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_GUNPOWDER	Gunpowder	RENAISSANCE	51	7	2364	14	8	5	0	13	5	1	4	0	0	0	1	0	0		0	0	0	Venetian Arsenal	
+TECH_HUMANISM	Humanism	RENAISSANCE	51	9	2364	5	2	3	0	5	3	2	1	0	0	0	0	0	0		0	0	0	Palace of Beaulieu; Nonsuch Palace	
+TECH_ASTROLABE	Astrolabe	RENAISSANCE	51	15	2364	3	1	2	0	3	2	1	1	0	0	0	0	0	0		0	0	0	Zheng He's Voyage	
+TECH_OIL_PAINTING	Oil Painting	RENAISSANCE	51	17	2364	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_LEADERSHIP	Leadership	RENAISSANCE	52	3	2528	3	2	1	0	3	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_MATCHLOCK	Matchlock	RENAISSANCE	52	5	2528	9	3	5	0	8	5	0	5	0	0	0	1	0	0		0	0	0		
+TECH_METALLURGY	Metallurgy	RENAISSANCE	52	7	2528	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_POLITICAL_PHILOSOPHY	Political Philosophy	RENAISSANCE	52	9	2528	7	2	0	2	4	0	0	0	0	2	0	3	0	0		0	0	0		House of Parliament; Spy Training Facility
+TECH_SIKHISM	Sikhism	RENAISSANCE	52	11	2528	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_SIKHISM	3	2	0		
+TECH_ASTRONOMY	Astronomy	RENAISSANCE	52	15	2528	3	1	2	0	3	2	1	1	0	0	0	0	1	0		0	1	0	Copernicus' Observatory	
+TECH_FREE_ARTISTRY	Free Artistry	RENAISSANCE	52	17	2528	10	4	5	1	10	5	5	0	3	1	0	0	0	0		0	0	0	Globe Theatre; Ming Vase Workshop; EU Jagiellonian University; EU Sorbonne University; EU University of Basel	Guild (Artists)
+TECH_BATTLEFIELD_MEDICINE	Battlefield Medicine	RENAISSANCE	53	1	2701	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_DUELING	Dueling	RENAISSANCE	53	3	2701	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_NAVAL_CANNON	Naval Cannon	RENAISSANCE	53	7	2701	3	1	2	0	3	2	1	1	0	0	0	0	0	0		0	0	0	East India Company	
+TECH_DIVINE_RIGHT	Divine Right	RENAISSANCE	53	9	2701	7	0	7	0	7	7	7	0	0	0	0	0	0	0		0	0	0	Alhambra; Capuchin Crypt; Great Mosque of Desert; El Escorial; Spiral Minaret; Temple of Heaven; Versailles	
+TECH_JURISPRUDENCE	Jurisprudence	RENAISSANCE	53	11	2701	6	1	0	2	3	0	0	0	0	2	0	3	0	0		0	0	0		District Courthouse; Supreme Court
+TECH_NAVIGATION	Navigation	RENAISSANCE	53	13	2701	5	0	5	0	5	5	1	4	0	0	0	0	0	0		0	0	0	Magellan's Voyage	
+TECH_COLONIALISM	Colonialism	RENAISSANCE	53	15	2701	5	0	5	0	5	5	0	5	0	0	0	0	0	0		0	0	0		
+TECH_WEATHER_FORECASTING	Weather Forecasting	RENAISSANCE	53	17	2701	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_LEAD_GLASS	Lead Glass	RENAISSANCE	53	19	2701	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Murano Glassmakers	
+TECH_TEAM_SPORTS	Team Sports	RENAISSANCE	54	3	2883	6	6	0	0	6	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_FLINTLOCK	Flintlock	RENAISSANCE	54	5	2883	12	2	10	0	12	10	0	10	0	0	0	0	0	0		0	0	0		
+TECH_CRITICAL_THOUGHT	Critical Thought	RENAISSANCE	54	9	2883	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_HELIOCENTRISM	Heliocentrism	RENAISSANCE	54	11	2883	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Rudolphine	
+TECH_MERCANTILISM	Mercantilism	RENAISSANCE	54	13	2883	4	1	0	1	2	0	0	0	0	1	0	2	0	0		0	0	0		Central Bank
+TECH_CORPORATION	Corporation	RENAISSANCE	54	15	2883	3	2	0	0	2	0	0	0	0	0	0	1	0	45		0	22	0		
+TECH_CAVALRY_TACTICS	Cavalry Tactics	RENAISSANCE	55	1	3074	4	3	1	0	4	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_NAVAL_TACTICS	Naval Tactics	RENAISSANCE	55	3	3074	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SOCIAL_CONTRACT	Social Contract	RENAISSANCE	55	9	3074	7	4	1	1	6	1	0	1	0	1	0	1	0	0		0	0	0		Capital Administration
+TECH_SCIENTIFIC_METHOD	Scientific Method	RENAISSANCE	55	11	3074	4	1	2	1	4	2	2	0	0	1	0	0	0	0		0	0	0	Louvre Museum; Smithsonian Institution	National Science Foundation
+TECH_PATENT_RIGHTS	Patent Rights	RENAISSANCE	55	13	3074	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_STOCK_BROKERING	Stock Brokering	RENAISSANCE	55	15	3074	4	2	1	0	3	1	1	0	0	0	0	1	0	0		0	0	0	Wall Street	
+TECH_EXPLOSIVES	Explosives	RENAISSANCE	56	5	3274	2	1	1	0	2	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_ENLIGHTENMENT	Enlightenment	RENAISSANCE	56	9	3274	1	0	1	0	1	1	0	1	0	0	0	0	0	0		0	0	0		
+TECH_CHEMISTRY	Chemistry	RENAISSANCE	56	11	3274	7	5	1	1	7	1	1	0	0	1	0	0	0	0		0	0	0	Periodic Table of Elements	Bureau of Farm Management
+TECH_CALCULUS	Calculus	RENAISSANCE	56	13	3274	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Kerala School of Mathematics	
+TECH_MICROBIOLOGY	Microbiology	RENAISSANCE	56	15	3274	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MINE_WARFARE	Mine Warfare	RENAISSANCE	57	1	3484	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_BIOLOGY	Biology	RENAISSANCE	57	5	3484	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_LIBERALISM	Liberalism	RENAISSANCE	57	9	3484	2	0	0	2	1	0	0	0	0	1	0	1	0	0		0	0	0		National Library Service; Universal Health Care
+TECH_GEOLOGY	Geology	RENAISSANCE	57	11	3484	6	6	0	0	6	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PHYSICS	Physics	RENAISSANCE	57	13	3484	4	3	1	0	4	1	1	0	0	0	0	0	0	0		0	0	0	Isaac Newton's College	
+TECH_ELIXIRS_AND_TONICS	Elixirs and Tonics	RENAISSANCE	58	1	3704	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ZOOLOGY	Zoology	RENAISSANCE	58	3	3704	16	14	1	1	16	1	1	0	0	1	0	0	0	0		0	0	0	International Dog Show	National Zoo
+TECH_BOTANY	Botany	RENAISSANCE	58	5	3704	2	1	0	1	2	0	0	0	0	1	0	0	0	0		0	0	0		Botanical Gardens
+TECH_ECONOMICS	Economics	RENAISSANCE	58	7	3704	9	6	3	0	9	3	2	1	0	0	0	0	0	0		0	0	0	Adam Smith's Trading Company; Feitoria	
+TECH_CONSTITUTION	Constitution	RENAISSANCE	58	9	3704	7	1	3	1	5	3	0	3	0	1	0	2	0	0		0	0	0		Maximum Security Prison
+TECH_ARCHEOLOGY	Archeology	RENAISSANCE	58	11	3704	4	3	1	0	4	1	1	0	0	0	0	0	0	0		0	0	0	Rosetta Stone	
+TECH_RIFLING	Rifling	RENAISSANCE	58	15	3704	8	0	8	0	8	8	0	8	0	0	0	0	0	0		0	0	0		
+TECH_SEXTANT	Sextant	RENAISSANCE	58	17	3704	2	1	1	0	2	1	1	0	0	0	0	0	0	0		0	0	0	Bell Rock Lighthouse	
+TECH_PALEONTOLOGY	Paleontology	RENAISSANCE	59	3	3934	16	15	1	0	16	1	1	0	0	0	0	0	0	0		0	0	0	La Brea Tar Pits	
+TECH_REPLACEABLE_PARTS	Replaceable Parts	RENAISSANCE	59	7	3934	4	4	0	0	4	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_NATIONALISM	Nationalism	RENAISSANCE	59	9	3934	9	1	7	0	8	7	4	3	0	0	0	1	0	0		0	0	0	Alamo; Hermitage; Taj Mahal; Westminster Abbey	
+TECH_HOT_AIR_BALLOON	Hot Air Balloon	RENAISSANCE	59	13	3934	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_REPRESENTATIVE_DEMOCRACY	Representative Democracy	RENAISSANCE	60	9	4174	6	2	4	0	6	4	3	1	0	0	0	0	0	0		0	0	0	Human Rights Declaration; Independence Hall; Statue of Liberty	
+TECH_MILITARY_TRADITION	Military Tradition	RENAISSANCE	60	11	4174	11	3	7	0	10	7	4	3	2	0	0	1	0	0		0	0	0	Brandenburg Gate; Fort Knox; MA Evelpidon Military Academy; MA West Point	
+TECH_GRAND_WAR	Grand War	RENAISSANCE	60	15	4174	3	0	3	0	3	3	3	0	2	0	0	0	0	0		0	0	0	Congress of Vienna; MA Imperial Naval Academy; MA Republic Naval Academy	
+TECH_INDUSTRIAL_LIFESTYLE	Industrial Lifestyle	INDUSTRIAL	61	9	4925	4	0	0	0	0	0	0	0	0	0	0	4	0	0		0	0	1		
+TECH_PHOTOGRAPHY	Photography	INDUSTRIAL	62	1	5187	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MARINE_BIOLOGY	Marine Biology	INDUSTRIAL	62	3	5187	8	7	0	1	8	0	0	0	0	1	0	0	0	0		0	0	0		National Aquarium
+TECH_DEPUTIZATION	Deputization	INDUSTRIAL	62	5	5187	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_STEAM_POWER	Steam Power	INDUSTRIAL	62	9	5187	13	8	4	1	13	4	1	3	0	1	0	0	0	0		0	0	0	Ellis Island	Dutch Dike
+TECH_BAHAI	Baha'i	INDUSTRIAL	62	13	5187	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_BAHAI	5	4	0		
+TECH_MILITARY_SCIENCE	Military Science	INDUSTRIAL	62	15	5187	3	0	3	0	3	3	1	2	0	0	0	0	0	0		0	0	0	Arc de Triomphe	
+TECH_ROMANTICISM	Romanticism	INDUSTRIAL	62	17	5187	3	2	1	0	3	1	1	0	0	0	0	0	0	0		0	0	0	Neuschwanstein	
+TECH_STATISTICS	Statistics	INDUSTRIAL	62	19	5187	4	2	1	1	4	1	1	0	0	1	0	0	0	0		0	0	0	Metric System	National Census
+TECH_JOURNALISM	Journalism	INDUSTRIAL	63	1	5460	1	1	0	0	1	0	0	0	0	0	0	0	2	0		0	2	0		
+TECH_EMANCIPATION	Emancipation	INDUSTRIAL	63	5	5460	3	0	0	1	1	0	0	0	0	1	0	2	0	0		0	0	0		Emancipation Proclamation
+TECH_FOOD_PRESERVATION	Food Preservation	INDUSTRIAL	63	11	5460	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_STEAMPUNK	Steampunk	INDUSTRIAL	63	13	5460	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_SCREW_PROPELLER	Screw Propeller	INDUSTRIAL	63	15	5460	1	1	0	0	1	0	0	0	0	0	0	0	2	0		0	1	0		
+TECH_THERMODYNAMICS	Thermodynamics	INDUSTRIAL	63	17	5460	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_RAILROAD	Railroad	INDUSTRIAL	63	19	5460	12	4	6	2	11	5	2	3	0	2	0	1	0	0		0	0	0	Golden Spike; Orient Express; HQ - Mining Inc	Grand Central Station; National Railroad Museum
+TECH_WILDLIFE_CONSERVATION	Wildlife Conservation	INDUSTRIAL	64	3	5745	9	6	0	2	7	0	0	0	0	1	0	2	0	0		0	0	0		National Park; Achievement (Environmental)
+TECH_GAS_LIGHTING	Gas Lighting	INDUSTRIAL	64	7	5745	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MACHINE_TOOLS	Machine Tools	INDUSTRIAL	64	9	5745	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_BALLOON_WARFARE	Balloon	INDUSTRIAL	64	15	5745	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ORGANIC_CHEMISTRY	Organic Chemistry	INDUSTRIAL	64	17	5745	3	2	1	0	2	0	0	0	0	0	0	1	1	0		0	1	0	HQ - Standard Ethanol	
+TECH_TELEGRAPH	Telegraph	INDUSTRIAL	65	1	6042	3	2	1	0	3	1	1	0	0	0	0	0	0	0		0	0	0	Morse Code	
+TECH_FIREFIGHTING	Firefighting	INDUSTRIAL	65	5	6042	1	0	0	1	1	0	0	0	0	1	0	0	1	0		0	1	0		National Fire Service
+TECH_ASSEMBLY_LINE	Assembly Line	INDUSTRIAL	65	11	6042	41	40	1	0	40	0	0	0	0	0	0	1	1	0		0	1	0	HQ - Emperors Clothing	
+TECH_REFINING	Refining	INDUSTRIAL	65	19	6042	7	5	2	0	7	2	0	2	0	0	0	0	1	0		0	1	0		
+TECH_METEOROLOGY	Meteorology	INDUSTRIAL	66	1	6351	1	1	0	0	1	0	0	0	0	0	0	0	1	0		0	1	0		
+TECH_MODERN_SANITATION	Modern Sanitation	INDUSTRIAL	66	3	6351	6	5	0	0	5	0	0	0	0	0	0	1	0	0		0	0	0		
+TECH_AGRICULTURAL_ENGINEERING	Agricultural Engineering	INDUSTRIAL	66	5	6351	4	4	0	0	4	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_NITROGLYCERIN	Nitroglycerin	INDUSTRIAL	66	7	6351	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_STEEL	Steel	INDUSTRIAL	66	11	6351	4	2	1	1	4	1	0	1	0	1	0	0	0	0		0	0	0		Ironworks
+TECH_MARXISM	Marxism	INDUSTRIAL	66	15	6351	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_POLYMERIZATION	Polymerization	INDUSTRIAL	66	17	6351	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_COMBUSTION	Combustion	INDUSTRIAL	66	19	6351	2	1	1	0	1	0	0	0	0	0	0	1	2	0		0	2	0	HQ - Creative Constructions	
+TECH_MEDICINE	Medicine	INDUSTRIAL	67	1	6673	8	5	2	1	7	1	1	0	0	1	0	1	0	0		0	0	0	Pere Lachaise Cemetery; HQ - Sid's Sushi Co	Red Cross
+TECH_MORMON	Mormon	INDUSTRIAL	67	3	6673	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_MORMON	4	3	0		
+TECH_BARBED_WIRE	Barbed Wire	INDUSTRIAL	67	5	6673	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_LAWN_SPORTS	Lawn Sports	INDUSTRIAL	67	7	6673	7	6	1	0	7	1	1	0	0	0	0	0	3	0		0	3	0	Kentucky Derby	
+TECH_ELECTRICITY	Electricity	INDUSTRIAL	67	9	6673	10	9	0	1	10	0	0	0	0	1	0	0	1	0		0	1	0		Department of Energy
+TECH_BICYCLES	Bicycles	INDUSTRIAL	67	11	6673	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SEMI_AUTOMATIC_WEAPONS	Semi-Automatic Weapons	INDUSTRIAL	67	13	6673	1	0	0	0	0	0	0	0	0	0	0	1	1	0		0	1	0		
+TECH_LABOR_UNIONS	Labor Unions	INDUSTRIAL	67	15	6673	8	2	1	1	4	1	1	0	0	1	0	4	0	0		0	0	0	Yasnaya Polyana	Labor Union
+TECH_REALISM	Realism	INDUSTRIAL	67	17	6673	5	1	3	1	5	3	3	0	0	1	0	0	0	0		0	0	0	Bayreuth Festspielhaus; Bolshoi; Sydney Opera House	Modern Art Theatre
+TECH_WATER_SPORTS	Water Sports	INDUSTRIAL	67	19	6673	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CRIMINOLOGY	Criminology	INDUSTRIAL	68	1	7008	14	7	2	2	10	2	2	0	0	1	0	4	1	0		0	1	0	Alcatraz; 221B Baker Street	Police Academy; Scotland Yard
+TECH_ANTIBIOTICS	Antibiotics	INDUSTRIAL	68	3	7008	3	2	1	0	3	1	1	0	0	0	0	0	0	0		0	0	0	Penicillin	
+TECH_INCANDESCENT_LIGHTING	Incandescent Lighting	INDUSTRIAL	68	5	7008	5	3	2	0	5	2	2	0	0	0	0	0	0	0		0	0	0	Broadway; Edison's Workshop	
+TECH_REFRIGERATION	Refrigeration	INDUSTRIAL	68	7	7008	22	17	5	0	18	1	1	0	0	0	0	4	0	0		0	0	0	Tsukiji Fish Market; HQ - Cereal Mills; HQ - Burgerworld; HQ - Big McDowells; HQ - Mobby Meats International	
+TECH_TELEPHONE	Telephone	INDUSTRIAL	68	9	7008	10	4	0	0	4	0	0	0	0	0	0	6	3	0		0	0	0		
+TECH_CIVIL_ENGINEERING	Civil Engineering	INDUSTRIAL	68	11	7008	18	9	4	0	10	1	1	0	0	0	0	8	5	0		0	5	0	Gateway Arch; HQ - Bullseye; HQ - East West Traders; HQ - MallWart	
+TECH_HYDROELECTRICITY	Hydroelectricity	INDUSTRIAL	68	13	7008	3	1	1	0	2	1	1	0	0	0	0	1	0	0		0	0	0	Three Gorges Dam	
+TECH_IMPERIALISM	Imperialism	INDUSTRIAL	68	15	7008	6	0	6	0	6	6	5	1	0	0	0	0	0	0		0	0	0	Crystal Palace; Helsinki Cathedral; Pearl Harbor; Reichstag; Scapa Flow	
+TECH_WOMENS_SUFFRAGE	Women's Suffrage	INDUSTRIAL	68	17	7008	8	2	1	0	3	1	1	0	0	0	0	5	0	0		0	0	0	Women's Suffrage	
+TECH_IMPRESSIONISM	Impressionism	INDUSTRIAL	68	19	7008	2	1	1	0	2	1	1	0	0	0	0	0	0	0		0	0	0	Giverny	
+TECH_PSYCHOLOGY	Psychology	INDUSTRIAL	69	1	7356	6	6	0	0	6	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MOTION_PICTURES	Motion Pictures	INDUSTRIAL	69	3	7356	9	4	4	1	7	2	2	0	0	1	0	2	1	0		0	1	0	Grauman's Chinese Theatre; Hollywood; HQ - Civilized Jewelers Inc; HQ - Red Curtains	Movie Studio
+TECH_MOTORIZED_TRANSPORTATION	Motorized Transportation	INDUSTRIAL	69	5	7356	31	21	2	2	25	2	2	0	0	2	0	6	1	0		0	1	0	Golden Gate Bridge; River Rouge Complex	Department of Motor Vehicles; Garbage Collection Agency
+TECH_MANAGEMENT	Management	INDUSTRIAL	69	11	7356	5	4	0	1	5	0	0	0	0	1	0	0	0	0		0	0	0		Time Zones
+TECH_GYROCOMPASS	Gyrocompass	INDUSTRIAL	69	13	7356	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_ARTILLERY	Artillery	INDUSTRIAL	69	15	7356	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_FOREIGN_POLICY	Foreign Policy	INDUSTRIAL	69	17	7356	2	0	0	1	1	0	0	0	0	1	0	1	0	0		0	0	0		Department of Foreign Policy
+TECH_CUBISM	Cubism	INDUSTRIAL	70	1	7718	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_ANIMATION	Animation	INDUSTRIAL	70	3	7718	3	1	1	0	2	1	1	0	0	0	0	1	2	0		0	2	0	Disneyland	
+TECH_MOTORSPORTS	Motorsports	INDUSTRIAL	70	5	7718	3	2	1	0	3	1	1	0	0	0	0	0	0	0		0	0	0	Bonneville Speedway	
+TECH_MASS_TRANSIT	Mass Transit	INDUSTRIAL	70	7	7718	5	4	1	0	4	0	0	0	0	0	0	1	0	0		0	0	0	HQ - MoonBean Coffee	
+TECH_RADIO	Radio	INDUSTRIAL	70	9	7718	7	3	3	1	7	3	3	0	0	1	0	0	0	0		0	0	0	Cristo Redentor; Eiffel Tower; Lotus Temple	National Weather Service
+TECH_COMPULSORY_EDUCATION	Compulsory Education	INDUSTRIAL	70	11	7718	11	8	0	1	9	0	0	0	0	1	0	2	0	0		0	0	0		Department of Education
+TECH_EXPRESSIONISM	Expressionism	INDUSTRIAL	70	19	7718	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Chilehaus	
+TECH_ATOMIC_LIFESTYLE	Atomic Lifestyle	ATOMIC	71	9	9094	3	0	0	0	0	0	0	0	0	0	0	3	0	0		0	0	1		
+TECH_CAO_DAI	Cao Dai	ATOMIC	72	1	9484	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_CAO_DAI	4	3	0		
+TECH_ABSTRACT_MATHEMATICS	Abstract Mathematics	ATOMIC	72	3	9484	3	0	3	0	3	3	3	0	0	0	0	0	0	0		0	0	0	Fermat's Last Theorem; Gödel's Incompleteness Theorems; Hilbert's Problems	
+TECH_PROPAGANDA	Propaganda	ATOMIC	72	7	9484	4	2	0	1	3	0	0	0	0	1	0	1	0	0		0	0	0		Propaganda Net
+TECH_INDUSTRIALISM	Industrialism	ATOMIC	72	13	9484	18	12	5	1	16	3	1	2	0	1	0	2	0	0		0	0	0	Laxminarayan Temple; HQ - Fashion House; HQ - Wonka Confectioneries	National Smelter - Aluminum
+TECH_TRENCH_WARFARE	Trench Warfare	ATOMIC	72	15	9484	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Maginot Line	
+TECH_FLIGHT	Flight	ATOMIC	72	19	9484	6	5	0	1	6	0	0	0	0	1	0	0	1	0		0	1	0		National Aircraft Museum
+TECH_ENCRYPTION_MACHINES	Encryption Machines	ATOMIC	73	1	9889	4	3	1	0	4	1	1	0	0	0	0	0	0	0		0	0	0	Bell Labs	
+TECH_THEORY_OF_RELATIVITY	Theory of Relativity	ATOMIC	73	3	9889	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Einstein's Laboratory	
+TECH_COMMUNISM	Communism	ATOMIC	73	5	9889	8	4	4	0	8	4	2	2	0	0	0	0	0	0		0	0	0	The Kremlin; Palace of the Soviets	
+TECH_FASCISM	Fascism	ATOMIC	73	9	9889	5	3	1	1	5	1	1	0	0	1	0	0	1	0		0	1	0	Mt. Rushmore	Homeland Security Agency
+TECH_ADVANCED_METALLURGY	Advanced Metallurgy	ATOMIC	73	11	9889	7	6	0	1	7	0	0	0	0	1	0	0	0	0		0	0	0		National Smelter - Titanium
+TECH_AUTOMATIC_WEAPONS	Automatic Weapons	ATOMIC	73	15	9889	5	0	1	1	2	1	1	0	0	1	0	3	0	0		0	0	0	Berlin Wall	Flak Tower
+TECH_NAVAL_FLIGHT	Naval Flight	ATOMIC	73	17	9889	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_ZEPPELINS	Zeppelins	ATOMIC	73	19	9889	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_DECRYPTION_MACHINES	Decryption Machines	ATOMIC	74	1	10309	3	2	1	0	3	1	1	0	0	0	0	0	0	0		0	0	0	Church-Turing Thesis	
+TECH_QUANTUM_PHYSICS	Quantum Physics	ATOMIC	74	3	10309	2	1	0	1	2	0	0	0	0	1	0	0	0	0		0	0	0		Heavy Water Production Plant
+TECH_COSMOLOGY	Cosmology	ATOMIC	74	5	10309	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CONSUMERISM	Consumerism	ATOMIC	74	7	10309	8	7	1	0	8	1	1	0	0	0	0	0	0	0		0	0	0	Madison Avenue	
+TECH_AVIATION	Aviation	ATOMIC	74	9	10309	6	2	3	0	5	3	3	0	2	0	0	1	0	0		0	0	0	Willow Run; MA Accademia Aeronautica; MA Royal Air Force Academy	
+TECH_ARMORED_VEHICLES	Armored Vehicles	ATOMIC	74	11	10309	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PLASTICS	Plastics	ATOMIC	74	13	10309	5	4	1	0	5	1	1	0	0	0	0	0	0	0		0	0	0	Empire State Building	
+TECH_GUERRILLA_WARFARE	Guerrilla Warfare	ATOMIC	74	15	10309	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SUBMARINE_WARFARE	Submarine Warfare	ATOMIC	74	17	10309	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_COAST_GUARD	Coast Guard	ATOMIC	74	19	10309	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_FISSION	Fission	ATOMIC	75	3	10744	3	1	1	1	3	1	1	0	0	1	0	0	0	0		0	0	0	Atomium	Manhattan Project
+TECH_MODERN_ART	Modern Art	ATOMIC	75	5	10744	3	0	3	0	3	3	3	0	0	0	0	0	0	0		0	0	0	Bauhaus School; Coit Tower; Getty Center	
+TECH_APPLIED_ECONOMICS	Applied Economics	ATOMIC	75	7	10744	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ROCKETRY	Rocketry	ATOMIC	75	9	10744	3	2	1	0	2	0	0	0	0	0	0	1	0	0		0	0	0	HQ - Aluminum Co	
+TECH_MECHANIZED_WARFARE	Mechanized Warfare	ATOMIC	75	11	10744	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_AGRICHEMICALS	Agrichemicals	ATOMIC	75	13	10744	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ELECTRONICS	Electronics	ATOMIC	75	15	10744	17	16	1	0	17	1	1	0	0	0	0	0	0	0		0	0	0	Rock N Roll	
+TECH_DIESELPUNK	Dieselpunk	ATOMIC	75	17	10744	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_AMPHIBIOUS_WARFARE	Amphibious Warfare	ATOMIC	75	19	10744	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MODERN_PHYSICS	Modern Physics	ATOMIC	76	1	11196	4	3	1	0	4	1	1	0	0	0	0	0	0	0		0	0	0	Standard Model	
+TECH_DADA	Dada	ATOMIC	76	3	11196	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Cabaret Voltaire	
+TECH_LOGISTICS	Logistics	ATOMIC	76	5	11196	6	4	2	0	5	1	1	0	0	0	0	1	0	0		0	0	0	The Pentagon; HQ - Ultimate Soldiers	
+TECH_HIGHWAY_SYSTEMS	Highway Systems	ATOMIC	76	7	11196	5	3	1	0	4	1	1	0	0	0	0	1	0	0		0	0	0	Route 66	
+TECH_FRANCHISES	Franchises	ATOMIC	76	9	11196	7	7	0	0	7	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PHYSICAL_CHEMISTRY	Physical Chemistry	ATOMIC	76	13	11196	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_TELEVISION	Television	ATOMIC	76	15	11196	5	4	0	1	5	0	0	0	0	1	0	0	0	0		0	0	0		National TV-Station
+TECH_SONAR	Sonar	ATOMIC	76	17	11196	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_EARLY_COMPUTING	Early Computing	ATOMIC	76	19	11196	1	0	1	0	0	0	0	0	0	0	0	1	1	0		0	1	0	HQ - Mapster	
+TECH_SURREALISM	Surrealism	ATOMIC	77	1	11665	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Dali Theatre and Museum	
+TECH_GLOBALIZATION	Globalization	ATOMIC	77	3	11665	13	5	7	1	13	7	7	0	0	1	0	0	0	0		0	0	0	Aon Center; Azadi Tower; Transamerica Tower; World Tower; United Nations; Willis Tower; World Trade Center	World Bank
+TECH_MANUFACTURING	Manufacturing	ATOMIC	77	5	11665	6	5	1	0	6	1	1	0	0	0	0	0	0	0		0	0	0	Fraunhofer Society	
+TECH_SCIENTOLOGY	Scientology	ATOMIC	77	7	11665	0	0	0	0	0	0	0	0	0	0	0	0	0	0	RELIGION_SCIENTOLOGY	4	3	0		
+TECH_BIOLOGICAL_WARFARE	Biological Warfare	ATOMIC	77	13	11665	3	2	0	1	3	0	0	0	0	1	0	0	0	0		0	0	0		Secret Army Base
+TECH_MASS_MEDIA	Mass Media	ATOMIC	77	15	11665	13	5	6	1	12	6	6	0	0	1	0	1	0	0		0	0	0	Cannes Film Festival; Capitol Records Tower; CN Tower; Tokyo Tower; World News Network; Zizkov Television Tower	UN Mission
+TECH_RADAR	Radar	ATOMIC	77	17	11665	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_COMPUTER_SCIENCE	Computer Science	ATOMIC	77	19	11665	6	5	1	0	6	1	1	0	0	0	0	0	0	0		0	0	0	Four Color Theorem	
+TECH_CONGLOMERATES	Conglomerates	ATOMIC	78	9	12152	4	0	4	0	4	4	4	0	0	0	0	0	0	0		0	0	0	Bank of China Tower; Burj Al-Arab; Burj Khalifa; Kingdom Centre	
+TECH_ADVANCED_AVIATION	Advanced Aviation	ATOMIC	78	11	12152	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_POP_ART	Pop Art	ATOMIC	78	13	12152	4	3	1	0	4	1	1	0	0	0	0	0	0	0		0	0	0	Warhol's Factory	
+TECH_MICROWAVES	Microwaves	ATOMIC	78	15	12152	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MODERN_SPORTS	Modern Sports	ATOMIC	78	17	12152	13	8	3	1	12	3	3	0	0	1	0	1	0	0		0	0	0	Bird's Nest Stadium; National Night of Hockey; Humphrey Metrodome	National Sports League
+TECH_POSTMODERNISM	Postmodernism	ATOMIC	79	1	12657	4	2	2	0	4	2	2	0	0	0	0	0	0	0		0	0	0	Portland Building; Taipei 101	
+TECH_TOURISM	Tourism	ATOMIC	79	3	12657	27	16	8	2	22	5	5	0	0	1	0	5	0	0		0	0	0	Coral Castle; SnowCastle of Kemi; London Eye; Singapore Flyer; Walk of Fame; HQ - Adventure Tours; HQ - MileHigh Travels International; HQ - Safari Hunters	Travel Agency; Achievement (Touristic)
+TECH_MODERN_HEALTH_CARE	Modern Health Care	ATOMIC	79	7	12657	10	6	0	1	7	0	0	0	0	1	0	3	1	0		0	1	0		Centers for Disease Control
+TECH_VERTICAL_FLIGHT	Vertical Flight	ATOMIC	79	9	12657	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_JET_PROPULSION	Jet Propulsion	ATOMIC	79	11	12657	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_RADIO_ASTRONOMY	Radio Astronomy	ATOMIC	79	13	12657	2	0	1	1	2	1	1	0	0	1	0	0	0	0		0	0	0	SETI Program	Radio Telescope
+TECH_NUCLEAR_POWER	Nuclear Power	ATOMIC	79	15	12657	2	1	0	1	2	0	0	0	0	1	0	0	0	0		0	0	0		Toxic Waste Dump
+TECH_SEMICONDUCTORS	Semiconductors	ATOMIC	79	19	12657	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_GASTRONOMY	Gastronomy	ATOMIC	80	1	13181	4	4	0	0	4	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_LEGALIZED_GAMBLING	Legalized Gambling	ATOMIC	80	3	13181	11	4	5	0	9	5	5	0	0	0	0	2	0	0		0	0	0	Circus Circus Casino; Las Vegas Strip; Luxor Casino; Monte Carlo; Stratosphere Casino	
+TECH_ECOLOGY	Ecology	ATOMIC	80	5	13181	43	36	1	1	38	1	1	0	0	1	0	5	1	0		0	1	0	World Wide Fund for Nature	Montreal Biodome
+TECH_SUPERSONIC_FLIGHT	Supersonic Flight	ATOMIC	80	9	13181	1	0	1	0	1	1	1	0	0	0	0	0	0	0		0	0	0	Space Needle	
+TECH_ADVANCED_ROCKETRY	Advanced Rocketry	ATOMIC	80	11	13181	6	3	1	1	5	1	1	0	0	1	0	1	0	0		0	0	0	Sputnik	National Aerospace Agency
+TECH_ATOMPUNK	Atompunk	ATOMIC	80	13	13181	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_DEEP_SEA_EXPLORATION	Deep Sea Exploration	ATOMIC	80	15	13181	2	1	1	0	2	1	1	0	0	0	0	0	0	0		0	0	0	Mission to Challenger Deep	
+TECH_SOLAR_POWER	Solar Power	ATOMIC	80	17	13181	5	5	0	0	5	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_HYDROPONICS	Hydroponics	ATOMIC	81	1	13724	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_COUNTERCULTURE	Counterculture	ATOMIC	81	3	13724	8	4	2	0	6	2	2	0	0	0	0	2	0	0		0	0	0	Burning Man; Woodstock	
+TECH_MOLECULAR_BIOLOGY	Molecular Biology	ATOMIC	81	7	13724	4	4	0	0	4	0	0	0	0	0	0	0	1	0		0	1	0		
+TECH_SATELLITES	Satellites	ATOMIC	81	11	13724	5	2	2	1	5	2	2	0	0	1	0	0	0	0		0	0	0	DARPA; Project Mercury	Wembley Stadium
+TECH_MODERN_SEISMOLOGY	Modern Seismology	ATOMIC	81	15	13724	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_LASER	Laser	ATOMIC	81	17	13724	3	2	1	0	3	1	1	0	0	0	0	0	1	0		0	1	0	CERN Accelerator	
+TECH_PERSONAL_COMPUTERS	Personal Computers	ATOMIC	81	19	13724	8	6	0	0	6	0	0	0	0	0	0	2	0	0		0	0	0		
+TECH_MINORITY_RIGHTS	Minority Rights	ATOMIC	82	1	14287	4	2	1	0	3	1	1	0	0	0	0	1	0	0		0	0	0	Amnesty International	
+TECH_RECYCLING	Recycling	ATOMIC	82	5	14287	20	18	1	0	19	1	1	0	0	0	0	1	0	0		0	0	0	Carhenge	
+TECH_MODERN_WARFARE	Modern Warfare	ATOMIC	82	9	14287	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ASTRONAUTICS	Astronautics	ATOMIC	82	11	14287	2	0	1	1	2	1	1	0	0	1	0	0	0	0		0	0	0	Baikonur Cosmodrome	Deep Space Research Institute
+TECH_VOLCANOLOGY	Volcanology	ATOMIC	82	15	14287	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_COMPUTER_NETWORKS	Computer Networks	ATOMIC	82	17	14287	3	1	1	1	3	1	1	0	0	1	0	0	0	0		0	0	0	Silicon Valley	Electronic Gaming League
+TECH_LONG_RANGE_FORECASTING	Long-Range Forecasting	ATOMIC	82	19	14287	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_NEW_URBANISM	New Urbanism	ATOMIC	83	5	14870	8	6	1	1	8	1	1	0	0	1	0	0	0	0		0	0	0	Seaside	Garden City
+TECH_ASTRO_ENVIRONMENTAL_SYSTEMS	Astro Environmental Systems	ATOMIC	83	11	14870	2	0	1	1	2	1	1	0	0	1	0	0	0	0		0	0	0	Project Gemini	Cosmonaut Training Centre
+TECH_FIRE_SUPPRESSION	Fire Suppression	ATOMIC	83	13	14870	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MICROPROCESSOR	Microprocessor	ATOMIC	83	17	14870	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CLIMATE_MODELS	Climate Models	ATOMIC	83	19	14870	3	2	1	0	3	1	1	0	0	0	0	0	0	0		0	0	0	Amundsen-Scott South Pole Station	
+TECH_EXTREME_SPORTS	Extreme Sports	ATOMIC	84	3	15474	14	13	1	0	14	1	1	0	0	0	0	0	0	0		0	0	0	X-Games	
+TECH_GENETICS	Genetics	ATOMIC	84	7	15474	4	2	1	0	3	1	1	0	0	0	0	1	0	0		0	0	0	Svalbard Global Seed Vault	
+TECH_GUIDED_WEAPONS	Guided Weapons	ATOMIC	84	9	15474	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_LUNAR_EXPLORATION	Lunar Exploration	ATOMIC	84	13	15474	1	0	0	1	1	0	0	0	0	1	0	0	0	0		0	0	0		Moon Rock Lab
+TECH_3D_MODELLING	3D Modelling	ATOMIC	84	19	15474	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_URBAN_CULTURE	Urban Culture	ATOMIC	85	3	16099	6	3	0	0	3	0	0	0	0	0	0	3	0	0		0	0	0		
+TECH_COMPOSITES	Composites	ATOMIC	85	9	16099	4	3	1	0	4	1	1	0	0	0	0	0	0	0		0	0	0	The Motherland Calls	
+TECH_SPACE_STATIONS	Space Stations	ATOMIC	85	11	16099	4	1	2	1	4	2	2	0	0	1	0	0	0	0		0	0	0	Mir; Skylab	Space Laboratory
+TECH_ASTROBIOLOGY	Astrobiology	ATOMIC	85	13	16099	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ASTROGEOLOGY	Astrogeology	ATOMIC	85	15	16099	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ROBOTICS	Robotics	ATOMIC	85	17	16099	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_INFORMATION_LIFESTYLE	Information Lifestyle	INFORMATION	86	9	19246	3	0	0	0	0	0	0	0	0	0	0	3	0	0		0	0	1		
+TECH_STEALTH	Stealth	INFORMATION	87	1	19916	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_FORENSICS	Forensics	INFORMATION	87	3	19916	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_GENE_MANIPULATION	Gene Manipulation	INFORMATION	87	5	19916	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PLANETARY_EXPLORATION	Planetary Exploration	INFORMATION	87	7	19916	5	0	5	0	5	5	5	0	0	0	0	0	0	0		0	0	0	Cassini-Huygens; Galileo; Mariner Program; Mars Science Laboratory; Voyager Program	
+TECH_FIBER_OPTICS	Fiber Optics	INFORMATION	87	11	19916	6	3	0	1	4	0	0	0	0	1	0	2	0	0		0	0	0		Digital Embassy
+TECH_FUEL_CELLS	Fuel Cells	INFORMATION	87	13	19916	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SUPERCONDUCTORS	Superconductors	INFORMATION	87	15	19916	3	1	0	2	3	0	0	0	0	2	0	0	0	0		0	0	0		Research Institute; Supercollider
+TECH_CHAOS_THEORY	Chaos Theory	INFORMATION	87	17	19916	4	2	2	0	4	2	2	0	0	0	0	0	0	0		0	0	0	ArXiv; Biosphere 2	
+TECH_AQUACULTURE	Aquaculture	INFORMATION	87	19	19916	6	6	0	0	6	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_UNMANNED_AIR_VEHICLES	Unmanned Air Vehicles	INFORMATION	88	1	20610	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_NANOTECHNOLOGY	Nanotechnology	INFORMATION	88	3	20610	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CLONING	Cloning	INFORMATION	88	5	20610	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ION_PROPULSION	Ion Propulsion	INFORMATION	88	7	20610	2	0	2	0	2	2	2	0	0	0	0	0	0	0		0	0	0	Dawn; New Horizons	
+TECH_EXOPLANET_DISCOVERY	Exoplanet Discovery	INFORMATION	88	9	20610	4	1	3	0	4	3	3	0	0	0	0	0	0	0		0	0	0	European Extremely Large Telescope; James Webb Space Telescope; Kepler Space Telescope	
+TECH_COMMUNICATION_NETWORKS	Communication Networks	INFORMATION	88	11	20610	12	8	1	1	10	1	1	0	0	1	0	2	0	0		0	0	0	Tokyo Sky Tree	Global Positioning System
+TECH_RENEWABLE_ENERGY	Renewable Energy	INFORMATION	88	13	20610	6	5	1	0	6	1	1	0	0	0	0	0	0	0		0	0	0	Arcosanti	
+TECH_MAGNETIC_LEVITATION	Magnetic Levitation	INFORMATION	88	15	20610	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_UNMANNED_NAVAL_VEHICLES	Unmanned Naval Vehicles	INFORMATION	89	1	21329	3	2	1	0	3	1	1	0	0	0	0	0	1	0		0	1	0	Palm Islands	
+TECH_BIOMATERIALS	Biomaterials	INFORMATION	89	3	21329	4	4	0	0	4	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SOLAR_PROPULSION	Solar Propulsion	INFORMATION	89	5	21329	3	0	1	2	3	1	1	0	0	2	0	0	0	0		0	0	0	IKAROS	Sentinel; Solar Weather Monitor
+TECH_KNOWLEDGE_MANAGEMENT	Knowledge Management	INFORMATION	89	9	21329	4	2	0	1	3	0	0	0	0	1	0	1	0	0		0	0	0		National Medical Database
+TECH_CLOUD_COMPUTING	Cloud Computing	INFORMATION	89	11	21329	11	6	0	2	8	0	0	0	0	2	0	3	0	0		0	0	0		National Academic Database; National Legal Database
+TECH_CYBERWARFARE	Cyberwarfare	INFORMATION	89	13	21329	7	3	1	1	5	1	1	0	0	1	0	2	1	0		0	1	0	Great Firewall	National Cybersecurity Center
+TECH_SUPERSTRING_THEORY	Superstring Theory	INFORMATION	89	17	21329	2	0	2	0	2	2	2	0	0	0	0	0	0	0		0	0	0	Sloan Digital Sky Survey; Wilkinson Microwave Anisotropy Probe	
+TECH_ECOLOGICAL_ENGINEERING	Ecological Engineering	INFORMATION	90	1	22074	8	6	2	0	8	2	2	0	0	0	0	0	0	0		0	0	0	Gardens by the Bay; Masdar City	
+TECH_GENETIC_BIOCHEMISTRY	Genetic Biochemistry	INFORMATION	90	3	22074	1	1	0	0	1	0	0	0	0	0	0	0	1	0		0	1	0		
+TECH_WAR_SIMULATIONS	War Simulations	INFORMATION	90	7	22074	4	4	0	0	4	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_DERIVATIVES	Derivatives	INFORMATION	90	9	22074	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_VIRTUAL_REALITY	Virtual Reality	INFORMATION	90	11	22074	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ONLINE_COMMUNITY	Online Community	INFORMATION	90	13	22074	8	5	1	1	7	1	1	0	0	1	0	1	2	0		0	2	0	Wikipedia	Human Mod (Digital Lifestyle)
+TECH_FLASH_MEMORY	Flash Memory	INFORMATION	90	15	22074	2	1	1	0	2	1	1	0	0	0	0	0	0	0		0	0	0	Internet Archive	
+TECH_BIOINFORMATICS	Bioinformatics	INFORMATION	91	1	22847	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MOLECULAR_MEDICINE	Molecular Medicine	INFORMATION	91	3	22847	5	5	0	0	5	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_SPACE_TOURISM	Space Tourism	INFORMATION	91	5	22847	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_3D_PRINTING	3D Printing	INFORMATION	91	9	22847	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_NEURAL_NETWORKS	Neural Networks	INFORMATION	91	11	22847	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_DIGITIZATION	Digitization	INFORMATION	91	13	22847	4	4	0	0	4	0	0	0	0	0	0	0	1	0		0	1	0		
+TECH_IMAGINARY_PHYSICS	Imaginary Physics	INFORMATION	91	17	22847	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_GENOMIC_ENCYCLOPEDIA	Genomic Encyclopedia	INFORMATION	92	1	23650	3	0	2	0	2	2	2	0	0	0	0	1	0	0		0	0	0	Genomic Encyclopedia; Proetomic Encyclopedia	
+TECH_BIOMATHEMATICS	Biomathematics	INFORMATION	92	3	23650	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MACHINE_LEARNING	Machine Learning	INFORMATION	92	11	23650	3	2	1	0	3	1	1	0	0	0	0	0	1	0		0	1	0	YUTU	
+TECH_MEDIA_PSYCHOLOGY	Media Psychology	INFORMATION	92	13	23650	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_WEARABLE_COMPUTERS	Wearable Computers	INFORMATION	92	15	23650	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_QUANTUM_TELEPORTATION	Quantum Teleportation	INFORMATION	92	17	23650	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_CONTROLLED_PLASMA	Controlled Plasma	INFORMATION	92	19	23650	0	0	0	0	0	0	0	0	0	0	0	0	1	0		0	1	0		
+TECH_COMMERCIAL_SPACEFLIGHT	Commercial Spaceflight	INFORMATION	93	5	24485	2	1	1	0	2	1	1	0	0	0	0	0	0	0		0	0	0	Lunar XPRIZE	
+TECH_RAPID_PROTOTYPING	Rapid Prototyping	INFORMATION	93	9	24485	13	3	0	1	4	0	0	0	0	1	0	9	0	0		0	0	0		Internet of Things
+TECH_DIRECT_MERCHANDISING	Direct Merchandising	INFORMATION	93	13	24485	4	4	0	0	4	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ORGANIC_PHOTONICS	Organic Photonics	INFORMATION	93	15	24485	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_VIRTUAL_SOCIETY	Virtual Society	INFORMATION	93	17	24485	6	3	0	3	6	0	0	0	0	3	0	0	0	0		0	0	0		Online University; Social Credit System; Human Mod (Digital Identity)
+TECH_MICROWAVE_WEAPONRY	Microwave Weaponry	INFORMATION	93	19	24485	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_LUNAR_BASES	Lunar Bases	INFORMATION	94	5	25354	1	0	0	1	1	0	0	0	0	1	0	0	1	0		0	1	0		Lunar Outpost
+TECH_INDUSTRIAL_ECOLOGY	Industrial Ecology	INFORMATION	94	7	25354	8	8	0	0	8	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_METAMATERIALS	Metamaterials	INFORMATION	94	9	25354	4	4	0	0	4	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_AUTONOMOUS_VEHICLES	Autonomous Vehicles	INFORMATION	94	11	25354	8	8	0	0	8	0	0	0	0	0	0	0	1	0		0	1	0		
+TECH_COMPUTATIONAL_SOCIOLOGY	Computational Sociology	INFORMATION	94	13	25354	5	2	0	3	5	0	0	0	0	3	0	0	0	0		0	0	0		Center for AI Safety; Center for Biotech Safety; Center for Nanotech Safety
+TECH_BIOMECHANICAL_HARVESTING	Biomechanical Harvesting	INFORMATION	94	15	25354	5	5	0	0	5	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_AUGMENTED_REALITY	Augmented Reality	INFORMATION	94	17	25354	4	4	0	0	4	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_PERSONALIZED_HEALTH	Personalized Health	INFORMATION	95	3	26259	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ASTEROID_BELT_PROBES	Asteroid Belt Probes	INFORMATION	95	5	26259	3	0	2	1	3	2	2	0	0	1	0	0	0	0		0	0	0	Lunar Orbital Platform-Gateway; Mission to Mars	Asteroid Deflection System
+TECH_MEGACITIES	Megacities	INFORMATION	95	7	26259	11	3	8	0	11	8	8	0	0	0	0	0	0	0		0	0	0	Chuo Shinkansen; Delhi-Mumbai Industrial Corridor; Dubai World Central; Hudson Yards; Jeddah Tower; King Abdullah Economic City; Belt and Road Initiative; Songdo International Business District	
+TECH_AFFECTIVE_ALGORITHMS	Affective Algorithms	INFORMATION	95	11	26259	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MICROGENERATORS	Microgenerators	INFORMATION	95	13	26259	6	6	0	0	6	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_RAILGUN	Railgun	INFORMATION	95	19	26259	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ASTEROID_MINING	Asteroid Mining	INFORMATION	96	5	27203	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MICROMECHANICS	Micromechanics	INFORMATION	96	11	27203	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_POWERED_EXOSKELETON	Powered Exoskeleton	INFORMATION	96	15	27203	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_BACTERIUM_ENGINEERING	Bacterium Engineering	INFORMATION	97	1	28189	10	7	0	3	10	0	0	0	0	3	0	0	0	0		0	0	0		Life - C4 Crops; Life - CRISPR-Cas9 Bacteria; Life - Fluorescent Bacteria
+TECH_REPLACEMENT_ORGANS	Replacement Organs	INFORMATION	97	3	28189	4	4	0	0	4	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_MARINE_ARCHITECTURE	Marine Architecture	INFORMATION	97	7	28189	7	5	2	0	7	2	2	0	0	0	0	0	0	0		0	0	0	Khazar Islands; Ocean Spiral	
+TECH_WEAPONIZED_LASERS	Weaponized Lasers	INFORMATION	97	13	28189	3	2	1	0	3	1	1	0	0	0	0	0	0	0		0	0	0	Breakthrough Starshot	
+TECH_MILITARY_ROBOTICS	Military Robotics	INFORMATION	97	15	28189	4	4	0	0	4	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_COILGUN	Coilgun	INFORMATION	97	19	28189	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_GENESIS_BIOLOGY	Genesis Biology	INFORMATION	98	1	29220	3	2	1	0	3	1	1	0	0	0	0	0	1	0		0	1	0	Species Recovery Center	
+TECH_JOVIAN_EXPLORATION	Jovian Exploration	INFORMATION	98	5	29220	5	0	5	0	5	5	5	0	0	0	0	0	1	0		0	1	0	ATLAST Space Telescope; Europa Probe; Neptune Atmospheric Probe; Titan Probe; Uranus Atmospheric Probe	
+TECH_GRAPHENE_ALLOYS	Graphene Alloys	INFORMATION	98	9	29220	3	3	0	0	3	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_DISASTER_ROBOTS	Disaster Robots	INFORMATION	98	15	29220	5	5	0	0	5	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_BRAIN_MACHINE_INTERFACE	Brain-Machine Interface	INFORMATION	98	17	29220	1	1	0	0	1	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_NANOTECH_LIFESTYLE	Nanotech Lifestyle	NANOTECH	99	9	35299	4	1	0	0	1	0	0	0	0	0	0	3	0	0		0	0	0		
+TECH_NANO_ARCHITECTURE	Nano-Architecture	NANOTECH	100	1	36429	27	20	4	0	24	4	4	0	0	0	3	0	2	0		0	2	0	Aeropolis 2001; Bionic Tower; Crystal Island; Dubai City Tower	
+TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS	Advanced Environmental Systems	NANOTECH	100	3	36429	16	0	0	1	0	0	0	0	0	0	14	2	2	0		0	0	1		Orbital Prison
+TECH_BIOMETRIC_WARFARE	Biometric Warfare	NANOTECH	100	5	36429	4	3	0	0	3	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_THOUGHT_SCANNING	Thought Scanning	NANOTECH	100	7	36429	3	2	0	0	2	0	0	0	0	0	1	0	1	0		0	1	0		
+TECH_LIQUID_METALS	Liquid Metals	NANOTECH	100	9	36429	4	2	0	0	2	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_FUSION	Fusion	NANOTECH	100	11	36429	4	2	0	0	2	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_INVISIBILITY	Invisibility	NANOTECH	100	13	36429	2	1	0	0	1	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_PROTOTYPED_PATHOGENS	Prototyped Pathogens	NANOTECH	100	15	36429	6	3	1	1	5	1	1	0	0	1	1	0	0	0		0	0	0	Future Venice	Life - Structural Bacteria
+TECH_UBIQUITOUS_COMPUTING	Ubiquitous Computing	NANOTECH	100	17	36429	3	2	0	0	2	0	0	0	0	0	1	0	1	0		0	1	0		
+TECH_AUTOMATED_TRAFFIC	Automated Traffic	NANOTECH	100	19	36429	8	5	0	0	5	0	0	0	0	0	3	0	0	0		0	0	0		
+TECH_LUNAR_COLONIZATION	Lunar Colonization	NANOTECH	101	3	37614	20	1	0	0	1	0	0	0	0	0	18	1	0	0		0	0	0		
+TECH_MASS_SURVEILLANCE	Mass Surveillance	NANOTECH	101	5	37614	4	3	0	0	3	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_NANOGENERATORS	Nanogenerators	NANOTECH	101	9	37614	3	1	0	0	1	0	0	0	0	0	2	0	2	0		0	2	0		
+TECH_ELECTRIC_ARC_WEAPONRY	Electric Arc Weaponry	NANOTECH	101	11	37614	5	4	0	0	4	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_MASS_DRIVER	Mass Driver	NANOTECH	101	13	37614	4	1	1	0	2	1	1	0	0	0	2	0	0	0		0	0	0	StarTram	
+TECH_HYPERSONIC_FLIGHT	Hypersonic Flight	NANOTECH	101	15	37614	4	1	0	1	2	0	0	0	0	1	2	0	0	0		0	0	0		Skyhook
+TECH_MESH_NETWORKS	Mesh Networks	NANOTECH	101	17	37614	6	4	0	0	4	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_GENE_ENHANCEMENT	Gene Enhancement	NANOTECH	101	19	37614	5	3	0	1	4	0	0	0	0	1	1	0	1	0		0	1	0		Human Mod (Gene Editing)
+TECH_LUNAR_MANUFACTURING	Lunar Manufacturing	NANOTECH	102	1	38858	15	1	1	1	1	0	0	0	0	0	14	0	1	0		0	0	0	Lunar Solar Array	Solar Satellite Array
+TECH_MEGACORPORATIONS	Megacorporations	NANOTECH	102	3	38858	6	3	1	0	4	1	1	0	0	0	2	0	0	0		0	0	0	Global Stock Exchange	
+TECH_PLANETARY_COLONIZATION	Planetary Colonization	NANOTECH	102	5	38858	9	1	0	0	1	0	0	0	0	0	6	2	0	0		0	0	0		
+TECH_HOLOGRAPHICS	Holographics	NANOTECH	102	7	38858	11	9	0	1	10	0	0	0	0	1	1	0	1	0		0	1	0		Holographic Gaming League
+TECH_AUGMENTED_CONSUMABLES	Augmented Consumables	NANOTECH	102	9	38858	4	3	0	0	3	0	0	0	0	0	1	0	3	0		0	2	0		
+TECH_NANOPUNK	Nanopunk	NANOTECH	102	11	38858	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_ACOUSTIC_WEAPONRY	Acoustic Weaponry	NANOTECH	102	13	38858	4	3	0	0	3	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_AUTOMATED_ROBOTICS	Automated Robotics	NANOTECH	102	15	38858	4	3	0	0	3	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_MAINSTREAM_CLONING	Mainstream Cloning	NANOTECH	102	17	38858	7	4	1	0	5	1	1	0	0	0	1	1	0	0		0	0	0	Pleistocene Park	
+TECH_GENE_JURISPRUDENCE	Gene Jurisprudence	NANOTECH	102	19	38858	4	2	0	1	3	0	0	0	0	1	1	0	0	0		0	0	0		Human Mod (Designer Babies)
+TECH_LUNAR_TOURISM	Lunar Tourism	NANOTECH	103	1	40165	4	1	0	0	1	0	0	0	0	0	3	0	0	0		0	0	0		
+TECH_PLANETARY_EXTRACTION	Planetary Extraction	NANOTECH	103	3	40165	8	1	0	0	1	0	0	0	0	0	7	0	0	0		0	0	0		
+TECH_MEDIA_HIVEMIND	Media Hivemind	NANOTECH	103	5	40165	5	3	1	0	4	1	1	0	0	0	1	0	0	0		0	0	0	Plymouth Arcology	
+TECH_ACOUSTOPHORESIS	Acoustophoresis	NANOTECH	103	7	40165	7	4	0	0	4	0	0	0	0	0	3	0	0	0		0	0	0		
+TECH_PLASTIC_ELECTRONICS	Plastic Electronics	NANOTECH	103	9	40165	5	2	0	0	2	0	0	0	0	0	3	0	0	0		0	0	0		
+TECH_BIOPUNK	Biopunk	NANOTECH	103	11	40165	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_INTERNAL_SHOCKWAVE_ENGINE	Internal Shockwave Engine	NANOTECH	103	13	40165	4	2	0	0	2	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_ONTOLOGICAL_ENGINEERING	Ontological Engineering	NANOTECH	103	15	40165	3	1	0	1	2	0	0	0	0	1	1	0	1	0		0	1	0		Semantic Web
+TECH_SYNTHETIC_SENTIENCE	Synthetic Sentience	NANOTECH	103	17	40165	3	2	0	0	2	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_MAGNETIC_SAILS	Magnetic Sails	NANOTECH	104	1	41539	2	0	1	0	1	1	1	0	0	0	1	0	0	0		0	0	0	Sedna Probe	
+TECH_PLANETARY_MANUFACTURING	Planetary Manufacturing	NANOTECH	104	3	41539	8	1	0	0	1	0	0	0	0	0	7	0	1	0		0	0	0		
+TECH_ELECTROMAGNETIC_FIELD_SHIELDING	Electromagnetic Field Shielding	NANOTECH	104	7	41539	5	1	0	0	1	0	0	0	0	0	4	0	0	0		0	0	0		
+TECH_NANOELECTRONICS	Nanoelectronics	NANOTECH	104	9	41539	6	5	0	0	5	0	0	0	0	0	1	0	1	0		0	1	0		
+TECH_AUTOMATED_URBANIZATION	Automated Urbanization	NANOTECH	104	13	41539	6	4	1	0	5	1	1	0	0	0	1	0	0	0		0	0	0	NEOM	
+TECH_BIOMIMETICS	Biomimetics	NANOTECH	104	15	41539	4	2	0	0	2	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_NOVUS_CHEMISTRY	Novus Chemistry	NANOTECH	104	17	41539	8	5	0	0	5	0	0	0	0	0	3	0	0	0		0	0	0		
+TECH_RAPID_RECUPERATION	Rapid Recuperation	NANOTECH	104	19	41539	3	2	0	0	2	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_WIRELESS_ELECTRICITY	Wireless Electricity	NANOTECH	105	5	42984	4	2	0	0	2	0	0	0	0	0	2	0	2	0		0	2	0		
+TECH_NANOROBOTICS	Nanorobotics	NANOTECH	105	7	42984	7	4	0	0	4	0	0	0	0	0	3	0	1	0		0	1	0		
+TECH_WARMACHINES	Warmachines	NANOTECH	105	9	42984	3	2	0	0	2	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_ADVANCED_COMPUTERS	Advanced Computers	NANOTECH	105	11	42984	4	1	0	2	2	0	0	0	0	1	2	0	1	0		0	1	0		Computer Center; Cislunar Approach Control
+TECH_VERTICAL_FARMING	Vertical Farming	NANOTECH	105	13	42984	5	3	0	0	3	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_ANTI_AGING_MEDICINE	Anti-Aging Medicine	NANOTECH	105	17	42984	3	1	1	0	2	1	1	0	0	0	1	0	0	0		0	0	0	Cure for Alzheimers	
+TECH_BIONICS	Bionics	NANOTECH	105	19	42984	3	2	0	0	2	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_PHOTON_THERMODYNAMICS	Photon Thermodynamics	NANOTECH	106	1	44505	5	1	0	0	1	0	0	0	0	0	4	0	0	0		0	0	0		
+TECH_SUPERSONIC_RAILS	Supersonic Rails	NANOTECH	106	3	44505	5	1	1	0	2	1	1	0	0	0	3	0	0	0		0	0	0	Hyperloop	
+TECH_ACCELERATED_GERMINATION	Accelerated Germination	NANOTECH	106	5	44505	4	1	1	0	2	1	1	0	0	0	2	0	1	0		0	1	0	Mission to Callisto	
+TECH_INTERACTIVE_GLASS	Interactive Glass	NANOTECH	106	7	44505	3	2	0	0	2	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_AMPLIFIED_WAVELENGTHS	Amplified Wavelengths	NANOTECH	106	9	44505	3	1	1	0	2	1	1	0	0	0	1	0	0	0		0	0	0	ET Discovery	
+TECH_DROIDS	Droids	NANOTECH	106	11	44505	2	1	0	0	1	0	0	0	0	0	1	0	1	0		0	1	0		
+TECH_SUPERSTRONG_ALLOYS	Superstrong Alloys	NANOTECH	106	13	44505	11	6	3	0	8	2	2	0	0	0	3	0	0	0		0	0	0	Space Elevator; Transatlantic Tunnel; The Grand Skyhook Terminus	
+TECH_SMART_DRUGS	Smart Drugs	NANOTECH	106	17	44505	4	2	0	1	3	0	0	0	0	1	1	0	0	0		0	0	0		Research Hospital
+TECH_EXOCORTEX_NETWORKS	Exocortex Networks	NANOTECH	106	19	44505	6	5	0	0	5	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_SKYROADS	Skyroads	NANOTECH	107	3	46107	5	3	0	0	3	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_ENVIRONMENTAL_ECONOMICS	Environmental Economics	NANOTECH	107	5	46107	4	2	1	0	3	1	1	0	0	0	1	0	0	0		0	0	0	Great Green Wall	
+TECH_QUANTUM_COMPUTING	Quantum Computing	NANOTECH	107	9	46107	4	2	0	0	2	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_ANDROIDS	Androids	NANOTECH	107	11	46107	3	1	0	0	1	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_ION_BEAMS	Ion Beams	NANOTECH	107	13	46107	6	1	1	0	1	0	0	0	0	0	5	0	0	0		0	0	0	Zeus Cannon	
+TECH_REGENERATIVE_MEDICINE	Regenerative Medicine	NANOTECH	107	17	46107	3	2	0	0	2	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_ORBITAL_FLIGHT	Orbital Flight	NANOTECH	108	1	47795	7	5	1	0	6	1	1	0	0	0	1	0	0	0		0	0	0	Zurich-Orbital	
+TECH_LEVITATION	Levitation	NANOTECH	108	3	47795	5	3	0	0	3	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_BATTLEFIELD_SPORTS	Battlefield Sports	NANOTECH	108	7	47795	5	3	1	0	4	1	1	0	0	0	1	0	0	0		0	0	0	Hunger Games	
+TECH_UNIVERSAL_TRANSLATOR	Universal Translator	NANOTECH	108	9	47795	3	1	0	1	2	0	0	0	0	1	1	0	0	0		0	0	0		Advanced METI
+TECH_PLANETARY_ECONOMICS	Planetary Economics	NANOTECH	108	11	47795	4	1	2	0	3	2	2	0	0	0	1	0	0	0		0	0	0	Global Rail Network; World Electric Grid	
+TECH_ELECTROMAGNETIC_VOLTAGE	Electromagnetic Voltage	NANOTECH	108	13	47795	6	4	0	0	4	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_DNA_COMPUTING	DNA Computing	NANOTECH	108	15	47795	2	1	0	0	1	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_CYBERIMMUNOLOGY	Cyberimmunology	NANOTECH	108	17	47795	4	3	0	0	3	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_CLOAKING	Cloaking	NANOTECH	109	1	49574	3	2	0	0	2	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_CYBERSOCIAL_INTEGRATION	Cybersocial Integration	NANOTECH	109	5	49574	5	4	0	0	4	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_PERSONAL_ROBOTS	Personal Robots	NANOTECH	109	7	49574	6	3	0	0	3	0	0	0	0	0	2	1	0	0		0	0	0		
+TECH_LUNAR_TRADE	Lunar Trade	NANOTECH	109	9	49574	6	0	1	1	1	0	0	0	0	1	3	2	2	0		0	0	0	Asteroid Mining Complex	Cislunar Economy
+TECH_SUPERCHARGED_CRYSTALLOGRAPHY	Supercharged Crystallography	NANOTECH	109	11	49574	6	2	0	1	2	0	0	0	0	0	4	0	1	0		0	0	0		The Halo Orbit Observatory
+TECH_DESIGNER_MICROBIOLOGY	Designer Microbiology	NANOTECH	109	13	49574	3	2	0	0	2	0	0	0	0	0	1	0	1	0		0	0	0		
+TECH_HYPOTHETICAL_BIOCHEMISTRY	Hypothetical Biochemistry	NANOTECH	109	15	49574	8	1	0	5	2	0	0	0	0	1	6	0	0	0		0	0	0		Life - Nonphotosynthetic Plants; Life - Hydrogen Peroxide; Life - Metal-Oxide; Life - Silicon-Based; Life - Sulfuric Acid
+TECH_DYSTOPIA_PATHOGENS	Dystopia Pathogens	NANOTECH	109	17	49574	5	2	0	0	2	0	0	0	0	0	3	0	0	0		0	0	0		
+TECH_CYBERNETICS	Cybernetics	NANOTECH	109	19	49574	6	5	0	0	5	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_TRANSHUMAN_LIFESTYLE	Transhuman Lifestyle	TRANSHUMAN	110	9	61449	5	1	0	0	1	0	0	0	0	0	1	3	0	0		0	0	0		
+TECH_DEEP_SPACE_COLONIES	Deep Space Colonies	TRANSHUMAN	111	1	63426	10	1	0	0	1	0	0	0	0	0	8	1	0	0		0	0	0		
+TECH_ARTIFICIAL_PHOTOSYNTHESIS	Artificial Photosynthesis	TRANSHUMAN	111	3	63426	7	4	0	0	4	0	0	0	0	0	3	0	4	0		0	0	0		
+TECH_UNIFICATION_PHYSICS	Unification Physics	TRANSHUMAN	111	7	63426	5	1	0	0	1	0	0	0	0	0	4	0	0	0		0	0	0		
+TECH_BINARY_LEGISLATION	Binary Legislation	TRANSHUMAN	111	9	63426	6	2	1	0	2	0	0	0	0	0	4	0	0	0		0	0	0	The Lagrange Concord	
+TECH_SYNTHETIC_SYNESTHESIA	Synthetic Synesthesia	TRANSHUMAN	111	11	63426	4	2	0	1	3	0	0	0	0	1	1	0	0	0		0	0	0		Human Mod (Novel Senses)
+TECH_NEURON_ENGINEERING	Neuron Engineering	TRANSHUMAN	111	13	63426	6	2	0	1	3	0	0	0	0	1	3	0	0	0		0	0	0		Human Mod (Cognitive Enhancement)
+TECH_PLANETARY_TRADE	Planetary Trade	TRANSHUMAN	111	15	63426	12	0	0	1	1	0	0	0	0	1	10	1	0	0		0	0	0		Mars Cycler
+TECH_SPECIES_UPLIFTING	Species Uplifting	TRANSHUMAN	111	17	63426	4	1	1	0	2	1	0	1	0	0	2	0	0	0		0	0	0		
+TECH_KUIPER_BELT_EXPLORATION	Kuiper Belt Exploration	TRANSHUMAN	112	1	65511	11	1	0	2	1	0	0	0	0	0	10	0	1	0		0	0	0		Life - Hydrogen-Sulfide; Pluto Research Base
+TECH_HYPERMAGNETICS	Hypermagnetics	TRANSHUMAN	112	3	65511	9	2	1	0	3	1	1	0	0	0	6	0	3	0		0	0	0	Arconic Tower	
+TECH_SIMULATED_REALITY	Simulated Reality	TRANSHUMAN	112	5	65511	7	4	0	0	4	0	0	0	0	0	3	0	0	0		0	0	0		
+TECH_FROST_BEAMS	Frost Beams	TRANSHUMAN	112	7	65511	5	2	1	0	2	0	0	0	0	0	3	0	0	0		0	0	0	The Solar Polar Sentinels	
+TECH_BINARY_SUBCONSCIOUSNESS	Binary Subconsciousness	TRANSHUMAN	112	9	65511	3	2	0	0	2	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_UTOPIA_DESTINY	Utopia Destiny	TRANSHUMAN	112	11	65511	6	2	1	1	4	1	1	0	0	1	2	0	0	0		0	0	0	Venus Project	Human Mod (Enlightened)
+TECH_NOVO_PALEONTOLOGY	Novo Paleontology	TRANSHUMAN	112	13	65511	7	4	1	0	5	1	1	0	0	0	2	0	0	0		0	0	0	Paleo Park	
+TECH_HOMO_SUPERIOR	Homo Superior	TRANSHUMAN	112	17	65511	2	1	0	0	1	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_QUADRUPLE_HELIX	Quadruple Helix	TRANSHUMAN	112	19	65511	5	1	0	0	1	0	0	0	0	0	4	0	0	0		0	0	0		
+TECH_WEIGHTLESS_FLIGHT	Weightless Flight	TRANSHUMAN	113	1	67710	7	4	0	0	4	0	0	0	0	0	3	0	1	0		0	1	0		
+TECH_MEGASTRUCTURE_ENGINEERING	Megastructure Engineering	TRANSHUMAN	113	3	67710	14	4	5	0	9	5	5	0	0	0	2	3	0	0		0	0	0	Boston Arcology; Shimizu Mega-City Pyramid; Solar Updraft Tower; Ultima Tower; X-Seed 4000	
+TECH_SYNERGETICS	Synergetics	TRANSHUMAN	113	5	67710	5	3	0	0	3	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_CYBERPUNK	Cyberpunk	TRANSHUMAN	113	7	67710	0	0	0	0	0	0	0	0	0	0	0	0	0	0		0	0	1		
+TECH_SMART_DUST	Smart Dust	TRANSHUMAN	113	9	67710	5	2	1	0	3	1	1	0	0	0	2	0	0	0		0	0	0	Nanite Defuser	
+TECH_SOCIAL_CALCULUS	Social Calculus	TRANSHUMAN	113	11	67710	3	1	0	0	1	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_CRYSTALPUNK	Crystalpunk	TRANSHUMAN	113	13	67710	0	0	0	0	0	0	0	0	0	0	0	0	0	5		0	5	0		
+TECH_ARTIFICIAL_EVOLUTION	Artificial Evolution	TRANSHUMAN	113	15	67710	4	1	1	2	3	0	0	0	0	2	1	0	0	0		0	0	0	The Free-Fall Olympiad	Human Mod (Lunaris); Human Mod (Martian)
+TECH_CRYONICS	Cryonics	TRANSHUMAN	113	17	67710	4	2	0	0	2	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_BINARY_SEMIOTICS	Binary Semiotics	TRANSHUMAN	113	19	67710	5	4	1	0	4	0	0	0	0	0	1	0	0	0		0	0	0	The Interplanetary Clearing House	
+TECH_ASTROGATION_CONSTELLATION	Astrogation Constellation	TRANSHUMAN	114	1	70029	5	1	2	0	2	1	1	0	0	0	3	0	0	0		0	0	0	Interstellar Probe; Interplanetary Transport Network	
+TECH_ANTI_GRAVITY_FIELDS	Anti-Gravity Fields	TRANSHUMAN	114	3	70029	6	3	1	0	3	0	0	0	0	0	3	0	0	0		0	0	0	The Clarke Ring	
+TECH_MIND_UPLOADING	Mind Uploading	TRANSHUMAN	114	5	70029	3	1	0	1	2	0	0	0	0	1	0	1	0	0		0	0	0		Mind Storage
+TECH_OPTRONICS	Optronics	TRANSHUMAN	114	7	70029	4	2	0	0	2	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_EVOLVED_CONSTRUCTION	Evolved Construction	TRANSHUMAN	114	9	70029	5	2	0	0	2	0	0	0	0	0	3	0	1	0		0	0	0		
+TECH_BOTANICAL_ALCHEMY	Botanical Alchemy	TRANSHUMAN	114	15	70029	6	2	0	0	2	0	0	0	0	0	4	0	0	0		0	0	0		
+TECH_NUTRACEUTICAL_ANIMALS	Nutraceutical Animals	TRANSHUMAN	114	17	70029	5	3	0	0	3	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_WHOLE_BRAIN_EMULATION	Whole Brain Emulation	TRANSHUMAN	114	19	70029	5	4	0	0	4	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_ORBITAL_MEGASTRUCTURES	Orbital Megastructures	TRANSHUMAN	115	1	72474	7	1	1	0	1	0	0	0	0	0	6	0	0	0		0	0	0	L5 Colony	
+TECH_SHIELDING	Shielding	TRANSHUMAN	115	3	72474	6	2	0	1	2	0	0	0	0	0	4	0	0	0		0	0	0		The Van Allen Sanctuary
+TECH_TECHNOLOGICAL_SINGULARITY	Technological Singularity	TRANSHUMAN	115	5	72474	5	1	1	0	2	1	1	0	0	0	3	0	0	0		0	0	0	AI Singleton	
+TECH_ORGANIC_CITIES	Organic Cities	TRANSHUMAN	115	7	72474	5	1	2	0	3	2	2	0	0	0	2	0	1	0		0	1	0	Lean Linear City; Nudging Space Arcology	
+TECH_ABYSS_COLONIZATION	Abyss Colonization	TRANSHUMAN	115	9	72474	14	3	0	2	3	0	0	0	0	0	10	1	1	0		0	0	0		Life - Ammonia-Based; Life - Methane-Based
+TECH_NANOMINING	Nanomining	TRANSHUMAN	115	11	72474	11	4	1	0	4	0	0	0	0	0	7	0	0	0		0	0	0	Phobos Industrial Complex	
+TECH_ARTIFICIAL_LIFE	Artificial Life	TRANSHUMAN	115	15	72474	11	6	0	1	7	0	0	0	0	1	4	0	1	0		0	1	0		Anima Gaming League
+TECH_COMPREHENSIVE_CYBERNETICS	Comprehensive Cybernetics	TRANSHUMAN	115	17	72474	5	1	1	2	4	1	1	0	0	2	0	1	0	0		0	0	0	Darco	Advanced Neuroimplant Exporter; Human Mod (Robotic Body)
+TECH_FRICTIONLESS_FLIGHT	Frictionless Flight	TRANSHUMAN	116	1	75052	6	4	0	0	4	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_ANIMAMATERIALS	Animamaterials	TRANSHUMAN	116	3	75052	6	2	0	0	2	0	0	0	0	0	4	0	2	0		0	0	0		
+TECH_TRANSHUMANISM	Transhumanism	TRANSHUMAN	116	5	75052	5	2	0	2	4	0	0	0	0	2	1	0	0	0		0	0	0		Human Mod (Indefinite Lifespan); Human Mod (Zero G Adaptation)
+TECH_KNOWLEDGE_MERCANTILISM	Knowledge Mercantilism	TRANSHUMAN	116	7	75052	6	4	0	0	4	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_APOCALYPTIC_PATHOGENS	Apocalyptic Pathogens	TRANSHUMAN	116	9	75052	5	1	0	0	1	0	0	0	0	0	4	0	1	0		0	0	0		
+TECH_GAIA_ECOLOGY	Gaia Ecology	TRANSHUMAN	116	11	75052	6	2	0	0	2	0	0	0	0	0	4	0	1	0		0	0	0		
+TECH_ARTIFICIAL_NUCLEOSYNTHESIS	Artificial Nucleosynthesis	TRANSHUMAN	116	13	75052	9	2	0	0	2	0	0	0	0	0	7	0	0	0		0	0	0		
+TECH_SPECULATIVE_PHYSIOLOGY	Speculative Physiology	TRANSHUMAN	116	15	75052	7	1	0	1	1	0	0	0	0	0	6	0	0	0		0	0	0		Life - Jovian Clouds
+TECH_MYTHOLOGICAL_BESTIARY	Mythological Bestiary	TRANSHUMAN	116	17	75052	9	0	0	8	8	0	0	0	0	8	1	0	0	0		0	0	0		Hieracosphinx Breeder; Jackalope Breeder; Noblegarden; Pegasus Breeder; Phoenix Breeder; Qilin Breeder; Quetzalcoatl Breeder; Rainbow Serpent Breeder
+TECH_SAPIENTROIDS	Sapientroids	TRANSHUMAN	116	19	75052	2	2	0	0	2	0	0	0	0	0	0	0	0	0		0	0	0		
+TECH_ADVANCED_SHIELDING	Advanced Shielding	TRANSHUMAN	117	3	77770	4	1	1	0	2	1	1	0	0	0	2	0	0	0		0	0	0	National Shield	
+TECH_ADVANCED_WARMACHINES	Advanced Warmachines	TRANSHUMAN	117	5	77770	6	2	0	0	2	0	0	0	0	0	4	0	0	0		0	0	0		
+TECH_PHOTONIC_SATELLITES	Photonic Satellites	TRANSHUMAN	117	7	77770	6	1	3	0	2	1	1	0	0	0	4	0	0	0		0	0	0	Eye in the Sky; Energy Beam Network; Asteroid Belt Astronomical Telescope	
+TECH_TERRA_COMPUTER	Terra Computer	TRANSHUMAN	117	9	77770	5	2	1	0	3	1	1	0	0	0	2	0	0	0		0	0	0	Technological Capital	
+TECH_BINARY_PSYCHOKINESIS	Binary Psychokinesis	TRANSHUMAN	117	17	77770	3	2	0	0	2	0	0	0	0	0	1	0	0	0		0	0	0		
+TECH_HUMAN_TRANSMUTATION	Human Transmutation	TRANSHUMAN	117	19	77770	4	0	0	2	2	0	0	0	0	2	2	0	0	0		0	0	0		Human Mod (Gills); Human Mod (Wings)
+TECH_NANOMORPHICS	Nanomorphics	TRANSHUMAN	118	7	80635	6	1	0	0	1	0	0	0	0	0	5	0	0	0		0	0	0		
+TECH_THERMAL_NEGATION	Thermal Negation	TRANSHUMAN	118	13	80635	8	1	0	2	3	0	0	0	0	2	5	0	0	0		0	0	0		Human Mod (Cold Tolerance); Human Mod (Heat Tolerance)
+TECH_ASTEROID_EXTRACTION	Asteroid Extraction	TRANSHUMAN	119	1	83654	13	1	1	0	1	0	0	0	0	0	12	0	1	0		0	0	0	Martian Material Supply	
+TECH_PLANETARY_DEFENSES	Planetary Defenses	TRANSHUMAN	119	5	83654	8	1	3	0	2	1	1	0	0	0	6	0	0	0		0	0	0	Friedlander SkyShade; Mercury Sunshade; Rhea Military Base	
+TECH_NANOSHIELDING	Nanoshielding	TRANSHUMAN	119	7	83654	4	0	1	1	1	0	0	0	0	1	3	0	0	0		0	0	0	Jovian Core Probe	Human Mod (Radiation Tolerance)
+TECH_SENTIENT_EARTH	Sentient Earth	TRANSHUMAN	119	9	83654	2	0	0	1	1	0	0	0	0	1	1	0	0	0		0	0	0		Human Mod (Collective Consciousness)
+TECH_WEATHER_CONTROL	Weather Control	TRANSHUMAN	119	13	83654	6	3	0	0	3	0	0	0	0	0	3	0	0	0		0	0	0		
+TECH_SUBTERRANEAN_EXPLORATION	Subterranean Exploration	TRANSHUMAN	119	15	83654	9	4	1	1	6	1	1	0	0	1	3	0	0	0		0	0	0	Mission to Earth's Core	Gravity Train Network
+TECH_NANO_DISASSEMBLY	Nano-Disassembly	TRANSHUMAN	120	7	86834	6	2	0	0	2	0	0	0	0	0	4	0	0	0		0	0	0		
+TECH_MOLECULAR_SCANNING	Molecular Scanning	TRANSHUMAN	120	9	86834	5	1	0	0	1	0	0	0	0	0	4	0	0	0		0	0	0		
+TECH_SOLAR_ORDNANCE	Solar Ordnance	TRANSHUMAN	121	3	90183	7	1	3	0	1	0	0	0	0	0	6	0	0	0		0	0	0	Eris Colony; Haumea Colony; Makemake Colony	
+TECH_LUNAR_MEGASTRUCTURES	Lunar Megastructures	TRANSHUMAN	121	5	90183	8	0	2	0	0	0	0	0	0	0	7	1	0	0		0	0	1	Luna Ring; Lunar Ecumenopolis	
+TECH_NUCLEAR_PULSE_PROPULSION	Nuclear Pulse Propulsion	TRANSHUMAN	122	3	93709	9	1	3	1	1	0	0	0	0	0	8	0	0	0		0	0	0	Planet Nine Colony; Sedna Colony; The Shipwrights' Crown	Uranus Helium 3 Mine
+TECH_PLANETARY_MEGASTRUCTURES	Planetary Megastructures	TRANSHUMAN	122	5	93709	7	0	3	1	2	1	1	0	0	1	4	1	0	0		0	0	0	Ecumenopolis Earth; Ring of Mars; Martian Ecumenopolis	Solar Economy
+TECH_NANOTROIDS	Nanotroids	TRANSHUMAN	122	7	93709	6	4	1	0	4	0	0	0	0	0	2	0	0	0		0	0	0	The Kessler Reclamation	
+TECH_EXTRATERRESTRIAL_AGRICULTURE	Extraterrestrial Agriculture	TRANSHUMAN	122	13	93709	5	1	0	0	1	0	0	0	0	0	4	0	0	0		0	0	0		
+TECH_GALACTIC_LIFESTYLE	Galactic Lifestyle	GALACTIC	123	9	122420	7	1	0	0	1	0	0	0	0	0	3	3	0	0		0	0	0		
+TECH_ANTIMATTER_PRODUCTION	Antimatter Production	GALACTIC	124	1	126324	5	2	0	0	2	0	0	0	0	0	3	0	0	0		0	0	0		
+TECH_COLONY_ARCOLOGY	Colony Arcology	GALACTIC	124	5	126324	8	1	2	0	2	1	1	0	0	0	6	0	0	0		0	0	0	Tall Tower; Halo	
+TECH_PARATERRAFORMING	Paraterraforming	GALACTIC	124	11	126324	11	1	0	0	1	0	0	0	0	0	10	0	1	0		0	0	0		
+TECH_ASTROECOLOGY	Astroecology	GALACTIC	124	15	126324	7	1	0	0	1	0	0	0	0	0	6	0	0	0		0	0	0		
+TECH_GEOSCULPTING	Geosculpting	GALACTIC	124	17	126324	6	2	1	0	3	1	1	0	0	0	3	0	0	0		0	0	0	Atlantis	
+TECH_LAUNCH_ARCOLOGY	Launch Arcology	GALACTIC	125	5	130429	4	1	3	0	1	0	0	0	0	0	3	0	0	0		0	0	0	Elysium; Planet Cloud; Triton Military Base	
+TECH_SPACEPUNK	Spacepunk	GALACTIC	125	7	130429	0	0	0	0	0	0	0	0	0	0	0	0	0	4		0	2	0		
+TECH_PLANETARY_TERRAFORMING	Planetary Terraforming	GALACTIC	125	13	130429	8	1	3	1	1	0	0	0	0	0	5	2	0	0		0	0	0	Terraformed Mars; Terraformed Venus; Terraformed Mercury	Martian Ecopoiesis Bureau
+TECH_ATOMIC_SCALE_ENGINEERING	Atomic Scale Engineering	GALACTIC	126	3	134744	13	9	1	0	10	1	1	0	0	0	3	0	0	0		0	0	0	Orbital Ring	
+TECH_FUSION_SPACECRAFT	Fusion Spacecraft	GALACTIC	126	9	134744	10	2	0	0	2	0	0	0	0	0	8	0	0	0		0	0	0		
+TECH_CLOSED_ECONOMIES	Closed Economies	GALACTIC	126	15	134744	8	1	1	2	3	0	0	0	0	2	4	1	0	0		0	0	0	Project Persephone	Universal Economy; Sol Reserve Exchange
+TECH_COLONY_GOVERNANCE	Colony Governance	GALACTIC	127	5	139278	5	1	0	1	2	0	0	0	0	1	3	0	1	0		0	0	0		The Sol Assembly
+TECH_CULTURAL_EVOLUTION	Cultural Evolution	GALACTIC	127	7	139278	8	1	0	0	1	0	0	0	0	0	7	0	2	0		0	0	0		
+TECH_LUNAR_TERRAFORMING	Lunar Terraforming	GALACTIC	127	11	139278	14	1	10	1	1	0	0	0	0	0	12	1	0	0		0	0	0	Terraformed Luna; Terraformed Titan; Terraformed Callisto; Terraformed Ceres; Terraformed Europa; Terraformed Ganymede; Terraformed Oberon; Terraformed Pluto; Terraformed Titania; Terraformed Triton	Lunar Mass Driver Grid
+TECH_PRECISION_SOCIAL_ENGINEERING	Precision Social Engineering	GALACTIC	127	13	139278	10	1	0	1	1	0	0	0	0	0	9	0	0	0		0	0	0		Venusian Aerostat Capitol
+TECH_NANOMORPHIC_TROIDS	Nanomorphic Troids	GALACTIC	128	1	144040	5	0	0	1	1	0	0	0	0	1	4	0	0	0		0	0	0		Human Mod (Nanomorphism)
+TECH_ATOMIZATION_FIELD	Atomization Field	GALACTIC	128	3	144040	5	2	0	0	2	0	0	0	0	0	3	0	0	0		0	0	0		
+TECH_COSMIC_PERSPECTIVE	Cosmic Perspective	GALACTIC	128	11	144040	18	10	2	0	12	2	2	0	0	0	6	0	0	0		0	0	0	10,000 Year Clock; Exodus	
+TECH_MOLECULAR_ASSEMBLY	Molecular Assembly	GALACTIC	129	3	149039	7	4	0	1	4	0	0	0	0	0	3	0	0	0		0	0	0		Titan Cryochemical Conservatory
+TECH_TELEPORTATION	Teleportation	GALACTIC	129	5	149039	4	2	0	0	2	0	0	0	0	0	2	0	0	0		0	0	0		
+TECH_WEAPONIZED_DISINTEGRATION	Weaponized Disintegration	GALACTIC	129	7	149039	7	1	1	0	2	1	1	0	0	0	5	0	0	0		0	0	0	Starfleet Academy	
+TECH_DATA_ARCHIVAL	Data Archival	GALACTIC	129	13	149039	6	1	2	1	2	1	1	0	0	0	4	0	0	0		0	0	0	Encyclopedia Galactica; Earth History Backup	Laser StarWay
+TECH_PLANET_CRACKING	Planet Cracking	GALACTIC	130	11	154284	12	2	0	1	2	0	0	0	0	0	10	0	0	0		0	0	0		Neptune Orbital Ring
+TECH_PLANET_SCOUTING	Planet Scouting	GALACTIC	130	13	154284	9	1	0	0	1	0	0	0	0	0	8	0	1	0		0	0	0		
+TECH_ADAPTIVE_RADIATION	Adaptive Radiation	GALACTIC	130	15	154284	5	1	0	1	1	0	0	0	0	0	4	0	1	0		0	0	0		Life - Liquid Nitrogen
+TECH_GERONTOCRACY	Gerontocracy	GALACTIC	131	1	159944	4	1	0	0	1	0	0	0	0	0	3	0	0	0		0	0	0		
+TECH_ADAPTIVE_ARCHITECTURE	Adaptive Architecture	GALACTIC	131	3	159944	10	1	1	0	2	1	1	0	0	0	8	0	0	0		0	0	0	Grand Spacescraper	
+TECH_ACNP_PROPULSION	ACNP Propulsion	GALACTIC	131	9	159944	8	1	4	1	1	0	0	0	0	0	7	0	0	0		0	0	0	Bracewell Probes; Mercury Antimatter Factory; Gliese 163c Colony; HD 85512b Colony	Belt Logistics Directorate
+TECH_GRAVITY_CONTROL	Gravity Control	GALACTIC	131	13	159944	6	2	1	0	2	0	0	0	0	0	4	0	0	0		0	0	0	Artificial Venus Rotation	
+TECH_POSTHUMANISM	Posthumanism	GALACTIC	131	15	159944	17	9	0	3	11	0	0	0	0	2	6	0	0	0		0	0	0		Human Mod (Information-Based); Human Mod (Metaphysical); Life - Silicon-Dioxide
+TECH_STAR_LIFTING	Star Lifting	GALACTIC	132	1	166029	4	1	0	0	1	0	0	0	0	0	3	0	3	0		0	0	0		
+TECH_ANTIMATTER_ROCKETS	Antimatter Rockets	GALACTIC	132	3	166029	6	1	2	0	1	0	0	0	0	0	5	0	0	0		0	0	0	Kepler 186f Colony; Kepler 22b Colony	
+TECH_PLANET_SCANNING	Planet Scanning	GALACTIC	132	5	166029	7	1	1	0	1	0	0	0	0	0	6	0	0	0		0	0	0	The Heliopause Beacon	
+TECH_ECOSYNTHESIS	Ecosynthesis	GALACTIC	132	7	166029	9	0	1	2	2	0	0	0	0	2	6	1	0	0		0	0	0	Eden	Prime Directive; Gaia Memorial Gardens
+TECH_PLANET_ENGINEERING	Planet Engineering	GALACTIC	132	9	166029	10	1	1	1	1	0	0	0	0	0	9	0	0	0		0	0	0	Jovian Magnetosphere Power Plant	Life - Supercritical CO2
+TECH_WEAPONIZED_GRAVITY_FIELDS	Weaponized Gravity Fields	GALACTIC	132	13	166029	3	1	0	1	2	0	0	0	0	1	1	0	0	0		0	0	0		Sol Defense Command
+TECH_ASTROANTHROPOLOGY	Astroanthropology	GALACTIC	132	15	166029	5	3	0	1	3	0	0	0	0	0	2	0	0	0		0	0	0		The Registry of Sol-Born Nations
+TECH_WEAPONIZED_ANTIMATTER	Weaponized Antimatter	GALACTIC	133	1	172549	4	2	0	1	2	0	0	0	0	0	2	0	0	0		0	0	0		Cislunar Antimatter Harvester
+TECH_JOVIAN_TERRAFORMING	Jovian Terraforming	GALACTIC	133	5	172549	9	1	4	1	1	0	0	0	0	0	8	0	0	0		0	0	0	Terraformed Jupiter; Terraformed Neptune; Terraformed Saturn; Terraformed Uranus	Jovian Volatiles Consortium
+TECH_ARTIFICIAL_PLANETS	Artificial Planets	GALACTIC	133	7	172549	10	1	1	0	1	0	0	0	0	0	9	0	1	0		0	0	0	Onyx	
+TECH_ORBITAL_ENGINEERING	Orbital Engineering	GALACTIC	133	9	172549	8	1	1	1	1	0	0	0	0	0	7	0	0	0		0	0	0	Captured Io	Cislunar Shipwright Assembly
+TECH_SINGULARITY_STABILIZATION	Singularity Stabilization	GALACTIC	133	11	172549	16	7	2	1	10	2	2	0	0	1	6	0	0	0		0	0	0	Time Ship; United Federation of Planets	Section 31
+TECH_ASTROENGINEERING	Astroengineering	GALACTIC	133	15	172549	6	0	1	0	0	0	0	0	0	0	5	1	0	0		0	0	1	Solar Dyson Sphere	
+TECH_PICOTECHNOLOGY	Picotechnology	GALACTIC	134	1	179514	13	9	1	0	9	0	0	0	0	0	4	0	0	0		0	0	0	Grand Unified Accelerator	
+TECH_ARTIFICIAL_STARS	Artificial Stars	GALACTIC	134	3	179514	29	16	2	3	20	1	1	0	0	3	5	4	0	0		0	0	0	Dinosaur Park; Solar Core Probe	Interplanetary Rail; Human Mod (Pure Energy); Solar Nova Survival Plan
+TECH_MEGASTRONG_ALLOYS	Megastrong Alloys	GALACTIC	134	9	179514	12	2	3	2	5	2	2	0	0	1	7	0	0	0		0	0	0	Orichalcum Forge; Mithril Importer; Mithril Foundry	Human Mod (Alien Hybrid); The Trojan Deep-Time Vault
+TECH_STELLAR_COMPUTING	Stellar Computing	GALACTIC	134	17	179514	17	6	3	3	10	1	1	0	0	3	7	0	0	0		0	0	0	Deep Thought; Computronium Titan; Solar Matrioshka Brain	Human Mod (Archailect); Human Mod (Transapient); The Noosphere
+TECH_STELLAR_ENGINE	Stellar Engine	GALACTIC	135	3	186934	11	4	3	1	5	0	0	0	0	1	6	0	0	0		0	0	0	Artificial Constellation; Hyades Star Cluster Colony; NGC 6811 Colony	Human Mod (Immortal)
+TECH_PHASING	Phasing	GALACTIC	135	9	186934	19	10	2	3	15	2	2	0	0	3	4	0	0	0		0	0	0	Bizarro World; Flatland	Human Mod (Atemporal); Human Mod (High-Dimensional); Human Mod (Non-spatial)
+TECH_KARDASHEV_ASCENSION	Kardashev Ascension	GALACTIC	137	9	6000000	7	2	2	0	3	1	1	0	0	0	2	2	0	3		0	3	0	Ascension Gate; Dyson Swarm Coordinator	

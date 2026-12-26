@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../../../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_BONUS_HZ_BEAMED_POWER</Tag>
+		<English>Beamed Power</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BONUS_HZ_BEAMED_POWER_PEDIA</Tag>
+		<English>[COLOR_HIGHLIGHT_TEXT]Beamed Power[COLOR_REVERT] is sunlight collected in space and sent down to a receiver as a beam of microwaves or laser light. Peter Glaser of Arthur D. Little proposed the solar power satellite in the journal Science in 1968: a huge array in geostationary orbit, where the Sun almost never sets, would turn sunlight into microwaves aimed at an antenna field on the ground. NASA and the US Department of Energy studied the idea from 1977 to 1980 and drew up a reference design that delivered five gigawatts per satellite. In 1975 engineers at the Goldstone tracking complex in California received more than 30 kilowatts beamed across about a mile. Japanese teams tested ground-to-ground beaming in 2015, and in 2023 Caltech's MAPLE experiment, flying on a small demonstration satellite, sent power between receivers in orbit and pointed a detectable beam at a receiver on its campus in Pasadena.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BONUS_HZ_ORBITAL_HARVEST</Tag>
+		<English>Orbital Harvest</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BONUS_HZ_ORBITAL_HARVEST_PEDIA</Tag>
+		<English>[COLOR_HIGHLIGHT_TEXT]Orbital Harvest[COLOR_REVERT] is staple food grown in free-flying habitats and shipped to the worlds below. Gerard K. O'Neill's space colony designs of the 1970s, popularised in his book The High Frontier in 1976, set the farms apart from the living spaces in separate agricultural sections with their own controlled climate, lit by mirrors and sealed against pests and plant disease. Because engineers set the length of the day and the season in each section, harvests can be staggered so that one is always coming in, with no drought, hail or frost to fear. Plant growth in orbit is real: in 2015 astronauts on the International Space Station ate red romaine lettuce grown in the station's Veggie unit. A mature orbital economy would send grain and produce down by the shipload to the colonies and to Earth's crowded cities.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BONUS_HZ_HABITAT_MODULES</Tag>
+		<English>Habitat Modules</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BONUS_HZ_HABITAT_MODULES_PEDIA</Tag>
+		<English>[COLOR_HIGHLIGHT_TEXT]Habitat Modules[COLOR_REVERT] are standard pressurised hull sections - cylinders with hatches, berthing rings, life-support plumbing and shielding built in - made in orbital yards and joined like building blocks. Every space station so far has been built this way. Skylab in 1973 was a single module converted from a rocket stage; the Soviet station Mir grew module by module from 1986, and the International Space Station was assembled in orbit between 1998 and 2011 from more than a dozen pressurised modules built in the United States, Russia, Europe and Japan. In 2016 the expandable BEAM module, made by Bigelow Aerospace, was attached to the station and inflated. Modules built in orbit instead of launched from the ground no longer have to fit inside a rocket, and they can be shipped wherever a new habitat is being raised.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PHASED_ARRAY_TRANSMITTER</Tag>
+		<English>Phased-Array Power Transmitter</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PHASED_ARRAY_TRANSMITTER_PEDIA</Tag>
+		<English>In the reference design drawn up by NASA and the US Department of Energy in 1979, each solar power satellite carried a transmitting antenna about a kilometre across, built from thousands of microwave subarrays whose output was kept in step electronically. Such a phased array steers its beam without moving parts. The receiving station on the ground sends up a pilot signal and the array locks its beam onto it; if the pilot signal is lost, the subarrays fall out of step and the beam spreads out harmlessly instead of wandering across the countryside. An orbital city builds its transmitter beside its solar arrays and sells the surplus energy to every receiver within reach of the beam.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PHASED_ARRAY_TRANSMITTER_STRATEGY</Tag>
+		<English>Build it in an orbital city that already has a solar array to create Beamed Power and earn gold from power sales. Each transmitter you own adds gold to every rectenna you own on Earth, the Moon, Mars and Titan, so the power bill of the planets grows with every collector you put in orbit; every rectenna needs at least one transmitter somewhere in your empire.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_RECTENNA_FARM</Tag>
+		<English>Rectenna Farm</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_RECTENNA_FARM_PEDIA</Tag>
+		<English>A rectenna, a word coined by the Raytheon engineer William C. Brown in the 1960s, is a rectifying antenna: a field of small dipole antennas, each with a diode that turns incoming microwaves straight into direct current. Brown's laboratory rectennas converted well over 80 percent of the microwave power that reached them. The solar power satellite studies of the 1970s called for receiving stations about ten by thirteen kilometres in size, an open wire mesh on low supports that lets most sunlight and rain through, so that the land beneath could still be farmed or grazed. A rectenna burns nothing and needs no fuel: it simply feeds the grid with energy gathered in orbit.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_RECTENNA_FARM_STRATEGY</Tag>
+		<English>Gives an Earth city clean electric power with no fuel and no smoke, solid production, and supplies Beamed Power to the city and its trade network. Each transmitter you own adds gold to every rectenna you own. Needs a Phased-Array Power Transmitter anywhere in your empire; a single transmitter is enough for every Earth city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_LUNAR_NIGHT_RECTENNA</Tag>
+		<English>Lunar Night Rectenna</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_LUNAR_NIGHT_RECTENNA_PEDIA</Tag>
+		<English>The Moon turns once a month, so most of its surface spends about fourteen Earth days in darkness, with temperatures falling below minus 170 degrees Celsius. Batteries big enough to carry a base through that night are enormous, which is why lunar planners have long looked at sending power instead: from satellites in lunar orbit, from arrays on the almost always sunlit crater rims near the poles, or from the orbital cities beyond. A Lunar Night Rectenna is a mesh field laid over the regolith that keeps smelters, greenhouses and heaters running through the long dark.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_LUNAR_NIGHT_RECTENNA_STRATEGY</Tag>
+		<English>Gives a lunar city electric power, a production bonus and a little health, and supplies Beamed Power there. Needs a Phased-Array Power Transmitter anywhere in your empire.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_DUST_STORM_RECTENNA</Tag>
+		<English>Dust-Storm Rectenna</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_DUST_STORM_RECTENNA_PEDIA</Tag>
+		<English>Mars has seasons of dust. Local storms blow up every year, and every few Martian years one spreads until it veils the whole planet for weeks. In 2018 such a global storm darkened the sky over the rover Opportunity until its solar panels could no longer keep it alive, ending a mission that had lasted almost fifteen years. Microwaves pass through dust that blocks sunlight, so a colony with a rectenna keeps its greenhouse lamps and workshops running whatever the sky looks like.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_DUST_STORM_RECTENNA_STRATEGY</Tag>
+		<English>Gives a Martian city electric power, extra food and some production, and supplies Beamed Power there. Needs a Phased-Array Power Transmitter anywhere in your empire.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_TITAN_RELAY_RECTENNA</Tag>
+		<English>Titan Relay Rectenna</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_TITAN_RELAY_RECTENNA_PEDIA</Tag>
+		<English>Saturn lies nearly ten times farther from the Sun than Earth, and Titan's thick orange haze lets only about a tenth of a percent of Earth's sunlight reach the ground. Solar panels there are close to useless; NASA's Dragonfly rotorcraft, chosen in 2019 to fly on Titan, carries a nuclear power source for that reason. A colony can import its energy instead: collectors in the bright inner system send it outward along chains of relay stations, and a receiving field turns it into heat, current for industry and light for indoor gardens. For people who never see a sunny day, the lamps matter as much as the factories.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_TITAN_RELAY_RECTENNA_STRATEGY</Tag>
+		<English>Gives a Titan city production and health that grows with its population, and supplies Beamed Power there. Needs a Phased-Array Power Transmitter anywhere in your empire.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_BEAMED_POWER_MAINS</Tag>
+		<English>Beamed Power Mains</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_BEAMED_POWER_MAINS_PEDIA</Tag>
+		<English>Nikola Tesla began his Wardenclyffe tower on Long Island in 1901, hoping to send electricity to customers without wires. The money ran out, the tower never did what he intended, and it was demolished in 1917. A city fed from orbit achieves something like his dream: power arrives through the rectenna fields and is passed on through buried superconducting mains and short-range wireless links to every apartment block, workshop and vehicle. The more people live in the city, the more work the mains do.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_BEAMED_POWER_MAINS_STRATEGY</Tag>
+		<English>Gives production for every citizen, so it is best in your largest Earth cities. It needs Beamed Power continuously: if the city loses access to it, the mains stop working until supply returns.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PERPETUAL_HARVEST_DECKS</Tag>
+		<English>Perpetual Harvest Decks</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PERPETUAL_HARVEST_DECKS_PEDIA</Tag>
+		<English>Farm decks inside a rotating habitat get exactly the light, warmth and humidity their crops need, every day of the year. Mirrors bring in sunlight on a schedule set by agronomists, sealed decks keep pests and blights out, and nothing is lost to drought, hail or frost. Stacked along the hulls of the habitat's great cylinders, the decks harvest grain, beans and oilseed without pause, far more than the city itself eats. The surplus is milled, packed and sent down to the worlds as Orbital Harvest.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PERPETUAL_HARVEST_DECKS_STRATEGY</Tag>
+		<English>Gives an orbital city extra food and creates Orbital Harvest for your colonies and for Earth. It needs Photosynthetic Bay Farms and one of the large habitat hulls, from the Cylinder Archipelago onward, in the city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_HARVEST_DOWNPORT</Tag>
+		<English>Orbital Harvest Downport</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_HARVEST_DOWNPORT_PEDIA</Tag>
+		<English>Food from orbit comes down in bulk. At the downport, reusable cargo landers bring down sealed containers of grain and produce from the farm cylinders; the containers are unloaded, inspected and sent on by rail and road to the markets of the region, and the landers go back up with empty containers and seed stock. The downport is the place where orbital food becomes an ordinary commodity on Earth, priced and traded like any other.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_HARVEST_DOWNPORT_STRATEGY</Tag>
+		<English>Lands Orbital Harvest on Earth and spreads it through the city's trade network, with a little gold. Needs a Commercial Spaceport in the city and Perpetual Harvest Decks in your empire; each further downport needs more decks.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_COLONY_PROVISION_DEPOT</Tag>
+		<English>Colony Provision Depot</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_COLONY_PROVISION_DEPOT_PEDIA</Tag>
+		<English>Surface colonies on the Moon, Mars, Venus and Titan can grow much of their own food, but every farm dome competes with housing and industry for pressurised space. A provision depot receives regular shipments of grain, legumes and dried produce from the orbital farm cylinders, keeps a reserve against crop failures and dust seasons, and lets the colony give its domes over to people. It is supply rather than self-sufficiency, and most colonists are glad of it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_COLONY_PROVISION_DEPOT_STRATEGY</Tag>
+		<English>Gives a colony on the Moon, Mars, Venus or Titan extra food and supplies Orbital Harvest there. Needs Perpetual Harvest Decks anywhere in your empire.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_ORBITAL_PRODUCE_MARKET</Tag>
+		<English>Orbital Produce Market</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_ORBITAL_PRODUCE_MARKET_PEDIA</Tag>
+		<English>In a world fed partly from orbit, the Orbital Produce Market is where the food of the farm cylinders reaches the shopper: a great covered hall selling grain, fruit and greens harvested in space the week before, alongside cultured meat and local specialities. A steady supply from above keeps prices low and diets varied even in cities of many millions, and lets the countryside return to forest and wilderness.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_ORBITAL_PRODUCE_MARKET_STRATEGY</Tag>
+		<English>Gives an Earth city food and health, and more health if it also has Cultured Meat. It needs Orbital Harvest continuously and switches off while the city has none.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_HABITAT_MODULE_WORKS</Tag>
+		<English>Habitat Module Works</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_HABITAT_MODULE_WORKS_PEDIA</Tag>
+		<English>The Habitat Module Works turns asteroid metal and glass into standard pressurised sections on a production line in free fall. Hull rings are rolled and welded by machine, hatches, windows and berthing collars are fitted, wiring and life-support plumbing are installed and pressure-tested, and the finished module floats out of the yard ready to be towed away. Built in orbit, a module can be far larger than anything a rocket could launch; built to a common standard, it fits any habitat that needs more room.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_HABITAT_MODULE_WORKS_STRATEGY</Tag>
+		<English>Build it in an orbital city with a truss or assembly yard to create Habitat Modules, with some production and gold. The modules speed up habitat hulls in orbit and let the Moon and Mars build prefabricated dome quarters.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_HULL_OUTFITTING_DOCK</Tag>
+		<English>Modular Hull Outfitting Dock</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_HULL_OUTFITTING_DOCK_PEDIA</Tag>
+		<English>Large rotating habitats are not built from scratch. The outfitting dock takes delivered habitat modules and joins them into the growing hull: sections are aligned, berthed and welded, pressurised one after another, then lined, shielded and furnished. Because the modules arrive tested and complete, the work that remains is assembly rather than fabrication, and a new torus or cylinder rises far faster than one built plate by plate.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_HULL_OUTFITTING_DOCK_STRATEGY</Tag>
+		<English>Makes every habitat hull from the Bernal Sphere to the Sunward Habitat Shell faster to build in this city. It works only while the city has Habitat Modules; the surest way is to build it in a city with its own Habitat Module Works.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREFAB_DOME_QUARTER</Tag>
+		<English>Prefabricated Dome Quarter</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREFAB_DOME_QUARTER_PEDIA</Tag>
+		<English>On the Moon and Mars the hardest part of a new neighbourhood is the pressure shell. A prefabricated dome quarter is put together from habitat modules made in orbit and landed in kit form: pressure segments, airlocks and ready-plumbed living units are bolted to a frame and banked with regolith for shielding in weeks instead of years. Colonists get room to spread out, with gardens and plazas lit through shielded skylights, and the colony can grow without crowding.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_PREFAB_DOME_QUARTER_STRATEGY</Tag>
+		<English>Gives a lunar or Martian city happiness and health, and more happiness if it has Beamed Power. Needs a Habitat Module Works anywhere in your empire to ship the modules down.</English>
+	</TEXT>
+</Civ4GameText>

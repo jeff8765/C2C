@@ -1,0 +1,634 @@
+START 20:46:19
+after_r15: 147557 files
+TAKE EXIT 0
+CHANGED LIVE:Assets/Config/init.xml
+CHANGED LIVE:Assets/Modules/Horizons/Horizons_CIV4ArtDefines_Building.xml
+CHANGED LIVE:Assets/Modules/Horizons/Horizons_CIV4ArtDefines_Movie.xml
+CHANGED LIVE:Assets/Modules/Horizons/Horizons_TX_CIV4TechInfos.xml
+CHANGED LIVE:Assets/Python/Contrib/HzAtlas.py
+CHANGED LIVE:Assets/Python/Contrib/HzTapestry.py
+CHANGED LIVE:Assets/Python/EntryPoints/CvRandomEventInterface.py
+CHANGED LIVE:Assets/XML/Technologies/CIV4TechInfos.xml
+CHANGED art/build_art.py
+CHANGED art/prod/manifest.json
+CHANGED backups/assemble_staging_restore.log
+CHANGED content/r13/INSTALL_R13.md
+CHANGED content/r7/weave/verify_last.txt
+CHANGED final/Assets/Modules/Horizons/Horizons_CIV4ArtDefines_Building.xml
+CHANGED final/Assets/Modules/Horizons/Horizons_CIV4ArtDefines_Movie.xml
+CHANGED final/Assets/Modules/Horizons/Horizons_TX_CIV4TechInfos.xml
+CHANGED final/weave/Horizons_TX_CIV4TechInfos.xml
+CHANGED final/weave/core_patch_techs.json
+CHANGED final/weave/emit_summary.json
+CHANGED tools/assemble.py
+CHANGED tools/build_refs_r11.py
+CHANGED tools/core_units.py
+CHANGED tools/hz_refs_r11_installed.json
+CHANGED tools/integrate.py
+CHANGED tools/rehome_model.cache.json
+CHANGED tools/test_stage.py
+CHANGED tools/validate_r11.py
+ADDED LIVE:Assets/Modules/Horizons/Horizons_LH_CIV4BuildingInfos.xml
+ADDED LIVE:Assets/Modules/Horizons/Horizons_LK_CIV4ArtDefines_Building.xml
+ADDED LIVE:Assets/Modules/Horizons/Horizons_LK_CIV4BuildingInfos.xml
+ADDED LIVE:Assets/Modules/Horizons/Horizons_LO_CIV4ArtDefines_Interface.xml
+ADDED LIVE:Assets/Modules/Horizons/Horizons_LP_CIV4EventInfos.xml
+ADDED LIVE:Assets/Modules/Horizons/Horizons_LP_CIV4EventTriggerInfos.xml
+ADDED LIVE:Assets/Modules/Horizons/Horizons_LS_CIV4EventInfos.xml
+ADDED LIVE:Assets/Modules/Horizons/Horizons_LS_CIV4EventTriggerInfos.xml
+ADDED LIVE:Assets/Modules/Horizons/Horizons_LV_CIV4EventInfos.xml
+ADDED LIVE:Assets/Modules/Horizons/Horizons_LV_CIV4EventTriggerInfos.xml
+ADDED LIVE:Assets/Modules/Horizons/Horizons_LW_CIV4BuildingInfos.xml
+ADDED LIVE:Assets/Modules/Horizons/Horizons_LW_CIV4ProjectInfo.xml
+ADDED LIVE:Assets/Python/Contrib/HzVoyages.py
+ADDED LIVE:Assets/Python/Contrib/HzVoyagesData.py
+ADDED LIVE:Assets/Python/Contrib/HzVoyagesScreen.py
+ADDED LIVE:Assets/XML/GameText/Modules/Horizons/Horizons_LH_CIV4GameText.xml
+ADDED LIVE:Assets/XML/GameText/Modules/Horizons/Horizons_LK_CIV4GameText.xml
+ADDED LIVE:Assets/XML/GameText/Modules/Horizons/Horizons_LO_CIV4GameText.xml
+ADDED LIVE:Assets/XML/GameText/Modules/Horizons/Horizons_LP_CIV4GameText.xml
+ADDED LIVE:Assets/XML/GameText/Modules/Horizons/Horizons_LS_CIV4GameText.xml
+ADDED LIVE:Assets/XML/GameText/Modules/Horizons/Horizons_LT_CIV4GameText.xml
+ADDED LIVE:Assets/XML/GameText/Modules/Horizons/Horizons_LV_CIV4GameText.xml
+ADDED LIVE:Assets/XML/GameText/Modules/Horizons/Horizons_LW_CIV4GameText.xml
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_lp_daughter_worlds.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_lp_instruments.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_lp_receivers.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_lp_rival_sail.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_lp_second_town.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_lp_ship_children.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_ls_alpha_centauri.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_ls_barnards_star.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_ls_epsilon_eridani.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_ls_gliese_1002.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_ls_gliese_1061.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_ls_lalande_21185.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_ls_luytens_star.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_ls_ross_128.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_ls_tau_ceti.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_ls_teegardens_star.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_ls_trappist_1.dds
+ADDED LIVE:Assets/art/Event_Images/Horizons/hz_ls_wolf_1061.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_autonomy_testbed.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_custody_relay.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_dust_range.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_earthshine_observatory.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_exo_earth_imager.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_heliopause_observatory.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_imap.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_life_interferometer.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_light_curve_works.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_long_watch_receiver.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_parallax_baseline.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_project_hyperion.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_project_lyra.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_seed_s1.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_seed_s2.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_seed_s3.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_seed_s4.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_terminator_lab.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_wait_bureau.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_world_s1.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_world_s2.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_world_s3.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_lv_world_s4.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_proj_lv_atlas.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_tech_atmospheric_biosignatures.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_tech_deep_space_parallax.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_tech_delay_tolerant_networking.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_tech_exocartography.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_tech_interstellar_dust_shielding.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_tech_local_interstellar_medium.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_tech_mission_autonomy.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_tech_red_dwarf_habitability.dds
+ADDED LIVE:Assets/art/Interface/Buttons/Horizons/hz_tech_wait_calculation.dds
+ADDED LIVE:Assets/art/Interface/Screens/Horizons/hz_lo_sky_chart.dds
+ADDED LIVE:Assets/art/movies/Horizons/hz_lv_exo_earth_imager.dds
+ADDED LIVE:Assets/art/movies/Horizons/hz_lv_imap.dds
+ADDED LIVE:Assets/art/movies/Horizons/hz_lv_life_interferometer.dds
+ADDED LIVE:Assets/art/movies/Horizons/hz_lv_project_hyperion.dds
+ADDED LIVE:Assets/art/movies/Horizons/hz_lv_project_lyra.dds
+ADDED art/build_art.py.bak_r15
+ADDED art/prod/event/hz_lp_daughter_worlds.png
+ADDED art/prod/event/hz_lp_instruments.png
+ADDED art/prod/event/hz_lp_receivers.png
+ADDED art/prod/event/hz_lp_rival_sail.png
+ADDED art/prod/event/hz_lp_second_town.png
+ADDED art/prod/event/hz_lp_ship_children.png
+ADDED art/prod/event/hz_ls_alpha_centauri.png
+ADDED art/prod/event/hz_ls_barnards_star.png
+ADDED art/prod/event/hz_ls_epsilon_eridani.png
+ADDED art/prod/event/hz_ls_gliese_1002.png
+ADDED art/prod/event/hz_ls_gliese_1061.png
+ADDED art/prod/event/hz_ls_lalande_21185.png
+ADDED art/prod/event/hz_ls_luytens_star.png
+ADDED art/prod/event/hz_ls_ross_128.png
+ADDED art/prod/event/hz_ls_tau_ceti.png
+ADDED art/prod/event/hz_ls_teegardens_star.png
+ADDED art/prod/event/hz_ls_trappist_1.png
+ADDED art/prod/event/hz_ls_wolf_1061.png
+ADDED art/prod/icon/hz_lv_autonomy_testbed.png
+ADDED art/prod/icon/hz_lv_custody_relay.png
+ADDED art/prod/icon/hz_lv_dust_range.png
+ADDED art/prod/icon/hz_lv_earthshine_observatory.png
+ADDED art/prod/icon/hz_lv_exo_earth_imager.png
+ADDED art/prod/icon/hz_lv_heliopause_observatory.png
+ADDED art/prod/icon/hz_lv_imap.png
+ADDED art/prod/icon/hz_lv_life_interferometer.png
+ADDED art/prod/icon/hz_lv_light_curve_works.png
+ADDED art/prod/icon/hz_lv_long_watch_receiver.png
+ADDED art/prod/icon/hz_lv_parallax_baseline.png
+ADDED art/prod/icon/hz_lv_project_hyperion.png
+ADDED art/prod/icon/hz_lv_project_lyra.png
+ADDED art/prod/icon/hz_lv_seed_s1.png
+ADDED art/prod/icon/hz_lv_seed_s2.png
+ADDED art/prod/icon/hz_lv_seed_s3.png
+ADDED art/prod/icon/hz_lv_seed_s4.png
+ADDED art/prod/icon/hz_lv_terminator_lab.png
+ADDED art/prod/icon/hz_lv_wait_bureau.png
+ADDED art/prod/icon/hz_lv_world_s1.png
+ADDED art/prod/icon/hz_lv_world_s2.png
+ADDED art/prod/icon/hz_lv_world_s3.png
+ADDED art/prod/icon/hz_lv_world_s4.png
+ADDED art/prod/icon/hz_proj_lv_atlas.png
+ADDED art/prod/icon/hz_tech_atmospheric_biosignatures.png
+ADDED art/prod/icon/hz_tech_deep_space_parallax.png
+ADDED art/prod/icon/hz_tech_delay_tolerant_networking.png
+ADDED art/prod/icon/hz_tech_exocartography.png
+ADDED art/prod/icon/hz_tech_interstellar_dust_shielding.png
+ADDED art/prod/icon/hz_tech_local_interstellar_medium.png
+ADDED art/prod/icon/hz_tech_mission_autonomy.png
+ADDED art/prod/icon/hz_tech_red_dwarf_habitability.png
+ADDED art/prod/icon/hz_tech_wait_calculation.png
+ADDED art/prod/plate/hz_lo_sky_chart.png
+ADDED art/prod/splash/hz_lv_exo_earth_imager.png
+ADDED art/prod/splash/hz_lv_imap.png
+ADDED art/prod/splash/hz_lv_life_interferometer.png
+ADDED art/prod/splash/hz_lv_project_hyperion.png
+ADDED art/prod/splash/hz_lv_project_lyra.png
+ADDED backups/assemble_staging_undone/20261206_160812/DX/XML/GameText/Modules/Horizons/Horizons_DX_CIV4GameText.xml
+ADDED backups/assemble_staging_undone/20261206_160812/DX/notes_DX.md
+ADDED backups/assemble_staging_undone/20261206_160812/KX/XML/GameText/Modules/Horizons/Horizons_KX_CIV4GameText.xml
+ADDED backups/assemble_staging_undone/20261206_160812/KX/notes_KX.md
+ADDED backups/assemble_staging_undone/20261206_160812/KZ/XML/GameText/Modules/Horizons/Horizons_KZ_CIV4GameText.xml
+ADDED backups/assemble_staging_undone/20261206_160812/KZ/notes_KZ.md
+ADDED backups/assemble_staging_undone/20261206_160812/PH/Modules/Horizons/Horizons_PH_CIV4BuildingInfos.xml
+ADDED backups/assemble_staging_undone/20261206_160812/SG/XML/GameText/Modules/Horizons/Horizons_SG_CIV4GameText.xml
+ADDED backups/assemble_staging_undone/20261206_160812/WN/Modules/Horizons/Horizons_WN_CIV4BuildInfos.xml
+ADDED backups/assemble_staging_undone/20261206_160812/WN/Modules/Horizons/Horizons_WN_CIV4ImprovementInfos.xml
+ADDED backups/assemble_staging_undone/20261206_194040/DX/XML/GameText/Modules/Horizons/Horizons_DX_CIV4GameText.xml
+ADDED backups/assemble_staging_undone/20261206_194040/DX/notes_DX.md
+ADDED backups/assemble_staging_undone/20261206_194040/KX/XML/GameText/Modules/Horizons/Horizons_KX_CIV4GameText.xml
+ADDED backups/assemble_staging_undone/20261206_194040/KX/notes_KX.md
+ADDED backups/assemble_staging_undone/20261206_194040/KZ/XML/GameText/Modules/Horizons/Horizons_KZ_CIV4GameText.xml
+ADDED backups/assemble_staging_undone/20261206_194040/KZ/notes_KZ.md
+ADDED backups/assemble_staging_undone/20261206_194040/PH/Modules/Horizons/Horizons_PH_CIV4BuildingInfos.xml
+ADDED backups/assemble_staging_undone/20261206_194040/SG/XML/GameText/Modules/Horizons/Horizons_SG_CIV4GameText.xml
+ADDED backups/assemble_staging_undone/20261206_194040/WN/Modules/Horizons/Horizons_WN_CIV4BuildInfos.xml
+ADDED backups/assemble_staging_undone/20261206_194040/WN/Modules/Horizons/Horizons_WN_CIV4ImprovementInfos.xml
+ADDED final/Assets/Modules/Horizons/Horizons_LH_CIV4BuildingInfos.xml
+ADDED final/Assets/Modules/Horizons/Horizons_LK_CIV4ArtDefines_Building.xml
+ADDED final/Assets/Modules/Horizons/Horizons_LK_CIV4BuildingInfos.xml
+ADDED final/Assets/Modules/Horizons/Horizons_LO_CIV4ArtDefines_Interface.xml
+ADDED final/Assets/Modules/Horizons/Horizons_LP_CIV4EventInfos.xml
+ADDED final/Assets/Modules/Horizons/Horizons_LP_CIV4EventTriggerInfos.xml
+ADDED final/Assets/Modules/Horizons/Horizons_LS_CIV4EventInfos.xml
+ADDED final/Assets/Modules/Horizons/Horizons_LS_CIV4EventTriggerInfos.xml
+ADDED final/Assets/Modules/Horizons/Horizons_LV_CIV4EventInfos.xml
+ADDED final/Assets/Modules/Horizons/Horizons_LV_CIV4EventTriggerInfos.xml
+ADDED final/Assets/Modules/Horizons/Horizons_LW_CIV4BuildingInfos.xml
+ADDED final/Assets/Modules/Horizons/Horizons_LW_CIV4ProjectInfo.xml
+ADDED final/Assets/Python/Contrib/HzVoyages.py
+ADDED final/Assets/Python/Contrib/HzVoyagesData.py
+ADDED final/Assets/Python/Contrib/HzVoyagesScreen.py
+ADDED final/Assets/XML/GameText/Modules/Horizons/Horizons_LH_CIV4GameText.xml
+ADDED final/Assets/XML/GameText/Modules/Horizons/Horizons_LK_CIV4GameText.xml
+ADDED final/Assets/XML/GameText/Modules/Horizons/Horizons_LO_CIV4GameText.xml
+ADDED final/Assets/XML/GameText/Modules/Horizons/Horizons_LP_CIV4GameText.xml
+ADDED final/Assets/XML/GameText/Modules/Horizons/Horizons_LS_CIV4GameText.xml
+ADDED final/Assets/XML/GameText/Modules/Horizons/Horizons_LT_CIV4GameText.xml
+ADDED final/Assets/XML/GameText/Modules/Horizons/Horizons_LV_CIV4GameText.xml
+ADDED final/Assets/XML/GameText/Modules/Horizons/Horizons_LW_CIV4GameText.xml
+ADDED final/Assets/art/Event_Images/Horizons/hz_lp_daughter_worlds.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_lp_instruments.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_lp_receivers.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_lp_rival_sail.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_lp_second_town.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_lp_ship_children.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_ls_alpha_centauri.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_ls_barnards_star.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_ls_epsilon_eridani.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_ls_gliese_1002.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_ls_gliese_1061.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_ls_lalande_21185.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_ls_luytens_star.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_ls_ross_128.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_ls_tau_ceti.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_ls_teegardens_star.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_ls_trappist_1.dds
+ADDED final/Assets/art/Event_Images/Horizons/hz_ls_wolf_1061.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_autonomy_testbed.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_custody_relay.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_dust_range.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_earthshine_observatory.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_exo_earth_imager.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_heliopause_observatory.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_imap.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_life_interferometer.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_light_curve_works.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_long_watch_receiver.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_parallax_baseline.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_project_hyperion.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_project_lyra.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_seed_s1.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_seed_s2.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_seed_s3.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_seed_s4.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_terminator_lab.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_wait_bureau.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_world_s1.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_world_s2.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_world_s3.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_lv_world_s4.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_proj_lv_atlas.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_tech_atmospheric_biosignatures.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_tech_deep_space_parallax.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_tech_delay_tolerant_networking.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_tech_exocartography.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_tech_interstellar_dust_shielding.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_tech_local_interstellar_medium.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_tech_mission_autonomy.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_tech_red_dwarf_habitability.dds
+ADDED final/Assets/art/Interface/Buttons/Horizons/hz_tech_wait_calculation.dds
+ADDED final/Assets/art/Interface/Screens/Horizons/hz_lo_sky_chart.dds
+ADDED final/Assets/art/Movies/Horizons/hz_lv_exo_earth_imager.dds
+ADDED final/Assets/art/Movies/Horizons/hz_lv_imap.dds
+ADDED final/Assets/art/Movies/Horizons/hz_lv_life_interferometer.dds
+ADDED final/Assets/art/Movies/Horizons/hz_lv_project_hyperion.dds
+ADDED final/Assets/art/Movies/Horizons/hz_lv_project_lyra.dds
+ADDED final/patches/LV/blocks_LV.md
+ADDED staging/LH/MIRROR_R15.txt
+ADDED staging/LH/Modules/Horizons/Horizons_LH_CIV4BuildingInfos.xml
+ADDED staging/LH/XML/GameText/Modules/Horizons/Horizons_LH_CIV4GameText.xml
+ADDED staging/LH/_work/art_LH.tsv
+ADDED staging/LH/_work/emit_r15x.py
+ADDED staging/LH/_work/fetch.py
+ADDED staging/LH/_work/g.py
+ADDED staging/LH/_work/gen_lh.py
+ADDED staging/LH/_work/lit.py
+ADDED staging/LH/_work/nb_168_186.txt
+ADDED staging/LH/_work/neighbours.py
+ADDED staging/LH/_work/notes_LH.md
+ADDED staging/LH/_work/review_LH.md
+ADDED staging/LH/_work/src/Autonomous_spacecraft.txt
+ADDED staging/LH/_work/src/Biosignature.txt
+ADDED staging/LH/_work/src/Bundle_Protocol.txt
+ADDED staging/LH/_work/src/Canberra_Deep_Space_Communication_Complex.txt
+ADDED staging/LH/_work/src/Cosmic_dust.txt
+ADDED staging/LH/_work/src/Deep_Space_1.txt
+ADDED staging/LH/_work/src/Delay_tolerant_networking.txt
+ADDED staging/LH/_work/src/Dust_accelerator.txt
+ADDED staging/LH/_work/src/EPOXI.txt
+ADDED staging/LH/_work/src/Earth_analog.txt
+ADDED staging/LH/_work/src/Earthshine.txt
+ADDED staging/LH/_work/src/Galileo_spacecraft_.txt
+ADDED staging/LH/_work/src/Goldstone_Deep_Space_Communications_Complex.txt
+ADDED staging/LH/_work/src/Habitability_of_red_dwarf_systems.txt
+ADDED staging/LH/_work/src/Heliopause.txt
+ADDED staging/LH/_work/src/Interplanetary_Internet.txt
+ADDED staging/LH/_work/src/Interstellar_Boundary_Explorer.txt
+ADDED staging/LH/_work/src/Interstellar_travel.txt
+ADDED staging/LH/_work/src/Laboratory_for_Atmospheric_and_Space_Physics.txt
+ADDED staging/LH/_work/src/Max_Planck_Institute_for_Nuclear_Physics.txt
+ADDED staging/LH/_work/src/NASA_Deep_Space_Network.txt
+ADDED staging/LH/_work/src/New_Horizons.txt
+ADDED staging/LH/_work/src/Pale_Blue_Dot.txt
+ADDED staging/LH/_work/src/Parkes_Observatory.txt
+ADDED staging/LH/_work/src/Remote_Agent.txt
+ADDED staging/LH/_work/src/Stellar_parallax.txt
+ADDED staging/LH/_work/src/Tidal_locking.txt
+ADDED staging/LH/_work/src/Vegetation_red_edge.txt
+ADDED staging/LH/_work/src/Very_Large_Array.txt
+ADDED staging/LH/_work/src/Voyager_1.txt
+ADDED staging/LH/_work/src/Voyager_2.txt
+ADDED staging/LH/_work/src/Voyager_program.txt
+ADDED staging/LH/_work/src/cowan2009.html
+ADDED staging/LH/_work/src/cowan2009.txt
+ADDED staging/LH/_work/src/lit_arxiv_Alien_maps_ocean_bearing_world_EPOXI.txt
+ADDED staging/LH/_work/src/lit_arxiv_New_Horizons_interstellar_parallax_Proxima.txt
+ADDED staging/LH/_work/src/lit_arxiv_TRAPPIST_1_Habitable_Atmosphere_Intercomparison_THAI.txt
+ADDED staging/LH/_work/src/lit_arxiv_earthshine_vegetation_signature.txt
+ADDED staging/LH/_work/src/lit_arxiv_hypervelocity_dust_accelerator.txt
+ADDED staging/LH/_work/src/lit_arxiv_naked_eye_superflare_Proxima_Centauri.txt
+ADDED staging/LH/_work/src/lit_arxiv_spectrum_earthshine_pale_blue_dot_ground.txt
+ADDED staging/LH/_work/src/lit_cr_2_MV_Van_de_Graaff_accelerator_tool_planetary_impact_physics.txt
+ADDED staging/LH/_work/src/lit_cr_3_MV_hypervelocity_dust_accelerator_Colorado_Center_for_Luna.txt
+ADDED staging/LH/_work/src/lit_cr_Remote_Agent_experiment_Deep_Space_1_flight_validation_auton.txt
+ADDED staging/LH/_work/src/lit_cr_Simulations_of_the_atmospheres_of_synchronously_rotating_ter.txt
+ADDED staging/LH/_work/src/rax1.html
+ADDED staging/LH/_work/src/rax1.txt
+ADDED staging/LH/_work/src/rfc4838.txt
+ADDED staging/LH/_work/src/rfc5050.txt
+ADDED staging/LK/MIRROR_R15.txt
+ADDED staging/LK/Modules/Horizons/Horizons_LK_CIV4ArtDefines_Building.xml
+ADDED staging/LK/Modules/Horizons/Horizons_LK_CIV4BuildingInfos.xml
+ADDED staging/LK/XML/GameText/Modules/Horizons/Horizons_LK_CIV4GameText.xml
+ADDED staging/LK/_work/art_LK.tsv
+ADDED staging/LK/_work/gen_lk.py
+ADDED staging/LK/_work/notes_LK.md
+ADDED staging/LK/_work/review_LK.md
+ADDED staging/LO/MIRROR_R15.txt
+ADDED staging/LO/Modules/Horizons/Horizons_LO_CIV4ArtDefines_Interface.xml
+ADDED staging/LO/Python/Contrib/HzVoyagesScreen.py
+ADDED staging/LO/XML/GameText/Modules/Horizons/Horizons_LO_CIV4GameText.xml
+ADDED staging/LO/_work/art_LO.tsv
+ADDED staging/LO/_work/fetch_stars.py
+ADDED staging/LO/_work/gen_lo.py
+ADDED staging/LO/_work/notes_LO.md
+ADDED staging/LO/_work/py_check/out_py24.txt
+ADDED staging/LO/_work/py_check/out_review_py24.txt
+ADDED staging/LO/_work/py_check/run_py24.ps1
+ADDED staging/LO/_work/py_check/test_lo.py
+ADDED staging/LO/_work/py_check/test_lo_review.py
+ADDED staging/LO/_work/py_check/wrap_lo.py
+ADDED staging/LO/_work/py_check/wrap_lo_review.py
+ADDED staging/LO/_work/review_LO.md
+ADDED staging/LO/_work/review_LO_planets.md
+ADDED staging/LO/_work/stars_LO.tsv
+ADDED staging/LO/_work/web/Alpha Centauri.wiki
+ADDED staging/LO/_work/web/Barnards Star.wiki
+ADDED staging/LO/_work/web/Epsilon Eridani.wiki
+ADDED staging/LO/_work/web/GJ 1002.wiki
+ADDED staging/LO/_work/web/GJ 1061.wiki
+ADDED staging/LO/_work/web/Lalande 21185.wiki
+ADDED staging/LO/_work/web/Luytens Star.wiki
+ADDED staging/LO/_work/web/Ross 128.wiki
+ADDED staging/LO/_work/web/TRAPPIST-1.wiki
+ADDED staging/LO/_work/web/Tau Ceti.wiki
+ADDED staging/LO/_work/web/Teegardens Star.wiki
+ADDED staging/LO/_work/web/Wolf 1061.wiki
+ADDED staging/LP/MIRROR_R15.txt
+ADDED staging/LP/Modules/Horizons/Horizons_LP_CIV4EventInfos.xml
+ADDED staging/LP/Modules/Horizons/Horizons_LP_CIV4EventTriggerInfos.xml
+ADDED staging/LP/XML/GameText/Modules/Horizons/Horizons_LP_CIV4GameText.xml
+ADDED staging/LP/_work/art_LP.tsv
+ADDED staging/LP/_work/claim_lp.py
+ADDED staging/LP/_work/fetch_lp.py
+ADDED staging/LP/_work/gen_lp.py
+ADDED staging/LP/_work/notes_LP.md
+ADDED staging/LP/_work/q.py
+ADDED staging/LP/_work/rev_web/Amundsen's South Pole expedition.txt
+ADDED staging/LP/_work/rev_web/Arecibo message.txt
+ADDED staging/LP/_work/rev_web/Biosignature.txt
+ADDED staging/LP/_work/rev_web/Embryo space colonization.txt
+ADDED staging/LP/_work/rev_web/Founder effect.txt
+ADDED staging/LP/_work/rev_web/Gaia (spacecraft).txt
+ADDED staging/LP/_work/rev_web/Interstellar travel.txt
+ADDED staging/LP/_work/rev_web/K2-18b.txt
+ADDED staging/LP/_work/rev_web/Mars Pathfinder.txt
+ADDED staging/LP/_work/rev_web/Mayflower Compact.txt
+ADDED staging/LP/_work/rev_web/NASA Deep Space Network.txt
+ADDED staging/LP/_work/rev_web/New Horizons.txt
+ADDED staging/LP/_work/rev_web/Phosphine.txt
+ADDED staging/LP/_work/rev_web/Pioneer 10.txt
+ADDED staging/LP/_work/rev_web/Sputnik 1.txt
+ADDED staging/LP/_work/rev_web/Sputnik crisis.txt
+ADDED staging/LP/_work/rev_web/Terra Nova expedition.txt
+ADDED staging/LP/_work/rev_web/Timekeeping on Mars.txt
+ADDED staging/LP/_work/rev_web/Venetia Burney Student Dust Counter.txt
+ADDED staging/LP/_work/rev_web/Voyager 1.txt
+ADDED staging/LP/_work/rev_web/Wolf 359.txt
+ADDED staging/LP/_work/rev_web/arxiv_1804.02001.html
+ADDED staging/LP/_work/review_LP.md
+ADDED staging/LP/_work/verify_lp.py
+ADDED staging/LP/_work/web/Amundsens South Pole expedition.txt
+ADDED staging/LP/_work/web/Arecibo message.txt
+ADDED staging/LP/_work/web/Bernal sphere.txt
+ADDED staging/LP/_work/web/Biosignature.txt
+ADDED staging/LP/_work/web/Darian calendar.txt
+ADDED staging/LP/_work/web/Deep Space Network.txt
+ADDED staging/LP/_work/web/Embryo space colonization.txt
+ADDED staging/LP/_work/web/Founder effect.txt
+ADDED staging/LP/_work/web/Galileo (spacecraft).txt
+ADDED staging/LP/_work/web/Generation ship.txt
+ADDED staging/LP/_work/web/Interstellar travel.txt
+ADDED staging/LP/_work/web/K2-18b.txt
+ADDED staging/LP/_work/web/Mars Pathfinder.txt
+ADDED staging/LP/_work/web/Mayflower Compact.txt
+ADDED staging/LP/_work/web/New Horizons.txt
+ADDED staging/LP/_work/web/Pioneer 10.txt
+ADDED staging/LP/_work/web/Proxima Centauri.txt
+ADDED staging/LP/_work/web/Sputnik 1.txt
+ADDED staging/LP/_work/web/Sputnik crisis.txt
+ADDED staging/LP/_work/web/Student Dust Counter.txt
+ADDED staging/LP/_work/web/Terra Nova expedition.txt
+ADDED staging/LP/_work/web/The World, the Flesh and the Devil.txt
+ADDED staging/LP/_work/web/Timekeeping on Mars.txt
+ADDED staging/LP/_work/web/Voyager 1.txt
+ADDED staging/LP/_work/web/Voyager program.txt
+ADDED staging/LP/_work/web/Wolf 359.txt
+ADDED staging/LP/_work/web/arxiv_1804.02001.html
+ADDED staging/LP/_work/web/arxiv_proxima_flare.xml
+ADDED staging/LS/MIRROR_R15.txt
+ADDED staging/LS/Modules/Horizons/Horizons_LS_CIV4EventInfos.xml
+ADDED staging/LS/Modules/Horizons/Horizons_LS_CIV4EventTriggerInfos.xml
+ADDED staging/LS/XML/GameText/Modules/Horizons/Horizons_LS_CIV4GameText.xml
+ADDED staging/LS/_work/art_LS.tsv
+ADDED staging/LS/_work/fetch.py
+ADDED staging/LS/_work/gen_ls.py
+ADDED staging/LS/_work/kw.py
+ADDED staging/LS/_work/notes_LS.md
+ADDED staging/LS/_work/rev_fetch.py
+ADDED staging/LS/_work/rev_kw.py
+ADDED staging/LS/_work/rev_told.py
+ADDED staging/LS/_work/rev_web/Alpha Centauri.txt
+ADDED staging/LS/_work/rev_web/Barnard's Star.txt
+ADDED staging/LS/_work/rev_web/Bernal sphere.txt
+ADDED staging/LS/_work/rev_web/Edward Emerson Barnard.txt
+ADDED staging/LS/_work/rev_web/Embryo cryopreservation.txt
+ADDED staging/LS/_work/rev_web/Epsilon Eridani b.txt
+ADDED staging/LS/_work/rev_web/Epsilon Eridani.txt
+ADDED staging/LS/_work/rev_web/Generation ship.txt
+ADDED staging/LS/_work/rev_web/Gliese 1002.txt
+ADDED staging/LS/_work/rev_web/Gliese 1061.txt
+ADDED staging/LS/_work/rev_web/Lalande 21185.txt
+ADDED staging/LS/_work/rev_web/Luyten's Star.txt
+ADDED staging/LS/_work/rev_web/Magnetic sail.txt
+ADDED staging/LS/_work/rev_web/Max Wolf.txt
+ADDED staging/LS/_work/rev_web/Peter van de Kamp.txt
+ADDED staging/LS/_work/rev_web/Procyon.txt
+ADDED staging/LS/_work/rev_web/Project Daedalus.txt
+ADDED staging/LS/_work/rev_web/Project Hyperion (interstellar).txt
+ADDED staging/LS/_work/rev_web/Project Ozma.txt
+ADDED staging/LS/_work/rev_web/Proxima Centauri.txt
+ADDED staging/LS/_work/rev_web/Red Dots.txt
+ADDED staging/LS/_work/rev_web/Robert H. Goddard.txt
+ADDED staging/LS/_work/rev_web/Ross 128 b.txt
+ADDED staging/LS/_work/rev_web/Ross 128.txt
+ADDED staging/LS/_work/rev_web/TRAPPIST-1.txt
+ADDED staging/LS/_work/rev_web/TRAPPIST-1b.txt
+ADDED staging/LS/_work/rev_web/TRAPPIST-1c.txt
+ADDED staging/LS/_work/rev_web/Tau Ceti.txt
+ADDED staging/LS/_work/rev_web/Teegarden's Star b.txt
+ADDED staging/LS/_work/rev_web/Teegarden's Star.txt
+ADDED staging/LS/_work/rev_web/The World, the Flesh and the Devil.txt
+ADDED staging/LS/_work/rev_web/Wolf 1061.txt
+ADDED staging/LS/_work/review_LS.md
+ADDED staging/LS/_work/titles.txt
+ADDED staging/LS/_work/verify_ls.py
+ADDED staging/LS/_work/web/Alpha Centauri.txt
+ADDED staging/LS/_work/web/Barnard's Star.txt
+ADDED staging/LS/_work/web/Bernal sphere.txt
+ADDED staging/LS/_work/web/Embryo cryopreservation.txt
+ADDED staging/LS/_work/web/Embryo space colonization.txt
+ADDED staging/LS/_work/web/Epsilon Eridani b.txt
+ADDED staging/LS/_work/web/Epsilon Eridani.txt
+ADDED staging/LS/_work/web/Generation ship.txt
+ADDED staging/LS/_work/web/Gliese 1002.txt
+ADDED staging/LS/_work/web/Gliese 1061.txt
+ADDED staging/LS/_work/web/Jérôme Lalande.txt
+ADDED staging/LS/_work/web/Lalande 21185.txt
+ADDED staging/LS/_work/web/Luyten's Star.txt
+ADDED staging/LS/_work/web/Magnetic sail.txt
+ADDED staging/LS/_work/web/Max Wolf.txt
+ADDED staging/LS/_work/web/Procyon.txt
+ADDED staging/LS/_work/web/Project Daedalus.txt
+ADDED staging/LS/_work/web/Project Hyperion (interstellar).txt
+ADDED staging/LS/_work/web/Project Ozma.txt
+ADDED staging/LS/_work/web/Proper motion.txt
+ADDED staging/LS/_work/web/Proxima Centauri.txt
+ADDED staging/LS/_work/web/Robert H. Goddard.txt
+ADDED staging/LS/_work/web/Ross 128 b.txt
+ADDED staging/LS/_work/web/Ross 128.txt
+ADDED staging/LS/_work/web/TRAPPIST-1.txt
+ADDED staging/LS/_work/web/TRAPPIST-1b.txt
+ADDED staging/LS/_work/web/TRAPPIST-1c.txt
+ADDED staging/LS/_work/web/Tau Ceti.txt
+ADDED staging/LS/_work/web/Teegarden's Star.txt
+ADDED staging/LS/_work/web/The World, the Flesh and the Devil.txt
+ADDED staging/LS/_work/web/Wolf 1061.txt
+ADDED staging/LT/MIRROR_R15.txt
+ADDED staging/LT/XML/GameText/Modules/Horizons/Horizons_LT_CIV4GameText.xml
+ADDED staging/LT/_work/art_LT.tsv
+ADDED staging/LT/_work/fetch.py
+ADDED staging/LT/_work/g.py
+ADDED staging/LT/_work/gen_lt.py
+ADDED staging/LT/_work/lit.py
+ADDED staging/LT/_work/notes_LT.md
+ADDED staging/LT/_work/review_LT.md
+ADDED staging/LT/_work/src/Biosignature.txt
+ADDED staging/LT/_work/src/Deep_Space_1.txt
+ADDED staging/LT/_work/src/EPOXI.txt
+ADDED staging/LT/_work/src/HD_189733_b.txt
+ADDED staging/LT/_work/src/Habitability_of_red_dwarf_systems.txt
+ADDED staging/LT/_work/src/Interplanetary_Internet.txt
+ADDED staging/LT/_work/src/Interstellar_travel.txt
+ADDED staging/LT/_work/src/James_Lovelock.txt
+ADDED staging/LT/_work/src/Local_Interstellar_Cloud.txt
+ADDED staging/LT/_work/src/Mars_2020.txt
+ADDED staging/LT/_work/src/Project_Daedalus.txt
+ADDED staging/LT/_work/src/Red_dwarf.txt
+ADDED staging/LT/_work/src/Stellar_parallax.txt
+ADDED staging/LT/_work/src/Voyager_1.txt
+ADDED staging/LT/_work/src/cr_joshi.html
+ADDED staging/LT/_work/src/cr_joshi.txt
+ADDED staging/LT/_work/src/epmc_sagan.html
+ADDED staging/LT/_work/src/epmc_sagan.txt
+ADDED staging/LT/_work/src/gut_lucretius.html
+ADDED staging/LT/_work/src/gut_lucretius.txt
+ADDED staging/LT/_work/src/lit_arxiv_Alien_maps_ocean_bearing_world_EPOXI.txt
+ADDED staging/LT/_work/src/lit_arxiv_spin_orbit_tomography_Kawahara_Fujii.txt
+ADDED staging/LT/_work/src/lit_cr_Remote_Agent_experiment_Deep_Space_1_flight_validation_auton.txt
+ADDED staging/LT/_work/src/nasa_v1_2013.html
+ADDED staging/LT/_work/src/nasa_v1_2013.txt
+ADDED staging/LT/_work/src/nat_sagan93.html
+ADDED staging/LT/_work/src/nat_sagan93.txt
+ADDED staging/LT/_work/src/pm_s2.html
+ADDED staging/LT/_work/src/pm_s2.txt
+ADDED staging/LT/_work/src/pm_sagan93.html
+ADDED staging/LT/_work/src/pm_sagan93.txt
+ADDED staging/LT/_work/src/pm_search.html
+ADDED staging/LT/_work/src/pm_search.txt
+ADDED staging/LT/_work/src/rfc4838.txt
+ADDED staging/LT/_work/src/suet_aug.html
+ADDED staging/LT/_work/src/suet_aug.txt
+ADDED staging/LT/_work/src/wq_copernicus.html
+ADDED staging/LT/_work/src/wq_copernicus.txt
+ADDED staging/LT/_work/src/wq_lovelock.html
+ADDED staging/LT/_work/src/wq_lovelock.txt
+ADDED staging/LT/_work/src/wq_sagan.html
+ADDED staging/LT/_work/src/wq_sagan.txt
+ADDED staging/LT/_work/src/wq_turing.html
+ADDED staging/LT/_work/src/wq_turing.txt
+ADDED staging/LT/techs_LT.tsv
+ADDED staging/LV/MIRROR_R15.txt
+ADDED staging/LV/Modules/Horizons/Horizons_LV_CIV4EventInfos.xml
+ADDED staging/LV/Modules/Horizons/Horizons_LV_CIV4EventTriggerInfos.xml
+ADDED staging/LV/Python/Contrib/HzVoyages.py
+ADDED staging/LV/Python/Contrib/HzVoyagesData.py
+ADDED staging/LV/XML/GameText/Modules/Horizons/Horizons_LV_CIV4GameText.xml
+ADDED staging/LV/_work/blocks_LV.md
+ADDED staging/LV/_work/gen_lv.py
+ADDED staging/LV/_work/notes_LV.md
+ADDED staging/LV/_work/py_check/out_py24.txt
+ADDED staging/LV/_work/py_check/out_review_py24.txt
+ADDED staging/LV/_work/py_check/run_py24.ps1
+ADDED staging/LV/_work/py_check/test_lv.py
+ADDED staging/LV/_work/py_check/test_lv_review.py
+ADDED staging/LV/_work/review_LV.md
+ADDED staging/LW/MIRROR_R15.txt
+ADDED staging/LW/Modules/Horizons/Horizons_LW_CIV4BuildingInfos.xml
+ADDED staging/LW/Modules/Horizons/Horizons_LW_CIV4ProjectInfo.xml
+ADDED staging/LW/XML/GameText/Modules/Horizons/Horizons_LW_CIV4GameText.xml
+ADDED staging/LW/_work/art_LW.tsv
+ADDED staging/LW/_work/emit_r15x.py
+ADDED staging/LW/_work/fetch.py
+ADDED staging/LW/_work/g.py
+ADDED staging/LW/_work/gen_lw.py
+ADDED staging/LW/_work/lit.py
+ADDED staging/LW/_work/notes_LW.md
+ADDED staging/LW/_work/review_LW.md
+ADDED staging/LW/_work/src/2I_Borisov.txt
+ADDED staging/LW/_work/src/Generation_ship.txt
+ADDED staging/LW/_work/src/Hypertelescope.txt
+ADDED staging/LW/_work/src/Initiative_for_Interstellar_Studies.txt
+ADDED staging/LW/_work/src/Interstellar_Mapping_and_Acceleration_Probe.txt
+ADDED staging/LW/_work/src/Large_Interferometer_For_Exoplanets.txt
+ADDED staging/LW/_work/src/Project_Hyperion_interstellar_.txt
+ADDED staging/LW/_work/src/Project_Lyra.txt
+ADDED staging/LW/_work/src/_Oumuamua.txt
+ADDED staging/LW/_work/src/hyperion_site.html
+ADDED staging/LW/_work/src/hyperion_site.txt
+ADDED staging/LW/_work/src/lit_arxiv_Labeyrie_exo_earth_imager.txt
+ADDED staging/LW/_work/src/lit_cr_Labeyrie_Snapshots_of_alien_worlds_the_future_of_interferome.txt
+ADDED staging/LW/_work/src/lit_cr_Labeyrie_exo_earth_imager_hypertelescope.txt
+ADDED staging/LW/_work/src/pdf/esa_eso_0506163.pdf
+ADDED staging/LW/_work/src/pdf/esa_eso_0506163.txt
+ADDED staging/LW/_work/src/pdf/ntrs_20080045798.pdf
+ADDED staging/LW/_work/src/pdf/ntrs_20080045798.txt
+ADDED tools/apply_core_patch_lv.py
+ADDED tools/archive_r14_unit_r15.py
+ADDED tools/assemble.py.bak_r15
+ADDED tools/build_refs_r11.py.bak_r15
+ADDED tools/core_units.py.bak_r15
+ADDED tools/fingerprint_before_install_r15.json
+ADDED tools/hz_r15.py
+ADDED tools/integrate.py.bak_r15
+ADDED tools/tech_units/r14/Horizons_TX_CIV4TechInfos.xml
+ADDED tools/tech_units/r14/Horizons_TX_placeholder_CIV4GameText.xml
+ADDED tools/tech_units/r14/MANIFEST_SHA1.txt
+ADDED tools/tech_units/r14/apply_core_patch_techs.py
+ADDED tools/tech_units/r14/core_patch_techs.json
+ADDED tools/tech_units/r14/emit_summary.json
+ADDED tools/tech_units/r14/fonts/GameFont.tga
+ADDED tools/tech_units/r14/fonts/GameFont_75.tga
+ADDED tools/tech_units/r14/fonts/unit.json
+ADDED tools/tech_units/r14/installed/Assets/Modules/Horizons/Horizons_TX_CIV4TechInfos.xml
+ADDED tools/tech_units/r14/installed/Assets/XML/Technologies/CIV4TechInfos.xml
+ADDED tools/tech_units/r14/installed/Assets/XML/Technologies/CIV4TechInfos.xml.pre-horizons.bak
+ADDED tools/tech_units/r14/unit.json
+ADDED tools/test_stage.py.bak_r15
+ADDED tools/validate_r11.py.bak_r15
+summary: 27 changed, 601 added, 0 removed (of 146956 / 147557)
+DIFF EXIT 0
+END 20:51:17

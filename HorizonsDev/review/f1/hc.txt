@@ -1,0 +1,395 @@
+===== HC BUILDING_HZ_EUCLIDS_ELEMENTS Euclid's Elements
+   ConstructSound=AS2D_BUILD_LIBRARY
+   PrereqTech=TECH_GEOMETRY
+   iPrereqPopulation=3
+   PrereqOrBuildings: BuildingType=BUILDING_MATHEMATICS_ACADEMY BuildingType=BUILDING_MATHEMATICS_DEPARTMENT
+   ObsoleteTech=TECH_ABSTRACT_MATHEMATICS
+   iCost=1350
+   CommerceChanges: 0 4 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   GlobalBuildingExtraCommerces/BuildingExtraCommerce/BuildingType=BUILDING_MATHEMATICS_ACADEMY
+   GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges: 0 2
+   GlobalBuildingExtraCommerces/BuildingExtraCommerce/BuildingType=BUILDING_MATHEMATICS_DEPARTMENT
+   GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges: 0 2
+   SpecialistCounts/SpecialistCount: SpecialistType=SPECIALIST_SCIENTIST iSpecialistCount=2
+   GreatPeopleUnitType=UNIT_SCIENTIST
+   iGreatPeopleRateChange=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_EDUCATION iAmountPerTurn=10
+  STRAT: Euclid's Elements adds research to every Mathematics Academy in your empire and gives its home city room for Scientists and a source of Great Scientist points. Build it in a city that already has a Mathematics Academy, and spread academies through your other cities to make the most of it.
+===== HC BUILDING_HZ_SPARTAN_SCYTALE Spartan Scytale
+   ConstructSound=AS2D_BUILD_BARRACKS
+   PrereqTech=TECH_CRYPTOGRAPHY
+   iPrereqPopulation=3
+   PrereqOrBuildings: BuildingType=BUILDING_BARRACKS BuildingType=BUILDING_GARRISON BuildingType=BUILDING_MILITARY_BASE
+   ObsoleteTech=TECH_ENCRYPTION_MACHINES
+   iCost=1350
+   CommerceChanges: 0 0 2 6
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_SPY
+   iGreatPeopleRateChange=2
+   UnitCombatFreeExperiences/UnitCombatFreeExperience: UnitCombatType=UNITCOMBAT_SPY iExperience=2
+   iEspionageDefense=20
+   iPower=2
+  STRAT: The Spartan Scytale generates espionage, shields its city against enemy spies and gives extra experience to spies trained there. Build it in a city with a Barracks if you expect a contest of intelligence with your neighbours.
+===== HC BUILDING_HZ_HELEPOLIS Helepolis of Rhodes
+   ConstructSound=AS2D_BUILD_SIEGE_WORKSHOP
+   PrereqTech=TECH_ANCIENT_BALLISTICS
+   iPrereqPopulation=3
+   Bonus=BONUS_IRON_WARES
+   PrereqInCityBuildings: BuildingType=BUILDING_SIEGE_WEAPONS_WORKSHOP
+   ObsoleteTech=TECH_GUNPOWDER
+   iCost=1458
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_PRIME_TIMBER iProductonModifier=50
+   GreatPeopleUnitType=UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange=1
+   UnitCombatFreeExperiences/UnitCombatFreeExperience: UnitCombatType=UNITCOMBAT_SIEGE iExperience=2
+   UnitCombatProdModifiers/UnitCombatProdModifier: UnitCombatProd=UNITCOMBAT_SIEGE iUnitCombatProdModifier=25
+   iPower=6
+  STRAT: The Helepolis speeds the construction of siege units in its city and sends them out with extra experience. Build it in a city with a Siege Weapons Workshop and Iron Wares when you plan to break walled cities; it becomes obsolete with Gunpowder.
+===== HC BUILDING_HZ_EXAMINATION_HALL Imperial Examination Hall
+   ConstructSound=AS2D_BUILD_COURTHOUSE
+   PrereqTech=TECH_MERITOCRACY
+   iPrereqPopulation=3
+   PrereqAmountBuildings/PrereqBuilding: BuildingType=BUILDING_LIBRARY iNumBuildingNeeded=3
+   PrereqInCityBuildings: BuildingType=BUILDING_LIBRARY
+   ObsoleteTech=TECH_COMPULSORY_EDUCATION
+   iCost=1458
+   CommerceChanges: 0 0 4
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_STATESMAN
+   iGreatPeopleRateChange=2
+   iGlobalGreatPeopleRateModifier=10
+   iMaintenanceModifier=-10
+   bTeamShare=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_EDUCATION iAmountPerTurn=15
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: The Imperial Examination Hall raises the birth rate of Great People in all of your cities, lowers maintenance in its own city and spreads education there. It suits a growing empire that already has several Libraries and wants a steady supply of Great People.
+===== HC BUILDING_HZ_ROYAL_ROAD The Royal Road
+   PrereqTech=TECH_MAIL
+   iPrereqPopulation=3
+   iCitiesPrereq=4
+   PrereqBonuses: Bonus=BONUS_HORSE
+   PrereqOrBuildings: BuildingType=BUILDING_TRAILS BuildingType=BUILDING_ROADS BuildingType=BUILDING_PAVED_ROADS
+   ObsoleteTech=TECH_TELEGRAPH
+   iCost=1296
+   CommerceChanges: 0 0 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_MERCHANT
+   iGreatPeopleRateChange=2
+   iTradeRoutes=1
+   iTradeRouteModifier=25
+   iGlobalMaintenanceModifier=-5
+   bTeamShare=1
+  STRAT: The Royal Road lowers maintenance costs in every one of your cities and gives the city that holds it an extra trade route with richer trade. It rewards a sprawling empire, and its couriers need a supply of Horses.
+===== HC BUILDING_HZ_PANTHEON Pantheon of Rome
+   PrereqTech=TECH_CONCRETE
+   iPrereqPopulation=3
+   Bonus=BONUS_CEMENT
+   iCost=1458
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_MARBLE iProductonModifier=50
+   CommerceChanges: 0 0 8
+   CommerceChangeDoubleTimes: 0 0 1000
+   FreeSpecialistCounts/FreeSpecialistCount: SpecialistType=SPECIALIST_ENGINEER iFreeSpecialistCount=1
+   GreatPeopleUnitType=UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=6
+  STRAT: The Pantheon of Rome provides strong culture, a free Engineer and Great Engineer points. Build it in a city that has Cement when you want to push its borders outward and prepare for later wonders.
+===== HC BUILDING_HZ_SIGIRIYA Sigiriya
+   PrereqTech=TECH_POETRY
+   iPrereqPopulation=3
+   Bonus=BONUS_BRICKS
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_HILL bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_PEAK bPrereqTerrain=1
+   iCost=1680
+   CommerceChanges: 0 0 6
+   CommerceChangeDoubleTimes: 0 0 1000
+   SpecialistCounts/SpecialistCount: SpecialistType=SPECIALIST_ARTIST iSpecialistCount=2
+   GreatPeopleUnitType=UNIT_ARTIST
+   iGreatPeopleRateChange=2
+   iDefense=50
+   iPower=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=8
+  STRAT: Sigiriya strengthens the defence of its city while producing culture, attracting visitors and giving room for Artists. Build it in a city with hills or peaks near a contested border, where you want both safety and cultural pressure.
+===== HC BUILDING_HZ_TOWER_OF_THE_WINDS Tower of the Winds
+   ConstructSound=AS2D_BUILD_OBSERVATORY
+   PrereqTech=TECH_WEATHER_LORE
+   iPrereqPopulation=3
+   PrereqOrBuildings: BuildingType=BUILDING_SUNDIAL BuildingType=BUILDING_WATERCLOCK BuildingType=BUILDING_TOWNCLOCK
+   iCost=1620
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_MARBLE iProductonModifier=100
+   CommerceChanges: 0 4 3
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_SCIENTIST
+   iGreatPeopleRateChange=2
+   FreeBuilding=BUILDING_WEATHER_VANES
+   bTeamShare=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: The Tower of the Winds places free Weather Vanes in every one of your cities and adds research in its own. Build it in a city with a Sundial when you have many cities that would otherwise each have to build Weather Vanes.
+===== HC BUILDING_HZ_DUJIANGYAN Dujiangyan Irrigation System
+   ConstructSound=AS2D_BUILD_AQUEDUCT
+   PrereqTech=TECH_CANAL_SYSTEMS
+   iPrereqPopulation=3
+   bRiver=1
+   PrereqInCityBuildings: BuildingType=BUILDING_IRRIGATION_CANALS
+   iCost=1512
+   iHealth=1
+   RiverPlotYieldChanges: 1
+   CommerceChanges: 0 0 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange=2
+   iFoodKept=15
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: The Dujiangyan Irrigation System adds food to the river tiles worked by its city, keeps part of the food store when the city grows and improves health. Build it in a riverside city with Irrigation Canals that you want to grow very large.
+===== HC BUILDING_HZ_DERINKUYU Derinkuyu Underground City
+   ConstructSound=AS2D_BUILD_WALLS
+   PrereqTech=TECH_SIEGE_WARFARE
+   iPrereqPopulation=3
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_HILL bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_PEAK bPrereqTerrain=1
+   PrereqInCityBuildings: BuildingType=BUILDING_CELLAR
+   ObsoleteTech=TECH_RIFLING
+   iCost=1512
+   iDefense=75
+   iBombardDefense=25
+   iWarWearinessModifier=-25
+   iPower=6
+  STRAT: Derinkuyu makes its city very hard to storm or bombard and keeps its people calm in wartime. Build it in a city with hills or peaks on a dangerous frontier; it becomes obsolete with Rifling.
+===== HC BUILDING_HZ_BATHS_OF_CARACALLA Baths of Caracalla
+   ConstructSound=AS2D_BUILD_BATH_HOUSE
+   PrereqTech=TECH_SANITATION
+   iPrereqPopulation=7
+   PrereqInCityBuildings: BuildingType=BUILDING_BATH_HOUSE
+   ObsoleteTech=TECH_MODERN_SANITATION
+   iCost=1620
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_MARBLE iProductonModifier=50
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_CEMENT iProductonModifier=50
+   iHealth=2
+   iHappiness=1
+   CommerceChanges: 0 0 4
+   CommerceChangeDoubleTimes: 0 0 1000
+   BuildingHappinessChanges/BuildingHappinessChange: BuildingType=BUILDING_BATH_HOUSE iHappinessChange=1
+   GreatPeopleUnitType=UNIT_ARTIST
+   iGreatPeopleRateChange=2
+   bTeamShare=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=4
+  STRAT: The Baths of Caracalla bring health and happiness to their city and make every Bath House in your empire a source of happiness. Build them in a large city once Bath Houses are common in your lands.
+===== HC BUILDING_HZ_GEOMETERS_COURT Geometer's Court
+   PrereqTech=TECH_GEOMETRY
+   PrereqOrBuildings: BuildingType=BUILDING_SCHOOL_OF_SCRIBES BuildingType=BUILDING_LIBRARY
+   ObsoleteTech=TECH_COMPULSORY_EDUCATION
+   iCost=225
+   CommerceChanges: 0 2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_EDUCATION iAmountPerTurn=3
+  STRAT: The Geometer's Court gives a small, cheap boost to research and education. Build it in cities that already have a School of Scribes or a Library.
+===== HC BUILDING_HZ_CIPHER_OFFICE Cipher Office
+   PrereqTech=TECH_CRYPTOGRAPHY
+   PrereqBonuses: Bonus=BONUS_TABLETS Bonus=BONUS_SCROLLS Bonus=BONUS_PAPER Bonus=BONUS_BOOKS
+   ObsoleteTech=TECH_ENCRYPTION_MACHINES
+   iCost=225
+   CommerceChanges: -1 0 0 3
+   iEspionageDefense=3
+  STRAT: The Cipher Office produces a little espionage and makes its city harder for enemy spies to work in, at a small cost in gold. Build it in your capital and in other cities that enemy agents are likely to target.
+===== HC BUILDING_HZ_BALLISTA_RANGE Ballista Range
+   ConstructSound=AS2D_BUILD_BARRACKS
+   PrereqTech=TECH_ANCIENT_BALLISTICS
+   PrereqInCityBuildings: BuildingType=BUILDING_SIEGE_WEAPONS_WORKSHOP
+   ObsoleteTech=TECH_GUNPOWDER
+   iCost=243
+   UnitCombatFreeExperiences/UnitCombatFreeExperience: UnitCombatType=UNITCOMBAT_SIEGE iExperience=2
+   iPower=2
+  STRAT: The Ballista Range gives extra experience to siege units built in its city. Add it to a city with a Siege Weapons Workshop that will supply your siege train.
+===== HC BUILDING_HZ_MERIT_ROLL_OFFICE Merit Roll Office
+   PrereqTech=TECH_MERITOCRACY
+   PrereqOrBuildings: BuildingType=BUILDING_TOWN_HALL BuildingType=BUILDING_CITY_COUNCIL BuildingType=BUILDING_METROPOLITAN_ADMINISTRATION
+   ObsoleteTech=TECH_MANAGEMENT
+   iCost=243
+   iMaintenanceModifier=-5
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_CRIME iAmountPerTurn=-3
+  STRAT: The Merit Roll Office trims city maintenance and reduces crime slightly. Build it in established cities that have a Town Hall or City Council once more urgent buildings are done.
+===== HC BUILDING_HZ_DOMESDAY_BOOK Domesday Book
+   ConstructSound=AS2D_BUILD_COURTHOUSE
+   PrereqTech=TECH_SURVEYING
+   iPrereqPopulation=3
+   PrereqAmountBuildings/PrereqBuilding: BuildingType=BUILDING_COURTHOUSE iNumBuildingNeeded=3
+   PrereqInCityBuildings: BuildingType=BUILDING_SURVEYORS_OFFICE
+   ObsoleteTech=TECH_STATISTICS
+   iCost=1860
+   CommerceChanges: 0 0 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   GlobalCommerceModifiers: 3
+   GreatPeopleUnitType=UNIT_MERCHANT
+   iGreatPeopleRateChange=2
+   iMaintenanceModifier=-15
+   bTeamShare=1
+  STRAT: The Domesday Book increases gold income in all of your cities and lowers maintenance in its own. Build it in a city with a Surveyor's Office once your empire has several Courthouses.
+===== HC BUILDING_HZ_WINDMILLS_OF_NASHTIFAN Windmills of Nashtifan
+   ConstructSound=AS2D_BUILD_GRANARY
+   PrereqTech=TECH_WINDMILLS
+   iPrereqPopulation=3
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_DESERT bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_DUNES bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_SCRUB bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_BARREN bPrereqTerrain=1
+   PrereqOrBuildings: BuildingType=BUILDING_GRANARY BuildingType=BUILDING_MODERN_GRANARY
+   ObsoleteTech=TECH_STEAM_POWER
+   iCost=1920
+   iHealth=1
+   YieldChanges: 4 3
+   CommerceChanges: 0 0 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: The Windmills of Nashtifan add food and production to their city and improve its health. They can only be built where desert, dunes, scrub or barren land lies nearby, and serve best in a dry city that is short of food.
+===== HC BUILDING_HZ_BOOK_OF_OPTICS Book of Optics
+   ConstructSound=AS2D_BUILD_LIBRARY
+   PrereqTech=TECH_OPTICS
+   iPrereqPopulation=3
+   Bonus=BONUS_GLASSWARE
+   PrereqInCityBuildings: BuildingType=BUILDING_LIBRARY
+   ObsoleteTech=TECH_PHYSICS
+   iCost=1992
+   CommerceChanges: 0 4 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   CommerceModifiers: 0 10
+   FreeSpecialistCounts/FreeSpecialistCount: SpecialistType=SPECIALIST_SCIENTIST iFreeSpecialistCount=1
+   GreatPeopleUnitType=UNIT_SCIENTIST
+   iGreatPeopleRateChange=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_EDUCATION iAmountPerTurn=12
+  STRAT: The Book of Optics raises research in its city, supplies a free Scientist and produces Great Scientist points. Build it in your best science city, which needs a Library and Glassware.
+===== HC BUILDING_HZ_LAZZARETTO_VECCHIO Lazzaretto Vecchio
+   ConstructSound=AS2D_BUILD_DOCTORS_OFFICE
+   PrereqTech=TECH_PLAGUE_MEDICINE
+   iPrereqPopulation=7
+   bWater=1
+   iMinAreaSize=10
+   PrereqOrBuildings: BuildingType=BUILDING_HARBOR BuildingType=BUILDING_PORT BuildingType=BUILDING_COMMERCIAL_PORT
+   ObsoleteTech=TECH_ANTIBIOTICS
+   iCost=2064
+   iHealth=2
+   CommerceChanges: 0 0 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   iGlobalHealth=1
+   SpecialistCounts/SpecialistCount: SpecialistType=SPECIALIST_DOCTOR iSpecialistCount=2
+   GreatPeopleUnitType=UNIT_DOCTOR
+   iGreatPeopleRateChange=2
+   bTeamShare=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_DISEASE iAmountPerTurn=-40
+  STRAT: The Lazzaretto Vecchio sharply cuts disease in its city, gives room for Doctors there and adds a little health in every city you own. Build it in a large coastal city that has a Harbor or Port.
+===== HC BUILDING_HZ_TABULA_ROGERIANA Tabula Rogeriana
+   PrereqTech=TECH_CARTOGRAPHY
+   iPrereqPopulation=3
+   PrereqInCityBuildings: BuildingType=BUILDING_CARTOGRAPHERS_SHOP
+   ObsoleteTech=TECH_SEXTANT
+   iCost=2136
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_SILVER_WARES iProductonModifier=50
+   CommerceChanges: 0 3 3
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_SCIENTIST
+   iGreatPeopleRateChange=2
+   DomainFreeExperiences/DomainFreeExperience: DomainType=DOMAIN_SEA iExperience=2
+   iTradeRoutes=1
+   iForeignTradeRouteModifier=25
+  STRAT: The Tabula Rogeriana gives its city an extra trade route and richer foreign trade, with extra experience for ships built there. Build it in a trading city with a Cartographer's Shop, ideally on the coast.
+===== HC BUILDING_HZ_DAMASCUS_FORGES Damascus Steel Forges
+   ConstructSound=AS2D_BUILD_FORGE
+   PrereqTech=TECH_CRUCIBLE_STEEL
+   iPrereqPopulation=3
+   Bonus=BONUS_STEEL_INGOTS
+   PrereqOrBuildings: BuildingType=BUILDING_FORGE BuildingType=BUILDING_FOUNDRY
+   ObsoleteTech=TECH_RIFLING
+   iCost=2136
+   CommerceChanges: 4 0 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange=2
+   UnitCombatFreeExperiences/UnitCombatFreeExperience: UnitCombatType=UNITCOMBAT_MELEE iExperience=3
+   iPower=6
+  STRAT: The Damascus Steel Forges give extra experience to melee units trained in their city and earn gold from the trade in blades. Build them in your main military city, which needs a Forge and Steel Ingots; they become obsolete with Rifling.
+===== HC BUILDING_HZ_ALTHING The Althing
+   PrereqTech=TECH_PARLIAMENTS
+   iPrereqPopulation=3
+   iCitiesPrereq=4
+   ObsoleteTech=TECH_REPRESENTATIVE_DEMOCRACY
+   iCost=2208
+   iHappiness=2
+   CommerceChanges: 0 0 4
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_STATESMAN
+   iGreatPeopleRateChange=2
+   iGlobalWarWearinessModifier=-20
+   bTeamShare=1
+   iRevIdxNational=-3
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: The Althing reduces war weariness throughout your empire, steadies the realm against unrest and makes its own city happier. Build it when long wars or a restless population threaten your stability.
+===== HC BUILDING_HZ_MAGNA_CARTA Magna Carta
+   ConstructSound=AS2D_BUILD_COURTHOUSE
+   PrereqTech=TECH_WARRANTS_AND_DECREES
+   iPrereqPopulation=3
+   PrereqInCityBuildings: BuildingType=BUILDING_COURTHOUSE
+   ObsoleteTech=TECH_CONSTITUTION
+   iCost=2208
+   CommerceChanges: 0 0 4
+   CommerceChangeDoubleTimes: 0 0 1000
+   iGlobalHappiness=1
+   SpecialistCounts/SpecialistCount: SpecialistType=SPECIALIST_LAWYER iSpecialistCount=2
+   GreatPeopleUnitType=UNIT_GREAT_STATESMAN
+   iGreatPeopleRateChange=2
+   bTeamShare=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_CRIME iAmountPerTurn=-20
+  STRAT: Magna Carta adds happiness in all of your cities and cuts crime in its own, with room for Lawyers there. Build it in a city with a Courthouse when unrest is holding back your growth.
+===== HC BUILDING_HZ_MONT_SAINT_MICHEL Mont-Saint-Michel
+   ConstructSound=AS2D_BUILD_CASTLE
+   PrereqTech=TECH_ARCHITECTURE
+   iPrereqPopulation=3
+   bWater=1
+   iMinAreaSize=10
+   PrereqOrBuildings: BuildingType=BUILDING_WALLS BuildingType=BUILDING_HIGH_WALLS
+   iCost=1920
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_STONE iProductonModifier=100
+   CommerceChanges: 0 0 6
+   CommerceChangeDoubleTimes: 0 0 1000
+   CommerceModifiers: 0 0 10
+   GreatPeopleUnitType=UNIT_ARTIST
+   iGreatPeopleRateChange=2
+   iDefense=75
+   iPower=4
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=8
+  STRAT: Mont-Saint-Michel fortifies a coastal city and makes it a strong source of culture and tourism. Build it in a walled port whose borders you want to hold and push outward.
+===== HC BUILDING_HZ_QHAPAQ_NAN Qhapaq Nan
+   PrereqTech=TECH_MOUNTAINEERING
+   iPrereqPopulation=3
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_PEAK bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_HILL bPrereqTerrain=1
+   PrereqOrBuildings: BuildingType=BUILDING_ROADS BuildingType=BUILDING_PAVED_ROADS
+   ObsoleteTech=TECH_RAILROAD
+   iCost=2208
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_STONE iProductonModifier=50
+   CommerceChanges: 0 0 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange=2
+   iTradeRoutes=1
+   iWorkerSpeedModifier=25
+   bTeamShare=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: The Qhapaq Nan lets your workers build improvements faster everywhere and gives its city an extra trade route. Build it in a city among hills or peaks that already has Roads, while you still have much land to improve.
+===== HC BUILDING_HZ_GRAND_CANAL The Grand Canal
+   ConstructSound=AS2D_BUILD_RIVER_PORT
+   PrereqTech=TECH_CIVIL_SERVICE
+   iPrereqPopulation=7
+   bWater=1
+   bRiver=1
+   iMinAreaSize=10
+   PrereqAmountBuildings/PrereqBuilding: BuildingType=BUILDING_GRANARY iNumBuildingNeeded=4
+   ObsoleteTech=TECH_RAILROAD
+   iCost=1800
+   YieldChanges: 3
+   CommerceChanges: 0 0 3
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_MERCHANT
+   iGreatPeopleRateChange=2
+   iTradeRoutes=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: The Grand Canal adds extra trade routes and food to its city. Build it in a large city on a river or the coast once several of your cities have Granaries to fill its barges.

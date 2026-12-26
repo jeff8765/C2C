@@ -1,0 +1,90 @@
+PASS  rebuilt16-rc1 exists in content/r13/engine/dll or engine/dll; rebuilt15b and rebuilt14 in engine/dll
+    |   the game holds a test stage (DT DM FD YA DX): undone in the COPY from its manifest
+    |     the map script put back as before the stage (sha1 f0e068244afe)
+    |     123 files of the stage deleted from the copy, 3 watched files and no art define put back
+PASS  sandbox made
+PASS  start: round 12 Act I installed (KA KB KT KS KE KP KX), rebuilt15b in use, Act I record before = rebuilt14
+    |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+    |   VICTORY_HZ_GARDEN: 5 threshold buildings
+    |   VICTORY_HZ_CONCORD: 5 threshold buildings
+    |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+PASS  E0 check exit 0 with rebuilt15b, no engine problem
+    | engine unit: variant rebuilt16-rc1: copied from C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2C
+    |   in use now: rebuilt16-rc1  (10444800 bytes, sha1 f77dcc507c44)
+    | engine unit: round-12 Act I record now names rebuilt16-rc1 (the DLL before Act I stays rebuilt14)
+PASS  E1 engine use rebuilt16-rc1 exit 0 (was REFUSED: "needs a rebuilt15 DLL")
+PASS  E1 rebuilt16-rc1 copied from content/r13/engine/dll into the variants home and in use
+PASS  E1 round-10 record dll = rebuilt16-rc1; Act I record dll = rebuilt16-rc1, before still rebuilt14
+PASS  E1 no AUTOMATE_PERFORM warning (the DLL carries the name)
+    |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+    |   VICTORY_HZ_GARDEN: 5 threshold buildings
+    |   VICTORY_HZ_CONCORD: 5 threshold buildings
+    |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+PASS  E2 check exit 0 with rebuilt16-rc1, no engine problem, names it as Act I's engine
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6648 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  E2 install without --dll: exit 0 and rebuilt16-rc1 stays in use
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6648 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  E2 install --dll rebuilt15b: exit 0, rebuilt15b in use, records follow
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6648 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  E2 install --dll rebuilt16-rc1: exit 0, in use, records follow, before still rebuilt14
+    | engine use REFUSED: round 12 Act I is installed (KA KB KT KS KE KP KX) and needs a rebuilt15 / rebuilt16 DLL - remove Act I first (it puts the DLL before it back). Nothin
+PASS  E3 engine use rebuilt14 with Act I installed: REFUSED, nothing changed
+    | engine unit: rebuilt16-rc1 in use now (sha1 f77dcc507c44); round 10 will use rebuilt14 (present in engine/dll)
+    | install REFUSED: round 12 Act I needs a rebuilt15 / rebuilt16 DLL (install --dll <name>, e.g. rebuilt15-rc1; content/r12/engine/ENGINE_BUILD_R15.md; round 13: a rebuilt16
+PASS  E3 install --dll rebuilt14: REFUSED naming "rebuilt15 / rebuilt16", nothing changed
+    |   WARNING: rebuilt16-noauto does not know AUTOMATE_PERFORM (the name is not among the DLL's strings), but Assets\Modules\Horizons\Horizons_QP_CIV4AutomateInfos.xml is ins
+    |            Delete that file (the troupes lose their "Automate Tour" button) or switch back to a DLL that knows it (rebuilt14 / rebuilt13 / rebuilt12 / rebuilt15b ...).
+    | engine unit: round-12 Act I record now names rebuilt16-noauto (the DLL before Act I stays rebuilt14)
+PASS  E4 a rebuilt16-named DLL without the AUTOMATE_PERFORM string still WARNS
+    |   in use now: rebuilt16-rc1  (10444800 bytes, sha1 f77dcc507c44)
+    | engine unit: round-12 Act I record now names rebuilt16-rc1 (the DLL before Act I stays rebuilt14)
+PASS  E4 back to rebuilt16-rc1: no warning
+    |   XML/GameText/Modules/Horizons/Horizons_KZ_CIV4GameText.xml: back as round 11 had it
+    | tech unit: the archived round-11 unit comes back (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman
+    |   tech unit preflight ok (scratch copy): check, apply, apply again, revert; 518 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies requi
+    |   module tech file Horizons_TX_CIV4TechInfos.xml replaced by the unit's (518 technologies)
+    |   core tech file patched (1135164 bytes, sha256 6c693afdeff9; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    |   tech unit swapped: r11 (518 technologies), core tech file sha 6c693afdeff9
+    | removed 26 files of batches KA KB KT KS KE KP KX, 85 art-define entries, 196 pictures (start a new game afterwards)
+    | NOTE: saves made while round 12 Act I was installed hold round-12 technology, building, build, improvement, feature and unit Types and CANNOT be loaded after this removal
+PASS  E5 remove Act I with rebuilt16-rc1 in use: exit 0, rebuilt14 back (sha1 of the record), Act I record gone
+    |   VICTORY_HZ_GARDEN: 5 threshold buildings
+    |   VICTORY_HZ_CONCORD: 5 threshold buildings
+    |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+PASS  E5 check after the removal: no engine problem
+    |     AP LEADER_HZ_AMANIRENAS               in block
+    |     AQ LEADER_HZ_TAMAR                    in block
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6648 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  E5 install Act I --dll rebuilt16-rc1 from rebuilt14: exit 0, in use, record before = rebuilt14, dll = rebuilt16-rc1
+    |   VICTORY_HZ_GARDEN: 5 threshold buildings
+    |   VICTORY_HZ_CONCORD: 5 threshold buildings
+    |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+PASS  E5 check exit 0
+    |   core tech file patched (1135164 bytes, sha256 6c693afdeff9; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    |   tech unit swapped: r11 (518 technologies), core tech file sha 6c693afdeff9
+    | removed 26 files of batches KA KB KT KS KE KP KX, 85 art-define entries, 196 pictures (start a new game afterwards)
+    | NOTE: saves made while round 12 Act I was installed hold round-12 technology, building, build, improvement, feature and unit Types and CANNOT be loaded after this removal
+PASS  E5 remove again: rebuilt14 back, record gone
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6648 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  E6 install Act I --dll rebuilt15b: exit 0, rebuilt15b in use
+        ? Assets/Config/init.xml (same size, time 1796287078 -> 1796513690, not hashed on both sides)
+        ? Assets/CvGameCoreDLL.dll (same size, time 1796512729 -> 1796513681, not hashed on both sides)
+    fingerprint: added 0, removed 0, changed 0, unchanged 6959, touched (same bytes, other time) 6, time differs without a hash 2
+PASS  E6 the game copy is the start again (fingerprint: added 0, removed 0, changed 0 outside Assets/Config)
+
+23 checks, ALL PASS

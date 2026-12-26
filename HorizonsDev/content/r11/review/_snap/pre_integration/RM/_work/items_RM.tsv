@@ -1,0 +1,15 @@
+kind	type	name	tech	and_techs	cost	cost_col	cats	summary
+REG	BUILDING_HZ_FOUNDERS_HEROON	Founder's Heroon	TECH_HZ_DAUGHTER_COLONIES		200	31	MAPCATEGORY_EARTH	+1 trade route, +2 culture, +1 happy
+WW	BUILDING_HZ_VALLEY_OF_THE_TEMPLES	Valley of the Temples	TECH_HZ_DAUGHTER_COLONIES		1200	31	MAPCATEGORY_EARTH	+3 happy, +3 gold, +6 culture (doubles), +1 trade route, Great Artist points, tourism 4; needs pop 5 and a Founder's Heroon
+REG	BUILDING_HZ_TUNTIAN_GARRISON_FARM	Tuntian Garrison Farm	TECH_HZ_FRONTIER_SETTLEMENT		380	49	MAPCATEGORY_EARTH	+2 food, +1 production, +10 percent military production
+WW	BUILDING_HZ_BIERTAN_FORTIFIED_CHURCH	Biertan Fortified Church	TECH_HZ_FRONTIER_SETTLEMENT		2280	49	MAPCATEGORY_EARTH	+2 happy, +2 gold, +5 culture (doubles), +2 production, +25 percent city defence, Great Engineer points, tourism 3; needs pop 6
+REG	BUILDING_HZ_DIASPORA_MERCHANTS_HALL	Diaspora Merchants' Hall	TECH_HZ_DIASPORAS		380	49	MAPCATEGORY_EARTH	+1 trade route, +20 percent yield of foreign trade routes, +2 gold, +1 culture
+WW	BUILDING_HZ_PORTUGUESE_SYNAGOGUE	Portuguese Synagogue	TECH_HZ_DIASPORAS		2280	49	MAPCATEGORY_EARTH	+2 happy, +4 gold, +2 research, +5 culture (doubles), +25 percent yield of foreign trade routes, Great Merchant points, tourism 3, education 5; needs pop 7 and a Diaspora Merchants' Hall
+REG	BUILDING_HZ_LABOUR_RECRUITMENT_OFFICE	Labour Recruitment Office	TECH_HZ_GUEST_WORK		1685	85	MAPCATEGORY_EARTH	+4 production, +2 gold
+REG	BUILDING_HZ_REMITTANCE_OFFICE	Remittance Office	TECH_HZ_GUEST_WORK		1685	85	MAPCATEGORY_EARTH	+5 gold, +1 happy
+NW	BUILDING_HZ_CAPSTONE_TREK	Hamburg Emigrant Halls	TECH_HZ_GUEST_WORK		3370	85	MAPCATEGORY_EARTH	capstone: every Founder's Heroon +1 culture, every Diaspora Merchants' Hall and Remittance Office +1 gold; +3 gold, +2 culture, +1 happy, Great Merchant points, tourism 2, Tradition of the Trek for units trained here; needs 2 Diaspora Merchants' Halls and 2 Remittance Offices
+REG	BUILDING_HZ_REFUGEE_RECEPTION_CENTRE	Refugee Reception Centre	TECH_HZ_GUEST_WORK		1685	85	MAPCATEGORY_EARTH	city grows 10 percent faster, +3 research, +3 culture, -1 gold
+REG	BUILDING_HZ_SETTLER_EXCHANGE	Settler Exchange	TECH_HZ_FOUNDER_POPULATIONS		7805	122	MAPCATEGORY_CISLUNAR,MAPCATEGORY_SOLAR_SYSTEM	space: +2 happy, +3 health, +8 gold, +10 culture
+REG	BUILDING_HZ_COLONY_DEMOGRAPHY_INSTITUTE	Colony Demography Institute	TECH_HZ_FOUNDER_POPULATIONS		7805	122	MAPCATEGORY_CISLUNAR,MAPCATEGORY_SOLAR_SYSTEM	space: +14 research, +6 gold, +1 health, 1 Scientist slot; needs a Settler Exchange
+UNIT	UNIT_HZ_OIKISTES	Oikistes	TECH_HZ_DAUGHTER_COLONIES		-	31	MAPCATEGORY_EARTH	Settler x19 new grid (no iCost) -> Colonist x64 new grid (Colonialism)
+UNIT	UNIT_HZ_JULFAN_MERCHANTS	Julfan Merchants	TECH_HZ_DIASPORAS		340	49	MAPCATEGORY_EARTH	Supply Train x48 new grid (240, trade 60 x1), Mule Train x64 (330, 85 x1), Conestoga Wagon (450) -> Supply Freight x87 new grid (660)

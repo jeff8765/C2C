@@ -1,0 +1,32 @@
+$ python tools\test_stage.py remove
+(exit 0)
+  engine unit: back to rebuilt14
+    in use now: rebuilt14  (10407936 bytes, sha1 dcd90ab698c5)
+  tech unit: revert the core patch (the weave's script)
+    core tech file reverted by apply_core_patch_techs.py: its original, 1106602 bytes, sha256 009688077074; backup removed
+  core patch tools\apply_core_patch_kp.py: revert
+    mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\pa1\sbx
+    Assets/Python/EntryPoints/CvRandomEventInterface.py: KP blocks removed
+        backup kept (it differs from the reverted file: other patches of the pack)
+    Assets/Config/init.xml: KP blocks removed
+        backup identical to the reverted file: removed
+  core patch tools\apply_core_patch_r12defs.py: revert
+    mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\pa1\sbx
+    Assets/XML/GlobalDefinesAlt.xml: the KA defines block removed
+        backup identical to the reverted file: removed
+  core patch tools\apply_core_patch_r12.py: revert
+    mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\pa1\sbx
+    Assets/XML/Schema/C2C_CIV4UnitSchema.xml: KA blocks removed
+        backup identical to the reverted file: removed
+  Assets\Config\init.xml: byte-identical to before the test install
+  Assets\CvGameCoreDLL.dll: byte-identical to before the test install
+  Assets\CvGameCoreDLL.pdb: byte-identical to before the test install
+  Assets\Python\EntryPoints\CvRandomEventInterface.py: byte-identical to before the test install
+  Assets\XML\GlobalDefinesAlt.xml: byte-identical to before the test install
+  Assets\XML\Schema\C2C_CIV4UnitSchema.xml: byte-identical to before the test install
+  Assets\XML\Technologies\CIV4TechInfos.xml: the revert left differences - RESTORED from the copy taken at install (now byte-identical)
+  Assets\XML\Technologies\CIV4TechInfos.xml.pre-horizons.bak: the revert left differences - RESTORED from the copy taken at install (now byte-identical)
+  tech unit: the round-11 module tech file is back (VERIFIED byte-identical)
+  tech unit: = the archived round-11 unit in tools/tech_units/r11 (module and core file): VERIFIED
+  core tech file: VERIFIED byte-identical to before the test install (1135164 bytes, sha256 6c693afdeff9139e)
+test install removed: 226 files, 5 empty art folders, 8 changed mod files checked

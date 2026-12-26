@@ -1,0 +1,22 @@
+rebuilt21 recipe (2026-12-14, main-perf21) = rebuilt20 + the round-21 performance items A0 A1 B0 B1 B2 B3 B4 B5 C1 D1
+D2 E1 E2 of engine/apply_patches21.py (item files engine/perf21/items_A..E.py; paper engine/NOTES_REBUILT21.md; the
+survey behind it: bench/perf14, memory note turn-growth-survey-2026-12-14). Nothing was left out of the script.
+base: C:/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources (= rebuilt20, DLL sha1 303ae22ad4e0, the engine in use
+      on 2026-12-14, confirmed by dllswap.py status)
+tree: robocopy c2cbuild20d -> C:/Users/jeffr/HorizonsStore/engine/c2cbuild21 (.git and *.log excluded);
+      Build/unity/Unity*.cpp deleted; the copied DLL / PDB renamed *.rebuilt20-copy.*.old; then
+      python engine/apply_patches21.py --src=<tree>/Sources (13 items "applied"; copies of apply_patches21.py,
+      r21patch.py, build21.sh and perf21/ in scripts/)
+build: bash build21.sh 21, 2026-12-14 18:40:03 - 19:10:48 (31 min on a quiet PC), exit=0; compiler warning only
+       rebuilt18's C4244 in CvPlayer.cpp (now line 7286); LNK4089 as before
+patch: rebuilt21.patch (diff -ru of Sources against rebuilt20: 13 files, 55 marker lines "Horizons r21")
+interface: engine/pecompare.py vs rebuilt20 -> "compatible at the interface level"
+save format: unchanged (no saved member; the header changes are non-virtual member functions and one cached global
+       define); saves move both ways between rebuilt20 and rebuilt21
+switch: global define HZ_PERF21_OFF (cached, GC.getHZ_PERF21_OFF(); no XML entry = 0 = every item on); bits
+       1 A1, 2 B1, 4 C1, 8 D1, 16 E1, 32 B2, 64 B3, 128 E2, 256 B4, 512 B5, 2048 D2 (1024 unused; B0 and A0 have none)
+grow engine: contains rebuilt19b's Sun Room grow and rebuilt20's city AI; tools name it with the grow engines
+       (hz_p161 GROW_PREFIX + ENGINE, hz_r12 ENGINE_PREFIX, strata_unit DLL_PREFIX, 2026-12-14)
+bench: was filed as dll/rebuilt21-rc1 during the runs (bench/perf21/runs/engine_*.txt name it so; same sha1
+       78540b57f794). Every item off = rebuilt20 turn for turn; the eleven identical items on = rebuilt20 turn for
+       turn; timing and the rest in NOTES_REBUILT21.md.

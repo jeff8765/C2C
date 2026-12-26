@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../../../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_HZ_HABITAT_OUTPOST</Tag>
+		<English>Habitat Outpost</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_HZ_HABITAT_OUTPOST_PEDIA</Tag>
+		<English>In 1929 the physicist J. D. Bernal imagined mankind living in hollow globes built in open space, each of which would in time build others. A habitat outpost is such a beginning: a pressurised hull the size of an ocean liner, parked a few hundred kilometres from its parent city and spun for a little gravity. A few hundred people live aboard, tending greenhouse decks under mirror light. It yields little at first. Once Orbital Megastructures is known, and not before, an outpost that a city works gains modules year by year until it has grown into a Habitat Cluster.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_HZ_HABITAT_CLUSTER</Tag>
+		<English>Habitat Cluster</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_HZ_HABITAT_CLUSTER_PEDIA</Tag>
+		<English>Free-flying habitats rarely stay alone. Gerard O'Neill, who worked out the engineering of space settlements at Princeton in the 1970s, expected each finished habitat to help build the next from lunar or asteroid material, so that their number would keep doubling. A cluster is that process a few steps along: several hulls flying in loose formation, sharing mirrors, radiators, a shipyard and a ferry line. Farming moves out into hulls of its own, where day length and climate can be set to suit the crop instead of the farmer. Once Colony Arcology is known, and not before, a cluster that a city works grows into a Habitat Flotilla.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_HZ_HABITAT_ARCHIPELAGO</Tag>
+		<English>Habitat Flotilla</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_HZ_HABITAT_ARCHIPELAGO_PEDIA</Tag>
+		<English>In 1964 Dandridge Cole and Donald Cox called their book on settling the asteroids Islands in Space, and Gerard O'Neill later named his own habitat designs Island One, Two and Three. A habitat flotilla is dozens of such islands flying in company: spheres, wheels and cylinders strung along one orbit, each with its own weather, crops and customs, joined by ferries and trade. O'Neill reckoned that the asteroids hold material for habitats with some three thousand times the land area of Earth. A flotilla is where that begins to show: the countryside of a city in space.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_HZ_MIRROR_SWARM</Tag>
+		<English>Statite Mirror Swarm</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_HZ_MIRROR_SWARM_PEDIA</Tag>
+		<English>In 1989 the physicist Robert Forward proposed the statite: a spacecraft that does not orbit at all but hangs in place on a solar sail, the push of sunlight balancing the pull of gravity. Sunlight and the gravity of the Sun both weaken with the square of the distance, so a sail light enough to hover at one distance from the Sun can hover at any other. A mirror swarm is thousands of such sails, each a film of about a gram and a half per square metre, parked sunward of a city in the inner system and tilted to throw their light onto its collectors and furnaces.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILD_HZ_HABITAT_OUTPOST</Tag>
+		<English>Build [LINK=IMPROVEMENT_HZ_HABITAT_OUTPOST]Habitat Outpost[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILD_HZ_HABITAT_CLUSTER</Tag>
+		<English>Build [LINK=IMPROVEMENT_HZ_HABITAT_CLUSTER]Habitat Cluster[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILD_HZ_HABITAT_ARCHIPELAGO</Tag>
+		<English>Build [LINK=IMPROVEMENT_HZ_HABITAT_ARCHIPELAGO]Habitat Flotilla[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILD_HZ_MIRROR_SWARM</Tag>
+		<English>Build [LINK=IMPROVEMENT_HZ_MIRROR_SWARM]Statite Mirror Swarm[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_TETHER_COMMONS</Tag>
+		<English>Tether Commons</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_TETHER_COMMONS_PEDIA</Tag>
+		<English>When the habitats around a city have multiplied into a flotilla, their people still need somewhere to meet. A tether commons is a hub station set at the centre of the group and joined to each hull by a long cable, along which cars climb like lifts. It holds what no single habitat can fill on its own: a concert hall, a teaching hospital, a wholesale market, the offices of the ferry line and the court that settles disputes between hulls. People who would otherwise spend their days tending one small world find their work in the wider one.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_TETHER_COMMONS_STRATEGY</Tag>
+		<English>Gives the city a free specialist for every Habitat Flotilla inside its work radius, whether the tile is worked or not, with a little happiness and culture; outposts and clusters do not count, and it can only be built once a flotilla lies within the city's reach. Automated workers judge a tile by its yield alone and will build over habitats unless Automated Workers Leave Old Improvements is switched on.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_MIRROR_FURNACE_WORKS</Tag>
+		<English>Mirror Furnace Works</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_MIRROR_FURNACE_WORKS_PEDIA</Tag>
+		<English>A solar furnace burns no fuel; it needs only mirrors. The great furnace at Odeillo in the French Pyrenees, opened in 1970, uses sixty-three sun-tracking mirrors and a parabolic reflector fifty-four metres high to heat a spot less than a metre across to more than three thousand degrees Celsius. The space settlement studies of the 1970s planned to smelt lunar ore in the same way. A mirror furnace works does it with the light of a statite swarm: asteroid rock is fed through the focus, where it melts and separates into metals, glass and oxygen without a flame or a fuel tank.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_MIRROR_FURNACE_WORKS_STRATEGY</Tag>
+		<English>Adds production and engineer slots, and raises the production of the tiles the city works. It needs a Statite Mirror Swarm within the city's work radius, so only cities with inner-system space around them can build it; it pays best in a city ringed with mirror swarms.</English>
+	</TEXT>
+</Civ4GameText>

@@ -1,0 +1,231 @@
+== EVENTTRIGGER_HZ_FIRST_CISLUNAR_HABITAT  w=-1 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SPACE_COLONY_CISLUNAR:REG/NANOTECH/x100/CISLUNAR/
+   art: Art/Event_Images/Horizons/hz_first_cislunar_habitat.dds
+    FIRST_CISLUNAR_HABITAT_1: iCulture=3000; iHappyTurns=20
+    FIRST_CISLUNAR_HABITAT_2: BuildingExtraCommerces{BUILDING_SPACE_COLONY_CISLUNAR COMMERCE_RESEARCH 40}
+    FIRST_CISLUNAR_HABITAT_3: iGold=8000; iRandomGold=4000; bGameSpeedScale=1
+   !! DEAD building BUILDING_SPACE_COLONY_CISLUNAR
+== EVENTTRIGGER_HZ_FIRST_LUNAR_BASE  w=-1 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SPACE_COLONY_LUNAR_BASE:REG/NANOTECH/x101/LUNAR/
+   art: Art/Event_Images/Horizons/hz_first_lunar_base.dds
+    FIRST_LUNAR_BASE_1: iPopulationChange=1
+    FIRST_LUNAR_BASE_2: FreeSpecialistCounts{SPECIALIST_SCIENTIST 3}
+    FIRST_LUNAR_BASE_3: iGold=10000; iRandomGold=5000; bGameSpeedScale=1
+   !! DEAD building BUILDING_SPACE_COLONY_LUNAR_BASE
+== EVENTTRIGGER_HZ_FIRST_MARS_COLONY  w=-1 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SPACE_COLONY_MARTIAN:REG/NANOTECH/x102/MARTIAN/
+   art: Art/Event_Images/Horizons/hz_first_mars_colony.dds
+    FIRST_MARS_COLONY_1: iCulture=4000; iHappyTurns=20
+    FIRST_MARS_COLONY_2: iHealth=2
+    FIRST_MARS_COLONY_3: BuildingExtraCommerces{BUILDING_SPACE_COLONY_MARTIAN COMMERCE_RESEARCH 50}
+   !! DEAD building BUILDING_SPACE_COLONY_MARTIAN
+== EVENTTRIGGER_HZ_FIRST_VENUS_COLONY  w=-1 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SPACE_COLONY_VENUS:REG/NANOTECH/x102/VENUSIAN/
+   art: Art/Event_Images/Horizons/hz_first_venus_colony.dds
+    FIRST_VENUS_COLONY_1: BuildingExtraCommerces{BUILDING_SPACE_COLONY_VENUS COMMERCE_CULTURE 15}
+    FIRST_VENUS_COLONY_2: FreeSpecialistCounts{SPECIALIST_ENGINEER 3}
+    FIRST_VENUS_COLONY_3: iGold=10000; iRandomGold=5000; bGameSpeedScale=1
+   !! DEAD building BUILDING_SPACE_COLONY_VENUS
+== EVENTTRIGGER_HZ_FIRST_DEEP_SPACE_COLONY  w=-1 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SPACE_COLONY_DEEP_SPACE:REG/TRANSHUMAN/x111/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_first_deep_space_colony.dds
+    FIRST_DEEP_SPACE_COLONY_1: iGold=16000; iRandomGold=8000; bGameSpeedScale=1
+    FIRST_DEEP_SPACE_COLONY_2: BuildingExtraYields{BUILDING_SPACE_COLONY_DEEP_SPACE YIELD_PRODUCTION 30}
+    FIRST_DEEP_SPACE_COLONY_3: iHappyTurns=20; iPopulationChange=1
+   !! DEAD building BUILDING_SPACE_COLONY_DEEP_SPACE
+== EVENTTRIGGER_HZ_FIRST_TITAN_COLONY  w=-1 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SPACE_COLONY_TITAN_BASE:REG/TRANSHUMAN/x115/TITANIC/
+   art: Art/Event_Images/Horizons/hz_first_titan_colony.dds
+    FIRST_TITAN_COLONY_1: iCulture=6000; iHappyTurns=20
+    FIRST_TITAN_COLONY_2: BuildingExtraCommerces{BUILDING_SPACE_COLONY_TITAN_BASE COMMERCE_RESEARCH 60}
+    FIRST_TITAN_COLONY_3: iGold=16000; iRandomGold=8000; bGameSpeedScale=1
+   !! DEAD building BUILDING_SPACE_COLONY_TITAN_BASE
+== EVENTTRIGGER_HZ_FIRST_JUPITER_FACILITY  w=-1 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: FB5_GALILEAN_TRANSIT_RING:REG/NANOTECH/x107/JOVIAN/ | FB5_GREAT_RED_SPOT_OBSERVATORY:REG/TRANSHUMAN/x119/JOVIAN/ | FB5_IO_SULFUR_WORKS:REG/NANOTECH/x104/JOVIAN/ | FB5_EUROPA_OCEAN_DRILL:REG/TRANSHUMAN/x119/JOVIAN/ | FB5_GANYMEDE_MAGNETIC_HAVEN:REG/TRANSHUMAN/x119/JOVIAN/ | FB5_CALLISTO_STAGING_YARD:REG/NANOTECH/x100/JOVIAN/ | IO_BASE:REG/TRANSHUMAN/x115/SOLAR_SYSTEM/ | EUROPA_COLONY:REG/TRANSHUMAN/x115/SOLAR_SYSTEM/ | CALLISTO_RESUPPLY_BASE:REG/TRANSHUMAN/x112/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_first_jupiter_facility.dds
+    FIRST_JUPITER_FACILITY_1: FreeSpecialistCounts{SPECIALIST_SCIENTIST 4}
+    FIRST_JUPITER_FACILITY_2: iGold=18000; iRandomGold=10000; bGameSpeedScale=1
+    FIRST_JUPITER_FACILITY_3: iCulture=6000; iHappyTurns=20
+== EVENTTRIGGER_HZ_FIRST_TERRAFORMED_WORLD  w=-1 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: TERRAFORMED_MARS:WW/GALACTIC/x125/MARTIAN/ | TERRAFORMED_VENUS:WW/GALACTIC/x125/VENUSIAN/ | TERRAFORMED_LUNA:WW/GALACTIC/x127/LUNAR/ | TERRAFORMED_TITAN:WW/GALACTIC/x127/TITANIC/ | TERRAFORMED_MERCURY:WW/GALACTIC/x125/SOLAR_SYSTEM/ | TERRAFORMED_CERES:WW/GALACTIC/x127/SOLAR_SYSTEM/ | TERRAFORMED_CALLISTO:WW/GALACTIC/x127/SOLAR_SYSTEM/ | TERRAFORMED_EUROPA:WW/GALACTIC/x127/SOLAR_SYSTEM/ | TERRAFORMED_GANYMEDE:WW/GALACTIC/x127/SOLAR_SYSTEM/ | TERRAFORMED_OBERON:WW/GALACTIC/x127/SOLAR_SYSTEM/ | TERRAFORMED_TITANIA:WW/GALACTIC/x127/SOLAR_SYSTEM/ | TERRAFORMED_TRITON:WW/GALACTIC/x127/SOLAR_SYSTEM/ | TERRAFORMED_PLUTO:WW/GALACTIC/x127/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_first_terraformed_world.dds
+    FIRST_TERRAFORMED_WORLD_1: iCulture=20000; iHappyTurns=30
+    FIRST_TERRAFORMED_WORLD_2: iPopulationChange=2
+    FIRST_TERRAFORMED_WORLD_3: iGold=40000; iRandomGold=20000; bGameSpeedScale=1
+== EVENTTRIGGER_HZ_FIRST_SWARM_COLLECTOR  w=-1 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SWARM_COLLECTOR:REG/GALACTIC/x133/CISLUNAR|LUNAR|MARTIAN|VENUSIAN|JOVIAN|TITANIC|SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_first_swarm_collector.dds
+    FIRST_SWARM_COLLECTOR_1: BuildingExtraCommerces{BUILDING_SWARM_COLLECTOR COMMERCE_RESEARCH 200}
+    FIRST_SWARM_COLLECTOR_2: iGold=40000; iRandomGold=20000; bGameSpeedScale=1
+    FIRST_SWARM_COLLECTOR_3: iCulture=15000; iHappyTurns=20
+== EVENTTRIGGER_HZ_SOLAR_DYSON_SPHERE  w=-1 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SOLAR_DYSON_SPHERE:WW/GALACTIC/x133/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_solar_dyson_sphere.dds
+    SOLAR_DYSON_SPHERE_1: bGoldenAge=1
+    SOLAR_DYSON_SPHERE_2: BuildingExtraCommerces{BUILDING_SOLAR_DYSON_SPHERE COMMERCE_RESEARCH 1500}
+    SOLAR_DYSON_SPHERE_3: iCulture=50000; iHappyTurns=30
+== EVENTTRIGGER_HZ_MATRIOSHKA_BRAIN  w=-1 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SOLAR_MATRIOSHKA_BRAIN:WW/GALACTIC/x134/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_matrioshka_brain.dds
+    MATRIOSHKA_BRAIN_1: BuildingExtraCommerces{BUILDING_SOLAR_MATRIOSHKA_BRAIN COMMERCE_RESEARCH 2500}
+    MATRIOSHKA_BRAIN_2: iCulture=60000
+    MATRIOSHKA_BRAIN_3: FreeSpecialistCounts{SPECIALIST_GREAT_SCIENTIST 3}
+== EVENTTRIGGER_HZ_DYSON_SWARM_COORDINATOR  w=-1 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: DYSON_SWARM_COORDINATOR:WW/GALACTIC/x137/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_dyson_swarm_coordinator.dds
+    DYSON_SWARM_COORDINATOR_1: bGoldenAge=1
+    DYSON_SWARM_COORDINATOR_2: iCulture=100000; iHappyTurns=40
+    DYSON_SWARM_COORDINATOR_3: iGold=100000; iRandomGold=50000; bGameSpeedScale=1
+== EVENTTRIGGER_HZ_SOLAR_STORM  w=75 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SPACE_COLONY_CISLUNAR:REG/NANOTECH/x100/CISLUNAR/ | SPACE_COLONY_LUNAR_BASE:REG/NANOTECH/x101/LUNAR/
+   art: Art/Event_Images/Horizons/hz_solar_storm.dds
+    SOLAR_STORM_1: iRevoltTurns=1
+    SOLAR_STORM_2: AdditionalEvents{EVENT_HZ_SOLAR_STORM_4 40}
+    SOLAR_STORM_3: PrereqTech=TECH_SHIELDING; iHappyTurns=10
+   !! DEAD building BUILDING_SPACE_COLONY_CISLUNAR
+   !! DEAD building BUILDING_SPACE_COLONY_LUNAR_BASE
+== EVENTTRIGGER_HZ_MICROMETEOROID_BREACH  w=60 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SPACE_COLONY_CISLUNAR:REG/NANOTECH/x100/CISLUNAR/ | SPACE_COLONY_DEEP_SPACE:REG/TRANSHUMAN/x111/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_micrometeoroid_breach.dds
+    MICROMETEOROID_BREACH_1: iPopulationChange=-1
+    MICROMETEOROID_BREACH_2: iGold=-8000; iRandomGold=-4000; bGameSpeedScale=1
+    MICROMETEOROID_BREACH_3: iRevoltTurns=2
+   !! DEAD building BUILDING_SPACE_COLONY_CISLUNAR
+   !! DEAD building BUILDING_SPACE_COLONY_DEEP_SPACE
+== EVENTTRIGGER_HZ_HYDROPONICS_BLIGHT  w=60 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: LUNAR_HYDROPONICS_FARM:REG/NANOTECH/x101/LUNAR/ | MARTIAN_HYDROPONICS_ARRAY:REG/NANOTECH/x102/MARTIAN/obs TECH_BOTANICAL_ALCHEMY | MARTIAN_HYDROPONICS_COMPLEX:REG/NANOTECH/x104/MARTIAN/obs TECH_ASTROECOLOGY | DEEP_SPACE_HYDROPONICS:REG/TRANSHUMAN/x111/SOLAR_SYSTEM/ | FB6_STACKED_HYDROPONIC_TIERS:REG/NANOTECH/x105/CISLUNAR|LUNAR|MARTIAN|VENUSIAN|JOVIAN|TITANIC|SOLAR_SYSTEM/ | FB8_HYDROPONIC_RINGS:REG/TRANSHUMAN/x122/CISLUNAR/ | FB12_TRANSMUTING_HYDROPONICS:REG/TRANSHUMAN/x114/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_hydroponics_blight.dds
+    HYDROPONICS_BLIGHT_1: iHurryAnger=2; iRevoltTurns=1
+    HYDROPONICS_BLIGHT_2: iGold=-7000; iRandomGold=-5000; bGameSpeedScale=1
+    HYDROPONICS_BLIGHT_3: AdditionalEvents{EVENT_HZ_HYDROPONICS_BLIGHT_4 45}
+== EVENTTRIGGER_HZ_REGOLITH_DUST  w=200 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: LUNAR_ROCK_QUARRY:REG/NANOTECH/x101/LUNAR/ | FB4_REGOLITH_SINTER_WORKS:REG/NANOTECH/x100/LUNAR/
+   art: Art/Event_Images/Horizons/hz_regolith_dust.dds
+    REGOLITH_DUST_1: iGold=-12000; bGameSpeedScale=1; iHealth=2
+    REGOLITH_DUST_2: iPopulationChange=-1
+    REGOLITH_DUST_3: iHealth=-1
+== EVENTTRIGGER_HZ_MARSQUAKE  w=50 rec=1 glob=0 pick=1 nb=1 minpop=None obs=['TECH_STELLAR_ENGINE'] pre=[]
+   bld: SPACE_COLONY_MARTIAN:REG/NANOTECH/x102/MARTIAN/
+   art: Art/Event_Images/Horizons/hz_marsquake.dds
+    MARSQUAKE_1: iTechPercent=6; iRevoltTurns=1
+    MARSQUAKE_2: iGold=8000; iRandomGold=6000; bGameSpeedScale=1; iRevoltTurns=1
+    MARSQUAKE_3: iHappyTurns=15
+   !! DEAD building BUILDING_SPACE_COLONY_MARTIAN
+== EVENTTRIGGER_HZ_PLUME_SAMPLES  w=200 rec=0 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: FB5_EUROPA_OCEAN_DRILL:REG/TRANSHUMAN/x119/JOVIAN/ | EUROPA_COLONY:REG/TRANSHUMAN/x115/SOLAR_SYSTEM/ | ENCELADUS_RESUPPLY_BASE:REG/TRANSHUMAN/x112/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_plume_samples.dds
+    PLUME_SAMPLES_1: iCulture=8000; iHappyTurns=15
+    PLUME_SAMPLES_2: FreeSpecialistCounts{SPECIALIST_SCIENTIST 3}
+    PLUME_SAMPLES_3: iGold=20000; iRandomGold=10000; bGameSpeedScale=1
+== EVENTTRIGGER_HZ_HELIUM3_SPIKE  w=50 rec=1 glob=0 pick=1 nb=1 minpop=None obs=['TECH_ASTROENGINEERING'] pre=[]
+   bld: LUNAR_HE3_EXTRACTION_FACILITY:REG/TRANSHUMAN/x115/LUNAR/ | FB5_HELIUM_THREE_SCOOP:REG/NANOTECH/x100/JOVIAN/ | FB7_JOVIAN_HELIUM_SEPARATION:REG/NANOTECH/x107/JOVIAN/ | URANUS_HELIUM_3_MINE:NW/TRANSHUMAN/x122/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_helium3_spike.dds
+    HELIUM3_SPIKE_1: iGold=8000; iRandomGold=24000; bGameSpeedScale=1
+    HELIUM3_SPIKE_2: iGold=18000; bGameSpeedScale=1
+    HELIUM3_SPIKE_3: iTechPercent=5
+== EVENTTRIGGER_HZ_SPACEBORN_CHARTER  w=200 rec=0 glob=0 pick=1 nb=1 minpop=20 obs=[] pre=[]
+   bld: SPACE_COLONY_CISLUNAR:REG/NANOTECH/x100/CISLUNAR/ | SPACE_COLONY_LUNAR_BASE:REG/NANOTECH/x101/LUNAR/ | SPACE_COLONY_MARTIAN:REG/NANOTECH/x102/MARTIAN/ | SPACE_COLONY_VENUS:REG/NANOTECH/x102/VENUSIAN/ | SPACE_COLONY_TITAN_BASE:REG/TRANSHUMAN/x115/TITANIC/ | SPACE_COLONY_DEEP_SPACE:REG/TRANSHUMAN/x111/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_spaceborn_charter.dds
+    SPACEBORN_CHARTER_1: iGold=-12000; iCulture=6000; bGameSpeedScale=1; iHappy=2
+    SPACEBORN_CHARTER_2: iHappyTurns=30
+    SPACEBORN_CHARTER_3: iGold=10000; bGameSpeedScale=1; iHurryAnger=3; iRevoltTurns=1
+   !! DEAD building BUILDING_SPACE_COLONY_CISLUNAR
+   !! DEAD building BUILDING_SPACE_COLONY_LUNAR_BASE
+   !! DEAD building BUILDING_SPACE_COLONY_MARTIAN
+   !! DEAD building BUILDING_SPACE_COLONY_VENUS
+   !! DEAD building BUILDING_SPACE_COLONY_TITAN_BASE
+   !! DEAD building BUILDING_SPACE_COLONY_DEEP_SPACE
+== EVENTTRIGGER_HZ_LOW_GRAVITY_GAMES  w=45 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: CISLUNAR_SPORTS_ARENA:REG/NANOTECH/x100/CISLUNAR/ | FB6_ZERO_G_GAMES_ARENA:REG/NANOTECH/x108/CISLUNAR|LUNAR|MARTIAN|VENUSIAN|JOVIAN|TITANIC|SOLAR_SYSTEM/ | FB10_FREE_FALL_OLYMPIAD:WW/TRANSHUMAN/x113/CISLUNAR|LUNAR|MARTIAN|VENUSIAN|JOVIAN|TITANIC|SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_low_gravity_games.dds
+    LOW_GRAVITY_GAMES_1: iGold=-6000; iCulture=4000; bGameSpeedScale=1; iHappyTurns=20
+    LOW_GRAVITY_GAMES_2: iGold=6000; iRandomGold=6000; bGameSpeedScale=1
+    LOW_GRAVITY_GAMES_3: iHappyTurns=10
+== EVENTTRIGGER_HZ_COMET_CAPTURE  w=40 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: FB4_CISLUNAR_MAGSAIL_TUGS:REG/NANOTECH/x104/CISLUNAR/ | FB11_PULSE_TUG_DEPOT:REG/NANOTECH/x103/CISLUNAR/ | FB8_NEO_RECLAMATION_DOCK:REG/TRANSHUMAN/x119/CISLUNAR/ | DEEP_SPACE_ORBITAL_BASE:REG/TRANSHUMAN/x112/SOLAR_SYSTEM/ | FB5_COMETARY_VOLATILE_REFINERY:REG/NANOTECH/x105/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_comet_capture.dds
+    COMET_CAPTURE_1: iGold=-15000; bGameSpeedScale=1; AdditionalEvents{EVENT_HZ_COMET_CAPTURE_4 70}
+    COMET_CAPTURE_2: iGold=-3000; iCulture=4000; bGameSpeedScale=1; iHappyTurns=10
+    COMET_CAPTURE_3: 
+== EVENTTRIGGER_HZ_HABITAT_AI  w=45 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: CISLUNAR_CONTROL_SYSTEM:REG/NANOTECH/x103/CISLUNAR/ | DEEP_SPACE_CONSCIOUS_STATION:REG/TRANSHUMAN/x115/SOLAR_SYSTEM/ | FB12_STATION_COGNITION_CLUSTER:REG/TRANSHUMAN/x115/CISLUNAR/
+   art: Art/Event_Images/Horizons/hz_habitat_ai.dds
+    HABITAT_AI_1: iRevoltTurns=1
+    HABITAT_AI_2: iCulture=3000; AdditionalEvents{EVENT_HZ_HABITAT_AI_4 40}
+    HABITAT_AI_3: iGold=-7000; iRandomGold=-3000; bGameSpeedScale=1; iHappyTurns=10
+== EVENTTRIGGER_HZ_TETHER_RESONANCE  w=40 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SPACE_ELEVATOR:WW/NANOTECH/x106/EARTH/ | SKYHOOK:NW/NANOTECH/x101/EARTH/ | FB10_SKYHOOK_TERMINUS:WW/NANOTECH/x106/CISLUNAR/ | MARTIAN_SKYHOOK:REG/TRANSHUMAN/x113/MARTIAN/ | FB4_LUNAR_ANCHOR_TETHER:REG/TRANSHUMAN/x114/LUNAR/ | KUIPER_BELT_TETHER:REG/TRANSHUMAN/x119/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_tether_resonance.dds
+    TETHER_RESONANCE_1: iRevoltTurns=1
+    TETHER_RESONANCE_2: iGold=-12000; iRandomGold=-6000; bGameSpeedScale=1
+    TETHER_RESONANCE_3: iGold=6000; bGameSpeedScale=1; AdditionalEvents{EVENT_HZ_TETHER_RESONANCE_4 35}
+== EVENTTRIGGER_HZ_DEBRIS_CASCADE  w=50 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: CISLUNAR_DOCKING_BAY:REG/NANOTECH/x100/CISLUNAR/ | CISLUNAR_SPACEPORT:REG/NANOTECH/x109/CISLUNAR/ | CISLUNAR_SATELLITE_FACTORY:REG/NANOTECH/x101/CISLUNAR/ | CISLUNAR_MICROSATELLITE_CONSTELLATION:REG/NANOTECH/x100/CISLUNAR/
+   art: Art/Event_Images/Horizons/hz_debris_cascade.dds
+    DEBRIS_CASCADE_1: iRevoltTurns=2
+    DEBRIS_CASCADE_2: iGold=-10000; iRandomGold=-5000; bGameSpeedScale=1
+    DEBRIS_CASCADE_3: iGold=-3000; PrereqTech=TECH_ION_BEAMS; bGameSpeedScale=1
+== EVENTTRIGGER_HZ_ASTEROID_GLUT  w=45 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: CISLUNAR_ASTEROID_MINE:REG/NANOTECH/x100/CISLUNAR/ | MARTIAN_ASTEROID_MINE:REG/NANOTECH/x103/MARTIAN/ | FB4_RUBBLE_PILE_SWARM_MINERS:REG/NANOTECH/x105/SOLAR_SYSTEM/ | FB4_BELT_PROSPECTING_CONSORTIUM:REG/NANOTECH/x102/SOLAR_SYSTEM/ | DEEP_SPACE_JOVIAN_TROJAN_MINE:REG/TRANSHUMAN/x119/SOLAR_SYSTEM/ | ASTEROID_MINING_COMPLEX:WW/NANOTECH/x109/CISLUNAR/
+   art: Art/Event_Images/Horizons/hz_asteroid_glut.dds
+    ASTEROID_GLUT_1: iGold=8000; iRandomGold=10000; bGameSpeedScale=1; AdditionalEvents{EVENT_HZ_ASTEROID_GLUT_4 35}
+    ASTEROID_GLUT_2: iGold=7000; bGameSpeedScale=1
+    ASTEROID_GLUT_3: iHappyTurns=15; iPopulationChange=1
+== EVENTTRIGGER_HZ_VENUS_STORM  w=50 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SPACE_COLONY_VENUS:REG/NANOTECH/x102/VENUSIAN/
+   art: Art/Event_Images/Horizons/hz_venus_storm.dds
+    VENUS_STORM_1: iRevoltTurns=1
+    VENUS_STORM_2: iGold=-7000; iRandomGold=-3000; bGameSpeedScale=1
+    VENUS_STORM_3: iGold=5000; bGameSpeedScale=1; AdditionalEvents{EVENT_HZ_VENUS_STORM_4 35}
+   !! DEAD building BUILDING_SPACE_COLONY_VENUS
+== EVENTTRIGGER_HZ_TITAN_MONSOON  w=45 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: SPACE_COLONY_TITAN_BASE:REG/TRANSHUMAN/x115/TITANIC/
+   art: Art/Event_Images/Horizons/hz_titan_monsoon.dds
+    TITAN_MONSOON_1: iRevoltTurns=1
+    TITAN_MONSOON_2: iGold=-8000; iRandomGold=-4000; bGameSpeedScale=1
+    TITAN_MONSOON_3: iGold=10000; iRandomGold=6000; bGameSpeedScale=1; iRevoltTurns=2
+   !! DEAD building BUILDING_SPACE_COLONY_TITAN_BASE
+== EVENTTRIGGER_HZ_JOVIAN_RADIATION  w=45 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: FB5_GALILEAN_TRANSIT_RING:REG/NANOTECH/x107/JOVIAN/ | FB5_IO_SULFUR_WORKS:REG/NANOTECH/x104/JOVIAN/ | FB5_EUROPA_OCEAN_DRILL:REG/TRANSHUMAN/x119/JOVIAN/ | FB5_GREAT_RED_SPOT_OBSERVATORY:REG/TRANSHUMAN/x119/JOVIAN/ | IO_BASE:REG/TRANSHUMAN/x115/SOLAR_SYSTEM/ | EUROPA_COLONY:REG/TRANSHUMAN/x115/SOLAR_SYSTEM/ | IO_GEOTHERMAL_POWER_PLANT:REG/TRANSHUMAN/x118/SOLAR_SYSTEM/
+   art: Art/Event_Images/Horizons/hz_jovian_radiation.dds
+    JOVIAN_RADIATION_1: iRevoltTurns=1
+    JOVIAN_RADIATION_2: iGold=-9000; iRandomGold=-4000; bGameSpeedScale=1
+    JOVIAN_RADIATION_3: iGold=6000; PrereqTech=TECH_NANOSHIELDING; bGameSpeedScale=1
+== EVENTTRIGGER_HZ_NOBEL_LAUREATE  w=10 rec=1 glob=0 pick=1 nb=1 minpop=None obs=['TECH_STELLAR_ENGINE'] pre=[]
+   bld: 
+   art: Art/Event_Images/Horizons/hz_nobel_laureate.dds
+    NOBEL_LAUREATE_1: iTechPercent=5
+    NOBEL_LAUREATE_2: iCulture=1500; iHappyTurns=10
+    NOBEL_LAUREATE_3: iGold=1500; iRandomGold=1500; bGameSpeedScale=1
+   !! unknown building BUILDING_HZ_NOBEL_FOUNDATION
+== EVENTTRIGGER_HZ_TOUR_STAGE  w=10 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: 
+   art: Art/Event_Images/Horizons/hz_tour_stage.dds
+    TOUR_STAGE_1: iCulture=1000; iHappyTurns=15
+    TOUR_STAGE_2: iGold=2000; iRandomGold=2000; bGameSpeedScale=1
+   !! unknown building BUILDING_HZ_TOUR_DE_FRANCE
+== EVENTTRIGGER_HZ_GEYSER_SEASON  w=10 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: 
+   art: Art/Event_Images/Horizons/hz_geyser_season.dds
+    GEYSER_SEASON_1: iGold=2000; iRandomGold=2000; bGameSpeedScale=1
+    GEYSER_SEASON_2: iCulture=1200; iHappyTurns=15
+   !! unknown building BUILDING_HZ_YELLOWSTONE
+== EVENTTRIGGER_HZ_CELEBRATED_EDITION  w=10 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: 
+   art: Art/Event_Images/Horizons/hz_celebrated_edition.dds
+    CELEBRATED_EDITION_1: iCulture=1000; iHappyTurns=10
+    CELEBRATED_EDITION_2: iGold=800; iRandomGold=800; bGameSpeedScale=1
+   !! unknown building BUILDING_HZ_GUTENBERGS_PRESS
+== EVENTTRIGGER_HZ_FAMOUS_LECTURE  w=10 rec=1 glob=0 pick=1 nb=1 minpop=None obs=['TECH_STELLAR_ENGINE'] pre=[]
+   bld: 
+   art: Art/Event_Images/Horizons/hz_famous_lecture.dds
+    FAMOUS_LECTURE_1: iTechPercent=5
+    FAMOUS_LECTURE_2: iCulture=800; iHappyTurns=10
+    FAMOUS_LECTURE_3: iGold=700; iRandomGold=700; bGameSpeedScale=1
+   !! unknown building BUILDING_HZ_ROYAL_SOCIETY
+== EVENTTRIGGER_HZ_THREE_STARS  w=10 rec=1 glob=0 pick=1 nb=1 minpop=None obs=[] pre=[]
+   bld: 
+   art: Art/Event_Images/Horizons/hz_three_stars.dds
+    THREE_STARS_1: iCulture=2000; iHappyTurns=15
+    THREE_STARS_2: iGold=3000; iRandomGold=3000; bGameSpeedScale=1
+   !! unknown building BUILDING_HZ_GUIDE_MICHELIN

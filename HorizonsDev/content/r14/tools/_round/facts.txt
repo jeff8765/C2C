@@ -1,0 +1,14 @@
+== round 14 as one unit: 41 batches, 510 buildings, 51 civics, 112 techs staged, 2132 text keys, 799 art rows; refs hz_refs_now.json
+   217 building requirements checked in column order (columns after the weave); e.g. BUILDING_HZ_AIR_QUALITY_MONITORING_STATION col 117 <PrereqInCityBuildings> BUILDING_HZ_SMOG_CONTROL_BOARD col 117 | BUILDING_HZ_CAPSTONE_PASS col 80 <PrereqAmountBuildings> BUILDING_HZ_MOUNTAIN_ROAD_DEPOT col 80 | BUILDING_HZ_HUMAN_FACTORS_LABORATORY col 119 <PrereqInCityBuildings> BUILDING_UNIVERSITY col 56
+
+== findings (0)
+
+== totals: staged / plan per group, kind and era (era of the main technology)
+group kind          CLASSICAL     MEDIEVAL  RENAISSANCE   INDUSTRIAL       ATOMIC  INFORMATION     NANOTECH   TRANSHUMAN     GALACTIC          ALL
+civics CIVIC              1/1          2/2          1/1          6/6        17/20        13/13          9/9          2/2            .        51/54
+infill REG                5/7          8/9        13/15        15/15        39/40        28/28          7/7          9/9            .      124/130
+thread NW                   .          2/3          4/5          6/4          8/8          1/1          1/1          4/4            .        26/26
+thread REG              22/22        25/25        42/42        29/29        90/90        17/17          5/5        20/20        10/10      260/260
+thread TECH             10/10        10/10        15/15        11/11        34/34          8/8          4/4        12/12          8/8      112/112
+thread WW                 4/4          6/6        11/10          7/7        17/18          7/4            .          0/3            .        52/52
+wonders WW                3/3          4/4          6/6          7/7        10/10        10/10          6/6          2/2            .        48/48

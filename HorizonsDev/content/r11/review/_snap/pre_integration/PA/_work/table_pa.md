@@ -1,0 +1,26 @@
+| name | Type | class | technology (live col / cost col) | era | cost | value / 1000 (target) | effect |
+|---|---|---|---|---|---|---|---|
+| Pyramids of Meroe | BUILDING_HZ_PYRAMIDS_OF_MEROE | WW | TECH_HZ_MAUSOLEA (44 / 40) | Classical | 1680 | 8.5 (8.0) | royal necropolis of Kush: culture 8, +2 happy, Great Artist 3, tourism; desert vicinity |
+| Stelae of Aksum | BUILDING_HZ_STELAE_OF_AKSUM | WW | TECH_GEOMETRY (36 / 34) | Classical | 1350 | 8.6 (8.0) | monuments of a trading kingdom: culture 5, gold 4, +1 trade route, Great Merchant 2, tourism |
+| Waterworks of Shushtar | BUILDING_HZ_WATERWORKS_OF_SHUSHTAR | WW | TECH_WATERWHEELS (43 / 40) | Classical | 1680 | 9.1 (8.0) | dam, canals and mills: production 6 +10 percent, food 2, +1 production on river tiles; river |
+| Umayyad Mosque | BUILDING_HZ_UMAYYAD_MOSQUE | WW | TECH_MEDIEVAL_LIFESTYLE (45 / 41) | Medieval | 1740 | 7.4 (6.7) | great mosque of Damascus: culture 6, +2 happy (+1 with Islam as state religion), Great Prophet 2 |
+| Rock-Hewn Churches of Lalibela | BUILDING_HZ_LALIBELA_CHURCHES | WW | TECH_HZ_PILGRIMAGE (48 / 44) | Medieval | 1920 | 6.8 (6.7) | a New Jerusalem: culture 6, +2 happy, Great Prophet 2, pilgrims (tourism); Christianity, hills |
+| Husuni Kubwa | BUILDING_HZ_HUSUNI_KUBWA | WW | TECH_HZ_LATEEN_SAIL (46 / 42) | Medieval | 1800 | 7.1 (6.7) | Kilwa's palace and emporium: +1 trade route, +25 percent trade yield, gold 4, 2 Merchants; coast |
+| Walls of Benin | BUILDING_HZ_WALLS_OF_BENIN | WW | TECH_ENGINEERING (46 / 42) | Medieval | 1800 | 7.5 (6.7) | earthworks: +50 percent defence here, +15 percent in every city, Great General 2 |
+| Selimiye Mosque | BUILDING_HZ_SELIMIYE_MOSQUE | WW | TECH_RENAISSANCE_LIFESTYLE (56 / 50) | Renaissance | 2370 | 5.9 (4.1) | Sinan's masterpiece: culture 8, +1 happy (+1 with Islam as state religion), Great Engineer 2 |
+| Naqsh-e Jahan Square | BUILDING_HZ_NAQSH_E_JAHAN | WW | TECH_MERCANTILISM (61 / 54) | Renaissance | 2730 | 6.4 (4.1) | royal square and bazaar: gold 4 +10 percent, culture 3, +1 happy, 2 Merchants, Great Merchant 2 |
+| Royal Enclosure of Gondar | BUILDING_HZ_FASIL_GHEBBI | WW | TECH_DIVINE_RIGHT (59 / 53) | Renaissance | 2640 | 5.7 (4.1) | the emperors' enclosure: culture 6, gold 3, -10 percent maintenance, Great Statesman 2; hills |
+| Mosque of Muhammad Ali | BUILDING_HZ_MUHAMMAD_ALI_MOSQUE | WW | TECH_INDUSTRIAL_LIFESTYLE (70 / 61) | Industrial | 3630 | 5.8 (5.6) | the alabaster mosque: culture 8, +2 happy (+1 with Islam as state religion), Great Prophet 2 |
+| Hejaz Railway | BUILDING_HZ_HEJAZ_RAILWAY | WW | TECH_RAILROAD (72 / 63) | Industrial | 3930 | 6.4 (5.6) | the pilgrims' railway: +2 trade routes, +50 percent trade yield, +2 happy, Great Merchant 2; Islam in the city |
+| Aswan Low Dam | BUILDING_HZ_ASWAN_LOW_DAM | WW | TECH_AGRICULTURAL_ENGINEERING (75 / 66) | Industrial | 4440 | 5.8 (5.6) | flood stored for the dry season: food 7 +15 percent, +2 health, Great Engineer 2; river |
+| Great Mosque of Touba | BUILDING_HZ_GREAT_MOSQUE_OF_TOUBA | WW | TECH_ATOMIC_LIFESTYLE (85 / 71) | Atomic | 5460 | 5.4 (5.2) | the pilgrimage mosque of the Mourides: culture 12, +2 happy, Great Prophet 2, pilgrims (tourism) |
+| Akosombo Dam | BUILDING_HZ_AKOSOMBO_DAM | WW | TECH_ADVANCED_METALLURGY (87 / 73) | Atomic | 5940 | 5.5 (5.2) | power for a smelter: the city has power, production 12 +15 percent, Great Engineer 2; river |
+| Bosphorus Bridge | BUILDING_HZ_BOSPHORUS_BRIDGE | WW | TECH_HIGHWAY_SYSTEMS (90 / 76) | Atomic | 6780 | 5.3 (5.2) | Europe to Asia: +1 trade route, +25 percent trade and foreign trade, gold 15 +5 percent; coast |
+| Hassan II Mosque | BUILDING_HZ_HASSAN_II_MOSQUE | WW | TECH_INFORMATION_LIFESTYLE (105 / 86) | Information | 10590 | 4.2 (3.5) | the mosque over the sea: culture 15, +2 happy, Great Prophet 3, tourism; Islam, coast |
+| Bibliotheca Alexandrina | BUILDING_HZ_BIBLIOTHECA_ALEXANDRINA | WW | TECH_DIGITIZATION (112 / 91) | Information | 13230 | 5.0 (3.5) | the new library of Alexandria: research 20 +10 percent, culture 15, 2 Scientists, education |
+| Noor Ouarzazate | BUILDING_HZ_NOOR_OUARZAZATE | WW | TECH_HZ_GRID_STORAGE (114 / 92) | Information | 13830 | 3.8 (3.5) | sun stored in salt: the city has power, production 20 +10 percent, cleaner air; desert vicinity |
+| Great Man-Made River | BUILDING_HZ_GREAT_MAN_MADE_RIVER | WW | TECH_HZ_PRECISION_AGRICULTURE (114 / 92) | Information | 13830 | 3.6 (3.5) | desert water piped to the coast: food 10 +10 percent, +3 health, less disease; desert vicinity |
+| The Nizamiyya | BUILDING_HZ_NIZAMIYYA | NW | TECH_CIVIL_SERVICE (46 / 42) | Medieval | 600 | 20.4 (-) | endowed colleges: research 4 +10 percent, culture 2, 1 Scientist, Great Scientist 2, education |
+| Guild of Benin Bronze Casters | BUILDING_HZ_BENIN_BRONZE_CASTERS | NW | TECH_GUILDS (49 / 45) | Medieval | 664 | 12.2 (-) | the royal casters: culture 5 +10 percent, 1 Artist, Great Artist 2 |
+| Tersane-i Amire | BUILDING_HZ_TERSANE_I_AMIRE | NW | TECH_HZ_ARSENAL_PRODUCTION (57 / 49) | Medieval | 760 | 6.6 (-) | the Imperial Arsenal: ships +25 percent production and +3 experience, production 3; coast |
+| Dar al-Funun | BUILDING_HZ_DAR_AL_FUNUN | NW | TECH_HZ_RESEARCH_UNIVERSITIES (71 / 62) | Industrial | 1260 | 16.3 (-) | Iran's first polytechnic: research 6 +10 percent, 1 Scientist 1 Engineer, education |

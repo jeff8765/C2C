@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons module, batch GW: gives the batch's builds to LIVE workers (round 3's proven shape, as BR / WI).
+     Each entry re-declares a live unit with Type, Builds and FormationType only; the modular loader merges it
+     and CvUnitInfo unites the Builds lists. FormationType FORMATION_TYPE_DEFAULT makes copyNonDefaults keep the
+     live value (memory c2c-merge-entry-losses); none of these units carries the other tags a merge loses
+     (CivilizationNames, ExtraHoverText, iAttack / iDefenseCombatModifier: lwo_live.py checks every one).
+     Units of modules that do not load (UNIT_STEAMPUNK_WORKER: Steampunk bLoad 0) are left out on purpose:
+     a merge entry for a missing Type would create a broken unit. -->
+<Civ4UnitInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4UnitSchema.xml">
+	<UnitInfos>
+		<UnitInfo>
+			<Type>UNIT_WORKBOAT_CLASSIC</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_NAVIGATION_BUOY</BuildType>
+				<BuildType>BUILD_HZ_ARTIFICIAL_REEF</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_WORKBOAT_MIDDLE</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_NAVIGATION_BUOY</BuildType>
+				<BuildType>BUILD_HZ_ARTIFICIAL_REEF</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_WORKBOAT_MODERN</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_NAVIGATION_BUOY</BuildType>
+				<BuildType>BUILD_HZ_ARTIFICIAL_REEF</BuildType>
+				<BuildType>BUILD_HZ_OFFSHORE_WIND_FARM</BuildType>
+				<BuildType>BUILD_HZ_FLOATING_SOLAR</BuildType>
+				<BuildType>BUILD_HZ_WAVE_CONVERTER</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_CONSTRUCT_SHIP</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_NAVIGATION_BUOY</BuildType>
+				<BuildType>BUILD_HZ_ARTIFICIAL_REEF</BuildType>
+				<BuildType>BUILD_HZ_OFFSHORE_WIND_FARM</BuildType>
+				<BuildType>BUILD_HZ_FLOATING_SOLAR</BuildType>
+				<BuildType>BUILD_HZ_WAVE_CONVERTER</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_GONE_DAU</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_NAVIGATION_BUOY</BuildType>
+				<BuildType>BUILD_HZ_ARTIFICIAL_REEF</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+	</UnitInfos>
+</Civ4UnitInfos>

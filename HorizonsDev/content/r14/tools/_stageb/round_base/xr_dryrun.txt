@@ -1,0 +1,10 @@
+our buildings to edit: 307; replacement buildings rewritten: 118 -> C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r14\tools\_stageb\xr\zDepend_Horizons_XR_CIV4BuildingInfos.xml
+installed XR: 118 definitions; dry run: 118
+  BUILDING_POLICE_PRECINCT: changed
+  BUILDING_POLICE_STATION: changed
+  BUILDING_SHERIFFS_OFFICE: changed
+plan entry of the Watch House: [{"type": "BUILDING_HZ_WATCH_HOUSE", "target": "BUILDING_SHERIFFS_OFFICE", "chain": ["BUILDING_SHERIFFS_OFFICE", "BUILDING_POLICE_STATION", "BUILDING_POLICE_PRECINCT"], "edits": []}]
+  report: target	absorbs	value_before	value_after	folded_lists	buildings
+  report: BUILDING_POLICE_PRECINCT	5	57.7	91.6	SpecialistCounts,UnitCombatFreeExperiences	BUILDING_HZ_NIGHT_WATCH_FIRE,BUILDING_HZ_INFORMERS_OFFICE,BUILDING_HZ_POLICE_RADIO_ROOM,BUILDING_HZ_SPECIAL_BRANCH_OFFICE,BUILDING_HZ_WATCH_HOUSE
+  report: BUILDING_POLICE_STATION	3	28.6	35.6		BUILDING_HZ_NIGHT_WATCH_FIRE,BUILDING_HZ_INFORMERS_OFFICE,BUILDING_HZ_WATCH_HOUSE
+  report: BUILDING_SHERIFFS_OFFICE	3	24.7	31.6		BUILDING_HZ_NIGHT_WATCH_FIRE,BUILDING_HZ_INFORMERS_OFFICE,BUILDING_HZ_WATCH_HOUSE

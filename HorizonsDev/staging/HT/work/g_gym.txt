@@ -1,0 +1,46 @@
+regex <GlobalYieldModifiers> : 4 entries match
+by class: {'NW': 4}
+
+--- BUILDING_THE_NATIONAL_STANDARD_OF_MEASUREMENT [NW] TECH_STANDARDIZATION x23 cost None live=True (SpecialBuildings_CIV4BuildingInfos.xml)
+	<GlobalCommerceModifiers>
+		<iCommerce>2</iCommerce>
+		<iCommerce>2</iCommerce>
+	</GlobalCommerceModifiers>
+	<GlobalYieldModifiers>
+		<iYield>5</iYield>
+		<iYield>10</iYield>
+	</GlobalYieldModifiers>
+	<PropertyManipulators>
+
+--- BUILDING_ACHIEVEMENT_AGRICULTURAL [NW] None x-1 cost None live=True (SpecialBuildings_CIV4BuildingInfos.xml)
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>3</iCommerce>
+	</CommerceChanges>
+	<GlobalYieldModifiers>
+		<iYield>4</iYield>
+	</GlobalYieldModifiers>
+	<iGlobalHappiness>1</iGlobalHappiness>
+	<iAsset>10</iAsset>
+
+--- BUILDING_ACHIEVEMENT_COMMERCIAL [NW] None x-1 cost None live=True (SpecialBuildings_CIV4BuildingInfos.xml)
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>3</iCommerce>
+	</CommerceChanges>
+	<GlobalYieldModifiers>
+		<iYield>0</iYield>
+		<iYield>0</iYield>
+		<iYield>8</iYield>
+	</GlobalYieldModifiers>
+
+--- BUILDING_ACHIEVEMENT_INDUSTRIAL [NW] None x-1 cost None live=True (SpecialBuildings_CIV4BuildingInfos.xml)
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>3</iCommerce>
+	</CommerceChanges>
+	<GlobalYieldModifiers>
+		<iYield>0</iYield>
+		<iYield>10</iYield>
+	</GlobalYieldModifiers>
+	<iAllCityDefense>15</iAllCityDefense>

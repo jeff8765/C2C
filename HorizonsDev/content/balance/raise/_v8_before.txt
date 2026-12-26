@@ -1,0 +1,27 @@
+
+== CH\rehome_CH.tsv
+  WARN  [BUILDING_FB8_DEBRIS_SENTINEL] R8-R1 REFUSED by the acceptance rule (no (d -28, not a World Wonder)): the building stays where it is - no text may say it moves (DECISIONS_R8 "Re-homes: the acceptance rule")
+
+== CM\rehome_CM.tsv
+  WARN  [BUILDING_DEEP_SEA_MINE] R8-R1 REFUSED by the acceptance rule (no (d +11, not a World Wonder)): the building stays where it is - no text may say it moves (DECISIONS_R8 "Re-homes: the acceptance rule")
+
+== CN\Modules\Horizons\Horizons_CN_CIV4BuildingInfos.xml
+  WARN  [BUILDING_HZ_SCHOOL_FOR_THE_DEAF] re-homed by tools/rehome_apply.py from TECH_HZ_PSYCHIATRY to TECH_HZ_SIGN_LANGUAGES: the building keeps its iCost, which is checked at TECH_HZ_PSYCHIATRY
+  WARN  [BUILDING_HZ_JEUNES_SOURDS] re-homed by tools/rehome_apply.py from TECH_HZ_PSYCHIATRY to TECH_HZ_SIGN_LANGUAGES: the building keeps its iCost, which is checked at TECH_HZ_PSYCHIATRY
+
+== CR\rehome_CR.tsv
+  WARN  [BUILDING_ANTI_MISSILE_BATTERIES] R8-R1 REFUSED by the acceptance rule (no (d +11, not a World Wonder)): the building stays where it is - no text may say it moves (DECISIONS_R8 "Re-homes: the acceptance rule")
+  WARN  [BUILDING_HZ_SPACEGUARD] R8-R1 REFUSED by the acceptance rule (no (d -38)): the building stays where it is - no text may say it moves (DECISIONS_R8 "Re-homes: the acceptance rule")
+
+== CU\Modules\Horizons\Horizons_CU_CIV4BuildingInfos.xml
+  WARN  [BUILDING_HZ_DELTA_WORKS] re-homed by tools/rehome_apply.py from TECH_HZ_CIVIL_DEFENSE to TECH_HZ_COASTAL_ENGINEERING: the building keeps its iCost, which is checked at TECH_HZ_CIVIL_DEFENSE
+
+== CU\rehome_CU.tsv
+  WARN  [BUILDING_BOMB_SHELTERS] R8-R1 REFUSED by the acceptance rule (no (d +11, not a World Wonder)): the building stays where it is - no text may say it moves (DECISIONS_R8 "Re-homes: the acceptance rule")
+
+---- summary ----
+files: 26  (BuildInfo x1, BuildingInfo x11, ImprovementArtInfo x1, ImprovementInfo x1, TEXT x11, UnitInfo x1)
+new buildings: 194 (WW 51, NW 15, regular 128); events: 0; triggers: 0; text keys: 873
+other staged batches read for cross-batch references: 273 (8135 Types, 20533 text keys)
+ERRORS: 0   WARNINGS: 8
+round 8: 175 plan technologies known (from the plan); 117 rules (validate_r8.py --rules)

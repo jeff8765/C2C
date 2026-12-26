@@ -1,0 +1,1 @@
+STRIPTAG = 'live1'

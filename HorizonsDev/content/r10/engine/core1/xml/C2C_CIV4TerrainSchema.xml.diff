@@ -1,0 +1,29 @@
+--- a/Assets/XML/Schema/C2C_CIV4TerrainSchema.xml
++++ b/Assets/XML/Schema/C2C_CIV4TerrainSchema.xml
+@@ -687,6 +687,15 @@
+ 	<ElementType name="bIsUniversalTradeBonusProvider" content="textOnly" dt:type="boolean"/>
+ 	<ElementType name="bIsZOCSource" content="textOnly" dt:type="boolean"/>
+ 	<!-- Super forts C2C adaptation end -->
++	<!-- Horizons round 10 "Strata" (DLL rebuilt8): improvement layers -->
++	<ElementType name="bSecondaryLayer" content="textOnly" dt:type="boolean"/>
++	<ElementType name="LandUseMark" content="textOnly"/>
++	<ElementType name="LandUseMarks" content="eltOnly">
++		<element type="LandUseMark" minOccurs="0" maxOccurs="*"/>
++	</ElementType>
++	<ElementType name="RefusedLandUseMarks" content="eltOnly">
++		<element type="LandUseMark" minOccurs="0" maxOccurs="*"/>
++	</ElementType>
+ 	<ElementType name="ImprovementInfo" content="eltOnly">
+ 		<element type="Type"/>
+ 		<!-- XMLCOPY				02/20/2008			MRGENIE -->
+@@ -771,6 +780,10 @@
+ 		<element type="bCanMoveSeaUnits" minOccurs="0"/>
+ 		<element type="bNational" minOccurs="0"/>
+ 		<element type="bGlobal" minOccurs="0"/>
++		<!-- Horizons round 10 "Strata" (DLL rebuilt8): at the END, so a module merge entry can append them -->
++		<element type="bSecondaryLayer" minOccurs="0"/>
++		<element type="LandUseMarks" minOccurs="0"/>
++		<element type="RefusedLandUseMarks" minOccurs="0"/>
+ 	</ElementType>
+ 	<ElementType name="ImprovementInfos" content="eltOnly">
+ 		<element type="ImprovementInfo" maxOccurs="*"/>

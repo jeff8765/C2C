@@ -1,0 +1,11 @@
+rebuilt15-rc3 recipe (2026-12-02, r12-eng): rc2 + earthai item A4 only (the map-work AI chooses map works; ENGINE_BUILD_R15.md 6d)
+base: C:\Users\jeffr\HorizonsStore\engine\c2cbuild14\Sources (read-only rebuilt14 source)
+then, in this order: python <script> --src=<copy>/Sources for apply_patches15perf.py, apply_patches15earth.py, apply_patches15earthai.py
+       (copies in scripts/; earthai now ends with A4; perf and earth unchanged since rc2)
+proof: fresh copy of c2cbuild14\Sources + the three scripts = c2cbuild15\Sources: 857 files, 0 differing (38 files changed
+       against rebuilt14, +2,130 / -38 lines)
+build: bash build15.sh 15rc3 in C:\Users\jeffr\HorizonsStore\engine\c2cbuild15, 08:15-09:00 (incremental: only the unity object
+       holding CvCityAI.cpp recompiled), exit=0, no compiler warning, LNK4089 as rebuilt14
+interface: engine\pecompare.py vs rebuilt14 -> "compatible at the interface level"
+debug: define HZ_MAPWORK_AI_LOG > 0 -> Logs\HzMapWorkAI.log (needs LoggingEnabled = 1 in the ini)
+result: sha1.txt. NOT installed.

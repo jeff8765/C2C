@@ -1,0 +1,35 @@
+diff -ru c2cbuild17/Sources/CvCityAI.cpp c2cbuild18/Sources/CvCityAI.cpp
+--- c2cbuild17/Sources/CvCityAI.cpp	2026-12-05 16:35:23.092580500 -0800
++++ c2cbuild18/Sources/CvCityAI.cpp	2026-12-06 08:22:53.753187000 -0800
+@@ -14472,6 +14472,31 @@
+ 	bool bCulturalVictory3 = kOwner.AI_isDoVictoryStrategy(AI_VICTORY_CULTURE3);
+ 
+ 	int iBaseCommerceChange = getBaseCommerceRateFromBuilding100((CommerceTypes)iI, eBuilding);
++	// Horizons r18 A1 (see HorizonsDev\content\r14\ENGINE_R18.md): GlobalBuildingExtraCommerces - this building
++	// gives pair.second[iI] to every copy of building pair.first its owner has (CvCity::processBuilding ->
++	// CvPlayer::changeBuildingCommerceChange); the AI read none of it.  Counted here as part of the building's own
++	// commerce, the way CvCity::getBaseCommerceRateFromBuilding100 folds in GlobalReligionCommerce and
++	// GlobalCorporationCommerce (commerce per holder x number of holders): amount x the owner's copies of the target,
++	// plus the copy this city gains when the target is this building itself.  The weights below are unchanged.
++	// A building without the tag only tests an empty list.
++	foreach_(const BuildingCommerce& pair, kBuilding.getGlobalBuildingCommerceChanges())
++	{
++		const int iHzChange = pair.second[iI];
++		if (iHzChange != 0)
++		{
++			const int iHzCopies = kOwner.getBuildingCount(pair.first) + (pair.first == eBuilding && !hasBuilding(eBuilding) ? 1 : 0);
++			iBaseCommerceChange += 100 * iHzChange * iHzCopies;
++		}
++	}
++
++	// Horizons r18 A2 (see HorizonsDev\content\r14\ENGINE_R18.md, DECISIONS_R14 41): the owner's per-building
++	// commerce change (CvPlayer::m_ppiBuildingCommerceChange: GlobalBuildingExtraCommerces of the owner's buildings and
++	// the civics' BuildingCommerceChanges, nothing else) reaches a copy only once the city holds it (pushed into fully
++	// active copies, added by processBuilding); until then getBaseCommerceRateFromBuilding100 above holds none of it.
++	if (!hasBuilding(eBuilding))
++	{
++		iBaseCommerceChange += 100 * kOwner.getBuildingCommerceChange(eBuilding, (CommerceTypes)iI);
++	}
+ 
+ 	int iResult = 4 * (iBaseCommerceChange + 100 * aiFreeSpecialistCommerce[iI]); // iResult is scaled by 100 at this point
+ 

@@ -1,0 +1,110 @@
+great Earth wonders considered (GreatWonders file, buildable, live, no special type): 375
+common tags (>=30%): ['Advisor', 'ArtDefineTag', 'Civilopedia', 'CommerceChangeDoubleTimes', 'CommerceChanges', 'Description', 'Flavors', 'GreatPeopleUnitType', 'MapCategoryTypes', 'MovieDefineTag', 'ObsoleteTech', 'PrereqInCityBuildings', 'PrereqTech', 'PropertyManipulators', 'Type', 'bNukeImmune', 'fVisibilityPriority', 'iAsset', 'iConquestProb', 'iCost', 'iCostComplexityModifier', 'iCostCountModifier', 'iCostMaterialsModifier', 'iCostSizeModifier', 'iGreatPeopleRateChange', 'iHurryCostModifier', 'iMaxGlobalInstances', 'iPrereqPopulation']
+
+== C2C_ERA_PREHISTORIC: 15 wonders; entry length lines min/median/max = 46/67/235
+   score=0.25  BUILDING_LASCAUX_PAINTS                      lines= 69 (L12722-12790) commonCov=93% rare=1  cost=270 tech=TECH_PETROGLYPHS  "Lascaux Paints"
+   score=0.28  BUILDING_STONEHENGE                          lines= 53 (L20535-20587) commonCov=93% rare=0  cost=624 tech=TECH_MEGALITH_CONSTRUCTION  "Stonehenge"
+   score=0.35  BUILDING_MOAI_STATUES                        lines= 61 (L14755-14815) commonCov=89% rare=1  cost=624 tech=TECH_MEGALITH_CONSTRUCTION  "Moai Statues"
+   score=0.39  BUILDING_GOBEKLI_TEPE                        lines= 53 (L9105-9157) commonCov=82% rare=0  cost=624 tech=TECH_MEGALITH_CONSTRUCTION  "Gobekli Tepe"
+   score=0.48  BUILDING_HAAMONGA_A_MAUI                     lines= 67 (L14227-14293) commonCov=82% rare=2  cost=624 tech=TECH_MEGALITH_CONSTRUCTION  "Ha'amonga 'a Maui"
+   score=0.49  BUILDING_HILL_OF_TARA                        lines= 68 (L10829-10896) commonCov=82% rare=2  cost=624 tech=TECH_MEGALITH_CONSTRUCTION  "Hill of Tara"
+   score=0.54  BUILDING_JADE_DEATH_MASK_CARVER              lines= 55 (L11880-11934) commonCov=79% rare=1  cost=300 tech=TECH_PERSONAL_ADORNMENTS  "Jade Death Mask Carver"
+   score=0.57  BUILDING_VENUS_OF_WILLENDORF                 lines= 51 (L22624-22674) commonCov=82% rare=1  cost=240 tech=TECH_CARVING  "Venus of Willendorf"
+
+== C2C_ERA_ANCIENT: 38 wonders; entry length lines min/median/max = 35/65/93
+   score=0.15  BUILDING_SERPENT_MOUND                       lines= 70 (L18940-19009) commonCov=93% rare=0  cost=876 tech=TECH_STARGAZING  "Serpent Mound"
+   score=0.20  BUILDING_THE_GREAT_PYRAMID                   lines= 59 (L9757-9815) commonCov=89% rare=0  cost=960 tech=TECH_SCULPTURE  "The Great Pyramid"
+   score=0.21  BUILDING_HAMMURABI_STELE_OF_LAWS             lines= 65 (L10352-10416) commonCov=79% rare=0  cost=1008 tech=TECH_DUALISM  "Hammurabi Stele of Laws"
+   score=0.25  BUILDING_THE_GREAT_SPHINX                    lines= 63 (L9984-10046) commonCov=93% rare=1  cost=960 tech=TECH_SCULPTURE  "The Great Sphinx"
+   score=0.25  BUILDING_THE_ORACLE                          lines= 63 (L16300-16362) commonCov=93% rare=1  cost=1008 tech=TECH_DIVINATION  "The Oracle"
+   score=0.26  BUILDING_THE_COLOSSUS                        lines= 70 (L4793-4862) commonCov=96% rare=1  cost=1104 tech=TECH_BRONZE_WORKING  "The Colossus"
+   score=0.28  BUILDING_LIBRARY_OF_NINEVEH                  lines= 56 (L15867-15922) commonCov=86% rare=0  cost=708 tech=TECH_IDEOGRAMS  "Library of Nineveh"
+   score=0.33  BUILDING_GREAT_BATH_OF_MOHENJO_DARO          lines= 58 (L9381-9438) commonCov=93% rare=1  cost=750 tech=TECH_POTTERY  "Great Bath of Mohenjo-daro"
+
+== C2C_ERA_CLASSICAL: 51 wonders; entry length lines min/median/max = 31/66/96
+   score=0.04  BUILDING_PLATOS_ACADEMY                      lines= 66 (L17357-17422) commonCov=96% rare=0  cost=1296 tech=TECH_MATHEMATICS  "Plato's Academy"
+   score=0.09  BUILDING_THE_GREAT_LIBRARY                   lines= 72 (L9615-9686) commonCov=100% rare=0  cost=1350 tech=TECH_LITERATURE  "The Great Library"
+   score=0.12  BUILDING_SHWEDAGON_PAYA                      lines= 63 (L19231-19293) commonCov=93% rare=0  cost=1566 tech=TECH_AESTHETICS  "Shwedagon Paya"
+   score=0.12  BUILDING_HADRIANS_WALL                       lines= 67 (L10227-10293) commonCov=89% rare=0  cost=1404 tech=TECH_CONSTRUCTION  "Hadrian's Wall"
+   score=0.18  BUILDING_GREAT_ZIMBABWE                      lines= 59 (L10115-10173) commonCov=93% rare=0  cost=1404 tech=TECH_CITY_PLANNING  "Great Zimbabwe"
+   score=0.19  BUILDING_TEMPLE_OF_AH_CACAO                  lines= 58 (L9557-9614) commonCov=93% rare=0  cost=1404 tech=TECH_CALENDAR  "Temple of Ah Cacao"
+   score=0.23  BUILDING_TEMPLE_OF_ARTEMIS                   lines= 63 (L1471-1533) commonCov=96% rare=1  cost=1404 tech=TECH_DIPLOMACY  "Temple of Artemis"
+   score=0.24  BUILDING_THEATRE_OF_DIONYSUS                 lines= 72 (L21465-21536) commonCov=100% rare=1  cost=1620 tech=TECH_DRAMA  "Theatre of Dionysus"
+
+== C2C_ERA_MEDIEVAL: 43 wonders; entry length lines min/median/max = 45/65/204
+   score=0.05  BUILDING_HIMEJI_SAMURAI_CASTLE               lines= 64 (L10897-10960) commonCov=96% rare=0  cost=1800 tech=TECH_VASSALAGE  "Himeji Samurai Castle"
+   score=0.20  BUILDING_LEONARDOS_WORKSHOP                  lines= 66 (L13109-13174) commonCov=96% rare=1  cost=2064 tech=TECH_INVENTION  "Leonardo's Workshop"
+   score=0.20  BUILDING_UNIVERSITY_OF_SANKORE               lines= 66 (L18479-18544) commonCov=96% rare=1  cost=2064 tech=TECH_PAPER  "University of Sankore"
+   score=0.22  BUILDING_MARCO_POLOS_EMBASSY                 lines= 63 (L13828-13890) commonCov=96% rare=1  cost=2280 tech=TECH_COMPASS  "Marco Polo's Embassy"
+   score=0.22  BUILDING_NOTRE_DAME                          lines= 63 (L16071-16133) commonCov=96% rare=1  cost=1992 tech=TECH_STAINED_GLASS  "Notre Dame"
+   score=0.27  BUILDING_CHANGDEOKGUNG                       lines= 57 (L4128-4184) commonCov=86% rare=0  cost=1860 tech=TECH_FEUDALISM  "Changdeokgung"
+   score=0.27  BUILDING_PIAZZA_SAN_MARCO                    lines= 52 (L18545-18596) commonCov=93% rare=0  cost=1992 tech=TECH_GUILDS  "Piazza San Marco"
+   score=0.28  BUILDING_BLUE_MOSQUE                         lines= 76 (L2797-2872) commonCov=89% rare=0  cost=2208 tech=TECH_EDUCATION  "Blue Mosque"
+
+== C2C_ERA_RENAISSANCE: 40 wonders; entry length lines min/median/max = 41/63/91
+   score=0.15  BUILDING_ISAAC_NEWTONS_COLLEGE               lines= 70 (L15712-15781) commonCov=96% rare=0  cost=3090 tech=TECH_PHYSICS  "Isaac Newton's College"
+   score=0.19  BUILDING_FORT_KNOX                           lines= 63 (L8277-8339) commonCov=96% rare=1  cost=3480 tech=TECH_MILITARY_TRADITION  "Fort Knox"
+   score=0.19  BUILDING_ROSETTA_STONE                       lines= 68 (L18322-18389) commonCov=89% rare=0  cost=3210 tech=TECH_ARCHEOLOGY  "Rosetta Stone"
+   score=0.22  BUILDING_COPERNICUS_OBSERVATORY              lines= 77 (L5005-5081) commonCov=100% rare=0  cost=2550 tech=TECH_ASTRONOMY  "Copernicus' Observatory"
+   score=0.23  BUILDING_SPIRAL_MINARET                      lines= 60 (L20193-20252) commonCov=96% rare=1  cost=2640 tech=TECH_DIVINE_RIGHT  "Spiral Minaret"
+   score=0.25  BUILDING_KERALA_SCHOOL_OF_MATHEMATICS        lines= 54 (L12209-12262) commonCov=89% rare=0  cost=2970 tech=TECH_CALCULUS  "Kerala School of Mathematics"
+   score=0.27  BUILDING_BRANDENBURG_GATE                    lines= 66 (L3092-3157) commonCov=93% rare=1  cost=3480 tech=TECH_MILITARY_TRADITION  "Brandenburg Gate"
+   score=0.31  BUILDING_CAPUCHIN_CRYPT                      lines= 55 (L3783-3837) commonCov=82% rare=0  cost=2640 tech=TECH_DIVINE_RIGHT  "Capuchin Crypt"
+
+== C2C_ERA_INDUSTRIAL: 38 wonders; entry length lines min/median/max = 41/57/93
+   score=0.11  BUILDING_BOLSHOI                             lines= 61 (L2932-2992) commonCov=96% rare=0  cost=4620 tech=TECH_REALISM  "Bolshoi"
+   score=0.14  BUILDING_HELSINKI_CATHEDRAL                  lines= 55 (L10680-10734) commonCov=89% rare=0  cost=4800 tech=TECH_IMPERIALISM  "Helsinki Cathedral"
+   score=0.18  BUILDING_EDISONS_WORKSHOP                    lines= 65 (L6861-6925) commonCov=96% rare=0  cost=4800 tech=TECH_INCANDESCENT_LIGHTING  "Edison's Workshop"
+   score=0.18  BUILDING_REICHSTAG                           lines= 61 (L18114-18174) commonCov=89% rare=0  cost=4800 tech=TECH_IMPERIALISM  "Reichstag"
+   score=0.18  BUILDING_LOTUS_TEMPLE                        lines= 55 (L13302-13356) commonCov=86% rare=0  cost=5220 tech=TECH_RADIO  "Lotus Temple"
+   score=0.21  BUILDING_GRAUMANS_CHINESE_THEATRE            lines= 53 (L9328-9380) commonCov=86% rare=0  cost=4980 tech=TECH_MOTION_PICTURES  "Grauman's Chinese Theatre"
+   score=0.30  BUILDING_PERE_LACHAISE_CEMETERY              lines= 48 (L17022-17069) commonCov=86% rare=0  cost=4620 tech=TECH_MEDICINE  "Pere Lachaise Cemetery"
+   score=0.31  BUILDING_BROADWAY                            lines= 54 (L3250-3303) commonCov=89% rare=1  cost=4800 tech=TECH_INCANDESCENT_LIGHTING  "Broadway"
+
+== C2C_ERA_ATOMIC: 77 wonders; entry length lines min/median/max = 26/57/128
+   score=0.07  BUILDING_AON_CENTER                          lines= 59 (L972-1030) commonCov=96% rare=0  cost=7080 tech=TECH_GLOBALIZATION  "Aon Center"
+   score=0.09  BUILDING_WILLIS_TOWER                        lines= 58 (L23127-23184) commonCov=93% rare=0  cost=7080 tech=TECH_GLOBALIZATION  "Willis Tower"
+   score=0.14  BUILDING_TRANSAMERICA_TOWER                  lines= 61 (L22003-22063) commonCov=93% rare=0  cost=7080 tech=TECH_GLOBALIZATION  "Transamerica Tower"
+   score=0.16  BUILDING_WORLD_TOWER                         lines= 64 (L22194-22257) commonCov=96% rare=0  cost=7080 tech=TECH_GLOBALIZATION  "World Tower"
+   score=0.20  BUILDING_CAPITOL_RECORDS_TOWER               lines= 54 (L3729-3782) commonCov=86% rare=0  cost=7080 tech=TECH_MASS_MEDIA  "Capitol Records Tower"
+   score=0.21  BUILDING_SINGAPORE_FLYER                     lines= 53 (L19488-19540) commonCov=86% rare=0  cost=7680 tech=TECH_TOURISM  "Singapore Flyer"
+   score=0.23  BUILDING_CERN_ACCELERATOR                    lines= 52 (L4076-4127) commonCov=86% rare=0  cost=8460 tech=TECH_LASER  "CERN Accelerator"
+   score=0.26  BUILDING_BANK_OF_CHINA_TOWER                 lines= 57 (L1951-2007) commonCov=89% rare=1  cost=7380 tech=TECH_CONGLOMERATES  "Bank of China Tower"
+
+== C2C_ERA_INFORMATION: 25 wonders; entry length lines min/median/max = 29/39/92
+   score=0.29  BUILDING_SPECIES_RECOVERY_CENTER             lines= 42 (L20253-20294) commonCov=79% rare=0  cost=17910 tech=TECH_GENESIS_BIOLOGY  "Species Recovery Center"
+   score=0.35  BUILDING_BREAKTHROUGH_STARSHOT               lines= 38 (L3212-3249) commonCov=68% rare=0  cost=17190 tech=TECH_WEAPONIZED_LASERS  "Breakthrough Starshot"
+   score=0.35  BUILDING_DELHI_MUMBAI_INDUSTRIAL_CORRIDOR    lines= 38 (L5668-5705) commonCov=68% rare=0  cost=15750 tech=TECH_MEGACITIES  "Delhi-Mumbai Industrial Corridor"
+   score=0.37  BUILDING_OCEAN_SPIRAL                        lines= 41 (L16181-16221) commonCov=68% rare=0  cost=17190 tech=TECH_MARINE_ARCHITECTURE  "Ocean Spiral"
+   score=0.38  BUILDING_INTERNET_ARCHIVE                    lines= 40 (L11694-11733) commonCov=64% rare=0  cost=12630 tech=TECH_FLASH_MEMORY  "Internet Archive"
+   score=0.38  BUILDING_MASDAR_CITY                         lines= 38 (L14126-14163) commonCov=64% rare=0  cost=12630 tech=TECH_ECOLOGICAL_ENGINEERING  "Masdar City"
+   score=0.41  BUILDING_JEDDAH_TOWER                        lines= 37 (L11935-11971) commonCov=64% rare=0  cost=15750 tech=TECH_MEGACITIES  "Jeddah Tower"
+   score=0.42  BUILDING_HUDSON_YARDS                        lines= 35 (L11317-11351) commonCov=68% rare=0  cost=15750 tech=TECH_MEGACITIES  "Hudson Yards"
+
+== C2C_ERA_NANOTECH: 20 wonders; entry length lines min/median/max = 26/43/72
+   score=0.32  BUILDING_PLYMOUTH_ARCOLOGY                   lines= 43 (L17485-17527) commonCov=68% rare=0  cost=21990 tech=TECH_MEDIA_HIVEMIND  "Plymouth Arcology"
+   score=0.36  BUILDING_NEOM                                lines= 43 (L15586-15628) commonCov=64% rare=0  cost=22830 tech=TECH_AUTOMATED_URBANIZATION  "NEOM"
+   score=0.39  BUILDING_ZURICH_ORBITAL                      lines= 47 (L23884-23930) commonCov=86% rare=1  cost=26910 tech=TECH_ORBITAL_FLIGHT  "Zurich-Orbital"
+   score=0.40  BUILDING_BIONIC_TOWER                        lines= 41 (L2647-2687) commonCov=64% rare=0  cost=19470 tech=TECH_NANO_ARCHITECTURE  "Bionic Tower"
+   score=0.44  BUILDING_DUBAI_CITY_TOWER                    lines= 41 (L6363-6403) commonCov=61% rare=0  cost=19470 tech=TECH_NANO_ARCHITECTURE  "Dubai City Tower"
+   score=0.45  BUILDING_CRYSTAL_ISLAND                      lines= 39 (L5300-5338) commonCov=64% rare=0  cost=19470 tech=TECH_NANO_ARCHITECTURE  "Crystal Island"
+   score=0.50  BUILDING_CURE_FOR_ALZHEIMERS                 lines= 46 (L709-754) commonCov=57% rare=0  cost=23850 tech=TECH_ANTI_AGING_MEDICINE  "Cure for Alzheimers"
+   score=0.53  BUILDING_FUTURE_VENICE                       lines= 52 (L8617-8668) commonCov=68% rare=0  cost=19470 tech=TECH_PROTOTYPED_PATHOGENS  "Future Venice"
+
+== C2C_ERA_TRANSHUMAN: 19 wonders; entry length lines min/median/max = 32/42/69
+   score=0.29  BUILDING_NATIONAL_SHIELD                     lines= 36 (L15273-15308) commonCov=86% rare=0  cost=38430 tech=TECH_ADVANCED_SHIELDING  "National Shield"
+   score=0.39  BUILDING_BOSTON_ARCOLOGY                     lines= 42 (L3050-3091) commonCov=61% rare=0  cost=32730 tech=TECH_MEGASTRUCTURE_ENGINEERING  "Boston Arcology"
+   score=0.42  BUILDING_MISSION_TO_EARTHS_CORE              lines= 41 (L6437-6477) commonCov=75% rare=1  cost=41430 tech=TECH_SUBTERRANEAN_EXPLORATION  "Mission to Earth's Core"
+   score=0.44  BUILDING_SHIMIZU_MEGA_CITY_PYRAMID           lines= 40 (L19191-19230) commonCov=61% rare=0  cost=32730 tech=TECH_MEGASTRUCTURE_ENGINEERING  "Shimizu Mega-City Pyramid"
+   score=0.44  BUILDING_ULTIMA_TOWER                        lines= 40 (L22369-22408) commonCov=61% rare=0  cost=32730 tech=TECH_MEGASTRUCTURE_ENGINEERING  "Ultima Tower"
+   score=0.46  BUILDING_X_SEED_4000                         lines= 39 (L23602-23640) commonCov=61% rare=0  cost=32730 tech=TECH_MEGASTRUCTURE_ENGINEERING  "X-Seed 4000"
+   score=0.48  BUILDING_ARCONIC_TOWER                       lines= 47 (L1318-1364) commonCov=64% rare=0  cost=31530 tech=TECH_HYPERMAGNETICS  "Arconic Tower"
+   score=0.66  BUILDING_NUDGING_SPACE_ARCOLOGY              lines= 47 (L16134-16180) commonCov=61% rare=1  cost=35430 tech=TECH_ORGANIC_CITIES  "Nudging Space Arcology"
+
+== C2C_ERA_GALACTIC: 5 wonders; entry length lines min/median/max = 37/47/78
+   score=0.46  BUILDING_ORBITAL_RING                        lines= 50 (L16363-16412) commonCov=61% rare=0  cost=54630 tech=TECH_ATOMIC_SCALE_ENGINEERING  "Orbital Ring"
+   score=0.56  BUILDING_TALL_TOWER                          lines= 39 (L21153-21191) commonCov=61% rare=0  cost=50430 tech=TECH_COLONY_ARCOLOGY  "Tall Tower"
+   score=0.61  BUILDING_10000_YEAR_CLOCK                    lines= 37 (L10-46) commonCov=61% rare=0  cost=58830 tech=TECH_COSMIC_PERSPECTIVE  "10,000 Year Clock"
+   score=0.84  BUILDING_STARFLEET_ACADEMY                   lines= 47 (L20359-20405) commonCov=61% rare=3  cost=60930 tech=TECH_WEAPONIZED_DISINTEGRATION  "Starfleet Academy"
+   score=1.52  BUILDING_DINOSAUR_PARK                       lines= 78 (L5789-5866) commonCov=89% rare=5  cost=84930 tech=TECH_ARTIFICIAL_STARS  "Dinosaur Park"
+

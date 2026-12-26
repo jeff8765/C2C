@@ -1,0 +1,4 @@
+# Round 15 - interface changes (one dated line each; read before handing back)
+
+- 2026-12-06 r15-py (LV): the Voyages tab is registered by batch LO's own module: `HzVoyages.__init__` calls `HzVoyagesScreen.register(eventManager)` when `Contrib\HzVoyagesScreen.py` exists (LO calls `HzHistory.registerTab(3, ...)` there, or binds Alt Ctrl V); LO reads the ledger only through `HzVoyages.ledger(iViewer)` and the functions in `staging\LV\_work\notes_LV.md` section 4; ledger entry `"o"` is the turn the owner was found gone (truthy), not 1.
+- 2026-12-06 r15-rev-py (LV review): no public name and no `ledger()` row changed; the stored record gains a top-level key `"seen"` (last turn a pulse ran), and a part whose slot another civilization took now moves to `"gone"` on the next turn even if that civilization never pulses (so `ledger()` shows it as "met"/"unknown", never "own"). Readers that go through `HzVoyages.ledger()` need nothing.

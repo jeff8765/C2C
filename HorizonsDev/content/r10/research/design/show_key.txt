@@ -1,0 +1,438 @@
+== IMPROVEMENT_PASTURE XML/Terrain/CIV4ImprovementInfos.xml:488
+   yields 0/0/0 river 0/0/0 irrigated 0/0/0 ALL TECH 1/1/3
+   tech TECH_REFRIGERATION 0/0/1
+   tech TECH_GENE_MANIPULATION 1/0/1
+   tech TECH_BARBED_WIRE 0/1/1
+   scalars ImprovementPillage=IMPROVEMENT_NOMADIC_HERD ImprovementUpgrade=IMPROVEMENT_VERTICAL_FARM PrereqTech=TECH_SEDENTARY_LIFESTYLE iAdvancedStartCost=24 iAirBombDefense=5 iPillageGold=15 iUpgradeTime=10
+   terrains  | features  | mapcat [] | propmanip 0
+   bonuses 8: PIG 5/0/0 POULTRY 5/0/0 HORSE 1/4/1 COW 3/2/0 CAMEL 1/3/2 DONKEY 1/3/2 LLAMA 1/3/2 SHEEP 1/2/2
+== IMPROVEMENT_GEOTHERMAL_FACTORY XML/Terrain/CIV4ImprovementInfos.xml:2377
+   yields 0/10/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/11/2
+   tech TECH_PLANETARY_ECONOMICS 0/0/2
+   tech TECH_TELEPORTATION 0/1/0
+   scalars PrereqTech=TECH_VOLCANOLOGY iAdvancedStartCost=50 iAirBombDefense=5 iPillageGold=10
+   terrains  | features  | mapcat [] | propmanip 0
+   bonuses 1: GEOTHERMAL_ENERGY 0/2/2
+== IMPROVEMENT_ARCHEOLOGICAL_SITE XML/Terrain/CIV4ImprovementInfos.xml:2421
+   yields 0/0/2 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/4
+   tech TECH_TOURISM 0/0/2
+   scalars PrereqTech=TECH_SCIENTIFIC_METHOD bOutsideBorders=1 iAdvancedStartCost=30 iAirBombDefense=-1
+   terrains  | features CITY_RUINS ARCOLOGY_RUINS | mapcat [] | propmanip 0
+   routes ROAD 0/0/1 PAVED_ROAD 0/0/1 RAILROAD 0/0/1 ELECTRIC_RAILROAD 0/0/1 HIGHWAY 0/0/1 MAGLEV 0/0/1 VACTRAIN 0/0/1 GRAVITY_TRAIN 0/0/1 JUMPLANE 0/0/1
+   bonuses 1: ANCIENT_RELICS 0/0/0
+== IMPROVEMENT_HYDROCARBON_WELL XML/Terrain/CIV4ImprovementInfos.xml:2538
+   yields 0/5/2 river 0/0/0 irrigated 0/0/0 ALL TECH 0/7/6
+   tech TECH_PLASTICS 0/0/1
+   tech TECH_MODERN_SEISMOLOGY 0/1/1
+   tech TECH_NANOMINING 0/1/1
+   tech TECH_DERIVATIVES 0/0/1
+   scalars ImprovementPillage=IMPROVEMENT_TAR_GATHERER PrereqTech=TECH_REFINING iAdvancedStartCost=60 iAirBombDefense=10 iPillageGold=75
+   terrains  | features TAR_PIT | mapcat [] | propmanip 1
+   bonuses 3: OIL 0/2/2 NATURAL_GAS 0/2/2 FOSSIL_BEDS 0/0/0(no trade)
+== IMPROVEMENT_NATURE_PRESERVE XML/Terrain/CIV4ImprovementInfos.xml:2694
+   yields 0/0/4 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/9
+   tech TECH_ECOLOGY 0/0/1
+   tech TECH_ECOLOGICAL_ENGINEERING 0/0/1
+   tech TECH_ENVIRONMENTAL_ECONOMICS 0/0/1
+   tech TECH_PLANETARY_ECONOMICS 0/0/1
+   tech TECH_SENTIENT_EARTH 0/0/1
+   scalars PrereqTech=TECH_TOURISM bRequiresFeature=1 iAdvancedStartCost=48
+   terrains  | features CRATER TAR_PIT POLAR_ROCK_ARCH POLAR_ROCK_ARCH2 POLAR_ROCK_FORM1 POLAR_ROCK_FORM2 POLAR_ROCK_FORM3 POLAR_ROCK_FORM4 DARK_ROCK_ARCH DARK_ROCK_ARCH2 DARK_ROCK_FORM1 DARK_ROCK_FORM2 DARK_ROCK_FORM3 DARK_ROCK_FORM4 ROCK_ARCH ROCK_ARCH2 ROCK_FORM1 ROCK_FORM2 ROCK_FORM3 ROCK_FORM4 PLATY_EVEREST PLATY_FUJI PLATY_BAIKAL PLATY_BARRINGER_CRATER PLATY_BASALT_ORGAN PLATY_DEVILS_TABLE PLATY_SOPKA PLATY_NGORONGORO_CRATER PLATY_NUKUORO PLATY_PAMUKKALE PLATY_PRAVCICKA_BRANA PLATY_SINAI PLATY_ULURU PLATY_VICTORIA_FALLS | mapcat [] | propmanip 0
+   routes HIGHWAY 0/0/1 MAGLEV 0/0/1 VACTRAIN 0/0/1 GRAVITY_TRAIN 0/0/1 JUMPLANE 0/0/1
+== IMPROVEMENT_FOSSIL_DIG_SITE XML/Terrain/CIV4ImprovementInfos.xml:2931
+   yields 0/0/2 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/4
+   tech TECH_TOURISM 0/0/2
+   scalars PrereqTech=TECH_PALEONTOLOGY iAdvancedStartCost=48
+   terrains  | features TAR_PIT | mapcat [] | propmanip 0
+   routes ROAD 0/0/1 PAVED_ROAD 0/0/1 RAILROAD 0/0/1 ELECTRIC_RAILROAD 0/0/1 HIGHWAY 0/0/1 MAGLEV 0/0/1 VACTRAIN 0/0/1 GRAVITY_TRAIN 0/0/1 JUMPLANE 0/0/1
+   bonuses 1: FOSSIL_BEDS 0/0/6
+== IMPROVEMENT_VERTICAL_FARM XML/Terrain/CIV4ImprovementInfos.xml:3096 | Modules/Horizons/Horizons_TR_CIV4ImprovementInfos.xml:249
+   yields 15/1/10 river 0/0/0 irrigated 0/0/0 ALL TECH 21/1/12
+   tech TECH_ARTIFICIAL_EVOLUTION 3/0/1
+   tech TECH_ORGANIC_CITIES 3/0/1
+   scalars ImprovementPillage=IMPROVEMENT_FARM PrereqTech=TECH_VERTICAL_FARMING bCarriesIrrigation=1 bFreshWaterMakesValid=1 bRequiresFlatlands=1 iAdvancedStartCost=60 iAirBombDefense=5 iGoodyRange=1 iPillageGold=50
+   terrains GRASSLAND PLAINS MARSH LUSH SCRUB MUDDY TAIGA | features  | mapcat [] | propmanip 0
+   routes MAGLEV 1/0/0 VACTRAIN 1/0/0 GRAVITY_TRAIN 1/0/0 JUMPLANE 0/0/1
+   bonuses 60: BANANA 6/0/4 SUGAR 2/0/10 RUBBER 0/3/9 PRICKLY_PEAR 4/0/6 FLAX 0/2/10 OPIUM 0/2/10 HEMP 0/2/10 APPLE 5/0/4
+== IMPROVEMENT_FARM XML/Terrain/CIV4ImprovementInfos.xml:3776
+   yields 2/0/0 river 0/0/0 irrigated 1/0/0 ALL TECH 10/0/2
+   tech TECH_CROP_ROTATION 1/0/0
+   tech TECH_BIOLOGY 1/0/0
+   tech TECH_AGRICULTURAL_ENGINEERING 1/0/0
+   tech TECH_MACHINE_TOOLS 1/0/0
+   tech TECH_GENE_MANIPULATION 1/0/0
+   tech TECH_BIOMATERIALS 0/0/1
+   tech TECH_DERIVATIVES 0/0/1
+   tech TECH_CLOUD_PATTERNS 1/0/0
+   tech TECH_IRRIGATION 1/0/0
+   tech TECH_PLOUGH 1/0/0
+   scalars ImprovementPillage=IMPROVEMENT_SEED_CAMP ImprovementUpgrade=IMPROVEMENT_VERTICAL_FARM PrereqNatureYields=(list 1) PrereqTech=TECH_AGRICULTURE bCarriesIrrigation=1 bFreshWaterMakesValid=1 bRequiresFlatlands=1 bRequiresIrrigation=1 iAdvancedStartCost=30 iAirBombDefense=5 iPillageGold=15 iUpgradeTime=10
+   terrains GRASSLAND PLAINS MARSH LUSH SCRUB MUDDY | features  | mapcat [] | propmanip 1
+   routes ROAD 0/0/1 PAVED_ROAD 0/0/1 RAILROAD 0/0/1 ELECTRIC_RAILROAD 0/0/1 HIGHWAY 1/0/1 MAGLEV 1/0/1 VACTRAIN 1/0/1 GRAVITY_TRAIN 1/0/1 JUMPLANE 1/0/1
+   bonuses 8: RICE 3/0/0 WHEAT 3/0/0 POTATOES 3/0/0 CORN 2/1/0 MELONS 2/0/1 PUMPKIN 2/0/1 SQUASH 2/0/1 BARLEY 1/0/2
+== IMPROVEMENT_CORE_MINE XML/Terrain/CIV4ImprovementInfos.xml:4745 | Modules/Horizons/Horizons_TR_CIV4ImprovementInfos.xml:539
+   yields 0/15/2 river 0/0/0 irrigated 0/0/0 ALL TECH 0/15/2
+   scalars ImprovementPillage=IMPROVEMENT_MODERN_MINE PrereqTech=TECH_NANOMINING bHillsMakesValid=1 iAdvancedStartCost=64 iAirBombDefense=10 iHealthPercent=-100 iPillageGold=100
+   terrains  | features  | mapcat [] | propmanip 1
+   routes VACTRAIN 0/1/0 GRAVITY_TRAIN 0/1/0 JUMPLANE 0/1/0
+   bonuses 34: COAL 0/7/0 IRON_ORE 0/7/0 LEAD_ORE 0/6/1 TITANIUM_ORE 0/6/1 STONE 0/6/1 BAUXITE_ORE 0/4/3 COPPER_ORE 0/4/3 TIN_ORE 0/4/3
+== IMPROVEMENT_HYBRID_FOREST XML/Terrain/CIV4ImprovementInfos.xml:6669
+   yields 1/12/6 river 0/0/1 irrigated 0/0/0 ALL TECH 2/12/6
+   tech TECH_SENTIENT_EARTH 1/0/0
+   scalars ImprovementPillage=IMPROVEMENT_TREEFARM PrereqTech=TECH_PLANETARY_ECONOMICS bRequiresFeature=1 iAdvancedStartCost=120 iAirBombDefense=5 iFeatureGrowth=64 iHealthPercent=100 iPillageGold=25
+   terrains  | features FOREST FOREST_ANCIENT BAMBOO SAVANNA JUNGLE MANGROVE | mapcat [] | propmanip 1
+   routes RAILROAD 0/1/1 ELECTRIC_RAILROAD 0/1/1 HIGHWAY 0/0/1 MAGLEV 0/1/1 VACTRAIN 0/1/1 GRAVITY_TRAIN 0/1/1 JUMPLANE 0/1/1
+   bonuses 7: APPLE 7/1/2 PRIME_TIMBER 0/9/1 HEMP 0/8/2 RESIN 0/6/4 OLIVES 0/0/0(no trade) TEA 0/0/0(no trade) MUSHROOMS 0/0/0(no trade)
+== IMPROVEMENT_SUBURBS XML/Terrain/CIV4ImprovementInfos.xml:7456
+   yields 0/4/13 river 0/0/0 irrigated 0/0/0 ALL TECH 1/6/16
+   tech TECH_CIVIL_ENGINEERING 0/1/0
+   tech TECH_MASS_TRANSIT 0/0/1
+   tech TECH_CONSUMERISM 0/0/1
+   tech TECH_3D_PRINTING 0/0/1
+   tech TECH_ORGANIC_CITIES 1/0/0
+   tech TECH_MEGASTRUCTURE_ENGINEERING 0/1/0
+   scalars ImprovementPillage=IMPROVEMENT_TOWN PrereqNatureYields=(list 1) PrereqTech=TECH_GAS_LIGHTING bFreshWaterMakesValid=1 iAdvancedStartCost=-1 iAirBombDefense=5 iCulture=40 iCultureRange=2 iHealthPercent=-100 iPillageGold=120
+   terrains GRASSLAND PLAINS LUSH SCRUB MUDDY | features  | mapcat [] | propmanip 0
+   routes ROAD 0/0/1 PAVED_ROAD 0/0/1 RAILROAD 0/0/1 ELECTRIC_RAILROAD 0/0/1 HIGHWAY 0/0/2 MAGLEV 0/0/2 VACTRAIN 0/0/2 GRAVITY_TRAIN 0/0/2 JUMPLANE 0/0/2
+== IMPROVEMENT_MANUFACTURING_COMPLEX XML/Terrain/CIV4ImprovementInfos.xml:8010
+   yields -3/11/4 river 0/0/0 irrigated 0/0/0 ALL TECH -3/14/6
+   tech TECH_ROBOTICS 0/1/0
+   tech TECH_3D_PRINTING 0/0/1
+   tech TECH_RAPID_PROTOTYPING 0/1/1
+   tech TECH_PLANETARY_MANUFACTURING 0/1/0
+   scalars ImprovementPillage=IMPROVEMENT_FACTORY PrereqTech=TECH_MANUFACTURING bRequiresFlatlands=1 iAdvancedStartCost=-1 iAirBombDefense=5 iHealthPercent=-200 iPillageGold=150
+   terrains BARREN DESERT GRASSLAND ICE LUSH PLAINS MUDDY PERMAFROST ROCKY BADLAND JAGGED SCRUB TAIGA TUNDRA | features  | mapcat [] | propmanip 1
+   routes RAILROAD 0/1/1 ELECTRIC_RAILROAD 0/1/1 HIGHWAY 0/0/1 MAGLEV 0/1/1 VACTRAIN 0/1/1 GRAVITY_TRAIN 0/1/1 JUMPLANE 0/1/1
+== IMPROVEMENT_HYDRO_DAM XML/Terrain/CIV4ImprovementInfos.xml:8511
+   yields 0/9/4 river 0/0/0 irrigated 0/0/0 ALL TECH 0/10/7
+   tech TECH_WIRELESS_ELECTRICITY 0/0/1
+   tech TECH_ENVIRONMENTAL_ECONOMICS 0/1/2
+   scalars ImprovementPillage=IMPROVEMENT_WATERMILL PrereqTech=TECH_HYDROELECTRICITY bRequiresFlatlands=1 bRequiresRiverSide=1 bRiverSideMakesValid=1 iAdvancedStartCost=64 iAirBombDefense=5 iPillageGold=50
+   terrains  | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_WATERMILL XML/Terrain/CIV4ImprovementInfos.xml:8549
+   yields 2/3/1 river 0/0/0 irrigated 0/0/0 ALL TECH 3/5/3
+   tech TECH_AGRICULTURAL_TOOLS 1/0/0
+   tech TECH_REPLACEABLE_PARTS 0/1/0
+   tech TECH_ELECTRICITY 0/1/2
+   scalars ImprovementUpgrade=IMPROVEMENT_HYDRO_DAM PrereqTech=TECH_WATERWHEELS bRequiresFlatlands=1 bRequiresRiverSide=1 bRiverSideMakesValid=1 iAdvancedStartCost=48 iAirBombDefense=5 iPillageGold=20 iUpgradeTime=15
+   terrains  | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_MODERN_WINDMILL XML/Terrain/CIV4ImprovementInfos.xml:8593
+   yields 0/7/6 river 0/0/0 irrigated 0/0/0 ALL TECH 0/9/9
+   tech TECH_WIRELESS_ELECTRICITY 0/1/1
+   tech TECH_WEATHER_CONTROL 0/1/2
+   scalars ImprovementPillage=IMPROVEMENT_WINDMILL PrereqTech=TECH_ECOLOGY iAdvancedStartCost=80 iAirBombDefense=5 iPillageGold=30
+   terrains BARREN DESERT DUNES GRASSLAND ICE PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_WINDMILL XML/Terrain/CIV4ImprovementInfos.xml:8686
+   yields 2/1/3 river 0/0/0 irrigated 0/0/0 ALL TECH 3/3/5
+   tech TECH_AGRICULTURAL_TOOLS 1/0/0
+   tech TECH_REPLACEABLE_PARTS 0/1/0
+   tech TECH_ELECTRICITY 0/1/2
+   scalars ImprovementUpgrade=IMPROVEMENT_MODERN_WINDMILL PrereqTech=TECH_WINDMILLS bHillsMakesValid=1 iAdvancedStartCost=30 iAirBombDefense=5 iPillageGold=15 iUpgradeTime=15
+   terrains  | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_RADIO_TOWER XML/Terrain/CIV4ImprovementInfos.xml:8729
+   yields 0/2/3 river 0/0/0 irrigated 0/0/0 ALL TECH 0/2/4
+   tech TECH_WIRELESS_ELECTRICITY 0/0/1
+   scalars PrereqTech=TECH_RADIO bOutsideBorders=1 bPeakImprovement=1 bPeakMakesValid=1 iAdvancedStartCost=50 iCulture=30 iCultureRange=1
+   terrains  | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_SOLAR_PANELS XML/Terrain/CIV4ImprovementInfos.xml:8758
+   yields 0/3/3 river 0/0/0 irrigated 0/0/0 ALL TECH 0/5/8
+   tech TECH_NANOTECHNOLOGY 0/0/1
+   tech TECH_MICROMECHANICS 0/0/1
+   tech TECH_WIRELESS_ELECTRICITY 0/1/0
+   tech TECH_FUEL_CELLS 0/0/1
+   tech TECH_RAPID_PROTOTYPING 0/0/1
+   tech TECH_ENVIRONMENTAL_ECONOMICS 0/1/1
+   scalars PrereqTech=TECH_SOLAR_POWER bRequiresFlatlands=1 iAdvancedStartCost=35 iAirBombDefense=5 iPillageGold=10
+   terrains DESERT BARREN SCRUB DUNES SALT_FLATS | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_FOREST_PRESERVE XML/Terrain/CIV4ImprovementInfos.xml:8846
+   yields 0/0/1 river 0/0/1 irrigated 0/0/0 ALL TECH 0/0/2
+   tech TECH_ECOLOGY 0/0/1
+   scalars PrereqTech=TECH_WILDLIFE_CONSERVATION bRequiresFeature=1 iAdvancedStartCost=48 iAirBombDefense=20 iFeatureGrowth=64 iHealthPercent=25
+   terrains  | features FOREST FOREST_ANCIENT BAMBOO SAVANNA JUNGLE | mapcat [] | propmanip 1
+   routes HIGHWAY 0/0/1 MAGLEV 0/0/1 VACTRAIN 0/0/1 GRAVITY_TRAIN 0/0/1 JUMPLANE 0/0/1
+== IMPROVEMENT_GROUNDWATER_WELL XML/Terrain/CIV4ImprovementInfos.xml:8953
+   yields 0/0/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/0
+   scalars PrereqTech=TECH_MODERN_SEISMOLOGY bCarriesIrrigation=1 iAdvancedStartCost=60 iAirBombDefense=10 iPillageGold=10
+   terrains BARREN DESERT DUNES ROCKY BADLAND JAGGED | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_GEOGLYPH XML/Terrain/CIV4ImprovementInfos.xml:9076
+   yields -1/0/1 river 0/0/0 irrigated 0/0/0 ALL TECH -1/0/10
+   tech TECH_MATHEMATICS 0/0/1
+   tech TECH_SCULPTURE 0/0/1
+   tech TECH_AESTHETICS 0/0/1
+   tech TECH_GEOMETRY 0/0/2
+   tech TECH_ARCHEOLOGY 0/0/2
+   tech TECH_TOURISM 0/0/2
+   scalars PrereqTech=TECH_STARGAZING bRequiresFlatlands=1 iAdvancedStartCost=30 iAirBombDefense=5 iPillageGold=25 iUniqueRange=2
+   terrains BARREN DESERT SALT_FLATS SCRUB ROCKY BADLAND JAGGED | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_RADAR_TOWER XML/Terrain/CIV4ImprovementInfos.xml:9596
+   yields 0/0/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/0
+   scalars ImprovementPillage=IMPROVEMENT_STEEL_WATCHTOWER PrereqTech=TECH_RADAR bBombardable=1 bMilitaryStructure=1 bOutsideBorders=1 iAdvancedStartCost=400 iAirBombDefense=15 iCulture=20 iDefenseModifier=20 iSeeFrom=2 iVisibilityChange=4
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_STEEL_WATCHTOWER XML/Terrain/CIV4ImprovementInfos.xml:9686
+   yields 0/0/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/0
+   scalars ImprovementPillage=IMPROVEMENT_STONE_WATCHTOWER ImprovementUpgrade=IMPROVEMENT_RADAR_TOWER PrereqTech=TECH_STEEL bBombardable=1 bMilitaryStructure=1 bOutsideBorders=1 bUpgradeRequiresFortify=1 iAdvancedStartCost=400 iAirBombDefense=10 iCulture=10 iDefenseModifier=15 iSeeFrom=1 iUpgradeTime=15 iVisibilityChange=3
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_STONE_WATCHTOWER XML/Terrain/CIV4ImprovementInfos.xml:9778
+   yields 0/0/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/0
+   scalars ImprovementPillage=IMPROVEMENT_WOODEN_WATCHTOWER ImprovementUpgrade=IMPROVEMENT_STEEL_WATCHTOWER PrereqTech=TECH_MASONRY bBombardable=1 bMilitaryStructure=1 bOutsideBorders=1 bUpgradeRequiresFortify=1 iAdvancedStartCost=40 iAirBombDefense=5 iCulture=4 iDefenseModifier=10 iSeeFrom=1 iUpgradeTime=10 iVisibilityChange=2
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_WOODEN_WATCHTOWER XML/Terrain/CIV4ImprovementInfos.xml:9871
+   yields 0/0/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/0
+   scalars ImprovementUpgrade=IMPROVEMENT_STONE_WATCHTOWER PrereqTech=TECH_CARPENTRY bBombardable=1 bMilitaryStructure=1 bOutsideBorders=1 bUpgradeRequiresFortify=1 iAdvancedStartCost=10 iAirBombDefense=2 iCulture=2 iDefenseModifier=5 iUpgradeTime=5 iVisibilityChange=1
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_FORT XML/Terrain/CIV4ImprovementInfos.xml:10151
+   yields 0/0/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/0
+   scalars ImprovementPillage=IMPROVEMENT_WOODEN_PALISADE ImprovementUpgrade=IMPROVEMENT_COMMAND_BUNKER PrereqTech=TECH_MATHEMATICS bActsAsCity=1 bBombardable=1 bIsUniversalTradeBonusProvider=1 bIsZOCSource=1 bMilitaryStructure=1 bOutsideBorders=1 bUpgradeRequiresFortify=1 iAdvancedStartCost=60 iAirBombDefense=20 iCulture=5 iCultureRange=1 iDefenseModifier=50 iUniqueRange=2 iUpgradeTime=10 iVisibilityChange=1
+   terrains BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS SCRUB TAIGA TUNDRA | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_FISHING_BOATS XML/Terrain/CIV4ImprovementInfos.xml:11027 | Modules/Horizons/Horizons_TR_CIV4ImprovementInfos.xml:713
+   yields 0/0/1 river 0/0/0 irrigated 0/0/0 ALL TECH 5/0/5
+   tech TECH_WEATHER_LORE 0/0/1
+   tech TECH_WEATHER_FORECASTING 1/0/1
+   tech TECH_SONAR 1/0/1
+   tech TECH_AQUACULTURE 1/0/1
+   tech TECH_ARTIFICIAL_EVOLUTION 1/0/0
+   tech TECH_MARINE_BIOLOGY 1/0/0
+   scalars PrereqTech=TECH_FISHING bWaterImprovement=1 iAdvancedStartCost=30 iAirBombDefense=5 iPillageGold=5
+   terrains  | features  | mapcat [] | propmanip 0
+   bonuses 10: FISH 3/0/0 HZ_OYSTERS 2/0/1 HZ_STURGEON 2/0/1 PEARLS 1/0/2 CLAM 2/0/0 CRAB 2/0/0 SHRIMP 2/0/0 MUREX 0/0/3
+== IMPROVEMENT_MARINE_PRESERVE XML/Terrain/CIV4ImprovementInfos.xml:11321
+   yields 0/0/3 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/3
+   scalars PrereqTech=TECH_TOURISM bRequiresFeature=1 bWaterImprovement=1 iAdvancedStartCost=48
+   terrains  | features CORAL_REEF_LIGHTHOUSE REEF_LIGHTHOUSE PLATY_GREAT_BARRIER PLATY_NUKUORO PLATY_SHARK_BAY PLATY_SUGARLOAF | mapcat [] | propmanip 0
+== IMPROVEMENT_TIDAL_HARNESS XML/Terrain/CIV4ImprovementInfos.xml:11363
+   yields -2/3/2 river 0/0/0 irrigated 0/0/0 ALL TECH -2/5/4
+   tech TECH_WIRELESS_ELECTRICITY 0/1/1
+   tech TECH_WEATHER_CONTROL 0/1/1
+   scalars PrereqTech=TECH_ECOLOGY bWaterImprovement=1 iAdvancedStartCost=30 iAirBombDefense=5 iPillageGold=5
+   terrains COAST COAST_POLAR COAST_TROPICAL | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_SEA_MILL XML/Terrain/CIV4ImprovementInfos.xml:11412
+   yields 0/0/4 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/8
+   tech TECH_WIRELESS_ELECTRICITY 0/0/2
+   tech TECH_WEATHER_CONTROL 0/0/2
+   scalars PrereqTech=TECH_ECOLOGY bWaterImprovement=1 iAdvancedStartCost=30 iAirBombDefense=5 iPillageGold=5
+   terrains COAST COAST_POLAR COAST_TROPICAL COAST_DEEP COAST_DEEP_POLAR COAST_DEEP_TROPICAL LAKE_SHORE SEA SEA_POLAR SEA_TROPICAL SEA_DEEP SEA_DEEP_POLAR SEA_DEEP_TROPICAL LAKE | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_EXTRACTION_FACILITY XML/Terrain/CIV4ImprovementInfos.xml:11506
+   yields 0/5/5 river 0/0/0 irrigated 0/0/0 ALL TECH 0/7/6
+   tech TECH_NANOMINING 0/1/1
+   tech TECH_TELEPORTATION 0/1/0
+   scalars ImprovementPillage=IMPROVEMENT_OFFSHORE_PLATFORM PrereqTech=TECH_SUPERSTRONG_ALLOYS bWaterImprovement=1 iAdvancedStartCost=60 iAirBombDefense=5 iPillageGold=100
+   terrains  | features  | mapcat [] | propmanip 1
+   routes TUNNEL 0/1/0
+   bonuses 4: OIL -2/2/2 NATURAL_GAS -2/2/2 METHANE_ICE -2/2/2 HYDROTHERMAL_VENT -2/2/2
+== IMPROVEMENT_OFFSHORE_PLATFORM XML/Terrain/CIV4ImprovementInfos.xml:11606
+   yields 0/0/1 river 0/0/0 irrigated 0/0/0 ALL TECH 0/2/3
+   tech TECH_GLOBALIZATION 0/0/1
+   tech TECH_DEEP_SEA_EXPLORATION 0/1/0
+   tech TECH_MODERN_SEISMOLOGY 0/1/1
+   scalars ImprovementUpgrade=IMPROVEMENT_EXTRACTION_FACILITY PrereqTech=TECH_PLASTICS bWaterImprovement=1 iAdvancedStartCost=30 iAirBombDefense=10 iPillageGold=50 iUpgradeTime=15
+   terrains  | features  | mapcat [] | propmanip 1
+   routes TUNNEL 0/1/0
+   bonuses 2: OIL -2/2/2 NATURAL_GAS -2/2/2
+== IMPROVEMENT_SUBMERGED_TOWN XML/Terrain/CIV4ImprovementInfos.xml:11693
+   yields 1/1/1 river 0/0/0 irrigated 0/0/0 ALL TECH 1/2/3
+   tech TECH_DNA_COMPUTING 0/0/1
+   tech TECH_TELEPORTATION 0/1/1
+   scalars PrereqTech=TECH_MARINE_ARCHITECTURE bWaterImprovement=1 iAdvancedStartCost=60 iAirBombDefense=5 iPillageGold=25
+   terrains COAST COAST_POLAR COAST_TROPICAL OCEAN OCEAN_POLAR OCEAN_TROPICAL SEA SEA_POLAR SEA_TROPICAL COAST_DEEP COAST_DEEP_POLAR COAST_DEEP_TROPICAL SEA_DEEP SEA_DEEP_POLAR SEA_DEEP_TROPICAL TRENCH TRENCH_POLAR TRENCH_TROPICAL LAKE_SHORE LAKE | features  | mapcat [] | propmanip 0
+   routes TUNNEL 0/0/1
+== IMPROVEMENT_AQUATIC_ANTI_AIR_DEFENSE XML/Terrain/CIV4ImprovementInfos.xml:11820
+   yields 0/0/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/0
+   scalars PrereqTech=TECH_ORBITAL_FLIGHT bBombardable=1 bMilitaryStructure=1 bOutsideBorders=1 bWaterImprovement=1 iAdvancedStartCost=60 iAirBombDefense=50 iCulture=5 iDefenseModifier=10
+   terrains COAST COAST_POLAR COAST_TROPICAL OCEAN OCEAN_POLAR OCEAN_TROPICAL SEA SEA_POLAR SEA_TROPICAL COAST_DEEP COAST_DEEP_POLAR COAST_DEEP_TROPICAL SEA_DEEP SEA_DEEP_POLAR SEA_DEEP_TROPICAL TRENCH TRENCH_POLAR TRENCH_TROPICAL LAKE_SHORE LAKE | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_MOAI Modules/Cultures/Cultures_CIV4ImprovementInfos.xml:5
+   yields -1/0/1 river 0/0/0 irrigated 0/0/0 ALL TECH -1/0/9
+   tech TECH_MASONRY 0/0/1
+   tech TECH_SCULPTURE 0/0/1
+   tech TECH_AESTHETICS 0/0/1
+   tech TECH_ANCESTOR_WORSHIP 0/0/1
+   tech TECH_ARCHEOLOGY 0/0/2
+   tech TECH_TOURISM 0/0/2
+   scalars PrereqTech=TECH_MEGALITH_CONSTRUCTION bNoFreshWater=1 iAdvancedStartCost=30 iAirBombDefense=5 iPillageGold=25 iUniqueRange=2
+   terrains BARREN DESERT LUSH GRASSLAND PLAINS | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_HZ_HABITAT_ARCHIPELAGO Modules/Horizons/Horizons_OT_CIV4ImprovementInfos.xml:172
+   yields 6/1/8 river 0/0/0 irrigated 0/0/0 ALL TECH 26/4/24
+   tech TECH_MOLECULAR_ASSEMBLY 1/0/2
+   tech TECH_ECOSYNTHESIS 1/0/0
+   tech TECH_STAR_LIFTING 3/0/1
+   tech TECH_ARTIFICIAL_STARS 3/1/3
+   tech TECH_STELLAR_ENGINE 5/1/3
+   tech TECH_KARDASHEV_ASCENSION 7/1/7
+   scalars ImprovementPillage=IMPROVEMENT_HZ_HABITAT_CLUSTER PrereqTech=TECH_COLONY_ARCOLOGY bExtraterresial=1 iAdvancedStartCost=-1 iPillageGold=200
+   terrains CISLUNAR_SPACE INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_HZ_MIRROR_SWARM Modules/Horizons/Horizons_OT_CIV4ImprovementInfos.xml:256
+   yields 0/11/4 river 0/0/0 irrigated 0/0/0 ALL TECH 0/34/20
+   tech TECH_SOLAR_ORDNANCE 0/2/2
+   tech TECH_PLANETARY_MEGASTRUCTURES 0/2/1
+   tech TECH_MOLECULAR_ASSEMBLY 0/4/1
+   tech TECH_STAR_LIFTING 0/3/2
+   tech TECH_ASTROENGINEERING 0/1/0
+   tech TECH_STELLAR_ENGINE 0/6/4
+   tech TECH_KARDASHEV_ASCENSION 0/5/6
+   scalars PrereqTech=TECH_PHOTONIC_SATELLITES bExtraterresial=1 bOutsideBorders=1 iAdvancedStartCost=-1 iPillageGold=50
+   terrains INNER_SOLAR_SYSTEM | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_HZ_SALT_PANS Modules/Horizons/Horizons_WI_CIV4ImprovementInfos.xml:41
+   yields 0/1/2 river 0/0/0 irrigated 0/0/0 ALL TECH 0/2/3
+   tech TECH_WIRELESS_ELECTRICITY 0/0/1
+   tech TECH_WEATHER_CONTROL 0/1/0
+   scalars PrereqTech=TECH_CANAL_SYSTEMS bWaterImprovement=1 iAdvancedStartCost=-1 iAirBombDefense=5 iPillageGold=10
+   terrains COAST_TROPICAL | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_HZ_TIDE_MILL Modules/Horizons/Horizons_WI_CIV4ImprovementInfos.xml:81
+   yields 0/1/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/2/0
+   tech TECH_HYDROELECTRICITY 0/1/0
+   scalars PrereqTech=TECH_ENGINEERING bWaterImprovement=1 iAdvancedStartCost=-1 iAirBombDefense=5 iPillageGold=10
+   terrains COAST COAST_POLAR | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_HZ_KELP_FARM Modules/Horizons/Horizons_WI_CIV4ImprovementInfos.xml:266
+   yields 2/0/2 river 0/0/0 irrigated 0/0/0 ALL TECH 2/1/3
+   tech TECH_WEATHER_CONTROL 0/1/1
+   scalars PrereqTech=TECH_GAIA_ECOLOGY bWaterImprovement=1 iAdvancedStartCost=-1 iAirBombDefense=5 iPillageGold=40
+   terrains COAST COAST_DEEP COAST_DEEP_POLAR SEA SEA_POLAR | features  | mapcat [] | propmanip 1
+== IMPROVEMENT_HZ_POLAR_STATION Modules/Horizons/Horizons_WI_CIV4ImprovementInfos.xml:392
+   yields 0/1/7 river 0/0/0 irrigated 0/0/0 ALL TECH 0/1/11
+   tech TECH_ECOLOGY 0/0/2
+   tech TECH_WEATHER_CONTROL 0/0/2
+   scalars PrereqTech=TECH_HZ_SCIENTIFIC_EXPEDITIONS iAdvancedStartCost=-1 iPillageGold=30
+   terrains ICE | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_HZ_SOLAR_FUEL_ARRAY Modules/Horizons/Horizons_WI_CIV4ImprovementInfos.xml:430
+   yields 0/11/2 river 0/0/0 irrigated 0/0/0 ALL TECH 0/12/3
+   tech TECH_WEATHER_CONTROL 0/1/1
+   scalars PrereqTech=TECH_ARTIFICIAL_PHOTOSYNTHESIS iAdvancedStartCost=-1 iPillageGold=50
+   terrains DESERT DUNES SALT_FLATS BARREN | features  | mapcat [] | propmanip 1
+== IMPROVEMENT_SPACE_STATION_LV3 Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:54
+   yields 3/3/3 river 0/0/0 irrigated 0/0/0 ALL TECH 7/17/14
+   tech TECH_ORBITAL_MEGASTRUCTURES 1/3/2
+   tech TECH_COLONY_ARCOLOGY 1/3/3
+   tech TECH_STAR_LIFTING 1/4/3
+   tech TECH_STELLAR_ENGINE 1/4/3
+   scalars ImprovementPillage=IMPROVEMENT_SPACE_STATION_LV2 PrereqTech=TECH_ASTEROID_MINING bExtraterresial=1 bOutsideBorders=1 iPillageGold=200 iUniqueRange=2
+   terrains ORBIT | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_MARTIAN_MINE Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:288
+   yields 1/4/0 river 0/0/0 irrigated 0/0/0 ALL TECH 1/9/2
+   tech TECH_NANOMINING 0/5/0
+   tech TECH_PLANETARY_TRADE 0/0/2
+   scalars PrereqTech=TECH_PLANETARY_EXTRACTION bExtraterresial=1 iPillageGold=200
+   terrains MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS MARTIAN_ROCKY GREEN_MARS | features  | mapcat [] | propmanip 0
+   bonuses 2: EXTRATERRESTRIAL_MICROBES 1/0/0 MARTIAN_BLUEBERRIES 0/1/0
+== IMPROVEMENT_SPACE_SOLAR_ARRAY Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:700
+   yields 0/5/5 river 0/0/0 irrigated 0/0/0 ALL TECH 21/31/31
+   tech TECH_ARTIFICIAL_PHOTOSYNTHESIS 1/0/0
+   tech TECH_PHOTONIC_SATELLITES 0/0/1
+   tech TECH_SOLAR_ORDNANCE 0/1/1
+   tech TECH_ORBITAL_MEGASTRUCTURES 4/4/4
+   tech TECH_STELLAR_ENGINE 6/6/6
+   tech TECH_KARDASHEV_ASCENSION 8/8/8
+   tech TECH_STAR_LIFTING 1/4/3
+   tech TECH_ARTIFICIAL_STARS 1/3/3
+   scalars PrereqTech=TECH_SOLAR_PROPULSION bExtraterresial=1 bOutsideBorders=1 iAdvancedStartCost=-1 iPillageGold=50
+   terrains CISLUNAR_SPACE | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_SOLAR_CONCENTRATOR Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:788
+   yields 0/10/5 river 0/0/0 irrigated 0/0/0 ALL TECH 0/20/12
+   tech TECH_FUSION_SPACECRAFT 0/0/1
+   tech TECH_PLANETARY_MEGASTRUCTURES 0/2/1
+   tech TECH_MOLECULAR_ASSEMBLY 0/2/1
+   tech TECH_STAR_LIFTING 0/3/2
+   tech TECH_ARTIFICIAL_STARS 0/3/2
+   scalars PrereqTech=TECH_SOLAR_ORDNANCE bExtraterresial=1 bOutsideBorders=1 iAdvancedStartCost=-1 iPillageGold=50
+   terrains INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_MERCURY_SOLAR_ARRAY Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:860
+   yields 0/8/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/44/36
+   tech TECH_SOLAR_ORDNANCE 0/8/8
+   tech TECH_STELLAR_ENGINE 0/12/12
+   tech TECH_KARDASHEV_ASCENSION 0/16/16
+   scalars PrereqTech=TECH_DEEP_SPACE_COLONIES bExtraterresial=1 bOutsideBorders=1 iAdvancedStartCost=-1 iPillageGold=50
+   terrains MERCURY | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_ASTEROID_MINE Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:940
+   yields 3/3/0 river 0/0/0 irrigated 0/0/0 ALL TECH 6/6/0
+   tech TECH_ACOUSTOPHORESIS 0/1/0
+   tech TECH_NANOMINING 0/2/0
+   tech TECH_ASTEROID_EXTRACTION 3/0/0
+   scalars PrereqTech=TECH_ASTEROID_MINING bExtraterresial=1 bOutsideBorders=1 iPillageGold=200
+   terrains  | features ASTEROIDS | mapcat [] | propmanip 0
+   bonuses 3: METALLIC_ASTEROID 0/2/0 ORGANIC_VOLATILES 1/0/1 EXTRATERRESTRIAL_MICROBES 1/0/0
+== IMPROVEMENT_SOLAR_TRADING_POST Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:1078
+   yields 0/0/8 river 0/0/0 irrigated 0/0/0 ALL TECH 0/2/20
+   tech TECH_PLANETARY_TRADE 0/0/1
+   tech TECH_CLOSED_ECONOMIES 0/0/3
+   tech TECH_STAR_LIFTING 0/1/4
+   tech TECH_STELLAR_ENGINE 0/1/4
+   scalars PrereqTech=TECH_MAGNETIC_SAILS bExtraterresial=1 iPillageGold=200 iUniqueRange=2
+   terrains INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_CISLUNAR_EXPANSION_MODULE Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:2268
+   yields 1/1/6 river 0/0/0 irrigated 0/0/0 ALL TECH 4/6/14
+   tech TECH_MOLECULAR_ASSEMBLY 1/1/0
+   tech TECH_STAR_LIFTING 1/2/4
+   tech TECH_STELLAR_ENGINE 1/2/4
+   scalars PrereqTech=TECH_ORBITAL_MEGASTRUCTURES bExtraterresial=1 iPillageGold=200
+   terrains CISLUNAR_SPACE | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_SATELLITE_STATION Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:2314
+   yields 1/1/8 river 0/0/0 irrigated 0/0/0 ALL TECH 4/6/16
+   tech TECH_MOLECULAR_ASSEMBLY 1/1/0
+   tech TECH_STAR_LIFTING 1/2/4
+   tech TECH_STELLAR_ENGINE 1/2/4
+   scalars ImprovementUpgrade=IMPROVEMENT_ARCOLOGY_MOON PrereqTech=TECH_COLONY_ARCOLOGY bExtraterresial=1 iPillageGold=200 iUpgradeTime=10
+   terrains INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_LUNAR_MINE Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:2939
+   yields 0/5/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/10/2
+   tech TECH_NANOMINING 0/5/0
+   tech TECH_LUNAR_TRADE 0/0/2
+   scalars ImprovementPillage=IMPROVEMENT_LUNAR_MINING_OUTPOST PrereqTech=TECH_LUNAR_MANUFACTURING bExtraterresial=1 bOutsideBorders=1 iPillageGold=200
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON | features  | mapcat [] | propmanip 0
+   bonuses 3: IRON_ORE 0/2/1 BAUXITE_ORE 0/2/1 TITANIUM_ORE 0/2/1
+== IMPROVEMENT_COLONY_HABITAT_HUGE Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:3350
+   yields 1/2/10 river 0/0/0 irrigated 0/0/0 ALL TECH 2/2/15
+   tech TECH_ORGANIC_CITIES 1/0/0
+   tech TECH_LUNAR_MEGASTRUCTURES 0/0/1
+   tech TECH_PLANETARY_TRADE 0/0/1
+   tech TECH_PLANETARY_MEGASTRUCTURES 0/0/1
+   tech TECH_DATA_ARCHIVAL 0/0/1
+   tech TECH_COLONY_ARCOLOGY 0/0/1
+   scalars ImprovementPillage=IMPROVEMENT_COLONY_HABITAT_LARGE PrereqTech=TECH_LUNAR_TRADE bExtraterresial=1 bRequiresFlatlands=1 iAdvancedStartCost=-1 iAirBombDefense=5 iPillageGold=25
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS GREEN_MARS | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_COLONY_HYDROPONICS Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:3470
+   yields 3/0/0 river 0/0/0 irrigated 0/0/0 ALL TECH 35/0/2
+   tech TECH_AUGMENTED_CONSUMABLES 1/0/0
+   tech TECH_VERTICAL_FARMING 1/0/0
+   tech TECH_ACCELERATED_GERMINATION 1/0/0
+   tech TECH_ENVIRONMENTAL_ECONOMICS 1/0/1
+   tech TECH_PLANETARY_ECONOMICS 1/0/1
+   tech TECH_BOTANICAL_ALCHEMY 1/0/0
+   tech TECH_ARTIFICIAL_EVOLUTION 2/0/0
+   tech TECH_EXTRATERRESTRIAL_AGRICULTURE 2/0/0
+   tech TECH_PARATERRAFORMING 3/0/0
+   tech TECH_ECOSYNTHESIS 4/0/0
+   tech TECH_STELLAR_ENGINE 5/0/0
+   tech TECH_KARDASHEV_ASCENSION 10/0/0
+   scalars PrereqTech=TECH_LUNAR_MANUFACTURING bExtraterresial=1 bRequiresFlatlands=1 iAdvancedStartCost=-1 iPillageGold=250
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS GREEN_MARS | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_COLONY_MANUFACTORY Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:3616
+   yields 0/5/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/10/0
+   tech TECH_SUPERSTRONG_ALLOYS 0/1/0
+   tech TECH_LUNAR_MEGASTRUCTURES 0/1/0
+   tech TECH_MEGASTRUCTURE_ENGINEERING 0/1/0
+   tech TECH_PLANETARY_MANUFACTURING 0/1/0
+   tech TECH_PLANETARY_MEGASTRUCTURES 0/1/0
+   scalars PrereqTech=TECH_LUNAR_MANUFACTURING bExtraterresial=1 bRequiresFlatlands=1 iAdvancedStartCost=-1 iPillageGold=250
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS GREEN_MARS | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_COLONY_EXTRACTION_FACILITY Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:3722
+   yields 0/6/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/12/5
+   tech TECH_LUNAR_TRADE 0/0/5
+   tech TECH_PLANETARY_MANUFACTURING 0/1/0
+   tech TECH_SUPERSTRONG_ALLOYS 0/1/0
+   tech TECH_NANOMINING 0/2/0
+   tech TECH_MEGASTRONG_ALLOYS 0/1/0
+   tech TECH_TELEPORTATION 0/1/0
+   scalars PrereqTech=TECH_LUNAR_MANUFACTURING bExtraterresial=1 bHillsMakesValid=1 bOutsideBorders=1 iAdvancedStartCost=-1 iPillageGold=250
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON | features  | mapcat [] | propmanip 0
+   bonuses 2: HELIUM_3 0/5/5 CARBON_DIOXIDE_ICE 0/4/4
+== IMPROVEMENT_COLONY_SOLAR_ARRAY Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:3835
+   yields 0/5/5 river 0/0/0 irrigated 0/0/0 ALL TECH 0/31/31
+   tech TECH_ENVIRONMENTAL_ECONOMICS 0/1/1
+   tech TECH_PLANETARY_ECONOMICS 0/1/1
+   tech TECH_SOLAR_ORDNANCE 0/6/6
+   tech TECH_STELLAR_ENGINE 0/8/8
+   tech TECH_KARDASHEV_ASCENSION 0/10/10
+   scalars PrereqTech=TECH_LUNAR_MANUFACTURING bExtraterresial=1 iAdvancedStartCost=-1 iPillageGold=50
+   terrains LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH LUNAR_RILLE GREEN_MOON MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS GREEN_MARS VENUS VENUS_HIGHLANDS VENUS_LOWLANDS | features  | mapcat [] | propmanip 0
+== IMPROVEMENT_LISTENING_NODE Modules/Pepper2000/P2K_CIV4ImprovementInfos.xml:3958
+   yields 0/0/0 river 0/0/0 irrigated 0/0/0 ALL TECH 0/0/0
+   scalars PrereqTech=TECH_PLANETARY_DEFENSES bBombardable=1 bExtraterresial=1 bMilitaryStructure=1 bOutsideBorders=1 bUpgradeRequiresFortify=1 iAdvancedStartCost=400 iAirBombDefense=15 iDefenseModifier=10 iSeeFrom=4 iUniqueRange=2 iVisibilityChange=5
+   terrains CISLUNAR_SPACE ORBIT | features  | mapcat [] | propmanip 0

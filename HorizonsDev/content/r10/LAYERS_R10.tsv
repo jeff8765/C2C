@@ -1,0 +1,137 @@
+# Round 10 "Strata" - layer and land-use table of the LIVE improvements, VERSION 2 (2026-11-16, batch GX, agent
+# r10-wr-xs; written by content\r10\stage4\r10-wr-xs\make_layers_v2.py from LAYERS_R10.v1.tsv + plan section 8 +
+# decision 24). Columns 1-8 as version 1; appended: upgrade_to / upgrade_time / pillage_to = edges GX ADDS to a live
+# Type, entry = the batch whose generator writes the merge entry (GX, or GS for the solar Types).
+# home (version 2): NE / NW back corners, CN back middle (= version 1 "C"), CW / CE west / east of the centre
+# (decision 24 item 1), BAND front ground pieces, - = primary.
+# Only rows that differ from the default are listed. Default = primary, carries no mark, refuses no mark.
+# layer: C = complementary (bSecondaryLayer 1), P = primary (listed only because it carries a mark)
+# home (drawing, ENGINE_MAP_GFX section C): NE / NW = tall thing in a back corner, BAND = front U band of ground pieces, C = compact model beside the centre, - = primary (centre)
+# family: complementaries of one upgrade / pillage chain; the engine derives it from the XML edges, this column is the INTENDED result (a check for batch GX)
+# Types without the IMPROVEMENT_ prefix. Source of the list: research\census_compact.txt (314 live improvements).
+# --- primaries that carry a mark ---
+# --- stay PRIMARY although the modmod made them complementary ---
+# AQUATIC_FORCEFIELD: acts as a city + zone of control (core G3).
+# BEACON_* / LIGHTHOUSE_* (6): feature-changing builds, never an improvement on the map; they already share with Fishing Boats (core G4).
+# The fort line, every colony / station / habitat / base, the per-resource improvements of rounds 3 and 9, the Solar Fuel Array: primary.
+# The 65 AnimalPlacing IMPROVEMENT_BONUS_* and all TERRAFORM_ / PLANT_ / PLACE_ pseudo-improvements: outside the layer system.
+type	file	layer	home	family	carries	refuses	note	upgrade_to	upgrade_time	pillage_to	entry
+WINDMILL	core	C	NE	wind	WIND		v2: carries WIND (the Shelterbelt refuses it)				GX
+MODERN_WINDMILL	core	C	NE	wind	WIND		the "Wind Turbine"; refuses nothing; v2: carries WIND (the Shelterbelt refuses it)				GX
+WATERMILL	core	C	CN	waterpower	WATERWORKS		needs a compact model (GFX 4)				GX
+HYDRO_DAM	core	C	CN	waterpower	WATERWORKS		needs a compact model (GFX 4)				GX
+WOODEN_WATCHTOWER	core	C	NW	lookout							GX
+STONE_WATCHTOWER	core	C	NW	lookout							GX
+STEEL_WATCHTOWER	core	C	NW	lookout							GX
+RADAR_TOWER	core	C	NW	lookout			scale about 0.45 (GFX 4)				GX
+RADIO_TOWER	core	C	NW	radio			own family unless the XML chains it to the lookout line (GX checks)				GX
+GROUNDWATER_WELL	core	C	CW	well	WATERWORKS		carries irrigation; v2: home C -> CW (CN is the mills' place)				GX
+SOLAR_PANELS	core	C	BAND	solar	SOLAR	CROPLAND PASTURE WOODLAND PRESERVE WATER_SURFACE	rung 1 of the solar ladder; v2: refuses WATER_SURFACE too; entry written by GS (full overwrite)	HZ_PHOTOVOLTAIC_PARK	20		GS
+ARCHEOLOGICAL_SITE	core	C	CN	dig			needs a compact model (GFX 4)				GX
+FOSSIL_DIG_SITE	core	C	CN	dig2			needs a compact model (GFX 4)				GX
+SEA_MILL	core	C	NE	seawind	WIND_SEA		v2: upgrade edge -> HZ_OFFSHORE_WIND_FARM (batch GW), 20 turns; on deep sea it stays a Sea Mill	HZ_OFFSHORE_WIND_FARM	20		GX
+TIDAL_HARNESS	core	C	CN	tide	WATERWORKS		v2: pillage edge -> HZ_TIDE_MILL (closes the family "tide")			HZ_TIDE_MILL	GX
+HZ_TIDE_MILL	Horizons_WI	C	CN	tide	WATERWORKS		v2: upgrade edge -> TIDAL_HARNESS, 20 turns (harness valid on COAST and COAST_POLAR)	TIDAL_HARNESS	20		GX
+AQUATIC_ANTI_AIR_DEFENSE	core	C	NW	seadefence			no acts-as-city flag, so allowed (core G3)				GX
+COLONY_SOLAR_ARRAY	P2K	C	BAND	solar_colony	SOLAR	CROPLAND PASTURE WOODLAND PRESERVE WATER_SURFACE	v2: refuses PRESERVE WATER_SURFACE too; entry written by GS				GS
+SPACE_SOLAR_ARRAY	P2K	C	BAND	solar_space	SPACE_COLLECTOR	SPACE_COLLECTOR	v2: carries AND refuses SPACE_COLLECTOR: one collector per tile (decision 24 item 7); PENDING decision 16				GX
+SOLAR_CONCENTRATOR	P2K	C	BAND	solar_space2	SPACE_COLLECTOR	SPACE_COLLECTOR	v2: one collector per tile; PENDING decision 16				GX
+HZ_MIRROR_SWARM	Horizons_OT	C	BAND	solar_space3	SPACE_COLLECTOR	SPACE_COLLECTOR	v2: one collector per tile; PENDING decision 16				GX
+FARM	core	P	-		CROPLAND						GX
+SEED_CAMP	core	P	-		CROPLAND						GX
+ORCHARD	core	P	-		CROPLAND						GX
+FRUIT_PICKING_CAMP	core	P	-		CROPLAND						GX
+FRUIT_GATHERING_CAMP	core	P	-		CROPLAND						GX
+WINERY	core	P	-		CROPLAND						GX
+GRAPE_PICKING_CAMP	core	P	-		CROPLAND						GX
+GRAPE_GATHERING_CAMP	core	P	-		CROPLAND						GX
+PLANTATION	core	P	-		CROPLAND						GX
+PLANT_PICKING_CAMP	core	P	-		CROPLAND						GX
+PLANT_GATHERING_CAMP	core	P	-		CROPLAND						GX
+SILK_FARM	core	P	-		CROPLAND		mulberry groves				GX
+MUSHROOM_GATHERER	core	P	-		CROPLAND						GX
+THATCH_CUTTER	core	P	-		CROPLAND						GX
+HZ_OPEN_SKY_FIELDS	Horizons_WT	P	-		CROPLAND						GX
+HZ_STEPPE_FARMSTEAD	Horizons_WT	P	-		CROPLAND						GX
+HZ_FROST_HARDY_ORCHARD	Horizons_WT	P	-		CROPLAND						GX
+HZ_REGOLITH_GARDENS	Horizons_WT	P	-		CROPLAND						GX
+HZ_TUNDRA_MEADOW	Horizons_WT	P	-		PASTURE						GX
+MARTIAN_FARM	P2K	P	-		CROPLAND		open ground on green Mars				GX
+PASTURE	core	P	-		PASTURE						GX
+NOMADIC_HERD	core	P	-		PASTURE						GX
+HZ_REINDEER_CAMP	Horizons_WI	P	-		PASTURE						GX
+WOOD_GATHERER	core	P	-		WOODLAND						GX
+LUMBERJACK	core	P	-		WOODLAND						GX
+LUMBERMILL	core	P	-		WOODLAND						GX
+TREEFARM	core	P	-		WOODLAND						GX
+HYBRID_FOREST	core	P	-		WOODLAND						GX
+JUNGLE_CAMP	core	P	-		WOODLAND						GX
+HZ_BOREAL_WOODLAND	Horizons_WT	P	-		WOODLAND						GX
+FOREST_PRESERVE	core	P	-		WOODLAND PRESERVE						GX
+NATURE_PRESERVE	core	P	-		PRESERVE						GX
+WILDLIFE_SANCTUARY	core	P	-		PRESERVE						GX
+HUNTING_PRESERVE	core	P	-		PRESERVE						GX
+MARINE_PRESERVE	core	P	-		PRESERVE						GX
+MINE	core	P	-		MINING		carried for later content; nothing refuses it in version 1				GX
+SHAFT_MINE	core	P	-		MINING						GX
+MODERN_MINE	core	P	-		MINING						GX
+CORE_MINE	core	P	-		MINING						GX
+EARLY_MOUNTAIN_MINE	core	P	-		MINING						GX
+MOUNTAIN_MINE	core	P	-		MINING						GX
+QUARRY	core	P	-		MINING						GX
+EARLY_QUARRY	core	P	-		MINING						GX
+COTTAGE	core	P	-		SETTLEMENT		solar over a settlement = rooftop pieces (GFX 3)				GX
+HAMLET	core	P	-		SETTLEMENT						GX
+VILLAGE	core	P	-		SETTLEMENT						GX
+TOWN	core	P	-		SETTLEMENT						GX
+SUBURBS	core	P	-		SETTLEMENT						GX
+HZ_OPEN_AIR_TOWNSHIP	Horizons_WT	P	-		SETTLEMENT						GX
+FISHING_BOATS	core	P	-		WATER_SURFACE		for the water batch (floating solar refuses it, offshore wind does not)				GX
+WHALING_BOATS	core	P	-		WATER_SURFACE						GX
+WHALING_SHIPS	core	P	-		WATER_SURFACE						GX
+HARVEST_KELP	core	P	-		WATER_SURFACE						GX
+HZ_NORI_FARM	Horizons_WI	P	-		WATER_SURFACE						GX
+HZ_KELP_FARM	Horizons_WI	P	-		WATER_SURFACE						GX
+HZ_MUSSEL_BOUCHOTS	Horizons_WI	P	-		WATER_SURFACE						GX
+HZ_SHELLFISH_PARKS	Horizons_WI	P	-		WATER_SURFACE						GX
+HZ_FISH_WEIR	Horizons_WI	P	-		WATER_SURFACE						GX
+LISTENING_NODE	P2K	C	NW	lookout_space			v2 NEW: complementary lookout of space (no acts-as-city, no ZOC); its build goes to the three space workers (GX, decision 24 item 9)				GX
+HZ_GEOSTATIONARY_PLATFORM	Horizons_BR	P	-		SPACE_COLLECTOR		v2: round 9; the tile's collector				GX
+MERCURY_SOLAR_ARRAY	P2K	P	-		SPACE_COLLECTOR		v2: stays primary; the tile's collector				GX
+HZ_SOLAR_FUEL_ARRAY	Horizons_WI	P	-		SOLAR INDUSTRY	SOLAR	v2: decision 24 item 4 (against plan section 8): a blanket of collectors - carries SOLAR and refuses it (the conflict test is symmetric, so carrying alone would not keep the ladder off), carries INDUSTRY; retuned by GS				GS
+WORKSHOP	core	P	-		INDUSTRY		v2: Apiary, shrine, inn, hedges, Terraces, pivot refuse it				GX
+FACTORY	core	P	-		INDUSTRY		v2: Apiary, shrine, inn, hedges, Terraces, pivot refuse it				GX
+MANUFACTURING_COMPLEX	core	P	-		INDUSTRY		v2: Apiary, shrine, inn, hedges, Terraces, pivot refuse it				GX
+GEOTHERMAL_FACTORY	core	P	-		INDUSTRY		v2: Apiary, shrine, inn, hedges, Terraces, pivot refuse it				GX
+HYDROCARBON_WELL	core	P	-		INDUSTRY		v2: Apiary, shrine, inn, hedges, Terraces, pivot refuse it				GX
+TAR_GATHERER	core	P	-		INDUSTRY		v2: Apiary, shrine, inn, hedges, Terraces, pivot refuse it				GX
+HZ_REGOLITH_BRICKWORKS	Horizons_WI	P	-		INDUSTRY		v2: Apiary, shrine, inn, hedges, Terraces, pivot refuse it				GX
+COLONY_MANUFACTORY	P2K	P	-		INDUSTRY		v2: Apiary, shrine, inn, hedges, Terraces, pivot refuse it				GX
+PEAT_CUTTER	core	P	-		MINING		v2: the mine rule				GX
+SALT_GATHERER	core	P	-		MINING		v2: the mine rule				GX
+STONE_TOOLS_WORKSHOP	core	P	-		MINING		v2: the mine rule				GX
+LUNAR_MINE	P2K	P	-		MINING		v2: the mine rule				GX
+LUNAR_MINING_OUTPOST	P2K	P	-		MINING		v2: the mine rule				GX
+MARTIAN_MINE	P2K	P	-		MINING		v2: the mine rule				GX
+VENUS_SURFACE_MINE	P2K	P	-		MINING		v2: the mine rule				GX
+ASTEROID_MINE	P2K	P	-		MINING		v2: the mine rule				GX
+COLONY_EXTRACTION_FACILITY	P2K	P	-		MINING		v2: the mine rule				GX
+HZ_REPLICATOR_MINE	Horizons_WI	P	-		MINING		v2: the mine rule				GX
+HZ_ICE_BOREHOLE	Horizons_WI	P	-		MINING		v2: the mine rule				GX
+HZ_DUNE_QUARRY	Horizons_WI	P	-		MINING		v2: the mine rule				GX
+DESERT_CAMP	core	P	-		CROPLAND		v2: plants gathered from open ground				GX
+WETLANDS_CAMP	core	P	-		CROPLAND		v2: plants gathered from open ground				GX
+HZ_PIONEER_CRUST	Horizons_WT	P	-		PASTURE		v2: living ground cover (grows into Tundra Meadow)				GX
+GEOGLYPH	core	P	-		PRESERVE		v2: heritage ground				GX
+MOAI	Cultures_CIV4ImprovementInfos.xml	P	-		PRESERVE		v2: heritage ground				GX
+MACHU_PICCHU	core	P	-		PRESERVE		v2: heritage ground				GX
+HZ_CRATER_LAKE	Horizons_WT	P	-		WATER_SURFACE		v2: the solar family refuses it				GX
+HZ_SALT_PANS	Horizons_WI	P	-		WATER_SURFACE		v2: the solar family refuses it				GX
+OFFSHORE_PLATFORM	core	P	-		SEABED INDUSTRY		v2: the Artificial Reef refuses SEABED				GX
+EXTRACTION_FACILITY	core	P	-		SEABED INDUSTRY		v2: the Artificial Reef refuses SEABED				GX
+SUBMERGED_TOWN	core	P	-		SEABED SETTLEMENT		v2: the Artificial Reef refuses SEABED				GX
+COLONY_HABITAT_SMALL	P2K	P	-		SETTLEMENT		v2: the Rectenna Field refuses it				GX
+COLONY_HABITAT_MEDIUM	P2K	P	-		SETTLEMENT		v2: the Rectenna Field refuses it				GX
+COLONY_HABITAT_LARGE	P2K	P	-		SETTLEMENT		v2: the Rectenna Field refuses it				GX
+COLONY_HABITAT_HUGE	P2K	P	-		SETTLEMENT		v2: the Rectenna Field refuses it				GX
+LUNAR_ARCOLOGY	P2K	P	-		SETTLEMENT		v2: the Rectenna Field refuses it				GX

@@ -1,0 +1,196 @@
+﻿=== building files in load order (entries per file) ===
+   392  Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml
+    59  Assets\XML\Buildings\GroupWonders_CIV4BuildingInfos.xml
+   155  Assets\XML\Buildings\NationalWonders_CIV4BuildingInfos.xml
+  2401  Assets\XML\Buildings\Regular_CIV4BuildingInfos.xml
+   445  Assets\XML\Buildings\SpecialBuildings_CIV4BuildingInfos.xml
+    91  Assets\XML\Buildings\zAnimals_CIV4BuildingInfos.xml
+    32  Assets\XML\Buildings\zCultures_CIV4BuildingInfos.xml
+   109  Assets\XML\Buildings\zEarthBuildings_CIV4BuildingInfos.xml
+   134  Assets\XML\Buildings\zFolklore_CIV4BuildingInfos.xml
+    48  Assets\XML\Buildings\zProviders_CIV4BuildingInfos.xml
+    35  Assets\Modules\Alt_Timelines\Megafauna\Megafauna_CIV4BuildingInfos.xml
+     7  Assets\Modules\Alt_Timelines\Megafauna\zDepend_Megafauna_CIV4BuildingInfos.xml
+   399  Assets\Modules\Cultures\Cultures_CIV4BuildingInfos.xml
+     8  Assets\Modules\Cultures\zDepend_CIV4BuildingInfos.xml
+   950  Assets\Modules\Pepper2000\P2K_CIV4BuildingInfos.xml
+    14  Assets\Modules\FutureBuildings\FutureBuildings10_CIV4BuildingInfos.xml
+    28  Assets\Modules\FutureBuildings\FutureBuildings11_CIV4BuildingInfos.xml
+    42  Assets\Modules\FutureBuildings\FutureBuildings12_CIV4BuildingInfos.xml
+    28  Assets\Modules\FutureBuildings\FutureBuildings2_CIV4BuildingInfos.xml
+     5  Assets\Modules\FutureBuildings\FutureBuildings3_CIV4BuildingInfos.xml
+    32  Assets\Modules\FutureBuildings\FutureBuildings4_CIV4BuildingInfos.xml
+    31  Assets\Modules\FutureBuildings\FutureBuildings5_CIV4BuildingInfos.xml
+    36  Assets\Modules\FutureBuildings\FutureBuildings6_CIV4BuildingInfos.xml
+    20  Assets\Modules\FutureBuildings\FutureBuildings7_CIV4BuildingInfos.xml
+    29  Assets\Modules\FutureBuildings\FutureBuildings8_CIV4BuildingInfos.xml
+    32  Assets\Modules\FutureBuildings\FutureBuildings9_CIV4BuildingInfos.xml
+    30  Assets\Modules\FutureBuildings\FutureBuildings_CIV4BuildingInfos.xml
+    82  Assets\Modules\FutureBuildings\zDepend_FutureBuildings_CIV4BuildingInfos.xml
+total loaded Types: 5468
+
+=== merge events ===
+sparse patches: 97
+force overwrites of existing: 109
+bForceOverwrite on brand-new type: 0
+force deletes: []
+replacement entries (ReplacementID): 0
+entries with dependency tags: 0
+entries without Type: []
+
+--- patches by (base file -> patch file) ---
+   52  Assets\XML\Buildings\Regular_CIV4BuildingInfos.xml  <-  Assets\Modules\FutureBuildings\zDepend_FutureBuildings_CIV4BuildingInfos.xml
+   25  Assets\Modules\Pepper2000\P2K_CIV4BuildingInfos.xml  <-  Assets\Modules\FutureBuildings\zDepend_FutureBuildings_CIV4BuildingInfos.xml
+    5  Assets\XML\Buildings\Regular_CIV4BuildingInfos.xml  <-  Assets\Modules\Alt_Timelines\Megafauna\zDepend_Megafauna_CIV4BuildingInfos.xml
+    5  Assets\XML\Buildings\Regular_CIV4BuildingInfos.xml  <-  Assets\Modules\Cultures\zDepend_CIV4BuildingInfos.xml
+    5  Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml  <-  Assets\Modules\FutureBuildings\zDepend_FutureBuildings_CIV4BuildingInfos.xml
+    2  Assets\XML\Buildings\zProviders_CIV4BuildingInfos.xml  <-  Assets\Modules\Alt_Timelines\Megafauna\zDepend_Megafauna_CIV4BuildingInfos.xml
+    2  Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml  <-  Assets\Modules\Cultures\zDepend_CIV4BuildingInfos.xml
+    1  Assets\XML\Buildings\NationalWonders_CIV4BuildingInfos.xml  <-  Assets\Modules\Cultures\zDepend_CIV4BuildingInfos.xml
+
+--- patch tag usage ---
+   82  PrereqTech
+    7  PrereqOrBuildings
+    6  PrereqBonuses
+    2  Bonus
+
+--- force overwrites by (old file -> new file) ---
+  109  Assets\XML\Buildings\zEarthBuildings_CIV4BuildingInfos.xml  <-  Assets\Modules\Pepper2000\P2K_CIV4BuildingInfos.xml
+
+--- bForceOverwrite on new types, by file ---
+
+--- patches where patch and base are in the same file, or core->core ---
+
+--- duplicate tags inside one entry ---
+total: 15 [('ReplacementBuildings', 5), ('PrereqOrBuildings', 2), ('iHealth', 2), ('MapCategoryTypes', 1), ('PropertyManipulators', 1), ('bPrereqPower', 1), ('ObsoleteTech', 1), ('iConquestProb', 1), ('bNukeImmune', 1)]
+   KEY DUP: BUILDING_RELIC_EDINBURGH_CASTLE MapCategoryTypes Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml
+
+=== order sensitivity: listed vs bfs ===
+bfs leaves: ['Assets\\Modules\\Cultures', 'Assets\\Modules\\Pepper2000', 'Assets\\Modules\\FutureBuildings', 'Assets\\Modules\\NotSoGood', 'Assets\\Modules\\Alt_Timelines\\Lara_Croft', 'Assets\\Modules\\Alt_Timelines\\Megafauna', 'Assets\\Modules\\Thunderbrd\\Traits']
+differences: 0
+
+=== type collisions between different module leaves ===
+types touched by >1 file: 194
+   97  Assets\Modules\Pepper2000\P2K_CIV4BuildingInfos.xml | Assets\XML\Buildings\zEarthBuildings_CIV4BuildingInfos.xml
+   52  Assets\Modules\FutureBuildings\zDepend_FutureBuildings_CIV4BuildingInfos.xml | Assets\XML\Buildings\Regular_CIV4BuildingInfos.xml
+   13  Assets\Modules\FutureBuildings\zDepend_FutureBuildings_CIV4BuildingInfos.xml | Assets\Modules\Pepper2000\P2K_CIV4BuildingInfos.xml
+   12  Assets\Modules\FutureBuildings\zDepend_FutureBuildings_CIV4BuildingInfos.xml | Assets\Modules\Pepper2000\P2K_CIV4BuildingInfos.xml | Assets\XML\Buildings\zEarthBuildings_CIV4BuildingInfos.xml
+    5  Assets\Modules\FutureBuildings\zDepend_FutureBuildings_CIV4BuildingInfos.xml | Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml
+    5  Assets\Modules\Alt_Timelines\Megafauna\zDepend_Megafauna_CIV4BuildingInfos.xml | Assets\XML\Buildings\Regular_CIV4BuildingInfos.xml
+    5  Assets\Modules\Cultures\zDepend_CIV4BuildingInfos.xml | Assets\XML\Buildings\Regular_CIV4BuildingInfos.xml
+    2  Assets\Modules\Cultures\zDepend_CIV4BuildingInfos.xml | Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml
+    2  Assets\Modules\Alt_Timelines\Megafauna\zDepend_Megafauna_CIV4BuildingInfos.xml | Assets\XML\Buildings\zProviders_CIV4BuildingInfos.xml
+    1  Assets\Modules\Cultures\zDepend_CIV4BuildingInfos.xml | Assets\XML\Buildings\NationalWonders_CIV4BuildingInfos.xml
+
+=== files sitting directly in a directory that has an MLF (never in a leaf) ===
+
+=== key tag value distributions ===
+iMaxGlobalInstances {'<absent>': 4423, '1': 1045}
+iMaxPlayerInstances {'<absent>': 5191, '1': 277}
+iMaxTeamInstances {'<absent>': 5468}
+iExtraPlayerInstances {'<absent>': 5467, '1': 1}
+bNoLimit {'<absent>': 5049, '1': 419}
+bAutoBuild {'<absent>': 5288, '1': 180}
+bGraphicalOnly {'<absent>': 5468}
+iCost {'>0': 4762, '<absent>': 706}
+MapCategoryTypes combos: 32
+ 4351  EARTH
+  180  SOLAR_SYSTEM
+  157  CISLUNAR
+  110  UNIVERSAL
+  108  MILKY_WAY|PLASMA
+   76  MARTIAN
+   60  LUNAR
+   56  HYPERSPACE
+   52  DISTANT
+   47  VENUSIAN
+   35  INTERSTELLAR
+   33  CISLUNAR|JOVIAN|LUNAR|MARTIAN|SOLAR_SYSTEM|TITANIC|VENUSIAN
+   33  CISLUNAR|SOLAR_SYSTEM
+   30  MILKY_WAY
+   27  TITANIC
+   26  PLASMA
+   20  JOVIAN
+   18  GALACTIC
+   12  INTERSTELLAR|PLASMA
+    8  <absent>
+    7  CISLUNAR|DISTANT|EARTH|GALACTIC|HYPERSPACE|INTERSTELLAR|JOVIAN|LUNAR|MARTIAN|MILKY_WAY|PLASMA|SOLAR_SYSTEM|TITANIC|UNIVERSAL|VENUSIAN
+    7  GALACTIC|MILKY_WAY
+    4  INTERSTELLAR|SOLAR_SYSTEM
+    3  CISLUNAR|DISTANT|GALACTIC|HYPERSPACE|JOVIAN|LUNAR|MARTIAN|PLASMA|SOLAR_SYSTEM|TITANIC|UNIVERSAL|VENUSIAN
+    1  CISLUNAR|EARTH|LUNAR
+    1  CISLUNAR|EARTH|JOVIAN|LUNAR|MARTIAN|SOLAR_SYSTEM|TITANIC|VENUSIAN
+    1  CISLUNAR|LUNAR
+    1  MARTIAN|VENUSIAN
+    1  MARTIAN|SOLAR_SYSTEM|TITANIC|VENUSIAN
+    1  GALACTIC|UNIVERSAL
+    1  INTERSTELLAR|MILKY_WAY
+    1  DISTANT|HYPERSPACE|UNIVERSAL
+PrereqTech: {'has': 4924, '<absent>': 544}
+Description absent: 0
+   717  have <SpecialBuildingType>
+   235  have <PrereqReligion>
+   213  have <ReligionType>
+   106  have <StateReligion>
+    29  have <HolyCity>
+    69  have <bNeedStateReligionInCity>
+   193  have <TechTypes>
+    90  have <ConstructCondition>
+    13  have <NewCityFree>
+   196  have <PrereqAmountBuildings>
+  2791  have <PrereqInCityBuildings>
+    96  have <PrereqNotInCityBuildings>
+   960  have <PrereqOrBuildings>
+  1709  have <ReplacementBuildings>
+     0  have <ExtendsBuilding>
+  1555  have <ObsoletesToBuilding>
+   331  have <FreeBuilding>
+     3  have <FreeAreaBuilding>
+     0  have <ProductionContinueBuilding>
+   824  have <MovieDefineTag>
+     6  have <VictoryPrereq>
+     1  have <PrereqGameOption>
+     0  have <NotGameOption>
+   138  have <EnabledCivilizationTypes>
+    65  have <PrereqOrCivics>
+    85  have <PrereqAndCivics>
+     5  have <PrereqCultureLevel>
+   409  have <iPrereqPopulation>
+     5  have <iCitiesPrereq>
+     5  have <iTeamsPrereq>
+     6  have <iLevelPrereq>
+    26  have <PrereqOrHeritage>
+
+=== techs ===
+tech files: ['Assets\\XML\\Technologies\\CIV4TechInfos.xml']
+total: 944
+bDisable: {'<absent>': 824, '1': 120}
+  C2C_ERA_PREHISTORIC      enabled=  98 disabled=   1
+  C2C_ERA_ANCIENT          enabled=  94 disabled=   0
+  C2C_ERA_CLASSICAL        enabled=  59 disabled=   0
+  C2C_ERA_MEDIEVAL         enabled=  54 disabled=   0
+  C2C_ERA_RENAISSANCE      enabled=  59 disabled=   0
+  C2C_ERA_INDUSTRIAL       enabled=  67 disabled=   0
+  C2C_ERA_ATOMIC           enabled= 102 disabled=   0
+  C2C_ERA_INFORMATION      enabled=  79 disabled=   0
+  C2C_ERA_NANOTECH         enabled=  85 disabled=   0
+  C2C_ERA_TRANSHUMAN       enabled=  76 disabled=   0
+  C2C_ERA_GALACTIC         enabled=  51 disabled=  15
+  C2C_ERA_COSMIC           enabled=   0 disabled=  51
+  C2C_ERA_TRANSCENDENT     enabled=   0 disabled=  52
+  C2C_ERA_FUTURE           enabled=   0 disabled=   1
+  other eras: []
+TECH_DUMMY: {'Type': 'TECH_DUMMY', 'Description': 'TXT_KEY_TECH_DUMMY', 'Civilopedia': 'TXT_KEY_TECH_DUMMY_PEDIA', 'Era': 'C2C_ERA_PREHISTORIC', 'bDisable': '1', 'Button': ',Art/Interface/Buttons/Process/Blank.dds,Art/Interface/Buttons/Beyond_the_Sword_Atlas.dds,8,5'}
+tech patches: 0 force: 0
+gridX range: 0 160
+
+=== text ===
+conflicting duplicate tags: 5
+   TXT_KEY_EVENTTRIGGER_TEA [('Assets\\XML\\GameText\\Events_CIV4GameText.xml', '%s1_civ_adjective scouts have found tea.'), ('Assets\\XML\\GameText\\Events_CIV4GameText.xml', '%s1_civ_adjective citizens who are socially advanced have adopted imported %s4_civ_adjective tea as their beverage of choice.')]
+   TXT_KEY_EVENT_WAR_TAXES_2 [('Assets\\XML\\GameText\\Events_CIV4GameText.xml', 'There will be no tax, but we will ask those who can and are willing to protect their country to give what they can.'), ('Assets\\XML\\GameText\\Events_CIV4GameText.xml', 'The %s1_civ_adjective is in total war mode and are taxing their people to the bone.')]
+   TXT_KEY_EVENT_TEA_1 [('Assets\\XML\\GameText\\Events_CIV4GameText.xml', 'This plant smells nice.'), ('Assets\\XML\\GameText\\Events_CIV4GameText.xml', 'The taxes from these sales should boost our coffers nicely, as well as boosting our relations.')]
+   TXT_KEY_EVENT_TRIGGER_TEA_1 [('Assets\\XML\\GameText\\Events_CIV4GameText.xml', 'Our workers have found plants, they call it tea.'), ('Assets\\XML\\GameText\\Events_CIV4GameText.xml', 'Imported %s1_civ_adjective tea has become all the rage amongst our social elite.')]
+   TXT_KEY_HERITAGE_FOLKLORE_DART_FROG [('Assets\\XML\\GameText\\HeritageText.xml', 'Tale, Dart Frog'), ('Assets\\XML\\GameText\\TechHelpText.xml', 'Folklore - Dart Frog')]
+
+parse notes: []
+notes: []

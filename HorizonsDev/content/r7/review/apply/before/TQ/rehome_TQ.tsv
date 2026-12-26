@@ -1,0 +1,5 @@
+type	kind	old_tech	new_tech	why
+UNIT_OUTRIGGER	unit	TECH_SAILING	TECH_HZ_OUTRIGGER_CANOES	The Outrigger IS the subject of Outrigger Canoes (its pedia: an early canoe that could go far and fast). rehome_check.py: column 22 -> 14, EARLIER by 8, nothing stranded; still needs the Canoe Builder and Seafaring for ocean plots. VERDICT: SAFE-EARLIER
+UNIT_HZ_DHOW	unit	TECH_CARTOGRAPHY	TECH_HZ_LATEEN_SAIL	The dhow is the lateen-rigged ship of the Arabian Sea (round-2 unit, its pedia says so). rehome_check.py: column 47 -> 42, EARLIER by 5, nothing stranded. VERDICT: SAFE-EARLIER
+UNIT_CARRACK_MERCHANT	unit	TECH_ASTROLABE	TECH_HZ_FULL_RIGGED_SHIPS	The carrack is the first full-rigged ship. rehome_check.py: column 51 -> 51, the SAME column, nothing stranded. VERDICT: SAFE-SAME
+BUILDING_HZ_CHALLENGER_EXPEDITION	building	TECH_MARINE_BIOLOGY	TECH_HZ_OCEANOGRAPHY	The Challenger expedition 1872-76 is the founding voyage of oceanography (the guide gives it to TQ). rehome_check.py: column 62 -> 63, LATER by 1, nothing stranded (it keeps needing the Marine Biology Lab). VERDICT: SAFE-LATER (nothing stranded)

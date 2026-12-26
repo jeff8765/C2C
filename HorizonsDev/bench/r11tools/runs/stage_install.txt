@@ -1,0 +1,51 @@
+﻿  tech unit: weave output C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r11\weave\out - SWAPPED for the installed round-8 unit
+  tech unit preflight ok (scratch copy): check, apply, apply again, revert; 518 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 501 of them; core file 1106602 -> 1135164 bytes; every prerequisite resolves; revert = original bytes
+  painted pictures of the staged round-8 / round-9 batches: 1686 packed as the art build packs them (stand-ins only where none is painted yet)
+  placeholder texts of the weave: 0 keys installed
+  Python/Contrib/HzGrandeur.py copied
+  Python/Contrib/HzGrandeurData.py copied
+  core patch staging\LG\_work\apply_core_patch_lg.py: apply
+    mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+    Assets/Python/EntryPoints/CvRandomEventInterface.py: patched (existing backup kept)
+    Assets/Python/Screens/Advisors/CvForeignAdvisor.py: patched (existing backup kept)
+    Assets/Python/Screens/Advisors/CvCivicsScreen.py: patched (existing backup kept)
+    Assets/Python/Contrib/HzTapestry.py: patched (pack file, no backup)
+  tech unit: core patch (apply_core_patch_techs.py apply)
+    core tech file patched (1135164 bytes, sha256 6c693afdeff9; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+  font unit: 14 new resource cells and 18 religion / corporation / property cells in GameFont.tga and GameFont_75.tga
+    cell -68: painted glyph of hz_glyph_cedar
+    cell -67: painted glyph of hz_glyph_bitumen
+    cell -66: painted glyph of hz_glyph_cardamom
+    cell -65: painted glyph of hz_glyph_shea
+    cell -64: painted glyph of hz_glyph_alfalfa
+    cell -63: painted glyph of hz_glyph_cowrie
+    cell -62: painted glyph of hz_glyph_herring
+    cell -61: painted glyph of hz_glyph_tamarind
+    cell -60: painted glyph of hz_glyph_lignum_vitae
+    cell -59: painted glyph of hz_glyph_trepang
+    cell -58: painted glyph of hz_glyph_eider
+    cell -57: painted glyph of hz_glyph_sisal
+    cell -56: painted glyph of hz_glyph_carnauba
+    cell -55: painted glyph of hz_glyph_monazite
+    code 8712 (row 9, cell 12): painted glyph of hz_corp_peruzzi (CORPORATION_HZ_PERUZZI, plain)
+    code 8713 (row 9, cell 13): painted star glyph of hz_corp_peruzzi (CORPORATION_HZ_PERUZZI, star)
+    code 8714 (row 9, cell 14): painted glyph of hz_corp_levant_company (CORPORATION_HZ_LEVANT_COMPANY, plain)
+    code 8715 (row 9, cell 15): painted star glyph of hz_corp_levant_company (CORPORATION_HZ_LEVANT_COMPANY, star)
+    code 8716 (row 9, cell 16): painted glyph of hz_corp_canton_cohong (CORPORATION_HZ_CANTON_COHONG, plain)
+    code 8717 (row 9, cell 17): painted star glyph of hz_corp_canton_cohong (CORPORATION_HZ_CANTON_COHONG, star)
+    code 8718 (row 9, cell 18): painted glyph of hz_corp_regie_des_poudres (CORPORATION_HZ_REGIE_DES_POUDRES, plain)
+    code 8719 (row 9, cell 19): painted star glyph of hz_corp_regie_des_poudres (CORPORATION_HZ_REGIE_DES_POUDRES, star)
+    code 8720 (row 9, cell 20): painted glyph of hz_corp_pony_express (CORPORATION_HZ_PONY_EXPRESS, plain)
+    code 8721 (row 9, cell 21): painted star glyph of hz_corp_pony_express (CORPORATION_HZ_PONY_EXPRESS, star)
+    code 8722 (row 9, cell 22): painted glyph of hz_corp_atlantic_telegraph (CORPORATION_HZ_ATLANTIC_TELEGRAPH, plain)
+    code 8723 (row 9, cell 23): painted star glyph of hz_corp_atlantic_telegraph (CORPORATION_HZ_ATLANTIC_TELEGRAPH, star)
+    code 8724 (row 9, cell 24): painted glyph of hz_corp_geostationary_relay (CORPORATION_HZ_GEOSTATIONARY_RELAY, plain)
+    code 8725 (row 10, cell 0): painted star glyph of hz_corp_geostationary_relay (CORPORATION_HZ_GEOSTATIONARY_RELAY, star)
+    code 8726 (row 10, cell 1): painted glyph of hz_corp_asteroid_prospecting (CORPORATION_HZ_ASTEROID_PROSPECTING, plain)
+    code 8727 (row 10, cell 2): painted star glyph of hz_corp_asteroid_prospecting (CORPORATION_HZ_ASTEROID_PROSPECTING, star)
+    code 8728 (row 10, cell 3): painted glyph of hz_corp_cycler_lines (CORPORATION_HZ_CYCLER_LINES, plain)
+    code 8729 (row 10, cell 4): painted star glyph of hz_corp_cycler_lines (CORPORATION_HZ_CYCLER_LINES, star)
+    GameFont.tga: patched (797628 bytes; original kept as GameFont.tga.pre-horizons.bak)
+    GameFont_75.tga: patched (548210 bytes; original kept as GameFont_75.tga.pre-horizons.bak)
+test install: 1697 files (1511 pictures: 1511 painted, 0 stand-ins copied from existing pictures; generated art defines: 572 buildings, 0 resources, 315 splashes - 887 of them with their painted picture); 7 mod files changed (copies kept)
+  tech unit: installed: 944 core technologies + 518 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)

@@ -1,0 +1,108 @@
+
+== prove_stageb_r17 2026-12-19 21:21  sandbox C:\Users\jeffr\Downloads\Caveman2Cosmos\HorizonsDev\content\r17\tools\_stageb\sbx\game  only BCDE
+    sandbox game: 8903 files (HorizonsDev aside); 10643 live files linked
+PASS  no round-17 id exists in art\prod yet (promote writes new files only)
+--- B1 promote --r17: exit 0 (2 lines, 3 s)
+    | round 17 masters: 422 requested pictures; 0 already in art/prod, 350 copied from art/out/r17_*, 72 not painted yet (stand-ins at pack time with --standins)
+    |   not painted: icon:hz_air_ambulance_base icon:hz_ancestral_hall icon:hz_artisans_village icon:hz_asilomar_conference icon:hz_astrogeology_centre icon:hz_canada_gis icon:hz_combat_training_centre icon:hz_cupellation_hearth icon:hz_desktop_publishing_bureau icon:hz_draw_well icon:hz_dream_incubation_
+PASS  promote --r17: 350 of 350 painted masters in the sandbox art\prod
+--- B2 assemble (with round 17): exit 1 (2519 lines, 572 s)
+    |   MISSING art file Art/Interface/Buttons/Horizons/hz_quick_count_centre.dds (referenced in Horizons_FU_CIV4ArtDefines_Building.xml)
+    | re-skins checked against their donors: 18, failing 0
+    | models verified with nifkit: 209, damaged 0
+    | round-8 / round-9 model paths: 61 delivered by the batches, 489 donor models of the game (BR 17, DS 6, DV 18, FA 9, FB 9, FC 24, MA 39, MB 38, MC 38, MD 44, MS 78, MU 52, WA 16, WC 79, WI 22; final/MODEL_SUBSTITUTIONS.txt), 0 missing
+    | art defines 5275, references 5262, art paths 7614, files 7278, unreferenced files 21, problems 72
+    |   unreferenced (first 10): art/terrain/horizons/hz_impr_colony_solar_array/hz_impr_colony_solar_array_band.nif, art/terrain/horizons/hz_impr_colony_solar_array/hz_impr_colony_solar_array_s.nif, art/terrain/horizons/hz_impr_colony_solar_array/hz_impr_colony_solar_array_se.nif, art/terrain/horizons/hz
+    | 
+    | === staging put back to the state before the assembly (end of the assembly): 12 paths (restored DX\notes_DX.md, restored DX\XML\GameText\Modules\Horizons\Horizons_DX_CIV4GameText.xml, restored KX\notes_KX.md, restored KX\XML\GameText\Modules\Horizons\Horizons_KX_CIV4GameText.xml, restored KZ\notes_K
+    |     list: backups\assemble_staging_restore.log - the assembly's generated and re-homed files live only in final/
+    | FAILED: art check (exit 1)
+FAIL  assemble with round 17 exit 0
+    pack: missing renders 72 (round-17 masters not painted yet: 72)
+PASS  final/: the 36 module / text files of the 12 batches, byte for byte (missing none; differ none)
+PASS  final/: a movie define for each of the 96 World and National Wonders, path Art/Movies/Horizons/<id>.dds (lacking none)
+PASS  final/: the 350 painted pictures at the paths the XML names (missing none)
+--- B3 check --deep (round 17 in final): exit 0 (781 lines, 20 s)
+    |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak); = the assembled texture
+    | victories (installed):
+    |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+    |   VICTORY_HZ_GARDEN: 5 threshold buildings
+    |   VICTORY_HZ_CONCORD: 5 threshold buildings
+    |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+    plan: 8214 files {'same': 7827, 'CHANGE': 1, 'new': 386}
+    final/ against the game: 386 new, 1 changed; round-17 files: 387
+PASS  check --deep exit 0; every new / changed file of final/ is a round-17 file or the shared movie define file (0 other)
+--- C1 install: exit 1 (5 lines, 10 s)
+    | tech unit preflight ok (scratch copy): check, apply, apply again, revert; 661 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 580 of them; core file 1106602 -> 1138231 bytes; every prerequisite resolves; revert = original bytes
+    | engine unit: rebuilt21 in use now (sha1 78540b57f794); round 10 will use rebuilt21 (present in engine/dll)
+    | engine unit (round 12 Act I): rebuilt21 in use now (sha1 78540b57f794); Act I will use rebuilt21 (present)
+    | round 12: final/ carries KA KB KT KS KE KP KX VK VL JK (acts I,II,III); installed now: KA KB KT KS KE KP KX VK VL JK
+    | install REFUSED: round-13 batches DM are installed but final/ does not carry them - remove them first (python tools/integrate.py remove DM) or assemble with their act. Nothing was changed.
+FAIL  install exit 0
+FAIL  installed: the 36 module / text files of the 12 batches, byte for byte (missing Horizons_FP_CIV4ArtDefines_Building.xml Horizons_FP_CIV4BuildingInfos.xml Horizons_FP_CIV4GameText.xml; differ none)
+FAIL  installed: a movie define for each of the 96 World and National Wonders, path Art/Movies/Horizons/<id>.dds (lacking ART_DEF_MOVIE_HZ_KEBARA_CAVE ART_DEF_MOVIE_HZ_SWEET_TRACK ART_DEF_MOVIE_HZ_GROTTE_DES_PIGEONS)
+FAIL  installed: the 350 painted pictures at the paths the XML names (missing hz_howiesons_poort hz_international_ice_patrol hz_dikasterion hz_tres_riches_heures)
+--- C2 check --deep: exit 0 (781 lines, 19 s)
+    | game fonts (resource glyph cells):
+    |   GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak); = the assembled texture
+    |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak); = the assembled texture
+    | victories (installed):
+    |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+    |   VICTORY_HZ_GARDEN: 5 threshold buildings
+    |   VICTORY_HZ_CONCORD: 5 threshold buildings
+    |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+PASS  check --deep exit 0, no "!!!"
+--- C3 install again: exit 1 (5 lines, 10 s)
+    | engine unit: rebuilt21 in use now (sha1 78540b57f794); round 10 will use rebuilt21 (present in engine/dll)
+    | engine unit (round 12 Act I): rebuilt21 in use now (sha1 78540b57f794); Act I will use rebuilt21 (present)
+    | round 12: final/ carries KA KB KT KS KE KP KX VK VL JK (acts I,II,III); installed now: KA KB KT KS KE KP KX VK VL JK
+    | install REFUSED: round-13 batches DM are installed but final/ does not carry them - remove them first (python tools/integrate.py remove DM) or assemble with their act. Nothing was changed.
+FAIL  install again: 0 files
+--- C4 remove FP alone: exit 0 (2 lines, 7 s)
+    | removed 0 files of batches FP (start a new game afterwards)
+    | NOTE: saves made while round 17 was installed hold round-17 building Types and CANNOT be loaded after this removal. Saves from before the round-17 install and new games are fine.
+FAIL  remove one round-17 batch alone: REFUSED
+--- C5 remove SW (round 16) while round 17 stays: exit 1 (4 lines, 0 s)
+    |   python tools/integrate.py engine use rebuilt18
+    |   python tools/integrate.py remove SL SM
+    | then the rest. Nothing was changed.
+FAIL  remove a round-16 batch while round 17 is installed: REFUSED
+--- C6 remove the 12: exit 0 (2 lines, 7 s)
+    | removed 0 files of batches FP FQ FH FL FM FR FI FT FU FO FS FG (start a new game afterwards)
+    | NOTE: saves made while round 17 was installed hold round-17 building Types and CANNOT be loaded after this removal. Saves from before the round-17 install and new games are fine.
+PASS  remove the 12: exit 0, the save note printed
+    fingerprint: added 0, removed 0, changed 0, unchanged 8903; allowed records: 0
+PASS  fingerprint after install + remove = the start, byte for byte (records aside)
+--- D1 test_stage install --r17-unit: exit 0 (2 lines, 8 s)
+    |   painted pictures of the staged round-8 / round-9 batches: 350 packed as the art build packs them (stand-ins only where none is painted yet)
+    | test install: 439 files (402 pictures: 350 painted, 52 stand-ins copied from existing pictures; generated art defines: 0 buildings, 0 resources, 96 splashes - 76 of them with their painted picture); 0 mod files changed (copies kept)
+PASS  test_stage install --r17-unit exit 0
+PASS  stage: the 36 module / text files of the 12 batches, byte for byte (missing none; differ none)
+FAIL  stage: a movie define for each of the 96 World and National Wonders, path Art/Movies/Horizons/<id>.dds (lacking ART_DEF_MOVIE_HZ_KEBARA_CAVE ART_DEF_MOVIE_HZ_SWEET_TRACK ART_DEF_MOVIE_HZ_GROTTE_DES_PIGEONS)
+PASS  stage: the 350 painted pictures at the paths the XML names (missing none)
+--- D2 test_stage status: exit 0 (3 lines, 0 s)
+    | batches: FP FQ FH FL FM FR FI FT FU FO FS FG
+    | state: complete
+    | files created: 439 (still present: 439)
+PASS  test_stage status exit 0
+--- D3 test_stage remove: exit 0 (1 lines, 3 s)
+    | test install removed: 439 files, 0 empty art folders, 0 changed mod files checked
+PASS  test_stage remove exit 0
+    fingerprint: added 0, removed 0, changed 0, unchanged 8903; allowed records: 0
+PASS  fingerprint = before the stage
+PASS  the 10643 live files the sandbox links to: unchanged (size + time stamp)
+--- E2 fp17_live after_proof: exit 0 | pyc under Assets/Python: 0 []
+after_proof against fp_before_r17.json (LIVE: Assets + PrivateMaps): 0 changed, 0 added, 0 removed (of 10433 / 10433)
+PASS  the live game = its fingerprint before round 17 (Assets + PrivateMaps)
+
+FAILED 9 (26 checks)
+  FAIL assemble with round 17 exit 0
+  FAIL install exit 0
+  FAIL installed: the 36 module / text files of the 12 batches, byte for byte (missing Horizons_FP_CIV4ArtDefines_Building.xml Horizons_FP_CIV4BuildingInfos.xml Horizons_FP_CIV4GameText.xml; differ none)
+  FAIL installed: a movie define for each of the 96 World and National Wonders, path Art/Movies/Horizons/<id>.dds (lacking ART_DEF_MOVIE_HZ_KEBARA_CAVE ART_DEF_MOVIE_HZ_SWEET_TRACK ART_DEF_MOVIE_HZ_GROTTE_DES_PIGEONS)
+  FAIL installed: the 350 painted pictures at the paths the XML names (missing hz_howiesons_poort hz_international_ice_patrol hz_dikasterion hz_tres_riches_heures)
+  FAIL install again: 0 files
+  FAIL remove one round-17 batch alone: REFUSED
+  FAIL remove a round-16 batch while round 17 is installed: REFUSED
+  FAIL stage: a movie define for each of the 96 World and National Wonders, path Art/Movies/Horizons/<id>.dds (lacking ART_DEF_MOVIE_HZ_KEBARA_CAVE ART_DEF_MOVIE_HZ_SWEET_TRACK ART_DEF_MOVIE_HZ_GROTTE_DES_PIGEONS)
+rc=1

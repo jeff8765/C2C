@@ -1,0 +1,18 @@
+--- base/Assets/XML/GameInfo/CIV4GameOptionInfos.xml
++++ pkg/Assets/XML/GameInfo/CIV4GameOptionInfos.xml
+@@ -436,4 +436,11 @@
+             <bVisible>1</bVisible>
+         </GameOptionInfo>
++        <GameOptionInfo>
++            <Type>GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS</Type>
++            <Description>TXT_KEY_GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS</Description>
++            <Help>TXT_KEY_GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS_HELP</Help>
++            <bDefault>0</bDefault>
++            <bVisible>1</bVisible>
++        </GameOptionInfo>
+         <!-- Animal -->
+         <GameOptionInfo>
+@@ -763,2 +770,3 @@
+ 
+ </Civ4GameOptionInfos>
++

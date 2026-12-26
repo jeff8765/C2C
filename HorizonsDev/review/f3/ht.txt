@@ -1,0 +1,275 @@
+===== BUILDING_HZ_SEAPLANE_BASE
+   ConstructSound = AS2D_BUILD_AIRFIELD
+   PrereqTech = TECH_NAVAL_FLIGHT
+   bWater = 1
+   Bonus = BONUS_AIRCRAFT
+   PrereqOrBuildings = {BuildingType:BUILDING_PORT, BuildingType:BUILDING_COMMERCIAL_PORT, BuildingType:BUILDING_INTERNATIONAL_PORT, BuildingType:BUILDING_OCEAN_ADMINISTRATION}
+   ObsoleteTech = TECH_HYPERSONIC_FLIGHT
+   iCost = 990
+   UnitProductionModifiers = {UnitProductionModifier:{UnitType:UNIT_SEAPLANE, iProductionModifier:10}}
+   iDCMAirbombMission = 2
+   iAirUnitCapacity = 2
+   iPower = 2
+  STRAT: Lets a coastal city hold more air units and builds seaplanes faster. Useful in ports that have no airport yet; it becomes obsolete with Hypersonic Flight.
+===== BUILDING_HZ_AIRSHIP_MOORING_MAST
+   ConstructSound = AS2D_BUILD_EARLY_AIRPORT
+   PrereqTech = TECH_ZEPPELINS
+   Bonus = BONUS_STEEL_WARES
+   PrereqBonuses = {Bonus:BONUS_HYDROGEN}
+   ObsoleteTech = TECH_HYPERSONIC_FLIGHT
+   iCost = 990
+   UnitProductionModifiers = {UnitProductionModifier:{UnitType:UNIT_AIRSHIP, iProductionModifier:10}}
+   iTradeRouteModifier = 5
+  STRAT: A cheap way to add a little to the city's trade route income and to build airships faster. It becomes obsolete with Hypersonic Flight.
+===== BUILDING_HZ_SUBMARINE_PEN
+   ConstructSound = AS2D_BUILD_DRYDOCK
+   PrereqTech = TECH_SUBMARINE_WARFARE
+   bWater = 1
+   Bonus = BONUS_CEMENT
+   PrereqBonuses = {Bonus:BONUS_STEEL_WARES}
+   PrereqOrBuildings = {BuildingType:BUILDING_DRYDOCK, BuildingType:BUILDING_NAVAL_YARD}
+   iCost = 1030
+   UnitCombatFreeExperiences = {UnitCombatFreeExperience:{UnitCombatType:UNITCOMBAT_SUBMARINE, iExperience:2}}
+   iDCMAirbombMission = 3
+   iAirModifier = -10
+   iPower = 4
+  STRAT: Submarines built in the city start with extra experience, and the bombproof pens reduce the damage air raids do to the city. Build it in the dockyard ports that will supply your submarine fleet.
+===== BUILDING_HZ_HYDROPHONE_STATION
+   ConstructSound = AS2D_BUILD_RADAR_TOWER_STATION
+   PrereqTech = TECH_SONAR
+   bWater = 1
+   bPrereqPower = 1
+   PrereqBonuses = {Bonus:BONUS_COPPER_WIRES, Bonus:BONUS_FIBER_OPTIC_CABLES}
+   PrereqInCityBuildings = {BuildingType:BUILDING_HARBORMASTERS_OFFICE}
+   iCost = 1130
+   CommerceChanges = {iCommerce:-2, iCommerce:0, iCommerce:0, iCommerce:3}
+   iDCMAirbombMission = 2
+   iEspionageDefense = 4
+   iPower = 2
+  STRAT: Adds a little espionage and makes the city harder for enemy spies to work in, at a small cost in gold. Build one in each coastal city if you plan to construct the SOSUS Listening Network, which needs several and improves them all.
+===== BUILDING_HZ_TABULATING_BUREAU
+   PrereqTech = TECH_EARLY_COMPUTING
+   bPrereqPower = 1
+   Bonus = BONUS_PUNCH_CARDS
+   PrereqInCityBuildings = {BuildingType:BUILDING_MODERN_OFFICES}
+   ObsoleteTech = TECH_DIGITIZATION
+   iCost = 1130
+   CommerceChanges = {iCommerce:0, iCommerce:2}
+   iMaintenanceModifier = -5
+  STRAT: Lowers the city's maintenance costs and adds a little research. It needs punch cards, Modern Offices and electric power, and pays best in large, costly cities until Digitization makes it obsolete.
+===== BUILDING_HZ_ZEPPELIN_WORKS
+   ConstructSound = AS2D_BUILD_EARLY_AIRPORT
+   PrereqTech = TECH_ZEPPELINS
+   iPrereqPopulation = 7
+   bWater = 1
+   Bonus = BONUS_HYDROGEN
+   PrereqInCityBuildings = {BuildingType:BUILDING_FACTORY}
+   iCost = 5940
+   CommerceChanges = {iCommerce:0, iCommerce:0, iCommerce:4}
+   SpecialistCounts = {SpecialistCount:{SpecialistType:SPECIALIST_ENGINEER, iSpecialistCount:2}}
+   GreatPeopleUnitType = UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange = 2
+   UnitProductionModifiers = {UnitProductionModifier:{UnitType:UNIT_AIRSHIP, iProductionModifier:10}}
+   iTradeRoutes = 1
+   iTradeRouteModifier = 25
+   Properties = {Property:{PropertyType:PROPERTY_FLAMMABILITY, iPropertyValue:20}}
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_TOURISM, iAmountPerTurn:6}}
+  STRAT: The first airline: it opens an extra trade route in its city, makes all of that city's trade routes more profitable and speeds the building of airships. Build it in a waterside factory city once you have hydrogen, and mind the added risk of fire.
+===== BUILDING_HZ_CRADLE_OF_NAVAL_AVIATION
+   ConstructSound = AS2D_BUILD_NAVAL_ACADEMY
+   PrereqTech = TECH_NAVAL_FLIGHT
+   iPrereqPopulation = 7
+   bWater = 1
+   iMinAreaSize = 10
+   Bonus = BONUS_AIRCRAFT
+   PrereqInCityBuildings = {BuildingType:BUILDING_NAVAL_ACADEMY}
+   iCost = 5940
+   GreatPeopleUnitType = UNIT_GREAT_ADMIRAL
+   iGreatPeopleRateChange = 2
+   DomainFreeExperiences = {DomainFreeExperience:{DomainType:DOMAIN_SEA, iExperience:2}, DomainFreeExperience:{DomainType:DOMAIN_AIR, iExperience:3}}
+   UnitProductionModifiers = {UnitProductionModifier:{UnitType:UNIT_SEAPLANE, iProductionModifier:10}, UnitProductionModifier:{UnitType:UNIT_EARLY_CARRIER, iProductionModifier:10}, UnitProductionModifier:{UnitType:UNIT_CARRIER, iProductionModifier:10}, UnitProductionModifier:{UnitType:UNIT_NUCLEAR_CARRIER, iProductionModifier:10}}
+   iPower = 8
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_EDUCATION, iAmountPerTurn:10}}
+  STRAT: Air and sea units trained in this coastal city start with extra experience, and seaplanes and aircraft carriers are built faster. Build it in the Naval Academy port where you mean to raise your carrier groups.
+===== BUILDING_HZ_KEROMAN_SUBMARINE_BASE
+   ConstructSound = AS2D_BUILD_DRYDOCK_NEW
+   PrereqTech = TECH_SUBMARINE_WARFARE
+   iPrereqPopulation = 7
+   bWater = 1
+   iMinAreaSize = 10
+   Bonus = BONUS_CEMENT
+   PrereqBonuses = {Bonus:BONUS_STEEL_WARES}
+   PrereqInCityBuildings = {BuildingType:BUILDING_HZ_SUBMARINE_PEN}
+   ObsoleteTech = TECH_FUSION
+   iCost = 6180
+   CommerceChanges = {iCommerce:0, iCommerce:0, iCommerce:2}
+   GreatPeopleUnitType = UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange = 2
+   UnitCombatFreeExperiences = {UnitCombatFreeExperience:{UnitCombatType:UNITCOMBAT_SUBMARINE, iExperience:4}}
+   UnitProductionModifiers = {UnitProductionModifier:{UnitType:UNIT_SUBMARINE, iProductionModifier:10}, UnitProductionModifier:{UnitType:UNIT_UBOAT, iProductionModifier:10}, UnitProductionModifier:{UnitType:UNIT_ATTACK_SUBMARINE, iProductionModifier:10}, UnitProductionModifier:{UnitType:UNIT_NUCLEAR_SUBMARINE, iProductionModifier:10}, UnitProductionModifier:{UnitType:UNIT_STEALTH_SUBMARINE, iProductionModifier:10}, UnitProductionModifier:{UnitType:UNIT_UNMANNED_SUBMARINE, iProductionModifier:10}}
+   HealUnitCombatTypes = {HealUnitCombatType:{UnitCombatType:UNITCOMBAT_HEALS_AS_NAVAL, iHeal:10}}
+   iAirModifier = -25
+   iPower = 8
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_TOURISM, iAmountPerTurn:2}}
+  STRAT: Submarines are built faster and start with extra experience here, ships in port are repaired quickly and air raids do far less damage to the city. Build it in the Submarine Pen port that will base your undersea fleet; it becomes obsolete with Fusion.
+===== BUILDING_HZ_SOSUS_NETWORK
+   ConstructSound = AS2D_BUILD_INTELLIGENCE_AGENCY
+   PrereqTech = TECH_SONAR
+   bWater = 1
+   iMinAreaSize = 10
+   bPrereqPower = 1
+   PrereqInCityBuildings = {BuildingType:BUILDING_HZ_HYDROPHONE_STATION}
+   PrereqAmountBuildings = {PrereqBuilding:{BuildingType:BUILDING_HZ_HYDROPHONE_STATION, iNumBuildingNeeded:3}}
+   iCost = 6780
+   CommerceChanges = {iCommerce:0, iCommerce:0, iCommerce:0, iCommerce:12}
+   GlobalBuildingExtraCommerces = {BuildingExtraCommerce:{BuildingType:BUILDING_HZ_HYDROPHONE_STATION, CommerceChanges:{iCommerce:0, iCommerce:0, iCommerce:0, iCommerce:3}}}
+   GreatPeopleUnitType = UNIT_GREAT_SPY
+   iGreatPeopleRateChange = 2
+   FreePromoTypes = {FreePromoType:{PromotionType:PROMOTION_SONAR}}
+   iPower = 6
+  STRAT: Adds espionage in its city and from every Hydrophone Station you own, and ships built here start with the Sonar promotion. Worth building once several of your coastal cities have Hydrophone Stations.
+===== BUILDING_HZ_BLETCHLEY_PARK
+   ConstructSound = AS2D_BUILD_INTELLIGENCE_AGENCY
+   PrereqTech = TECH_EARLY_COMPUTING
+   iPrereqPopulation = 7
+   bPrereqPower = 1
+   PrereqInCityBuildings = {BuildingType:BUILDING_CRYPTOLOGY_CENTER}
+   iCost = 6780
+   CommerceChanges = {iCommerce:-10, iCommerce:8, iCommerce:0, iCommerce:15}
+   CommerceModifiers = {iCommerce:0, iCommerce:0, iCommerce:0, iCommerce:25}
+   FreeSpecialistCounts = {FreeSpecialistCount:{SpecialistType:SPECIALIST_SPY, iFreeSpecialistCount:1}, FreeSpecialistCount:{SpecialistType:SPECIALIST_SCIENTIST, iFreeSpecialistCount:1}}
+   GreatPeopleUnitType = UNIT_GREAT_SPY
+   iGreatPeopleRateChange = 2
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_TOURISM, iAmountPerTurn:4}}
+  STRAT: Adds espionage and research, raises all espionage produced in the city and brings a free spy and a free scientist. Build it in a powered city with a Cryptology Center when you want to out-spy your rivals.
+===== BUILDING_HZ_KITTY_HAWK
+   ConstructSound = AS2D_BUILD_EARLY_AIRPORT
+   PrereqTech = TECH_FLIGHT
+   iPrereqPopulation = 3
+   PrereqOrBuildings = {BuildingType:BUILDING_BICYCLE_SHOP, BuildingType:BUILDING_MANUFACTURING_DISTRICT}
+   iCost = 5700
+   CommerceChanges = {iCommerce:0, iCommerce:10, iCommerce:4}
+   TechCommerceChanges = {TechCommerceChange:{TechType:TECH_AVIATION, CommercePercents:{iCommercePercent:0, iCommercePercent:700}}, TechCommerceChange:{TechType:TECH_ADVANCED_AVIATION, CommercePercents:{iCommercePercent:0, iCommercePercent:700}}, TechCommerceChange:{TechType:TECH_JET_PROPULSION, CommercePercents:{iCommercePercent:0, iCommercePercent:700}}, TechCommerceChange:{TechType:TECH_SUPERSONIC_FLIGHT, CommercePercents:{iCommercePercent:0, iCommercePercent:700}}}
+   FreeSpecialistCounts = {FreeSpecialistCount:{SpecialistType:SPECIALIST_ENGINEER, iFreeSpecialistCount:2}}
+   GreatPeopleUnitType = UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange = 2
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_TOURISM, iAmountPerTurn:6}}
+  STRAT: Gives research that grows as you discover the later flight technologies, together with free engineers. It needs only a Bicycle Shop, so build it early in a small city that wants production and Great Engineers.
+===== BUILDING_HZ_MOUNT_WILSON
+   ConstructSound = AS2D_BUILD_OBSERVATORY
+   PrereqTech = TECH_COSMOLOGY
+   iPrereqPopulation = 7
+   PrereqOrTerrain = {PrereqTerrain:{TerrainType:TERRAIN_PEAK, bPrereqTerrain:1}}
+   PrereqInCityBuildings = {BuildingType:BUILDING_OBSERVATORY}
+   ReplacementBuildings = {BuildingType:BUILDING_POLLUTION_BLACKENED_SKIES}
+   iCost = 6180
+   CommerceChanges = {iCommerce:-10, iCommerce:16, iCommerce:3}
+   GlobalBuildingExtraCommerces = {BuildingExtraCommerce:{BuildingType:BUILDING_OBSERVATORY, CommerceChanges:{iCommerce:0, iCommerce:2}}}
+   SpecialistCounts = {SpecialistCount:{SpecialistType:SPECIALIST_SCIENTIST, iSpecialistCount:2}}
+   GreatPeopleUnitType = UNIT_SCIENTIST
+   iGreatPeopleRateChange = 2
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_EDUCATION, iAmountPerTurn:10}, PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_TOURISM, iAmountPerTurn:3}}
+  STRAT: A strong source of research and scientist slots that also adds research to every Observatory you own. It needs an Observatory and a mountain peak near the city, and it stops working if pollution blackens the city's skies.
+===== BUILDING_HZ_BRETTON_WOODS
+   ConstructSound = AS2D_BUILD_BANK
+   PrereqTech = TECH_APPLIED_ECONOMICS
+   iPrereqPopulation = 7
+   PrereqInCityBuildings = {BuildingType:BUILDING_HOTEL}
+   PrereqAmountBuildings = {PrereqBuilding:{BuildingType:BUILDING_BANK, iNumBuildingNeeded:4}}
+   iCost = 6480
+   CommerceChanges = {iCommerce:8}
+   SpecialistCounts = {SpecialistCount:{SpecialistType:SPECIALIST_MERCHANT, iSpecialistCount:2}}
+   GreatPeopleUnitType = UNIT_MERCHANT
+   iGreatPeopleRateChange = 2
+   iGlobalTradeRoutes = 1
+  STRAT: Every one of your cities gains an extra trade route, and the host city earns gold and room for merchants. Build it in a city with a Hotel once you own enough Banks; the more cities you have, the more it is worth.
+===== BUILDING_HZ_HABER_BOSCH_WORKS
+   ConstructSound = AS2D_BUILD_FACTORY
+   PrereqTech = TECH_AGRICHEMICALS
+   iPrereqPopulation = 7
+   bPrereqPower = 1
+   Bonus = BONUS_HYDROGEN
+   PrereqInCityBuildings = {BuildingType:BUILDING_FACTORY}
+   PrereqOrBuildings = {BuildingType:BUILDING_FERTILIZER_PLANT, BuildingType:BUILDING_MATERIALS_CONGLOMERATE}
+   iCost = 6480
+   iHealth = -2
+   GlobalYieldModifiers = {iYield:5}
+   GreatPeopleUnitType = UNIT_SCIENTIST
+   iGreatPeopleRateChange = 2
+   Properties = {Property:{PropertyType:PROPERTY_FLAMMABILITY, iPropertyValue:15}}
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_AIR_POLLUTION, iAmountPerTurn:10}, PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_WATER_POLLUTION, iAmountPerTurn:15}}
+  STRAT: Raises food output in every one of your cities, at the price of pollution, fire risk and poorer health in the city that hosts it. Build it in a powered industrial city with a Fertilizer Plant as soon as your empire is large enough to profit.
+===== BUILDING_HZ_CHAIN_HOME
+   ConstructSound = AS2D_BUILD_RADAR_TOWER_STATION
+   PrereqTech = TECH_RADAR
+   bWater = 1
+   iMinAreaSize = 10
+   bPrereqPower = 1
+   Bonus = BONUS_STEEL_WARES
+   PrereqInCityBuildings = {BuildingType:BUILDING_RADAR_STATION}
+   iCost = 7080
+   GreatPeopleUnitType = UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange = 2
+   FreeBuilding = BUILDING_RADAR_STATION
+   iPower = 8
+  STRAT: Places a free Radar Station in every one of your cities, blunting enemy air raids across the whole empire. Build it in a powered coastal city that already has a Radar Station, before your rivals field bombers in strength.
+===== BUILDING_HZ_ARECIBO
+   ConstructSound = AS2D_BUILD_OBSERVATORY
+   PrereqTech = TECH_RADIO_ASTRONOMY
+   iPrereqPopulation = 7
+   bPrereqPower = 1
+   Bonus = BONUS_ALUMINUM_WARES
+   PrereqOrTerrain = {PrereqTerrain:{TerrainType:TERRAIN_HILL, bPrereqTerrain:1}, PrereqTerrain:{TerrainType:TERRAIN_PEAK, bPrereqTerrain:1}}
+   PrereqInCityBuildings = {BuildingType:BUILDING_LABORATORY}
+   iCost = 7680
+   CommerceChanges = {iCommerce:0, iCommerce:12}
+   TechCommerceChanges = {TechCommerceChange:{TechType:TECH_PLANETARY_EXPLORATION, CommercePercents:{iCommercePercent:0, iCommercePercent:800}}, TechCommerceChange:{TechType:TECH_EXOPLANET_DISCOVERY, CommercePercents:{iCommercePercent:0, iCommercePercent:800}}, TechCommerceChange:{TechType:TECH_ASTEROID_BELT_PROBES, CommercePercents:{iCommercePercent:0, iCommercePercent:800}}}
+   SpecialistCounts = {SpecialistCount:{SpecialistType:SPECIALIST_SCIENTIST, iSpecialistCount:2}}
+   GreatPeopleUnitType = UNIT_SCIENTIST
+   iGreatPeopleRateChange = 2
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_EDUCATION, iAmountPerTurn:8}, PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_TOURISM, iAmountPerTurn:3}}
+  STRAT: A research wonder that grows stronger as you discover planetary exploration, exoplanets and asteroid probes, with extra room for scientists. Build it in a powered hill city that already has a Laboratory.
+===== BUILDING_HZ_VEHICLE_ASSEMBLY_BUILDING
+   ConstructSound = AS2D_BUILD_DEEP_SPACE_RESEARCH
+   PrereqTech = TECH_LUNAR_EXPLORATION
+   bPrereqPower = 1
+   Bonus = BONUS_STEEL_WARES
+   PrereqInCityBuildings = {BuildingType:BUILDING_EFFECT_LAUNCH_SITE}
+   iCost = 9630
+   CommerceChanges = {iCommerce:0, iCommerce:6, iCommerce:4}
+   SpecialistCounts = {SpecialistCount:{SpecialistType:SPECIALIST_ENGINEER, iSpecialistCount:3}}
+   GreatPeopleUnitType = UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange = 2
+   UnitProductionModifiers = {UnitProductionModifier:{UnitType:UNIT_SATELLITE, iProductionModifier:10}, UnitProductionModifier:{UnitType:UNIT_LUNAR_ROVER, iProductionModifier:10}, UnitProductionModifier:{UnitType:UNIT_SPACE_SHUTTLE, iProductionModifier:10}, UnitProductionModifier:{UnitType:UNIT_PLANET_PROBE, iProductionModifier:10}, UnitProductionModifier:{UnitType:UNIT_SOLARSAIL_WORKER, iProductionModifier:10}}
+   iSpaceProductionModifier = 25
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_TOURISM, iAmountPerTurn:6}}
+  STRAT: Speeds the building of satellites, rovers, shuttles, probes and spaceship parts in its city and makes room for more engineers. Build it in the powered city where your space programme launches; it needs a Launch Site, which the National Aerospace Agency provides.
+===== BUILDING_HZ_HOMEBREW_COMPUTER_CLUB
+   ConstructSound = AS2D_BUILD_COMPUTER_NETWORK
+   PrereqTech = TECH_PERSONAL_COMPUTERS
+   iPrereqPopulation = 7
+   bPrereqPower = 1
+   Bonus = BONUS_MICROCHIPS
+   PrereqOrBuildings = {BuildingType:BUILDING_ELECTRONICS_STORE, BuildingType:BUILDING_HYPERMARKET}
+   iCost = 8460
+   CommerceChanges = {iCommerce:5, iCommerce:10}
+   FreeSpecialistCounts = {FreeSpecialistCount:{SpecialistType:SPECIALIST_ENGINEER, iFreeSpecialistCount:1}}
+   GreatPeopleUnitType = UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange = 2
+   ExtraFreeBonuses = {ExtraFreeBonus:{FreeBonus:BONUS_COMPUTERS, iNumFreeBonuses:1}}
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_EDUCATION, iAmountPerTurn:5}}
+  STRAT: Supplies the Computers resource and gives gold, research and a free engineer in its city. Build it as soon as you have microchips, to open up everything that needs computers and to gather Great Engineer points.
+===== BUILDING_HZ_GUIDE_MICHELIN
+   ConstructSound = AS2D_BUILD_HOTEL
+   PrereqTech = TECH_GASTRONOMY
+   iPrereqPopulation = 7
+   Bonus = BONUS_TIRES
+   PrereqOrBuildings = {BuildingType:BUILDING_CITY_BISTRO, BuildingType:BUILDING_UNIVERSAL_RESTAURANT}
+   iCost = 8070
+   CommerceChanges = {iCommerce:0, iCommerce:0, iCommerce:6}
+   GlobalBuildingExtraCommerces = {BuildingExtraCommerce:{BuildingType:BUILDING_CITY_BISTRO, CommerceChanges:{iCommerce:2}}, BuildingExtraCommerce:{BuildingType:BUILDING_UNIVERSAL_RESTAURANT, CommerceChanges:{iCommerce:2}}, BuildingExtraCommerce:{BuildingType:BUILDING_HOTEL, CommerceChanges:{iCommerce:2}}}
+   BuildingHappinessChanges = {BuildingHappinessChange:{BuildingType:BUILDING_CITY_BISTRO, iHappinessChange:1}, BuildingHappinessChange:{BuildingType:BUILDING_UNIVERSAL_RESTAURANT, iHappinessChange:1}}
+   GreatPeopleUnitType = UNIT_MERCHANT
+   iGreatPeopleRateChange = 2
+   PropertyManipulators = {PropertySource:{PropertySourceType:PROPERTYSOURCE_CONSTANT, PropertyType:PROPERTY_TOURISM, iAmountPerTurn:8}}
+  STRAT: Makes every City Bistro and Universal Restaurant you own a source of happiness and extra gold, adds gold to your Hotels and draws tourists to its home city. Best for a large empire that already has restaurants and hotels in most cities.

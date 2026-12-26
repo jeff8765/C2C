@@ -1,0 +1,11 @@
+--- base/Assets/Config/init.xml
++++ pkg/Assets/Config/init.xml
+@@ -105,6 +105,8 @@
+ 	<load mod="InitMilitaryPromos"/>
+ 	<load mod="NaturalWonders"/>
++	<load mod="MultipleImprovements"/>
+ 	<load mod="GreatPersonBornDisplay"/>
+ 	<event type="kbdEvent" module="ParallelMapsInput" function="handleInput"/>
+ 	<events module="WoodlandCycle"/>
+ </bug>
++

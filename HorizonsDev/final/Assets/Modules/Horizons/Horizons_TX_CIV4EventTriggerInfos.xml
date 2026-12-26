@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons module, batch TX (round 7 Tapestry): two one-time questions for a game that began before round 7. THE OLD BOOKS: asked once per player whose team owns technologies without their new prerequisites - a catch-up for the technologies round 7 wove into the tree. THE PROSPECTORS: asked once per game, to a human player, while most of the new map resources have no copy on the map. Neither has a technology or building condition here; the tests are Python: Contrib/HzTapestry.py via the hzTapestry* wrappers in CvRandomEventInterface.py (HorizonsDev/staging/TX/_work/apply_core_patch_tx.py). -->
+<Civ4EventTriggerInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4EventSchema.xml">
+	<EventTriggerInfos>
+		<EventTriggerInfo>
+			<Type>EVENTTRIGGER_HZ_OLD_BOOKS</Type>
+			<TriggerTexts>
+				<TriggerText>
+					<Text>TXT_KEY_EVENT_TRIGGER_HZ_OLD_BOOKS_1</Text>
+					<Era>NONE</Era>
+				</TriggerText>
+			</TriggerTexts>
+			<iPercentGamesActive>100</iPercentGamesActive>
+			<iWeight>-1</iWeight>
+			<Events>
+				<Event>EVENT_HZ_OLD_BOOKS_1</Event>
+				<Event>EVENT_HZ_OLD_BOOKS_2</Event>
+			</Events>
+			<bRecurring>0</bRecurring>
+			<bShowPlot>0</bShowPlot>
+			<PythonCanDo>hzTapestryCanOldBooks</PythonCanDo>
+		</EventTriggerInfo>
+		<EventTriggerInfo>
+			<Type>EVENTTRIGGER_HZ_PROSPECTORS</Type>
+			<TriggerTexts>
+				<TriggerText>
+					<Text>TXT_KEY_EVENT_TRIGGER_HZ_PROSPECTORS_1</Text>
+					<Era>NONE</Era>
+				</TriggerText>
+			</TriggerTexts>
+			<iPercentGamesActive>100</iPercentGamesActive>
+			<iWeight>-1</iWeight>
+			<Events>
+				<Event>EVENT_HZ_PROSPECTORS_1</Event>
+				<Event>EVENT_HZ_PROSPECTORS_2</Event>
+			</Events>
+			<bRecurring>0</bRecurring>
+			<bGlobal>1</bGlobal>
+			<bShowPlot>0</bShowPlot>
+			<PythonCanDo>hzTapestryCanProspect</PythonCanDo>
+		</EventTriggerInfo>
+	</EventTriggerInfos>
+</Civ4EventTriggerInfos>

@@ -1,0 +1,106 @@
+after_r16.json: 10429 entries (LIVE: Assets + PrivateMaps); against after_p152.json (size:mtime): added 94, removed 0, changed 5
+bytes against the snapshot before the install: Assets added 94, removed 0, changed 3; PrivateMaps differ 0
+time-only (same bytes, other time stamp): HzAtlas.py, HzTapestry.py
+the unit: 94 files added to final\Assets at Stage B, 3 changed by design
+
+ADDED (94):
+  + art/event_images/horizons/hz_sw_ev_beam.dds
+  + art/event_images/horizons/hz_sw_ev_fields.dds
+  + art/event_images/horizons/hz_sw_ev_glitter.dds
+  + art/event_images/horizons/hz_sw_ev_mirrors.dds
+  + art/event_images/horizons/hz_sw_ev_quarry.dds
+  + art/event_images/horizons/hz_sw_ev_rings.dds
+  + art/interface/buttons/horizons/hz_sw_beam_industry.dds
+  + art/interface/buttons/horizons/hz_sw_beam_mirror.dds
+  + art/interface/buttons/horizons/hz_sw_beam_research.dds
+  + art/interface/buttons/horizons/hz_sw_collector_cohort.dds
+  + art/interface/buttons/horizons/hz_sw_feat_berth.dds
+  + art/interface/buttons/horizons/hz_sw_feat_field.dds
+  + art/interface/buttons/horizons/hz_sw_feat_quarry.dds
+  + art/interface/buttons/horizons/hz_sw_feat_veil.dds
+  + art/interface/buttons/horizons/hz_sw_feedstock.dds
+  + art/interface/buttons/horizons/hz_sw_first_field.dds
+  + art/interface/buttons/horizons/hz_sw_keystone.dds
+  + art/interface/buttons/horizons/hz_sw_receiver.dds
+  + art/interface/buttons/horizons/hz_sw_stage.dds
+  + art/terrain/horizons/hz_sw/hz_sw_berth.dds
+  + art/terrain/horizons/hz_sw/hz_sw_berth.nif
+  + art/terrain/horizons/hz_sw/hz_sw_cut.dds
+  + art/terrain/horizons/hz_sw/hz_sw_cut_a_v0.nif
+  + art/terrain/horizons/hz_sw/hz_sw_cut_a_v1.nif
+  + art/terrain/horizons/hz_sw/hz_sw_cut_b_v0.nif
+  + art/terrain/horizons/hz_sw/hz_sw_cut_b_v1.nif
+  + art/terrain/horizons/hz_sw/hz_sw_cut_c_v0.nif
+  + art/terrain/horizons/hz_sw/hz_sw_cut_c_v1.nif
+  + art/terrain/horizons/hz_sw/hz_sw_film.dds
+  + art/terrain/horizons/hz_sw/hz_sw_films_a_o0.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_a_o1.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_a_o2.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_a_o3.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_a_o4.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_a_o5.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_a_o6.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_a_o7.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_b_o0.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_b_o1.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_b_o2.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_b_o3.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_b_o4.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_b_o5.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_b_o6.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_b_o7.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_c_o0.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_c_o1.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_c_o2.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_c_o3.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_c_o4.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_c_o5.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_c_o6.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_c_o7.nif
+  + art/terrain/horizons/hz_sw/hz_sw_films_new.nif
+  + art/terrain/horizons/hz_sw/hz_sw_glow.dds
+  + art/terrain/horizons/hz_sw/hz_sw_veil_a0.dds
+  + art/terrain/horizons/hz_sw/hz_sw_veil_a1.dds
+  + art/terrain/horizons/hz_sw/hz_sw_veil_a2.dds
+  + art/terrain/horizons/hz_sw/hz_sw_veil_a_v0.nif
+  + art/terrain/horizons/hz_sw/hz_sw_veil_a_v1.nif
+  + art/terrain/horizons/hz_sw/hz_sw_veil_a_v2.nif
+  + art/terrain/horizons/hz_sw/hz_sw_veil_b0.dds
+  + art/terrain/horizons/hz_sw/hz_sw_veil_b1.dds
+  + art/terrain/horizons/hz_sw/hz_sw_veil_b2.dds
+  + art/terrain/horizons/hz_sw/hz_sw_veil_b_v0.nif
+  + art/terrain/horizons/hz_sw/hz_sw_veil_b_v1.nif
+  + art/terrain/horizons/hz_sw/hz_sw_veil_b_v2.nif
+  + modules/horizons/horizons_dy_civ4buildinginfos.xml
+  + modules/horizons/horizons_mf_civ4artdefines_feature.xml
+  + modules/horizons/horizons_mf_civ4artdefines_unit.xml
+  + modules/horizons/horizons_mf_civ4buildinfos.xml
+  + modules/horizons/horizons_mf_civ4featureinfos.xml
+  + modules/horizons/horizons_mf_civ4hints.xml
+  + modules/horizons/horizons_mf_civ4improvementinfos.xml
+  + modules/horizons/horizons_mf_civ4newconceptinfos.xml
+  + modules/horizons/horizons_mf_civ4unitinfos.xml
+  + modules/horizons/horizons_sf_civ4eventinfos.xml
+  + modules/horizons/horizons_sf_civ4eventtriggerinfos.xml
+  + modules/horizons/horizons_st_civ4artdefines_building.xml
+  + modules/horizons/horizons_st_civ4buildinginfos.xml
+  + modules/horizons/horizons_sw_civ4eventinfos.xml
+  + modules/horizons/horizons_sw_civ4eventtriggerinfos.xml
+  + modules/horizons/zdepend_horizons_dy_civ4buildinginfos.xml
+  + modules/horizons/zdepend_horizons_dy_civ4techinfos.xml
+  + modules/horizons/zdepend_horizons_mf_civ4unitinfos.xml
+  + python/contrib/hzsunward.py
+  + python/contrib/hzsunwarddata.py
+  + python/contrib/hzsunwardscreen.py
+  + xml/gametext/modules/horizons/horizons_dy_civ4gametext.xml
+  + xml/gametext/modules/horizons/horizons_mf_civ4gametext.xml
+  + xml/gametext/modules/horizons/horizons_sf_civ4gametext.xml
+  + xml/gametext/modules/horizons/horizons_st_civ4gametext.xml
+  + xml/gametext/modules/horizons/horizons_su_civ4gametext.xml
+  + xml/gametext/modules/horizons/horizons_sw_civ4gametext.xml
+CHANGED in bytes (3):
+  * config/init.xml
+  * modules/horizons/horizons_civ4artdefines_building.xml
+  * python/entrypoints/cvrandomeventinterface.py
+pyc under Assets/Python: 0
+VERDICT: the change equals the unit's file list and nothing else

@@ -1,0 +1,25 @@
+machine          0x14c   same
+magic            0x10b   same
+linker           (7, 10)   same
+characteristics  0x212e   same
+subsystem        0x2   same
+image_base       0x10000000   same
+sections (name, virtual size, raw size):
+   .text      7765050   7766016   |   .text      7815610   7819264   
+   .rdata     1277457   1277952   |   .rdata     1286593   1290240   
+   .data       607824    475136   |   .data       609080    475136   
+   .rsrc        80528     81920   |   .rsrc        80528     81920   
+   .reloc      716880    720896   |   .reloc      720358    720896   
+exports: 1302 vs 1302 names; only in original: 0, only in new: 0; ordinals equal for common names: True
+imports: 10 vs 10 dlls
+   advapi32.dll              4 vs    4 functions
+   boost_python-vc71-mt-1_32.dll   59 vs   59 functions
+   dbghelp.dll               1 vs    1 functions
+   kernel32.dll             52 vs   52 functions
+   msvcp71.dll             152 vs  152 functions
+   msvcr71.dll              76 vs   76 functions
+   psapi.dll                 1 vs    1 functions
+   python24.dll             34 vs   34 functions
+   user32.dll               12 vs   12 functions
+   winmm.dll                 3 vs    3 functions
+RESULT: compatible at the interface level

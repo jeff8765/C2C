@@ -1,0 +1,314 @@
+SANITIZE_WATER                     core           -         b1 AQUACULTURE            up<pil -<-                                          | bWaterImprovement bOutsideBorders bPlacesTerrain bGraphicalO | INFECTED_WATER PLAGUED_WATER 
+WILDLIFE_SANCTUARY                 core           0/0/3     b1 TOURISM                up<pil -<HUNTING_PRESERVE                           |  |  
+HUNTING_PRESERVE                   core           1/0/0     b1 MONARCHY               up<pil WILDLIFE_SANCTUARY<HUNTING_CAMP              |  |  
+HUNTING_CAMP                       core           1/0/0     b1 SEDENTARY_LIFESTYLE    up<pil HUNTING_PRESERVE<SCAVENGING_CAMP             |  |  
+PASTURE                            core           -         b1 SEDENTARY_LIFESTYLE    up<pil VERTICAL_FARM<NOMADIC_HERD                   |  |  
+NOMADIC_HERD                       core           -         b1 CANINE_DOMESTICATION   up<pil PASTURE<SCAVENGING_CAMP                      |  |  
+SCAVENGING_CAMP                    core           -         b1 SCAVENGING             up<pil NOMADIC_HERD<-                               |  |  
+WINERY                             core           1/0/1     b1 FERMENTATION           up<pil VERTICAL_FARM<GRAPE_PICKING_CAMP             |  |  
+FRUIT_PICKING_CAMP                 core           0/0/1     b1 SEDENTARY_LIFESTYLE    up<pil ORCHARD<FRUIT_GATHERING_CAMP                 |  |  
+FRUIT_GATHERING_CAMP               core           -         b1 GATHERING              up<pil FRUIT_PICKING_CAMP<-                         |  |  
+ORCHARD                            core           2/0/1     b1 ORCHARDS               up<pil VERTICAL_FARM<FRUIT_PICKING_CAMP             |  |  
+GRAPE_PICKING_CAMP                 core           0/0/1     b1 SEDENTARY_LIFESTYLE    up<pil WINERY<GRAPE_GATHERING_CAMP                  |  |  
+GRAPE_GATHERING_CAMP               core           -         b1 GATHERING              up<pil GRAPE_PICKING_CAMP<-                         |  |  
+PLANTATION                         core           0/0/4     b1 CALENDAR               up<pil VERTICAL_FARM<PLANT_PICKING_CAMP             |  |  
+PLANT_PICKING_CAMP                 core           0/0/1     b1 SEDENTARY_LIFESTYLE    up<pil PLANTATION<PLANT_GATHERING_CAMP              |  |  
+PLANT_GATHERING_CAMP               core           -         b1 GATHERING              up<pil PLANT_PICKING_CAMP<-                         |  |  
+MUSHROOM_GATHERER                  core           -         b2 GATHERING              up<pil VERTICAL_FARM<-                              |  |  
+SILK_FARM                          core           0/0/1     b1 SERICULTURE            up<pil VERTICAL_FARM<-                              |  |  
+GEOTHERMAL_FACTORY                 core           0/10      b1 VOLCANOLOGY            up<pil -<-                                          |  |  
+ARCHEOLOGICAL_SITE                 core           0/0/2     b1 SCIENTIFIC_METHOD      up<pil -<-                                          | bOutsideBorders |  feat CITY_RUINS ARCOLOGY_RUINS
+HYDROCARBON_WELL                   core           0/5/2     b1 REFINING               up<pil -<TAR_GATHERER                               |  |  feat TAR_PIT
+TAR_GATHERER                       core           0/2       b2 ADHESIVES              up<pil HYDROCARBON_WELL<-                           | bRequiresFeature |  feat TAR_PIT
+NATURE_PRESERVE                    core           0/0/4     b1 TOURISM                up<pil -<-                                          | bRequiresFeature |  feat CRATER TAR_PIT POLAR_ROCK_ARCH POLAR_ROC
+FOSSIL_DIG_SITE                    core           0/0/2     b1 PALEONTOLOGY           up<pil -<-                                          |  |  feat TAR_PIT
+SALT_GATHERER                      core           0/1/1     b2 HARD_HAMMER_PERCUSSION up<pil QUARRY<-                                     |  | SALT_FLATS 
+VERTICAL_FARM                      core           15/1/10   b1 VERTICAL_FARMING       up<pil -<FARM                                       | bFreshWaterMakesValid bRequiresFlatlands bCarriesIrrigation | GRASSLAND PLAINS MARSH LUSH +3 
+FARM                               core           2         b1 AGRICULTURE            up<pil VERTICAL_FARM<SEED_CAMP                      | bFreshWaterMakesValid bRequiresFlatlands bRequiresIrrigation | GRASSLAND PLAINS MARSH LUSH +2 
+SEED_CAMP                          core           1         b2 GATHERING              up<pil FARM<-                                       | bFreshWaterMakesValid bRequiresFlatlands | GRASSLAND PLAINS LUSH SCRUB +2 
+MOUNTAIN_MINE                      core           0/6       b1 MOUNTAINEERING         up<pil -<EARLY_MOUNTAIN_MINE                        | bPeakMakesValid bPeakImprovement |  
+EARLY_MOUNTAIN_MINE                core           0/2       b1 MINING                 up<pil MOUNTAIN_MINE<-                              | bPeakImprovement |  
+CORE_MINE                          core           0/15/2    b1 NANOMINING             up<pil -<MODERN_MINE                                | bHillsMakesValid |  
+MODERN_MINE                        core           0/13/1    b1 MODERN_SEISMOLOGY      up<pil CORE_MINE<SHAFT_MINE                         | bHillsMakesValid | ROCKY BADLAND JAGGED 
+SHAFT_MINE                         core           0/8       b1 EXPLOSIVES             up<pil MODERN_MINE<MINE                             | bHillsMakesValid | ROCKY BADLAND JAGGED 
+MINE                               core           0/4       b1 MINING                 up<pil SHAFT_MINE<STONE_TOOLS_WORKSHOP              | bHillsMakesValid | ROCKY BADLAND JAGGED 
+QUARRY                             core           0/5/1     b1 MASONRY                up<pil CORE_MINE<EARLY_QUARRY                       |  | ROCKY BADLAND JAGGED feat POLAR_ROCK_ARCH POLAR_ROCK_ARCH2 POLAR_R
+EARLY_QUARRY                       core           0/4       b1 MINING                 up<pil QUARRY<STONE_TOOLS_WORKSHOP                  | bHillsMakesValid | ROCKY BADLAND JAGGED 
+STONE_TOOLS_WORKSHOP               core           0/1       b2 TOOL_MAKING            up<pil MINE<-                                       | bHillsMakesValid | ROCKY BADLAND JAGGED 
+HYBRID_FOREST                      core           1/12/6    b1 PLANETARY_ECONOMICS    up<pil -<TREEFARM                                   | bRequiresFeature |  feat FOREST FOREST_ANCIENT BAMBOO SAVANNA JUN
+TREEFARM                           core           0/10/4    b1 ECOLOGY                up<pil HYBRID_FOREST<LUMBERMILL                     | bRequiresFeature |  feat FOREST FOREST_ANCIENT BAMBOO JUNGLE MANG
+LUMBERMILL                         core           0/6/4     b1 MACHINERY              up<pil TREEFARM<LUMBERJACK                          | bRequiresFeature |  feat FOREST FOREST_ANCIENT BAMBOO MANGROVE JU
+LUMBERJACK                         core           0/3/1     b1 SEDENTARY_LIFESTYLE    up<pil LUMBERMILL<WOOD_GATHERER                     | bRequiresFeature |  feat FOREST FOREST_ANCIENT BAMBOO JUNGLE MANG
+WOOD_GATHERER                      core           0/1       b1 SIMPLE_WOOD_WORKING    up<pil LUMBERJACK<-                                 | bRequiresFeature |  feat FOREST FOREST_ANCIENT BAMBOO JUNGLE MANG
+SUBURBS                            core           0/4/13    b1 GAS_LIGHTING           up<pil -<TOWN                                       | bFreshWaterMakesValid | GRASSLAND PLAINS LUSH SCRUB +1 
+TOWN                               core           0/4/10    b1 GUILDS                 up<pil SUBURBS<VILLAGE                              | bFreshWaterMakesValid | GRASSLAND PLAINS LUSH SCRUB +1 
+VILLAGE                            core           0/3/8     b1 CITY_PLANNING          up<pil TOWN<HAMLET                                  | bFreshWaterMakesValid | GRASSLAND PLAINS LUSH SCRUB +1 
+HAMLET                             core           0/1/6     b1 MASONRY                up<pil VILLAGE<COTTAGE                              | bFreshWaterMakesValid | GRASSLAND PLAINS LUSH SCRUB +1 
+COTTAGE                            core           0/0/2     b2 CARPENTRY              up<pil HAMLET<-                                     | bFreshWaterMakesValid | GRASSLAND PLAINS LUSH SCRUB +1 
+MANUFACTURING_COMPLEX              core           -3/11/4   b1 MANUFACTURING          up<pil -<FACTORY                                    | bRequiresFlatlands | BARREN DESERT GRASSLAND ICE +10 
+FACTORY                            core           -2/9/2    b1 ASSEMBLY_LINE          up<pil MANUFACTURING_COMPLEX<WORKSHOP               | bRequiresFlatlands | GRASSLAND PLAINS BARREN LUSH +10 
+WORKSHOP                           core           -1/4      b1 MACHINERY              up<pil FACTORY<-                                    | bFreshWaterMakesValid bRequiresFlatlands | GRASSLAND PLAINS LUSH SCRUB +6 
+HYDRO_DAM                          core           0/9/4     b1 HYDROELECTRICITY       up<pil -<WATERMILL                                  | bRiverSideMakesValid bRequiresFlatlands bRequiresRiverSide |  
+WATERMILL                          core           2/3/1     b1 WATERWHEELS            up<pil HYDRO_DAM<-                                  | bRiverSideMakesValid bRequiresFlatlands bRequiresRiverSide |  
+MODERN_WINDMILL                    core           0/7/6     b1 ECOLOGY                up<pil -<WINDMILL                                   |  | BARREN DESERT DUNES GRASSLAND +10 
+WINDMILL                           core           2/1/3     b1 WINDMILLS              up<pil MODERN_WINDMILL<-                            | bHillsMakesValid |  
+RADIO_TOWER                        core           0/2/3     b1 RADIO                  up<pil -<-                                          | bPeakMakesValid bPeakImprovement bOutsideBorders |  
+SOLAR_PANELS                       core           0/3/3     b1 SOLAR_POWER            up<pil -<-                                          | bRequiresFlatlands | DESERT BARREN SCRUB DUNES +1 
+FOREST_PRESERVE                    core           0/0/1     b1 WILDLIFE_CONSERVATION  up<pil -<-                                          | bRequiresFeature |  feat FOREST FOREST_ANCIENT BAMBOO SAVANNA JUN
+GROUNDWATER_WELL                   core           -         b1 MODERN_SEISMOLOGY      up<pil -<-                                          | bCarriesIrrigation | BARREN DESERT DUNES ROCKY +2 
+PEAT_CUTTER                        core           0/3/1     b1 IRON_WORKING           up<pil -<-                                          | bRequiresFeature |  feat PEAT_BOG
+THATCH_CUTTER                      core           0/1/1     b1 SEDENTARY_LIFESTYLE    up<pil -<SEED_CAMP                                  | bRequiresFeature |  feat VERY_TALL_GRASS
+GEOGLYPH                           core           -1/0/1    b1 STARGAZING             up<pil -<-                                          | bRequiresFlatlands | BARREN DESERT SALT_FLATS SCRUB +3 
+MACHU_PICCHU                       core           1/0/6     b1 MOUNTAINEERING         up<pil -<-                                          | bPeakMakesValid bPeakImprovement | PEAK 
+JUNGLE_CAMP                        core           1/1       b2 NATUROPATHY            up<pil -<SEED_CAMP                                  | bRequiresFeature |  feat JUNGLE
+DESERT_CAMP                        core           1/0/1     b2 NATUROPATHY            up<pil -<SEED_CAMP                                  | bRequiresIrrigation | DESERT DUNES SCRUB feat CACTUS OASIS
+WETLANDS_CAMP                      core           0/1/1     b2 NATUROPATHY            up<pil -<SEED_CAMP                                  |  | MARSH MUDDY feat SWAMP FLOOD_PLAINS
+RADAR_TOWER                        core           -         b1 RADAR                  up<pil -<STEEL_WATCHTOWER                           | bOutsideBorders bMilitaryStructure bBombardable | BARREN DESERT DUNES GRASSLAND +13 
+STEEL_WATCHTOWER                   core           -         b1 STEEL                  up<pil RADAR_TOWER<STONE_WATCHTOWER                 | bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequ | BARREN DESERT DUNES GRASSLAND +13 
+STONE_WATCHTOWER                   core           -         b1 MASONRY                up<pil STEEL_WATCHTOWER<WOODEN_WATCHTOWER           | bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequ | BARREN DESERT DUNES GRASSLAND +13 
+WOODEN_WATCHTOWER                  core           -         b2 CARPENTRY              up<pil STONE_WATCHTOWER<-                           | bOutsideBorders bMilitaryStructure bBombardable bUpgradeRequ | BARREN DESERT DUNES GRASSLAND +13 
+COMMAND_CENTER                     core           -         b1 METAMATERIALS          up<pil -<COMMAND_BUNKER                             | bActsAsCity bOutsideBorders bMilitaryStructure bBombardable  | BARREN DESERT DUNES GRASSLAND +13 
+COMMAND_BUNKER                     core           -         b1 ELECTRICITY            up<pil COMMAND_CENTER<FORT                          | bActsAsCity bOutsideBorders bMilitaryStructure bBombardable  | BARREN DESERT DUNES GRASSLAND +13 
+FORT                               core           -         b1 MATHEMATICS            up<pil COMMAND_BUNKER<WOODEN_PALISADE               | bActsAsCity bOutsideBorders bMilitaryStructure bBombardable  | BARREN DESERT DUNES GRASSLAND +13 
+FORTIFIED_CAVE_WITH_CACHE          core           -         b1 POTTERY                up<pil FORT<FORTIFIED_CAVE                          | bActsAsCity bOutsideBorders bMilitaryStructure bBombardable  |  feat CAVES
+FORTIFIED_CAVE                     core           -         b2 SHELTER_BUILDING       up<pil FORTIFIED_CAVE_WITH_CACHE<-                  | bActsAsCity bOutsideBorders bMilitaryStructure bBombardable  |  feat CAVES
+WOODEN_PALISADE                    core           -         b2 CARPENTRY              up<pil FORT<ABATIS_THORN_HEDGE                      | bActsAsCity bOutsideBorders bMilitaryStructure bBombardable  | BARREN DESERT DUNES GRASSLAND +13 
+ABATIS_THORN_HEDGE                 core           -         b1 SHELTER_BUILDING       up<pil WOODEN_PALISADE<-                            | bActsAsCity bOutsideBorders bMilitaryStructure bBombardable  | BARREN DESERT DUNES GRASSLAND +13 
+YOUNG_FOREST                       core           -         b1 GUILDS                 up<pil -<-                                          | bPlacesFeature bGraphicalOnly | GRASSLAND PLAINS TAIGA SCRUB +4 
+GROW_FOREST                        core           0/1/0     b1 ECOLOGY                up<pil -<-                                          | bPlacesFeature |  feat FOREST_YOUNG
+PLANT_BAMBOO                       core           -         b1 ECOLOGY                up<pil -<-                                          | bPlacesFeature bGraphicalOnly | GRASSLAND PLAINS SCRUB ROCKY +3 
+PLANT_SAVANNA                      core           -         b1 ECOLOGY                up<pil -<-                                          | bPlacesFeature bGraphicalOnly | GRASSLAND PLAINS SCRUB ROCKY +3 
+PLANT_JUNGLE                       core           -         b1 ECOLOGY                up<pil -<-                                          | bPlacesFeature bGraphicalOnly | GRASSLAND MARSH SCRUB ROCKY +2 
+TERRAFORM_LUSH                     core           -         b1 WEATHER_CONTROL        up<pil -<-                                          | bPlacesTerrain bGraphicalOnly | GRASSLAND MUDDY 
+TERRAFORM_GRASS                    core           -         b1 WEATHER_CONTROL        up<pil -<-                                          | bPlacesTerrain bGraphicalOnly | PLAINS 
+TERRAFORM_PLAINS                   core           -         b1 WEATHER_CONTROL        up<pil -<-                                          | bPlacesTerrain bGraphicalOnly | LUSH GRASSLAND SCRUB TAIGA +1 
+TERRAFORM_ROCKY                    core           -         b1 WEATHER_CONTROL        up<pil -<-                                          | bPlacesTerrain bGraphicalOnly | PLAINS BARREN JAGGED 
+TERRAFORM_MUDDY                    core           -         b1 WEATHER_CONTROL        up<pil -<-                                          | bPlacesTerrain bGraphicalOnly | MARSH 
+TERRAFORM_TAIGA                    core           -         b1 WEATHER_CONTROL        up<pil -<-                                          | bPlacesTerrain bGraphicalOnly | TUNDRA 
+TERRAFORM_TUNDRA                   core           -         b1 WEATHER_CONTROL        up<pil -<-                                          | bPlacesTerrain bGraphicalOnly | PERMAFROST 
+TERRAFORM_PERMAFROST               core           -         b1 WEATHER_CONTROL        up<pil -<-                                          | bPlacesTerrain bGraphicalOnly | ICE 
+TERRAFORM_SCRUB                    core           -         b1 WEATHER_CONTROL        up<pil -<-                                          | bPlacesTerrain bGraphicalOnly | DESERT BADLAND 
+TERRAFORM_DESERT                   core           -         b1 WEATHER_CONTROL        up<pil -<-                                          | bPlacesTerrain bGraphicalOnly | DUNES 
+TERRAFORM_DUNES                    core           -         b1 WEATHER_CONTROL        up<pil -<-                                          | bPlacesTerrain bGraphicalOnly | SALT_FLATS 
+WHALING_SHIPS                      core           0/0/3     b1 COMMERCIAL_WHALING     up<pil -<WHALING_BOATS                              | bWaterImprovement |  
+WHALING_BOATS                      core           0/0/1     b1 HARPOON_MAKING         up<pil WHALING_SHIPS<-                              | bWaterImprovement |  
+FISHING_BOATS                      core           0/0/1     b1 FISHING                up<pil -<-                                          | bWaterImprovement |  
+HARVEST_KELP                       core           1/0/1     b2 FISHING                up<pil -<-                                          | bRequiresFeature bWaterImprovement |  feat KELP SEA_GRASS
+LIGHTHOUSE_CORAL                   core           -         b1 ENGINEERING            up<pil -<-                                          | bWaterImprovement bOutsideBorders bPlacesFeature bGraphicalO |  feat CORAL_REEF CORAL_REEF_BEACON
+LIGHTHOUSE_REEF                    core           -         b1 ENGINEERING            up<pil -<-                                          | bWaterImprovement bOutsideBorders bPlacesFeature bGraphicalO |  feat REEF REEF_BEACON
+LIGHTHOUSE_GREAT_BARRIER_REEF      core           -         b1 ENGINEERING            up<pil -<-                                          | bWaterImprovement bOutsideBorders bPlacesFeature bGraphicalO |  feat PLATY_GREAT_BARRIER GREAT_BARRIER_REEF_B
+BEACON_CORAL                       core           -         b1 SAILING                up<pil -<-                                          | bWaterImprovement bOutsideBorders bPlacesFeature bGraphicalO |  feat CORAL_REEF
+BEACON_REEF                        core           -         b1 SAILING                up<pil -<-                                          | bWaterImprovement bOutsideBorders bPlacesFeature bGraphicalO |  feat REEF
+BEACON_GREAT_BARRIER_REEF          core           -         b1 SAILING                up<pil -<-                                          | bWaterImprovement bOutsideBorders bPlacesFeature bGraphicalO |  feat PLATY_GREAT_BARRIER
+MARINE_PRESERVE                    core           0/0/3     b1 TOURISM                up<pil -<-                                          | bRequiresFeature bWaterImprovement |  feat CORAL_REEF_LIGHTHOUSE REEF_LIGHTHOUSE PL
+TIDAL_HARNESS                      core           -2/3/2    b1 ECOLOGY                up<pil -<-                                          | bWaterImprovement | COAST COAST_POLAR COAST_TROPICAL 
+SEA_MILL                           core           0/0/4     b1 ECOLOGY                up<pil -<-                                          | bWaterImprovement | COAST COAST_POLAR COAST_TROPICAL COAST_DEEP +10 
+EXTRACTION_FACILITY                core           0/5/5     b1 SUPERSTRONG_ALLOYS     up<pil -<OFFSHORE_PLATFORM                          | bWaterImprovement |  
+OFFSHORE_PLATFORM                  core           0/0/1     b1 PLASTICS               up<pil EXTRACTION_FACILITY<-                        | bWaterImprovement |  
+SUBMERGED_TOWN                     core           1/1/1     b1 MARINE_ARCHITECTURE    up<pil -<-                                          | bWaterImprovement | COAST COAST_POLAR COAST_TROPICAL OCEAN +16 
+AQUATIC_ANTI_AIR_DEFENSE           core           -         b1 ORBITAL_FLIGHT         up<pil -<-                                          | bWaterImprovement bOutsideBorders bMilitaryStructure bBombar | COAST COAST_POLAR COAST_TROPICAL OCEAN +16 
+AQUATIC_FORCEFIELD                 core           -         b1 SHIELDING              up<pil -<-                                          | bActsAsCity bWaterImprovement bOutsideBorders bMilitaryStruc | COAST COAST_POLAR COAST_TROPICAL OCEAN +16 
+LAND_WORKED                        core           -         b0                        up<pil -<-                                          | bGraphicalOnly |  
+WATER_WORKED                       core           -         b0                        up<pil -<-                                          | bGraphicalOnly |  
+CITY_RUINS                         core           -         b0                        up<pil -<-                                          | bGraphicalOnly |  
+CITY_RUINS_ARCOLOGY                core           -         b0                        up<pil -<-                                          | bGraphicalOnly |  
+GOODY_HUT                          core           -         b0                        up<pil -<-                                          | bGoody | GRASSLAND PLAINS DESERT TAIGA +4 feat JUNGLE FOREST FOREST_ANCIENT SWAMP
+GOODY_ISLAND                       core           -         b0                        up<pil -<-                                          | bWaterImprovement bGoody | COAST LAKE_SHORE 
+CITY                               core           -         b0 DUMMY                  up<pil -<-                                          | bActsAsCity bGraphicalOnly |  
+MOAI                               Cultures       -1/0/1    b1 MEGALITH_CONSTRUCTION  up<pil -<-                                          | bNoFreshWater | BARREN DESERT LUSH GRASSLAND +1 
+HZ_GEOSTATIONARY_PLATFORM          Horizons_BR    0/3/5     b1 HZ_ORBITAL_SOLAR_POWER up<pil -<-                                          | bExtraterresial |  
+HZ_LAGRANGE_DEPOT                  Horizons_BR    0/3/4     b1 MASS_DRIVER            up<pil -<-                                          | bExtraterresial |  
+HZ_CAPTURE_RIG                     Horizons_BR    0/4/3     b1 HZ_IN_SITU_RESOURCES   up<pil -<-                                          | bExtraterresial |  
+HZ_SALVAGE_TENDER                  Horizons_BR    1/11/11   b1 HZ_ORBITAL_DEBRIS_REME up<pil -<-                                          | bExtraterresial |  
+HZ_CORRIDOR_BEACON                 Horizons_BR    0/1/6     b1 ASTROGATION_CONSTELLAT up<pil -<-                                          | bExtraterresial |  
+HZ_ASTEROID_PROCESSING_RIG         Horizons_BR    0/3/3     b1 NANOMINING             up<pil -<-                                          | bExtraterresial |  
+HZ_VOLATILE_EXTRACTION_RIG         Horizons_BR    1/2/2     b1 KUIPER_BELT_EXPLORATIO up<pil -<-                                          | bExtraterresial |  
+HZ_TROJAN_MINING_STATION           Horizons_BR    0/8/3     b1 HZ_SELF_REPLICATING_MA up<pil -<-                                          | bExtraterresial |  
+HZ_ICE_DWARF_STATION               Horizons_BR    1/11/7    b1 PLANET_SCOUTING        up<pil -<-                                          | bExtraterresial |  
+HZ_FOCAL_STATION                   Horizons_BR    0/8/13    b1 HZ_GRAVITATIONAL_LENSI up<pil -<-                                          | bExtraterresial |  
+HZ_HELIOPAUSE_STATION              Horizons_BR    0/2/5     b1 HZ_INTERSTELLAR_PRECUR up<pil -<-                                          | bExtraterresial |  
+HZ_HABITAT_OUTPOST                 Horizons_OT    1/0/3     b1 ORBITAL_FLIGHT         up<pil HZ_HABITAT_CLUSTER<-                         | bExtraterresial | CISLUNAR_SPACE INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE 
+HZ_HABITAT_CLUSTER                 Horizons_OT    3/0/5     b1 ORBITAL_MEGASTRUCTURES up<pil HZ_HABITAT_ARCHIPELAGO<HZ_HABITAT_OUTPOST    | bExtraterresial | CISLUNAR_SPACE INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE 
+HZ_HABITAT_ARCHIPELAGO             Horizons_OT    6/1/8     b1 COLONY_ARCOLOGY        up<pil -<HZ_HABITAT_CLUSTER                         | bExtraterresial | CISLUNAR_SPACE INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE 
+HZ_MIRROR_SWARM                    Horizons_OT    0/11/4    b1 PHOTONIC_SATELLITES    up<pil -<-                                          | bExtraterresial bOutsideBorders | INNER_SOLAR_SYSTEM 
+PLANT_GATHERING_CAMP               Horizons_TR    -         b1                        up<pil -<-                                          |  |  
+PLANT_PICKING_CAMP                 Horizons_TR    -         b1                        up<pil -<-                                          |  |  
+PLANTATION                         Horizons_TR    -         b1                        up<pil -<-                                          |  |  
+VERTICAL_FARM                      Horizons_TR    -         b1                        up<pil -<-                                          |  |  
+STONE_TOOLS_WORKSHOP               Horizons_TR    -         b2                        up<pil -<-                                          |  |  
+MINE                               Horizons_TR    -         b1                        up<pil -<-                                          |  |  
+SHAFT_MINE                         Horizons_TR    -         b1                        up<pil -<-                                          |  |  
+MODERN_MINE                        Horizons_TR    -         b1                        up<pil -<-                                          |  |  
+CORE_MINE                          Horizons_TR    -         b1                        up<pil -<-                                          |  |  
+EARLY_QUARRY                       Horizons_TR    -         b1                        up<pil -<-                                          |  |  
+QUARRY                             Horizons_TR    -         b1                        up<pil -<-                                          |  |  
+SALT_GATHERER                      Horizons_TR    -         b2                        up<pil -<-                                          |  |  
+FISHING_BOATS                      Horizons_TR    -         b1                        up<pil -<-                                          |  |  
+HZ_FISH_WEIR                       Horizons_WI    1/0/0     b1 CONSTRUCTION           up<pil -<-                                          | bWaterImprovement | LAKE_SHORE LAKE COAST 
+HZ_SALT_PANS                       Horizons_WI    0/1/2     b1 CANAL_SYSTEMS          up<pil -<-                                          | bWaterImprovement | COAST_TROPICAL 
+HZ_TIDE_MILL                       Horizons_WI    0/1/0     b1 ENGINEERING            up<pil -<-                                          | bWaterImprovement | COAST COAST_POLAR 
+HZ_MUSSEL_BOUCHOTS                 Horizons_WI    1/0/1     b1 AGRICULTURAL_TOOLS     up<pil HZ_SHELLFISH_PARKS<-                         | bWaterImprovement | COAST COAST_TROPICAL 
+HZ_SHELLFISH_PARKS                 Horizons_WI    1/0/2     b1 MARINE_BIOLOGY         up<pil -<HZ_MUSSEL_BOUCHOTS                         | bWaterImprovement | COAST COAST_TROPICAL 
+HZ_NORI_FARM                       Horizons_WI    1/0/1     b1 BOTANY                 up<pil HZ_KELP_FARM<-                               | bWaterImprovement | COAST_DEEP COAST_DEEP_POLAR 
+HZ_KELP_FARM                       Horizons_WI    2/0/2     b1 GAIA_ECOLOGY           up<pil -<-                                          | bWaterImprovement | COAST COAST_DEEP COAST_DEEP_POLAR SEA +1 
+HZ_REINDEER_CAMP                   Horizons_WI    1/0/1     b1 HZ_HORSE_COLLAR        up<pil -<-                                          |  | TUNDRA PERMAFROST TAIGA 
+HZ_SEAL_CAMP                       Horizons_WI    1/0/0     b1 SPEARFISHING           up<pil -<-                                          |  | ICE 
+HZ_POLAR_STATION                   Horizons_WI    0/1/7     b1 HZ_SCIENTIFIC_EXPEDITI up<pil -<-                                          |  | ICE 
+HZ_SOLAR_FUEL_ARRAY                Horizons_WI    0/11/2    b1 ARTIFICIAL_PHOTOSYNTHE up<pil -<-                                          |  | DESERT DUNES SALT_FLATS BARREN 
+HZ_REGOLITH_BRICKWORKS             Horizons_WI    0/17/0    b1 GEOSCULPTING           up<pil -<-                                          | bExtraterresial bRequiresFlatlands | MARTIAN_DESERT MARTIAN_DUNES 
+HZ_AEROSTAT_HABITAT                Horizons_WI    4/0/12    b1 COLONY_ARCOLOGY        up<pil -<-                                          | bExtraterresial | VENUS VENUS_LOWLANDS VENUS_HIGHLANDS 
+HZ_REPLICATOR_MINE                 Horizons_WI    0/20/0    b1 PLANET_CRACKING        up<pil -<-                                          | bExtraterresial | MERCURY 
+HZ_ICE_BOREHOLE                    Horizons_WI    6/1/4     b1 ASTROECOLOGY           up<pil -<-                                          | bExtraterresial | EUROPA GANYMEDE CALLISTO ENCELADUS +1 
+HZ_DUNE_QUARRY                     Horizons_WI    2/18/6    b1 CLOSED_ECONOMIES       up<pil -<-                                          | bExtraterresial | TITAN 
+HZ_PIONEER_CRUST                   Horizons_WT    2/0/3     b1 PLANETARY_TERRAFORMING up<pil HZ_TUNDRA_MEADOW<-                           | bExtraterresial | GREEN_MARS GREEN_MOON 
+HZ_TUNDRA_MEADOW                   Horizons_WT    10/1/5    b1 HZ_GUIDED_SUCCESSION   up<pil HZ_BOREAL_WOODLAND<HZ_PIONEER_CRUST          | bExtraterresial | GREEN_MARS GREEN_MOON 
+HZ_BOREAL_WOODLAND                 Horizons_WT    6/14/4    b1 ECOSYNTHESIS           up<pil -<HZ_TUNDRA_MEADOW                           | bExtraterresial | GREEN_MARS GREEN_MOON 
+HZ_CRATER_LAKE                     Horizons_WT    12/0/10   b1 ECOSYNTHESIS           up<pil -<-                                          | bExtraterresial bRequiresFlatlands | GREEN_MARS GREEN_MOON 
+HZ_OPEN_AIR_TOWNSHIP               Horizons_WT    1/2/16    b1 ADAPTIVE_RADIATION     up<pil -<-                                          | bExtraterresial bRequiresFlatlands | GREEN_MARS GREEN_MOON 
+HZ_FROST_HARDY_ORCHARD             Horizons_WT    9/1/10    b1 ADAPTIVE_RADIATION     up<pil -<-                                          | bExtraterresial | GREEN_MARS GREEN_MOON 
+HZ_OPEN_SKY_FIELDS                 Horizons_WT    19/1/4    b1 HZ_GUIDED_SUCCESSION   up<pil HZ_STEPPE_FARMSTEAD<-                        | bExtraterresial bRequiresFlatlands | GREEN_MARS 
+HZ_STEPPE_FARMSTEAD                Horizons_WT    21/3/5    b1 ADAPTIVE_RADIATION     up<pil -<HZ_OPEN_SKY_FIELDS                         | bExtraterresial bRequiresFlatlands | GREEN_MARS 
+HZ_REGOLITH_GARDENS                Horizons_WT    11/0/4    b1 LUNAR_TERRAFORMING     up<pil -<-                                          | bExtraterresial bRequiresFlatlands | GREEN_MOON 
+BONUS_DONKEY                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_HORSE                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_ELEPHANTS                    AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_BISON                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_CAMEL                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_COW                          AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_DEER                         AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_BEAVERS                      AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_KANGAROO                     AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_LLAMA                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_MAMMOTH                      AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_PIG                          AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_POULTRY                      AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_RABBIT                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_SEA_LION_AND_SEAL            AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_SHEEP                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_WALRUS                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_GUINEA_PIGS                  AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_PARROTS                      AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_BARLEY                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_CORN                         AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_FLAX                         AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_POMEGRANATE                  AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_KAVA                         AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_GUAVAS                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_MELONS                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_POTATOES                     AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_PUMPKIN                      AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_RICE                         AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_SQUASH                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_WHEAT                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_ALMONDS                      AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_APPLE                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_BANANA                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_COCONUT                      AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_DATES                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_FIG                          AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_LEMONS                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_MANGO                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_OLIVES                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_PAPAYA                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_PISTACHIO                    AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_GRAPES                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_HENNA                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_INDIGO                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_RUBBER                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_PRIME_TIMBER                 AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_HEMP                         AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_COCA                         AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_COCOA                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_COFFEE                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_COTTON                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_INCENSE                      AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_MUSHROOMS                    AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_OPIUM                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_PAPYRUS                      AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_PEYOTE                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_PRICKLY_PEAR                 AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_RESIN                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_SILK                         AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_SPICES                       AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_SUGAR                        AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_TEA                          AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_TOBACCO                      AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+BONUS_VANILLA                      AnimalPlacing  -         b1                        up<pil -<-                                          | bPlacesBonus bGraphicalOnly |  
+SPACE_STATION_LV1                  P2K            1/1/1     b1 SPACE_STATIONS         up<pil SPACE_STATION_LV2<-                          | bExtraterresial bOutsideBorders | ORBIT 
+SPACE_STATION_LV2                  P2K            2/2/2     b1 SPACE_TOURISM          up<pil SPACE_STATION_LV3<SPACE_STATION_LV1          | bExtraterresial bOutsideBorders | ORBIT 
+SPACE_STATION_LV3                  P2K            3/3/3     b1 ASTEROID_MINING        up<pil -<SPACE_STATION_LV2                          | bExtraterresial bOutsideBorders | ORBIT 
+LUNAR_ARCOLOGY                     P2K            5/5/12    b1 LUNAR_MEGASTRUCTURES   up<pil -<-                                          | bExtraterresial | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +2 
+VENUS_SURFACE_MINE                 P2K            0/10/0    b1 ABYSS_COLONIZATION     up<pil -<-                                          | bExtraterresial | VENUS VENUS_HIGHLANDS VENUS_LOWLANDS 
+VENUS_AERIAL_FARM                  P2K            5/0/0     b1 BOTANICAL_ALCHEMY      up<pil -<-                                          | bExtraterresial | VENUS VENUS_HIGHLANDS VENUS_LOWLANDS 
+MARTIAN_MINE                       P2K            1/4/0     b1 PLANETARY_EXTRACTION   up<pil -<-                                          | bExtraterresial | MARTIAN_DESERT MARTIAN_DUNES MARTIAN_BARREN MARTIAN_PLAINS +2 
+MARTIAN_FARM                       P2K            15/1/3    b1 EXTRATERRESTRIAL_AGRIC up<pil -<-                                          | bExtraterresial | MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_BARREN MARTIAN_PLAINS +1 
+TERRAFORM_MOON                     P2K            -         b1 LUNAR_TERRAFORMING     up<pil -<-                                          | bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnl | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +1 
+TERRAFORM_MARS                     P2K            -         b1 PLANETARY_TERRAFORMING up<pil -<-                                          | bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnl | MARTIAN_ICE MARTIAN_PERMAFROST MARTIAN_DESERT MARTIAN_DUNES +3 
+TERRAFORM_NEUTRON_STAR             P2K            -         b1 INDUCED_SUPERNOVA      up<pil -<-                                          | bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnl | STAR_CLUSTER feat BLUE_SUPERGIANT
+TERRAFORM_HYPERSPACE               P2K            -         b1 DUALFLUX_QUANTUM_TEMPO up<pil -<-                                          | bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnl | OBSERVABLE_UNIVERSE INTERGALACTIC_VOID DISTANT_COSMOS 
+TERRAFORM_PAST                     P2K            -         b1 TIME_REVERSAL          up<pil -<-                                          | bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnl | HYPERSPACE DISTANT_FUTURE BRANESPACE 
+TERRAFORM_FUTURE                   P2K            -         b1 TIME_REVERSAL          up<pil -<-                                          | bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnl | HYPERSPACE DISTANT_PAST BRANESPACE 
+TERRAFORM_BRANESPACE               P2K            -         b1 STRING_MANIPULATION    up<pil -<-                                          | bExtraterresial bOutsideBorders bPlacesTerrain bGraphicalOnl | HYPERSPACE DISTANT_FUTURE DISTANT_PAST 
+PLACE_ASTEROID                     P2K            -         b1 ASTEROID_BELT_PROBES   up<pil -<-                                          | bExtraterresial bPlacesFeature bChangeRemove bOutsideBorders | CISLUNAR_SPACE INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE 
+PLACE_GALAXY                       P2K            -         b1 GALACTIFORMING         up<pil -<-                                          | bExtraterresial bPlacesFeature bChangeRemove bOutsideBorders | LOCAL_GROUP VIRGO_SUPERCLUSTER 
+SPACE_SOLAR_ARRAY                  P2K            0/5/5     b1 SOLAR_PROPULSION       up<pil -<-                                          | bExtraterresial bOutsideBorders | CISLUNAR_SPACE 
+SOLAR_CONCENTRATOR                 P2K            0/10/5    b1 SOLAR_ORDNANCE         up<pil -<-                                          | bExtraterresial bOutsideBorders | INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE 
+MERCURY_SOLAR_ARRAY                P2K            0/8/0     b1 DEEP_SPACE_COLONIES    up<pil -<-                                          | bExtraterresial bOutsideBorders | MERCURY 
+MERCURY_COLONY                     P2K            2/0/7     b1 THERMAL_NEGATION       up<pil -<-                                          | bExtraterresial bOutsideBorders | MERCURY 
+ASTEROID_MINE                      P2K            3/3/0     b1 ASTEROID_MINING        up<pil -<-                                          | bExtraterresial bOutsideBorders |  feat ASTEROIDS
+BLUE_SUPERGIANT_COLONY             P2K            0/10/20   b1 ARTIFICIAL_STARS       up<pil -<-                                          | bExtraterresial bOutsideBorders |  feat BLUE_SUPERGIANT
+NEUTRON_STAR_COLONY                P2K            0/10/20   b1 NEUTRONIUM             up<pil -<-                                          | bExtraterresial bOutsideBorders | NEUTRON_STAR 
+BIOTIC_NEUTRON_STAR                P2K            20/10/0   b1 GRAND_UNIFICATION_BIOL up<pil -<-                                          | bExtraterresial bOutsideBorders | NEUTRON_STAR 
+SOLAR_TRADING_POST                 P2K            0/0/8     b1 MAGNETIC_SAILS         up<pil -<-                                          | bExtraterresial | INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE 
+SUN_SCOOP                          P2K            0/25/1    b1 STAR_LIFTING           up<pil -<-                                          | bExtraterresial | SUN 
+JOVIAN_SCOOP                       P2K            0/15/0    b1 COLONY_ARCOLOGY        up<pil -<-                                          | bExtraterresial | JUPITER SATURN URANUS NEPTUNE 
+JOVIAN_FLOATING_CITY               P2K            0/0/12    b1 COLONY_ARCOLOGY        up<pil -<-                                          | bExtraterresial | JUPITER SATURN URANUS NEPTUNE 
+JOVIAN_LUNAR_BASE                  P2K            0/3/3     b1 KUIPER_BELT_EXPLORATIO up<pil JOVIAN_LUNAR_ARCOLOGY<-                      | bExtraterresial | IO GANYMEDE EUROPA CALLISTO +4 feat SMALL_MOON
+JOVIAN_LUNAR_ARCOLOGY              P2K            2/5/7     b1 LUNAR_MEGASTRUCTURES   up<pil -<JOVIAN_LUNAR_BASE                          | bExtraterresial | IO GANYMEDE EUROPA CALLISTO +4 feat SMALL_MOON
+DISTANT_PAST_CITY                  P2K            10/0/30   b1 TIME_REVERSAL          up<pil -<-                                          | bExtraterresial | DISTANT_PAST 
+DISTANT_FUTURE_CITY                P2K            0/10/30   b1 TIME_REVERSAL          up<pil -<-                                          | bExtraterresial | DISTANT_FUTURE 
+PARATERRAFORMED_ASTEROID           P2K            10/3/3    b1 PARATERRAFORMING       up<pil -<-                                          | bExtraterresial | ASTEROID_SURFACE KUIPER_BELT_OBJECT feat SEDNOID PLANETARY_RING OORT_CLOUD ASTERO
+BRANE_FACTORY                      P2K            0/25/5    b1 BRANE_CONSTRUCTION     up<pil -<-                                          | bExtraterresial | BRANESPACE 
+BRANE_FARM                         P2K            15/0/5    b1 BRANE_CONSTRUCTION     up<pil -<-                                          | bExtraterresial | BRANESPACE 
+SPIRITUAL_REALM                    P2K            5/5/30    b1 SPIRITUAL_REALMS       up<pil -<-                                          | bExtraterresial | BRANESPACE 
+INTERSTELLAR_TRADING_POST          P2K            0/0/10    b1 INTERSTELLAR_TRADE     up<pil -<-                                          | bExtraterresial | TRANSTELLAR_SPACE ORION_ARM 
+SUPERNOVA_MINE                     P2K            0/25/1    b1 INDUCED_SUPERNOVA      up<pil -<-                                          | bExtraterresial | NEUTRON_STAR 
+INTERGALACTIC_RESEARCH_BASE        P2K            0/1/10    b1 INTERGALACTIC_COLONIZA up<pil -<-                                          | bExtraterresial | LOCAL_GROUP VIRGO_SUPERCLUSTER OBSERVABLE_UNIVERSE INTERGALACTIC_VOID 
+COSMIC_EXPANSION_NODE              P2K            0/40/1    b1 DARK_ENERGY_HARVESTING up<pil -<-                                          | bExtraterresial | INTERGALACTIC_VOID 
+TRUE_VACUUM                        P2K            25/5/1    b1 CONTROLLED_VACUUM_COLL up<pil -<-                                          | bExtraterresial | INTERGALACTIC_VOID 
+DYSON_SPHERE                       P2K            5/10/0    b1 ASTROENGINEERING       up<pil -<-                                          | bExtraterresial | MILKY_WAY GALACTIC_CORE ORION_ARM STAR_CLUSTER +4 
+INTERSTELLAR_RESEARCH_BASE         P2K            0/1/10    b1 PLANET_SCOUTING        up<pil -<-                                          | bExtraterresial | MILKY_WAY GALACTIC_CORE ORION_ARM STAR_CLUSTER +5 
+TERRAFORMED_PLANET                 P2K            20/0/1    b1 ECOSYNTHESIS           up<pil -<-                                          | bExtraterresial |  feat CARBON_PLANET CHTHONIAN_PLANET DESERT_PL
+ARTIFICIAL_PLANET                  P2K            20/5/3    b1 ARTIFICIAL_PLANETS     up<pil -<-                                          | bExtraterresial | MILKY_WAY GALACTIC_CORE ORION_ARM TRANSTELLAR_SPACE 
+STAR_SCOOP                         P2K            0/25/0    b1 STAR_LIFTING           up<pil -<-                                          | bExtraterresial | MILKY_WAY GALACTIC_CORE ORION_ARM RED_GIANT +2 
+BIOTIC_GALAXY                      P2K            25/0/1    b1 GALACTIC_ECOLOGY       up<pil -<-                                          | bExtraterresial | LOCAL_GROUP VIRGO_SUPERCLUSTER OBSERVABLE_UNIVERSE DISTANT_COSMOS 
+HELIOFORMED_BROWN_DWARF            P2K            7/7/7     b1 ARTIFICIAL_STARS       up<pil -<-                                          | bExtraterresial |  feat BROWN_DWARF
+DISTANT_RESEARCH_BASE              P2K            0/1/15    b1 ENDLESS_EXPLORATION    up<pil -<-                                          | bExtraterresial | DISTANT_COSMOS 
+CISLUNAR_EXPANSION_MODULE          P2K            1/1/6     b1 ORBITAL_MEGASTRUCTURES up<pil -<-                                          | bExtraterresial | CISLUNAR_SPACE 
+SATELLITE_STATION                  P2K            1/1/8     b1 COLONY_ARCOLOGY        up<pil ARCOLOGY_MOON<-                              | bExtraterresial | INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE 
+ARCOLOGY_MOON                      P2K            4/11/10   b1 PLANET_ENGINEERING     up<pil -<SATELLITE_STATION                          | bExtraterresial | INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE 
+INTERSTELLAR_COLONY                P2K            1/1/12    b1 ADVANCED_SEEDSHIPS     up<pil -<-                                          | bExtraterresial | ORION_ARM MILKY_WAY GALACTIC_CORE NEBULA +1 
+INTERGALACTIC_COLONY               P2K            1/1/20    b1 INTERGALACTIC_COLONIZA up<pil -<-                                          | bExtraterresial | VIRGO_SUPERCLUSTER feat DWARF_GALAXY GALAXY
+SUPERCLUSTER_COLONY                P2K            1/1/25    b1 COSMIC_ENGINEERING     up<pil -<-                                          | bExtraterresial | OBSERVABLE_UNIVERSE 
+OBSERVABLE_UNIVERSE_COLONY         P2K            2/2/30    b1 CONTROLLED_INFLATION   up<pil -<-                                          | bExtraterresial | DISTANT_COSMOS 
+PARALLEL_UNIVERSE                  P2K            3/3/35    b1 EXPERIMENTAL_COSMOLOGY up<pil -<-                                          | bExtraterresial | OBSERVABLE_UNIVERSE DISTANT_COSMOS INTERGALACTIC_VOID HYPERSPACE 
+TIME_MANIFOLD                      P2K            5/5/30    b1 MULTIDIMENSIONAL_TIME  up<pil -<-                                          | bExtraterresial | DISTANT_PAST DISTANT_FUTURE 
+CISLUNAR_BASE                      P2K            -         b1 ION_BEAMS              up<pil -<-                                          | bExtraterresial bActsAsCity bOutsideBorders bMilitaryStructu | CISLUNAR_SPACE 
+SOLAR_SYSTEM_BASE                  P2K            -         b1 SOLAR_ORDNANCE         up<pil -<-                                          | bExtraterresial bActsAsCity bOutsideBorders bMilitaryStructu | INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE 
+INTERSTELLAR_BASE                  P2K            -         b1 WEAPONIZED_GRAVITY_FIE up<pil -<-                                          | bExtraterresial bActsAsCity bOutsideBorders bMilitaryStructu | ORION_ARM TRANSTELLAR_SPACE MILKY_WAY GALACTIC_CORE 
+INTERGALACTIC_BASE                 P2K            -         b1 EXTREME_ENERGY_WEAPONS up<pil -<-                                          | bExtraterresial bActsAsCity bOutsideBorders bMilitaryStructu | LOCAL_GROUP VIRGO_SUPERCLUSTER INTERGALACTIC_VOID OBSERVABLE_UNIVERSE +1 
+HYPERSPACE_BUNKER                  P2K            -         b1 COSMIC_WARFARE         up<pil -<-                                          | bExtraterresial bActsAsCity bOutsideBorders bMilitaryStructu | HYPERSPACE DISTANT_PAST DISTANT_FUTURE BRANESPACE 
+LUNAR_BASE                         P2K            0/0/2     b1 LUNAR_COLONIZATION     up<pil LUNAR_OUTPOST<-                              | bExtraterresial bOutsideBorders | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +2 
+LUNAR_OUTPOST                      P2K            0/0/4     b1 LUNAR_MANUFACTURING    up<pil LUNAR_HABITATION_COMPLEX<LUNAR_BASE          | bExtraterresial bOutsideBorders | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +2 
+LUNAR_HABITATION_COMPLEX           P2K            0/0/10    b1 PLANETARY_MANUFACTURIN up<pil -<LUNAR_OUTPOST                              | bExtraterresial bOutsideBorders | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +2 
+LUNAR_MINE                         P2K            0/5       b1 LUNAR_MANUFACTURING    up<pil -<LUNAR_MINING_OUTPOST                       | bExtraterresial bOutsideBorders | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +2 
+LUNAR_MINING_OUTPOST               P2K            0/1       b1 LUNAR_COLONIZATION     up<pil LUNAR_MINE<-                                 | bExtraterresial bOutsideBorders | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +2 
+COLONY_HABITAT_SMALL               P2K            0/0/2     b1 LUNAR_COLONIZATION     up<pil COLONY_HABITAT_MEDIUM<-                      | bExtraterresial bRequiresFlatlands | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +9 
+COLONY_HABITAT_MEDIUM              P2K            0/0/5     b1 LUNAR_MANUFACTURING    up<pil COLONY_HABITAT_LARGE<COLONY_HABITAT_SMALL    | bExtraterresial bRequiresFlatlands | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +9 
+COLONY_HABITAT_LARGE               P2K            1/1/8     b1 PLANETARY_MANUFACTURIN up<pil COLONY_HABITAT_HUGE<COLONY_HABITAT_MEDIUM    | bExtraterresial bRequiresFlatlands | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +9 
+COLONY_HABITAT_HUGE                P2K            1/2/10    b1 LUNAR_TRADE            up<pil -<COLONY_HABITAT_LARGE                       | bExtraterresial bRequiresFlatlands | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +9 
+COLONY_HYDROPONICS                 P2K            3         b1 LUNAR_MANUFACTURING    up<pil -<-                                          | bExtraterresial bRequiresFlatlands | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +9 
+COLONY_MANUFACTORY                 P2K            0/5       b1 LUNAR_MANUFACTURING    up<pil -<-                                          | bExtraterresial bRequiresFlatlands | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +9 
+COLONY_EXTRACTION_FACILITY         P2K            0/6       b1 LUNAR_MANUFACTURING    up<pil -<-                                          | bExtraterresial bHillsMakesValid bOutsideBorders | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +2 
+COLONY_SOLAR_ARRAY                 P2K            0/5/5     b1 LUNAR_MANUFACTURING    up<pil -<-                                          | bExtraterresial | LUNAR_DOME LUNAR_MARE LUNAR_HIGHLAND LUNAR_REGOLITH +12 
+LISTENING_NODE                     P2K            -         b1 PLANETARY_DEFENSES     up<pil -<-                                          | bExtraterresial bOutsideBorders bMilitaryStructure bBombarda | CISLUNAR_SPACE ORBIT 

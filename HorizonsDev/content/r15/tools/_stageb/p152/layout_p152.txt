@@ -1,0 +1,15 @@
+constants old {'WIDE': 1400, 'MAX_ROWS': 12, 'MIN_CHART': 340} new {'WIDE': 1400, 'MAX_ROWS': 12, 'MIN_CHART': 340}
+1920 x 1080 fs 0: wide True  chart (16, 56, 768) caption y 828 capH 76 (4.00 rows of 18; old 40 = 2 rows) others UNCHANGED
+1920 x 1080 fs 1: wide True  chart (16, 56, 768) caption y 828 capH 88 (4.00 rows of 21; old 46 = 2 rows) others UNCHANGED
+    1920 x 1080 check: chart 768 px (768 wanted), capH 88 >= 3 rows (67): OK
+1920 x 1080 fs 2: wide True  chart (16, 56, 768) caption y 828 capH 100 (4.00 rows of 24; old 52 = 2 rows) others UNCHANGED
+1024 x  768 fs 0: wide False chart (16, 56, 354) caption y 414 capH None (- rows of 18; old 40 = 2 rows) others UNCHANGED
+1024 x  768 fs 1: wide False chart (16, 56, 306) caption y 366 capH None (- rows of 21; old 46 = 2 rows) others UNCHANGED
+1024 x  768 fs 2: wide False chart (16, 56, 258) caption y 318 capH None (- rows of 24; old 52 = 2 rows) others UNCHANGED
+1280 x  720 fs 0: wide True  chart (16, 56, 512) caption y 572 capH 76 (4.00 rows of 18; old 40 = 2 rows) others UNCHANGED
+1280 x  720 fs 1: wide True  chart (16, 56, 512) caption y 572 capH 88 (4.00 rows of 21; old 46 = 2 rows) others UNCHANGED
+1280 x  720 fs 2: wide True  chart (16, 56, 512) caption y 572 capH 100 (4.00 rows of 24; old 52 = 2 rows) others UNCHANGED
+1366 x  768 fs 0: wide False chart (16, 56, 354) caption y 414 capH None (- rows of 18; old 40 = 2 rows) others UNCHANGED
+1366 x  768 fs 1: wide True  chart (16, 56, 546) caption y 606 capH 88 (4.00 rows of 21; old 46 = 2 rows) others UNCHANGED
+1366 x  768 fs 2: wide True  chart (16, 56, 546) caption y 606 capH 100 (4.00 rows of 24; old 52 = 2 rows) others UNCHANGED
+RESULT: 0 problems

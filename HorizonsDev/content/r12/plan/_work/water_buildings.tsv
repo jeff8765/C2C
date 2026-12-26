@@ -1,0 +1,629 @@
+col	req	kind	type	name	cost	src	needs	effect
+1	coast0	world	BUILDING_PC_BLOMBOS_CAVE	PC Blombos Cave	40	core	coast; orfeature CAVES; map EARTH	F/P/C 3/3; G/R/C/E 3; propertymanipulators
+1	river	world	BUILDING_PC_KLASIES_RIVER_CAVES	PC Klasies River Caves	40	core	river; orfeature CAVES; map EARTH	F/P/C 3/3; G/R/C/E 3; propertymanipulators
+2	coast0	ordinary	BUILDING_DRIFTWOOD_GATHERER	Driftwood Gatherer	15	core	coast; map EARTH	F/P/C 0/1
+2	coast0	ordinary	BUILDING_TIDEPOOL_SCAVENGER	Tidepool Scavenger	15	core	coast; map EARTH	F/P/C 1; Health -1; techyield
+2	river+coast0	world	BUILDING_HZ_MAKAPANSGAT_PEBBLE	Makapansgat Pebble	90	Horizons	river; coast; map EARTH	G/R/C/E 0/0/2; Happiness 2
+5	river	ordinary	BUILDING_BATHING_RITUAL	Bathing Ritual	30	core	river; map EARTH	Health 1; propertymanipulators
+5	river	ordinary	BUILDING_QUERN	Quern	30	core	river; map EARTH; bonus BONUS_GRAINS; or-bonus BONUS_STONE	F/P/C 1; Health 1
+5	river	ordinary	BUILDING_ROPE_BRIDGE	Rope Bridge	30	core	river; map EARTH; bonus BONUS_ROPE	F/P/C 0/0/1; F/P/C % 0/0/1; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 1; Defense -1
+6	coast0	ordinary	BUILDING_BEACH_SAND_GATHERER	Beach Sand Gatherer	35	core	coast; map EARTH	G/R/C/E 1
+6	coast0	ordinary	BUILDING_TRAP_SEA_OTTER	Trap (Sea Otter)	35	core	coast; map EARTH	F/P/C 1; G/R/C/E 1
+6	fresh	ordinary	BUILDING_CLAY_PIT	Clay Pit	35	core	fresh water; map EARTH	F/P/C 0/1; G/R/C/E 1; extrafreebonuses
+6	river	ordinary	BUILDING_TRAP_BEAVER	Trap (Beaver)	35	core	river; map EARTH	F/P/C 1; G/R/C/E 1
+6	river	ordinary	BUILDING_TRAP_MINK	Trap (Mink)	35	core	river; map EARTH	F/P/C 1; G/R/C/E 1
+7	coast0	culture	BUILDING_CULTURE_CARIB	Culture (Carib)	240	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+7	coast0	culture	BUILDING_HZ_CULTURE_MIKMAQ	Culture (Mi'kmaq)	240	Horizons	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+7	coast0	world	BUILDING_LL_KILGII_GWAAY	LL Kilgii Gwaay	160	core	coast; map EARTH	F/P/C 2/5; G/R/C/E 2
+7	coast0	world	BUILDING_LL_MCCALLUM	LL McCallum	160	core	coast; map EARTH	F/P/C 3/3; G/R/C/E 3
+7	river	ordinary	BUILDING_LAUNDRY_HUT	Laundry Hut	40	core	river; map EARTH; or-bonus BONUS_CLOTHING	Happiness 1; Health 1; propertymanipulators
+8	coast0	ordinary	BUILDING_FISHERMANS_HUT	Fisherman's Hut	45	core	coast; map EARTH; bonus BONUS_ROPE	F/P/C 1; G/R/C/E 1; Health 1; plotyield; techyield; extrafreebonuses
+8	river	ordinary	BUILDING_CAMP_HIPPO	Camp (Hippo)	45	core	river; orterrain MARSH; map EARTH	F/P/C 1; G/R/C/E 1
+8	river+coast0	ordinary	BUILDING_FISH_TRAPS	Fish Traps	45	core	river; coast; map EARTH; bonus BONUS_BASKETS	F/P/C 1; terrainyield
+8	river+coast0	ordinary	BUILDING_NET_CRAB	Net (Crab)	45	core	river; coast; map EARTH	F/P/C 1; G/R/C/E 1
+8	river+coast0	ordinary	BUILDING_NET_EEL	Net (Eel)	45	core	river; coast; map EARTH	F/P/C 1; G/R/C/E 1
+8	river+coast0	ordinary	BUILDING_NET_LOBSTER	Net (Lobster)	45	core	river; coast; map EARTH	F/P/C 1; G/R/C/E 1
+8	river+coast0	ordinary	BUILDING_NET_PRAWN	Net (Prawn)	45	core	river; coast; map EARTH	F/P/C 1; G/R/C/E 1; Health 1
+8	river+coast0	ordinary	BUILDING_NET_SALMON	Net (Salmon)	45	core	river; coast; orfeature FOREST_YOUNG,FOREST,FOREST_ANCIENT,FOREST_BURNT; map EARTH	F/P/C 1; G/R/C/E 1; Health 1
+8	river+coast0	ordinary	BUILDING_NET_SHRIMP	Net (Shrimp)	45	core	river; coast; map EARTH	F/P/C 1; G/R/C/E 1; Health 1
+10	coast0	culture	BUILDING_CULTURE_ARAWAK	Culture (Arawak)	336	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+10	coast0	culture	BUILDING_CULTURE_MAORI	Culture (Maori)	336	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+10	coast0	ordinary	BUILDING_BURIAL_TRADITION_SEA	Burial Tradition (Sea)	56	core	coast; map EARTH	G/R/C/E 0/0/1; Health 1
+10	coast0	ordinary	BUILDING_WATER_BURIALS	Water Burials	56	core	coast; map EARTH	G/R/C/E 0/0/1; Health 1; propertymanipulators
+10	coast10	world	BUILDING_HZ_SAHUL_CROSSING	The Sahul Crossing	336	Horizons	coast; map EARTH	F/P/C 0/0/12; TradeRoutes 3; TradeRouteModifier 30
+10	river+coast0	ordinary	BUILDING_HZ_RAFT_LANDING	Raft Landing	56	Horizons	river; coast; map EARTH	F/P/C 1
+11	coast0	culture	BUILDING_CULTURE_TUCANO	Culture (Tucano)	372	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+11	coast0	culture	BUILDING_CULTURE_VALDIVIAN	Culture (Valdivian)	372	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+11	coast0	culture	BUILDING_CULTURE_YOLNGU	Culture (Yolngu)	372	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+11	coast0	ordinary	BUILDING_SPEARFISHER	Spearfisher	62	core	coast; map EARTH	terrainyield
+11	river	ordinary	BUILDING_LOG_BRIDGE	Log Bridge	62	core	river; map EARTH; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER	F/P/C 0/0/2; F/P/C % 0/0/2; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 2; Defense -1
+12	coast0	culture	BUILDING_HZ_CULTURE_TLINGIT	Culture (Tlingit)	408	Horizons	coast; orfeature FOREST_YOUNG,FOREST,FOREST_ANCIENT,FOREST_BURNT; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+12	fresh	ordinary	BUILDING_WATER_TROUGH	Water Trough	45	core	fresh water; map EARTH; or-bonus BONUS_WOOD	Health 1; propertymanipulators
+13	coast0	culture	BUILDING_CULTURE_FUEGIAN	Culture (Fuegian)	444	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+13	coast10	world	BUILDING_ANCIENT_WAY_OF_THE_WAVES	Ancient Way of the Waves	444	core	coast; map EARTH	propertymanipulators
+13	coast10	world	BUILDING_LL_RICHARDSON_ISLAND	LL Richardson Island	296	core	coast; map EARTH	F/P/C 2/5; G/R/C/E 2
+13	river	ordinary	BUILDING_RIVER_PORT	River Port	74	core	river; map EARTH; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER	river plots F/P/C 0/0/1; TradeRouteModifier 5; propertymanipulators
+13	river+coast0	ordinary	BUILDING_CANOE_BUILDER	Canoe Builder	74	core	river; coast; map EARTH; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER,BONUS_LEATHER	F/P/C 0/1; G/R/C/E 1
+14	coast0	culture	BUILDING_CULTURE_CHUMASH	Culture (Chumash)	480	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+14	coast0	ordinary	BUILDING_BOATYARD	Boatyard	80	core	coast; orimprovement FISHING_BOATS,FISHING_BOATS; map EARTH	Health -1
+14	coast0	ordinary	BUILDING_FISHMONGER	Fishmonger	80	core	coast; map EARTH; or-bonus BONUS_RAW_FISH,BONUS_SHELLFISH	F/P/C 1; G/R/C/E 1; bonusyield
+14	coast0	ordinary	BUILDING_HZ_CANOE_HOUSE	Canoe House	80	Horizons	coast; map EARTH; or-bonus BONUS_WOOD,BONUS_BAMBOO,BONUS_PRIME_TIMBER	G/R/C/E 1
+14	coast0	ordinary	BUILDING_SPONGE_GATHERER	Sponge Gatherer	80	core	coast; orfeature CORAL_REEF,CORAL_REEF_BEACON,CORAL_REEF_LIGHTHOUSE,PLATY_GREAT_BARRIER; map EARTH	G/R/C/E 1; Health 1; extrafreebonuses
+14	river	world	BUILDING_HZ_BAIAMES_NGUNNHU	Baiame's Ngunnhu	480	Horizons	river; map EARTH	F/P/C 7; G/R/C/E 0/0/7; Happiness 2; Health 2; GreatPeopleRateChange 4; propertymanipulators
+15	coast0	culture	BUILDING_CULTURE_HAIDA	Culture (Haida)	516	module:Cultures	coast; orfeature FOREST_YOUNG,FOREST,FOREST_ANCIENT,FOREST_BURNT; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+16	coast0	culture	BUILDING_CULTURE_CHAVIN	Culture (Chavin)	552	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+16	coast0	culture	BUILDING_CULTURE_JOMON	Culture (Jomon)	552	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+16	coast0	ordinary	BUILDING_CORMORANT_TRAINER	Cormorant Trainer	92	core	coast; map EARTH	F/P/C 1; G/R/C/E 1/0/1
+16	river	ordinary	BUILDING_FARM_ANIMAL_DUCK	Farm - Animal (Duck)	92	core	river; map EARTH	F/P/C 1; G/R/C/E 1; Health 1
+16	river	ordinary	BUILDING_FARM_ANIMAL_GOOSE	Farm - Animal (Goose)	92	core	river; map EARTH	F/P/C 1; G/R/C/E 1; Health 1
+17	coast0	culture	BUILDING_CULTURE_BACTRIC	Culture (Bactric)	588	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+17	coast0	culture	BUILDING_CULTURE_HYKSOSI	Culture (Hyksosi)	588	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+17	coast0	culture	BUILDING_CULTURE_PASHTUN	Culture (Pashtun)	588	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+17	coast0	culture	BUILDING_CULTURE_TRANSOXANIAN	Culture (Transoxanian)	588	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+17	coast0	culture	BUILDING_CULTURE_XIANBEI	Culture (Xianbei)	588	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+18	coast0	culture	BUILDING_CULTURE_RAPA_NUI	Culture (Rapa Nui)	624	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+18	coast10	world	BUILDING_MOAI_STATUES	Moai Statues	624	core	coast; map EARTH; bonus BONUS_STONE	G/R/C/E 0/0/4; GreatPeopleRateChange 1; plotyield; propertymanipulators
+19	river	ordinary	BUILDING_BAMBOO_BRIDGE	Bamboo Bridge	111	core	river; map EARTH; or-bonus BONUS_WOOD,BONUS_BAMBOO	F/P/C 0/0/3; F/P/C % 0/0/3; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 3; Defense -1
+20	coast0	culture	BUILDING_CULTURE_ANDAMANESE	Culture (Andamanese)	708	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+20	coast0	culture	BUILDING_CULTURE_CELTIBERIAN	Culture (Celtiberian)	708	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+20	coast0	culture	BUILDING_CULTURE_GUYANESE	Culture (Guyanese)	708	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+20	coast0	culture	BUILDING_CULTURE_HEMUDU	Culture (Hemudu)	708	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+20	coast0	culture	BUILDING_CULTURE_LUNDA	Culture (Lunda)	708	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+20	coast0	culture	BUILDING_CULTURE_LUSITANIAN	Culture (Lusitanian)	708	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+20	coast0	culture	BUILDING_CULTURE_MALAGASY	Culture (Malagasy)	708	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+20	coast0	culture	BUILDING_CULTURE_ZIMBABWEAN	Culture (Zimbabwean)	708	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+20	river	ordinary	BUILDING_RICE_PADDY	Rice Paddy	118	core	river; map EARTH	F/P/C 1; G/R/C/E 1; Health 1; propertymanipulators
+21	coast0	culture	BUILDING_CULTURE_BATEK	Culture (Batek)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_CULTURE_BELIZEAN	Culture (Belizean)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_CULTURE_ETRUSCAN	Culture (Etruscan)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_CULTURE_GEORGIAN	Culture (Georgian)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_CULTURE_KOGI	Culture (Kogi)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_CULTURE_MING	Culture (Ming)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_CULTURE_MITTANNI	Culture (Mittanni)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_CULTURE_MOCOVI	Culture (Mocovi)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_CULTURE_PHILISTINE	Culture (Philistine)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_CULTURE_QULLA	Culture (Qulla)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_CULTURE_SENEGALI	Culture (Senegali)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_CULTURE_SINTASHTA	Culture (Sintashta)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_CULTURE_VANDAL	Culture (Vandal)	750	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	coast0	culture	BUILDING_HZ_CULTURE_LAPITA	Culture (Lapita)	750	Horizons	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+21	river	national	BUILDING_STRATEGIC_GRAIN_RESERVE	Strategic Grain Reserve	250	core	river; map EARTH	G/R/C/E 0/0/2; Health 1; GlobalHealth 1; GreatPeopleRateChange 2; FoodKept 20
+22	coast0	culture	BUILDING_CULTURE_AVERNIAN	Culture (Avernian)	792	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+22	coast0	culture	BUILDING_CULTURE_CARAL_SUPE	Culture (Caral Supe)	792	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+22	coast0	culture	BUILDING_CULTURE_KUSHITE	Culture (Kushite)	792	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+22	coast0	culture	BUILDING_CULTURE_LEBANESE	Culture (Lebanese)	792	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+22	coast0	culture	BUILDING_CULTURE_MOCHE	Culture (Moche)	792	module:Cultures	coast; orterrain PEAK; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+22	coast0	culture	BUILDING_CULTURE_PHOENICIAN	Culture (Phoenician)	792	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+22	coast0	culture	BUILDING_CULTURE_PUELCHE	Culture (Puelche)	792	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+22	coast0	culture	BUILDING_CULTURE_TONGAN	Culture (Tongan)	792	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+22	coast0	culture	BUILDING_CULTURE_VANATUAN	Culture (Vanatuan)	792	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+22	coast0	ordinary	BUILDING_CAMP_NARWHAL	Camp (Narwhal)	132	core	coast; orterrain ICE; map EARTH	F/P/C 1; G/R/C/E 1
+22	coast0	ordinary	BUILDING_SAIL_WEAVER	Sail Weaver	132	core	coast; map EARTH; or-bonus BONUS_LEATHER,BONUS_CLOTH	G/R/C/E 1; Health -1; extrafreebonuses
+22	coast0	ordinary	BUILDING_SHIPWRIGHT	Shipwright	132	core	coast; map EARTH; bonus BONUS_ROPE; or-bonus BONUS_SAILS	F/P/C 0/1; G/R/C/E 1
+22	coast0	ordinary	BUILDING_TEMPLE_OF_ENKI	Temple of Enki	160	core	coast; map EARTH	G/R/C/E 0/0/1; G/R/C/E % 0/0/2; GreatPeopleRateChange 1; freepromo; unitcombatfreeexperiences; propertymanipulators
+23	coast0	ordinary	BUILDING_HZ_WAR_GALLEY_SLIP	War Galley Slip	139	Horizons	coast; map EARTH	unitcombatfreeexperiences
+23	coast0	ordinary	BUILDING_HZ_WAYFINDERS_LODGE	Wayfinders' Lodge	139	Horizons	coast; map EARTH	G/R/C/E 0/0/1; TradeRouteModifier 5; propertymanipulators
+23	coast0	world	BUILDING_HZ_TAPUTAPUATEA	Taputapuatea	834	Horizons	coast; map EARTH	G/R/C/E 0/0/4; GreatPeopleRateChange 2; propertymanipulators; globalbuildingextracommerces
+23	coast10	world	BUILDING_HZ_EXPEDITION_TO_PUNT	Expedition to Punt	834	Horizons	coast; map EARTH	G/R/C/E 0/0/3; TradeRoutes 1; TradeRouteModifier 25; GreatPeopleRateChange 2; extrafreebonuses; propertymanipulators
+23	coast10	world	BUILDING_HZ_SHIPSHEDS_OF_ZEA	Shipsheds of Zea	834	Horizons	coast; map EARTH	G/R/C/E 0/0/9; GreatPeopleRateChange 4; propertymanipulators
+24	coast0	culture	BUILDING_CULTURE_ATHENIAN	Culture (Athenian)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_CARTHAGINIAN	Culture (Carthaginian)	876	module:Cultures	coast; orterrain DESERT; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_CATALONIAN	Culture (Catalonian)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_JAVANESE	Culture (Javanese)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_JUTE	Culture (Jute)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_LONGOBARDIAN	Culture (Longobardian)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_LULE	Culture (Lule)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_MEDIAN	Culture (Median)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_MELANESIAN	Culture (Melanesian)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_NABATEANS	Culture (Nabateans)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_PILAGA	Culture (Pilaga)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_SEMANG	Culture (Semang)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_SICILIAN	Culture (Sicilian)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_TUNGUS	Culture (Tungus)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_XIA	Culture (Xia)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_YAGHAN	Culture (Yaghan)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	culture	BUILDING_CULTURE_YAGUA	Culture (Yagua)	876	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+24	coast0	ordinary	BUILDING_FISH_PENS	Unit Reward - Fish Pens	292	core	coast; map EARTH	F/P/C 1; Happiness 1
+24	coast0	ordinary	BUILDING_LIGHTHOUSE	Lighthouse	146	core	coast; map EARTH; or-bonus BONUS_BRICKS,BONUS_STONE,BONUS_MARBLE	plotyield
+24	river	ordinary	BUILDING_STONE_BRIDGE	Stone Bridge	146	core	river; map EARTH; bonus BONUS_STONE	F/P/C 0/0/4; F/P/C % 0/0/4; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 4; Defense -1
+25	coast0	culture	BUILDING_CULTURE_CANARI	Culture (Canari)	918	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+25	coast0	culture	BUILDING_CULTURE_GOKTURK	Culture (Gokturk)	918	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+25	coast0	culture	BUILDING_CULTURE_HIMYARITE	Culture (Himyarite)	918	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+25	coast0	culture	BUILDING_CULTURE_HOPEWELL	Culture (Hopewell)	918	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+25	coast0	culture	BUILDING_CULTURE_KILLKE	Culture (Killke)	918	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+25	coast0	culture	BUILDING_CULTURE_MANI	Culture (Mani)	918	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+25	coast0	culture	BUILDING_CULTURE_MOHAWK	Culture (Mohawk)	918	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+25	coast0	culture	BUILDING_CULTURE_POYA	Culture (Poya)	918	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+25	coast0	culture	BUILDING_CULTURE_PUNTIC	Culture (Puntic)	918	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+25	coast0	culture	BUILDING_CULTURE_QUERANDI	Culture (Querandi)	918	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+25	coast0	culture	BUILDING_CULTURE_TAJIK	Culture (Tajik)	918	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+25	coast0	culture	BUILDING_HZ_CULTURE_PARACAS	Culture (Paracas)	918	Horizons	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+25	coast0	ordinary	BUILDING_SALT_EVAPORATION_POND	Salt Evaporation Pond	153	core	coast; map EARTH	F/P/C 0/0/1; G/R/C/E 1
+25	coast0	ordinary	BUILDING_SALT_EVAPORATION_WORKS	Salt Evaporation Works	153	core	coast; map EARTH; or-bonus BONUS_COPPER_WARES,BONUS_IRON_WARES,BONUS_LEAD_WARES	F/P/C 0/0/1; G/R/C/E 1
+25	coast10	world	BUILDING_HZ_TYRIAN_PURPLE	Tyrian Purple Dye Works	918	Horizons	coast; map EARTH; or-bonus BONUS_MUREX,BONUS_DYE	G/R/C/E 5/0/2; Health -1; GreatPeopleRateChange 2; extrafreebonuses; propertymanipulators
+27	coast0	culture	BUILDING_CULTURE_OMANI	Culture (Omani)	960	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+27	coast0	culture	BUILDING_CULTURE_SABBATEAN	Culture (Sabbatean)	960	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+27	coast0	culture	BUILDING_HZ_CULTURE_MARAJOARA	Culture (Marajoara)	960	Horizons	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+27	coast0	world	BUILDING_HZ_AKROTIRI	Akrotiri	960	Horizons	coast; map EARTH	G/R/C/E 0/0/4; GreatPeopleRateChange 2; propertymanipulators; buildinghappiness
+27	river	ordinary	BUILDING_IRRIGATION_CANALS	Irrigation Canals	160	core	river; map EARTH	G/R/C/E -1; river plots F/P/C 1
+28	coast0	culture	BUILDING_CULTURE_DAYAK	Culture (Dayak)	1008	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+28	coast0	culture	BUILDING_CULTURE_INDUS	Culture (Indus)	1008	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+28	coast0	culture	BUILDING_CULTURE_KHITAN	Culture (Khitan)	1008	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+28	coast0	culture	BUILDING_CULTURE_WARI	Culture (Wari)	1008	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+28	coast0	culture	BUILDING_CULTURE_ZENU	Culture (Zenu)	1008	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+28	river	ordinary	BUILDING_RICE_TERRACE	Rice Terrace	332	core	river; orterrain HILL; map EARTH	F/P/C 2; G/R/C/E 1; Health 1; propertymanipulators
+28	river	ordinary	BUILDING_TERRACE	Terrace	332	core	river; orterrain HILL; map EARTH; or-bonus BONUS_STONE,BONUS_BRICKS	F/P/C 2; G/R/C/E 1; Health 1
+28	river	world	BUILDING_HZ_CLOACA_MAXIMA	Cloaca Maxima	1008	Horizons	river; map EARTH	G/R/C/E 0/0/2; Health 3; GreatPeopleRateChange 2; AreaHealth 1; propertymanipulators
+29	coast0	culture	BUILDING_CULTURE_BANDANESE	Culture (Bandanese)	1056	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+29	coast0	culture	BUILDING_CULTURE_HURRIANS	Culture (Hurrians)	1056	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+29	coast0	culture	BUILDING_CULTURE_LIBYAN	Culture (Libyan)	1056	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+29	coast0	culture	BUILDING_CULTURE_MINOAN	Culture (Minoan)	1056	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+29	coast0	culture	BUILDING_CULTURE_VENETIAN	Culture (Venetian)	1056	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_ADENAN	Culture (Adenan)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_CAPAYAN	Culture (Capayan)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_CHACHAPOYA	Culture (Chachapoya)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_CHAMORRAN	Culture (Chamorran)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_CHIMU	Culture (Chim?)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_GALATIAN	Culture (Galatian)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_GUANCHES	Culture (Guanches)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_NAHUA	Culture (Nahua)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_POVERTY_POINT	Culture (Poverty Point)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_RED_OCHER	Culture (Red Ocher)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_SAKA	Culture (Saka)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_TARASCAN	Culture (Tarascan)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast0	culture	BUILDING_CULTURE_TIWI	Culture (Tiwi)	1104	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+30	coast10	world	BUILDING_THE_COLOSSUS	The Colossus	1104	core	coast; map EARTH	G/R/C/E 0/0/6; all sea plots F/P/C 0/0/1; GreatPeopleRateChange 2; propertymanipulators
+30	fresh	ordinary	BUILDING_PLUMBERS_WORKSHOP	Plumber's Workshop	184	core	fresh water; map EARTH	G/R/C/E 1
+30	fresh	ordinary	BUILDING_WATER_PIPES	Water Pipes	184	core	fresh water; map EARTH; or-bonus BONUS_COPPER_WARES,BONUS_IRON_WARES,BONUS_LEAD_WARES	G/R/C/E -1; Health 1
+31	coast0	culture	BUILDING_CULTURE_ALGERIAN	Culture (Algerian)	1152	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+31	coast0	culture	BUILDING_CULTURE_HAWAIIAN	Culture (Hawaiian)	1152	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+31	coast0	culture	BUILDING_CULTURE_OPHIR	Culture (Ophir)	1152	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+31	coast0	culture	BUILDING_CULTURE_SOMALI	Culture (Somali)	1152	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+31	coast0	ordinary	BUILDING_GARBAGE_DOCK	Garbage Dock	192	core	coast; map EARTH	G/R/C/E -5; Happiness -1; Health 5; propertymanipulators
+31	coast0	ordinary	BUILDING_HARBOR	Harbor	192	core	coast; map EARTH; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER,BONUS_BAMBOO	TradeRouteModifier 5; terrainyield
+31	coast0	ordinary	BUILDING_HARBORMASTERS_OFFICE	Harbormaster's Office	192	core	coast; map EARTH	G/R/C/E 0/0/0/3; propertymanipulators
+31	coast0	ordinary	BUILDING_PIER	Pier	192	core	coast; map EARTH	G/R/C/E 0/0/1; Happiness 1; plotyield
+31	coast10	world	BUILDING_THE_GREAT_LIGHTHOUSE	The Great Lighthouse	1152	core	coast; map EARTH	G/R/C/E 0/0/6; CoastalTradeRoutes 2; GreatPeopleRateChange 2; propertymanipulators
+31	fresh	world	BUILDING_LAS_MEDULAS	Las Medulas	1152	core	fresh water; orterrain HILL; map EARTH	F/P/C 0/8; G/R/C/E 6; GreatPeopleRateChange 2
+32	coast0	culture	BUILDING_CULTURE_BASHKIR	Culture (Bashkir)	1200	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+32	coast0	culture	BUILDING_CULTURE_ENGLISH	Culture (English)	1200	module:Cultures	coast; orfeature FOREST_YOUNG,FOREST,FOREST_ANCIENT,FOREST_BURNT; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+32	coast0	culture	BUILDING_CULTURE_MERINA	Culture (Merina)	1200	module:Cultures	coast; orterrain HILL; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+32	coast0	culture	BUILDING_CULTURE_NOONGAR	Culture (Noongar)	1200	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+32	coast0	culture	BUILDING_CULTURE_SAFFARID	Culture (Saffarid)	1200	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+32	coast0	culture	BUILDING_HZ_CULTURE_BUGANDA	Culture (Baganda)	1200	Horizons	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+32	fresh	ordinary	BUILDING_HZ_WATER_MASTERS_CLOCK	Water Master's Clock	200	Horizons	fresh water; map EARTH	F/P/C 1; propertymanipulators
+33	coast0	ordinary	BUILDING_HZ_FISH_SALTING_VATS	Fish-Salting Vats	200	Horizons	coast; map EARTH; or-bonus BONUS_FISH,BONUS_CRAB,BONUS_CLAM	F/P/C 0/1; G/R/C/E 2; Health 1
+33	coast0	world	BUILDING_HZ_SALTERIES_OF_BAELO_CLAUDIA	Salteries of Baelo Claudia	1200	Horizons	coast; map EARTH	G/R/C/E 5/0/3; Health 2; TradeRoutes 1; GreatPeopleRateChange 2; AreaHealth 1; propertymanipulators
+34	river	world	BUILDING_HZ_AVENUE_OF_SPHINXES	Avenue of Sphinxes	1200	Horizons	river; map EARTH	G/R/C/E 0/0/3; Happiness 2; GreatPeopleRateChange 2; AreaHappiness 1; propertymanipulators
+36	coast0	culture	BUILDING_CULTURE_ALACALUFE	Culture (Alacalufe)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_ALEMANNIC	Culture (Alemannic)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_BURGUNDIAN	Culture (Burgundian)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_HELVETIAN	Culture (Helvetian)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_ICELANDIC	Culture (Icelandic)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_ILLYRIAN	Culture (Illyrian)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_KHAZAR	Culture (Khazar)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_NUMIDIAN	Culture (Numidian)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_QIN	Culture (Qin)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_SARMATIAN	Culture (Sarmatian)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_TAHITIAN	Culture (Tahitian)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_TAIRONA	Culture (Tairona)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_THREE_KINGDOMS	Culture (Three Kingdoms)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_CULTURE_YAMATO	Culture (Yamato)	1296	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	culture	BUILDING_HZ_CULTURE_FRISIAN	Culture (Frisian)	1296	Horizons	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+36	coast0	ordinary	BUILDING_SHIPYARD	Shipyard	216	core	coast; map EARTH	Health -1
+37	coast0	culture	BUILDING_CULTURE_ABBASID	Culture (Abbasid)	1350	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+37	coast0	culture	BUILDING_CULTURE_AVARIC	Culture (Avaric)	1350	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+37	coast0	culture	BUILDING_CULTURE_BAHRAINI	Culture (Bahraini)	1350	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+37	coast0	culture	BUILDING_CULTURE_DRAVIDIAN	Culture (Dravidian)	1350	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+37	coast0	culture	BUILDING_CULTURE_FURAWI	Culture (Furawi)	1350	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+37	coast0	culture	BUILDING_CULTURE_KUSHAN	Culture (Kushan)	1350	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+37	river	ordinary	BUILDING_RIVER_AUTHORITY	River Authority	225	core	river; map EARTH	river plots F/P/C 0/0/2; TradeRouteModifier 5; propertymanipulators
+38	coast0	culture	BUILDING_CULTURE_BATAVIAN	Culture (Batavian)	1404	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+38	coast0	culture	BUILDING_CULTURE_BAVARIAN	Culture (Bavarian)	1404	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+38	coast0	culture	BUILDING_CULTURE_DACIAN	Culture (Dacian)	1404	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+38	coast0	culture	BUILDING_CULTURE_FATIMID	Culture (Fatimid)	1404	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+38	coast0	culture	BUILDING_CULTURE_WARAY	Culture (Waray)	1404	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+38	coast0	ordinary	BUILDING_NAVAL_SHIPPING_WAREHOUSE	Naval Shipping Warehouse	234	core	coast; map EARTH	TradeRouteModifier 5; propertymanipulators
+38	coast0	ordinary	BUILDING_PORT	Port	234	Horizons	coast; map EARTH; or-bonus BONUS_PRIME_TIMBER,BONUS_STONE,BONUS_CEMENT	F/P/C 0/1; G/R/C/E 5/0/1; TradeRoutes 1; TradeRouteModifier 15; terrainyield
+38	river	ordinary	BUILDING_BRICK_BRIDGE	Brick Bridge	234	core	river; map EARTH; bonus BONUS_WOOD; or-bonus BONUS_STONE,BONUS_BRICKS	F/P/C 0/0/5; F/P/C % 0/0/5; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 5; Defense -1
+38	river	ordinary	BUILDING_WATERCLOCK	Waterclock	280	core	river; map EARTH; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER	F/P/C % 0/10; G/R/C/E -1
+38	river	world	BUILDING_HZ_TRAJANS_BRIDGE	Trajan's Bridge	1404	Horizons	river; map EARTH	F/P/C 0/5; G/R/C/E 0/0/3; TradeRoutes 1; GreatPeopleRateChange 2; MilitaryProductionModifier 20; propertymanipulators
+39	coast0	culture	BUILDING_CULTURE_AKSUMITE	Culture (Aksumite)	1458	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+39	coast0	culture	BUILDING_CULTURE_NIGERIAN	Culture (Nigerian)	1458	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+39	coast10	world	BUILDING_HZ_TOWER_OF_HERCULES	Tower of Hercules	1458	Horizons	coast; map EARTH	G/R/C/E 6/0/3; TradeRoutes 1; GreatPeopleRateChange 2; propertymanipulators
+40	coast0	ordinary	BUILDING_HZ_SPICE_EMPORIUM	Spice Emporium	243	Horizons	coast; map EARTH	G/R/C/E 2; TradeRouteModifier 5
+40	coast10	world	BUILDING_HZ_BERENIKE	Berenike	1458	Horizons	coast; map EARTH	G/R/C/E 3/0/3; TradeRoutes 1; GreatPeopleRateChange 2; propertymanipulators; globalbuildingextracommerces
+41	coast0	culture	BUILDING_CULTURE_BRITON	Culture (Briton)	1512	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+41	coast0	culture	BUILDING_CULTURE_CEYLONESE	Culture (Ceylonese)	1512	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+41	coast0	culture	BUILDING_CULTURE_MUISCA	Culture (Muisca)	1512	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+41	coast0	culture	BUILDING_CULTURE_THRACIAN	Culture (Thracian)	1512	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+41	river	ordinary	BUILDING_CHINAMPA	Chinampa	252	core	river; orterrain MARSH; map EARTH	F/P/C 2; G/R/C/E 1
+41	river	world	BUILDING_HZ_DUJIANGYAN	Dujiangyan Irrigation System	1512	Horizons	river; map EARTH	G/R/C/E 0/0/3; river plots F/P/C 1; Health 2; GreatPeopleRateChange 3; FoodKept 25; propertymanipulators
+41	river	world	BUILDING_HZ_GRAND_ANICUT	Grand Anicut	1512	Horizons	river; map EARTH	F/P/C 3; F/P/C % 15; river plots F/P/C 1; Health 2; GreatPeopleRateChange 2
+41	river	world	BUILDING_HZ_LINGQU_CANAL	Lingqu Canal	1512	Horizons	river; map EARTH	F/P/C 3/3; G/R/C/E 3; GreatPeopleRateChange 2
+42	coast0	culture	BUILDING_CULTURE_BANGLADESHI	Culture (Bangladeshi)	1566	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+42	coast0	culture	BUILDING_CULTURE_SURINAMESE	Culture (Surinamese)	1566	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+42	coast0	world	BUILDING_HZ_ARISTOTLES_LAGOON	Aristotle's Lagoon	1566	Horizons	coast; map EARTH	G/R/C/E 0/4/3; GreatPeopleRateChange 3; propertymanipulators
+42	coast10	world	BUILDING_ITSUKUSHIMA_SHRINE	Itsukushima Shrine	1566	core	coast; map EARTH	G/R/C/E 4/0/4; TradeRoutes 1; GreatPeopleRateChange 4; plotyield
+42	coast10	world	BUILDING_THE_ERECHTHEUM	The Erechtheum	1566	core	coast; map EARTH	G/R/C/E 0/0/3; Happiness 1; Defense 100; GreatPeopleRateChange 2; freepromo; propertymanipulators
+42	fresh	ordinary	BUILDING_FOUNTAIN	Fountain	261	core	fresh water; map EARTH; bonus BONUS_CEMENT	G/R/C/E 0/0/1; Happiness 1; Health 1
+42	fresh	ordinary	BUILDING_HZ_CHAHAR_BAGH	Chahar Bagh	261	Horizons	fresh water; map EARTH	G/R/C/E 0/0/2; Happiness 1; Health 1
+43	coast0	ordinary	BUILDING_REPAIR_DOCK	Repair Dock	270	core	coast; map EARTH	
+43	river	world	BUILDING_HZ_MAMMISI_OF_DENDERA	Mammisi of Dendera	1620	Horizons	river; map EARTH	G/R/C/E 0/0/3; Health 2; GreatPeopleRateChange 2; AreaHealth 1; propertymanipulators
+44	coast0	culture	BUILDING_CULTURE_SERBIAN	Culture (Serbian)	1680	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+44	river	ordinary	BUILDING_NORIA	Noria	280	core	river; map EARTH; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER	G/R/C/E -3; river plots F/P/C 1; Health 1
+44	river	ordinary	BUILDING_WATERMILL	Watermill	280	core	river; map EARTH; bonus BONUS_GRAINS	F/P/C 2; Health 1
+44	river	world	BUILDING_HIERAPOLIS_SAWMILL	Hierapolis Sawmill	1680	core	river; map EARTH; or-bonus BONUS_STONE,BONUS_MARBLE	F/P/C 0/5; G/R/C/E 5/0/2; GreatPeopleRateChange 1
+44	river	world	BUILDING_HZ_CAMPUS_MARTIUS	Campus Martius	1680	Horizons	river; map EARTH	F/P/C 0/2; G/R/C/E 0/0/4; Happiness 2; GreatPeopleRateChange 2; MilitaryProductionModifier 15; Experience 3; propertymanipulators
+44	river	world	BUILDING_HZ_MAUSOLEUM_OF_AUGUSTUS	Mausoleum of Augustus	1680	Horizons	river; map EARTH	G/R/C/E 0/0/4; Happiness 2; GreatPeopleRateChange 2; propertymanipulators; buildinghappiness
+44	river	world	BUILDING_HZ_WATERWORKS_OF_SHUSHTAR	Waterworks of Shushtar	1680	Horizons	river; map EARTH	F/P/C 2/6; F/P/C % 0/10; river plots F/P/C 0/1; GreatPeopleRateChange 2
+44	river	world	BUILDING_SU_SONGS_WORKSHOP	Su Song's Workshop	1680	core	river; map EARTH	G/R/C/E 0/0/2; G/R/C/E % 0/12; GreatPeopleRateChange 1; propertymanipulators
+44	river	world	BUILDING_WANG_ZHENS_WORKSHOP	Wang Zhen's Workshop	1680	core	river; map EARTH; or-bonus BONUS_TOOLS	F/P/C % 0/25; G/R/C/E 0/0/2; G/R/C/E % 0/12; GreatPeopleRateChange 1; propertymanipulators
+45	coast0	ordinary	BUILDING_HZ_CEDAR_SHIPWRIGHTS	Cedar Shipwrights	280	Horizons	coast; map EARTH	F/P/C 0/1
+45	coast0	ordinary	BUILDING_HZ_HARBOR_MOLE	Harbor Mole	280	Horizons	coast; map EARTH	G/R/C/E 1; TradeRouteModifier 10
+45	coast0	world	BUILDING_HZ_COTHON_OF_CARTHAGE	Cothon of Carthage	1680	Horizons	coast; map EARTH	G/R/C/E 6/0/3; Happiness 1; TradeRoutes 1; GreatPeopleRateChange 3; propertymanipulators
+45	coast0	world	BUILDING_HZ_PIAZZALE_CORPORAZIONI	Piazzale delle Corporazioni	1680	Horizons	coast; map EARTH	F/P/C 0/2; G/R/C/E 5/0/4; Happiness 1; TradeRoutes 1; TradeRouteModifier 25; GreatPeopleRateChange 2; propertymanipulators
+45	fresh	ordinary	BUILDING_HZ_WATER_PUPPET_PAVILION	Water Puppet Pavilion	280	Horizons	fresh water; map EARTH	G/R/C/E 0/0/1; Happiness 1; propertymanipulators
+48	coast0	culture	BUILDING_CULTURE_ESTONIAN	Culture (Estonian)	1800	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	culture	BUILDING_CULTURE_FILIPINO	Culture (Filipino)	1800	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	culture	BUILDING_CULTURE_IRANIAN	Culture (Iranian)	1800	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	culture	BUILDING_CULTURE_JAPANESE	Culture (Japanese)	1800	module:Cultures	coast; orfeature FOREST_YOUNG,FOREST,FOREST_ANCIENT,FOREST_BURNT; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	culture	BUILDING_CULTURE_MARIC	Culture (Maric)	1800	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	culture	BUILDING_CULTURE_ODAWA	Culture (Odawa)	1800	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	culture	BUILDING_CULTURE_SELJUK	Culture (Seljuk)	1800	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	culture	BUILDING_CULTURE_SICAN	Culture (Sican)	1800	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	culture	BUILDING_CULTURE_TANG	Culture (Tang)	1800	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	culture	BUILDING_CULTURE_TASMANIAN	Culture (Tasmanian)	1800	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	culture	BUILDING_CULTURE_TUNISIAN	Culture (Tunisian)	1800	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	culture	BUILDING_HZ_CULTURE_AHOM	Culture (Ahom)	1800	Horizons	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	culture	BUILDING_HZ_CULTURE_MAJAPAHIT	Culture (Majapahit)	1800	Horizons	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+48	coast0	ordinary	BUILDING_HZ_SAIL_LOFT	Sail Loft	300	Horizons	coast; map EARTH; bonus BONUS_CLOTH	F/P/C 0/1; G/R/C/E 1
+48	coast10	world	BUILDING_HZ_HUSUNI_KUBWA	Husuni Kubwa	1800	Horizons	coast; map EARTH	G/R/C/E 4/0/2; TradeRoutes 1; TradeRouteModifier 25; GreatPeopleRateChange 2
+48	coast10	world	BUILDING_HZ_NAN_MADOL	Nan Madol	1800	Horizons	coast; map EARTH	F/P/C 0/5; G/R/C/E 0/0/6; Defense 25; GreatPeopleRateChange 2
+48	river	ordinary	BUILDING_CASTLE_DRAWBRIDGE	Castle Drawbridge	300	core	river; map EARTH; bonus BONUS_IRON_WARES; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER	TradeRoutes 1; TradeRouteModifier 3
+48	river	ordinary	BUILDING_COVERED_BRIDGE	Covered Bridge	300	core	river; map EARTH; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER	F/P/C 0/0/6; F/P/C % 0/0/6; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 6; Defense -1
+48	river	world	BUILDING_HZ_ZHAOZHOU_BRIDGE	Zhaozhou Bridge	1800	Horizons	river; map EARTH	F/P/C 0/3/3; TradeRoutes 1; TradeRouteModifier 20; GreatPeopleRateChange 2
+48	river+coast10	world	BUILDING_HZ_GRAND_CANAL	The Grand Canal	1800	Horizons	river; coast; map EARTH	F/P/C 3; G/R/C/E 0/0/3; TradeRoutes 2; GreatPeopleRateChange 2; propertymanipulators
+49	coast0	culture	BUILDING_CULTURE_ARAGONESE	Culture (Aragonese)	1860	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+49	coast0	culture	BUILDING_CULTURE_FIJIAN	Culture (Fijian)	1860	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+49	coast0	culture	BUILDING_CULTURE_KHWARAZMIAN	Culture (Khwarazmian)	1860	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+49	coast0	culture	BUILDING_CULTURE_UKRAINIAN	Culture (Ukrainian)	1860	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+49	coast0	national	BUILDING_GUILD_FISHMONGERS	Guild (Fishmongers)	664	core	coast; map EARTH	G/R/C/E 0/0/5; MaintenanceModifier 5; GreatPeopleRateChange 1; propertymanipulators; globalbuildingextracommerces
+49	river	ordinary	BUILDING_HZ_WATER_BLOWN_FURNACE	Water-Blown Furnace	310	Horizons	river; map EARTH; bonus BONUS_IRON_ORE; or-bonus BONUS_CHARCOAL,BONUS_COAL	F/P/C 0/1; F/P/C % 0/5; Health -1; propertymanipulators
+50	coast0	culture	BUILDING_CULTURE_BEDOUIN	Culture (Bedouin)	1920	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+50	coast0	culture	BUILDING_CULTURE_ORANG_ASLI	Culture (Orang Asli)	1920	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+50	coast10	world	BUILDING_HZ_MONT_SAINT_MICHEL	Mont-Saint-Michel	1920	Horizons	coast; map EARTH	G/R/C/E 0/0/6; G/R/C/E % 0/0/10; Defense 75; GreatPeopleRateChange 2; propertymanipulators
+50	coast10	world	BUILDING_SAINT_MARKS_BASILICA	Saint Mark's Basilica	1920	core	coast; map EARTH	G/R/C/E 0/0/4; Happiness 1; GreatPeopleRateChange 2; plotyield; propertymanipulators
+51	coast0	culture	BUILDING_CULTURE_ALBANIAN	Culture (Albanian)	1992	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+51	coast0	culture	BUILDING_CULTURE_GHURID	Culture (Ghurid)	1992	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+51	coast0	culture	BUILDING_CULTURE_GUARANI	Culture (Guarani)	1992	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+51	coast0	culture	BUILDING_CULTURE_KIPCHAK	Culture (Kipchak)	1992	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+51	coast0	culture	BUILDING_CULTURE_MOLLO	Culture (Mollo)	1992	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+51	coast0	culture	BUILDING_CULTURE_NORMAN	Culture (Norman)	1992	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+51	coast0	culture	BUILDING_CULTURE_SUNDANESE	Culture (Sundanese)	1992	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+51	river	ordinary	BUILDING_GREAT_CHINAMPA	Great Chinampa	332	core	river; orterrain MARSH; map EARTH	F/P/C 2; G/R/C/E 1; Health 1
+52	coast0	world	BUILDING_HZ_FONDACO_DEI_TEDESCHI	Fondaco dei Tedeschi	1992	Horizons	coast; map EARTH	G/R/C/E 4/0/3; TradeRoutes 3; GreatPeopleRateChange 3; propertymanipulators
+52	river	ordinary	BUILDING_HZ_FULLING_MILL	Fulling Mill	332	Horizons	river; map EARTH; or-bonus BONUS_WOOL,BONUS_CLOTH	F/P/C 0/2; G/R/C/E 1; propertymanipulators
+53	coast0	culture	BUILDING_CULTURE_FLEMISH	Culture (Flemish)	2064	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+53	coast0	culture	BUILDING_CULTURE_KITARAN	Culture (Kitaran)	2064	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+53	coast0	culture	BUILDING_CULTURE_KURDISH	Culture (Kurdish)	2064	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+53	coast0	culture	BUILDING_CULTURE_MAMELUK	Culture (Mameluk)	2064	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+53	coast0	culture	BUILDING_CULTURE_SENNAR	Culture (Sennar)	2064	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+53	coast0	culture	BUILDING_CULTURE_SLOVENIAN	Culture (Slovenian)	2064	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+53	coast0	culture	BUILDING_CULTURE_WALLACHIAN	Culture (Wallachian)	2064	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+53	river	ordinary	BUILDING_VIADUCT	Viaduct	344	core	river; map EARTH; or-bonus BONUS_STONE,BONUS_MARBLE,BONUS_BRICKS	F/P/C 0/0/7; F/P/C % 0/0/7; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 7; Defense -1
+54	coast0	culture	BUILDING_CULTURE_BRETON	Culture (Breton)	2136	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+54	coast0	culture	BUILDING_CULTURE_QING	Culture (Qing)	2136	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+54	coast0	culture	BUILDING_CULTURE_TATAR	Culture (Tatar)	2136	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+54	coast0	culture	BUILDING_CULTURE_URUGUAYAN	Culture (Uruguayan)	2136	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+55	coast0	culture	BUILDING_CULTURE_CZECH	Culture (Czech)	2208	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+55	coast0	culture	BUILDING_CULTURE_LITHUANIAN	Culture (Lithuanian)	2208	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+55	coast0	culture	BUILDING_CULTURE_TANZANIAN	Culture (Tanzanian)	2208	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+55	river	world	BUILDING_HZ_OSPEDALE_DEGLI_INNOCENTI	Ospedale degli Innocenti	2208	Horizons	river; map EARTH	G/R/C/E 0/0/4; GreatPeopleRateChange 2; propertymanipulators; buildinghappiness
+56	coast0	culture	BUILDING_CULTURE_ILOCANO	Culture (Ilocano)	2280	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+56	coast0	culture	BUILDING_HZ_CULTURE_RYUKYUAN	Culture (Ryukyuan)	2280	Horizons	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+56	coast0	ordinary	BUILDING_COMMERCIAL_PORT	Commercial Port	380	Horizons	coast; map EARTH; or-bonus BONUS_CEMENT,BONUS_STONE	F/P/C 0/1; G/R/C/E 6/1/2; TradeRoutes 2; TradeRouteModifier 40; terrainyield
+57	coast0	ordinary	BUILDING_HZ_LAZARETTO	Lazaretto	380	Horizons	coast; map EARTH	G/R/C/E -1; TradeRouteModifier 5; propertymanipulators
+57	coast0	ordinary	BUILDING_HZ_STATE_ARSENAL	State Arsenal	380	Horizons	coast; map EARTH	F/P/C 0/2; MilitaryProductionModifier 10
+57	coast10	national	BUILDING_HZ_TERSANE_I_AMIRE	Tersane-i Amire	760	Horizons	coast; map EARTH	F/P/C 0/3; GreatPeopleRateChange 1
+57	coast10	world	BUILDING_HZ_LAZZARETTO_VECCHIO	Lazzaretto Vecchio	2064	Horizons	coast; map EARTH	G/R/C/E 0/0/2; Health 2; GlobalHealth 1; GreatPeopleRateChange 2; propertymanipulators
+57	coast10	world	BUILDING_HZ_URANIBORG	Uraniborg	2550	Horizons	coast; map EARTH	G/R/C/E -20/10/4; GreatPeopleRateChange 2; propertymanipulators
+57	coast10	world	BUILDING_VENETIAN_ARSENAL	Venetian Arsenal	2460	core	coast; map EARTH	TradeRouteModifier 50; GreatPeopleRateChange 2; freepromo
+57	river	world	BUILDING_HZ_FUGGEREI	Fuggerei	2280	Horizons	river; map EARTH	G/R/C/E 0/0/3; Happiness 3; Health 1; GreatPeopleRateChange 2; propertymanipulators
+58	coast0	ordinary	BUILDING_HZ_HERRING_PACKING_HOUSE	Herring Packing House	380	Horizons	coast; map EARTH; or-bonus BONUS_FISH,BONUS_RAW_FISH	G/R/C/E 3; Health 1
+58	coast0	ordinary	BUILDING_HZ_HERRING_SMOKEHOUSE	Herring Smokehouse	380	Horizons	coast; map EARTH	G/R/C/E 2; Health 1
+58	coast0	world	BUILDING_HZ_SCANIA_MARKET	Scania Market	2280	Horizons	coast; map EARTH	G/R/C/E 8/0/2; Happiness 1; TradeRoutes 1; GreatPeopleRateChange 3; propertymanipulators
+59	coast0	ordinary	BUILDING_HZ_FLAKE_YARD	Flake Yard	380	Horizons	coast; map EARTH; or-bonus BONUS_FISH,BONUS_RAW_FISH	G/R/C/E 2; Health 1; TradeRouteModifier 10
+59	coast0	ordinary	BUILDING_HZ_SALVAGE_WHARF	Salvage Wharf	380	Horizons	coast; map EARTH	F/P/C 0/1; G/R/C/E 2
+59	coast0	world	BUILDING_HZ_RED_BAY_WHALING_STATION	Red Bay Whaling Station	2280	Horizons	coast; map EARTH	G/R/C/E 6/0/3; GreatPeopleRateChange 2; extrafreebonuses; propertymanipulators
+62	coast0	culture	BUILDING_CULTURE_GUATEMALAN	Culture (Guatemalan)	2460	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+62	coast0	culture	BUILDING_CULTURE_PANAMAN	Culture (Panaman)	2460	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+62	coast0	culture	BUILDING_CULTURE_UZBEK	Culture (Uzbek)	2460	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+62	coast0	culture	BUILDING_CULTURE_ZANZIBARI	Culture (Zanzibari)	2460	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+62	coast0	national	BUILDING_HZ_TRINITY_HOUSE	Trinity House	820	Horizons	coast; map EARTH	G/R/C/E 3/0/3; CoastalTradeRoutes 1; GreatPeopleRateChange 1; globalbuildingextracommerces
+62	coast0	ordinary	BUILDING_HZ_ROPEWALK	Ropewalk	410	Horizons	coast; map EARTH; or-bonus BONUS_HEMP_FIBERS,BONUS_COTTON_FIBERS	F/P/C 0/2
+62	coast0	ordinary	BUILDING_MARINA	Marina	410	core	coast; orimprovement FISHING_BOATS,WHALING_BOATS,WHALING_SHIPS,FISHING_BOATS; map EARTH	Health -1
+62	coast0	ordinary	BUILDING_TOLL_HOUSE	Toll House	332	core	coast; map EARTH	
+62	coast0	world	BUILDING_HZ_PALAZZO_SAN_GIORGIO	Palazzo San Giorgio	2460	Horizons	coast; map EARTH	G/R/C/E 0/0/3; GreatPeopleRateChange 2; propertymanipulators
+62	coast10	world	BUILDING_HZ_RIBEIRA_DAS_NAUS	Ribeira das Naus	2460	Horizons	coast; map EARTH	G/R/C/E 0/0/5; GreatPeopleRateChange 4
+62	coast10	world	BUILDING_ZHENG_HES_VOYAGE	Zheng He's Voyage	2460	core	coast; map EARTH	G/R/C/E 0/0/4; TradeRouteModifier 50; GreatPeopleRateChange 2
+63	coast0	culture	BUILDING_CULTURE_AZANDE	Culture (Azande)	2550	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+63	coast0	culture	BUILDING_CULTURE_MICRONESIAN	Culture (Micronesian)	2550	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+63	coast0	culture	BUILDING_CULTURE_PERUVIAN	Culture (Peruvian)	2550	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+63	coast0	culture	BUILDING_CULTURE_SAFAVID	Culture (Safavid)	2550	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+63	coast0	ordinary	BUILDING_HZ_CHART_HOUSE	Chart House	425	Horizons	coast; map EARTH; bonus BONUS_PAPER	G/R/C/E 2/1; freepromo; propertymanipulators
+63	coast10	world	BUILDING_HZ_CASA_DE_CONTRATACION	Casa de Contratacion	2550	Horizons	coast; map EARTH	G/R/C/E 6/2/2; GreatPeopleRateChange 2; propertymanipulators
+63	fresh	world	BUILDING_HZ_HELLBRUNN_TRICK_FOUNTAINS	Trick Fountains of Hellbrunn	2550	Horizons	fresh water; map EARTH	G/R/C/E 0/0/3; Happiness 2; GreatPeopleRateChange 1; propertymanipulators; buildinghappiness
+63	river	ordinary	BUILDING_CAUSEWAY	Causeway	425	core	river; map EARTH; or-bonus BONUS_STONE,BONUS_MARBLE,BONUS_BRICKS	F/P/C 0/0/8; F/P/C % 0/0/8; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 8; Defense -1
+64	coast0	culture	BUILDING_CULTURE_CHECHEN	Culture (Chechen)	2640	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+64	coast0	culture	BUILDING_CULTURE_CHILEAN	Culture (Chilean)	2640	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+64	coast0	culture	BUILDING_CULTURE_HAITIAN	Culture (Haitian)	2640	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+64	coast0	culture	BUILDING_CULTURE_HONGKONGER	Culture (Hongkonger)	2640	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+64	coast0	culture	BUILDING_CULTURE_JAMAICAN	Culture (Jamaican)	2640	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+64	coast0	culture	BUILDING_CULTURE_NEW_ZEALANDER	Culture (New Zealander)	2640	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+64	coast0	culture	BUILDING_CULTURE_TAGALOG	Culture (Tagalog)	2640	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+64	coast0	culture	BUILDING_HZ_CULTURE_BUGIS	Culture (Bugis)	2640	Horizons	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+64	coast0	ordinary	BUILDING_HZ_TREPANG_CURING_HOUSE	Trepang Curing House	440	Horizons	coast; map EARTH	F/P/C 0/1; G/R/C/E 3
+64	coast0	ordinary	BUILDING_HZ_WEATHER_GLASS_STATION	Weather Glass Station	440	Horizons	coast; map EARTH; bonus BONUS_GLASSWARE	F/P/C 1; G/R/C/E 0/3
+64	coast0	ordinary	BUILDING_PIRATES_COVE	Pirate's Cove	440	core	coast; map EARTH	G/R/C/E 15/0/0/-1; Happiness -1; Health -1; unitcombatfreeexperiences; propertymanipulators
+64	coast10	national	BUILDING_HZ_PUUHONUA_O_HONAUNAU	Pu'uhonua o Honaunau	880	Horizons	coast; map EARTH	G/R/C/E 0/0/3; Happiness 1; Health 2; propertymanipulators
+64	coast10	national	BUILDING_HZ_SACRA_INFERMERIA	Sacra Infermeria	880	Horizons	coast; map EARTH	Health 2; GreatPeopleRateChange 2; propertymanipulators
+64	coast10	world	BUILDING_MAGELLANS_VOYAGE	Magellan's Voyage	2640	core	coast; map EARTH	G/R/C/E 0/0/4; TradeRouteModifier 50; GreatPeopleRateChange 2; freepromo; propertymanipulators
+66	coast0	culture	BUILDING_CULTURE_BOLIVIAN	Culture (Bolivian)	2730	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+66	coast0	culture	BUILDING_CULTURE_DAHOMEY	Culture (Dahomey)	2730	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+66	coast0	culture	BUILDING_CULTURE_KAZAKH	Culture (Kazakh)	2730	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+66	coast0	culture	BUILDING_CULTURE_LATVIAN	Culture (Latvian)	2730	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+66	coast0	culture	BUILDING_CULTURE_LA_PLATAN	Culture (La Platan)	2730	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+66	coast0	culture	BUILDING_CULTURE_SAUDI	Culture (Saudi)	2730	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+66	coast0	culture	BUILDING_CULTURE_SWEDISH	Culture (Swedish)	2730	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+66	coast0	culture	BUILDING_CULTURE_TOBA	Culture (Toba)	2730	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+66	coast0	culture	BUILDING_CULTURE_WAYUU	Culture (Wayuu)	2730	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+66	coast0	ordinary	BUILDING_SPICE_VOYAGE	Spice Voyage	455	core	coast; map EARTH	F/P/C 0/0/3; G/R/C/E 5
+66	coast10	world	BUILDING_HZ_MANILA_GALLEON	Manila Galleon	2730	Horizons	coast; map EARTH	G/R/C/E 4; TradeRoutes 2; GreatPeopleRateChange 2
+67	coast0	ordinary	BUILDING_NAVAL_ACADEMY	Naval Academy	475	core	coast; map EARTH	G/R/C/E 0/0/3; freepromo; propertymanipulators
+67	coast10	world	BUILDING_HZ_TURTLE_SHIP_YARDS	Turtle Ship Yards	2850	Horizons	coast; map EARTH	G/R/C/E 0/0/7; GreatPeopleRateChange 4; freepromo; propertymanipulators
+67	river	ordinary	BUILDING_HZ_CANAL_BASIN	Canal Basin	475	Horizons	river; map EARTH	F/P/C 0/2; G/R/C/E 2; TradeRoutes 1; TradeRouteModifier 10; propertymanipulators
+67	river	world	BUILDING_HZ_ERIE_CANAL	Erie Canal	2850	Horizons	river; map EARTH	G/R/C/E 6; TradeRoutes 2; TradeRouteModifier 25; GreatPeopleRateChange 2
+68	coast0	ordinary	BUILDING_HZ_PRIZE_COURT	Prize Court	475	Horizons	coast; map EARTH	G/R/C/E 3
+69	coast0	culture	BUILDING_CULTURE_CAMBEBA	Culture (Cambeba)	2970	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+69	coast0	culture	BUILDING_CULTURE_IRISH	Culture (Irish)	2970	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+70	fresh	ordinary	BUILDING_WATER_TOWER	Water Tower	515	core	fresh water; map EARTH	G/R/C/E -2; Health 1
+70	river	ordinary	BUILDING_CHAIN_BRIDGE	Chain Bridge	515	core	river; map EARTH; bonus BONUS_IRON_WARES; or-bonus BONUS_WOOD,BONUS_PRIME_TIMBER	F/P/C 0/0/9; F/P/C % 0/0/9; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 9; Defense -1
+71	coast0	culture	BUILDING_CULTURE_AMIS	Culture (Amis)	3210	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+71	coast0	culture	BUILDING_CULTURE_ECUADORIAN	Culture (Ecuadorian)	3210	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+71	coast0	culture	BUILDING_CULTURE_KENYAN	Culture (Kenyan)	3210	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+71	coast0	culture	BUILDING_CULTURE_QUEBECKER	Culture (Quebecker)	3210	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+71	coast0	culture	BUILDING_CULTURE_SAMOAN	Culture (Samoan)	3210	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+71	coast0	culture	BUILDING_CULTURE_SUDANESE	Culture (Sudanese)	3210	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+71	coast0	culture	BUILDING_CULTURE_TURKISH	Culture (Turkish)	3210	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+71	coast0	ordinary	BUILDING_CUSTOMS_OFFICE	Customs Office	535	core	coast; map EARTH	
+71	coast0	ordinary	BUILDING_ENCLOSURE_SEAL	Enclosure - Seal	306	core	coast; map EARTH	G/R/C/E 0/0/3; Happiness 1; unitcombatfreeexperiences
+71	coast0	ordinary	BUILDING_ENCLOSURE_WALRUS	Enclosure - Walrus	1070	core	coast; map EARTH	G/R/C/E 0/0/3; Happiness 1; unitcombatfreeexperiences
+71	coast0	ordinary	BUILDING_FREE_PORT	Free Port	535	core	coast; map EARTH	TradeRouteModifier 5; propertymanipulators
+71	coast0	ordinary	BUILDING_HZ_HARBOR_TIME_BALL	Harbor Time Ball	535	Horizons	coast; map EARTH	TradeRouteModifier 10
+71	coast0	ordinary	BUILDING_YACHT_CLUB	Yacht Club	535	core	coast; orimprovement FISHING_BOATS,WHALING_BOATS,WHALING_SHIPS; map EARTH	G/R/C/E 5/0/5; Happiness 1
+71	coast0	world	BUILDING_BELL_ROCK_LIGHTHOUSE	Bell Rock Lighthouse	3210	core	coast; map EARTH	G/R/C/E 0/0/3; Happiness 1; CoastalTradeRoutes 1; GreatPeopleRateChange 1; propertymanipulators
+71	coast10	world	BUILDING_FEITORIA	Feitoria	3210	core	coast; map EARTH	G/R/C/E 0/0/1; GreatPeopleRateChange 2; plotyield; unitcombatfreeexperiences; propertymanipulators
+72	coast0	culture	BUILDING_CULTURE_ANGOLAN	Culture (Angolan)	3330	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+72	coast10	world	BUILDING_HZ_PORTSMOUTH_BLOCK_MILLS	Portsmouth Block Mills	3330	Horizons	coast; map EARTH; or-bonus BONUS_IRON_WARES,BONUS_STEEL_WARES	F/P/C % 0/25; GreatPeopleRateChange 2; propertymanipulators
+72	coast10	world	BUILDING_HZ_VOYAGE_OF_THE_BEAGLE	Voyage of the Beagle	3330	Horizons	coast; map EARTH	G/R/C/E 0/6/3; GreatPeopleRateChange 3; propertymanipulators
+72	fresh	ordinary	BUILDING_WIND_WATER_PUMP	Wind Water Pump	555	core	fresh water; map EARTH; or-bonus BONUS_COPPER_WARES,BONUS_IRON_WARES,BONUS_ALUMINUM_WARES	Health 2
+72	river	world	BUILDING_HZ_IRON_BRIDGE	The Iron Bridge	3330	Horizons	river; map EARTH; bonus BONUS_IRON_INGOTS	G/R/C/E 0/0/4; TradeRoutes 1; GreatPeopleRateChange 3; propertymanipulators
+72	river	world	BUILDING_HZ_SALTAIRE	Saltaire	3330	Horizons	river; map EARTH	F/P/C % 0/15; Health 2; GreatPeopleRateChange 2; propertymanipulators; buildinghappiness
+73	coast0	culture	BUILDING_CULTURE_GAUCHO	Culture (Gaucho)	3480	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+73	coast10	world	BUILDING_STATUE_OF_LIBERTY	Statue of Liberty	3480	core	coast; map EARTH	G/R/C/E 0/0/6; GreatPeopleRateChange 2; propertymanipulators
+74	coast0	ordinary	BUILDING_HZ_ZOOLOGICAL_STATION	Zoological Station	580	Horizons	coast; map EARTH	G/R/C/E 0/4; propertymanipulators
+74	coast0	world	BUILDING_HZ_THAMES_MARINE_POLICE_OFFICE	Thames Marine Police Office	3480	Horizons	coast; map EARTH	G/R/C/E 0/0/2/4; TradeRouteModifier 25; GreatPeopleRateChange 2; propertymanipulators; globalbuildingextracommerces
+75	coast0	national	BUILDING_HZ_CAPSTONE_HARBOR	West India Docks	1160	Horizons	coast; map EARTH	G/R/C/E 3; GreatPeopleRateChange 2; freepromo; propertymanipulators; globalbuildingextracommerces
+75	coast0	ordinary	BUILDING_HZ_WET_DOCK	Wet Dock	580	Horizons	coast; map EARTH	G/R/C/E 2; propertymanipulators
+75	river	world	BUILDING_HZ_BARA_IMAMBARA	Bara Imambara	3480	Horizons	river; map EARTH	G/R/C/E 0/0/4; Happiness 3; GreatPeopleRateChange 2; propertymanipulators
+75	river	world	BUILDING_HZ_VAUXHALL_GARDENS	Vauxhall Gardens	3480	Horizons	river; map EARTH	G/R/C/E 0/0/4; GreatPeopleRateChange 1; propertymanipulators; buildinghappiness
+76	river	world	BUILDING_HZ_SRIRANGAPATNA_FORT	Srirangapatna Fort	3480	Horizons	river; map EARTH	G/R/C/E 2/0/5; Happiness 2; Defense 50; GreatPeopleRateChange 2; unitcombatfreeexperiences; propertymanipulators
+77	coast0	ordinary	BUILDING_HZ_LIGHTHOUSE_DEPOT	Lighthouse Depot	580	Horizons	coast; map EARTH	G/R/C/E 0/2; TradeRouteModifier 10
+77	coast0	world	BUILDING_HZ_CORDOUAN_LIGHTHOUSE	Cordouan Lighthouse	3480	Horizons	coast; map EARTH	G/R/C/E 0/0/5; GreatPeopleRateChange 1; propertymanipulators; globalbuildingextracommerces
+77	river	world	BUILDING_HZ_CROMFORD_MILL	Cromford Mill	3480	Horizons	river; map EARTH	F/P/C 0/4; F/P/C % 0/25; G/R/C/E 4/2; GreatPeopleRateChange 2; propertymanipulators
+77	river	world	BUILDING_HZ_ROYAL_SMALL_ARMS_FACTORY	Royal Small Arms Factory	3480	Horizons	river; map EARTH	F/P/C 0/5; G/R/C/E 2/2/2; Happiness 1; GreatPeopleRateChange 2; MilitaryProductionModifier 25; unitcombatfreeexperiences
+79	coast0	culture	BUILDING_CULTURE_AFGHAN	Culture (Afghan)	3780	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+79	coast0	culture	BUILDING_CULTURE_CUBAN	Culture (Cuban)	3780	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+79	coast0	culture	BUILDING_CULTURE_PAIUTE	Culture (Paiute)	3780	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+79	coast0	culture	BUILDING_CULTURE_PARAGUAYAN	Culture (Paraguayan)	3780	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+79	coast0	ordinary	BUILDING_MARINE_BIOLOGY_LAB	Marine Biology Lab	630	core	coast; map EARTH	G/R/C/E -10/5; propertymanipulators
+79	coast0	ordinary	BUILDING_MARINE_INSTITUTE	Unit Reward - Marine Institute	1260	core	coast; map EARTH	G/R/C/E 0/1; propertymanipulators
+79	coast0	ordinary	BUILDING_SCUBA_DIVING_SITE	Scuba Diving Site	630	core	coast; map EARTH	Happiness 1; Health 1
+79	coast0	ordinary	BUILDING_SEAWALLS	Seawalls	630	core	coast; map EARTH	Defense 5; plotyield
+79	coast10	world	BUILDING_ELLIS_ISLAND	Ellis Island	3780	core	coast; map EARTH	G/R/C/E 0/0/2; GreatPeopleRateChange 2; propertymanipulators
+79	river	ordinary	BUILDING_LEVEE	Levee	630	core	river; map EARTH	river plots F/P/C 0/1
+79	river	ordinary	BUILDING_STEAMBOAT_PORT	Steamboat Port	630	core	river; map EARTH; bonus BONUS_COAL; or-bonus BONUS_IRON_WARES,BONUS_STEEL_WARES	river plots F/P/C 0/0/3; TradeRouteModifier 5; propertymanipulators
+79	river	ordinary	BUILDING_TRUSS_BRIDGE	Truss Bridge	630	core	river; map EARTH; or-bonus BONUS_PRIME_TIMBER,BONUS_IRON_WARES,BONUS_STEEL_WARES	F/P/C 0/0/10; F/P/C % 0/0/10; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 10; Defense -1
+79	river+coast10	national	BUILDING_DUTCH_DIKE	Dutch Dike	1260	core	river; coast; map EARTH; bonus BONUS_DUTCH; or-bonus BONUS_BRICKS,BONUS_CEMENT	river plots F/P/C 0/1; GreatPeopleRateChange 2
+80	coast0	culture	BUILDING_CULTURE_CALIFORNIAN	Culture (Californian)	3930	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+80	coast0	culture	BUILDING_CULTURE_IRAQI	Culture (Iraqi)	3930	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+80	coast0	culture	BUILDING_CULTURE_PALESTINIAN	Culture (Palestinian)	3930	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+80	coast0	ordinary	BUILDING_HZ_FISHERIES_LABORATORY	Fisheries Laboratory	655	Horizons	coast; map EARTH	G/R/C/E 0/2; bonusyield; propertymanipulators
+80	coast0	ordinary	BUILDING_HZ_TIDE_GAUGE_STATION	Tide Gauge Station	655	Horizons	coast; map EARTH	G/R/C/E 0/1; TradeRouteModifier 10
+80	coast0	world	BUILDING_HZ_OCEANOGRAPHIC_MUSEUM_MONACO	Oceanographic Museum of Monaco	3930	Horizons	coast; map EARTH	G/R/C/E 0/8/4; GreatPeopleRateChange 2; propertymanipulators; globalbuildingextracommerces
+80	coast10	world	BUILDING_HZ_CHALLENGER_EXPEDITION	Challenger Expedition	3780	Horizons	coast; map EARTH	G/R/C/E 0/10; GreatPeopleRateChange 2; propertymanipulators; globalbuildingextracommerces
+80	coast10	world	BUILDING_HZ_SS_GREAT_BRITAIN	SS Great Britain	3930	Horizons	coast; map EARTH; or-bonus BONUS_IRON_WARES,BONUS_STEEL_WARES	G/R/C/E 0/0/5; TradeRouteModifier 90; GreatPeopleRateChange 4; propertymanipulators
+80	fresh	ordinary	BUILDING_HYDROGEN_GENERATOR	Hydrogen Generator	655	core	fresh water; map EARTH	F/P/C 0/3; G/R/C/E 1; Health -1; extrafreebonuses; propertymanipulators
+80	fresh	ordinary	BUILDING_WATER_PUMPING_STATION	Water Pumping Station	655	core	fresh water; map EARTH; or-bonus BONUS_COPPER_WARES,BONUS_IRON_WARES,BONUS_ALUMINUM_WARES	Health 3
+81	coast0	ordinary	BUILDING_COASTAL_PRESERVE	Coastal Preserve	680	core	coast; map EARTH	MaintenanceModifier 1; propertymanipulators
+82	coast0	culture	BUILDING_CULTURE_KUWAITI	Culture (Kuwaiti)	4260	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+82	coast0	ordinary	BUILDING_FACTORY_SAILS	Factory (Sails)	710	core	coast; map EARTH; or-bonus BONUS_LEATHER,BONUS_CLOTH	G/R/C/E 3; Health -1; extrafreebonuses
+82	fresh	ordinary	BUILDING_FACTORY_WATER_BOTTLES	Factory (Water Bottles)	710	core	fresh water; map EARTH; or-bonus BONUS_GLASSWARE,BONUS_PLASTIC	G/R/C/E 3; Health -1; extrafreebonuses; propertymanipulators
+82	river	ordinary	BUILDING_OIL_REFINERY	Oil Refinery	710	core	river; map EARTH; bonus BONUS_OIL	G/R/C/E 10; Health -1; propertymanipulators
+83	coast0	ordinary	BUILDING_DRYDOCK	Drydock	740	Horizons	coast; map EARTH; bonus BONUS_STEEL_WARES; or-bonus BONUS_CEMENT	F/P/C 0/2; Health -1
+83	fresh	ordinary	BUILDING_FIRE_HYDRANTS	Fire Hydrants	740	core	fresh water; map EARTH; or-bonus BONUS_COPPER_WARES,BONUS_BRASS_WARES,BONUS_IRON_WARES	G/R/C/E -5; Health 2
+83	fresh	ordinary	BUILDING_PUBLIC_RESTROOMS	Public Restrooms	740	Horizons	fresh water; map EARTH; bonus BONUS_PAPER; or-bonus BONUS_STONE,BONUS_MARBLE,BONUS_BRICKS	Happiness 2; Health 5; propertymanipulators
+83	river	ordinary	BUILDING_CHEMICAL_PLANT	Chemical Plant	740	core	river; map EARTH; bonus BONUS_SULPHUR; or-bonus BONUS_OIL,BONUS_PETROLEUM_PRODUCTS	propertymanipulators
+83	river	ordinary	BUILDING_SMALL_STEEL_ARCH_BRIDGE	Small Steel Arch Bridge	740	core	river; map EARTH; bonus BONUS_STEEL_WARES	F/P/C 0/0/11; F/P/C % 0/0/11; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 11; Defense -1
+83	river	world	BUILDING_HZ_ASWAN_LOW_DAM	Aswan Low Dam	4440	Horizons	river; map EARTH	F/P/C 7; F/P/C % 15; Health 2; GreatPeopleRateChange 2
+83	river	world	BUILDING_HZ_BROOKLYN_BRIDGE	Brooklyn Bridge	4440	Horizons	river; map EARTH; bonus BONUS_STEEL_WARES	F/P/C 0/0/12; G/R/C/E 0/0/6; TradeRoutes 1; GreatPeopleRateChange 2; propertymanipulators
+84	coast0	ordinary	BUILDING_WATER_RACEWAY	Water Raceway	770	core	coast; map EARTH	G/R/C/E 4/0/5; Happiness 4; Health -1; propertymanipulators
+84	coast10	world	BUILDING_SYDNEY_OPERA_HOUSE	Sydney Opera House	4620	core	coast; map EARTH	G/R/C/E 0/0/4; GreatPeopleRateChange 1; propertymanipulators
+85	coast10	world	BUILDING_ALCATRAZ	Alcatraz	4800	core	coast; map EARTH	G/R/C/E -20; G/R/C/E % 0/0/0/100; Happiness -4; GlobalHappiness 2; GreatPeopleRateChange 2; propertymanipulators
+85	coast10	world	BUILDING_HZ_CORINTH_CANAL	Corinth Canal	4800	Horizons	coast; map EARTH	G/R/C/E 18/0/3; TradeRoutes 2; TradeRouteModifier 25; GreatPeopleRateChange 2; propertymanipulators
+85	coast10	world	BUILDING_HZ_PANAMA_CANAL	Panama Canal	4800	Horizons	coast; map EARTH; bonus BONUS_CEMENT; or-bonus BONUS_IRON_WARES,BONUS_STEEL_WARES	G/R/C/E 5/0/3; CoastalTradeRoutes 1; GreatPeopleRateChange 3; propertymanipulators
+85	coast10	world	BUILDING_PEARL_HARBOR	Pearl Harbor	4800	core	coast; map EARTH	G/R/C/E 0/0/2; GreatPeopleRateChange 2; propertymanipulators
+85	coast10	world	BUILDING_SCAPA_FLOW	Scapa Flow	4800	core	coast; map EARTH	G/R/C/E 0/0/2; GreatPeopleRateChange 2; propertymanipulators
+85	coast10	world	BUILDING_TSUKIJI_FISH_MARKET	Tsukiji Fish Market	4800	core	coast; map EARTH	G/R/C/E 0/0/4; G/R/C/E % 12; GreatPeopleRateChange 2; propertymanipulators
+85	river	ordinary	BUILDING_HYDRO_PLANT	Hydro Plant	800	core	river; map EARTH; bonus BONUS_CEMENT; or-bonus BONUS_IRON_WARES,BONUS_STEEL_WARES	F/P/C 0/25; G/R/C/E 5; Health 4; propertymanipulators
+85	river	world	BUILDING_GIVERNY	Giverny	4800	core	river; map EARTH	G/R/C/E 0/0/8; GreatPeopleRateChange 2; propertymanipulators; buildinghappiness; globalbuildingextracommerces
+85	river	world	BUILDING_HZ_GANGES_CANAL	Ganges Canal	4800	Horizons	river; map EARTH	F/P/C 10; F/P/C % 15; river plots F/P/C 1; Health 2; GreatPeopleRateChange 1
+85	river	world	BUILDING_HZ_HOOVER_DAM	Hoover Dam	4800	Horizons	river; map EARTH; bonus BONUS_CEMENT; or-bonus BONUS_IRON_WARES,BONUS_STEEL_WARES	F/P/C 0/25; G/R/C/E 0/0/3; river plots F/P/C 1; GreatPeopleRateChange 2; propertymanipulators
+85	river	world	BUILDING_THREE_GORGES_DAM	Three Gorges Dam	4800	core	river; map EARTH; bonus BONUS_CEMENT; or-bonus BONUS_IRON_WARES,BONUS_STEEL_WARES	G/R/C/E -5; GreatPeopleRateChange 2
+86	river	world	BUILDING_HZ_ADAMS_POWER_PLANT	Adams Power Plant	4800	Horizons	river; map EARTH	F/P/C 0/16; GreatPeopleRateChange 3; propertymanipulators
+87	coast0	ordinary	BUILDING_PUBLIC_BEACH	Public Beach	830	core	coast; map EARTH	G/R/C/E 0/0/1; Happiness 1; Health 1
+87	coast10	world	BUILDING_HZ_SUEZ_CANAL	Suez Canal	4980	Horizons	coast; map EARTH	G/R/C/E 12/0/3; TradeRoutes 2; GreatPeopleRateChange 3; propertymanipulators
+87	fresh	ordinary	BUILDING_WATER_PARK	Water Park	830	core	fresh water; map EARTH	G/R/C/E 3/0/3; Happiness 5
+87	river	ordinary	BUILDING_LARGE_STEEL_ARCH_BRIDGE	Large Steel Arch Bridge	830	core	river; map EARTH; bonus BONUS_STEEL_WARES	F/P/C 0/0/12; F/P/C % 0/0/12; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 12; Defense -1
+87	river	world	BUILDING_GOLDEN_GATE_BRIDGE	Golden Gate Bridge	4980	core	river; map EARTH; bonus BONUS_STEEL_WARES	G/R/C/E -20/0/10; Happiness 1; TradeRoutes 1; TradeRouteModifier 50; Defense -5; GreatPeopleRateChange 3; propertymanipulators
+87	river	world	BUILDING_RIVER_ROUGE_COMPLEX	River Rouge Complex	4980	core	river; map EARTH	F/P/C % 0/40; Health -5; GreatPeopleRateChange 2; propertymanipulators
+89	fresh	world	BUILDING_HZ_VILLA_DIODATI	Villa Diodati	5220	Horizons	fresh water; map EARTH	G/R/C/E 0/6/9; GreatPeopleRateChange 4; propertymanipulators; globalbuildingextracommerces
+90	coast0	world	BUILDING_HZ_JURONG_ISLAND	Jurong Island	5220	Horizons	coast; map EARTH	F/P/C % 0/10; G/R/C/E 15; TradeRouteModifier 25; GreatPeopleRateChange 2; propertymanipulators; globalbuildingextracommerces
+91	coast0	ordinary	BUILDING_HZ_PLEASURE_PIER	Pleasure Pier	870	Horizons	coast; map EARTH	G/R/C/E 3; Happiness 2; propertymanipulators
+91	coast0	world	BUILDING_HZ_BLACKPOOL_TOWER	Blackpool Tower	5220	Horizons	coast; map EARTH	G/R/C/E 6/0/4; Happiness 4; GreatPeopleRateChange 2; AreaHappiness 1; propertymanipulators
+91	river	world	BUILDING_HZ_WAT_PHO	Wat Pho	5220	Horizons	river; map EARTH	G/R/C/E 0/0/5; Happiness 2; Health 3; GreatPeopleRateChange 3; propertymanipulators
+91	river+coast0	ordinary	BUILDING_HZ_LIDO	Lido	870	Horizons	river; coast; map EARTH	Happiness 1; Health 1; propertymanipulators
+92	coast0	ordinary	BUILDING_HZ_RECOMPRESSION_CHAMBER	Recompression Chamber	870	Horizons	coast; map EARTH	G/R/C/E 0/1; Health 2
+93	coast0	national	BUILDING_HZ_CAPSTONE_FATHOM	Porthcurno Cable Station	1740	Horizons	coast; map EARTH	G/R/C/E 2/3; freepromo; globalbuildingextracommerces
+93	coast0	national	BUILDING_HZ_CAPSTONE_NET	Commission of Fish and Fisheries	1740	Horizons	coast; map EARTH	freepromo; globalbuildingextracommerces
+93	coast0	ordinary	BUILDING_HZ_CABLE_STATION	Cable Station	870	Horizons	coast; map EARTH	G/R/C/E 1/1; TradeRoutes 1
+93	coast0	ordinary	BUILDING_HZ_FISH_HATCHERY	Fish Hatchery	870	Horizons	coast; map EARTH	G/R/C/E 0/1; Health 2
+93	coast0	world	BUILDING_HZ_HEEIA_FISHPOND	He'eia Fishpond	5220	Horizons	coast; map EARTH	G/R/C/E 2/0/3; Happiness 1; Health 3; AreaHealth 1; propertymanipulators
+93	coast0	world	BUILDING_HZ_ICE_HOUSE_OF_MADRAS	Ice House of Madras	5220	Horizons	coast; map EARTH	G/R/C/E 6/0/4; Happiness 3; Health 3; TradeRoutes 1; GreatPeopleRateChange 2; propertymanipulators
+94	coast0	ordinary	BUILDING_HZ_LANDINGS_STATISTICS_OFFICE	Landings Statistics Office	870	Horizons	coast; map EARTH	G/R/C/E 0/3; propertymanipulators
+94	coast0	world	BUILDING_HZ_FRAM	Fram	5220	Horizons	coast; map EARTH	G/R/C/E 0/8/5; GreatPeopleRateChange 3; propertymanipulators; globalbuildingextracommerces
+95	coast0	national	BUILDING_HZ_CAPSTONE_BEACON	Lighthouse Board	1740	Horizons	coast; map EARTH	G/R/C/E 1; freepromo; globalbuildingextracommerces
+95	coast0	ordinary	BUILDING_HZ_BONDED_WAREHOUSE	Bonded Warehouse	870	Horizons	coast; map EARTH	G/R/C/E 3
+95	coast0	ordinary	BUILDING_HZ_DREDGE_YARD	Dredge Yard	870	Horizons	coast; map EARTH	F/P/C 0/2; TradeRouteModifier 10; propertymanipulators
+95	coast0	world	BUILDING_HZ_PORTO_MEDICEO	Porto Mediceo	5220	Horizons	coast; map EARTH	G/R/C/E 8/0/4; Happiness 2; TradeRoutes 1; GreatPeopleRateChange 3; propertymanipulators
+97	coast0	culture	BUILDING_CULTURE_TAIWANESE	Culture (Taiwanese)	5700	module:Cultures	coast; map EARTH	G/R/C/E 0/0/1; extrafreebonuses
+97	coast0	national	BUILDING_HZ_RNLI	Royal National Lifeboat Institution	1900	Horizons	coast; map EARTH	G/R/C/E 0/0/2; GreatPeopleRateChange 1; propertymanipulators; buildinghappiness
+97	coast0	ordinary	BUILDING_HZ_LIFEBOAT_STATION	Lifeboat Station	950	Horizons	coast; map EARTH	Happiness 1; propertymanipulators
+97	coast0	ordinary	BUILDING_HZ_UNION_HIRING_HALL	Union Hiring Hall	950	Horizons	coast; map EARTH	Happiness 1; TradeRouteModifier 5; propertymanipulators
+97	coast0+fresh	ordinary	BUILDING_DESALINATION_PLANT	Desalination Plant	950	core	coast; fresh water; map EARTH	G/R/C/E -5; Health 3
+97	fresh	ordinary	BUILDING_FIRE_HANGAR	Fire Hangar	950	core	fresh water; map EARTH	G/R/C/E -5; Health 1
+98	coast0	ordinary	BUILDING_HZ_SEAPLANE_BASE	Seaplane Base	990	Horizons	coast; map EARTH; bonus BONUS_AIRCRAFT	
+98	coast0	world	BUILDING_HZ_ZEPPELIN_WORKS	Zeppelin Works of Friedrichshafen	5940	Horizons	coast; map EARTH; bonus BONUS_HYDROGEN	G/R/C/E 0/0/6; TradeRoutes 2; TradeRouteModifier 40; GreatPeopleRateChange 3; propertymanipulators
+98	coast10	world	BUILDING_HZ_CRADLE_OF_NAVAL_AVIATION	Cradle of Naval Aviation	5940	Horizons	coast; map EARTH; bonus BONUS_AIRCRAFT	GreatPeopleRateChange 7; propertymanipulators
+98	river	world	BUILDING_HZ_AKOSOMBO_DAM	Akosombo Dam	5940	Horizons	river; map EARTH	F/P/C 0/12; F/P/C % 0/15; GreatPeopleRateChange 2
+99	coast0	ordinary	BUILDING_COAST_GUARD_STATION	Coast Guard Station	1030	core	coast; map EARTH	G/R/C/E 0/0/0/5; Health 1; propertymanipulators
+99	coast0	ordinary	BUILDING_HZ_SUBMARINE_PEN	Submarine Pen	1030	Horizons	coast; map EARTH; bonus BONUS_CEMENT; or-bonus BONUS_STEEL_WARES	unitcombatfreeexperiences
+99	coast10	world	BUILDING_HZ_KEROMAN_SUBMARINE_BASE	Keroman Submarine Base	6180	Horizons	coast; map EARTH; bonus BONUS_CEMENT; or-bonus BONUS_STEEL_WARES	G/R/C/E 0/0/7; GreatPeopleRateChange 7; unitcombatfreeexperiences; propertymanipulators
+99	river	national	BUILDING_HEAVY_WATER_PRODUCTION_PLANT	Heavy Water Production Plant	2060	core	river; map EARTH	G/R/C/E 3/1; Health -1; extrafreebonuses
+99	river	ordinary	BUILDING_FERRY_TERMINAL	Ferry Terminal	1030	core	river; map EARTH; bonus BONUS_STEEL_INGOTS; or-bonus BONUS_PETROLEUM_PRODUCTS,BONUS_BIOFUEL	river plots F/P/C 0/0/4; TradeRouteModifier 5; propertymanipulators
+100	coast0	world	BUILDING_HZ_THUMBA_ROCKET_STATION	Thumba Rocket Station	6480	Horizons	coast; map EARTH	G/R/C/E 0/15; G/R/C/E % 0/10; GreatPeopleRateChange 3
+100	river+fresh	ordinary	BUILDING_ROCKET_FUEL_REFINERY	Rocket Fuel Refinery	1080	core	river; fresh water; map EARTH	F/P/C 0/4; G/R/C/E 1; bonusyield; extrafreebonuses; propertymanipulators
+101	coast0	ordinary	BUILDING_HZ_HYDROPHONE_STATION	Hydrophone Station	1130	Horizons	coast; map EARTH; or-bonus BONUS_COPPER_WIRES,BONUS_FIBER_OPTIC_CABLES	G/R/C/E -2/0/0/3
+101	coast0	ordinary	BUILDING_INTERNATIONAL_PORT	International Port	1130	Horizons	coast; map EARTH; bonus BONUS_STEEL_WARES; or-bonus BONUS_CEMENT	F/P/C 0/3; G/R/C/E 11/1/3; TradeRoutes 4; TradeRouteModifier 55; terrainyield
+101	coast10	world	BUILDING_HZ_BOSPHORUS_BRIDGE	Bosphorus Bridge	6780	Horizons	coast; map EARTH	G/R/C/E 15; G/R/C/E % 5; Happiness 1; TradeRoutes 1; TradeRouteModifier 25; GreatPeopleRateChange 2
+101	coast10	world	BUILDING_HZ_SOSUS_NETWORK	SOSUS Listening Network	6780	Horizons	coast; map EARTH	G/R/C/E 0/0/0/27; GreatPeopleRateChange 5; freepromo; globalbuildingextracommerces
+101	river	ordinary	BUILDING_SMALL_SUSPENSION_BRIDGE	Small Suspension Bridge	1130	core	river; map EARTH; bonus BONUS_STEEL_WARES	F/P/C 0/0/13; F/P/C % 0/0/13; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 13; Defense -1
+102	coast0	ordinary	BUILDING_HZ_CONTAINER_TERMINAL	Container Terminal	1130	Horizons	coast; map EARTH; bonus BONUS_STEEL_WARES	F/P/C 0/2; G/R/C/E 4; TradeRoutes 1; TradeRouteModifier 10; propertymanipulators
+102	coast10	world	BUILDING_HZ_PORT_OF_ROTTERDAM	Port of Rotterdam	6780	Horizons	coast; map EARTH	G/R/C/E 10; TradeRoutes 2; TradeRouteModifier 25; GreatPeopleRateChange 2; propertymanipulators; globalbuildingextracommerces
+103	coast0	ordinary	BUILDING_NAVAL_YARD	Naval Yard	1180	Horizons	coast; map EARTH	F/P/C 0/2; Health -1; unitcombatfreeexperiences
+103	coast10	world	BUILDING_HZ_CHAIN_HOME	Chain Home	7080	Horizons	coast; map EARTH; bonus BONUS_STEEL_WARES	GreatPeopleRateChange 10
+103	river	world	BUILDING_HZ_SNOWY_MOUNTAINS_SCHEME	Snowy Mountains Scheme	7080	Horizons	river; map EARTH	F/P/C 8; F/P/C % 0/15; Health 2; GreatPeopleRateChange 2
+105	coast0	ordinary	BUILDING_CRUISE_SHIP_PORT	Cruise Ship Port	1280	core	coast; map EARTH	G/R/C/E % 1/0/1; Happiness 3; Health -1; propertymanipulators
+105	coast0	ordinary	BUILDING_VACATION_RESORT	Vacation Resort	1280	core	coast; map EARTH	G/R/C/E % 1; Happiness 4
+105	river	world	BUILDING_HZ_OBNINSK_NUCLEAR_POWER_PLANT	Obninsk Nuclear Power Plant	7680	Horizons	river; map EARTH	F/P/C 0/20; F/P/C % 0/5; G/R/C/E 0/10; GreatPeopleRateChange 2
+106	coast0	ordinary	BUILDING_BREEDING_PROGRAM_BELUGA	Breeding Program (Beluga)	1345	core	coast; orterrain ICE; map EARTH	F/P/C 4; G/R/C/E 1/0/1; Happiness 1; propertymanipulators
+106	coast0	ordinary	BUILDING_BREEDING_PROGRAM_NARWHAL	Breeding Program (Narwhal)	1345	core	coast; orterrain ICE; map EARTH	F/P/C 4; G/R/C/E 1/0/1; Happiness 1; propertymanipulators
+106	coast0	ordinary	BUILDING_BREEDING_PROGRAM_SEA_OTTER	Breeding Program (Sea Otter)	1345	core	coast; map EARTH	F/P/C 4; G/R/C/E 1/0/1; Happiness 1; propertymanipulators
+106	coast0	ordinary	BUILDING_DEEP_SEA_LAB	Deep Sea Lab	1345	core	coast; map EARTH; or-bonus BONUS_NANOTUBES,BONUS_TITANIUM_WARES,BONUS_STEEL_WARES	G/R/C/E -100/5; propertymanipulators
+106	coast10	national	BUILDING_MONTREAL_BIODOME	Montreal Biodome	2690	core	coast; map EARTH	G/R/C/E 0/0/4; GreatPeopleRateChange 1; propertymanipulators
+106	coast10	world	BUILDING_MISSION_TO_CHALLENGER_DEEP	Mission to Challenger Deep	8070	core	coast; map EARTH; or-bonus BONUS_NANOTUBES,BONUS_TITANIUM_WARES,BONUS_STEEL_WARES	G/R/C/E 0/10; GreatPeopleRateChange 1
+106	fresh	ordinary	BUILDING_FACTORY_ENERGY_DRINK	Factory (Energy Drink)	1345	core	fresh water; map EARTH; bonus BONUS_PLASTIC; or-bonus BONUS_SUGAR	F/P/C 4/4; G/R/C/E 3; Health -1; extrafreebonuses; propertymanipulators
+106	river	ordinary	BUILDING_BREEDING_PROGRAM_MINK	Breeding Program (Mink)	1345	core	river; map EARTH	F/P/C 4; G/R/C/E 1/0/1; Happiness 1; propertymanipulators
+107	coast0	world	BUILDING_HZ_TANEGASHIMA_SPACE_CENTER	Tanegashima Space Center	8460	Horizons	coast; map EARTH	F/P/C 0/10; G/R/C/E 4/15; GreatPeopleRateChange 3
+107	fresh	ordinary	BUILDING_CANNABIS_GROW_OPERATION	Cannabis Grow Operation	1410	core	fresh water; map EARTH	G/R/C/E 6; propertymanipulators
+107	fresh	ordinary	BUILDING_HYDROPONICS_LAB	Hydroponics Lab	1410	core	fresh water; map EARTH	F/P/C 4; G/R/C/E 3
+107	fresh	ordinary	BUILDING_HYDROPONIC_VEGETABLE_GARDEN	Hydroponic Vegetable Garden	1410	core	fresh water; map EARTH	F/P/C 4; G/R/C/E 3; Health 1
+108	coast0	world	BUILDING_HZ_AKASHI_KAIKYO_BRIDGE	Akashi Kaikyo Bridge	8460	Horizons	coast; map EARTH	F/P/C 0/0/4; G/R/C/E 12; Happiness 2; TradeRoutes 2; TradeRouteModifier 25; GreatPeopleRateChange 3
+110	coast0	ordinary	BUILDING_FIRE_DOCK	Fire Dock	1540	core	coast; map EARTH; bonus BONUS_STEEL_WARES; or-bonus BONUS_CEMENT	G/R/C/E -2; Health 1
+110	river	ordinary	BUILDING_LARGE_SUSPENSION_BRIDGE	Large Suspension Bridge	1540	core	river; map EARTH; bonus BONUS_STEEL_WARES	F/P/C 0/0/14; F/P/C % 0/0/14; G/R/C/E -1; TradeRoutes 1; TradeRouteModifier 14; Defense -1
+111	coast0	ordinary	BUILDING_SURF_SHOP	Surf Shop	1605	core	coast; map EARTH	G/R/C/E 1/0/1; Happiness 1; Health 1
+111	river	ordinary	BUILDING_RIVER_RAFTING_DOCK	River Rafting Dock	1605	core	river; map EARTH	G/R/C/E 1; Happiness 1; Health 1
+112	coast10	world	BUILDING_HZ_CHANNEL_TUNNEL	Channel Tunnel	10110	Horizons	coast; map EARTH	F/P/C 0/0/15; G/R/C/E 25; TradeRoutes 2; TradeRouteModifier 25; GreatPeopleRateChange 3; propertymanipulators
+115	coast0	ordinary	BUILDING_HZ_OFFSHORE_SUPPLY_BASE	Offshore Supply Base	1685	Horizons	coast; map EARTH	F/P/C 0/3; G/R/C/E 3; propertymanipulators
+115	coast0	world	BUILDING_HZ_OIL_ROCKS	Oil Rocks	10110	Horizons	coast; map EARTH	F/P/C 0/16; G/R/C/E 12/0/4; Happiness 3; GreatPeopleRateChange 3; propertymanipulators
+116	coast0	ordinary	BUILDING_HZ_CETACEAN_LISTENING_STATION	Cetacean Listening Station	1685	Horizons	coast; map EARTH	G/R/C/E 0/5/2; Happiness 1; propertymanipulators
+116	coast0	ordinary	BUILDING_HZ_DEEP_SUBMERGENCE_LABORATORY	Deep Submergence Laboratory	1685	Horizons	coast; map EARTH	G/R/C/E 0/7; propertymanipulators
+116	coast0	ordinary	BUILDING_HZ_FISHERIES_QUOTA_BOARD	Fisheries Quota Board	1685	Horizons	coast; map EARTH; or-bonus BONUS_FISH,BONUS_CRAB,BONUS_CLAM	G/R/C/E 2; bonusyield; propertymanipulators
+116	coast0	ordinary	BUILDING_HZ_STORM_SURGE_BARRIER	Storm Surge Barrier	1685	Horizons	coast; map EARTH	F/P/C 0/1; Happiness 1; Health 2
+116	coast0	world	BUILDING_HZ_AFSLUITDIJK	Afsluitdijk	10110	Horizons	coast; map EARTH	F/P/C 0/4; G/R/C/E 0/0/4; Happiness 2; Health 3; GreatPeopleRateChange 3; propertymanipulators; buildinghappiness
+116	coast0	world	BUILDING_HZ_BATHYSPHERE	Bathysphere	10110	Horizons	coast; map EARTH	G/R/C/E 0/17/4; GreatPeopleRateChange 3; propertymanipulators; globalbuildingextracommerces
+116	coast0	world	BUILDING_HZ_DELTA_WORKS	Delta Works	9630	Horizons	coast; map EARTH	F/P/C 3; Health 2; GreatPeopleRateChange 2; propertymanipulators; buildinghappiness
+116	coast0	world	BUILDING_HZ_DOMINICA_SPERM_WHALE_RESERVE	Dominica Sperm Whale Reserve	10110	Horizons	coast; map EARTH	G/R/C/E 0/15/10; Happiness 2; GreatPeopleRateChange 2; propertymanipulators; globalbuildingextracommerces
+118	coast0	ordinary	BUILDING_HZ_OFFSHORE_LAUNCH_PAD	Offshore Launch Pad	1685	Horizons	coast; map EARTH	G/R/C/E 2/4
+118	coast0	world	BUILDING_HZ_SAN_MARCO_PLATFORM	San Marco Platform	10110	Horizons	coast; map EARTH	G/R/C/E 0/30/4; Happiness 2; GreatPeopleRateChange 3; propertymanipulators
+119	coast0	ordinary	BUILDING_HZ_AQUANAUT_STATION	Aquanaut Station	1685	Horizons	coast; map EARTH	G/R/C/E 0/4; Health 1; propertymanipulators
+119	coast0	ordinary	BUILDING_HZ_SATURATION_COMPLEX	Saturation Complex	1685	Horizons	coast; map EARTH	F/P/C 0/3; Health 1
+119	coast0	world	BUILDING_HZ_AQUARIUS_REEF_BASE	Aquarius Reef Base	10110	Horizons	coast; map EARTH	G/R/C/E 0/20/4; Happiness 1; Health 3; GreatPeopleRateChange 3; propertymanipulators
+119	coast0	world	BUILDING_HZ_SEALAB_II	Sealab II	10110	Horizons	coast; map EARTH	F/P/C 0/4; G/R/C/E 0/16/4; Happiness 2; Health 2; GreatPeopleRateChange 3; propertymanipulators
+120	coast10	world	BUILDING_HZ_HASSAN_II_MOSQUE	Hassan II Mosque	10590	Horizons	coast; map EARTH	G/R/C/E 0/0/15; Happiness 2; GreatPeopleRateChange 3; propertymanipulators
+121	coast0	ordinary	BUILDING_AQUAFARM	Aquafarm	1845	Horizons	coast; map EARTH	F/P/C 37; G/R/C/E 36/2; Happiness 1; Health 11; terrainyield; plotyield; bonusyield; extrafreebonuses; propertymanipulators
+121	coast0	ordinary	BUILDING_COASTAL_FISH_FARM	Unit Reward - Coastal Fish Farm	3690	core	coast; map EARTH	F/P/C 4
+121	coast0	ordinary	BUILDING_CRAB_NETS	Unit Reward - Crab Nets	3690	core	coast; map EARTH	F/P/C 4; Happiness 1; extrafreebonuses
+121	coast0	ordinary	BUILDING_FARM_CROP_ALGAE	Farm - Crop (Algae)	1845	core	coast; map EARTH	F/P/C 4; G/R/C/E 1; extrafreebonuses; propertymanipulators
+121	coast0	ordinary	BUILDING_MUSSEL_RAFTS	Mussel Rafts	1845	core	coast; map EARTH; or-bonus BONUS_PEARLS,BONUS_CLAM	G/R/C/E 0/1; propertymanipulators
+121	coast0	ordinary	BUILDING_SPONGE_FARM	Sponge Farm	1845	core	coast; orfeature CORAL_REEF,CORAL_REEF_BEACON,CORAL_REEF_LIGHTHOUSE,PLATY_GREAT_BARRIER; map EARTH	G/R/C/E 3; Health 2; extrafreebonuses
+121	coast10	world	BUILDING_HZ_TAT_8	TAT-8	11070	Horizons	coast; map EARTH; bonus BONUS_FIBER_OPTIC_CABLES	G/R/C/E 12; GreatPeopleRateChange 3; globalbuildingextracommerces
+121	river	ordinary	BUILDING_FAST_BREEDER_REACTOR	Fast Breeder Reactor	1845	core	river; map EARTH; bonus BONUS_URANIUM; or-bonus BONUS_HEAVY_WATER	F/P/C 0/20; F/P/C % 0/20; G/R/C/E -1; Health -1
+123	coast0	ordinary	BUILDING_TIDAL_FARM	Tidal Farm	1925	core	coast; map EARTH; bonus BONUS_ALUMINUM_WARES; or-bonus BONUS_STEEL_WARES	F/P/C 0/4; G/R/C/E -1
+123	coast0	ordinary	BUILDING_WAVE_FARM	Wave Farm	1925	core	coast; map EARTH; bonus BONUS_ALUMINUM_WARES; or-bonus BONUS_STEEL_WARES	F/P/C 0/4; G/R/C/E -1
+123	coast10	world	BUILDING_HZ_VINDEBY_OFFSHORE_WIND_FARM	Vindeby Offshore Wind Farm	11550	Horizons	coast; map EARTH	F/P/C 0/20; GreatPeopleRateChange 2; propertymanipulators
+123	river	world	BUILDING_HZ_ITAIPU_DAM	Itaipu Dam	11550	Horizons	river; map EARTH	F/P/C 0/10; F/P/C % 0/20; propertymanipulators
+123	river+coast0	ordinary	BUILDING_OSMOTIC_POWER_PLANT	Osmotic Power Plant	1925	core	river; coast; map EARTH; bonus BONUS_NANOTUBES	F/P/C 0/4; G/R/C/E -10
+124	coast0	ordinary	BUILDING_DEEP_SEA_MINE	Deep Sea Mine	2005	core	coast; map EARTH	G/R/C/E 2; plotyield; propertymanipulators
+124	coast0	ordinary	BUILDING_REMOTE_NAVAL_TRAINING_CENTER	Remote Naval Training Center	2005	core	coast; map EARTH; bonus BONUS_COMPUTERS	G/R/C/E 0/0/0/1; freepromo
+124	coast0	ordinary	BUILDING_UNDERWATER_DATA_CENTER	Underwater Data Center	2005	core	coast; map EARTH	F/P/C 0/10; G/R/C/E 1/1
+124	coast10	world	BUILDING_PALM_ISLANDS	Palm Islands	12030	core	coast; map EARTH	G/R/C/E 10/0/10; GreatPeopleRateChange 2; globalbuildingextracommerces
+125	coast0	ordinary	BUILDING_SEA_TREE	Sea Tree	2105	core	coast; map EARTH	propertymanipulators
+125	coast0	world	BUILDING_HZ_MARINA_BARRAGE	Marina Barrage	12630	Horizons	coast; map EARTH	F/P/C 12; Happiness 1; Health 3; propertymanipulators
+125	coast10	world	BUILDING_GARDENS_BY_THE_BAY	Gardens by the Bay	12630	core	coast; map EARTH	G/R/C/E 0/0/5; Happiness 1; GreatPeopleRateChange 2; propertymanipulators
+125	river	ordinary	BUILDING_RIVER_SEWAGE_TREATMENT_PLANT	River Sewage Treatment Plant	2105	core	river; map EARTH	G/R/C/E -5; Health 2; propertymanipulators
+125	river	world	BUILDING_HZ_SOUTH_NORTH_WATER_TRANSFER	South-North Water Transfer	12630	Horizons	river; map EARTH	F/P/C 10; Health 2; GlobalHealth 1
+127	fresh	ordinary	BUILDING_AEROPONICS_LAB	Aeroponics Lab	2205	core	fresh water; map EARTH; bonus BONUS_COMPUTERS	F/P/C 5; G/R/C/E -20/5
+130	coast10	world	BUILDING_HZ_GUIANA_SPACE_CENTRE	Guiana Space Centre	14430	Horizons	coast; map EARTH	F/P/C % 0/15; G/R/C/E 14/15; GreatPeopleRateChange 2
+130	fresh	ordinary	BUILDING_SANITATION_CHAMBER	Sanitation Chamber	2405	Horizons	fresh water; map EARTH; bonus BONUS_COMPUTERS	Happiness 2; Health 5; propertymanipulators
+132	river	ordinary	BUILDING_RIVER_ADMINISTRATION	River Administration	2625	Horizons	river; map EARTH	F/P/C 0/2; G/R/C/E 2; river plots F/P/C 3/2/5; Health 1; TradeRoutes 1; TradeRouteModifier 15
+134	coast0	ordinary	BUILDING_ENERGY_ISLAND	Energy Island	2865	core	coast; map EARTH	F/P/C 5/25; propertymanipulators
+134	coast0	ordinary	BUILDING_OCEAN_CITY	Ocean City	2865	core	coast; map EARTH	F/P/C 4/4/4; G/R/C/E 3/3/3; Defense -50; bonusyield; techyield
+134	coast0	ordinary	BUILDING_OCEAN_THERMAL_POWER_PLANT	Ocean Thermal Power Plant	2865	core	coast; orterrain OCEAN_TROPICAL; map EARTH; bonus BONUS_NANOTUBES	F/P/C 0/4; G/R/C/E -5
+134	coast0	ordinary	BUILDING_SEASTEAD	Seastead	2865	core	coast; map EARTH	F/P/C 4/4/5; G/R/C/E 5/5/5/-5; Defense -50; propertymanipulators
+134	coast0	ordinary	BUILDING_UNDERWATER_HOTEL	Underwater Hotel	2865	core	coast; map EARTH	G/R/C/E 0/0/5; G/R/C/E % 1; Happiness 3
+134	coast0	world	BUILDING_HZ_HONG_KONG_ZHUHAI_MACAO_BRIDGE	Hong Kong-Zhuhai-Macao Bridge	17190	Horizons	coast; map EARTH	F/P/C 0/0/10; G/R/C/E 25; Happiness 1; TradeRoutes 2; GreatPeopleRateChange 3
+134	coast10	world	BUILDING_KHAZAR_ISLANDS	Khazar Islands	17190	core	coast; map EARTH	F/P/C 0/0/5; G/R/C/E 0/0/10; GreatPeopleRateChange 2; plotyield
+134	coast10	world	BUILDING_OCEAN_SPIRAL	Ocean Spiral	17190	core	coast; map EARTH	G/R/C/E 8/8/8
+135	coast0	ordinary	BUILDING_HZ_NODULE_PROCESSING_PLANT	Nodule Processing Plant	2985	Horizons	coast; map EARTH	G/R/C/E 4; extrafreebonuses; propertymanipulators
+139	coast0	ordinary	BUILDING_ARTIFICIAL_REEF	Artificial Reef	3245	core	coast; map EARTH	F/P/C 5; G/R/C/E -5/1; propertymanipulators
+139	coast10	world	BUILDING_AEROPOLIS_2001	Aeropolis 2001	19470	core	coast; map EARTH	F/P/C 0/10/5
+139	coast10	world	BUILDING_BIONIC_TOWER	Bionic Tower	19470	core	coast; map EARTH	F/P/C 5/5/5; G/R/C/E 1/1
+139	coast10	world	BUILDING_FUTURE_VENICE	Future Venice	19470	core	coast; map EARTH	F/P/C 5; G/R/C/E 0/3/7; propertymanipulators
+139	coast10	world	BUILDING_HZ_BERING_STRAIT_CROSSING	Bering Strait Crossing	19470	Horizons	coast; orterrain TAIGA,TUNDRA,PERMAFROST,ICE; map EARTH	G/R/C/E 6; TradeRoutes 3
+139	fresh	ordinary	BUILDING_FARM_BOT_CONTROL_CENTER	Farm Bot Control Center	3245	core	fresh water; map EARTH; bonus BONUS_SERVICE_BOTS	F/P/C 5; G/R/C/E 5; techyield
+141	fresh	ordinary	BUILDING_FARM_MECH_CONTROL_CENTER	Farm Mech Control Center	3525	core	fresh water; map EARTH; bonus BONUS_MECHS	F/P/C 10; G/R/C/E 10; techyield
+141	river	ordinary	BUILDING_ULTRAFUEL_REFINERY	Ultrafuel Refinery	3525	Horizons	river; map EARTH; or-bonus BONUS_GRAINS,BONUS_SUGAR,BONUS_VEGETABLES	F/P/C 0/40; F/P/C % 0/25; G/R/C/E 39; Health -1; extrafreebonuses; propertymanipulators
+142	coast10	world	BUILDING_HZ_MOHOLE	Mohole to the Mantle	21990	Horizons	coast; map EARTH	F/P/C 0/15; GreatPeopleRateChange 2; extrafreebonuses
+144	coast0	ordinary	BUILDING_ADVANCED_FLOODWALL	Advanced Floodwall	3975	core	coast; map EARTH	Health 3; Defense 5; plotyield
+145	coast10	world	BUILDING_TRANSATLANTIC_TUNNEL	Transatlantic Tunnel	24870	core	coast; map EARTH	F/P/C 0/0/40; TradeRoutes 1
+145	fresh	ordinary	BUILDING_FARM_NANOBOT_CONTROL_CENTER	Farm Nanobot Control Center	4145	core	fresh water; map EARTH; bonus BONUS_NANOBOTS	F/P/C 20; G/R/C/E 20; techyield
+147	coast0	ordinary	BUILDING_HZ_CLOUD_BRIGHTENING_STATION	Cloud Brightening Station	4315	Horizons	coast; map EARTH	F/P/C 6; Health 3
+147	coast0	world	BUILDING_HZ_CLOUD_BRIGHTENING_FLEET	Cloud-Brightening Fleet	25890	Horizons	coast; map EARTH	F/P/C 10; GlobalHealth 2; GreatPeopleRateChange 2; propertymanipulators
+149	coast10	world	BUILDING_HZ_OCEAN_CLEANUP	The Ocean Cleanup	27930	Horizons	coast; map EARTH	plotyield; propertymanipulators
+151	river	world	BUILDING_HZ_LIVING_ROOT_BRIDGES	Living Root Bridges	27930	Horizons	river; orfeature JUNGLE,BAMBOO,FOREST; map EARTH	G/R/C/E 0/0/10; GreatPeopleRateChange 2; AreaHealth 2; propertymanipulators; globalbuildingextracommerces
+153	coast0	ordinary	BUILDING_DOLPHIN_COMMUNICATION_CENTER	Dolphin Communication Center	5055	core	coast; map EARTH; bonus BONUS_CETACEA_SAPIENS	G/R/C/E 5/5/5
+153	coast10	world	BUILDING_HZ_SAHARA_FOREST_PROJECT	Sahara Forest Project	30330	Horizons	coast; orterrain DESERT,DUNES,DESERT,DUNES; map EARTH	F/P/C 100; Health 6; terrainyield
+155	coast0	ordinary	BUILDING_OCEAN_ARCOLOGY	Ocean Arcology	5455	core	coast; map EARTH	F/P/C 5/10; G/R/C/E 5/5/5
+155	fresh	ordinary	BUILDING_DOWNDRAFT_TOWER	Downdraft Tower	5455	core	fresh water; orterrain DESERT,SCRUB,SALT_FLATS,DUNES; map EARTH; or-bonus BONUS_TITANIUM_WARES,BONUS_STEEL_WARES	F/P/C 0/6; G/R/C/E -20; Happiness 2
+156	coast0	ordinary	BUILDING_GREEN_FLOAT	Green Float	5655	core	coast; map EARTH; bonus BONUS_CYBERNETIC_CHLOROPLASTS	F/P/C 5; G/R/C/E 0/5; propertymanipulators
+157	coast0	ordinary	BUILDING_BLITZBALL_ARENA	Blitzball Arena	5905	core	coast; map EARTH	G/R/C/E 2; Happiness 2
+157	coast0	ordinary	BUILDING_OCEAN_ADMINISTRATION	Ocean Administration	5905	Horizons	coast; map EARTH	F/P/C 0/3/5; G/R/C/E 17/1/5; Happiness 2; Health 3; TradeRoutes 5; TradeRouteModifier 60; Defense 5; terrainyield; plotyield; propertymanipulators
+157	coast0	ordinary	BUILDING_OCEAN_FLOOR_CITY	Ocean Floor City	5905	core	coast; map EARTH; bonus BONUS_SUPERSTRONG_ALLOYS	F/P/C 0/5/5; G/R/C/E 4/4; propertymanipulators
+157	coast10	world	BUILDING_HZ_ENCLOSURE_DAM	Northern European Enclosure Dam	35430	Horizons	coast; map EARTH	F/P/C 0/10; GreatPeopleRateChange 2; buildinghappiness
+169	coast0	world	BUILDING_HZ_HOKULEA	Hokule'a	52530	Horizons	coast; map EARTH	G/R/C/E 0/0/75; GlobalHappiness 2; GreatPeopleRateChange 5; propertymanipulators; globalbuildingextracommerces
+169	river	ordinary	BUILDING_HZ_RIVER_RESTORATION_AUTHORITY	River Restoration Authority	8755	Horizons	river; map EARTH	F/P/C 8; Health 2; propertymanipulators
+169	river+coast0	world	BUILDING_HZ_TRANSAQUA	Transaqua	52530	Horizons	river; coast; orterrain DESERT,DUNES,SCRUB; map EARTH	F/P/C 99; river plots F/P/C 2; AreaHealth 4
+172	coast0	ordinary	BUILDING_SEA_GOD	Sea God	26055	core	coast; map EARTH	G/R/C/E 10/10; propertymanipulators
+175	coast0	ordinary	BUILDING_REALM_OF_TRANQUILITY	Realm of Tranquility	27855	core	coast; map EARTH	propertymanipulators

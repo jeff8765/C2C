@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Horizons module, batch GO: one build per improvement (the AI weighs only improvements that have a build;
+     iTime below 10000). No ObsoleteTech: a pillaged complementary can always be rebuilt (plan section 10).
+     FeatureStructs only where CONTENT_R10.tsv says the build clears features (copied verbatim from the live
+     build it names); every other build leaves the feature standing. Builders:
+     zDepend_Horizons_GO_CIV4UnitInfos.xml. -->
+<Civ4BuildInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4UnitSchema.xml">
+	<BuildInfos>
+		<!-- Propellant Depot: 2500 / 400; removes no feature -->
+		<BuildInfo>
+			<Type>BUILD_HZ_PROPELLANT_DEPOT</Type>
+			<Description>TXT_KEY_BUILD_HZ_PROPELLANT_DEPOT</Description>
+			<PrereqTech>TECH_HZ_REUSABLE_LAUNCHERS</PrereqTech>
+			<iTime>2500</iTime>
+			<iCost>400</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_PROPELLANT_DEPOT</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_lagrange_depot.dds</Button>
+		</BuildInfo>
+		<!-- Laser Relay Station: 3000 / 500; removes no feature -->
+		<BuildInfo>
+			<Type>BUILD_HZ_LASER_RELAY</Type>
+			<Description>TXT_KEY_BUILD_HZ_LASER_RELAY</Description>
+			<PrereqTech>TECH_HZ_INTERPLANETARY_INTERNET</PrereqTech>
+			<iTime>3000</iTime>
+			<iCost>500</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_LASER_RELAY</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Structures/Improvements/radar/radar_button.dds</Button>
+		</BuildInfo>
+	</BuildInfos>
+</Civ4BuildInfos>

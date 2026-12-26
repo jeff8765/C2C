@@ -1,0 +1,768 @@
+=== UNIT_HZ_CARGO_TUG vs UNIT_FREIGHT (XML\Units\U_Land_CIV4UnitInfos.xml)
+  + /Actions/Action/ActionOutcomes/Outcome/Yields/iYield/Adapt/Constant=2100
+  + /Advisor=ADVISOR_ECONOMY
+  + /Capture=UNIT_HZ_CARGO_TUG
+  + /Civilopedia=TXT_KEY_UNIT_HZ_CARGO_TUG_PEDIA
+  + /Description=TXT_KEY_UNIT_HZ_CARGO_TUG
+  + /Help=TXT_KEY_UNIT_HZ_CARGO_TUG_HELP
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_CISLUNAR
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_JOVIAN
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_LUNAR
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_MARTIAN
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_SOLAR_SYSTEM
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_TITANIC
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_VENUSIAN
+  + /PrereqOrBuildings/BuildingType=BUILDING_CISLUNAR_DOCKING_BAY
+  + /PrereqOrBuildings/BuildingType=BUILDING_DEEP_SPACE_DOCKING_BAY
+  + /PrereqOrBuildings/BuildingType=BUILDING_LUNAR_LAUNCH_SITE
+  + /PrereqOrBuildings/BuildingType=BUILDING_MARTIAN_FACTORY
+  + /PrereqOrBuildings/BuildingType=BUILDING_TITAN_AIRPORT
+  + /PrereqOrBuildings/BuildingType=BUILDING_VENUS_CARBONWORKS
+  + /PrereqTech=TECH_INTERNAL_SHOCKWAVE_ENGINE
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_EARLY_SPACESHIP
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_GROUP_SOLO
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_HEALS_AS_SPACECRAFT
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_MOTILITY_PILOTING
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_PACIFIST
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_SIZE_GARGANTUAN
+  + /Type=UNIT_HZ_CARGO_TUG
+  + /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_CARGO_TUG
+  + /UnitMeshGroups/UnitMeshGroup/iRequired=1
+  + /UnitMeshGroups/iGroupSize=1
+  + /UnitMeshGroups/iMeleeWaveSize=1
+  + /bCanMoveAllTerrain=1
+  + /bCanMoveImpassable=1
+  + /bIgnoreTerrainCost=1
+  + /iAdvancedStartCost=-1
+  + /iCost=3000
+  + /iHurryCostModifier=10000
+  + /iMoves=24
+  - /Actions/Action/ActionOutcomes/Outcome/Yields/iYield/Adapt/Constant=594
+  - /Advisor=ADVISOR_GROWTH
+  - /Capture=UNIT_FREIGHT
+  - /Civilopedia=TXT_KEY_CONCEPT_FREIGHT_PEDIA
+  - /Description=TXT_KEY_UNIT_FREIGHT
+  - /Flavors/Flavor/FlavorType=FLAVOR_GOLD
+  - /Flavors/Flavor/iFlavor=10
+  - /MapCategoryTypes/MapCategoryType=MAPCATEGORY_EARTH
+  - /PrereqTech=TECH_MOTORIZED_TRANSPORTATION
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_ARMOR_VEHICULAR
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_GROUP_PARTY
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_HEALS_AS_MECHANICAL
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_MOTILITY_DRIVING
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_SIZE_HUGE
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WEAPON_DIST_HANDGUN
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WEAPON_METHOD_DISTANCE_ONLY
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WEAPON_STYLE_DIST_SINGLE_HAND_ONLY
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WEAPON_STYLE_H2H_VEHICULAR
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WHEELED
+  - /Type=UNIT_FREIGHT
+  - /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_FREIGHT
+  - /UnitMeshGroups/UnitMeshGroup/iRequired=2
+  - /UnitMeshGroups/iGroupSize=2
+  - /UnitMeshGroups/iMeleeWaveSize=2
+  - /bMilitarySupport=1
+  - /bOnlyDefensive=1
+  - /iAnimalCombat=100
+  - /iBaseTrade=120
+  - /iCombat=5
+  - /iCost=660
+  - /iMoves=2
+  - /iTradeMultiplier=1
+=== UNIT_HZ_CARGO_TUG vs UNIT_CONSTRUCTION_SHIP (Modules\Pepper2000\P2K_CIV4UnitInfos.xml)
+  + /Actions/Action/ActionOutcomes/Outcome/OutcomeType=OUTCOME_HURRY_PRODUCTION_CARAVAN
+  + /Actions/Action/ActionOutcomes/Outcome/Yields/iYield/Adapt/Constant=2100
+  + /Actions/Action/ActionOutcomes/Outcome/Yields/iYield/Adapt/ID=ADAPT_BUILDING_AND_UNIT_COSTS
+  + /Actions/Action/ActionOutcomes/Outcome/Yields/iYield=0
+  + /Actions/Action/ActionOutcomes/Outcome/iChance=100
+  + /Actions/Action/MissionType=MISSION_HURRY_PRODUCTION_CARAVAN
+  + /Advisor=ADVISOR_ECONOMY
+  + /Capture=UNIT_HZ_CARGO_TUG
+  + /Civilopedia=TXT_KEY_UNIT_HZ_CARGO_TUG_PEDIA
+  + /Combat=UNITCOMBAT_TRADE
+  + /DefaultUnitAI=UNITAI_MERCHANT
+  + /Description=TXT_KEY_UNIT_HZ_CARGO_TUG
+  + /Flavors/Flavor/FlavorType=FLAVOR_PRODUCTION
+  + /Flavors/Flavor/iFlavor=10
+  + /Help=TXT_KEY_UNIT_HZ_CARGO_TUG_HELP
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_JOVIAN
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_TITANIC
+  + /NotUnitAIs/UnitAI/UnitAIType=UNITAI_EXPLORE
+  + /NotUnitAIs/UnitAI/bUnitAI=1
+  + /PrereqOrBuildings/BuildingType=BUILDING_CISLUNAR_DOCKING_BAY
+  + /PrereqOrBuildings/BuildingType=BUILDING_DEEP_SPACE_DOCKING_BAY
+  + /PrereqOrBuildings/BuildingType=BUILDING_LUNAR_LAUNCH_SITE
+  + /PrereqOrBuildings/BuildingType=BUILDING_MARTIAN_FACTORY
+  + /PrereqOrBuildings/BuildingType=BUILDING_TITAN_AIRPORT
+  + /PrereqOrBuildings/BuildingType=BUILDING_VENUS_CARBONWORKS
+  + /PrereqTech=TECH_INTERNAL_SHOCKWAVE_ENGINE
+  + /Type=UNIT_HZ_CARGO_TUG
+  + /UnitAIs/UnitAI/UnitAIType=UNITAI_ENGINEER
+  + /UnitAIs/UnitAI/UnitAIType=UNITAI_MERCHANT
+  + /UnitAIs/UnitAI/bUnitAI=1
+  + /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_CARGO_TUG
+  + /bIgnoreTerrainCost=1
+  + /bNoCapture=1
+  + /bNoNonTypeProdMods=1
+  + /bRivalTerritory=1
+  + /iAdvancedStartCost=-1
+  + /iCost=3000
+  + /iHurryCostModifier=10000
+  + /iInstanceCostModifier=15
+  - /Advisor=ADVISOR_GROWTH
+  - /BonusType=BONUS_ROCKET_FUEL
+  - /Builds/BuildType=BUILD_COLONY_HABITAT_HUGE
+  - /Builds/BuildType=BUILD_COLONY_HABITAT_LARGE
+  - /Builds/BuildType=BUILD_COLONY_HABITAT_MEDIUM
+  - /Builds/BuildType=BUILD_COLONY_HABITAT_SMALL
+  - /Builds/BuildType=BUILD_COLONY_HYDROPONICS
+  - /Builds/BuildType=BUILD_COLONY_MANUFACTORY
+  - /Builds/BuildType=BUILD_COLONY_SOLAR_ARRAY
+  - /Builds/BuildType=BUILD_LUNAR_BASE
+  - /Builds/BuildType=BUILD_LUNAR_HABITATION_COMPLEX
+  - /Builds/BuildType=BUILD_LUNAR_OUTPOST
+  - /Builds/BuildType=BUILD_MARTIAN_MINE
+  - /Capture=UNIT_GATHERER
+  - /Civilopedia=TXT_KEY_UNIT_CONSTRUCTION_SHIP_PEDIA
+  - /Combat=UNITCOMBAT_SPACE_WORKER
+  - /DefaultUnitAI=UNITAI_WORKER
+  - /Description=TXT_KEY_UNIT_CONSTRUCTION_SHIP
+  - /MapCategoryTypes/MapCategoryType=MAPCATEGORY_EARTH
+  - /PrereqAndBuildings/BuildingType=BUILDING_SPACE_COLONY_CISLUNAR
+  - /PrereqTech=TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS
+  - /TerrainImpassableTypes/TerrainType=TERRAIN_INNER_SOLAR_SYSTEM
+  - /TerrainImpassableTypes/TerrainType=TERRAIN_OUTER_SOLAR_SYSTEM
+  - /TerrainPassableTechs/TerrainPassableTech/PassableTech=TECH_PLANETARY_COLONIZATION
+  - /TerrainPassableTechs/TerrainPassableTech/TerrainType=TERRAIN_INNER_SOLAR_SYSTEM
+  - /Type=UNIT_CONSTRUCTION_SHIP
+  - /UnitAIs/UnitAI/UnitAIType=UNITAI_WORKER
+  - /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_SPACECRAFT_SETTLER
+  - /iCost=2435
+  - /iWorkRate=500
+=== UNIT_HZ_BULK_FREIGHTER vs UNIT_FREIGHT (XML\Units\U_Land_CIV4UnitInfos.xml)
+  + /Actions/Action/ActionOutcomes/Outcome/Yields/iYield/Adapt/Constant=3850
+  + /Advisor=ADVISOR_ECONOMY
+  + /Capture=UNIT_HZ_BULK_FREIGHTER
+  + /Civilopedia=TXT_KEY_UNIT_HZ_BULK_FREIGHTER_PEDIA
+  + /Description=TXT_KEY_UNIT_HZ_BULK_FREIGHTER
+  + /Help=TXT_KEY_UNIT_HZ_BULK_FREIGHTER_HELP
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_CISLUNAR
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_JOVIAN
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_LUNAR
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_MARTIAN
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_SOLAR_SYSTEM
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_TITANIC
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_VENUSIAN
+  + /PrereqOrBuildings/BuildingType=BUILDING_CISLUNAR_DOCKING_BAY
+  + /PrereqOrBuildings/BuildingType=BUILDING_DEEP_SPACE_DOCKING_BAY
+  + /PrereqOrBuildings/BuildingType=BUILDING_LUNAR_LAUNCH_SITE
+  + /PrereqOrBuildings/BuildingType=BUILDING_MARTIAN_FACTORY
+  + /PrereqOrBuildings/BuildingType=BUILDING_TITAN_AIRPORT
+  + /PrereqOrBuildings/BuildingType=BUILDING_VENUS_CARBONWORKS
+  + /PrereqTech=TECH_PLANETARY_TRADE
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_GROUP_SOLO
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_HEALS_AS_SPACECRAFT
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_MOTILITY_PILOTING
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_PACIFIST
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_QUALITY_INFERIOR
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_SOLAR_SAIL_SPACESHIP
+  + /Type=UNIT_HZ_BULK_FREIGHTER
+  + /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_BULK_FREIGHTER
+  + /UnitMeshGroups/UnitMeshGroup/iRequired=1
+  + /UnitMeshGroups/iGroupSize=1
+  + /UnitMeshGroups/iMeleeWaveSize=1
+  + /bCanMoveAllTerrain=1
+  + /bCanMoveImpassable=1
+  + /bIgnoreTerrainCost=1
+  + /iAdvancedStartCost=-1
+  + /iCost=5500
+  + /iHurryCostModifier=10000
+  + /iMoves=24
+  - /Actions/Action/ActionOutcomes/Outcome/Yields/iYield/Adapt/Constant=594
+  - /Advisor=ADVISOR_GROWTH
+  - /Capture=UNIT_FREIGHT
+  - /Civilopedia=TXT_KEY_CONCEPT_FREIGHT_PEDIA
+  - /Description=TXT_KEY_UNIT_FREIGHT
+  - /Flavors/Flavor/FlavorType=FLAVOR_GOLD
+  - /Flavors/Flavor/iFlavor=10
+  - /MapCategoryTypes/MapCategoryType=MAPCATEGORY_EARTH
+  - /PrereqTech=TECH_MOTORIZED_TRANSPORTATION
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_ARMOR_VEHICULAR
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_GROUP_PARTY
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_HEALS_AS_MECHANICAL
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_MOTILITY_DRIVING
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_QUALITY_MEDIOCRE
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WEAPON_DIST_HANDGUN
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WEAPON_METHOD_DISTANCE_ONLY
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WEAPON_STYLE_DIST_SINGLE_HAND_ONLY
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WEAPON_STYLE_H2H_VEHICULAR
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WHEELED
+  - /Type=UNIT_FREIGHT
+  - /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_FREIGHT
+  - /UnitMeshGroups/UnitMeshGroup/iRequired=2
+  - /UnitMeshGroups/iGroupSize=2
+  - /UnitMeshGroups/iMeleeWaveSize=2
+  - /bMilitarySupport=1
+  - /bOnlyDefensive=1
+  - /iAnimalCombat=100
+  - /iBaseTrade=120
+  - /iCombat=5
+  - /iCost=660
+  - /iMoves=2
+  - /iTradeMultiplier=1
+=== UNIT_HZ_BULK_FREIGHTER vs UNIT_ONEILLSETTLER (Modules\Pepper2000\P2K_CIV4UnitInfos.xml)
+  + /Actions/Action/ActionOutcomes/Outcome/OutcomeType=OUTCOME_HURRY_PRODUCTION_CARAVAN
+  + /Actions/Action/ActionOutcomes/Outcome/Yields/iYield/Adapt/Constant=3850
+  + /Actions/Action/ActionOutcomes/Outcome/Yields/iYield/Adapt/ID=ADAPT_BUILDING_AND_UNIT_COSTS
+  + /Actions/Action/ActionOutcomes/Outcome/Yields/iYield=0
+  + /Actions/Action/MissionType=MISSION_HURRY_PRODUCTION_CARAVAN
+  + /Advisor=ADVISOR_ECONOMY
+  + /Capture=UNIT_HZ_BULK_FREIGHTER
+  + /Civilopedia=TXT_KEY_UNIT_HZ_BULK_FREIGHTER_PEDIA
+  + /Combat=UNITCOMBAT_TRADE
+  + /DefaultUnitAI=UNITAI_MERCHANT
+  + /Description=TXT_KEY_UNIT_HZ_BULK_FREIGHTER
+  + /Flavors/Flavor/FlavorType=FLAVOR_PRODUCTION
+  + /Flavors/Flavor/iFlavor=10
+  + /Help=TXT_KEY_UNIT_HZ_BULK_FREIGHTER_HELP
+  + /NotUnitAIs/UnitAI/UnitAIType=UNITAI_EXPLORE
+  + /NotUnitAIs/UnitAI/bUnitAI=1
+  + /PrereqOrBuildings/BuildingType=BUILDING_CISLUNAR_DOCKING_BAY
+  + /PrereqOrBuildings/BuildingType=BUILDING_LUNAR_LAUNCH_SITE
+  + /PrereqOrBuildings/BuildingType=BUILDING_MARTIAN_FACTORY
+  + /PrereqOrBuildings/BuildingType=BUILDING_TITAN_AIRPORT
+  + /PrereqOrBuildings/BuildingType=BUILDING_VENUS_CARBONWORKS
+  + /PrereqTech=TECH_PLANETARY_TRADE
+  + /Type=UNIT_HZ_BULK_FREIGHTER
+  + /UnitAIs/UnitAI/UnitAIType=UNITAI_ENGINEER
+  + /UnitAIs/UnitAI/UnitAIType=UNITAI_MERCHANT
+  + /UnitAIs/UnitAI/bUnitAI=1
+  + /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_BULK_FREIGHTER
+  + /bIgnoreTerrainCost=1
+  + /bNoCapture=1
+  + /bNoNonTypeProdMods=1
+  + /bRivalTerritory=1
+  + /iAdvancedStartCost=-1
+  + /iBaseUpkeep=1
+  + /iCost=5500
+  + /iInstanceCostModifier=15
+  - /Actions/Action/ActionOutcomes/Outcome/OutcomeType=OUTCOME_UPGRADE_TO_PLANET_SETTLER
+  - /Actions/Action/ActionOutcomes/Outcome/Python=from CvPythonExtensions import CyGlobalContext
+								def isPossible(unit,plot):
+									gc = CyGlobalContext()
+									return gc.getPlayer(unit.getOwner()).canFound(plot.getX(),plot.getY())
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									gc = CyGlobalContext()
+									gc.getPlayer(unit.getOwner()).found(plot.getX(),plot.getY())
+								def getDisplay(unit,plot):
+									return u"Build a city on this plot."
+								def getAIValue(unit, plot):
+									return 1
+  - /Actions/Action/ActionOutcomes/Outcome/PythonName=BuildCitySolarSystem
+  - /Actions/Action/MissionType=MISSION_PLANET_LAND
+  - /Actions/Action/iCost/Adapt/Constant=0
+  - /Actions/Action/iCost/Adapt/ID=ADAPT_DEFAULT
+  - /Advisor=ADVISOR_GROWTH
+  - /Capture=UNIT_CAPTIVE_CIVILIAN
+  - /Civilopedia=TXT_KEY_UNIT_SETTLER_PEDIA
+  - /Combat=UNITCOMBAT_SETTLER
+  - /DefaultUnitAI=UNITAI_SETTLE
+  - /Description=TXT_KEY_UNIT_ONEILLSETTLER
+  - /Help=TXT_KEY_UNIT_ONEILLSETTLER_HELP
+  - /MapCategoryTypes/MapCategoryType=MAPCATEGORY_EARTH
+  - /PrereqOrBuildings/BuildingType=BUILDING_CISLUNAR_SPACEPORT
+  - /PrereqTech=TECH_DEEP_SPACE_COLONIES
+  - /TerrainImpassableTypes/TerrainType=TERRAIN_SUN
+  - /TerrainImpassableTypes/TerrainType=TERRAIN_TITAN
+  - /TerrainImpassableTypes/TerrainType=TERRAIN_TRANSNEPTUNIAN_SPACE
+  - /TerrainPassableTechs/TerrainPassableTech/PassableTech=TECH_ABYSS_COLONIZATION
+  - /TerrainPassableTechs/TerrainPassableTech/PassableTech=TECH_SOLAR_ORDNANCE
+  - /TerrainPassableTechs/TerrainPassableTech/TerrainType=TERRAIN_TITAN
+  - /TerrainPassableTechs/TerrainPassableTech/TerrainType=TERRAIN_TRANSNEPTUNIAN_SPACE
+  - /Type=UNIT_ONEILLSETTLER
+  - /UnitAIs/UnitAI/UnitAIType=UNITAI_SETTLE
+  - /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_SPACECRAFT_SETTLER
+  - /bFood=1
+  - /iAdvancedStartCost=100
+  - /iBaseUpkeep=11
+  - /iCost=4850
+=== UNIT_HZ_TORCH_FREIGHTER vs UNIT_HZ_BULK_FREIGHTER (..\..\..\..\..\..\..\..\..\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\99ec33f0-f481-442c-8b4b-f065fe5a7d13\scratchpad\staging\UN\Modules\Horizons\Horizons_UN_CIV4UnitInfos.xml)
+  + /Actions/Action/ActionOutcomes/Outcome/Yields/iYield/Adapt/Constant=6300
+  + /Capture=UNIT_HZ_TORCH_FREIGHTER
+  + /Civilopedia=TXT_KEY_UNIT_HZ_TORCH_FREIGHTER_PEDIA
+  + /Description=TXT_KEY_UNIT_HZ_TORCH_FREIGHTER
+  + /Help=TXT_KEY_UNIT_HZ_TORCH_FREIGHTER_HELP
+  + /PrereqTech=TECH_FUSION_SPACECRAFT
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_NUCLEAR_SPACESHIP
+  + /Type=UNIT_HZ_TORCH_FREIGHTER
+  + /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_TORCH_FREIGHTER
+  + /iCost=9000
+  - /Actions/Action/ActionOutcomes/Outcome/Yields/iYield/Adapt/Constant=3850
+  - /Capture=UNIT_HZ_BULK_FREIGHTER
+  - /Civilopedia=TXT_KEY_UNIT_HZ_BULK_FREIGHTER_PEDIA
+  - /Description=TXT_KEY_UNIT_HZ_BULK_FREIGHTER
+  - /Help=TXT_KEY_UNIT_HZ_BULK_FREIGHTER_HELP
+  - /PrereqTech=TECH_PLANETARY_TRADE
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_SOLAR_SAIL_SPACESHIP
+  - /Type=UNIT_HZ_BULK_FREIGHTER
+  - /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_BULK_FREIGHTER
+  - /iCost=5500
+=== UNIT_HZ_VOLATILES_TANKER vs UNIT_FOOD_FREIGHT (XML\Units\U_Land_CIV4UnitInfos.xml)
+  + /Capture=UNIT_HZ_VOLATILES_TANKER
+  + /Civilopedia=TXT_KEY_UNIT_HZ_VOLATILES_TANKER_PEDIA
+  + /Description=TXT_KEY_UNIT_HZ_VOLATILES_TANKER
+  + /Flavors/Flavor/FlavorType=FLAVOR_GROWTH
+  + /Help=TXT_KEY_UNIT_HZ_VOLATILES_TANKER_HELP
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_CISLUNAR
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_JOVIAN
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_LUNAR
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_MARTIAN
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_SOLAR_SYSTEM
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_TITANIC
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_VENUSIAN
+  + /PrereqOrBuildings/BuildingType=BUILDING_CISLUNAR_DOCKING_BAY
+  + /PrereqOrBuildings/BuildingType=BUILDING_DEEP_SPACE_DOCKING_BAY
+  + /PrereqOrBuildings/BuildingType=BUILDING_LUNAR_LAUNCH_SITE
+  + /PrereqOrBuildings/BuildingType=BUILDING_MARTIAN_FACTORY
+  + /PrereqOrBuildings/BuildingType=BUILDING_TITAN_AIRPORT
+  + /PrereqOrBuildings/BuildingType=BUILDING_VENUS_CARBONWORKS
+  + /PrereqTech=TECH_KUIPER_BELT_EXPLORATION
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_GROUP_SOLO
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_HEALS_AS_SPACECRAFT
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_MOTILITY_PILOTING
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_PACIFIST
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_QUALITY_INFERIOR
+  + /SubCombatTypes/SubCombatType=UNITCOMBAT_SOLAR_SAIL_SPACESHIP
+  + /Type=UNIT_HZ_VOLATILES_TANKER
+  + /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_VOLATILES_TANKER
+  + /UnitMeshGroups/UnitMeshGroup/iRequired=1
+  + /UnitMeshGroups/iGroupSize=1
+  + /UnitMeshGroups/iMeleeWaveSize=1
+  + /bCanMoveAllTerrain=1
+  + /bCanMoveImpassable=1
+  + /bIgnoreTerrainCost=1
+  + /iAdvancedStartCost=-1
+  + /iBaseFoodChange=1400
+  + /iCost=2000
+  + /iHurryCostModifier=10000
+  + /iMoves=24
+  - /Capture=UNIT_FOOD_FREIGHT
+  - /Civilopedia=TXT_KEY_CONCEPT_FREIGHT_PEDIA
+  - /Description=TXT_KEY_UNIT_FOOD_FREIGHT
+  - /Flavors/Flavor/FlavorType=FLAVOR_GOLD
+  - /Flavors/Flavor/FlavorType=FLAVOR_PRODUCTION
+  - /Flavors/Flavor/iFlavor=10
+  - /MapCategoryTypes/MapCategoryType=MAPCATEGORY_EARTH
+  - /PrereqTech=TECH_MOTORIZED_TRANSPORTATION
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_ARMOR_VEHICULAR
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_GROUP_SQUAD
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_HEALS_AS_MECHANICAL
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_MOTILITY_DRIVING
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_QUALITY_MEDIOCRE
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WEAPON_DIST_HANDGUN
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WEAPON_METHOD_DISTANCE_ONLY
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WEAPON_STYLE_DIST_SINGLE_HAND_ONLY
+  - /SubCombatTypes/SubCombatType=UNITCOMBAT_WEAPON_STYLE_H2H_VEHICULAR
+  - /Type=UNIT_FOOD_FREIGHT
+  - /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_FOOD_FREIGHT
+  - /UnitMeshGroups/UnitMeshGroup/iRequired=2
+  - /UnitMeshGroups/iGroupSize=2
+  - /UnitMeshGroups/iMeleeWaveSize=2
+  - /bMilitarySupport=1
+  - /bOnlyDefensive=1
+  - /iAIWeight=10
+  - /iAnimalCombat=100
+  - /iBaseFoodChange=594
+  - /iCombat=5
+  - /iCost=660
+  - /iMoves=2
+=== UNIT_HZ_VOLATILES_TANKER vs UNIT_HZ_BULK_FREIGHTER (..\..\..\..\..\..\..\..\..\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\99ec33f0-f481-442c-8b4b-f065fe5a7d13\scratchpad\staging\UN\Modules\Horizons\Horizons_UN_CIV4UnitInfos.xml)
+  + /Advisor=ADVISOR_GROWTH
+  + /Capture=UNIT_HZ_VOLATILES_TANKER
+  + /Civilopedia=TXT_KEY_UNIT_HZ_VOLATILES_TANKER_PEDIA
+  + /Description=TXT_KEY_UNIT_HZ_VOLATILES_TANKER
+  + /Flavors/Flavor/FlavorType=FLAVOR_GROWTH
+  + /Help=TXT_KEY_UNIT_HZ_VOLATILES_TANKER_HELP
+  + /PrereqTech=TECH_KUIPER_BELT_EXPLORATION
+  + /Type=UNIT_HZ_VOLATILES_TANKER
+  + /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_VOLATILES_TANKER
+  + /iBaseFoodChange=1400
+  + /iCost=2000
+  - /Actions/Action/ActionOutcomes/Outcome/OutcomeType=OUTCOME_HURRY_PRODUCTION_CARAVAN
+  - /Actions/Action/ActionOutcomes/Outcome/Yields/iYield/Adapt/Constant=3850
+  - /Actions/Action/ActionOutcomes/Outcome/Yields/iYield/Adapt/ID=ADAPT_BUILDING_AND_UNIT_COSTS
+  - /Actions/Action/ActionOutcomes/Outcome/Yields/iYield=0
+  - /Actions/Action/ActionOutcomes/Outcome/iChance=100
+  - /Actions/Action/MissionType=MISSION_HURRY_PRODUCTION_CARAVAN
+  - /Advisor=ADVISOR_ECONOMY
+  - /Capture=UNIT_HZ_BULK_FREIGHTER
+  - /Civilopedia=TXT_KEY_UNIT_HZ_BULK_FREIGHTER_PEDIA
+  - /Description=TXT_KEY_UNIT_HZ_BULK_FREIGHTER
+  - /Flavors/Flavor/FlavorType=FLAVOR_PRODUCTION
+  - /Help=TXT_KEY_UNIT_HZ_BULK_FREIGHTER_HELP
+  - /PrereqTech=TECH_PLANETARY_TRADE
+  - /Type=UNIT_HZ_BULK_FREIGHTER
+  - /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_BULK_FREIGHTER
+  - /iCost=5500
+=== UNIT_HZ_TITAN_INFANTRY vs UNIT_MARTIAN_INFANTRY (Modules\Pepper2000\P2K_CIV4UnitInfos.xml)
+  + /Civilopedia=TXT_KEY_UNIT_HZ_TITAN_INFANTRY_PEDIA
+  + /Description=TXT_KEY_UNIT_HZ_TITAN_INFANTRY
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_TITANIC
+  + /PrereqAndBuildings/BuildingType=BUILDING_SPACE_COLONY_TITAN_BASE
+  + /PrereqTech=TECH_ABYSS_COLONIZATION
+  + /Type=UNIT_HZ_TITAN_INFANTRY
+  + /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_TITAN_INFANTRY
+  + /iCombat=140
+  - /Civilopedia=TXT_KEY_UNIT_MARTIAN_INFANTRY_PEDIA
+  - /Description=TXT_KEY_UNIT_MARTIAN_INFANTRY
+  - /MapCategoryTypes/MapCategoryType=MAPCATEGORY_MARTIAN
+  - /PrereqAndBuildings/BuildingType=BUILDING_MARTIAN_ELECTRONICS_FACTORY
+  - /PrereqTech=TECH_ION_BEAMS
+  - /Type=UNIT_MARTIAN_INFANTRY
+  - /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_AUTOM_INFANTRY
+  - /iCombat=110
+=== UNIT_HZ_SWARM_GUARDIAN vs UNIT_DEEPSPACE_INFANTRY (Modules\Pepper2000\P2K_CIV4UnitInfos.xml)
+  + /Civilopedia=TXT_KEY_UNIT_HZ_SWARM_GUARDIAN_PEDIA
+  + /Description=TXT_KEY_UNIT_HZ_SWARM_GUARDIAN
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_CISLUNAR
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_JOVIAN
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_LUNAR
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_MARTIAN
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_TITANIC
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_VENUSIAN
+  + /PrereqTech=TECH_NANOMORPHIC_TROIDS
+  + /Type=UNIT_HZ_SWARM_GUARDIAN
+  + /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_SWARM_GUARDIAN
+  + /iCombat=200
+  + /iCost=5500
+  - /Civilopedia=TXT_KEY_UNIT_DEEPSPACE_INFANTRY_PEDIA
+  - /Description=TXT_KEY_UNIT_DEEPSPACE_INFANTRY
+  - /PrereqAndBuildings/BuildingType=BUILDING_DEEP_SPACE_MAGLEV
+  - /PrereqTech=TECH_BINARY_PSYCHOKINESIS
+  - /Type=UNIT_DEEPSPACE_INFANTRY
+  - /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_AUTOM_INFANTRY
+  - /iCombat=150
+  - /iCost=4850
+=== UNIT_HZ_ASSAULT_LANDER vs UNIT_ATTACKSHIP (Modules\Pepper2000\P2K_CIV4UnitInfos.xml)
+  + /Advisor=ADVISOR_MILITARY
+  + /Civilopedia=TXT_KEY_UNIT_HZ_ASSAULT_LANDER_PEDIA
+  + /Description=TXT_KEY_UNIT_HZ_ASSAULT_LANDER
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_LUNAR
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_MARTIAN
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_TITANIC
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_VENUSIAN
+  + /PrereqOrBuildings/BuildingType=BUILDING_LUNAR_SHIPYARD
+  + /PrereqOrBuildings/BuildingType=BUILDING_MARTIAN_SPACEPORT
+  + /PrereqOrBuildings/BuildingType=BUILDING_TITAN_AIRPORT
+  + /PrereqOrBuildings/BuildingType=BUILDING_VENUS_CARBONWORKS
+  + /PrereqTech=TECH_ADVANCED_WARMACHINES
+  + /Type=UNIT_HZ_ASSAULT_LANDER
+  + /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_ASSAULT_LANDER
+  + /iCombat=150
+  + /iMoves=6
+  - /Advisor=ADVISOR_GROWTH
+  - /Civilopedia=TXT_KEY_UNIT_ATTACKSHIP_PEDIA
+  - /Description=TXT_KEY_UNIT_ATTACKSHIP
+  - /MapCategoryTypes/MapCategoryType=MAPCATEGORY_SOLAR_SYSTEM
+  - /PrereqAndBuildings/BuildingType=BUILDING_DEEP_SPACE_SPACECRAFT_FACTORY
+  - /PrereqTech=TECH_FUSION_SPACECRAFT
+  - /Type=UNIT_ATTACKSHIP
+  - /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_ATTACKSHIP
+  - /iCombat=180
+  - /iMoves=10
+=== UNIT_HZ_PATROL_CORVETTE vs UNIT_ATTACKSHIP (Modules\Pepper2000\P2K_CIV4UnitInfos.xml)
+  + /Advisor=ADVISOR_MILITARY
+  + /Civilopedia=TXT_KEY_UNIT_HZ_PATROL_CORVETTE_PEDIA
+  + /DefaultUnitAI=UNITAI_ATTACK
+  + /Description=TXT_KEY_UNIT_HZ_PATROL_CORVETTE
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_CISLUNAR
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_JOVIAN
+  + /PrereqOrBuildings/BuildingType=BUILDING_CISLUNAR_DRYDOCK
+  + /PrereqOrBuildings/BuildingType=BUILDING_DEEP_SPACE_DOCKING_BAY
+  + /PrereqTech=TECH_PLANETARY_DEFENSES
+  + /Type=UNIT_HZ_PATROL_CORVETTE
+  + /UnitAIs/UnitAI/UnitAIType=UNITAI_ATTACK
+  + /UnitAIs/UnitAI/UnitAIType=UNITAI_COUNTER
+  + /UnitAIs/UnitAI/bUnitAI=1
+  + /UnitAIs/UnitAI/bUnitAI=1
+  + /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_PATROL_CORVETTE
+  + /iCombat=150
+  + /iMoves=12
+  - /Advisor=ADVISOR_GROWTH
+  - /Civilopedia=TXT_KEY_UNIT_ATTACKSHIP_PEDIA
+  - /DefaultUnitAI=UNITAI_ATTACK_CITY
+  - /Description=TXT_KEY_UNIT_ATTACKSHIP
+  - /PrereqAndBuildings/BuildingType=BUILDING_DEEP_SPACE_SPACECRAFT_FACTORY
+  - /PrereqTech=TECH_FUSION_SPACECRAFT
+  - /Type=UNIT_ATTACKSHIP
+  - /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_ATTACKSHIP
+  - /iCityAttack=10
+  - /iCombat=180
+  - /iMoves=10
+=== UNIT_HZ_ASSAULT_LANDER vs UNIT_CISLUNAR_INVADER (Modules\Pepper2000\P2K_CIV4UnitInfos.xml)
+  + /Advisor=ADVISOR_MILITARY
+  + /Civilopedia=TXT_KEY_UNIT_HZ_ASSAULT_LANDER_PEDIA
+  + /Combat=UNITCOMBAT_NUCLEAR_SPACESHIP
+  + /Description=TXT_KEY_UNIT_HZ_ASSAULT_LANDER
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_LUNAR
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_MARTIAN
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_TITANIC
+  + /MapCategoryTypes/MapCategoryType=MAPCATEGORY_VENUSIAN
+  + /PrereqOrBuildings/BuildingType=BUILDING_LUNAR_SHIPYARD
+  + /PrereqOrBuildings/BuildingType=BUILDING_MARTIAN_SPACEPORT
+  + /PrereqOrBuildings/BuildingType=BUILDING_TITAN_AIRPORT
+  + /PrereqOrBuildings/BuildingType=BUILDING_VENUS_CARBONWORKS
+  + /PrereqTech=TECH_ADVANCED_WARMACHINES
+  + /Type=UNIT_HZ_ASSAULT_LANDER
+  + /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_HZ_ASSAULT_LANDER
+  + /iCombat=150
+  - /Advisor=ADVISOR_GROWTH
+  - /Civilopedia=TXT_KEY_UNIT_CISLUNAR_INVADER_PEDIA
+  - /Combat=UNITCOMBAT_EARLY_SPACESHIP
+  - /Description=TXT_KEY_UNIT_CISLUNAR_INVADER
+  - /MapCategoryTypes/MapCategoryType=MAPCATEGORY_CISLUNAR
+  - /PrereqAndBuildings/BuildingType=BUILDING_CISLUNAR_DRYDOCK
+  - /PrereqTech=TECH_WARMACHINES
+  - /Type=UNIT_CISLUNAR_INVADER
+  - /UnitMeshGroups/UnitMeshGroup/EarlyArtDefineTag=ART_DEF_UNIT_ATTACKSHIP
+  - /iCombat=120
+=== ART_DEF_UNIT_HZ_CARGO_TUG vs ART_DEF_UNIT_CISLUNAR_WORKER (Modules\Pepper2000\P2K_CIV4ArtDefines_Unit.xml)
+  + /Button=Art/Interface/Buttons/Horizons/hz_cargo_tug.dds
+  + /KFM=Art/Units/FinalFrontier_Scout/Scout.kfm
+  + /NIF=Art/Units/FinalFrontier_Scout/Scout.nif
+  + /SHADERNIF=Art/Units/FinalFrontier_Scout/Scout_FX.nif
+  + /ShadowDef/ShadowNIF=Art/Units/01_UnitShadows/FighterShadow.nif
+  + /Type=ART_DEF_UNIT_HZ_CARGO_TUG
+  + /fInterfaceScale=1.0
+  + /fScale=0.55
+  - /Button=art/interface/buttons/units/cislunar_workcraft.dds
+  - /KFM=Art/Units/FinalFrontier_ConstructionShip/ConstructionShip.kfm
+  - /NIF=Art/Units/FinalFrontier_ConstructionShip/ConstructionShip.nif
+  - /SHADERNIF=Art/Units/FinalFrontier_ConstructionShip/ConstructionShip_FX.nif
+  - /ShadowDef/ShadowNIF=Art/Units/01_UnitShadows/WorkboatShadow.nif
+  - /Type=ART_DEF_UNIT_CISLUNAR_WORKER
+  - /fInterfaceScale=.7
+  - /fScale=0.5
+  order new: Type,Button,fScale,fInterfaceScale,NIF,KFM,SHADERNIF,ShadowDef,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,bActAsRanged,TrainSound,SelectionSound,ActionSound
+  order src: Type,Button,fScale,fInterfaceScale,NIF,KFM,SHADERNIF,ShadowDef,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,bActAsRanged,TrainSound,SelectionSound,ActionSound
+=== ART_DEF_UNIT_HZ_BULK_FREIGHTER vs ART_DEF_UNIT_SEEDSHIP (XML\Art\CIV4ArtDefines_Unit.xml)
+  + /Button=Art/Interface/Buttons/Horizons/hz_bulk_freighter.dds
+  + /KFM=Art/Units/FinalFrontier_ColonyShip/ColonyShip.kfm
+  + /NIF=Art/Units/FinalFrontier_ColonyShip/ColonyShip.nif
+  + /SHADERNIF=Art/Units/FinalFrontier_ColonyShip/ColonyShip_FX.nif
+  + /Type=ART_DEF_UNIT_HZ_BULK_FREIGHTER
+  - /Button=Art/Interface/Buttons/Units/sparth/seedship_settler.dds
+  - /KFM=Art/Units/Seedship/ColonyShip.kfm
+  - /NIF=Art/Units/Seedship/ColonyShip.nif
+  - /SHADERNIF=Art/Units/Seedship/ColonyShip.nif
+  - /Type=ART_DEF_UNIT_SEEDSHIP
+  order new: Type,Button,fScale,fInterfaceScale,bActAsAir,NIF,KFM,SHADERNIF,ShadowDef,iDamageStates,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,bActAsRanged,TrainSound,SelectionSound,ActionSound
+  order src: Type,Button,fScale,fInterfaceScale,bActAsAir,NIF,KFM,SHADERNIF,ShadowDef,iDamageStates,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,bActAsRanged,TrainSound,SelectionSound,ActionSound
+=== ART_DEF_UNIT_HZ_TORCH_FREIGHTER vs ART_DEF_UNIT_SEEDSHIP (XML\Art\CIV4ArtDefines_Unit.xml)
+  + /Button=Art/Interface/Buttons/Horizons/hz_torch_freighter.dds
+  + /Type=ART_DEF_UNIT_HZ_TORCH_FREIGHTER
+  - /Button=Art/Interface/Buttons/Units/sparth/seedship_settler.dds
+  - /Type=ART_DEF_UNIT_SEEDSHIP
+  order new: Type,Button,fScale,fInterfaceScale,bActAsAir,NIF,KFM,SHADERNIF,ShadowDef,iDamageStates,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,bActAsRanged,TrainSound,SelectionSound,ActionSound
+  order src: Type,Button,fScale,fInterfaceScale,bActAsAir,NIF,KFM,SHADERNIF,ShadowDef,iDamageStates,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,bActAsRanged,TrainSound,SelectionSound,ActionSound
+=== ART_DEF_UNIT_HZ_VOLATILES_TANKER vs ART_DEF_UNIT_CISLUNAR_WORKER (Modules\Pepper2000\P2K_CIV4ArtDefines_Unit.xml)
+  + /Button=Art/Interface/Buttons/Horizons/hz_volatiles_tanker.dds
+  + /KFM=Art/Units/FinalFrontier_Carrier/Carrier.kfm
+  + /NIF=Art/Units/FinalFrontier_Carrier/Carrier.nif
+  + /SHADERNIF=Art/Units/FinalFrontier_Carrier/Carrier_FX.nif
+  + /ShadowDef/ShadowNIF=Art/Units/01_UnitShadows/CarrierShadow.nif
+  + /Type=ART_DEF_UNIT_HZ_VOLATILES_TANKER
+  + /fBattleDistance=1.30
+  + /fInterfaceScale=0.48
+  + /fScale=0.21
+  - /Button=art/interface/buttons/units/cislunar_workcraft.dds
+  - /KFM=Art/Units/FinalFrontier_ConstructionShip/ConstructionShip.kfm
+  - /NIF=Art/Units/FinalFrontier_ConstructionShip/ConstructionShip.nif
+  - /SHADERNIF=Art/Units/FinalFrontier_ConstructionShip/ConstructionShip_FX.nif
+  - /ShadowDef/ShadowNIF=Art/Units/01_UnitShadows/WorkboatShadow.nif
+  - /Type=ART_DEF_UNIT_CISLUNAR_WORKER
+  - /fBattleDistance=0.35
+  - /fInterfaceScale=.7
+  - /fScale=0.5
+  order new: Type,Button,fScale,fInterfaceScale,NIF,KFM,SHADERNIF,ShadowDef,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,bActAsRanged,TrainSound,SelectionSound,ActionSound
+  order src: Type,Button,fScale,fInterfaceScale,NIF,KFM,SHADERNIF,ShadowDef,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,bActAsRanged,TrainSound,SelectionSound,ActionSound
+=== ART_DEF_UNIT_HZ_TITAN_INFANTRY vs ART_DEF_UNIT_AUTOM_INFANTRY (XML\Art\CIV4ArtDefines_Unit.xml)
+  + /Button=Art/Interface/Buttons/Horizons/hz_titan_infantry.dds
+  + /Type=ART_DEF_UNIT_HZ_TITAN_INFANTRY
+  - /Button=Art/Interface/Buttons/Units/sparth/automated_infantry.dds
+  - /Type=ART_DEF_UNIT_AUTOM_INFANTRY
+  order new: Type,Button,fScale,fInterfaceScale,NIF,KFM,ShadowDef,fBattleDistance,fRangedDeathTime,bActAsRanged,TrainSound
+  order src: Type,Button,fScale,fInterfaceScale,NIF,KFM,ShadowDef,fBattleDistance,fRangedDeathTime,bActAsRanged,TrainSound
+=== ART_DEF_UNIT_HZ_SWARM_GUARDIAN vs ART_DEF_UNIT_SENTROID_INFANTRY (XML\Art\CIV4ArtDefines_Unit.xml)
+  + /Button=Art/Interface/Buttons/Horizons/hz_swarm_guardian.dds
+  + /Type=ART_DEF_UNIT_HZ_SWARM_GUARDIAN
+  - /Button=Art/Interface/Buttons/Units/sparth/sentroid_infantry.dds
+  - /Type=ART_DEF_UNIT_SENTROID_INFANTRY
+  order new: Type,Button,fScale,fInterfaceScale,NIF,KFM,ShadowDef,fBattleDistance,fRangedDeathTime,bActAsRanged,TrainSound
+  order src: Type,Button,fScale,fInterfaceScale,NIF,KFM,ShadowDef,fBattleDistance,fRangedDeathTime,bActAsRanged,TrainSound
+=== ART_DEF_UNIT_HZ_ASSAULT_LANDER vs ART_DEF_UNIT_FUSION_TRANSPORT (XML\Art\CIV4ArtDefines_Unit.xml)
+  + /ActionSound=AS3D_UN_SPACESHIP_FORTIFY
+  + /Button=Art/Interface/Buttons/Horizons/hz_assault_lander.dds
+  + /SelectionSound=AS3D_UN_SPACESHIP_FORTIFY
+  + /Type=ART_DEF_UNIT_HZ_ASSAULT_LANDER
+  - /ActionSound=AS3D_UN_DESTROYER_FORT
+  - /AudioRunSounds/AudioRunTypeEnd=ENDSTEP_DESTROYER
+  - /AudioRunSounds/AudioRunTypeLoop=LOOPSTEP_DESTOYER
+  - /Button=Art/Interface/Buttons/Units/sparth/fusion_transport.dds
+  - /SelectionSound=AS3D_UN_DESTROYER_FORT
+  - /TrailDefinition/Texture=Art/Shared/water_ship_wake.dds
+  - /TrailDefinition/fFadeFalloff=0.35
+  - /TrailDefinition/fFadeStartTime=.2
+  - /TrailDefinition/fLength=180.0
+  - /TrailDefinition/fTaper=1
+  - /TrailDefinition/fWidth=1
+  - /Type=ART_DEF_UNIT_FUSION_TRANSPORT
+  - /fExchangeAngle=-15.0
+  order new: Type,Button,fScale,fInterfaceScale,NIF,KFM,SHADERNIF,ShadowDef,iDamageStates,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,bActAsRanged,TrainSound,SelectionSound,ActionSound
+  order src: Type,Button,fScale,fInterfaceScale,NIF,KFM,SHADERNIF,ShadowDef,iDamageStates,TrailDefinition,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,fExchangeAngle,bActAsRanged,TrainSound,AudioRunSounds,SelectionSound,ActionSound
+=== ART_DEF_UNIT_HZ_PATROL_CORVETTE vs ART_DEF_UNIT_CISLUNAR_WORKER (Modules\Pepper2000\P2K_CIV4ArtDefines_Unit.xml)
+  + /Button=Art/Interface/Buttons/Horizons/hz_patrol_corvette.dds
+  + /KFM=Art/Units/FinalFrontier_StealthShip/StealthShip.kfm
+  + /NIF=Art/Units/FinalFrontier_StealthShip/StealthShip.nif
+  + /SHADERNIF=Art/Units/FinalFrontier_StealthShip/StealthShip_FX.nif
+  + /ShadowDef/ShadowNIF=Art/Units/01_UnitShadows/BattleshipShadow.nif
+  + /Type=ART_DEF_UNIT_HZ_PATROL_CORVETTE
+  + /fBattleDistance=0.55
+  + /fInterfaceScale=0.7
+  + /fScale=0.55
+  + /iDamageStates=4
+  - /Button=art/interface/buttons/units/cislunar_workcraft.dds
+  - /KFM=Art/Units/FinalFrontier_ConstructionShip/ConstructionShip.kfm
+  - /NIF=Art/Units/FinalFrontier_ConstructionShip/ConstructionShip.nif
+  - /SHADERNIF=Art/Units/FinalFrontier_ConstructionShip/ConstructionShip_FX.nif
+  - /ShadowDef/ShadowNIF=Art/Units/01_UnitShadows/WorkboatShadow.nif
+  - /Type=ART_DEF_UNIT_CISLUNAR_WORKER
+  - /fBattleDistance=0.35
+  - /fInterfaceScale=.7
+  - /fScale=0.5
+  order new: Type,Button,fScale,fInterfaceScale,NIF,KFM,SHADERNIF,ShadowDef,iDamageStates,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,bActAsRanged,TrainSound,SelectionSound,ActionSound
+  order src: Type,Button,fScale,fInterfaceScale,NIF,KFM,SHADERNIF,ShadowDef,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,bActAsRanged,TrainSound,SelectionSound,ActionSound
+=== ART_DEF_UNIT_HZ_PATROL_CORVETTE vs ART_DEF_UNIT_ATTACKSHIP (Modules\Pepper2000\P2K_CIV4ArtDefines_Unit.xml)
+  + /ActionSound=AS3D_UN_SPACESHIP_FORTIFY
+  + /Button=Art/Interface/Buttons/Horizons/hz_patrol_corvette.dds
+  + /KFM=Art/Units/FinalFrontier_StealthShip/StealthShip.kfm
+  + /NIF=Art/Units/FinalFrontier_StealthShip/StealthShip.nif
+  + /SHADERNIF=Art/Units/FinalFrontier_StealthShip/StealthShip_FX.nif
+  + /SelectionSound=AS3D_UN_SPACESHIP_FORTIFY
+  + /ShadowDef/ShadowNIF=Art/Units/01_UnitShadows/BattleshipShadow.nif
+  + /ShadowDef/fShadowScale=0
+  + /Type=ART_DEF_UNIT_HZ_PATROL_CORVETTE
+  + /bSmoothMove=1
+  + /fAngleInterpRate=720.0
+  + /fBankRate=0.2
+  + /fBattleDistance=0.55
+  + /fInterfaceScale=0.7
+  + /fRangedDeathTime=0.31
+  + /fScale=0.55
+  - /ActionSound=AS3D_UN_GUNSHIP_FORT
+  - /AudioRunSounds/AudioRunTypeEnd=ENDSTEP_GUNSHIP
+  - /AudioRunSounds/AudioRunTypeLoop=LOOPSTEP_GUNSHIP
+  - /Button=art/interface/buttons/units/attack_ship.dds
+  - /KFM=Art/Units/Gunship/GunShip.kfm
+  - /NIF=Art/Units/scifi/medevacdropship/gunship_fx.nif
+  - /SHADERNIF=Art/Units/scifi/medevacdropship/gunship_fx.nif
+  - /SelectionSound=AS3D_UN_GUNSHIP_FORT
+  - /ShadowDef/ShadowNIF=Art/Units/01_UnitShadows/GunshipShadow.nif
+  - /ShadowDef/fShadowScale=0.75
+  - /Type=ART_DEF_UNIT_ATTACKSHIP
+  - /fBattleDistance=0.5
+  - /fInterfaceScale=0.8
+  - /fRangedDeathTime=0.12
+  - /fScale=0.36
+  order new: Type,Button,fScale,fInterfaceScale,NIF,KFM,SHADERNIF,ShadowDef,iDamageStates,fBattleDistance,fRangedDeathTime,bSmoothMove,fAngleInterpRate,fBankRate,bActAsRanged,TrainSound,SelectionSound,ActionSound
+  order src: Type,Button,fScale,fInterfaceScale,NIF,KFM,SHADERNIF,ShadowDef,iDamageStates,fBattleDistance,fRangedDeathTime,bActAsRanged,TrainSound,AudioRunSounds,SelectionSound,ActionSound
+
+##### techs
+UNIT_HZ_CARGO_TUG TECH_INTERNAL_SHOCKWAVE_ENGINE(x103 C2C_ERA_NANOTECH dis=0)
+UNIT_HZ_BULK_FREIGHTER TECH_PLANETARY_TRADE(x111 C2C_ERA_TRANSHUMAN dis=0)
+UNIT_HZ_TORCH_FREIGHTER TECH_FUSION_SPACECRAFT(x126 C2C_ERA_GALACTIC dis=0)
+UNIT_HZ_VOLATILES_TANKER TECH_KUIPER_BELT_EXPLORATION(x112 C2C_ERA_TRANSHUMAN dis=0)
+UNIT_HZ_TITAN_INFANTRY TECH_ABYSS_COLONIZATION(x115 C2C_ERA_TRANSHUMAN dis=0)
+UNIT_HZ_SWARM_GUARDIAN TECH_NANOMORPHIC_TROIDS(x128 C2C_ERA_GALACTIC dis=0)
+UNIT_HZ_ASSAULT_LANDER TECH_ADVANCED_WARMACHINES(x117 C2C_ERA_TRANSHUMAN dis=0)
+UNIT_HZ_PATROL_CORVETTE TECH_PLANETARY_DEFENSES(x119 C2C_ERA_TRANSHUMAN dis=0)
+
+##### gate buildings
+BUILDING_CISLUNAR_DOCKING_BAY [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml] cat=['MAPCATEGORY_CISLUNAR'] tech=TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS(x100 C2C_ERA_NANOTECH dis=0) obs=- in=[] or=[] terr=[] repl=[] fo= auto=
+BUILDING_CISLUNAR_DRYDOCK [XML\Buildings\zEarthBuildings_CIV4BuildingInfos.xml] cat=['MAPCATEGORY_EARTH'] tech=TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS(x100 C2C_ERA_NANOTECH dis=0) obs=- in=[] or=[] terr=[] repl=[] fo= auto=
+BUILDING_CISLUNAR_DRYDOCK [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml] cat=['MAPCATEGORY_CISLUNAR'] tech=TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS(x100 C2C_ERA_NANOTECH dis=0) obs=- in=[] or=[] terr=[] repl=[] fo=1 auto=
+BUILDING_DEEP_SPACE_DOCKING_BAY [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml] cat=['MAPCATEGORY_SOLAR_SYSTEM'] tech=TECH_ORBITAL_MEGASTRUCTURES(x115 C2C_ERA_TRANSHUMAN dis=0) obs=- in=['BUILDING_SPACE_COLONY_DEEP_SPACE'] or=[] terr=[] repl=[] fo= auto=
+BUILDING_LUNAR_LAUNCH_SITE [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml] cat=['MAPCATEGORY_LUNAR'] tech=TECH_LUNAR_COLONIZATION(x101 C2C_ERA_NANOTECH dis=0) obs=- in=['BUILDING_LUNAR_ROCK_QUARRY'] or=[] terr=[] repl=[] fo= auto=
+BUILDING_LUNAR_SHIPYARD [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml] cat=['MAPCATEGORY_LUNAR'] tech=TECH_PLASTIC_ELECTRONICS(x103 C2C_ERA_NANOTECH dis=0) obs=- in=['BUILDING_LUNAR_ASSEMBLY_PLANT'] or=[] terr=[] repl=[] fo= auto=
+BUILDING_MARTIAN_FACTORY [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml] cat=['MAPCATEGORY_MARTIAN'] tech=TECH_PLANETARY_MANUFACTURING(x104 C2C_ERA_NANOTECH dis=0) obs=- in=['BUILDING_SPACE_COLONY_MARTIAN'] or=[] terr=[] repl=[] fo= auto=
+BUILDING_MARTIAN_SPACEPORT [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml] cat=['MAPCATEGORY_MARTIAN'] tech=TECH_HYPERMAGNETICS(x112 C2C_ERA_TRANSHUMAN dis=0) obs=- in=['BUILDING_MARTIAN_METROPOLIS'] or=[] terr=[] repl=[] fo= auto=
+BUILDING_SPACE_COLONY_TITAN_BASE [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml] cat=['MAPCATEGORY_TITANIC'] tech=TECH_ABYSS_COLONIZATION(x115 C2C_ERA_TRANSHUMAN dis=0) obs=- in=[] or=[] terr=[] repl=[] fo= auto=1
+BUILDING_TITAN_AIRPORT [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml] cat=['MAPCATEGORY_TITANIC'] tech=TECH_ABYSS_COLONIZATION(x115 C2C_ERA_TRANSHUMAN dis=0) obs=- in=['BUILDING_SPACE_COLONY_TITAN_BASE'] or=[] terr=[] repl=[] fo= auto=
+BUILDING_VENUS_CARBONWORKS [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml] cat=['MAPCATEGORY_VENUSIAN'] tech=TECH_PLANETARY_MANUFACTURING(x104 C2C_ERA_NANOTECH dis=0) obs=- in=['BUILDING_SPACE_COLONY_VENUS'] or=[] terr=[] repl=[] fo= auto=
+
+##### prereq chain (in-city of gates)
+  BUILDING_CISLUNAR_DOCKING_BAY tech=TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS(x100 C2C_ERA_NANOTECH dis=0) cat=['MAPCATEGORY_CISLUNAR'] in=[] or=[] nent=1
+  BUILDING_TITAN_AIRPORT tech=TECH_ABYSS_COLONIZATION(x115 C2C_ERA_TRANSHUMAN dis=0) cat=['MAPCATEGORY_TITANIC'] in=['BUILDING_SPACE_COLONY_TITAN_BASE'] or=[] nent=1
+  BUILDING_SPACE_COLONY_TITAN_BASE tech=TECH_ABYSS_COLONIZATION(x115 C2C_ERA_TRANSHUMAN dis=0) cat=['MAPCATEGORY_TITANIC'] in=[] or=[] nent=1
+  BUILDING_MARTIAN_SPACEPORT tech=TECH_HYPERMAGNETICS(x112 C2C_ERA_TRANSHUMAN dis=0) cat=['MAPCATEGORY_MARTIAN'] in=['BUILDING_MARTIAN_METROPOLIS'] or=[] nent=1
+  BUILDING_MARTIAN_METROPOLIS tech=TECH_HYPERMAGNETICS(x112 C2C_ERA_TRANSHUMAN dis=0) cat=['MAPCATEGORY_MARTIAN'] in=['BUILDING_MARTIAN_CITY'] or=[] nent=1
+  BUILDING_MARTIAN_CITY tech=TECH_SUPERCHARGED_CRYSTALLOGRAPHY(x109 C2C_ERA_NANOTECH dis=0) cat=['MAPCATEGORY_MARTIAN'] in=['BUILDING_SPACE_COLONY_MARTIAN'] or=[] nent=1
+  BUILDING_SPACE_COLONY_MARTIAN tech=TECH_PLANETARY_COLONIZATION(x102 C2C_ERA_NANOTECH dis=0) cat=['MAPCATEGORY_MARTIAN'] in=[] or=[] nent=1
+  BUILDING_CISLUNAR_DRYDOCK tech=TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS(x100 C2C_ERA_NANOTECH dis=0) cat=['MAPCATEGORY_CISLUNAR'] in=[] or=[] nent=2
+  BUILDING_MARTIAN_FACTORY tech=TECH_PLANETARY_MANUFACTURING(x104 C2C_ERA_NANOTECH dis=0) cat=['MAPCATEGORY_MARTIAN'] in=['BUILDING_SPACE_COLONY_MARTIAN'] or=[] nent=1
+  BUILDING_LUNAR_LAUNCH_SITE tech=TECH_LUNAR_COLONIZATION(x101 C2C_ERA_NANOTECH dis=0) cat=['MAPCATEGORY_LUNAR'] in=['BUILDING_LUNAR_ROCK_QUARRY'] or=[] nent=1
+  BUILDING_LUNAR_ROCK_QUARRY tech=TECH_LUNAR_COLONIZATION(x101 C2C_ERA_NANOTECH dis=0) cat=['MAPCATEGORY_LUNAR'] in=['BUILDING_SPACE_COLONY_LUNAR_BASE'] or=[] nent=1
+  BUILDING_SPACE_COLONY_LUNAR_BASE tech=TECH_LUNAR_COLONIZATION(x101 C2C_ERA_NANOTECH dis=0) cat=['MAPCATEGORY_LUNAR'] in=[] or=[] nent=1
+  BUILDING_DEEP_SPACE_DOCKING_BAY tech=TECH_ORBITAL_MEGASTRUCTURES(x115 C2C_ERA_TRANSHUMAN dis=0) cat=['MAPCATEGORY_SOLAR_SYSTEM'] in=['BUILDING_SPACE_COLONY_DEEP_SPACE'] or=[] nent=1
+  BUILDING_SPACE_COLONY_DEEP_SPACE tech=TECH_DEEP_SPACE_COLONIES(x111 C2C_ERA_TRANSHUMAN dis=0) cat=['MAPCATEGORY_SOLAR_SYSTEM'] in=[] or=[] nent=1
+  BUILDING_VENUS_CARBONWORKS tech=TECH_PLANETARY_MANUFACTURING(x104 C2C_ERA_NANOTECH dis=0) cat=['MAPCATEGORY_VENUSIAN'] in=['BUILDING_SPACE_COLONY_VENUS'] or=[] nent=1
+  BUILDING_SPACE_COLONY_VENUS tech=TECH_PLANETARY_COLONIZATION(x102 C2C_ERA_NANOTECH dis=0) cat=['MAPCATEGORY_VENUSIAN'] in=[] or=[] nent=1
+  BUILDING_LUNAR_SHIPYARD tech=TECH_PLASTIC_ELECTRONICS(x103 C2C_ERA_NANOTECH dis=0) cat=['MAPCATEGORY_LUNAR'] in=['BUILDING_LUNAR_ASSEMBLY_PLANT'] or=[] nent=1
+  BUILDING_LUNAR_ASSEMBLY_PLANT tech=TECH_LUNAR_MANUFACTURING(x102 C2C_ERA_NANOTECH dis=0) cat=['MAPCATEGORY_LUNAR'] in=['BUILDING_LUNAR_ROCK_QUARRY'] or=[] nent=1
+
+##### space military / civil units in categories
+  UNIT_ATTACKSHIP dom=DOMAIN_LAND combat=UNITCOMBAT_NUCLEAR_SPACESHIP str=180 moves=10 cost=4850 tech=TECH_FUSION_SPACECRAFT x126 cat=SOLAR_SYSTEM hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_DEEP_SPACE_SPACECRAFT_FACTORY'] gateOr=
+  UNIT_BRACEWELL_PROBE dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=12 cost=5000 tech=TECH_ACNP_PROPULSION x131 cat=GALACTIC hurry=- food=- hurryMod=- inst=- adv=100 gateAnd=['BUILDING_INTERSTELLAR_SELF_REPLICATING_FACTORY'] gateOr=
+  UNIT_CAPTURED_ASTEROID dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=2000 tech=TECH_PLANETARY_TRADE x111 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM hurry=1000 food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_ASTEROID_CERES_TRADING_POST'] gateOr=
+  UNIT_CAPTURED_COMET dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=2000 tech=TECH_ASTEROID_EXTRACTION x119 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM hurry=1500 food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_KUIPER_BELT_OUTPOST'] gateOr=
+  UNIT_CISLUNARSETTLER dom=DOMAIN_LAND combat=UNITCOMBAT_SETTLER str=- moves=24 cost=2435 tech=TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS x100 cat=EARTH,CISLUNAR hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd= gateOr=['BUILDING_CISLUNAR_FACTORY', 'BUILDING_SPACE_STATION']
+  UNIT_CISLUNAR_INFANTRY dom=DOMAIN_IMMOBILE combat=UNITCOMBAT_ROBOT str=80 moves=3 cost=4850 tech=TECH_ELECTRIC_ARC_WEAPONRY x101 cat=CISLUNAR hurry=- food=- hurryMod=10000 inst=- adv=550 gateAnd=['BUILDING_CISLUNAR_FACTORY'] gateOr=
+  UNIT_CISLUNAR_INVADER dom=DOMAIN_LAND combat=UNITCOMBAT_EARLY_SPACESHIP str=120 moves=6 cost=4850 tech=TECH_WARMACHINES x105 cat=CISLUNAR hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_CISLUNAR_DRYDOCK'] gateOr=
+  UNIT_CISLUNAR_WORKER dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=1000 tech=TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS x100 cat=CISLUNAR hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_CISLUNAR_DOCKING_BAY'] gateOr=
+  UNIT_CONSTRUCTION_SHIP dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=2435 tech=TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS x100 cat=EARTH,CISLUNAR,LUNAR,SOLAR_SYSTEM,MARTIAN,VENUSIAN hurry=- food=- hurryMod=- inst=- adv=- gateAnd=['BUILDING_SPACE_COLONY_CISLUNAR'] gateOr=
+  UNIT_COSMIC_WORKER dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=5000 tech=TECH_PHASING x135 cat=CISLUNAR,VENUSIAN,JOVIAN,SOLAR_SYSTEM,GALACTIC,UNIVERSAL,DISTANT,EARTH,LUNAR,MARTIAN hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd= gateOr=['BUILDING_INTERSTELLAR_STARPORT', 'BUILDING_INTERGALACTIC_STARPORT', 'BUILDING_DISTANT_HORIZON_PORT']
+  UNIT_COSMIC_WORK_CREW dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=12342 tech=TECH_STELLAR_ENGINE x135 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM,JOVIAN,TITANIC,PLASMA,GALACTIC,MILKY_WAY,UNIVERSAL hurry=300 food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_GALACTIC_PORT'] gateOr=
+  UNIT_CYBERNETIC_WORK_CREW dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=5500 tech=TECH_NEURON_ENGINEERING x111 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM hurry=150 food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_MAGLEV_LAUNCHER'] gateOr=
+  UNIT_DEEPSPACE_INFANTRY dom=DOMAIN_IMMOBILE combat=UNITCOMBAT_ROBOT str=150 moves=3 cost=4850 tech=TECH_BINARY_PSYCHOKINESIS x117 cat=SOLAR_SYSTEM hurry=- food=- hurryMod=10000 inst=- adv=550 gateAnd=['BUILDING_DEEP_SPACE_MAGLEV'] gateOr=
+  UNIT_GALACTIC_CORE_REWARD dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=-1 tech=TECH_ANTIMATTER_ROCKETS x132 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,JOVIAN,VENUSIAN,SOLAR_SYSTEM,GALACTIC hurry=- food=- hurryMod=- inst=- adv=100 gateAnd= gateOr=
+  UNIT_GALACTIC_REWARD dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=-1 tech=TECH_ACNP_PROPULSION x131 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,JOVIAN,VENUSIAN,SOLAR_SYSTEM,GALACTIC hurry=- food=- hurryMod=- inst=- adv=100 gateAnd= gateOr=
+  UNIT_HEAVY_ROCKET dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=3006 tech=TECH_COMMERCIAL_SPACEFLIGHT x93 cat=EARTH,CISLUNAR hurry=- food=- hurryMod=- inst=- adv=100 gateAnd=['BUILDING_COMMERCIAL_SPACEPORT'] gateOr=
+  UNIT_HYPERINTELLIGENT_WORK_CREW dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=18267 tech=TECH_KARDASHEV_ASCENSION x137 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM,JOVIAN,TITANIC,INTERSTELLAR,PLASMA,GALACTIC,MILKY_WAY,UNIVERSAL,DISTANT,HYPERSPACE hurry=400 food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_MICRO_WORMHOLE'] gateOr=
+  UNIT_INTERSTELLAR_REWARD dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=-1 tech=TECH_ASTROGATION_CONSTELLATION x114 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,JOVIAN,VENUSIAN,SOLAR_SYSTEM hurry=- food=- hurryMod=- inst=- adv=100 gateAnd= gateOr=
+  UNIT_INT_INVADER dom=DOMAIN_LAND combat=UNITCOMBAT_ANTIMATTER_SPACESHIP str=240 moves=6 cost=4850 tech=TECH_WEAPONIZED_ANTIMATTER x133 cat=GALACTIC hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_SPACE_COLONY_INTERSTELLAR_MOTHERSHIP'] gateOr=
+  UNIT_LUNARSETTLER dom=DOMAIN_LAND combat=UNITCOMBAT_SETTLER str=- moves=24 cost=2540 tech=TECH_LUNAR_COLONIZATION x101 cat=EARTH,CISLUNAR,LUNAR hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd= gateOr=['BUILDING_CISLUNAR_FACTORY', 'BUILDING_SPACE_STATION']
+  UNIT_LUNAR_BULLDOZER dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=20 moves=1 cost=1700 tech=TECH_LUNAR_COLONIZATION x101 cat=LUNAR hurry=- food=- hurryMod=- inst=- adv=- gateAnd= gateOr=
+  UNIT_LUNAR_INFANTRY dom=DOMAIN_LAND combat=UNITCOMBAT_ROBOT str=90 moves=1 cost=4850 tech=TECH_LUNAR_MANUFACTURING x102 cat=LUNAR hurry=- food=- hurryMod=10000 inst=- adv=550 gateAnd=['BUILDING_LUNAR_MANUFACTURING_PLANT'] gateOr=
+  UNIT_LUNAR_ROVER dom=DOMAIN_LAND combat=UNITCOMBAT_RECON str=30 moves=1 cost=2006 tech=TECH_LUNAR_EXPLORATION x84 cat=EARTH,LUNAR hurry=- food=- hurryMod=- inst=- adv=- gateAnd=['BUILDING_EFFECT_LAUNCH_SITE'] gateOr=
+  UNIT_LUNAR_WORKER dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=3 cost=2000 tech=TECH_ANDROIDS x107 cat=LUNAR hurry=- food=- hurryMod=- inst=- adv=- gateAnd=['BUILDING_LUNAR_DROID_FACTORY'] gateOr=
+  UNIT_MAGSAIL_WORKER dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=4756 tech=TECH_MAGNETIC_SAILS x104 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC hurry=- food=- hurryMod=- inst=- adv=100 gateAnd= gateOr=['BUILDING_EFFECT_LAUNCH_SITE', 'BUILDING_CISLUNAR_DOCKING_BAY', 'BUILDING_DEEP_SPACE_DOCKING_BAY']
+  UNIT_MARSSETTLER dom=DOMAIN_LAND combat=UNITCOMBAT_SETTLER str=- moves=2 cost=4850 tech=TECH_PLANETARY_MANUFACTURING x104 cat=MARTIAN hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_MARTIAN_FACTORY'] gateOr=
+  UNIT_MARTIAN_INFANTRY dom=DOMAIN_LAND combat=UNITCOMBAT_ROBOT str=110 moves=1 cost=4850 tech=TECH_ION_BEAMS x107 cat=MARTIAN hurry=- food=- hurryMod=10000 inst=- adv=550 gateAnd=['BUILDING_MARTIAN_ELECTRONICS_FACTORY'] gateOr=
+  UNIT_MARTIAN_WORKER dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=3 cost=1500 tech=TECH_SUPERSONIC_RAILS x106 cat=MARTIAN hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_MARTIAN_FACTORY'] gateOr=
+  UNIT_NANOWORKER dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=5000 tech=TECH_NANOTROIDS x122 cat=CISLUNAR,EARTH,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_DEEP_SPACE_DOCKING_BAY'] gateOr=
+  UNIT_ONEILLSETTLER dom=DOMAIN_LAND combat=UNITCOMBAT_SETTLER str=- moves=24 cost=4850 tech=TECH_DEEP_SPACE_COLONIES x111 cat=CISLUNAR,EARTH,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd= gateOr=['BUILDING_CISLUNAR_SPACEPORT', 'BUILDING_DEEP_SPACE_DOCKING_BAY']
+  UNIT_PLANETARYSETTLER dom=DOMAIN_LAND combat=UNITCOMBAT_SETTLER str=- moves=24 cost=2645 tech=TECH_PLANETARY_COLONIZATION x102 cat=EARTH,CISLUNAR,SOLAR_SYSTEM,MARTIAN,VENUSIAN,LUNAR hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd= gateOr=['BUILDING_CISLUNAR_FACTORY', 'BUILDING_SPACE_STATION']
+  UNIT_PLANETARY_INFANTRY dom=DOMAIN_LAND combat=UNITCOMBAT_ROBOT str=130 moves=1 cost=4850 tech=TECH_KUIPER_BELT_EXPLORATION x112 cat=SOLAR_SYSTEM hurry=- food=- hurryMod=10000 inst=- adv=550 gateAnd= gateOr=
+  UNIT_PLANET_PROBE dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=12 cost=2306 tech=TECH_PLANETARY_EXPLORATION x87 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM,TITANIC hurry=- food=- hurryMod=- inst=- adv=100 gateAnd=['BUILDING_EFFECT_LAUNCH_SITE'] gateOr=
+  UNIT_POSTHUMAN_WORK_CREW dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=8817 tech=TECH_ECOSYNTHESIS x132 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM,JOVIAN,TITANIC,PLASMA,GALACTIC hurry=250 food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_STARPORT'] gateOr=
+  UNIT_SATELLITE dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=12 cost=1762 tech=TECH_SATELLITES x81 cat=EARTH,CISLUNAR hurry=- food=- hurryMod=- inst=- adv=100 gateAnd=['BUILDING_EFFECT_LAUNCH_SITE'] gateOr=
+  UNIT_SHAPESHIFTING_WORK_CREW dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=14817 tech=TECH_KARDASHEV_ASCENSION x137 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM,JOVIAN,TITANIC,PLASMA,GALACTIC,MILKY_WAY,UNIVERSAL hurry=350 food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_GALACTIC_PORT'] gateOr=
+  UNIT_SOLARSAIL_WORKER dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=2506 tech=TECH_SOLAR_PROPULSION x89 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,SOLAR_SYSTEM hurry=- food=- hurryMod=- inst=- adv=100 gateAnd=['BUILDING_EFFECT_LAUNCH_SITE'] gateOr=
+  UNIT_SOLAR_WORKER dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=2000 tech=TECH_ASTROGATION_CONSTELLATION x114 cat=CISLUNAR,SOLAR_SYSTEM,TITANIC hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_DEEP_SPACE_HOUSING_WORKERS'] gateOr=
+  UNIT_SPACE_SHUTTLE dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=2106 tech=TECH_SPACE_STATIONS x85 cat=EARTH,CISLUNAR hurry=- food=- hurryMod=- inst=- adv=100 gateAnd=['BUILDING_EFFECT_LAUNCH_SITE'] gateOr=
+  UNIT_SPACE_WORK_CREW dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=4231 tech=TECH_MASS_DRIVER x101 cat=EARTH,CISLUNAR hurry=100 food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_COMMERCIAL_SPACEPORT'] gateOr=
+  UNIT_TRANSHUMAN_WORK_CREW dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=24 cost=6000 tech=TECH_TRANSHUMANISM x116 cat=EARTH,CISLUNAR,LUNAR,MARTIAN,VENUSIAN,SOLAR_SYSTEM,JOVIAN,TITANIC hurry=200 food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_STARPORT'] gateOr=
+  UNIT_VENUS_INFANTRY dom=DOMAIN_LAND combat=UNITCOMBAT_ROBOT str=110 moves=1 cost=4850 tech=TECH_ION_BEAMS x107 cat=VENUSIAN hurry=- food=- hurryMod=10000 inst=- adv=550 gateAnd=['BUILDING_SPACE_COLONY_VENUS'] gateOr=
+  UNIT_VENUS_SETTLER dom=DOMAIN_LAND combat=UNITCOMBAT_SETTLER str=- moves=2 cost=3000 tech=TECH_PLANETARY_MANUFACTURING x104 cat=VENUSIAN hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_VENUS_CARBONWORKS'] gateOr=
+  UNIT_VENUS_WORKER dom=DOMAIN_LAND combat=UNITCOMBAT_SPACE_WORKER str=- moves=3 cost=1500 tech=TECH_SUPERSONIC_RAILS x106 cat=VENUSIAN hurry=- food=- hurryMod=10000 inst=- adv=100 gateAnd=['BUILDING_VENUS_CARBONWORKS'] gateOr=
+  UNIT_WORLDSHIP_DEFENDER dom=DOMAIN_IMMOBILE combat=UNITCOMBAT_ROBOT str=130 moves=1 cost=4850 tech=TECH_COLONY_GOVERNANCE x127 cat=GALACTIC hurry=- food=- hurryMod=10000 inst=- adv=550 gateAnd=['BUILDING_SPACE_COLONY_INTERSTELLAR_MOTHERSHIP'] gateOr=

@@ -1,0 +1,60 @@
+techweave verify  2026-12-01 19:01:46
+ok    the plan applies to the snapshot
+ok    the five emitted files exist in weave\out
+ok    the emitted files were made from the current TECH_PLAN_R12.tsv
+ok    out\Horizons_TX_CIV4TechInfos.xml is the file emit wrote
+ok    out\core_patch_techs.json is the file emit wrote
+ok    out\apply_core_patch_techs.py is the file emit wrote
+ok    out\Horizons_TX_placeholder_CIV4GameText.xml is the file emit wrote
+ok    out\apply_core_patch_techs.py is identical to its source in weave\
+      original core file: Assets\XML\Technologies\CIV4TechInfos.xml.pre-horizons.bak (1106602 bytes, sha256 0096880770744476)  [the live file is patched: its pre-horizons backup is the original]
+ok    apply WITHOUT the module tech file in the tree: refused, nothing written (a patched core file without the new techs is the crash state)
+ok    check on the fresh copy: one line, "unpatched", exit 0
+ok    apply: exit 0 (CIV4TechInfos.xml: patched (681 techs moved, 376 prerequisite lists changed; backup CIV4TechInfos.xml.pre-horizons.bak created))
+ok    apply made the backup, byte-identical to the original
+ok    the copy was changed by apply
+ok    check after apply: one line, "patched and current", exit 0
+ok    apply again: idempotent (file and backup unchanged)
+ok    module tech file taken away from the patched tree: check names the crash state, exit 4
+ok    the Technologies folder holds the core file and its backup, nothing the game would load as a second core file
+ok    only <iGridX> lines, <PrereqTech> lines and <AndPreReqs> tags differ (AndPreReqs tag 170, PrereqTech 628, entries 692, iGridX 1362, lines added or replacing 1406, lines removed or replaced 754)
+ok    comments (137), line ends and the file end are as before
+ok    all 120 disabled entries are byte-identical
+ok    module file: root Civ4TechInfos / TechInfos / TechInfo, the schema header, 540 entries
+ok    module file: pure ASCII, LF line ends, tabs, no "--" inside its comment
+ok    core + module read by the independent parser: 1484 techs
+ok    the graph in the files IS the planned graph: cell, cost, era, disabled flag, OR and AND lists of all 1484 techs
+ok    techweave check on the graph read from the files: 0 violations
+ok    T0 every prerequisite name exists
+ok    T0 no enabled tech has a disabled prerequisite
+ok    T0 no cycle
+ok    T0 no Type twice (core + module: 1484 entries)
+ok    T0 (x, y) unique among the 1364 enabled techs
+ok    T0 iGridY odd 1..19 and iGridX >= 1 for every enabled tech
+ok    T0 every OR prerequisite lies strictly left of its tech
+ok    T0 iCost >= 1 for every enabled tech
+ok    T0 eras are contiguous, increasing column blocks (PREH ANCI CLAS MEDI RENA INDU ATOM INFO NANO TRAN GALA)
+ok    T0 every enabled tech of an era has that era's gateway as a forced ancestor
+ok    T0 each gateway forces the previous one
+ok    T0 Advisor, Era, iCost, Button, Sound, SoundMP, Quote, Description, Civilopedia present on every enabled tech
+ok    T0 Era, Advisor and flavor names of every enabled tech are known ones
+ok    T0 every Era, Advisor, flavor, domain and sound name of a new tech is one the core tech file uses (14 eras, 6 advisors, 8 flavors)
+ok    every new entry: text keys, advisor, cost, era, iAsset, bTrade, cell, flavours, one OR, quote, sounds, button, effects exactly as plan + author data say
+ok    author tables: nothing rejected (78 tables, 0 techs on thread defaults)
+      author tables: 13 warnings (written all the same; see emit or out\emit_summary.json)
+ok    placeholder text file: the validated shape (TEXT / Tag / English only), ASCII, 0 keys
+ok    placeholder text file defines no key twice and none that a staged batch defines (2166 staged keys of new techs)
+ok    placeholder text file validates against the game's Assets\XML\Schema\Civ4GameText.xsd
+ok    T0 texts exist: all 2160 keys of the new techs are defined, by a staged batch or by the placeholder file
+ok    a grid number changed by hand: check says "patched but stale", exit 1
+ok    apply repairs the stale file from the backup
+ok    a cost changed by hand: check says "damaged", exit 3
+ok    apply refuses a damaged file and leaves it alone
+ok    a stray *_CIV4TechInfos.xml in the folder: check says "damaged"
+ok    revert: the copy is byte-identical to the original again (sha256 0096880770744476)
+ok    revert removed the backup; the folder holds the core file only
+ok    check after revert: "unpatched", exit 0
+ok    backup deleted by hand: check says "damaged", revert still undoes every edit and gives the original bytes
+      live game file (read only): CIV4TechInfos.xml: patched but stale - the file is a patched form of the backup, but not the current one: run apply; BUT 16 of the technologies the patched core file requires are defined by NO module tech file below Assets\Modules (TECH_HZ_EARTHEN_DAMS, TECH_HZ_DIVERSION_WEIRS, TECH_HZ_DIKES_AND_SLUICES ...): the game would CRASH at start, without a message - install the module tech file or run revert
+ok    T0 no stray *_CIV4TechInfos.xml in the live XML\Technologies folder
+verify: 55 checks, 0 FAILED - the emitted files encode the plan, and revert gives back the original bytes

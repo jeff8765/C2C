@@ -1,0 +1,23 @@
+type	batch	class	era	tech	col	icost	value_per_turn	value_per_1000	peer_p25	peer_median	peer_p75	peer_p95	pct	production	flags	related	parts
+BUILDING_HZ_HEIT_EL_GHURAB	FQ	WW	ANC	TECH_BREAD_MAKING	21	750	12.65	16.87	9.30	14.69	23.74	62.09	52	yes			YieldChanges 8.40; iGreatPeopleRateChange 2.50; iHappiness 1.75
+BUILDING_HZ_ARTISANS_VILLAGE	FQ	NW	ANC	TECH_CASTE_SYSTEM	21	250	6.53	26.10	-0.84	18.01	27.71	84.92	75	yes			iGreatPeopleRateChange 2.50; YieldChanges 2.20; CommerceChanges 1.20; SpecialistCounts 0.62
+BUILDING_HZ_MEDJAY_POST	FQ	REG	ANC	TECH_CASTE_SYSTEM	21	125	3.75	29.98	9.41	20.01	32.51	79.03	70	no			PropertyManipulators 3.75
+BUILDING_HZ_DREAM_INCUBATION_HALL	FQ	REG	ANC	TECH_CONSCIOUSNESS	21	125	3.62	29.00	9.41	20.01	32.51	79.03	67	no			iHappiness 1.75; iHealth 1.25; SpecialistCounts 0.62
+BUILDING_HZ_FLAX_RETTING_POND	FQ	REG	ANC	TECH_HZ_SPINNING	21	125	3.68	29.44	9.41	20.01	32.51	79.03	68	yes			YieldChanges 2.20; BonusYieldChanges 1.10; CommerceChanges 0.80; PropertyManipulators -0.42
+BUILDING_HZ_HAL_SAFLIENI_HYPOGEUM	FQ	WW	ANC	TECH_ANCESTOR_WORSHIP	22	792	14.87	18.77	9.30	14.69	23.74	62.09	68	no			iHappiness 5.25; PropertyManipulators 3.37; CommerceChanges 3.00; iGreatPeopleRateChange 2.50; CommerceChangeDoubleTimes 0.75
+BUILDING_HZ_ANCESTRAL_HALL	FQ	REG	ANC	TECH_ANCESTOR_WORSHIP	22	132	3.58	27.08	9.41	20.01	32.51	79.03	65	no			iHappiness 1.75; CommerceChanges 1.20; SpecialistCounts 0.62
+BUILDING_HZ_WHITE_TEMPLE_OF_URUK	FQ	WW	ANC	TECH_POLYTHEISM	22	792	16.49	20.83	9.30	14.69	23.74	62.09	72	no			iHappiness 5.25; CommerceChanges 4.80; PropertyManipulators 3.37; iGreatPeopleRateChange 1.25; CommerceChangeDoubleTimes 1.20; SpecialistCounts 0.62
+BUILDING_HZ_VOTIVE_STATUE_WORKSHOP	FQ	REG	ANC	TECH_POLYTHEISM	22	132	3.60	27.27	9.41	20.01	32.51	79.03	65	yes			YieldChanges 2.20; CommerceChanges 1.40
+BUILDING_HZ_RATION_BOWL_WORKSHOP	FQ	REG	ANC	TECH_STANDARDIZATION	23	139	4.00	28.78	9.41	20.01	32.51	79.03	67	yes			YieldChanges 3.20; CommerceChanges 0.80
+BUILDING_HZ_CUPELLATION_HEARTH	FQ	REG	ANC	TECH_LEAD_WORKING	24	146	3.16	21.66	9.41	20.01	32.51	79.03	56	yes			CommerceChanges 1.60; YieldChanges 1.10; BonusYieldChanges 0.80; PropertyManipulators -0.34
+BUILDING_HZ_KARUM_OF_KANESH	FQ	WW	ANC	TECH_NEGOTIATION	24	876	13.05	14.90	9.30	14.69	23.74	62.09	52	no			CommerceChanges 4.80; iTradeRoutes 3.00; iGreatPeopleRateChange 2.50; iTradeRouteModifier 1.50; SpecialistCounts 1.25
+BUILDING_HZ_HOISTING_YARD	FQ	REG	ANC	TECH_PULLEY	24	146	3.50	23.97	9.41	20.01	32.51	79.03	62	yes			YieldChanges 2.20; CommerceChanges 0.80; iDefense 0.50
+BUILDING_HZ_DRAW_WELL	FQ	REG	ANC	TECH_PULLEY	24	146	3.50	23.97	9.41	20.01	32.51	79.03	62	no			iHealth 2.50; YieldChanges 1.00
+BUILDING_HZ_HEALING_WELL	FQ	REG	ANC	TECH_FOLK_MEDICINE	25	153	4.75	31.05	9.41	20.01	32.51	79.03	72	no			iHappiness 3.50; iHealth 1.25
+BUILDING_HZ_GREAT_ORME_MINES	FQ	WW	ANC	TECH_HZ_FIRE_SETTING	25	918	13.70	14.92	9.30	14.69	23.74	62.09	52	yes			YieldChanges 7.70; iGreatPeopleRateChange 2.50; CommerceChanges 2.40; BonusYieldChanges 1.10
+BUILDING_HZ_HAWK_MEWS	FQ	REG	ANC	TECH_FALCONRY	27	160	3.75	23.44	9.41	20.01	32.51	79.03	60	no			YieldChanges 2.00; iHappiness 1.75
+BUILDING_HZ_ROYAL_HAWK_HOUSE	FQ	NW	ANC	TECH_FALCONRY	27	320	6.15	19.22	-0.84	18.01	27.71	84.92	50	no			iHappiness 3.50; CommerceChanges 2.40; UnitCombatFreeExperiences 0.25
+BUILDING_HZ_ROYAL_COUNTING_TABLE	FQ	NW	ANC	TECH_HZ_ABACUS	27	320	5.85	18.27	-0.84	18.01	27.71	84.92	50	no			CommerceChanges 4.80; CommerceModifiers 0.78; iMaintenanceModifier 0.26
+BUILDING_HZ_RAIDERS_BEACH_CAMP	FQ	REG	ANC	TECH_PIRACY	27	160	4.20	26.25	9.41	20.01	32.51	79.03	64	yes			YieldChanges 2.20; CommerceChanges 1.60; DomainFreeExperiences 0.40
+BUILDING_HZ_PLUNDER_MARKET	FQ	REG	ANC	TECH_PIRACY	27	160	3.75	23.42	9.41	20.01	32.51	79.03	60	no			CommerceChanges 2.40; PropertyManipulators -1.90; iHappiness 1.75; iTradeRoutes 1.50
+BUILDING_HZ_WOOL_SCOURING_YARD	FQ	REG	ANC	TECH_SOAP_MAKING	27	160	3.93	24.57	9.41	20.01	32.51	79.03	62	yes			YieldChanges 2.20; CommerceChanges 1.60; BonusYieldChanges 0.55; PropertyManipulators -0.42

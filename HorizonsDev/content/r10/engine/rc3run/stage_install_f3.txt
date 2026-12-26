@@ -1,0 +1,33 @@
+  engine unit: rebuilt7g in use (sha1 e8f88e9b500d); the stage uses rebuilt8-rc3 (present)
+  plot-art file generated from Assets/XML/Buildings/CIV4PlotLSystem.xml (sha256 e18e3b563e17): 1072434 bytes, 45 complementary Types drawn, 0 skipped; 53 models named
+  engine unit: variant rebuilt8-rc3: present in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\engine\dll\rebuilt8-rc3
+    in use now: rebuilt8-rc3  (10391552 bytes, sha1 b1a184b308ac)
+  41 art files copied from the batches' Assets/art folders
+  core patch staging\GX\_work\apply_core_patch_gx.py: apply
+    mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+        backup written: Assets/XML/Schema/C2C_CIV4TerrainSchema.xml.pre-horizons.bak
+    Assets/XML/Schema/C2C_CIV4TerrainSchema.xml: blocks inserted
+  core patch tools\apply_core_patch_r10.py: apply
+    mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+        option  Assets/XML/GameInfo/CIV4GameOptionInfos.xml: GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS pending (appended as entry 96)
+        lsystem Assets/XML/Buildings/CIV4PlotLSystem.xml: pending (generated 1072434 bytes, 45 Types drawn, from original e18e3b563e17)
+        python  strata_py_patch.py: 0 of 5 edits applied (5 pending)
+    check: ok - each part is applied or can be applied
+        backup written: Assets/XML/GameInfo/CIV4GameOptionInfos.xml.pre-horizons.bak
+    Assets/XML/GameInfo/CIV4GameOptionInfos.xml: GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS appended as the last GameOptionInfo
+        backup written: Assets/XML/Buildings/CIV4PlotLSystem.xml.pre-horizons.bak
+    Assets/XML/Buildings/CIV4PlotLSystem.xml: the generated plot-art file installed (1072434 bytes)
+        python  backup    Assets/Python/Contrib/HzAtlas.py.pre-horizons.bak
+        python  written   Assets/Python/Contrib/HzAtlas.py
+        python  backup    Assets/Python/CvGameUtils.py.pre-horizons.bak
+        python  written   Assets/Python/CvGameUtils.py
+        python  written   Assets/Python/EntryPoints/CvRandomEventInterface.py
+  core patch staging\GU\_work\apply_core_patch_gu.py: apply
+    mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+        backup written: Assets/XML/GameText/Global_CIV4GameText.xml.pre-horizons.bak
+    Assets/XML/GameText/Global_CIV4GameText.xml: 1 line(s) replaced
+        backup written: Assets/XML/GameText/Improvements_CIV4GameText.xml.pre-horizons.bak
+    Assets/XML/GameText/Improvements_CIV4GameText.xml: 1 line(s) replaced
+        backup written: Assets/XML/GameText/Build_CIV4GameText.xml.pre-horizons.bak
+    Assets/XML/GameText/Build_CIV4GameText.xml: 1 line(s) replaced
+test install: 79 files (0 pictures: 0 painted, 0 stand-ins copied from existing pictures; generated art defines: 0 buildings, 0 resources, 0 splashes - 0 of them with their painted picture); 11 mod files changed (copies kept)

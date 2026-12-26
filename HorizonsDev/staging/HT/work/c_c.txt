@@ -1,0 +1,175 @@
+
+# GUILD_BUTCHERS [NW x-1  cost 664 live=True EARTH] NationalWonders
+  SpecialBuildingType=SPECIALGUILD ; iMaxPlayerInstances=1 ; iPrereqPopulation=3 ; PrereqOrBuildings=(BUTCHERY MEAT_PACKING_PLANT MEAT_INDUSTRY_CONGLOMERATE) ; ObsoleteTech=T_GLOBALIZATION ; iHurryCostModifier=100 ; 
+  Advisor=GROWTH ; iMaintenanceModifier=5 ; CommerceChanges=(0 0 5) ; PropertyManipulators=(( P_EDUCATION 3)) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=1 ; 
+  GlobalBuildingExtraCommerces=((BUTCHERY (5)) (MEAT_PACKING_PLANT (5)) (MEAT_INDUSTRY_CONGLOMERATE (5))) ; bNeverCapture=1 ; costmods=2/0/1/1 ; 
+
+# BUTCHERY [REG x5 COOKING cost 30 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_COOKING ; TechTypes=(T_SHELTER_BUILDING) ; PrereqOrBuildings=(SLAUGHTERHOUSE INDUSTRIAL_FARMS) ; ObsoleteTech=T_REPLACEMENT_ORGANS ; ObsoletesToBuilding=MEAT_PACKING_PLANT ; 
+  ReplacementBuildings=(MEAT_INDUSTRY_CONGLOMERATE MEAT_PACKING_PLANT) ; YieldChanges=(1) ; ExtraFreeBonuses=((B_RAW_MEAT 1)) ; BonusYieldChanges=((B_DEER (1)) (B_COW (1)) (B_PIG (1)) (B_SHEEP (1)) (B_POULTRY (1))) ; 
+  BonusHealthChanges=((B_SALT 1)) ; iDCMAirbombMission=2 ; iAsset=4 ; Flavors=((F_GROWTH 10)) ; iConquestProb=75 ; costmods=1/1/1/1 ; 
+
+# BAKERY [REG x21 BREAD_MAKING cost 125 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_BREAD_MAKING ; ObsoleteTech=T_MIND_UPLOADING ; ReplacementBuildings=(FOOD_MANUFACTURING_DISTRICT) ; ObsoletesToBuilding=FOOD_MANUFACTURING_DISTRICT ; Bonus=B_FLOUR ; 
+  PrereqOrBuildings=(BARTER_POST TRADING_POST SHOPPING_DISTRICT) ; iHealth=1 ; YieldChanges=(3) ; ExtraFreeBonuses=((B_BREAD 1)) ; BonusCommercePercentChanges=((B_APPLE (100)) (B_BANANA (100)) (B_LEMONS (100))) ; 
+  SpecialistCounts=((SP_MERCHANT 1)) ; iDCMAirbombMission=2 ; iAsset=3 ; Flavors=((F_GROWTH 10)) ; iConquestProb=75 ; Properties=((P_FLAMMABILITY 1)) ; costmods=1/1/1/1 ; 
+
+# BREWERY [REG x24 FERMENTATION cost 146 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_FERMENTATION ; Bonus=B_GRAINS ; PrereqBonuses=(B_GLASSWARE B_POTTERY B_BARRELS) ; PrereqOrBuildings=(SHOPPING_DISTRICT TRADING_POST BARTER_POST FACTORY) ; ObsoleteTech=T_MIND_UPLOADING ; 
+  ObsoletesToBuilding=FOOD_MANUFACTURING_DISTRICT ; ReplacementBuildings=(FOOD_MANUFACTURING_DISTRICT ORDINANCE_ALCOHOL_PROHIBITION) ; iHealth=-1 ; iHappiness=1 ; YieldChanges=(1) ; CommerceChanges=(2) ; 
+  SpecialistCounts=((SP_MERCHANT 1)) ; iDCMAirbombMission=2 ; iAsset=3 ; Flavors=((F_GOLD 10)) ; Properties=((P_FLAMMABILITY 5)) ; costmods=2/1/1/2 ; 
+
+# CATACOMBS_OF_KOM_EL_SHOQAFA [WW x24 MASONRY cost 876 live=True EARTH] GreatWonders
+  iMaxGlobalInstances=1 ; Advisor=MILITARY ; ObsoleteTech=T_ARTILLERY ; PrereqTech=T_MASONRY ; GreatPeopleUnitType=UNIT_GREAT_ENGINEER ; iGreatPeopleRateChange=2 ; bNukeImmune=1 ; iHurryCostModifier=100 ; 
+  iConquestProb=100 ; iHealth=2 ; iHappiness=2 ; iAsset=6 ; iPower=4 ; CommerceChanges=(0 0 6) ; CommerceChangeDoubleTimes=(0 0 1000) ; BonusProductionModifiers=((B_STONE 100)) ; PropertyManipulators=(( P_TOURISM 6)) ; 
+  costmods=3/0/1/1 ; 
+
+# TAVERN [REG x24 FERMENTATION cost 146 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_FERMENTATION ; ObsoleteTech=T_REFRIGERATION ; ObsoletesToBuilding=PUB ; Bonus=B_ALCOHOL ; PrereqOrBuildings=(BARTER_POST TRADING_POST SHOPPING_DISTRICT) ; 
+  ReplacementBuildings=(PUB DIVE_BAR GALACTIC_CANTINA ORDINANCE_ALCOHOL_PROHIBITION) ; iHealth=-1 ; iHappiness=1 ; YieldChanges=(1) ; CommerceChanges=(1 0 0 -1) ; iHurryCostModifier=100 ; 
+  PropertyManipulators=(( P_CRIME 3)) ; costmods=1/1/1/1 ; 
+
+# VINEYARD [REG x24 FERMENTATION cost 146 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_FERMENTATION ; ObsoleteTech=T_GAIA_ECOLOGY ; ReplacementBuildings=(FARMSCRAPER_III) ; ObsoletesToBuilding=FARMSCRAPER_III ; VicinityBonus=B_GRAPES ; iHappiness=1 ; iHealth=1 ; 
+  YieldChanges=(1) ; CommerceChanges=(1) ; iHurryCostModifier=100 ; PropertyManipulators=(( P_AIR_POLLUTION -1)) ; costmods=2/1/1/1 ; 
+
+# WINERY [REG x24 FERMENTATION cost 146 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_FERMENTATION ; PrereqBonuses=(B_GLASSWARE B_POTTERY B_BARRELS) ; ObsoleteTech=T_MIND_UPLOADING ; ObsoletesToBuilding=FOOD_MANUFACTURING_DISTRICT ; 
+  PrereqOrBuildings=(VINEYARD FARMSCRAPER_III) ; ReplacementBuildings=(ORDINANCE_ALCOHOL_PROHIBITION FOOD_MANUFACTURING_DISTRICT) ; iHealth=1 ; iHappiness=1 ; YieldChanges=(1) ; CommerceChanges=(2) ; 
+  SpecialistCounts=((SP_MERCHANT 1)) ; iHurryCostModifier=100 ; costmods=1/1/1/1 ; 
+
+# GROCER [REG x25 TRADE cost 153 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_TRADE ; ObsoleteTech=T_PLASTIC_ELECTRONICS ; ObsoletesToBuilding=SUPERMARKET ; PrereqOrBuildings=(BARTER_POST TRADING_POST SHOPPING_DISTRICT) ; 
+  ReplacementBuildings=(SUPERMARKET HYPERMARKET) ; iHealth=1 ; NewCityFree=((GOM_TECH T_STEAM_POWER)) ; CommerceChanges=(1 0 1) ; 
+  BonusCommercePercentChanges=((B_FRUIT (100)) (B_VEGETABLES (100)) (B_NUTS (100)) (B_BERRIES (100)) (B_FLOWERS (100))) ; SpecialistCounts=((SP_MERCHANT 1)) ; iDCMAirbombMission=2 ; iAsset=4 ; Flavors=((F_GOLD 10)) ; 
+  iConquestProb=75 ; costmods=1/1/1/1 ; 
+
+# CHEESE_SHOP [REG x29 CUISINE cost 184 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_CUISINE ; Bonus=B_MILK ; PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT) ; ObsoleteTech=T_AUGMENTED_CONSUMABLES ; ObsoletesToBuilding=FACTORY_CHEESE ; 
+  ReplacementBuildings=(FACTORY_CHEESE FOOD_MANUFACTURING_DISTRICT) ; YieldChanges=(1) ; CommerceChanges=(1) ; ExtraFreeBonuses=((B_CHEESE 1)) ; iHurryCostModifier=100 ; costmods=1/1/1/1 ; 
+
+# CATACOMBS [REG x42 ENGINEERING cost 300 live=True EARTH] Regular
+  Advisor=MILITARY ; PrereqTech=T_ENGINEERING ; ObsoleteTech=T_TRENCH_WARFARE ; ObsoletesToBuilding=IMPERIAL_FORTRESS ; ReplacementBuildings=(IMPERIAL_FORTRESS) ; PrereqOrBuildings=(CASTLE STAR_FORT) ; 
+  CommerceModifiers=(1 0 0 -1) ; Flavors=((F_MILITARY 4)) ; costmods=2/0/1/1 ; 
+
+# GUILD_GROCERS [NW x45 AGRICULTURAL_TOOLS cost 664 live=True EARTH] NationalWonders
+  SpecialBuildingType=SPECIALGUILD ; iMaxPlayerInstances=1 ; PrereqTech=T_AGRICULTURAL_TOOLS ; iPrereqPopulation=3 ; PrereqOrBuildings=(GROCER SUPERMARKET HYPERMARKET) ; ObsoleteTech=T_GLOBALIZATION ; 
+  iHurryCostModifier=100 ; Advisor=GROWTH ; iMaintenanceModifier=5 ; CommerceChanges=(0 0 5) ; PropertyManipulators=(( P_EDUCATION 3)) ; GlobalBuildingExtraCommerces=((GROCER (5)) (SUPERMARKET (5)) (HYPERMARKET (5))) ; 
+  GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=1 ; bNeverCapture=1 ; costmods=2/0/1/1 ; 
+
+# CITY_BISTRO [REG x58 ECONOMICS cost 535 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_ECONOMICS ; ObsoleteTech=T_MIND_UPLOADING ; ReplacementBuildings=(UNIVERSAL_RESTAURANT) ; ObsoletesToBuilding=UNIVERSAL_RESTAURANT ; PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT) ; 
+  YieldChanges=(3) ; CommerceChanges=(1) ; 
+  BonusCommercePercentChanges=((B_RAW_MEAT (100)) (B_EGGS (100)) (B_VEGETABLES (100)) (B_FRUIT (100)) (B_SAUSAGE (100)) (B_BREAD (100)) (B_RAW_FISH (100)) (B_SHELLFISH (100)) (B_SEASONING (100)) (B_CHEESE (100)) (B_COFFEE (100)) (B_TEA (100)) (B_ALCOHOL (100))) ; 
+  iConquestProb=70 ; costmods=1/1/1/1 ; 
+
+# FACTORY_CHEESE [REG x65 ASSEMBLY_LINE cost 710 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_ASSEMBLY_LINE ; ObsoleteTech=T_MIND_UPLOADING ; ReplacementBuildings=(FOOD_MANUFACTURING_DISTRICT) ; ObsoletesToBuilding=FOOD_MANUFACTURING_DISTRICT ; bPrereqPower=1 ; Bonus=B_MILK ; 
+  PrereqInCityBuildings=(FACTORY) ; YieldChanges=(3) ; CommerceChanges=(3) ; ExtraFreeBonuses=((B_CHEESE 1)) ; iHurryCostModifier=100 ; Properties=((P_FLAMMABILITY 3)) ; costmods=3/0/1/1 ; 
+
+# HQ_SIDS_SUSHI_CO [WW x67 MEDICINE cost None live=True EARTH] SpecialBuildings
+  iMaxGlobalInstances=1 ; SpecialBuildingType=SPECIALCORPORATION_HQ ; Advisor=ECONOMY ; PrereqTech=T_MEDICINE ; TechTypes=(T_SCREW_PROPELLER) ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; 
+  CommerceChanges=(0 0 2) ; CommerceChangeDoubleTimes=(0 0 1000) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=1 ; FoundsCorporation=CORPORATION_2 ; GlobalCorporationCommerce=CORPORATION_2 ; iAsset=8 ; 
+  iConquestProb=100 ; bNukeImmune=1 ; 
+
+# SIDS_SUSHI_RESTAURANT [REG x67 MEDICINE cost 770 live=True EARTH] Regular
+  SpecialBuildingType=SPECIALCORPORATION ; Advisor=GROWTH ; PrereqTech=T_MEDICINE ; TechTypes=(T_SCREW_PROPELLER) ; PrereqCorporation=CORPORATION_2 ; PrereqOrBuildings=(SHOPPING_DISTRICT TRADING_POST) ; 
+  BonusYieldModifiers=((B_FISH (4)) (B_CLAM (4)) (B_CRAB (4)) (B_RICE (4)) (B_SHRIMP (4))) ; BonusHealthChanges=((B_RICE 1) (B_FISH 1) (B_CRAB 1) (B_CLAM 1) (B_SHRIMP 1)) ; iDCMAirbombMission=2 ; iAsset=8 ; 
+  Flavors=((F_GROWTH 10)) ; iConquestProb=75 ; costmods=2/0/1/1 ; 
+
+# BIG_MCDOWELLS_RESTAURANT [REG x68 REFRIGERATION cost 800 live=True EARTH] Regular
+  SpecialBuildingType=SPECIALCORPORATION ; Advisor=ECONOMY ; PrereqTech=T_REFRIGERATION ; PrereqCorporation=CORPORATION_MCDOWELLS ; PrereqOrBuildings=(SHOPPING_DISTRICT TRADING_POST) ; iHealth=-2 ; 
+  BonusYieldModifiers=((B_COW (2)) (B_PIG (2)) (B_POTATOES (2)) (B_WHEAT (2)) (B_SALT (2))) ; BonusCommercePercentChanges=((B_COW (100)) (B_PIG (100)) (B_POTATOES (100)) (B_WHEAT (100)) (B_SALT (100))) ; iAsset=8 ; 
+  Flavors=((F_GOLD 10) (F_GROWTH 6)) ; iConquestProb=100 ; bNukeImmune=1 ; costmods=1/2/1/1 ; 
+
+# BURGERWORLD_RESTAURANT [REG x68 REFRIGERATION cost 800 live=True EARTH] Regular
+  SpecialBuildingType=SPECIALCORPORATION ; Advisor=ECONOMY ; PrereqTech=T_REFRIGERATION ; PrereqCorporation=CORPORATION_BURGERWORLD ; PrereqOrBuildings=(SHOPPING_DISTRICT TRADING_POST) ; iHealth=-2 ; 
+  BonusYieldModifiers=((B_COW (2)) (B_PIG (2)) (B_POTATOES (2)) (B_WHEAT (2)) (B_COFFEE (2))) ; BonusCommercePercentChanges=((B_COW (100)) (B_PIG (100)) (B_POTATOES (100)) (B_WHEAT (100)) (B_COFFEE (100))) ; iAsset=8 ; 
+  Flavors=((F_GOLD 10) (F_GROWTH 6)) ; iConquestProb=100 ; bNukeImmune=1 ; costmods=1/1/1/1 ; 
+
+# HQ_BURGERWORLD [WW x68 REFRIGERATION cost None live=True EARTH] SpecialBuildings
+  iMaxGlobalInstances=1 ; SpecialBuildingType=SPECIALCORPORATION_HQ ; Advisor=ECONOMY ; PrereqTech=T_REFRIGERATION ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; CommerceChanges=(2 0 2) ; 
+  CommerceChangeDoubleTimes=(0 0 1000) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=1 ; FoundsCorporation=CORPORATION_BURGERWORLD ; GlobalCorporationCommerce=CORPORATION_BURGERWORLD ; iAsset=8 ; 
+  iConquestProb=100 ; bNukeImmune=1 ; 
+
+# BURGER_JOINT [REG x76 FRANCHISES cost 1130 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_FRANCHISES ; ObsoleteTech=T_MIND_UPLOADING ; ReplacementBuildings=(UNIVERSAL_RESTAURANT) ; ObsoletesToBuilding=UNIVERSAL_RESTAURANT ; Bonus=B_RAW_MEAT ; PrereqBonuses=(B_BREAD) ; 
+  PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT) ; YieldChanges=(4) ; CommerceChanges=(1) ; BonusCommercePercentChanges=((B_POTATOES (100)) (B_SEASONING (100)) (B_SALT (100)) (B_CHEESE (100))) ; iConquestProb=70 ; 
+  costmods=1/1/1/1 ; 
+
+# CAFE [REG x76 FRANCHISES cost 1130 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_FRANCHISES ; ObsoleteTech=T_MIND_UPLOADING ; ReplacementBuildings=(UNIVERSAL_RESTAURANT) ; ObsoletesToBuilding=UNIVERSAL_RESTAURANT ; Bonus=B_ROASTED_COFFEE ; PrereqBonuses=(B_TEA) ; 
+  PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT) ; YieldChanges=(4) ; CommerceChanges=(3) ; 
+  BonusCommercePercentChanges=((B_VEGETABLES (100)) (B_FRUIT (100)) (B_SAUSAGE (100)) (B_BREAD (100)) (B_RAW_FISH (100)) (B_SHELLFISH (100)) (B_SEASONING (100)) (B_RAW_MEAT (100)) (B_CHEESE (100)) (B_EGGS (100))) ; 
+  iConquestProb=70 ; costmods=1/1/1/1 ; 
+
+# DELI [REG x76 FRANCHISES cost 1130 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_FRANCHISES ; ObsoleteTech=T_MIND_UPLOADING ; ReplacementBuildings=(UNIVERSAL_RESTAURANT) ; ObsoletesToBuilding=UNIVERSAL_RESTAURANT ; Bonus=B_BREAD ; PrereqBonuses=(B_RAW_MEAT) ; 
+  PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT) ; iHealth=1 ; YieldChanges=(4) ; CommerceChanges=(2) ; BonusCommercePercentChanges=((B_VEGETABLES (100)) (B_SAUSAGE (100)) (B_CHEESE (100)) (B_SEASONING (100))) ; 
+  iConquestProb=70 ; costmods=1/1/1/1 ; 
+
+# DINER [REG x76 FRANCHISES cost 1130 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_FRANCHISES ; ObsoleteTech=T_MIND_UPLOADING ; ReplacementBuildings=(UNIVERSAL_RESTAURANT) ; ObsoletesToBuilding=UNIVERSAL_RESTAURANT ; Bonus=B_RAW_MEAT ; PrereqBonuses=(B_EGGS) ; 
+  PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT) ; YieldChanges=(4) ; CommerceChanges=(1) ; 
+  BonusCommercePercentChanges=((B_VEGETABLES (100)) (B_FRUIT (100)) (B_SAUSAGE (100)) (B_BREAD (100)) (B_RAW_FISH (100)) (B_SHELLFISH (100)) (B_SEASONING (100)) (B_CHEESE (100)) (B_COFFEE (100)) (B_TEA (100))) ; 
+  iConquestProb=70 ; costmods=1/1/1/1 ; 
+
+# PANCAKE_HOUSE [REG x76 FRANCHISES cost 1130 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_FRANCHISES ; ObsoleteTech=T_MIND_UPLOADING ; ReplacementBuildings=(UNIVERSAL_RESTAURANT) ; ObsoletesToBuilding=UNIVERSAL_RESTAURANT ; Bonus=B_EGGS ; PrereqBonuses=(B_FLOUR) ; 
+  PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT) ; YieldChanges=(4) ; CommerceChanges=(1) ; 
+  BonusCommercePercentChanges=((B_RAW_MEAT (100)) (B_VEGETABLES (100)) (B_FRUIT (100)) (B_SAUSAGE (100)) (B_BREAD (100)) (B_SEASONING (100)) (B_CHEESE (100)) (B_COFFEE (100)) (B_TEA (100))) ; iConquestProb=70 ; 
+  costmods=1/1/1/1 ; 
+
+# PIZZA_PARLOR [REG x76 FRANCHISES cost 1130 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_FRANCHISES ; ObsoleteTech=T_MIND_UPLOADING ; ReplacementBuildings=(UNIVERSAL_RESTAURANT) ; ObsoletesToBuilding=UNIVERSAL_RESTAURANT ; Bonus=B_FLOUR ; PrereqBonuses=(B_CHEESE) ; 
+  PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT) ; YieldChanges=(4) ; CommerceChanges=(1) ; 
+  BonusCommercePercentChanges=((B_VEGETABLES (100)) (B_FRUIT (100)) (B_SAUSAGE (100)) (B_RAW_MEAT (100)) (B_RAW_FISH (100)) (B_SEASONING (100))) ; iConquestProb=70 ; costmods=1/1/1/1 ; 
+
+# TACO_HUT [REG x76 FRANCHISES cost 1130 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_FRANCHISES ; ObsoleteTech=T_MIND_UPLOADING ; ReplacementBuildings=(UNIVERSAL_RESTAURANT) ; ObsoletesToBuilding=UNIVERSAL_RESTAURANT ; Bonus=B_CHEESE ; PrereqBonuses=(B_FLOUR) ; 
+  PrereqOrBuildings=(TRADING_POST SHOPPING_DISTRICT) ; YieldChanges=(4) ; CommerceChanges=(1) ; BonusCommercePercentChanges=((B_RAW_MEAT (100)) (B_VEGETABLES (100)) (B_SEASONING (100)) (B_EGGS (100))) ; iConquestProb=70 ; 
+  costmods=1/1/1/1 ; 
+
+# SKI_RESORT [REG x78 MODERN_SPORTS cost 1230 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_MODERN_SPORTS ; ObsoleteTech=T_WEATHER_CONTROL ; ReplacementBuildings=(ATHLETIC_MEGACOMPLEX) ; ObsoletesToBuilding=ATHLETIC_MEGACOMPLEX ; Bonus=B_SKIS ; 
+  PrereqBonuses=(B_WOOD B_PRIME_TIMBER) ; iMinLatitude=6 ; PrereqOrTerrain=((TR_PEAK 1)) ; PrereqInCityBuildings=(WINTER_CHALET) ; iHappiness=1 ; CommerceChanges=(5 0 5) ; iAsset=8 ; iPower=4 ; 
+  Flavors=((F_GROWTH 7) (F_GOLD 6) (F_CULTURE 3)) ; costmods=3/0/1/1 ; 
+
+# ACHIEVEMENT_TOURISTIC [NW x79 TOURISM cost None live=True EARTH] SpecialBuildings
+  SpecialBuildingType=SPECIALACHIEVEMENT ; iMaxPlayerInstances=1 ; Advisor=GROWTH ; PrereqTech=T_TOURISM ; CommerceChanges=(0 0 3) ; iGlobalTradeRoutes=1 ; FreeBuilding=EFFECT_ACHIEVEMENT_TOURISM ; iAsset=10 ; 
+  bNukeImmune=1 ; bNeverCapture=1 ; 
+
+# BED_N_BREAKFAST [REG x79 TOURISM cost 1280 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_TOURISM ; PrereqOrBuildings=(HOUSING_SUBURBS HOUSING_SMART_HOMES HOUSING_COLONY_ARCOLOGY LAUNCH_ARCOLOGY) ; ObsoleteTech=T_FUSION_SPACECRAFT ; ObsoletesToBuilding=TOURISM_MEGACOMPLEX ; 
+  ReplacementBuildings=(TOURISM_MEGACOMPLEX) ; iHappiness=1 ; YieldChanges=(4) ; CommerceChanges=(1) ; iDCMAirbombMission=2 ; iAsset=5 ; iConquestProb=75 ; bPrereqPower=1 ; costmods=1/1/1/1 ; 
+
+# MOTEL [REG x79 TOURISM cost 1280 live=True EARTH] Regular
+  Advisor=CULTURE ; PrereqTech=T_TOURISM ; ObsoleteTech=T_FUSION_SPACECRAFT ; ObsoletesToBuilding=TOURISM_MEGACOMPLEX ; ReplacementBuildings=(TOURISM_MEGACOMPLEX) ; Bonus=B_FURNITURE ; PrereqBonuses=(B_BRICKS B_CEMENT) ; 
+  iHappiness=2 ; CommerceModifiers=(1) ; CommerceChanges=(0 0 2) ; FreeSpecialistCounts=((SP_MERCHANT 1)) ; iDCMAirbombMission=2 ; iTradeRouteModifier=2 ; iAsset=5 ; Flavors=((F_GOLD 10) (F_CULTURE 7)) ; iConquestProb=75 ; 
+  costmods=2/1/1/1 ; 
+
+# TOURIST_TRAP [REG x79 TOURISM cost 1280 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_TOURISM ; ObsoleteTech=T_FUSION_SPACECRAFT ; ObsoletesToBuilding=TOURISM_MEGACOMPLEX ; ReplacementBuildings=(TOURISM_MEGACOMPLEX) ; 
+  PrereqOrBuildings=(ASPHALT_ROADS SKYROAD_CONTROL_TOWER TELEPORT_BOOTH) ; iHappiness=1 ; CommerceChanges=(3 0 3) ; iPower=1 ; iConquestProb=30 ; iHurryCostModifier=100 ; costmods=3/0/1/1 ; 
+
+# TRAVEL_AGENCY [NW x79 TOURISM cost 2560 live=True EARTH] NationalWonders
+  iMaxPlayerInstances=1 ; PrereqTech=T_TOURISM ; iPrereqPopulation=7 ; PrereqInCityBuildings=(MODERN_OFFICES) ; ObsoleteTech=T_SPACE_TOURISM ; iHurryCostModifier=100 ; Advisor=ECONOMY ; CommerceChanges=(1) ; 
+  CommerceChangeDoubleTimes=(100) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=1 ; GlobalCommerceModifiers=(0 0 1) ; 
+  GlobalBuildingProductionModifiers=((COMMERCIAL_AIRPORT 10) (VACATION_RESORT 10) (STATE_PARK 10) (CRUISE_SHIP_PORT 10) (UNESCO_HERITAGE_SITE 10) (AMUSEMENT_PARK 10) (WATER_PARK 10) (NATIONAL_SPORTS_LEAGUE 10) (HOTEL 10) (MOTEL 10) (TOURIST_TRAP 10) (PUBLIC_BEACH 10) (CAMP_GROUNDS 10) (POLAR_HOTEL 10) (OUTBACK_HOTEL 10) (SAFARI_HOTEL 10) (JUNGLE_TREEHOUSE_HOTEL 10) (WILD_WEST_HOTEL 10) (RIVER_RAFTING_DOCK 10) (ATHLETIC_MEGACOMPLEX 10) (TELEPORT_BOOTH 10) (HIGH_T_CULTURAL_ENRICHMENT 10) (TOURISM_MEGACOMPLEX 10)) ; 
+  iAsset=2 ; Flavors=((F_PRODUCTION 10)) ; bNeverCapture=1 ; bPrereqPower=1 ; costmods=2/0/1/1 ; 
+
+# VACATION_RESORT [REG x79 TOURISM cost 1280 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_TOURISM ; ObsoleteTech=T_FUSION_SPACECRAFT ; ObsoletesToBuilding=TOURISM_MEGACOMPLEX ; ReplacementBuildings=(TOURISM_MEGACOMPLEX) ; bWater=1 ; PrereqInCityBuildings=(COMMERCIAL_AIRPORT) ; 
+  iHappiness=4 ; CommerceModifiers=(1) ; SpecialistCounts=((SP_ARTIST 1)) ; iDCMAirbombMission=2 ; iWarWearinessModifier=20 ; iAsset=4 ; Flavors=((F_GROWTH 4) (F_GOLD 8)) ; iConquestProb=25 ; bPrereqPower=1 ; 
+  costmods=3/0/1/1 ; 
+
+# UNIVERSAL_RESTAURANT [REG x102 AUGMENTED_CONSUMABLES cost 3525 live=True EARTH] Regular
+  Advisor=SCIENCE ; PrereqTech=T_AUGMENTED_CONSUMABLES ; CommerceChanges=(20) ; YieldChanges=(31) ; iHappiness=1 ; iHealth=1 ; 
+  BonusCommercePercentChanges=((B_APPLE (100)) (B_BANANA (100)) (B_LEMONS (100)) (B_MELONS (100)) (B_GRAPES (100)) (B_COFFEE (300)) (B_NUTS (100)) (B_HONEY (100)) (B_CHOCOLATE (100)) (B_VANILLA (100)) (B_VEGETABLES (700)) (B_FRUIT (500)) (B_SAUSAGE (600)) (B_RAW_MEAT (500)) (B_RAW_FISH (400)) (B_SEASONING (800)) (B_BREAD (400)) (B_SHELLFISH (300)) (B_CHEESE (600)) (B_EGGS (300)) (B_POTATOES (100)) (B_SALT (100)) (B_TEA (300)) (B_ALCOHOL (100))) ; 
+  PrereqInCityBuildings=(FOOD_MANUFACTURING_DISTRICT) ; bPrereqPower=1 ; costmods=1/1/1/1 ; 
+
+# DESIGNER_MICROBREWERY [REG x109 DESIGNER_MICROBIOLOGY cost 4955 live=True EARTH] FutureBuildings2
+  Advisor=CULTURE ; PrereqTech=T_DESIGNER_MICROBIOLOGY ; bPrereqPower=1 ; iHappiness=2 ; CommerceChanges=(15 0 5) ; iAsset=6 ; iConquestProb=66 ; iHurryCostModifier=100 ; costmods=1/1/1/1 ; 
+
+# TIME_TOURIST_AGENCY [REG x133 SINGULARITY_STABILIZATION cost 26955 live=True EARTH] zDepend_FutureBuildings
+  PrereqTech=T_SINGULARITY_STABILIZATION ; 

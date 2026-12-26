@@ -1,0 +1,708 @@
+diff -ru c2cbuild18/Sources/CvCity.cpp c2cbuild19b/Sources/CvCity.cpp
+--- c2cbuild18/Sources/CvCity.cpp	2026-12-06 05:47:51.012128100 -0800
++++ c2cbuild19b/Sources/CvCity.cpp	2026-12-08 20:09:22.262703600 -0800
+@@ -16777,6 +16777,32 @@
+ 
+ // Private Functions...
+ 
++// Horizons r19 G2 (rebuilt19b, round 16 Sun Room, HorizonsDev\content\r16\grow\eng\ENGINE_R19.md): a queued unit order keeps
++// its contract delivery plot as a map index (OrderData::unit.plotIndex, saved with the queue). After the map read grew
++// the map from iOldWidth to iNewWidth columns, the index is converted to the same (x, y); an index outside the old
++// grid is cleared to "none" (0xFFFF).
++void CvCity::hzRemapOrderPlots(int iOldWidth, int iNewWidth, int iHeight, int& iRemapped, int& iCleared)
++{
++	for (OrderQueue::iterator it = m_orderQueue.begin(); it != m_orderQueue.end(); ++it)
++	{
++		if (it->eOrderType == ORDER_TRAIN && it->unit.plotIndex != 0xFFFF)
++		{
++			const int iOld = it->unit.plotIndex;
++			if (iOldWidth > 0 && iOld < iOldWidth * iHeight)
++			{
++				it->unit.plotIndex = (uint16_t)((iOld / iOldWidth) * iNewWidth + iOld % iOldWidth);
++				iRemapped++;
++			}
++			else
++			{
++				it->unit.plotIndex = 0xFFFF;
++				iCleared++;
++			}
++		}
++	}
++}
++
++
+ void CvCity::read(FDataStreamBase* pStream)
+ {
+ 
+diff -ru c2cbuild18/Sources/CvCity.h c2cbuild19b/Sources/CvCity.h
+--- c2cbuild18/Sources/CvCity.h	2026-11-16 17:08:50.887170900 -0800
++++ c2cbuild19b/Sources/CvCity.h	2026-12-08 20:09:22.276288200 -0800
+@@ -1179,6 +1179,7 @@
+ 	//CLLNode<OrderData>* nextOrderQueueNode(CLLNode<OrderData>* pNode) const;
+ 	//CLLNode<OrderData>* headOrderQueueNode() const;
+ 	DllExport int getNumOrdersQueued() const { return m_orderQueue.size(); };
++	void hzRemapOrderPlots(int iOldWidth, int iNewWidth, int iHeight, int& iRemapped, int& iCleared); // Horizons r19 G2 (round 16 Sun Room)
+ 	DllExport OrderData getOrderData(int iIndex) const;
+ 	bool pushFirstValidBuildListOrder(int iListID);
+ 
+diff -ru c2cbuild18/Sources/CvGame.cpp c2cbuild19b/Sources/CvGame.cpp
+--- c2cbuild18/Sources/CvGame.cpp	2026-12-01 21:44:32.577704000 -0800
++++ c2cbuild19b/Sources/CvGame.cpp	2026-12-08 20:09:21.117393000 -0800
+@@ -499,6 +499,8 @@
+ 		// Loading multiplayer games can change human status of players.
+ 		//	so as good a place as any to refresh game handicap here.
+ 		averageHandicaps();
++
++		GC.getMap().hzGrowFinish(); // Horizons r19 G1 (round 16 Sun Room): nothing unless this load grew the map
+ 	}
+ 
+ 	for (int iI = 0; iI < MAX_TEAMS; iI++)
+diff -ru c2cbuild18/Sources/CvMap.cpp c2cbuild19b/Sources/CvMap.cpp
+--- c2cbuild18/Sources/CvMap.cpp	2026-12-01 21:44:33.368693900 -0800
++++ c2cbuild19b/Sources/CvMap.cpp	2026-12-08 20:09:22.289923700 -0800
+@@ -28,6 +28,110 @@
+ #include "CvSelectionGroup.h"
+ #include "CvUnitAI.h"
+ #include "CvViewport.h"
++
++// Horizons r19 G1 (round 16 "Sun Room", HorizonsDev\content\r16\grow\eng\ENGINE_R19.md, INTERFACE_GROW 1):
++// the Earth map of an old C2C_Sol save (164 x 164, fewer than 3 custom map options) grows EAST while it is read,
++// by the global define HZ_SUNROOM_COLUMNS (absent / 0 = never). A grown map is 188 wide and never grows again.
++#include <set>
++#include <stdarg.h> // Horizons r19 L1 (hzGrowLog)
++namespace
++{
++	int s_iHzGrowOldWidth = 0;    // saved width when this session's map read grew the map
++	int s_iHzGrown = 0;           // columns added by that read (0 = nothing to finish)
++
++	// Horizons r19 L1 (rebuilt19b, DECISIONS_R16 36.4): one line of HorizonsGrow.log, on disk at once (fopen / fclose per
++	// line) in <Documents>\My Games\Beyond the Sword\Logs, only with the game's logging on; appended, never truncated.
++	// Documents comes from SHGetFolderPathA looked up at run time (no new import). Without that folder: the game's logger.
++	void hzGrowLog(const char* szFormat, ...)
++	{
++		if (!GC.getLogging())
++		{
++			return;
++		}
++		char szLine[2048];
++		va_list args;
++		va_start(args, szFormat);
++		_vsnprintf(szLine, sizeof(szLine) - 1, szFormat, args);
++		va_end(args);
++		szLine[sizeof(szLine) - 1] = '\0';
++
++		static int s_iPathState = 0;          // 0 = not looked up, 1 = s_szPath valid, -1 = use the game's logger
++		static char s_szPath[MAX_PATH + 64];
++		if (s_iPathState == 0)
++		{
++			s_iPathState = -1;
++			typedef HRESULT (WINAPI *HzGetFolderPath)(HWND, int, HANDLE, DWORD, LPSTR);
++			HMODULE hShell = LoadLibraryA("shell32.dll");
++			if (hShell != NULL)
++			{
++				HzGetFolderPath pfn = (HzGetFolderPath)GetProcAddress(hShell, "SHGetFolderPathA");
++				char szDocs[MAX_PATH];
++				if (pfn != NULL && SUCCEEDED(pfn(NULL, 0x0005 /* CSIDL_PERSONAL */, NULL, 0, szDocs)))
++				{
++					_snprintf(s_szPath, MAX_PATH + 40, "%s\\My Games\\Beyond the Sword\\Logs", szDocs);
++					s_szPath[MAX_PATH + 40] = '\0';
++					const DWORD dwAttr = GetFileAttributesA(s_szPath);
++					if (dwAttr != (DWORD)-1 && (dwAttr & FILE_ATTRIBUTE_DIRECTORY) != 0)
++					{
++						strcat(s_szPath, "\\HorizonsGrow.log");
++						s_iPathState = 1;
++					}
++				}
++				FreeLibrary(hShell);
++			}
++		}
++		if (s_iPathState == 1)
++		{
++			FILE* pFile = fopen(s_szPath, "a");
++			if (pFile != NULL)
++			{
++				fputs(szLine, pFile);
++				fputs("\n", pFile);
++				fclose(pFile);
++				return;
++			}
++		}
++		logging::logMsg("HorizonsGrow.log", "%s", szLine);
++	}
++
++	// the columns to add to a 164 x 164 Earth map being read: the define's value when every test passes, else 0
++	int hzSunroomColumns()
++	{
++		const int iColumns = GC.getDefineINT("HZ_SUNROOM_COLUMNS", 0);
++		if (iColumns == 0)
++		{
++			return 0;                     // the patch is not installed: no log
++		}
++		const CvInitCore& kInit = GC.getInitCore();
++		CvWString szScript = kInit.getMapScriptName();
++		const CvWString::size_type iDot = szScript.find(L'.');
++		if (iDot != CvWString::npos)
++		{
++			szScript = szScript.substr(0, iDot);
++		}
++		const int iOptions = kInit.getNumCustomMapOptions();
++		const char* szWhy = NULL;
++		if (iColumns < 1 || iColumns > 36)
++		{
++			szWhy = "the define HZ_SUNROOM_COLUMNS is not 1..36";
++		}
++		else if (_wcsicmp(szScript.c_str(), L"C2C_Sol") != 0)
++		{
++			szWhy = "the map script is not C2C_Sol";
++		}
++		else if (iOptions >= 3)
++		{
++			szWhy = "3 or more custom map options (a game made with the Sun room option)";
++		}
++		if (szWhy != NULL)
++		{
++			hzGrowLog("NOT GROWN (164 x 164): %s (script %s, %d custom map options, define %d)", // Horizons r19 L1
++				szWhy, CvString(szScript).GetCString(), iOptions, iColumns);
++			return 0;
++		}
++		return iColumns;
++	}
++}
+ #include "CvDLLEngineIFaceBase.h"
+ #include "CvDLLEntityIFaceBase.h"
+ #include "CvDLLFAStarIFaceBase.h"
+@@ -156,6 +260,12 @@
+ 	// Uninit class
+ 	uninit();
+ 
++	// Horizons r19 V1 (round 16 Sun Room): a map read or a new map forgets the extra-sight flags (they are not saved)
++	if (m_eType == MAP_EARTH)
++	{
++		CvPlot::hzForgetExtraSight();
++	}
++
+ 	//
+ 	// set grid size
+ 	// initially set in terrain cell units
+@@ -573,6 +683,12 @@
+ 		plotByIndex(iI)->updateSight(bIncrement, false);
+ 	}
+ 
++	// Horizons r19 V1 (round 16 Sun Room): the persistent extra sight goes and comes with the units' sight
++	if (m_eType == MAP_EARTH)
++	{
++		CvPlot::hzApplyExtraSight(bIncrement ? 1 : -1);
++	}
++
+ 	if ( bUpdatePlotGroups )
+ 	{
+ 		GC.getGame().updatePlotGroups();
+@@ -1366,6 +1482,20 @@
+ 	WRAPPER_READ(wrapper, "CvMap", &m_iGridWidth);
+ 	WRAPPER_READ(wrapper, "CvMap", &m_iGridHeight);
+ 
++	// Horizons r19 G1: the grow rule (INTERFACE_GROW 1), for the Earth map only
++	const int iHzSavedWidth = m_iGridWidth;
++	int iHzGrow = 0;
++	if (m_eType == MAP_EARTH)
++	{
++		if (m_iGridWidth == 164 && m_iGridHeight == 164)
++		{
++			iHzGrow = hzSunroomColumns();
++		}
++		s_iHzGrowOldWidth = iHzGrow > 0 ? iHzSavedWidth : 0;
++		s_iHzGrown = iHzGrow;
++		m_iGridWidth += iHzGrow;
++	}
++
+ 	getCurrentViewport()->resizeForMap();
+ 
+ 	WRAPPER_READ(wrapper, "CvMap", &m_iLandPlots);
+@@ -1384,9 +1514,37 @@
+ 	{
+ 		m_pMapPlots = new CvPlot[numPlots()];
+ 
+-		for (int iI = 0; iI < numPlots(); iI++)
++		if (iHzGrow == 0)
+ 		{
+-			m_pMapPlots[iI].read(pStream);
++			for (int iI = 0; iI < numPlots(); iI++)
++			{
++				m_pMapPlots[iI].read(pStream);
++			}
++		}
++		else
++		{
++			// Horizons r19 G1: the saved plots in save order (y, then x of the OLD width) into their own (x, y)
++			for (int iY = 0; iY < m_iGridHeight; iY++)
++			{
++				for (int iX = 0; iX < iHzSavedWidth; iX++)
++				{
++					m_pMapPlots[plotNum(iX, iY)].read(pStream);
++				}
++			}
++			int iHzCreated = 0;
++			for (int iY = 0; iY < m_iGridHeight; iY++)
++			{
++				const CvPlot& kEdge = m_pMapPlots[plotNum(iHzSavedWidth - 1, iY)];
++				for (int iX = iHzSavedWidth; iX < m_iGridWidth; iX++)
++				{
++					m_pMapPlots[plotNum(iX, iY)].hzGrowInit(iX, iY, kEdge);
++					iHzCreated++;
++				}
++			}
++			hzGrowLog("GROW read: game turn %d, grid %d x %d -> %d x %d, script %s, %d custom map options, %d saved plots read, %d plots created (east, x %d..%d)", // Horizons r19 L1
++				GC.getGame().getGameTurn(), iHzSavedWidth, m_iGridHeight, m_iGridWidth, m_iGridHeight,
++				CvString(GC.getInitCore().getMapScriptName()).GetCString(), GC.getInitCore().getNumCustomMapOptions(),
++				iHzSavedWidth * m_iGridHeight, iHzCreated, iHzSavedWidth, m_iGridWidth - 1);
+ 		}
+ 	}
+ 
+@@ -1410,6 +1568,183 @@
+ 	OutputDebugString("Reading Map: End\n");
+ }
+ 
++// Horizons r19 G2 (rebuilt19b, DECISIONS_R16 36.1-2, HorizonsDev\content\r16\grow\eng\ENGINE_R19.md "rebuilt19b"): the
++// derived values a normal map creation (CvMapGenerator::setPlotTypes -> CvPlot::setPlotType from PLOT_OCEAN) or a normal
++// load gives and the raw plots of a grown map lack. Called once by hzGrowFinish, after the new plots have their area.
++namespace
++{
++	void hzGrowDerive(CvMap& kMap, const int iOldWidth, const std::set<int>& areasUsed)
++	{
++		const int iW = kMap.getGridWidth();
++		const int iH = kMap.getGridHeight();
++
++		// 1 = within city range of a new plot (plotCity: the wrap setting is honoured), 2 = a new plot or a neighbour of one
++		std::vector<char> mark(kMap.numPlots(), 0);
++		for (int iY = 0; iY < iH; iY++)
++		{
++			for (int iX = iOldWidth; iX < iW; iX++)
++			{
++				for (int iI = 0; iI < NUM_CITY_PLOTS; iI++)
++				{
++					const CvPlot* pLoop = plotCity(iX, iY, iI);
++					if (pLoop != NULL)
++					{
++						const int iIndex = kMap.plotNum(pLoop->getX(), pLoop->getY());
++						if (mark[iIndex] == 0)
++						{
++							mark[iIndex] = 1;
++						}
++					}
++				}
++				for (int iD = 0; iD < NUM_DIRECTION_TYPES; iD++)
++				{
++					const CvPlot* pAdj = plotDirection(iX, iY, (DirectionTypes)iD);
++					if (pAdj != NULL)
++					{
++						mark[kMap.plotNum(pAdj->getX(), pAdj->getY())] = 2;
++					}
++				}
++				mark[kMap.plotNum(iX, iY)] = 2;
++			}
++		}
++
++		int iNewWork = 0;
++		int iOldWorkChanged = 0;
++		int iMarked = 0;
++		int iCrossBefore = 0;
++		int iCrossAfter = 0;
++		int iRadius = 0;
++		for (int iIndex = 0; iIndex < kMap.numPlots(); iIndex++)
++		{
++			if (mark[iIndex] == 0)
++			{
++				continue;
++			}
++			iMarked++;
++			CvPlot* pPlot = kMap.plotByIndex(iIndex);
++			const bool bNew = pPlot->getX() >= iOldWidth;
++
++			// the potential-city-work flag (setPlotType keeps it for every land / water change; the raw plots never had one)
++			const bool bWorkBefore = pPlot->isPotentialCityWork();
++			pPlot->updatePotentialCityWork();     // calls updateYield when the flag changes
++			if (pPlot->isPotentialCityWork() != bWorkBefore)
++			{
++				if (bNew)
++				{
++					iNewWork++;
++				}
++				else
++				{
++					iOldWorkChanged++;
++				}
++			}
++
++			// river crossings toward the new neighbours
++			if (mark[iIndex] == 2)
++			{
++				iCrossBefore += pPlot->getRiverCrossingCount();
++				pPlot->updateRiverCrossing();
++				iCrossAfter += pPlot->getRiverCrossingCount();
++			}
++
++			// the radius of an existing city that reaches into the new columns (the city plot pattern is symmetric)
++			if (bNew)
++			{
++				for (int iI = 0; iI < NUM_CITY_PLOTS; iI++)
++				{
++					const CvPlot* pLoop = plotCity(pPlot->getX(), pPlot->getY(), iI);
++					if (pLoop != NULL && pLoop->isCity() && pLoop->getPlotCity() != NULL)
++					{
++						pPlot->changeCityRadiusCount(1);
++						pPlot->changePlayerCityRadiusCount(pLoop->getPlotCity()->getOwner(), 1);
++						iRadius++;
++					}
++				}
++			}
++		}
++
++		// distances to the original starting plots in every area the new plots joined (AI site values read them)
++		int iAreas = 0;
++		for (std::set<int>::const_iterator it = areasUsed.begin(); it != areasUsed.end(); ++it)
++		{
++			const CvArea* pArea = kMap.getArea(*it);
++			if (pArea != NULL)
++			{
++				kMap.updateMinOriginalStartDist(pArea);
++				iAreas++;
++			}
++		}
++
++		// the contract delivery plot of queued unit orders is a map index of the old width
++		int iOrders = 0;
++		int iOrdersCleared = 0;
++		for (int iP = 0; iP < MAX_PLAYERS; iP++)
++		{
++			foreach_(CvCity* pCity, GET_PLAYER((PlayerTypes)iP).cities())
++			{
++				pCity->hzRemapOrderPlots(iOldWidth, iW, iH, iOrders, iOrdersCleared);
++			}
++		}
++
++		hzGrowLog("GROW derived: %d plots checked; potential city work set on %d new plots, changed on %d old plots; river crossings %d -> %d; city radius links %d; start distances recomputed in %d area(s); contract delivery orders remapped %d, cleared %d",
++			iMarked, iNewWork, iOldWorkChanged, iCrossBefore, iCrossAfter, iRadius, iAreas, iOrders, iOrdersCleared);
++	}
++}
++
++
++// Horizons r19 G1: after the whole save is read (CvGame::onFinalInitialized, load only): areas and counters of the
++// plots the map read created. Does nothing unless this session's map read grew the map.
++void CvMap::hzGrowFinish()
++{
++	if (s_iHzGrown <= 0 || s_iHzGrowOldWidth <= 0)
++	{
++		return;
++	}
++	const int iOldWidth = s_iHzGrowOldWidth;
++	s_iHzGrown = 0;
++	s_iHzGrowOldWidth = 0;
++
++	int iLand = 0;
++	int iNoArea = 0;
++	std::set<int> areasUsed;
++	for (int iY = 0; iY < getGridHeight(); iY++)
++	{
++		const int iEdgeArea = plotSorenINLINE(iOldWidth - 1, iY)->getArea();
++		for (int iX = iOldWidth; iX < getGridWidth(); iX++)
++		{
++			CvPlot* pPlot = plotSorenINLINE(iX, iY);
++			if (!pPlot->isWater())
++			{
++				iLand++;
++			}
++			if (iEdgeArea != FFreeList::INVALID_INDEX && getArea(iEdgeArea) != NULL)
++			{
++				pPlot->setArea(iEdgeArea);
++				areasUsed.insert(iEdgeArea);
++			}
++			else
++			{
++				iNoArea++;
++			}
++		}
++	}
++	changeLandPlots(iLand);
++	resetPathDistance();
++	hzGrowDerive(*this, iOldWidth, areasUsed); // Horizons r19 G2 (rebuilt19b): potential city work, crossings, radius, start distances, orders
++
++	char szAreas[400];
++	int iLen = 0;
++	szAreas[0] = '\0';
++	for (std::set<int>::const_iterator it = areasUsed.begin(); it != areasUsed.end() && iLen < 340; ++it)
++	{
++		const CvArea* pArea = getArea(*it);
++		iLen += sprintf(szAreas + iLen, " %d (%d tiles%s)", *it, pArea != NULL ? pArea->getNumTiles() : -1,
++			pArea != NULL && pArea->isWater() ? ", water" : "");
++	}
++	hzGrowLog("GROW finish: %d new land plots (map land plots now %d), %d new plots without an area, areas used:%s", // Horizons r19 L1
++		iLand, getLandPlots(), iNoArea, szAreas);
++}
++
+ // save object to a stream
+ // used during save
+ //
+diff -ru c2cbuild18/Sources/CvMap.h c2cbuild19b/Sources/CvMap.h
+--- c2cbuild18/Sources/CvMap.h	2026-12-01 21:44:33.373264300 -0800
++++ c2cbuild19b/Sources/CvMap.h	2026-12-08 20:09:21.142550500 -0800
+@@ -221,6 +221,7 @@
+ 	void recalculateAreas();
+ 	void hzRepairAreasAfterRecalculation(); // Horizons r15 E2
+ 	void resetPathDistance();
++	void hzGrowFinish(); // Horizons r19 G1 (round 16 Sun Room): areas / counters of the plots a grown map read created
+ 
+ 	// Super Forts *canal* *choke*
+ 	int calculatePathDistance(const CvPlot* pSource, const CvPlot* pDest, const CvPlot* pInvalidPlot = NULL) const;
+diff -ru c2cbuild18/Sources/CvPlot.cpp c2cbuild19b/Sources/CvPlot.cpp
+--- c2cbuild18/Sources/CvPlot.cpp	2026-12-01 21:44:33.377812400 -0800
++++ c2cbuild19b/Sources/CvPlot.cpp	2026-12-08 20:09:21.183554300 -0800
+@@ -10115,6 +10115,27 @@
+ 	}
+ }
+ 
++// Horizons r19 G1 (round 16 Sun Room, HorizonsDev\content\r16\grow\eng\ENGINE_R19.md): a plot CvMap::read created when
++// the map grew. Called while the map is read, before teams and players exist: raw fields only, no setter with side
++// effects. Plot type and terrain of the old edge plot of the row; everything else as CvPlot::init leaves it (unowned,
++// no feature, no river, unrevealed). Movement hash as at the end of CvPlot::read; base yield as recalculateBaseYield.
++// Area, CvArea counters and the map's land count follow in CvMap::hzGrowFinish once the game is read.
++void CvPlot::hzGrowInit(int iX, int iY, const CvPlot& kTemplate)
++{
++	init(iX, iY);
++	m_ePlotType = kTemplate.m_ePlotType;
++	m_eTerrainType = kTemplate.m_eTerrainType;
++	if (getPlotType() != NO_PLOT)
++	{
++		m_movementCharacteristicsHash ^= g_plotTypeZobristHashes[getPlotType()];
++	}
++	if (getTerrainType() != NO_TERRAIN)
++	{
++		m_movementCharacteristicsHash ^= GC.getTerrainInfo(getTerrainType()).getZobristValue();
++	}
++	recalculateBaseYield();
++}
++
+ void CvPlot::recalculateBaseYield()
+ {
+ 	PROFILE_EXTRA_FUNC();
+@@ -11267,6 +11288,89 @@
+ }
+ 
+ 
++// Horizons r19 V1 (round 16 Sun Room, HorizonsDev\content\r16\grow\eng\ENGINE_R19.md, INTERFACE_GROW 2): persistent extra
++// sight. Every sight rebuild (turn end, load, recalculation: clearVisibilityCounts + CvMap::updateSight(true)) and every
++// symmetric remove / re-add (CvMap::updateSight(false) ... (true)) passes CvMap::updateSight, which adds or removes one
++// count per flag - so a flag is counted exactly when the units' sight is. Keyed by the Earth map's plot index.
++#include <set>
++namespace
++{
++	std::set<std::pair<int, int> > s_hzExtraSight;     // (plot index, team)
++}
++
++bool CvPlot::hzSetExtraSight(TeamTypes eTeam, bool bOn)
++{
++	if (eTeam < 0 || eTeam >= MAX_TEAMS)
++	{
++		return false;
++	}
++	const std::pair<int, int> key(GC.getMap().plotNum(getX(), getY()), (int)eTeam);
++	if (bOn)
++	{
++		if (!s_hzExtraSight.insert(key).second)
++		{
++			return false;
++		}
++		changeVisibilityCount(eTeam, 1, NO_INVISIBLE, true);
++		return true;
++	}
++	if (s_hzExtraSight.erase(key) == 0)
++	{
++		return false;
++	}
++	changeVisibilityCount(eTeam, -1, NO_INVISIBLE, true);
++	return true;
++}
++
++bool CvPlot::hzHasExtraSight(TeamTypes eTeam) const
++{
++	if (eTeam < 0 || eTeam >= MAX_TEAMS)
++	{
++		return false;
++	}
++	return s_hzExtraSight.find(std::pair<int, int>(GC.getMap().plotNum(getX(), getY()), (int)eTeam)) != s_hzExtraSight.end();
++}
++
++void CvPlot::hzApplyExtraSight(int iChange)
++{
++	const CvMap& kMap = GC.getMap();
++	for (std::set<std::pair<int, int> >::const_iterator it = s_hzExtraSight.begin(); it != s_hzExtraSight.end(); ++it)
++	{
++		CvPlot* pPlot = kMap.plotByIndex(it->first);
++		if (pPlot != NULL)
++		{
++			pPlot->changeVisibilityCount((TeamTypes)it->second, iChange, NO_INVISIBLE, false);
++		}
++	}
++}
++
++int CvPlot::hzClearExtraSight()
++{
++	std::set<std::pair<int, int> > old;
++	old.swap(s_hzExtraSight);
++	const CvMap& kMap = GC.getMap();
++	for (std::set<std::pair<int, int> >::const_iterator it = old.begin(); it != old.end(); ++it)
++	{
++		CvPlot* pPlot = kMap.plotByIndex(it->first);
++		if (pPlot != NULL)
++		{
++			pPlot->changeVisibilityCount((TeamTypes)it->second, -1, NO_INVISIBLE, true);
++		}
++	}
++	return (int)old.size();
++}
++
++int CvPlot::hzNumExtraSight()
++{
++	return (int)s_hzExtraSight.size();
++}
++
++void CvPlot::hzForgetExtraSight()
++{
++	s_hzExtraSight.clear();
++}
++
++
+ int CvPlot::getStolenVisibilityCount(TeamTypes eTeam) const
+ {
+ 	FASSERT_BOUNDS(0, MAX_TEAMS, eTeam);
+diff -ru c2cbuild18/Sources/CvPlot.h c2cbuild19b/Sources/CvPlot.h
+--- c2cbuild18/Sources/CvPlot.h	2026-12-01 21:44:33.383837100 -0800
++++ c2cbuild19b/Sources/CvPlot.h	2026-12-08 20:09:21.205579800 -0800
+@@ -157,6 +157,7 @@
+ 
+ 	void clearModifierTotals();
+ 	void recalculateBaseYield();
++	void hzGrowInit(int iX, int iY, const CvPlot& kTemplate); // Horizons r19 G1 (round 16 Sun Room): a plot a grown map read created
+ 
+ /*********************************/
+ /***** Parallel Maps - Begin *****/
+@@ -815,6 +816,14 @@
+ 	void clearVisibilityCounts();
+ 	int getVisibilityCount(TeamTypes eTeam) const;
+ 	void changeVisibilityCount(TeamTypes eTeam, int iChange, InvisibleTypes eSeeInvisible, bool bUpdatePlotGroups, int iIntensity = 0, int iUnitID = 0);
++	// Horizons r19 V1 (round 16 Sun Room, INTERFACE_GROW 2): persistent extra sight - one flag per (plot, team), re-applied by
++	// CvMap::updateSight with the units' sight, forgotten by CvMap::reset; not saved
++	bool hzSetExtraSight(TeamTypes eTeam, bool bOn);
++	bool hzHasExtraSight(TeamTypes eTeam) const;
++	static void hzApplyExtraSight(int iChange);
++	static int hzClearExtraSight();
++	static int hzNumExtraSight();
++	static void hzForgetExtraSight();
+ 
+ 	int getDangerCount(int /*PlayerTypes*/ ePlayer) const;
+ 	void setDangerCount(int /*PlayerTypes*/ ePlayer, int iNewCount);
+diff -ru c2cbuild18/Sources/CvPythonPlotLoader.cpp c2cbuild19b/Sources/CvPythonPlotLoader.cpp
+--- c2cbuild18/Sources/CvPythonPlotLoader.cpp	2026-12-01 21:44:33.394357700 -0800
++++ c2cbuild19b/Sources/CvPythonPlotLoader.cpp	2026-12-08 20:09:21.218628400 -0800
+@@ -174,6 +174,10 @@
+ 		.def("getInvisibleVisibilityCount", &CyPlot::getInvisibleVisibilityCount, "int (int (TeamTypes eTeam), int (InvisibleTypes) eInvisible)")
+ 		.def("isSpotterInSight", &CyPlot::isSpotterInSight, "int (int (TeamTypes eTeam), int (InvisibleTypes) eInvisible)")
+ 		.def("changeInvisibleVisibilityCount", &CyPlot::changeInvisibleVisibilityCount, "int (int iTeam, int iInvisible, int iChange)")
++		// Horizons r19 V1 (round 16 Sun Room, INTERFACE_GROW 2)
++		.def("changeVisibilityCount", &CyPlot::changeVisibilityCount, "None (int iTeam, int iChange, int iSeeInvisible, bool bUpdatePlotGroups) - raw count; the engine rebuilds counts at turn end / load / recalculation")
++		.def("hzSetExtraSight", &CyPlot::hzSetExtraSight, "bool (int iTeam, bool bOn) - persistent extra sight for the team on this plot (not saved); True if changed")
++		.def("hzHasExtraSight", &CyPlot::hzHasExtraSight, "bool (int iTeam)")
+ 
+ 		.def("units", &CyPlot::units)
+ 		.def("getNumUnits", &CyPlot::getNumUnits, "int ()")
+diff -ru c2cbuild18/Sources/CyMap.cpp c2cbuild19b/Sources/CyMap.cpp
+--- c2cbuild18/Sources/CyMap.cpp	2026-11-16 17:08:47.250844600 -0800
++++ c2cbuild19b/Sources/CyMap.cpp	2026-12-08 20:09:21.235127500 -0800
+@@ -180,6 +180,18 @@
+ 	return m_pMap ? m_pMap->plotY(iIndex) : -1;
+ }
+ 
++// Horizons r19 V1 (round 16 Sun Room, INTERFACE_GROW 2): the persistent extra sight of the Earth map
++#include "CvPlot.h"
++int CyMap::hzClearExtraSight()
++{
++	return CvPlot::hzClearExtraSight();
++}
++
++int CyMap::hzNumExtraSight()
++{
++	return CvPlot::hzNumExtraSight();
++}
++
+ int CyMap::getGridWidth()
+ {
+ 	return m_pMap->getGridWidth();
+diff -ru c2cbuild18/Sources/CyMap.h c2cbuild19b/Sources/CyMap.h
+--- c2cbuild18/Sources/CyMap.h	2026-11-16 17:08:46.793534700 -0800
++++ c2cbuild19b/Sources/CyMap.h	2026-12-08 20:09:21.240649100 -0800
+@@ -109,6 +109,9 @@
+ 	void moveUnitToMap(const CyUnit* unit, int numTravelTurns);
+ 
+ 	void setClimateZone(const int y, const ClimateZoneTypes eClimate);
++	// Horizons r19 V1 (round 16 Sun Room, INTERFACE_GROW 2)
++	int hzClearExtraSight();
++	int hzNumExtraSight();
+ 
+ protected:
+ 	CvMap* m_pMap;
+diff -ru c2cbuild18/Sources/CyMapInterface.cpp c2cbuild19b/Sources/CyMapInterface.cpp
+--- c2cbuild18/Sources/CyMapInterface.cpp	2026-11-16 17:08:47.035475800 -0800
++++ c2cbuild19b/Sources/CyMapInterface.cpp	2026-12-08 20:09:21.244647100 -0800
+@@ -51,6 +51,9 @@
+ 		.def("plotY", &CyMap::plotY, "int (iIndex) - given the index of a plot, returns its Y coordinate")
+ 		.def("getGridWidth", &CyMap::getGridWidth, "int () - the width of the map, in plots")
+ 		.def("getGridHeight", &CyMap::getGridHeight, "int () - the height of the map, in plots")
++		// Horizons r19 V1 (round 16 Sun Room, INTERFACE_GROW 2)
++		.def("hzClearExtraSight", &CyMap::hzClearExtraSight, "int () - removes every persistent extra-sight flag; returns how many")
++		.def("hzNumExtraSight", &CyMap::hzNumExtraSight, "int () - the number of persistent extra-sight flags (plot, team)")
+ 
+ 		.def("getLandPlots", &CyMap::getLandPlots, "int () - total land plots")
+ 		.def("getOwnedPlots", &CyMap::getOwnedPlots, "int () - total owned plots")
+diff -ru c2cbuild18/Sources/CyPlot.cpp c2cbuild19b/Sources/CyPlot.cpp
+--- c2cbuild18/Sources/CyPlot.cpp	2026-12-01 21:44:33.415967000 -0800
++++ c2cbuild19b/Sources/CyPlot.cpp	2026-12-08 20:09:21.249176500 -0800
+@@ -792,6 +792,26 @@
+ 	if (m_pPlot) m_pPlot->changeInvisibleVisibilityCount((TeamTypes) iTeam, (InvisibleTypes) iInvisible, iChange);
+ }
+ 
++// Horizons r19 V1 (round 16 Sun Room, INTERFACE_GROW 2): A = the raw count (wiped at turn end / load / recalculation),
++// B = the persistent extra sight. Out-of-range arguments do nothing.
++void CyPlot::changeVisibilityCount(int iTeam, int iChange, int iSeeInvisible, bool bUpdatePlotGroups)
++{
++	if (m_pPlot && iTeam >= 0 && iTeam < MAX_TEAMS && iSeeInvisible >= -1 && iSeeInvisible < GC.getNumInvisibleInfos())
++	{
++		m_pPlot->changeVisibilityCount((TeamTypes) iTeam, iChange, (InvisibleTypes) iSeeInvisible, bUpdatePlotGroups);
++	}
++}
++
++bool CyPlot::hzSetExtraSight(int iTeam, bool bOn)
++{
++	return m_pPlot ? m_pPlot->hzSetExtraSight((TeamTypes) iTeam, bOn) : false;
++}
++
++bool CyPlot::hzHasExtraSight(int iTeam) const
++{
++	return m_pPlot ? m_pPlot->hzHasExtraSight((TeamTypes) iTeam) : false;
++}
++
+ python::list CyPlot::units() const
+ {
+ 	PROFILE_EXTRA_FUNC();
+diff -ru c2cbuild18/Sources/CyPlot.h c2cbuild19b/Sources/CyPlot.h
+--- c2cbuild18/Sources/CyPlot.h	2026-12-01 21:44:33.419967200 -0800
++++ c2cbuild19b/Sources/CyPlot.h	2026-12-08 20:09:21.255278600 -0800
+@@ -191,6 +191,10 @@
+ 	int getInvisibleVisibilityCount(int /*TeamTypes*/ eTeam, int /*InvisibleTypes*/ eInvisible) const;
+ 	bool isSpotterInSight(int /*TeamTypes*/ eTeam, int /*InvisibleTypes*/ eInvisible) const;
+ 	void changeInvisibleVisibilityCount(int iTeam, int iInvisible, int iChange);
++	// Horizons r19 V1 (round 16 Sun Room, INTERFACE_GROW 2)
++	void changeVisibilityCount(int iTeam, int iChange, int iSeeInvisible, bool bUpdatePlotGroups);
++	bool hzSetExtraSight(int iTeam, bool bOn);
++	bool hzHasExtraSight(int iTeam) const;
+ 
+ 	python::list units() const;
+ 	int getNumUnits() const;

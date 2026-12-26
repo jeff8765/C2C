@@ -1,0 +1,351 @@
+== SW
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+---- summary ----
+files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+new buildings: 0 (WW 0, NW 0, regular 0); events: 1; triggers: 1; text keys: 19
+other staged batches read for cross-batch references: 283 (148 Types, 21386 text keys)
+round 16 (round 11 base): judged against the installed game (R11-BASE, hz_refs_r16.json); no planned technology (round 16); batches SW; cut-off live column 170; 58 rules (validate_r11.py --rules)
+part A: ERRORS 0, WARNINGS 0
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+round 16 note: 1 base line(s) on the sunward hooks dropped (R16-HOOK)
+ERRORS: 0  WARNINGS: 0
+rc=0
+== SU
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+== XML\GameText\Modules\Horizons\Horizons_SU_CIV4GameText.xml
+  WARN  [TXT_KEY_HZ_SU_DIAL_HINT] unrecognised markup [-]
+  WARN  [TXT_KEY_HZ_SU_DIAL_HINT] unrecognised markup [+]
+
+---- summary ----
+files: 1  (TEXT x1)
+new buildings: 0 (WW 0, NW 0, regular 0); events: 0; triggers: 0; text keys: 38
+other staged batches read for cross-batch references: 283 (150 Types, 21367 text keys)
+round 16 (round 11 base): judged against the installed game (R11-BASE, hz_refs_r16.json); no planned technology (round 16); batches SU; cut-off live column 170; 58 rules (validate_r11.py --rules)
+part A: ERRORS 0, WARNINGS 2
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+ERRORS: 0  WARNINGS: 2
+rc=0
+== ST
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+---- summary ----
+files: 3  (BuildingArtInfo x1, BuildingInfo x1, TEXT x1)
+new buildings: 33 (WW 0, NW 0, regular 33); events: 0; triggers: 0; text keys: 99
+other staged batches read for cross-batch references: 283 (84 Types, 21306 text keys)
+round 16 (round 11 base): judged against the installed game (R11-BASE, hz_refs_r16.json); no planned technology (round 16); batches ST; cut-off live column 170; 58 rules (validate_r11.py --rules)
+R11-CUT exemption X2 BUILDING_HZ_SW_FIRST_FIELD (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_STAGE_1 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_STAGE_2 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_STAGE_3 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_STAGE_4 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_STAGE_5 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B1 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B2 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B4 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B8 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B16 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B32 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B64 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B128 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_I_B1 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_RECTENNA_B1 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_I_B2 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_RECTENNA_B2 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_I_B4 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_RECTENNA_B4 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_I_B8 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_RECTENNA_B8 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_I_B16 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_RECTENNA_B16 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_I_B32 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_RECTENNA_B32 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_M_B1 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_M_B2 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_M_B4 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_M_B8 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_M_B16 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_FEED_LEDGER (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_FEEDSTOCK (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+round 11 note: R11-SPACE BUILDING_HZ_SW_RECTENNA_B1 lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SW_RECTENNA_B2 lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SW_RECTENNA_B4 lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SW_RECTENNA_B8 lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SW_RECTENNA_B16 lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SW_RECTENNA_B32 lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SW_FEEDSTOCK lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+part A: ERRORS 0, WARNINGS 0
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+round 16 note: R16-MARK ST stages 33 marker / effect building(s)
+round 16 note: 78 base line(s) on markers dropped (no technology / no price: R16-MARK)
+ERRORS: 0  WARNINGS: 0
+rc=0
+== MF
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+---- summary ----
+files: 10  (BuildInfo x1, FeatureArtInfo x1, FeatureInfo x1, HintInfo x1, ImprovementInfo x1, NewConceptInfo x1, TEXT x1, UnitArtInfo x1, UnitInfo x2)
+new buildings: 0 (WW 0, NW 0, regular 0); events: 0; triggers: 0; text keys: 31
+natural wonders (features): 10; feature art defines: 10
+other staged batches read for cross-batch references: 283 (123 Types, 21374 text keys)
+round 16 (round 11 base): judged against the installed game (R11-BASE, hz_refs_r16.json); no planned technology (round 16); batches MF; cut-off live column 170; 58 rules (validate_r11.py --rules)
+R11-CUT exemption X5 UNIT_HZ_SWARM_RIGGER (zDepend_Horizons_MF_CIV4UnitInfos.xml): merge entry whose tags only link new round-11 Types (Builds)
+R11-CUT exemption X5 UNIT_HZ_ORBITAL_ASSEMBLY_SWARM (zDepend_Horizons_MF_CIV4UnitInfos.xml): merge entry whose tags only link new round-11 Types (Builds)
+R11-CUT exemption X5 UNIT_HZ_BELT_PROSPECTOR (zDepend_Horizons_MF_CIV4UnitInfos.xml): merge entry whose tags only link new round-11 Types (Builds)
+part A: ERRORS 0, WARNINGS 0
+
+== part B: tools/validate_r10_layers.py (C1-C4) on MF
+validate_r10: MF
+INFO  C2 CN: ARCHEOLOGICAL_SITE (dig) + FOSSIL_DIG_SITE (dig2): RARE, only where BONUS_ANCIENT_RELICS/flat, BONUS_ANCIENT_RELICS/hills, FEATURE_ARCOLOGY_RUINS/flat, FEATURE_ARCOLOGY_RUINS/hills  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: ARCHEOLOGICAL_SITE (dig) + HYDRO_DAM (waterpower): RARE, only where BONUS_ANCIENT_RELICS/flat, FEATURE_ARCOLOGY_RUINS/flat, FEATURE_CITY_RUINS/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: ARCHEOLOGICAL_SITE (dig) + HZ_WAYSIDE_SHRINE (shrine): RARE, only where BONUS_ANCIENT_RELICS/flat, BONUS_ANCIENT_RELICS/hills, FEATURE_ARCOLOGY_RUINS/flat, FEATURE_ARCOLOGY_RUINS/hills  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: ARCHEOLOGICAL_SITE (dig) + WATERMILL (waterpower): RARE, only where BONUS_ANCIENT_RELICS/flat, FEATURE_ARCOLOGY_RUINS/flat, FEATURE_CITY_RUINS/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: FOSSIL_DIG_SITE (dig2) + HYDRO_DAM (waterpower): RARE, only where BONUS_FOSSIL_BEDS/flat, FEATURE_TAR_PIT/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: FOSSIL_DIG_SITE (dig2) + HZ_WAYSIDE_SHRINE (shrine): RARE, only where BONUS_FOSSIL_BEDS/flat, BONUS_FOSSIL_BEDS/hills, FEATURE_TAR_PIT/flat, FEATURE_TAR_PIT/hills  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: FOSSIL_DIG_SITE (dig2) + WATERMILL (waterpower): RARE, only where BONUS_FOSSIL_BEDS/flat, FEATURE_TAR_PIT/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CW: GROUNDWATER_WELL (well) + HZ_QANAT (qanat): 12 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 CN: HYDRO_DAM (waterpower) + HZ_WAYSIDE_SHRINE (shrine): RARE, only where river/fresh water/flat  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + HZ_WAYSIDE_INN (inn): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + RADAR_TOWER (lookout): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + STEEL_WATCHTOWER (lookout): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + STONE_WATCHTOWER (lookout): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + WOODEN_WATCHTOWER (lookout): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 CE: HZ_APIARY (apiary) + HZ_PROPELLANT_DEPOT (depot): RARE, only where FEATURE_BAMBOO/flat, FEATURE_FOREST/flat, FEATURE_FOREST_ANCIENT/flat, FEATURE_JUNGLE/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CE: HZ_APIARY (apiary) + HZ_SEISMIC_SURVEY (prospect): 14 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_BROADCAST_MAST (broadcast) + RADAR_TOWER (lookout): 17 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_BROADCAST_MAST (broadcast) + STEEL_WATCHTOWER (lookout): 17 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_BROADCAST_MAST (broadcast) + STONE_WATCHTOWER (lookout): 17 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_BROADCAST_MAST (broadcast) + WOODEN_WATCHTOWER (lookout): 17 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 CE: HZ_CARBON_CAPTURE (capture) + HZ_PUMPJACK (prospect): RARE, only where BONUS_NATURAL_GAS/flat, BONUS_NATURAL_GAS/hills, BONUS_OIL/flat, BONUS_OIL/hills  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CW: HZ_CENTRE_PIVOT (pivot) + HZ_QANAT (qanat): 4 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 CE: HZ_PROPELLANT_DEPOT (depot) + HZ_PUMPJACK (prospect): RARE, only where BONUS_NATURAL_GAS/flat, BONUS_OIL/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: HZ_WAYSIDE_SHRINE (shrine) + WATERMILL (waterpower): RARE, only where river/fresh water/flat  (accepted in plan section 2)
+INFO  C4 BUILD_HZ_SW_LAY_FIELD builds IMPROVEMENT_HZ_SW_FIELD_SITE: a new improvement of a round-11 batch, not in CONTENT_R10.tsv (round 10's table) - not judged here
+INFO  C4 BUILD_HZ_SW_OPEN_QUARRY builds IMPROVEMENT_HZ_SW_QUARRY_SITE: a new improvement of a round-11 batch, not in CONTENT_R10.tsv (round 10's table) - not judged here
+WARN  C2 CW: GROUNDWATER_WELL (well) + HZ_CENTRE_PIVOT (pivot): 2 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_BROADCAST_MAST (broadcast) + HZ_WAYSIDE_INN (inn): 17 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 CE: HZ_CARBON_CAPTURE (capture) + HZ_SEISMIC_SURVEY (prospect): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_WAYSIDE_INN (inn) + RADAR_TOWER (lookout): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_WAYSIDE_INN (inn) + STEEL_WATCHTOWER (lookout): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_WAYSIDE_INN (inn) + STONE_WATCHTOWER (lookout): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_WAYSIDE_INN (inn) + WOODEN_WATCHTOWER (lookout): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+complementary Types in the model: 45 (0 staged as new); legal same-home pairs: 31 (14 accepted in plan section 2)
+ERRORS: 0, WARNINGS: 7
+
+== part C: R11-ART (primary improvements, art defines copied from a live donor) on MF
+  ok    [IMPROVEMENT_HZ_SW_FIELD_SITE] uses the live art define ART_DEF_IMPROVEMENT_TERRAFORM_GRASS itself
+  ok    [IMPROVEMENT_HZ_SW_QUARRY_SITE] uses the live art define ART_DEF_IMPROVEMENT_TERRAFORM_GRASS itself
+part C (R11-ART): ERRORS 0
+
+== part C: R10-K1 the KFM rule of decision 40 (the plot-art file generated now, the art-define overrides applied)
+plot-art file generated from Assets/XML/Buildings/CIV4PlotLSystem.xml.pre-horizons.bak (sha256 e18e3b563e17): 1060044 bytes, 45 complementary Types drawn, 0 skipped; 42 models named
+art-define overrides: 5 from C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r10\engine\gfx\artdefine_overrides.tsv
+part C: 45 ArtRefs checked, ERRORS 0
+part C (R16-ART): 38 model reference(s) of round-16 art defines checked
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+round 16 note: R16-OVR MF merge entry UNIT_HZ_SWARM_RIGGER: tags Type Builds FormationType
+round 16 note: R16-OVR MF merge entry UNIT_HZ_ORBITAL_ASSEMBLY_SWARM: tags Type Builds FormationType
+round 16 note: R16-OVR MF merge entry UNIT_HZ_BELT_PROSPECTOR: tags Type Builds FormationType
+round 16 note: 127 natural-wonder line(s) on plain round-16 features dropped (R16-FEAT)
+round 16 note: 2 impassable-terrain line(s) dropped: the feature carries bImpassable (R16-IMPASS)
+round 16 note: 8 repeated FeatureVariety line(s) dropped (R16-REPEAT)
+ERRORS: 0  WARNINGS: 7
+rc=0
+== DY
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+---- summary ----
+files: 4  (BuildingInfo x2, TEXT x1, TechInfo x1)
+new buildings: 1 (WW 0, NW 0, regular 1); events: 0; triggers: 0; text keys: 3
+other staged batches read for cross-batch references: 283 (149 Types, 21402 text keys)
+round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 1
+round 7: techweave.py verify: ok (exit 0)
+round 7 note: 224 round-11 technologies from content\r11\TECH_PLAN_R11.tsv
+round 7 note: 112 round-14 technologies from content/r14/TECH_PLAN_R14.tsv
+round 7 note: 9 round-15 technologies from content/r15/TECH_PLAN_R15.tsv
+round 7 note: round 8: 175 technologies from TECH_PLAN_R8.tsv (cost_col; pos = cost_col + 0.5)
+round 7 note: techweave.py verify: verify: 55 checks, 0 FAILED - the emitted files encode the plan, and revert gives back the original bytes
+round 16 (round 11 base): judged against the installed game (R11-BASE, hz_refs_r16.json); no planned technology (round 16); batches DY; cut-off live column 170; 58 rules (validate_r11.py --rules)
+R11-CUT exemption X2 BUILDING_HZ_SW_KEYSTONE (Horizons_DY_CIV4BuildingInfos.xml): iCost -1: event-only building
+part A: ERRORS 0, WARNINGS 0
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+round 16 note: R16-MARK DY stages 1 marker / effect building(s)
+round 16 note: R16-OVR DY BUILDING_DYSON_SWARM_COORDINATOR in zDepend_Horizons_DY_CIV4BuildingInfos.xml: iCost=80000
+round 16 note: R16-OVR DY TECH_KARDASHEV_ASCENSION in zDepend_Horizons_DY_CIV4TechInfos.xml: iCost=650000
+round 16 note: 1 base line(s) on markers dropped (no technology / no price: R16-MARK)
+round 16 note: 3 base line(s) on restated live entries dropped (R16-OVR judges them)
+ERRORS: 0  WARNINGS: 0
+rc=0
+== SF
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+---- summary ----
+files: 3  (EventInfo x1, EventTriggerInfo x1, TEXT x1)
+new buildings: 0 (WW 0, NW 0, regular 0); events: 36; triggers: 18; text keys: 54
+other staged batches read for cross-batch references: 283 (96 Types, 21351 text keys)
+round 16 (round 11 base): judged against the installed game (R11-BASE, hz_refs_r16.json); no planned technology (round 16); batches SF; cut-off live column 170; 58 rules (validate_r11.py --rules)
+part A: ERRORS 0, WARNINGS 0
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+round 16 note: 17 base line(s) on the sunward hooks dropped (R16-HOOK)
+round 16 note: 13 trigger(s) exempt from the cut-off by their round-16 buildings (R16-GATE)
+ERRORS: 0  WARNINGS: 0
+rc=0
+== all six
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+== SU\XML\GameText\Modules\Horizons\Horizons_SU_CIV4GameText.xml
+  WARN  [TXT_KEY_HZ_SU_DIAL_HINT] unrecognised markup [-]
+  WARN  [TXT_KEY_HZ_SU_DIAL_HINT] unrecognised markup [+]
+
+---- summary ----
+files: 24  (BuildInfo x1, BuildingArtInfo x1, BuildingInfo x3, EventInfo x2, EventTriggerInfo x2, FeatureArtInfo x1, FeatureInfo x1, HintInfo x1, ImprovementInfo x1, NewConceptInfo x1, TEXT x6, TechInfo x1, UnitArtInfo x1, UnitInfo x2)
+new buildings: 34 (WW 0, NW 0, regular 34); events: 37; triggers: 19; text keys: 244
+natural wonders (features): 10; feature art defines: 10
+other staged batches read for cross-batch references: 278 (0 Types, 21161 text keys)
+round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 1
+round 7: techweave.py verify: ok (exit 0)
+round 7 note: 224 round-11 technologies from content\r11\TECH_PLAN_R11.tsv
+round 7 note: 112 round-14 technologies from content/r14/TECH_PLAN_R14.tsv
+round 7 note: 9 round-15 technologies from content/r15/TECH_PLAN_R15.tsv
+round 7 note: round 8: 175 technologies from TECH_PLAN_R8.tsv (cost_col; pos = cost_col + 0.5)
+round 7 note: techweave.py verify: verify: 55 checks, 0 FAILED - the emitted files encode the plan, and revert gives back the original bytes
+round 16 (round 11 base): judged against the installed game (R11-BASE, hz_refs_r16.json); no planned technology (round 16); batches SW SU ST MF DY SF; cut-off live column 170; 58 rules (validate_r11.py --rules)
+R11-CUT exemption X2 BUILDING_HZ_SW_FIRST_FIELD (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_STAGE_1 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_STAGE_2 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_STAGE_3 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_STAGE_4 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_STAGE_5 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B1 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B2 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B4 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B8 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B16 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B32 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B64 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_R_B128 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_I_B1 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_RECTENNA_B1 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_I_B2 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_RECTENNA_B2 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_I_B4 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_RECTENNA_B4 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_I_B8 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_RECTENNA_B8 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_I_B16 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_RECTENNA_B16 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_I_B32 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_RECTENNA_B32 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_M_B1 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_M_B2 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_M_B4 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_M_B8 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_BEAM_M_B16 (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_FEED_LEDGER (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_SW_FEEDSTOCK (Horizons_ST_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X5 UNIT_HZ_SWARM_RIGGER (zDepend_Horizons_MF_CIV4UnitInfos.xml): merge entry whose tags only link new round-11 Types (Builds)
+R11-CUT exemption X5 UNIT_HZ_ORBITAL_ASSEMBLY_SWARM (zDepend_Horizons_MF_CIV4UnitInfos.xml): merge entry whose tags only link new round-11 Types (Builds)
+R11-CUT exemption X5 UNIT_HZ_BELT_PROSPECTOR (zDepend_Horizons_MF_CIV4UnitInfos.xml): merge entry whose tags only link new round-11 Types (Builds)
+R11-CUT exemption X2 BUILDING_HZ_SW_KEYSTONE (Horizons_DY_CIV4BuildingInfos.xml): iCost -1: event-only building
+round 11 note: R11-SPACE BUILDING_HZ_SW_RECTENNA_B1 lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SW_RECTENNA_B2 lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SW_RECTENNA_B4 lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SW_RECTENNA_B8 lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SW_RECTENNA_B16 lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SW_RECTENNA_B32 lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SW_FEEDSTOCK lists the named world(s) LUNAR, MARTIAN, VENUSIAN, JOVIAN, TITANIC (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+part A: ERRORS 0, WARNINGS 2
+
+== part B: tools/validate_r10_layers.py (C1-C4) on MF
+validate_r10: MF
+INFO  C2 CN: ARCHEOLOGICAL_SITE (dig) + FOSSIL_DIG_SITE (dig2): RARE, only where BONUS_ANCIENT_RELICS/flat, BONUS_ANCIENT_RELICS/hills, FEATURE_ARCOLOGY_RUINS/flat, FEATURE_ARCOLOGY_RUINS/hills  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: ARCHEOLOGICAL_SITE (dig) + HYDRO_DAM (waterpower): RARE, only where BONUS_ANCIENT_RELICS/flat, FEATURE_ARCOLOGY_RUINS/flat, FEATURE_CITY_RUINS/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: ARCHEOLOGICAL_SITE (dig) + HZ_WAYSIDE_SHRINE (shrine): RARE, only where BONUS_ANCIENT_RELICS/flat, BONUS_ANCIENT_RELICS/hills, FEATURE_ARCOLOGY_RUINS/flat, FEATURE_ARCOLOGY_RUINS/hills  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: ARCHEOLOGICAL_SITE (dig) + WATERMILL (waterpower): RARE, only where BONUS_ANCIENT_RELICS/flat, FEATURE_ARCOLOGY_RUINS/flat, FEATURE_CITY_RUINS/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: FOSSIL_DIG_SITE (dig2) + HYDRO_DAM (waterpower): RARE, only where BONUS_FOSSIL_BEDS/flat, FEATURE_TAR_PIT/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: FOSSIL_DIG_SITE (dig2) + HZ_WAYSIDE_SHRINE (shrine): RARE, only where BONUS_FOSSIL_BEDS/flat, BONUS_FOSSIL_BEDS/hills, FEATURE_TAR_PIT/flat, FEATURE_TAR_PIT/hills  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: FOSSIL_DIG_SITE (dig2) + WATERMILL (waterpower): RARE, only where BONUS_FOSSIL_BEDS/flat, FEATURE_TAR_PIT/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CW: GROUNDWATER_WELL (well) + HZ_QANAT (qanat): 12 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 CN: HYDRO_DAM (waterpower) + HZ_WAYSIDE_SHRINE (shrine): RARE, only where river/fresh water/flat  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + HZ_WAYSIDE_INN (inn): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + RADAR_TOWER (lookout): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + STEEL_WATCHTOWER (lookout): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + STONE_WATCHTOWER (lookout): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_AIRBORNE_WIND (airwind) + WOODEN_WATCHTOWER (lookout): 34 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 CE: HZ_APIARY (apiary) + HZ_PROPELLANT_DEPOT (depot): RARE, only where FEATURE_BAMBOO/flat, FEATURE_FOREST/flat, FEATURE_FOREST_ANCIENT/flat, FEATURE_JUNGLE/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CE: HZ_APIARY (apiary) + HZ_SEISMIC_SURVEY (prospect): 14 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_BROADCAST_MAST (broadcast) + RADAR_TOWER (lookout): 17 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_BROADCAST_MAST (broadcast) + STEEL_WATCHTOWER (lookout): 17 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_BROADCAST_MAST (broadcast) + STONE_WATCHTOWER (lookout): 17 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 NW: HZ_BROADCAST_MAST (broadcast) + WOODEN_WATCHTOWER (lookout): 17 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 CE: HZ_CARBON_CAPTURE (capture) + HZ_PUMPJACK (prospect): RARE, only where BONUS_NATURAL_GAS/flat, BONUS_NATURAL_GAS/hills, BONUS_OIL/flat, BONUS_OIL/hills  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CW: HZ_CENTRE_PIVOT (pivot) + HZ_QANAT (qanat): 4 kinds of plain plot  (accepted in plan section 2)
+INFO  C2 CE: HZ_PROPELLANT_DEPOT (depot) + HZ_PUMPJACK (prospect): RARE, only where BONUS_NATURAL_GAS/flat, BONUS_OIL/flat  (not in plan section 2's list; needs a feature / resource / river, so uncommon)
+INFO  C2 CN: HZ_WAYSIDE_SHRINE (shrine) + WATERMILL (waterpower): RARE, only where river/fresh water/flat  (accepted in plan section 2)
+INFO  C4 BUILD_HZ_SW_LAY_FIELD builds IMPROVEMENT_HZ_SW_FIELD_SITE: a new improvement of a round-11 batch, not in CONTENT_R10.tsv (round 10's table) - not judged here
+INFO  C4 BUILD_HZ_SW_OPEN_QUARRY builds IMPROVEMENT_HZ_SW_QUARRY_SITE: a new improvement of a round-11 batch, not in CONTENT_R10.tsv (round 10's table) - not judged here
+WARN  C2 CW: GROUNDWATER_WELL (well) + HZ_CENTRE_PIVOT (pivot): 2 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_BROADCAST_MAST (broadcast) + HZ_WAYSIDE_INN (inn): 17 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 CE: HZ_CARBON_CAPTURE (capture) + HZ_SEISMIC_SURVEY (prospect): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_WAYSIDE_INN (inn) + RADAR_TOWER (lookout): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_WAYSIDE_INN (inn) + STEEL_WATCHTOWER (lookout): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_WAYSIDE_INN (inn) + STONE_WATCHTOWER (lookout): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+WARN  C2 NW: HZ_WAYSIDE_INN (inn) + WOODEN_WATCHTOWER (lookout): 34 kinds of plain plot  (NOT in plan section 2's accepted list)
+complementary Types in the model: 45 (0 staged as new); legal same-home pairs: 31 (14 accepted in plan section 2)
+ERRORS: 0, WARNINGS: 7
+
+== part C: R11-ART (primary improvements, art defines copied from a live donor) on MF
+  ok    [IMPROVEMENT_HZ_SW_FIELD_SITE] uses the live art define ART_DEF_IMPROVEMENT_TERRAFORM_GRASS itself
+  ok    [IMPROVEMENT_HZ_SW_QUARRY_SITE] uses the live art define ART_DEF_IMPROVEMENT_TERRAFORM_GRASS itself
+part C (R11-ART): ERRORS 0
+
+== part C: R10-K1 the KFM rule of decision 40 (the plot-art file generated now, the art-define overrides applied)
+plot-art file generated from Assets/XML/Buildings/CIV4PlotLSystem.xml.pre-horizons.bak (sha256 e18e3b563e17): 1060044 bytes, 45 complementary Types drawn, 0 skipped; 42 models named
+art-define overrides: 5 from C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r10\engine\gfx\artdefine_overrides.tsv
+part C: 45 ArtRefs checked, ERRORS 0
+part C (R16-ART): 38 model reference(s) of round-16 art defines checked
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+round 16 note: R16-MARK ST stages 33 marker / effect building(s)
+round 16 note: R16-OVR MF merge entry UNIT_HZ_SWARM_RIGGER: tags Type Builds FormationType
+round 16 note: R16-OVR MF merge entry UNIT_HZ_ORBITAL_ASSEMBLY_SWARM: tags Type Builds FormationType
+round 16 note: R16-OVR MF merge entry UNIT_HZ_BELT_PROSPECTOR: tags Type Builds FormationType
+round 16 note: R16-MARK DY stages 1 marker / effect building(s)
+round 16 note: R16-OVR DY BUILDING_DYSON_SWARM_COORDINATOR in zDepend_Horizons_DY_CIV4BuildingInfos.xml: iCost=80000
+round 16 note: R16-OVR DY TECH_KARDASHEV_ASCENSION in zDepend_Horizons_DY_CIV4TechInfos.xml: iCost=650000
+round 16 note: 79 base line(s) on markers dropped (no technology / no price: R16-MARK)
+round 16 note: 3 base line(s) on restated live entries dropped (R16-OVR judges them)
+round 16 note: 18 base line(s) on the sunward hooks dropped (R16-HOOK)
+round 16 note: 127 natural-wonder line(s) on plain round-16 features dropped (R16-FEAT)
+round 16 note: 2 impassable-terrain line(s) dropped: the feature carries bImpassable (R16-IMPASS)
+round 16 note: 8 repeated FeatureVariety line(s) dropped (R16-REPEAT)
+round 16 note: 13 trigger(s) exempt from the cut-off by their round-16 buildings (R16-GATE)
+ERRORS: 0  WARNINGS: 9
+rc=0

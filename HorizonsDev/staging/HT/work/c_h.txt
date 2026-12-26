@@ -1,0 +1,54 @@
+
+# NAVAL_ACADEMY [REG x55 NAVAL_TACTICS cost 475 live=True EARTH] Regular
+  Advisor=MILITARY ; PrereqTech=T_NAVAL_TACTICS ; bWater=1 ; PrereqInCityBuildings=(UNIVERSITY) ; CommerceChanges=(0 0 3) ; DomainFreeExperiences=((D_SEA 3)) ; FreePromoTypes=((PR_NAVIGATION1)) ; iAsset=6 ; iPower=6 ; 
+  Flavors=((F_MILITARY 10)) ; iConquestProb=33 ; PropertyManipulators=(( P_EDUCATION 15)) ; costmods=3/0/1/1 ; 
+
+# MANUFACTURING_DISTRICT [REG x93 RAPID_PROTOTYPING cost 2405 live=True EARTH] Regular
+  Advisor=SCIENCE ; PrereqTech=T_RAPID_PROTOTYPING ; CommerceChanges=(175 5 90) ; YieldChanges=(0 25) ; PrereqInCityBuildings=(MANUFACTURING_PLANT) ; 
+  ExtraFreeBonuses=((B_BARRELS 1) (B_BASKETS 1) (B_BEADS 1) (B_BICYCLES 1) (B_BOOKS 1) (B_CANDLES 1) (B_FIRECRACKERS 1) (B_FURNITURE 1) (B_GLASSWARE 1) (B_JEWELRY 1) (B_LACQUERWARE 1) (B_MASKS 1) (B_NEWSPAPERS 1) (B_PENCILS 1) (B_PHONOGRAPHS 1) (B_PORCELAIN 1) (B_POTTERY 1) (B_ROPE 1) (B_SADDLES 1) (B_SAILS 1) (B_SCULPTURES 1) (B_SKIS 1) (B_TERRACOTTA 1) (B_TIRES 1) (B_TOYS 1) (B_TYPEWRITERS 1) (B_WATER_BOTTLES 1)) ; 
+  SpecialistCounts=((SP_ARTIST 1) (SP_ENGINEER 2)) ; BonusHappinessChanges=((B_DYE 5)) ; 
+  BonusCommercePercentChanges=((B_BREAD (100)) (B_AMBER (100)) (B_BAMBOO (100)) (B_BEADS (100)) (B_BRASS_WARES (100)) (B_CHEMICALS (100)) (B_CLAM (100)) (B_COPPER_INGOTS (100)) (B_COPPER_WARES (100)) (B_DYE (500 0 200)) (B_ELECTRUM_WARES (100)) (B_FEATHERS (100)) (B_GEMSTONE (200)) (B_GOLD_WARES (100)) (B_IVORY (200)) (B_JADE (100)) (B_LEAD_INGOTS (200)) (B_PEARLS (200)) (B_PLASTIC (200)) (B_PLATINUM_WARES (100)) (B_POTASH (100)) (B_PRIME_TIMBER (300)) (B_RUBBER (100)) (B_SILVER_WARES (100)) (B_TIN_INGOTS (100)) (B_TIN_WARES (100)) (B_WOOD (100))) ; 
+  iHappiness=2 ; Properties=((P_FLAMMABILITY 5)) ; PropertyManipulators=(( P_AIR_POLLUTION 10) ( P_EDUCATION 6)) ; costmods=3/0/1/2 ; 
+
+# MATERIALS_CONGLOMERATE [REG x102 MEGACORPORATIONS cost 3525 live=True EARTH] Regular
+  Advisor=SCIENCE ; PrereqTech=T_MEGACORPORATIONS ; CommerceChanges=(100) ; YieldChanges=(0 15 5) ; TerrainYieldChanges=((TR_SALT_FLATS (0 0 2))) ; PrereqInCityBuildings=(MANUFACTURING_DISTRICT) ; iHappiness=3 ; 
+  ExtraFreeBonuses=((B_CARBON_FIBER 1) (B_CERMET 1) (B_ECSTASY 1) (B_FERTILIZERS 1) (B_FIBERGLASS 1) (B_KEVLAR 1) (B_LSD 1) (B_METHAMPHETAMINE 1) (B_NYLON 1) (B_PLASTIC 1) (B_SALT 1) (B_SYNTHETIC_RUBBER 1) (B_VULCANIZED_RUBBER 1)) ; 
+  BonusHappinessChanges=((B_DYE 3)) ; BonusCommercePercentChanges=((B_POTASH (100))) ; costmods=1/1/1/1 ; 
+
+# HYPERMARKET [REG x103 PLASTIC_ELECTRONICS cost 3665 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_PLASTIC_ELECTRONICS ; PrereqInCityBuildings=(SHOPPING_DISTRICT) ; iTradeRoutes=1 ; iTradeRouteModifier=7 ; CommerceChanges=(150 5 50 1) ; CommerceModifiers=(2 1 1 1) ; YieldChanges=(6 15) ; 
+  BonusHappinessChanges=((B_TOBACCO 1) (B_DYE 1) (B_HATS 1) (B_SHOES 1)) ; BonusHealthChanges=((B_SALT 1)) ; 
+  BonusYieldChanges=((B_CLAM (1)) (B_CRAB (1)) (B_FISH (1)) (B_LOBSTER (1)) (B_PEARLS (1)) (B_SHRIMP (1)) (B_WHALE (1))) ; 
+  BonusCommercePercentChanges=((B_TIRES (100)) (B_BICYCLES (100)) (B_JEWELRY (500)) (B_PERFUME (100)) (B_CLOTHING (500)) (B_SHOES (600)) (B_HATS (600)) (B_TOYS (500)) (B_BOOKS (100)) (B_GLASSWARE (100)) (B_POTTERY (100)) (B_SCULPTURES (100)) (B_BASKETS (100)) (B_FRUIT (200)) (B_VEGETABLES (200)) (B_NUTS (200)) (B_BERRIES (200)) (B_FLOWERS (300)) (B_RAW_FISH (100)) (B_RAW_MEAT (100)) (B_SHELLFISH (100)) (B_BREAD (100)) (B_EGGS (100)) (B_CHEESE (200)) (B_HONEY (100)) (B_ALCOHOL (100)) (B_OLIVE_OIL (300)) (B_LACQUERWARE (100)) (B_DRIED_FRUIT (100)) (B_DRIED_FISH (100)) (B_DRIED_MEAT (100)) (B_LARD (100)) (B_CANDY (100)) (B_ENERGY_DRINK (100)) (B_SODA_POP (100)) (B_POTATO_CHIPS (100)) (B_NUTELLA (100)) (B_SPONGES (100)) (B_REFRIGERATORS (300)) (B_MICROWAVE_OVENS (300)) (B_TELEVISIONS (100)) (B_CARPETS (100)) (B_CANDLES (100)) (B_POWER_TOOLS (100)) (B_SERVICE_BOTS (100)) (B_SOYLENT_GREEN (100)) (B_DISHWASHERS (300)) (B_VACUUM_CLEANERS (300)) (B_WASHER_DRYER (300)) (B_BLENDER (300)) (B_CANNED_FOOD (100)) (B_CALCULATORS (300)) (B_RADIOS (300)) (B_PENCILS (200)) (B_TYPEWRITERS (100)) (B_PHONOGRAPHS (300)) (B_THEREMIN (100)) (B_BEADS (100)) (B_COMPUTERS (200)) (B_DISKETTES (100)) (B_FIREARMS (100)) (B_INCENSE (100)) (B_MASKS (200)) (B_MILK (100)) (B_OSTRICH_FEATHERS (100)) (B_PARTS (100)) (B_ROPE (100)) (B_SKIS (100)) (B_VIDEO_GAMES (100)) (B_WAX (200)) (B_CHARCOAL (100)) (B_CLAY (100)) (B_DRUGS (100)) (B_GRAINS (100)) (B_GRAPHITE (100)) (B_SEASONING (100)) (B_QUANTUM_DOTS (200)) (B_AMBER (100)) (B_DIAMOND (100)) (B_DYE (200)) (B_GEODE (100)) (B_GOLD_INGOTS (100)) (B_JADE (100)) (B_RUBIES (200)) (B_SAPPHIRES (100)) (B_SILVER_INGOTS (100)) (B_TURQUOISE (100)) (B_BRASS_WARES (100)) (B_BRONZE_WARES (100)) (B_COPPER_WARES (100)) (B_ELECTRUM_WARES (100)) (B_GOLD_WARES (100)) (B_PLATINUM_WARES (100)) (B_SILVER_WARES (100))) ; 
+  iHealth=10 ; iHappiness=21 ; SpecialistCounts=((SP_MERCHANT 5) (SP_ARTIST 1)) ; iDCMAirbombMission=2 ; iAsset=6 ; Flavors=((F_GROWTH 10)) ; iConquestProb=75 ; HealUnitCombatTypes=((UC_HEALS_AS_MECHANICAL 8)) ; 
+  PropertyManipulators=(( P_DISEASE -5) ( P_EDUCATION 30)) ; costmods=1/1/1/1 ; 
+
+# OCEAN_ADMINISTRATION [REG x115 ABYSS_COLONIZATION cost 5905 live=True EARTH] Regular
+  Advisor=SCIENCE ; PrereqTech=T_ABYSS_COLONIZATION ; PrereqInCityBuildings=(OCEAN_ARCOLOGY) ; bWater=1 ; iTradeRoutes=4 ; iTradeRouteModifier=25 ; iForeignTradeRouteModifier=25 ; iHealth=3 ; iHappiness=1 ; iDefense=5 ; 
+  PlotYieldChanges=((PLOT_OCEAN (3 5 1))) ; TerrainYieldChanges=((TR_COAST (5 0 5)) (TR_COAST_POLAR (5 0 5)) (TR_COAST_TROPICAL (5 0 5)) (TR_LAKE_SHORE (5))) ; YieldChanges=(0 0 5) ; CommerceChanges=(10 0 5) ; 
+  HealUnitCombatTypes=((UC_HEALS_AS_NAVAL 5)) ; 
+  BonusCommercePercentChanges=((B_SILK (100)) (B_ALCOHOL (100)) (B_AUTOMOBILES (100)) (B_COMPUTERS (100)) (B_DRUGS (100)) (B_FIREARMS (100)) (B_FUR (100)) (B_IVORY (100)) (B_WHALE_OIL (100)) (B_CARBYNE (100))) ; 
+  costmods=1/1/1/1 ; 
+
+# AEROSPACE_COMPLEX [REG x108 ORBITAL_FLIGHT cost 4485 live=True EARTH] Regular
+  Advisor=MILITARY ; PrereqTech=T_ORBITAL_FLIGHT ; Bonus=B_AIRCRAFT ; PrereqBonuses=(B_NANOTUBES) ; ConstructCondition=(((GOM_BONUS B_FURNITURE) (GOM_BONUS B_COMPUTERS))) ; iHappiness=4 ; CommerceChanges=(5 0 5) ; 
+  UnitCombatFreeExperiences=((UC_HELICOPTER 5)) ; DomainFreeExperiences=((D_AIR 5)) ; DomainProductionModifiers=((D_AIR 10)) ; HealUnitCombatTypes=((UC_HEALS_AS_AIRCRAFT 9) (UC_HEALS_AS_SPACECRAFT 8)) ; 
+  iDCMAirbombMission=2 ; iAirlift=2 ; iAirModifier=-20 ; iAirUnitCapacity=8 ; iAsset=5 ; iPower=4 ; Flavors=((F_MILITARY 10)) ; Properties=((P_FLAMMABILITY 20)) ; costmods=2/1/2/2 ; 
+
+# LUNAR_LAUNCH_SITE [REG x101 LUNAR_COLONIZATION cost 800 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; Bonus=B_CEMENT ; iHurryCostModifier=10000 ; iConquestProb=70 ; CommerceChanges=(-100) ; TechCommerceChanges=((T_LUNAR_TRADE (10000))) ; 
+  PrereqInCityBuildings=(LUNAR_ROCK_QUARRY) ; Flavors=((F_GOLD 10)) ; bPrereqPower=1 ; 
+
+# FACTORY_MICROCHIPS [REG x79 SEMICONDUCTORS cost 1280 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_SEMICONDUCTORS ; ObsoleteTech=T_NANOELECTRONICS ; ReplacementBuildings=(ELECTRONICS_MANUFACTURING_DISTRICT) ; ObsoletesToBuilding=ELECTRONICS_MANUFACTURING_DISTRICT ; 
+  BonusYieldChanges=((B_CERMET (0 1))) ; Bonus=B_SAND ; PrereqBonuses=(B_COPPER_WARES) ; PrereqInCityBuildings=(MANUFACTURING_PLANT) ; iHealth=-1 ; CommerceChanges=(3 1) ; ExtraFreeBonuses=((B_MICROCHIPS 1)) ; 
+  iHurryCostModifier=100 ; Properties=((P_FLAMMABILITY 5)) ; PropertyManipulators=(( P_AIR_POLLUTION 5) ( P_WATER_POLLUTION 5)) ; costmods=3/0/1/2 ; 
+
+# STOCK_MARKET [REG x55 STOCK_BROKERING cost 475 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_STOCK_BROKERING ; PrereqInCityBuildings=(BANK) ; CommerceModifiers=(1) ; iDCMAirbombMission=2 ; iAsset=5 ; Flavors=((F_GOLD 10)) ; iConquestProb=75 ; PropertyManipulators=(( P_CRIME 5)) ; 
+  costmods=3/0/1/2 ; 
+
+# INSURANCE_OFFICE [REG x38 INSURANCE cost 261 live=True EARTH] Regular
+  Advisor=ECONOMY ; PrereqTech=T_INSURANCE ; ObsoleteTech=T_CYBERSOCIAL_INTEGRATION ; ReplacementBuildings=(BLOCKCHAIN_FINANCIAL_SERVICES) ; ObsoletesToBuilding=BLOCKCHAIN_FINANCIAL_SERVICES ; 
+  PrereqOrBuildings=(MODERN_OFFICES TRADING_POST SHOPPING_DISTRICT) ; CommerceChanges=(5) ; iDCMAirbombMission=2 ; iAsset=5 ; Flavors=((F_GOLD 10)) ; iConquestProb=75 ; PropertyManipulators=(( P_CRIME 3)) ; 
+  costmods=1/1/1/2 ; 

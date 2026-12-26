@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, batch RQ: unit art defines. Model, animation and shadow are live donors'; only Type, Button and (where noted) fScale are new -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- Stratospheric Balloon: clone of ART_DEF_UNIT_BALLOON (model Art/Units/planes/early_balloon/Baloon.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_STRATOSPHERIC_BALLOON</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_stratospheric_balloon.dds</Button>
+			<fScale>0.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/planes/early_balloon/Baloon.nif</NIF>
+			<KFM>Art/Units/planes/early_balloon/Baloon.kfm</KFM>
+			<SHADERNIF>Art/Units/planes/early_balloon/Baloon.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/BearShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.65</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fBankRate>0.35</fBankRate>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<PatrolSound>AS3D_UN_FIGHTER_PATROL</PatrolSound>
+			<SelectionSound>AS3D_UN_FIGHTER_COMMAND_PATROL</SelectionSound>
+			<ActionSound>AS3D_UN_FIGHTER_COMMAND_PATROL</ActionSound>
+		</UnitArtInfo>
+		<!-- Research Submersible: clone of ART_DEF_UNIT_SUBMARINE (model Art/Units/Submarine/Submarine.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_RESEARCH_SUBMERSIBLE</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_research_submersible.dds</Button>
+			<fScale>0.4</fScale>
+			<fInterfaceScale>1.3</fInterfaceScale>
+			<NIF>Art/Units/Submarine/Submarine.nif</NIF>
+			<KFM>Art/Units/Submarine/Submarine.kfm</KFM>
+			<SHADERNIF>Art/Units/Submarine/Submarine_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/BattleshipShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.001</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.55</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>.2</fBankRate>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_SUBMARINE</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_SUBMARINE</AudioRunTypeEnd>
+			</AudioRunSounds>
+			<SelectionSound>AS3D_UN_SUBMARINE_FORT</SelectionSound>
+			<ActionSound>AS3D_UN_SUBMARINE_FORT</ActionSound>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

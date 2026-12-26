@@ -1,0 +1,14 @@
+===== TR
+-- gen rc=0
+   wrote XML\GameText\Modules\Horizons\Horizons_TR_CIV4GameText.xml 37283
+   wrote art_TR.tsv 17367
+   wrote glyphs_TR.tsv 1357
+   wrote _work\sim\cand_TR.json 8492
+-- verify rc=0
+   checked: 17 resources, 17 art defines, 13 improvement merge entries, 22 buildings
+   verify_tr: ERRORS 0  WARNINGS 0
+-- validate rc=0
+   new buildings: 22 (WW 2, NW 0, regular 20); events: 0; triggers: 0; text keys: 100
+   other staged batches read for cross-batch references: 77 (2766 Types, 6958 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

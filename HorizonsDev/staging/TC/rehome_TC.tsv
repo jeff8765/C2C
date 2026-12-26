@@ -1,0 +1,4 @@
+type	kind	old_tech	new_tech	why
+BUILDING_EL_CAMINO_DE_SANTIAGO	building	TECH_THEOLOGY	TECH_HZ_PILGRIMAGE	The Way of Saint James IS a pilgrim road, the subject of Pilgrimage. rehome_check.py: column 42 -> 44, LATER by 2, stranded nothing; VERDICT: SAFE-LATER. iCost 1800 stays (set for column 42).
+BUILDING_GLOBAL_POSITIONING_SYSTEM	building	TECH_COMMUNICATION_NETWORKS	TECH_HZ_SATELLITE_NAVIGATION	GPS IS satellite navigation (its own pedia: a space-based radionavigation system). rehome_check.py: column 88 -> 87, EARLIER by 1, stranded nothing; VERDICT: SAFE-EARLIER. Needs the Atomic Clock in the city as before.
+BUILDING_EFFECT_GPS	building	TECH_COMMUNICATION_NETWORKS	TECH_HZ_SATELLITE_NAVIGATION	The free effect building of the Global Positioning System; moves with it so that the pair stays on one technology. rehome_check.py: column 88 -> 87, EARLIER by 1, stranded nothing; VERDICT: SAFE-EARLIER.

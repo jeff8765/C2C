@@ -1,0 +1,12 @@
+interpreter: Python 2.4.1
+PASS  import HzVoyagesData from the sandbox game (Python/Contrib/HzVoyagesData.py)
+PASS  import HzVoyages from the sandbox game (Python/Contrib/HzVoyages.py)
+PASS  import HzVoyagesScreen from the sandbox game (Python/Contrib/HzVoyagesScreen.py)
+PASS  HzVoyages.py installed = staging/LV copy (52672 bytes)
+PASS  HzVoyagesData.py installed = staging/LV copy (9224 bytes)
+PASS  HzVoyagesScreen.py installed = staging/LO copy (36421 bytes)
+PASS  CvRandomEventInterface.py holds the voyages fence once
+PASS  CvRandomEventInterface.py (with the voyages block) compiles under Python 2.4
+PASS  init.xml loads HzVoyages once
+RESULT: 9 checks, 0 failed
+--- stderr while importing (first 20 lines) ---

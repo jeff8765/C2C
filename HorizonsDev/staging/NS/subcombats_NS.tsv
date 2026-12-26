@@ -1,0 +1,71 @@
+kind	Type	display	carried_by_or_added	note
+combat	UNITCOMBAT_HZ_SPACE_HULL	Space Hull	every spacecraft that moves through space, armed or not (warships, carriers, tenders, probes, freighters, colony and work craft); NOT surface units (rovers, Mars/Venus/Lunar workers and settlers) and NOT infantry	qualifies for the hull-wide lines Long Patrol and Damage Control
+combat	UNITCOMBAT_HZ_SPACE_ESCORT	Space Escort	light armed hulls: escorts, corvettes, interceptors, recon probes, police cutters	qualifies for Gunnery, Evasion, Point Defense; always together with SPACE_HULL
+combat	UNITCOMBAT_HZ_SPACE_CAPITAL	Space Capital Ship	heavy armed hulls: attack ships, monitors, assault and invasion craft, flagships	qualifies for Gunnery, Evasion, Point Defense, Boarding; always together with SPACE_HULL
+combat	UNITCOMBAT_HZ_SPACE_CARRIER	Space Carrier	carriers and fleet tenders (repair tender, hospital ship): hulls that carry or service other craft	qualifies for Gunnery, Evasion, Point Defense; always together with SPACE_HULL
+combat	UNITCOMBAT_HZ_SPACE_CIVIL	Civil Spacecraft	unarmed hulls: freighters, tankers, liners, colony ships and worldships, work craft, survey and prospecting craft	no combat line (they earn no XP); a target for free grants (traditions, buildings); always together with SPACE_HULL
+combat	UNITCOMBAT_HZ_SPACE_INFANTRY	Space Infantry	troops that fight in vacuum and on airless worlds: space infantry, space marines, habitat defenders	qualifies for Boarding; NOT combined with SPACE_HULL
+unit	UNIT_ATTACKSHIP	Attack Ship	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CAPITAL	P2K; has no sub-combat today
+unit	UNIT_CISLUNAR_INVADER	Cislunar Invasion Force	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CAPITAL	P2K; has no sub-combat today
+unit	UNIT_INT_INVADER	Interstellar Invader	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CAPITAL	P2K; GALACTIC map category only, untrainable on the Sol map; added for consistency
+unit	UNIT_HZ_ASSAULT_LANDER	Assault Lander	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CAPITAL	pack (UN); has no sub-combat today
+unit	UNIT_HZ_PATROL_CORVETTE	Patrol Corvette	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_ESCORT	pack (UN); has no sub-combat today
+unit	UNIT_CISLUNAR_INFANTRY	Cislunar Infantry	UNITCOMBAT_HZ_SPACE_INFANTRY	P2K
+unit	UNIT_LUNAR_INFANTRY	Lunar Infantry	UNITCOMBAT_HZ_SPACE_INFANTRY	P2K
+unit	UNIT_MARTIAN_INFANTRY	Martian Infantry	UNITCOMBAT_HZ_SPACE_INFANTRY	P2K
+unit	UNIT_VENUS_INFANTRY	Venus Infantry	UNITCOMBAT_HZ_SPACE_INFANTRY	P2K
+unit	UNIT_PLANETARY_INFANTRY	Planetary Infantry	UNITCOMBAT_HZ_SPACE_INFANTRY	P2K
+unit	UNIT_DEEPSPACE_INFANTRY	Deep Space Infantry	UNITCOMBAT_HZ_SPACE_INFANTRY	P2K
+unit	UNIT_WORLDSHIP_DEFENDER	Worldship Defender	UNITCOMBAT_HZ_SPACE_INFANTRY	P2K; GALACTIC only, untrainable on the Sol map
+unit	UNIT_HZ_TITAN_INFANTRY	Titan Infantry	UNITCOMBAT_HZ_SPACE_INFANTRY	pack (UN)
+unit	UNIT_HZ_SWARM_GUARDIAN	Swarm Guardian	UNITCOMBAT_HZ_SPACE_INFANTRY	pack (UN)
+unit	UNIT_CISLUNARSETTLER	Cislunar Settler	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K
+unit	UNIT_LUNARSETTLER	Lunar Settler	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K
+unit	UNIT_PLANETARYSETTLER	Planetary Settler	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K
+unit	UNIT_ONEILLSETTLER	Deep Space Settler	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K
+unit	UNIT_HZ_HABITAT_SEEDSHIP	Habitat Seedship	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (OU)
+unit	UNIT_HZ_COLONY_ARK	Colony Ark	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (OU)
+unit	UNIT_HZ_SWARM_SEEDER	Swarm Seeder	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (OU)
+unit	UNIT_HZ_EMIGRANT_LINER	Emigrant Liner	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (OU)
+unit	UNIT_HZ_EXODUS_FLEET	Exodus Fleet	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (OU)
+unit	UNIT_HZ_WORLDSHIP_ALPHA_CENTAURI	Worldship Alpha Centauri	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (AX)
+unit	UNIT_HZ_WORLDSHIP_BARNARDS_STAR	Worldship Barnard's Star	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (AX)
+unit	UNIT_HZ_WORLDSHIP_EPSILON_ERIDANI	Worldship Epsilon Eridani	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (AX)
+unit	UNIT_HZ_WORLDSHIP_ROSS_128	Worldship Ross 128	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (AX)
+unit	UNIT_HZ_WORLDSHIP_TAU_CETI	Worldship Tau Ceti	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (AX)
+unit	UNIT_HZ_WORLDSHIP_TEEGARDENS_STAR	Worldship Teegarden's Star	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (AX)
+unit	UNIT_HZ_CARGO_TUG	Cargo Tug	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (UN)
+unit	UNIT_HZ_BULK_FREIGHTER	Bulk Freighter	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (UN)
+unit	UNIT_HZ_VOLATILES_TANKER	Volatiles Tanker	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (UN)
+unit	UNIT_HZ_TORCH_FREIGHTER	Torch Freighter	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (UN)
+unit	UNIT_HZ_ZERO_G_ACROBATS	Zero-G Acrobats	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	pack (QP); a troupe on its own craft
+unit	UNIT_SATELLITE	Satellite	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_SPACE_SHUTTLE	Space Shuttle	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_PLANET_PROBE	Interplanetary Probe	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_SOLARSAIL_WORKER	Solar Sail Worker	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker (also merged by OT)
+unit	UNIT_HEAVY_ROCKET	Heavy Rocket	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_CONSTRUCTION_SHIP	Construction Ship	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_CISLUNAR_WORKER	Cislunar Workship	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_SPACE_WORK_CREW	Space Work Crew	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_MAGSAIL_WORKER	Magsail Worker	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker (also merged by OT)
+unit	UNIT_CYBERNETIC_WORK_CREW	Cybernetic Work Crew	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_CAPTURED_ASTEROID	Captured Asteroid	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_SOLAR_WORKER	Solar Workship	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_TRANSHUMAN_WORK_CREW	Transhuman Work Crew	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_CAPTURED_COMET	Captured Comet	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker (also merged by TX)
+unit	UNIT_NANOWORKER	Nanoworker	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker (also merged by OT)
+unit	UNIT_BRACEWELL_PROBE	Bracewell Probe	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K; GALACTIC only, untrainable on the Sol map
+unit	UNIT_POSTHUMAN_WORK_CREW	Posthuman Work Crew	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_COSMIC_WORKER	Cosmic Worker	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_COSMIC_WORK_CREW	Cosmic Work Crew	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_SHAPESHIFTING_WORK_CREW	Shapeshifting Work Crew	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+unit	UNIT_HYPERINTELLIGENT_WORK_CREW	Hyperintelligent Work Crew	UNITCOMBAT_HZ_SPACE_HULL,UNITCOMBAT_HZ_SPACE_CIVIL	P2K space worker
+skip	UNIT_LUNAR_ROVER	Lunar Rover	-	surface vehicle, not a hull
+skip	UNIT_MARSSETTLER	Martian Settler	-	surface unit (no spaceship sub-combat)
+skip	UNIT_VENUS_SETTLER	Venus Settler	-	surface unit
+skip	UNIT_MARTIAN_WORKER	Martian Worker	-	surface unit
+skip	UNIT_VENUS_WORKER	Venus Worker	-	surface unit
+skip	UNIT_LUNAR_WORKER	Lunar Worker	-	surface unit
+skip	UNIT_LUNAR_BULLDOZER	Lunar Bulldozer	-	surface unit
+skip	UNIT_ENERGY_ENTITY	Energy Swarm	-	P2K worker with no map category; not a craft (review NS, 2026-11-14)
+ms	(new MS units)	rule for batch MS	escort, interceptor, recon probe, police cutter: HULL+ESCORT; monitor and flagships: HULL+CAPITAL (a carrier flagship also CARRIER); carrier, repair tender, hospital ship: HULL+CARRIER; marines: INFANTRY; civilian craft (prospector, ice hauler, surveyor, courier, rescue tender): HULL+CIVIL	put them in SubCombatTypes of the unit itself; NS adds them to live units only

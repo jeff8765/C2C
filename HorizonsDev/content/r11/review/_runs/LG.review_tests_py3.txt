@@ -1,0 +1,28 @@
+interpreter: Python 3.11.7
+PASS  R1a a story in the table fires on its one slot per 48 turns
+PASS  R1b a story that calls hzGrandeurStoryTurn but is NOT in the table (gen_lg dropped it: EB E09 'Every Breath' today) never fires - pre-review: True on every turn, i.e. on the first turn it can (0 of 48)
+PASS  R1c ... and its Type is logged once
+PASS  R1d a failing pacer answers False (pre-review: True = every story of the era window at once)
+PASS  R2a module missing: the story wrapper answers False (pre-review: True - every round-11 story unpaced)
+PASS  R2b ... pulse False, canAsk False, help empty
+PASS  R2c ... and the failure leaves ONE trace per wrapper in PythonErr.log (pre-review: none at all)
+PASS  R3a autoplay for six turns: NO 'no human seat' answer (pre-review: ask = 2, the question skipped for good)
+PASS  R3b ... nothing placed before the human answered (pre-review: 0 deposits)
+PASS  R3c ... the human's guarantees stay open (pre-review: closed for good when the guarantee loop found no human)
+PASS  R3d autoplay over: the human is asked
+PASS  R4 337 plots carry only a complementary improvement: no deposit on one of them (16 deposits; pre-review: 0 on them)
+PASS  R5 (seed 1) the uniform copies are done and every draw near them failed the spacing; at the reveal moment the human still gets his guarantee copy in his work radius (pre-review: the failed draws had emptied the ground, so the guarantee was settled with no copy)
+PASS  R6 declined, then a reload before the next pulse: settled at once, the map is NOT read again (97 engine calls; pre-review: a 14-turn reading of the whole map first)
+PASS  R7 the builder's team mate (no golden age of its own) gets the proclamation without 'A golden age of 8 turns begins' (pre-review: the builder's line)
+PASS  R8 (setup) the reading of game 1 is done and the question possible
+PASS  R8a the session's reading of game 1 is not used for game 2 (pre-review: it was - its plots, areas, ground)
+PASS  R8b ... so the question waits for game 2's own reading (pre-review: asked on game 1's view)
+PASS  R9 (setup) the question answered yes
+PASS  R9 (cost measurement) 41 cities, a work radius of 418 plots, four guarantees settled in one turn: 3130 engine calls (bound 4 x radius + 3000; the radius is read ONCE per player and turn - pre-review read it again for every resource due, up to the whole radius each)
+PASS  R11a six of the seven stand, only Q has no copy: the human is still asked (pre-integration: no question - two thirds had to be missing)
+PASS  R11b all seven stand: no question
+PASS  R10a gen_lg: a row with another batch's rank is a PROBLEM naming the row
+PASS  R10b gen_lg: a staged trigger that calls hzGrandeurStoryTurn but has no row is a PROBLEM naming it (pre-review: silently absent from the table)
+PASS  R10c gen_lg: a batch with hooked triggers but no stories TSV is a PROBLEM
+PASS  R10d gen_lg REFUSES: exit 2, nothing written (pre-review: exit 1 but the table written without the rows)
+RESULT: 26 checks, 0 failed

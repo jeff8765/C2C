@@ -1,0 +1,23 @@
+== make probe (rc 0)
+wrote C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\staging\_probe\ZZ and C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_proof\stage\_probe\ZZ
+
+== validate clean probe (rc 0): ERRORS: 0  WARNINGS: 1
+== cost check clean probe (rc 0)
+ok    BUILDING_HZ_ZZ_PROBE_HALL                    REG TECH_HZ_MISSION_AUTONOMY     col 171  cost_col 122  iCost 7805   house 7805  
+ok    PROJECT_HZ_ZZ_PROBE                          PRJ TECH_HZ_EXOCARTOGRAPHY       col 183  cost_col 132  iCost 90840  house 90840  (project x8)
+1 building(s), 1 project(s) in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\staging\_probe\ZZ; 0 PRICE / WEAK line(s)
+
+== validate faulted copy (rc 1): ERRORS: 20  WARNINGS: 3
+  F1 cut-off             caught: ERROR [BUILDING_HZ_ZZ_EARLY] R15-CUTOFF <PrereqTech> TECH_WRITING is at live column 29: nothing of round 15 at column 170 or earlier (DECISIONS_R15 4;
+  F2 doubling tag        caught: ERROR [BUILDING_HZ_ZZ_EVERY] R15-EVERY <GlobalBuildingExtraCommerces>: a "+N from every X" bonus doubles on a recalculation (PYTHON_SPEC_R15 5) - use 
+  F3 price               caught: ERROR [BUILDING_HZ_ZZ_PRICE] iCost 9999 breaks the mod cost table: TECH_HZ_MISSION_AUTONOMY has cost column 122 -> base 7805 x1 = 7805
+  F4 unknown hook        caught: ERROR [EVENTTRIGGER_HZ_ZZ_HOOK] Python function hzVoyagesNoSuchHook (in <PythonCanDo>) is neither in the mod's CvRandomEventInterface.py nor added by 
+  F5 marker outside LK   caught: ERROR [BUILDING_HZ_LV_ALPHA_CENTAURI_S1] R15-MARK a stage marker Type outside LK: the 48 markers are LK's
+  F6 Python file         caught: ERROR R15-KIND a Python file outside _work in a probe batch: only LV / LO stage Python - generators belong in _work
+  F7 TechInfo            caught: ERROR [TECH_HZ_ZZ_PROBE] R15-KIND a TechInfo (the weave writes the technologies in Stage B; LT stages techs_LT.tsv + GameText) in batch ZZ (group "pro
+  F8 non-ASCII           caught: ERROR R15-ASCII 2 non-ASCII bytes, the first in line 77
+  F9 colon               caught: ERROR [BUILDING_HZ_ZZ_PRICE] R13-COLON <Description>TXT_KEY_BUILDING_HZ_ZZ_PRICE reads "Zeta: Price Hall": the game shows only "Zeta" (use a dash)
+  F10 ungated story      caught: ERROR [EVENTTRIGGER_HZ_ZZ_LOOSE] R15-STORY no <PythonCanDo> and no BuildingsRequired: an ungated round-15 story
+== names: claim ok, clash for another batch ok, plan row of LH ok, release ok, no ZZ claim left ok
+== probe folders deleted: True
+PROOF: PASS

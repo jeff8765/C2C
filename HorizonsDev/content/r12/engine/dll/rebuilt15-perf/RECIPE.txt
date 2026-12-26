@@ -1,0 +1,10 @@
+rebuilt15-perf recipe (2026-12-01, r12-eng): rebuilt14 + apply_patches15perf.py (all items P1-P8, PY)
+base: C:\Users\jeffr\HorizonsStore\engine\c2cbuild14\Sources (read-only copy of the rebuilt14 source; its DLL sha1 dcd90ab698c5...)
+then: python content/r12/engine/apply_patches15perf.py --src=<copy>/Sources   (scripts/ holds the copies used)
+proof: a fresh copy of c2cbuild14\Sources + the script = c2cbuild15\Sources at build time, 857 files, 0 differing
+build: bash content/r12/engine/build15.sh 15perf in C:\Users\jeffr\HorizonsStore\engine\c2cbuild15 (FinalRelease, FBuild -j6,
+       clean build: the FASTBuild database had moved; full deps from HorizonsDev\engine\c2c\Tools\deps.exe)
+       compile 18:13-18:18, link 18:18-19:04, exit=0 (the log also holds a stray "end 18:35:35 exit=127" line from a killed
+       wrapper shell; the FBuild / link processes kept running and wrote the real end lines)
+interface: engine\pecompare.py vs rebuilt14 -> exports 1302 = 1302, imports equal, "compatible at the interface level"
+result: sha1.txt. NOT installed; the bench owner swaps it in (dllswap) for tests.

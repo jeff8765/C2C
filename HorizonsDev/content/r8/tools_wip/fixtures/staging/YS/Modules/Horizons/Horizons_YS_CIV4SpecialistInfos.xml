@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4SpecialistInfos>
+  <SpecialistInfos>
+    <SpecialistInfo>
+      <Type>SPECIALIST_HZ_ENVOY</Type>
+      <Description>TXT_KEY_SPECIALIST_HZ_ENVOY</Description>
+      <Civilopedia>TXT_KEY_SPECIALIST_HZ_ENVOY_PEDIA</Civilopedia>
+      <Texture>Art/Interface/Buttons/Horizons/hz_spec_envoy.dds</Texture>
+      <bVisible>1</bVisible>
+      <Categories>
+        <Category>CATEGORY_ASSIGNABLE_SPECIALISTS</Category>
+      </Categories>
+      <GreatPeopleUnitType>UNIT_GREAT_STATESMAN</GreatPeopleUnitType>
+      <iGreatPeopleRateChange>3</iGreatPeopleRateChange>
+      <Yields>
+        <iYield>0</iYield>
+        <iYield>0</iYield>
+        <iYield>0</iYield>
+      </Yields>
+      <Commerces>
+        <iCommerce>0</iCommerce>
+        <iCommerce>1</iCommerce>
+        <iCommerce>2</iCommerce>
+        <iCommerce>1</iCommerce>
+      </Commerces>
+      <Button>Art/Interface/Buttons/Horizons/hz_spec_envoy.dds</Button>
+    </SpecialistInfo>
+  </SpecialistInfos>
+</Civ4SpecialistInfos>

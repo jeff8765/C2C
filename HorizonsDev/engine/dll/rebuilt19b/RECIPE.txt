@@ -1,0 +1,40 @@
+rebuilt19b recipe (2026-12-08/09, engineer r16-eng): rebuilt18 + G1 + V1 (= rebuilt19, unchanged) + L1 + G2
+(round 16 "Sun Room" fixes after bench P1-P3; DECISIONS_R16 36 items 1-4 and 6; paper content/r16/grow/eng/ENGINE_R19.md
+section "rebuilt19b"; E1 not taken along, decision 33)
+  G1, V1  as rebuilt19 (see engine/dll/rebuilt19/RECIPE.txt)
+  L1  HorizonsGrow.log written by the DLL itself, fopen("a") / fputs / fclose per line (on disk at once), in
+      <Documents>\My Games\Beyond the Sword\Logs (SHGetFolderPathA looked up at run time); only with GC.getLogging()
+      (LoggingEnabled = 1); appended; without that folder the game's own logger as before
+  G2  the grow finish (CvMap::hzGrowFinish -> new hzGrowDerive, after the new plots get their area) establishes:
+      potential-city-work flag (updatePotentialCityWork, calls updateYield) on every new plot and every plot within city
+      range of one (plotCity: the wrap setting honoured) - the bench P2 blocker; river crossings on new plots and their
+      neighbours; city radius counts of new plots inside an existing city's radius; updateMinOriginalStartDist for every
+      area joined; the contract delivery plot index of queued unit orders (OrderData::unit.plotIndex, saved) remapped
+      old width -> new width (new non-virtual CvCity::hzRemapOrderPlots). Log line "GROW derived: ..." before "GROW finish".
+base: C:/Users/jeffr/HorizonsStore/engine/c2cbuild18/Sources (read-only rebuilt18 source, DLL sha1 436ee9b6258d)
+then: python apply_patches19sunroom.py --src=<copy>/Sources ; python apply_patches19b.py --src=<copy>/Sources
+      (copies in scripts/ with r19patch.py and build19b.sh; apply_patches19b.py refuses without G1 / V1)
+proof: a fresh copy of c2cbuild18/Sources + the two scripts = c2cbuild19b/Sources (diff -rq: identical); 13 files changed
+       against rebuilt18 (rebuilt19b.patch); against rebuilt19: CvMap.cpp, CvCity.cpp, CvCity.h (+197 / -3 lines);
+       no new virtual function, no new data member, no save-format change
+tree: robocopy c2cbuild18 -> C:/Users/jeffr/HorizonsStore/engine/c2cbuild19b (*.log excluded), Build/unity/Unity*.cpp
+      deleted, the copied DLL / PDB renamed *.old; clean build
+build: bash build19b.sh 19b, 2026-12-08 20:10:32 - 23:53:59 (3 h 43 min: the PC was at 100 % CPU from other programs;
+       the build's processes were raised from BelowNormal to Normal priority at 21:08, nothing else changed), exit=0;
+       the only compiler warning is rebuilt18's C4244 in CvPlayer.cpp(7229); LNK4089 as rebuilt18
+code check (PDB, content/r16/grow/engine/offline/symsize.ps1): new `anonymous namespace'::hzGrowDerive 1996 bytes,
+       hzGrowLog 408, CvCity::hzRemapOrderPlots 97; CvMap::hzGrowFinish 817 -> 828, CvMap::read 1795 -> 1791 (log call);
+       unchanged against rebuilt19: CvGame::onFinalInitialized 992, CvMap::reset 1389, CvGame::doTurn 2244,
+       CvPlot::changeVisibilityCount 606, hzGrowInit 111, hzApplyExtraSight 93, CvPlot::read 9852, CvPlot::write 11651,
+       CvMap::write 1264, CvUnit::read 30750, CvCity::read 17880, CvCity::write 17292, CvPlot::setArea 89,
+       recalculateBaseYield 286, updatePotentialCityWork 165, updateRiverCrossing 1248, updateMinOriginalStartDist 578,
+       CvUnit::isActionRecommended 953
+call sites (content/r16/grow/eng/callsites.py): hzGrowDerive 1 (in hzGrowFinish), hzRemapOrderPlots 1 (in hzGrowDerive),
+       hzGrowLog 4 (hzSunroomColumns, CvMap::read, hzGrowDerive, hzGrowFinish), hzGrowFinish 1 (onFinalInitialized),
+       hzGrowInit 1, hzApplyExtraSight 7 (= rebuilt19)
+interface: engine/pecompare.py vs rebuilt18 -> exports 1302 = 1302, ordinals equal; imports: kernel32 52 = 52; new
+       msvcr71 _snprintf, fputs; msvcp71 std::wstring::find (as rebuilt19); "compatible at the interface level".
+       verify_dll.py NOT run (it closes Steam; the bench owns the game)
+python API: as rebuilt19 (nothing added)
+result: sha1.txt. NOT installed (in use: see dllswap status). Not run in the game. integrate.py accepts the name through the
+       existing 'rebuilt19' prefix (str.startswith); tools/hz_p161.py still names ENGINE = 'rebuilt19'.

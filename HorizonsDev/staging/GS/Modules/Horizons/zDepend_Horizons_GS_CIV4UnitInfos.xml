@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons module, batch GS: the three new builds for the units that carry BUILD_VERTICAL_FARM (live: UNIT_CLONES, UNIT_HZ_ROBOTIC_WORK_CREW, UNIT_WORKER_ANDROID, UNIT_WORKER_MODERN).
+     Each entry re-declares the unit with nothing but Builds (CvUnitInfo::copyNonDefaults unites the lists, as batch
+     WI does for the same units); FormationType restated on purpose (memory c2c-merge-entry-losses). None of the four
+     has CivilizationNames, ExtraHoverText or combat modifiers to lose. -->
+<Civ4UnitInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4UnitSchema.xml">
+	<UnitInfos>
+		<UnitInfo>
+			<Type>UNIT_CLONES</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_PHOTOVOLTAIC_PARK</BuildType>
+				<BuildType>BUILD_HZ_TANDEM_SOLAR_PARK</BuildType>
+				<BuildType>BUILD_HZ_AIRBORNE_WIND</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_HZ_ROBOTIC_WORK_CREW</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_PHOTOVOLTAIC_PARK</BuildType>
+				<BuildType>BUILD_HZ_TANDEM_SOLAR_PARK</BuildType>
+				<BuildType>BUILD_HZ_AIRBORNE_WIND</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_WORKER_ANDROID</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_PHOTOVOLTAIC_PARK</BuildType>
+				<BuildType>BUILD_HZ_TANDEM_SOLAR_PARK</BuildType>
+				<BuildType>BUILD_HZ_AIRBORNE_WIND</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_WORKER_MODERN</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_PHOTOVOLTAIC_PARK</BuildType>
+				<BuildType>BUILD_HZ_TANDEM_SOLAR_PARK</BuildType>
+				<BuildType>BUILD_HZ_AIRBORNE_WIND</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+	</UnitInfos>
+</Civ4UnitInfos>

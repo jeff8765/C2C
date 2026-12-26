@@ -1,0 +1,22 @@
+type	kind	old_tech	new_tech	why
+BUILDING_LUNAR_WATER_EXTRACTION_FACILITY	building	TECH_LUNAR_COLONIZATION	TECH_HZ_IN_SITU_RESOURCES	water from lunar soil is the plan note of In-Situ Resources itself; SAFE-SAME (column 101 to 101)
+BUILDING_FB4_LUNAR_OXYGEN_WORKS	building	TECH_NOVUS_CHEMISTRY	TECH_HZ_IN_SITU_RESOURCES	oxygen reduced out of regolith is the textbook ISRU process; SAFE-EARLIER by 3
+BUILDING_HZ_POLAR_ICE_MINE	building	TECH_LUNAR_COLONIZATION	TECH_HZ_IN_SITU_RESOURCES	mining the polar crater ice of the Moon is in-situ resource use; SAFE-SAME (101 to 101)
+BUILDING_FB4_REGOLITH_SINTER_WORKS	building	TECH_NANO_ARCHITECTURE	TECH_HZ_IN_SITU_RESOURCES	building material sintered from local regolith; SAFE-LATER by 1, nothing stranded
+BUILDING_HZ_REGOLITH_KILNS	building	TECH_LUNAR_MANUFACTURING	TECH_HZ_IN_SITU_RESOURCES	sintered regolith goods; needs the Sintering Works in the city, which moves with it; SAFE-EARLIER by 1
+BUILDING_MARTIAN_WATER_EXTRACTION	building	TECH_PLANETARY_EXTRACTION	TECH_HZ_IN_SITU_RESOURCES	water won from Martian ground; SAFE-EARLIER by 2 (waits for the Martian colony core at 102)
+BUILDING_LUNAR_HE3_EXTRACTION_FACILITY	building	TECH_NANOMINING	TECH_HZ_HELIUM3_MINING	helium-3 from lunar soil is exactly the technology; keeps its second tech Lunar Trade; SAFE-EARLIER by 11 (exists from 109)
+BUILDING_FB5_HELIUM_THREE_SCOOP	building	TECH_FUSION	TECH_HZ_HELIUM3_MINING	helium-3 scooped from a giant planet; SAFE-LATER by 4, nothing stranded (He-3 bonus available from 85 anyway)
+BUILDING_FB7_JOVIAN_HELIUM_SEPARATION	building	TECH_ION_BEAMS	TECH_HZ_HELIUM3_MINING	separating helium-3 from helium-4; SAFE-EARLIER by 3
+BUILDING_URANUS_HELIUM_3_MINE	building	TECH_NUCLEAR_PULSE_PROPULSION	TECH_HZ_HELIUM3_MINING	helium-3 mined at Uranus; SAFE-EARLIER by 18 (waits for the Umbriel colony at 112)
+BUILDING_SKYHOOK	building	TECH_HYPERSONIC_FLIGHT	TECH_HZ_SPACE_TETHERS	the skyhook is the rotating tether of the plan note; SAFE-LATER by 5.5, nothing stranded
+BUILDING_FB10_SKYHOOK_TERMINUS	building	TECH_SUPERSTRONG_ALLOYS	TECH_HZ_SPACE_TETHERS	skyhook wonder; SAFE-SAME (106 to 106.5)
+BUILDING_MARTIAN_SKYHOOK	building	TECH_WEIGHTLESS_FLIGHT	TECH_HZ_SPACE_TETHERS	skyhook at Mars; SAFE-EARLIER by 6.5 (waits for Martian Metropolis and Spaceport at 112)
+BUILDING_FB4_LUNAR_ANCHOR_TETHER	building	TECH_ANTI_GRAVITY_FIELDS	TECH_HZ_SPACE_TETHERS	a tether anchored on the Moon (Pearson 1979) has nothing to do with anti-gravity; SAFE-EARLIER by 7.5
+BUILDING_KUIPER_BELT_TETHER	building	TECH_ASTEROID_EXTRACTION	TECH_HZ_SPACE_TETHERS	a tether; SAFE-EARLIER by 12.5 (waits for the Kuiper Belt Outpost at 119, so nothing changes in play)
+BUILDING_FB5_MAGNETOSPHERE_TETHER	building	TECH_HYPERMAGNETICS	TECH_HZ_SPACE_TETHERS	electrodynamic tethers in a magnetosphere; SAFE-EARLIER by 5.5
+BUILDING_LUNAR_CENTRIFUGAL_HABITAT	building	TECH_HYPERMAGNETICS	TECH_HZ_SPIN_GRAVITY	a centrifuge habitat is spin gravity; SAFE-EARLIER by 7
+BUILDING_HZ_NOORDUNGS_WHEEL	building	TECH_MESH_NETWORKS	TECH_HZ_SPIN_GRAVITY	the first engineered rotating wheel station (1929); Mesh Networks is no home for it; SAFE-LATER by 4, nothing stranded
+BUILDING_HZ_CORIOLIS_CLINIC	building	TECH_SPECULATIVE_PHYSIOLOGY	TECH_HZ_SPIN_GRAVITY	medicine of life in turning habitats; SAFE-EARLIER by 11
+BUILDING_OORT_CLOUD_COMET_DISASSEMBLY	building	TECH_PLANET_CRACKING	TECH_HZ_COMET_HARVESTING	taking comets apart for their volatiles; SAFE-EARLIER by 13
+UNIT_CAPTURED_COMET	unit	TECH_ASTEROID_EXTRACTION	TECH_HZ_COMET_HARVESTING	a comet nucleus brought in for its ice; SAFE-EARLIER by 2 (waits for the Kuiper Belt Outpost)

@@ -1,0 +1,8517 @@
+[
+ {
+  "type": "BUILDING_ANTIMATTER_ARSENAL",
+  "name": "Antimatter Arsenal",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings2_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 14555,
+  "v_before": 24.0,
+  "target": 126.48,
+  "v_after": 127.0,
+  "per1000_before": 1.65,
+  "per1000_after": 8.73,
+  "peer_median": 8.69,
+  "dominated_before": "BUILDING_GENETIC_PROFILING",
+  "note": "own effects capped at x6; filled +50 YieldChanges[1] (workplace)",
+  "edits": [
+   {
+    "tag": "iMilitaryProductionModifier",
+    "old": 20,
+    "new": 60
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_CRYOSUPPRESSION_GRID",
+  "name": "Cryosuppression Grid",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings2_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 5755,
+  "v_before": 8.5,
+  "target": 28.98,
+  "v_after": 40.6,
+  "per1000_before": 1.48,
+  "per1000_after": 7.05,
+  "peer_median": 5.04,
+  "dominated_before": "BUILDING_ACOUSTIC_GRAVITY_WAVES",
+  "note": "beats BUILDING_FARMSCRAPER_II at YieldChanges[1]",
+  "edits": [
+   {
+    "tag": "iHealth",
+    "old": 1,
+    "new": 4
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_DEEP_CRUST_FOUNDRY",
+  "name": "Deep Crust Foundry",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings2_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 13255,
+  "v_before": 24.5,
+  "target": 115.19,
+  "v_after": 115.7,
+  "per1000_before": 1.85,
+  "per1000_after": 8.73,
+  "peer_median": 8.69,
+  "dominated_before": "BUILDING_ANIMAMATERIAL_FACTORY",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     15
+    ],
+    "new": [
+     0,
+     71
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     10
+    ],
+    "new": [
+     47
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_DISINTEGRATOR_TRAINING_RANGE",
+  "name": "Disintegrator Training Range",
+  "rule": "RAISE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings2_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 13055,
+  "v_before": 16.5,
+  "target": 113.45,
+  "v_after": 119.9,
+  "per1000_before": 1.26,
+  "per1000_after": 9.18,
+  "peer_median": 8.69,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +94 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     94
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_FB11_HULL_RESONANCE_DETERRENT",
+  "name": "Hull Resonance Deterrent",
+  "rule": "RAISE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings11_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "NAN",
+  "icost": 3955,
+  "v_before": 6.5,
+  "target": 21.61,
+  "v_after": 22.3,
+  "per1000_before": 1.64,
+  "per1000_after": 5.64,
+  "peer_median": 5.46,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +10 YieldChanges[1], +6 CommerceChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     10
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_FB8_ANTIMATTER_BUNKERAGE",
+  "name": "Antimatter Bunkerage Depot",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings8_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 15255,
+  "v_before": 15.2,
+  "target": 132.57,
+  "v_after": 90.7,
+  "per1000_before": 1.0,
+  "per1000_after": 5.95,
+  "peer_median": 8.69,
+  "dominated_before": "BUILDING_FB11_MASS_DRIVER_CATCHER",
+  "note": "own effects capped at x6; filled +25 YieldChanges[1] (advisor); at round 9 caps (Stellar): 68 % of the target",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     30
+    ],
+    "new": [
+     90
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     25
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_FB9_ANTIMATTER_DEPOT",
+  "name": "Antimatter Handling Depot",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings9_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 13255,
+  "v_before": 19.0,
+  "target": 115.19,
+  "v_after": 116.0,
+  "per1000_before": 1.43,
+  "per1000_after": 8.75,
+  "peer_median": 8.69,
+  "dominated_before": "BUILDING_NANOTECH_COMPLEX",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     30,
+     0,
+     0
+    ],
+    "new": [
+     0,
+     127,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_FB9_FIRE_DIRECTION_CENTER",
+  "name": "Orbital Fire Direction Center",
+  "rule": "RAISE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings9_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 8655,
+  "v_before": 13.95,
+  "target": 43.58,
+  "v_after": 44.35,
+  "per1000_before": 1.61,
+  "per1000_after": 5.12,
+  "peer_median": 5.04,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     10,
+     0,
+     0,
+     0
+    ],
+    "new": [
+     48,
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_FB9_PULSE_DRIVE_TEST_RANGE",
+  "name": "Pulse Drive Test Range",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings9_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 8855,
+  "v_before": 8.0,
+  "target": 44.58,
+  "v_after": 45.0,
+  "per1000_before": 0.9,
+  "per1000_after": 5.08,
+  "peer_median": 5.04,
+  "dominated_before": "BUILDING_UNIVERSITY",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     25,
+     0,
+     0
+    ],
+    "new": [
+     0,
+     62,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ABLATIVE_HULL_ARMOUR",
+  "name": "Ablative Hull Armour",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 6655,
+  "v_before": 4.93,
+  "target": 33.51,
+  "v_after": 35.83,
+  "per1000_before": 0.74,
+  "per1000_after": 5.38,
+  "peer_median": 5.04,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +15 YieldChanges[1], +18 CommerceChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ACETATE_PLANT",
+  "name": "Acetate Plant",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-NH",
+  "file": "Modules/Horizons/Horizons_NH_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 9805,
+  "v_before": 10.5,
+  "target": 85.21,
+  "v_after": 87.2,
+  "per1000_before": 1.07,
+  "per1000_after": 8.89,
+  "peer_median": 8.69,
+  "dominated_before": "BUILDING_FARMSCRAPER_II",
+  "note": "own effects capped at x6; filled +22 YieldChanges[1] (has production)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     4,
+     3
+    ],
+    "new": [
+     24,
+     40
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4
+    ],
+    "new": [
+     24
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ACTUARYS_OFFICE",
+  "name": "Actuary's Office",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TN",
+  "file": "Modules/Horizons/Horizons_TN_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 475,
+  "v_before": 1.81,
+  "target": 6.22,
+  "v_after": 6.61,
+  "per1000_before": 3.81,
+  "per1000_after": 13.92,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_AIRSHIP_MOORING_MAST",
+  "name": "Airship Mooring Mast",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HT",
+  "file": "Modules/Horizons/Horizons_HT_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ATO",
+  "icost": 990,
+  "v_before": 0.79,
+  "target": 6.68,
+  "v_after": 7.25,
+  "per1000_before": 0.8,
+  "per1000_after": 7.33,
+  "peer_median": 6.75,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +5 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 5,
+    "new": 15
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ALFALFA_HAY_BARNS",
+  "name": "Alfalfa Hay Barns",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-WM",
+  "file": "Modules/Horizons/Horizons_WM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 225,
+  "v_before": 1.21,
+  "target": 3.98,
+  "v_after": 4.51,
+  "per1000_before": 5.37,
+  "per1000_after": 20.04,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ALUMINA_REFINERY",
+  "name": "Alumina Refinery",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r07-TG",
+  "file": "Modules/Horizons/Horizons_TG_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 710,
+  "v_before": -12.23,
+  "target": 7.06,
+  "v_after": 7.37,
+  "per1000_before": -17.23,
+  "per1000_after": 10.38,
+  "peer_median": 9.95,
+  "dominated_before": "BUILDING_HZ_PIGMENT_WORKS",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     3
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_AMALGAMATION_PATIO",
+  "name": "Amalgamation Patio",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r08-CM",
+  "file": "Modules/Horizons/Horizons_CM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 440,
+  "v_before": -1.47,
+  "target": 5.76,
+  "v_after": 6.05,
+  "per1000_before": -3.34,
+  "per1000_after": 13.76,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_WATER_POLLUTION",
+    "old": 5,
+    "new": 3
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     7
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": -2,
+    "new": -1
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_AMMONIA_SYNTHESIS_PLANT",
+  "name": "Ammonia Synthesis Plant",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r07-TF",
+  "file": "Modules/Horizons/Horizons_TF_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ATO",
+  "icost": 990,
+  "v_before": -6.7,
+  "target": 6.68,
+  "v_after": 7.02,
+  "per1000_before": -6.77,
+  "per1000_after": 7.1,
+  "peer_median": 6.75,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_AIR_POLLUTION",
+    "old": 5,
+    "new": 3
+   },
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_WATER_POLLUTION",
+    "old": 5,
+    "new": 3
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4
+    ],
+    "new": [
+     11
+    ]
+   },
+   {
+    "tag": "iMilitaryProductionModifier",
+    "old": 10,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_AMSTERDAM_BOURSE",
+  "name": "Amsterdam Bourse",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r01-HR",
+  "file": "Modules/Horizons/Horizons_HR_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 2730,
+  "v_before": -9.3,
+  "target": 25.23,
+  "v_after": 26.41,
+  "per1000_before": -3.41,
+  "per1000_after": 9.67,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_CRIME",
+    "old": 5,
+    "new": 3
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     20
+    ],
+    "new": [
+     60
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 12
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ANNIHILATION_SAFETY_OFFICE",
+  "name": "Annihilation Safety Office",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 11755,
+  "v_before": 13.72,
+  "target": 102.15,
+  "v_after": 69.22,
+  "per1000_before": 1.17,
+  "per1000_after": 5.89,
+  "peer_median": 8.69,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +25 YieldChanges[1] (advisor); at round 9 caps (Stellar): 68 % of the target",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     0,
+     20
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     90
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     25
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ANTI_BALLISTIC_MISSILE_BATTERY",
+  "name": "Anti-Ballistic Missile Battery",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r14-ZM",
+  "file": "Modules/Horizons/Horizons_ZM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2105,
+  "v_before": -0.69,
+  "target": 13.54,
+  "v_after": 13.61,
+  "per1000_before": -0.33,
+  "per1000_after": 6.47,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_HZ_CLIMATOLOGICAL_STATION",
+  "note": "no scalable effect; filled +13 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     13
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ARCHIVE_OF_DEEDS",
+  "name": "Archive of Deeds",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JD",
+  "file": "Modules/Horizons/Horizons_JD_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 1.69,
+  "target": 4.96,
+  "v_after": 5.69,
+  "per1000_before": 6.04,
+  "per1000_after": 20.32,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ASTEROID_RETRIEVAL_DIRECTORATE",
+  "name": "Asteroid Retrieval Directorate",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BI",
+  "file": "Modules/Horizons/Horizons_BI_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "TRA",
+  "icost": 13810,
+  "v_before": 57.0,
+  "target": 71.26,
+  "v_after": 71.4,
+  "per1000_before": 4.13,
+  "per1000_after": 5.17,
+  "peer_median": 5.16,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     30
+    ],
+    "new": [
+     48
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ASWAN_LOW_DAM",
+  "name": "Aswan Low Dam",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PA",
+  "file": "Modules/Horizons/Horizons_PA_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "IND",
+  "icost": 4440,
+  "v_before": 25.75,
+  "target": 36.19,
+  "v_after": 37.0,
+  "per1000_before": 5.8,
+  "per1000_after": 8.33,
+  "peer_median": 8.15,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     7
+    ],
+    "new": [
+     10
+    ]
+   },
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     15
+    ],
+    "new": [
+     20
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_AUTOMATIC_HATCH_NETWORK",
+  "name": "Automatic Hatch Network",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "NAN",
+  "icost": 3805,
+  "v_before": 6.5,
+  "target": 20.79,
+  "v_after": 26.0,
+  "per1000_before": 1.71,
+  "per1000_after": 6.83,
+  "peer_median": 5.46,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "iHealth",
+    "old": 1,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_AYUTTHAYA",
+  "name": "Port of Ayutthaya",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PB",
+  "file": "Modules/Horizons/Horizons_PB_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 2640,
+  "v_before": 13.12,
+  "target": 24.39,
+  "v_after": 25.32,
+  "per1000_before": 4.97,
+  "per1000_after": 9.59,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     6
+    ],
+    "new": [
+     11
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 25,
+    "new": 45
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BALLISTA_RANGE",
+  "name": "Ballista Range",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HC",
+  "file": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 243,
+  "v_before": 0.3,
+  "target": 4.3,
+  "v_after": 4.7,
+  "per1000_before": 1.23,
+  "per1000_after": 19.34,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +4 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BAR_PILOTS_LOOKOUT",
+  "name": "Bar Pilots' Lookout",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JH",
+  "file": "Modules/Horizons/Horizons_JH_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 440,
+  "v_before": 1.48,
+  "target": 5.76,
+  "v_after": 6.03,
+  "per1000_before": 3.35,
+  "per1000_after": 13.69,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     5
+    ]
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 10,
+    "new": 30
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 5,
+    "new": 15
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BATTERY_STORAGE_FARM",
+  "name": "Battery Storage Farm",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TE",
+  "file": "Modules/Horizons/Horizons_TE_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2305,
+  "v_before": 5.41,
+  "target": 14.82,
+  "v_after": 15.31,
+  "per1000_before": 2.35,
+  "per1000_after": 6.64,
+  "peer_median": 6.43,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     14
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BATTERY_SWAP_STATION",
+  "name": "Battery Swap Station",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZM",
+  "file": "Modules/Horizons/Horizons_ZM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2985,
+  "v_before": 4.32,
+  "target": 19.19,
+  "v_after": 19.62,
+  "per1000_before": 1.45,
+  "per1000_after": 6.57,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_HEATING_AND_COOLING_DISTRICT",
+  "note": "own effects capped at x6; filled +3 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     18
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BAYAN_OBO",
+  "name": "Bayan Obo Mines",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r07-TG",
+  "file": "Modules/Horizons/Horizons_TG_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "INF",
+  "icost": 11070,
+  "v_before": -13.84,
+  "target": 46.38,
+  "v_after": 46.64,
+  "per1000_before": -1.25,
+  "per1000_after": 4.21,
+  "peer_median": 4.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_WATER_POLLUTION",
+    "old": 25,
+    "new": 13
+   },
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_AIR_POLLUTION",
+    "old": 10,
+    "new": 5
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     9
+    ],
+    "new": [
+     0,
+     12
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     14,
+     7
+    ],
+    "new": [
+     19,
+     10
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": -2,
+    "new": -1
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BEDFORD_LEVEL",
+  "name": "Bedford Level",
+  "rule": "RAISE",
+  "origin": "Horizons-r12-KB",
+  "file": "Modules/Horizons/Horizons_KB_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 2970,
+  "v_before": 16.2,
+  "target": 27.44,
+  "v_after": 27.6,
+  "per1000_before": 5.45,
+  "per1000_after": 9.29,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +3 YieldChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     15
+    ],
+    "new": [
+     45
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BENIN_BRONZE_CASTERS",
+  "name": "Guild of Benin Bronze Casters",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PA",
+  "file": "Modules/Horizons/Horizons_PA_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 664,
+  "v_before": 8.13,
+  "target": 49.99,
+  "v_after": 50.54,
+  "per1000_before": 12.25,
+  "per1000_after": 76.12,
+  "peer_median": 75.28,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +14 CommerceChanges[2] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     5
+    ],
+    "new": [
+     0,
+     0,
+     44
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     0,
+     10
+    ],
+    "new": [
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 12
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BETEL_VINE_HOUSE",
+  "name": "Betel Vine House",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r07-TR",
+  "file": "Modules/Horizons/Horizons_TR_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 243,
+  "v_before": 2.2,
+  "target": 4.3,
+  "v_after": 5.6,
+  "per1000_before": 9.05,
+  "per1000_after": 23.05,
+  "peer_median": 17.7,
+  "dominated_before": "BUILDING_HZ_NORTHERN_VINEYARD",
+  "note": "beats BUILDING_HZ_GOLDSMITHS_WORKSHOP at CommerceChanges[2]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2,
+     0,
+     1
+    ],
+    "new": [
+     4,
+     0,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BIOMINING_LEACH_HEAP",
+  "name": "Biomining Leach Heap",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZN",
+  "file": "Modules/Horizons/Horizons_ZN_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 7805,
+  "v_before": 15.2,
+  "target": 39.3,
+  "v_after": 41.5,
+  "per1000_before": 1.95,
+  "per1000_after": 5.32,
+  "peer_median": 5.04,
+  "dominated_before": "BUILDING_CISLUNAR_FACTORY",
+  "note": "beats BUILDING_DEEP_SPACE_HOUSING_WORKERS at CommerceChanges[2]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     8
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     8
+    ],
+    "new": [
+     29,
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BLACK_CHAMBER",
+  "name": "Black Chamber",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-CH",
+  "file": "Modules/Horizons/Horizons_CH_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 760,
+  "v_before": 8.01,
+  "target": 57.21,
+  "v_after": 58.69,
+  "per1000_before": 10.54,
+  "per1000_after": 77.23,
+  "peer_median": 75.28,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +24 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     0,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     36
+    ]
+   },
+   {
+    "tag": "GlobalCommerceModifiers",
+    "old": [
+     0,
+     0,
+     0,
+     5
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 6
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     24
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BLASTING_WORKS",
+  "name": "Blasting Works",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r01-HI",
+  "file": "Modules/Horizons/Horizons_HI_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 740,
+  "v_before": -4.13,
+  "target": 7.36,
+  "v_after": 7.97,
+  "per1000_before": -5.57,
+  "per1000_after": 10.78,
+  "peer_median": 9.95,
+  "dominated_before": "BUILDING_COTTAGE_INDUSTRY",
+  "note": "own effects capped at x6; filled +2 YieldChanges[1] (has production)",
+  "edits": [
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     30
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BOARDING_DRILL_HALL",
+  "name": "Boarding Drill Hall",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 6905,
+  "v_before": 5.27,
+  "target": 34.77,
+  "v_after": 36.17,
+  "per1000_before": 0.76,
+  "per1000_after": 5.24,
+  "peer_median": 5.04,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +15 YieldChanges[1], +18 CommerceChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BORING_MILL",
+  "name": "Boring Mill",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-RP",
+  "file": "Modules/Horizons/Horizons_RP_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 580,
+  "v_before": 0.22,
+  "target": 7.59,
+  "v_after": 7.92,
+  "per1000_before": 0.38,
+  "per1000_after": 13.65,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BRATTAHLID",
+  "name": "Brattahlid",
+  "rule": "RAISE",
+  "origin": "Horizons-r13-YA",
+  "file": "Modules/Horizons/Horizons_YA_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 1800,
+  "v_before": 13.15,
+  "target": 20.14,
+  "v_after": 20.15,
+  "per1000_before": 7.31,
+  "per1000_after": 11.19,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     4
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_BRIDGE_HOSPITAL",
+  "name": "Bridge Hospital",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-NK",
+  "file": "Modules/Horizons/Horizons_NK_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "NAN",
+  "icost": 4145,
+  "v_before": 4.76,
+  "target": 22.65,
+  "v_after": 23.08,
+  "per1000_before": 1.15,
+  "per1000_after": 5.57,
+  "peer_median": 5.46,
+  "dominated_before": "BUILDING_HZ_LAND_REGISTRY",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4
+    ],
+    "new": [
+     23
+    ]
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 10,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CANAL_COLONY",
+  "name": "Canal Colony",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZK",
+  "file": "Modules/Horizons/Horizons_ZK_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 870,
+  "v_before": 2.7,
+  "target": 8.66,
+  "v_after": 10.0,
+  "per1000_before": 3.1,
+  "per1000_after": 11.49,
+  "peer_median": 9.95,
+  "dominated_before": "BUILDING_BUSINESS_SCHOOL",
+  "note": "beats BUILDING_BUSINESS_SCHOOL at YieldChanges[1]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CANOE_HOUSE",
+  "name": "Canoe House",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TQ",
+  "file": "Modules/Horizons/Horizons_TQ_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "PRE",
+  "icost": 80,
+  "v_before": 1.07,
+  "target": 3.96,
+  "v_after": 4.26,
+  "per1000_before": 13.31,
+  "per1000_after": 53.31,
+  "peer_median": 49.53,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CAPSTONE_CLOCKWORK_ARK",
+  "name": "Institute of Reliability",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-NK",
+  "file": "Modules/Horizons/Horizons_NK_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "NAN",
+  "icost": 8290,
+  "v_before": 37.79,
+  "target": 82.03,
+  "v_after": 88.79,
+  "per1000_before": 4.56,
+  "per1000_after": 10.71,
+  "peer_median": 9.89,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     7
+    ],
+    "new": [
+     0,
+     32
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CAPSTONE_FEAST",
+  "name": "Compagnie della Calza",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-RE",
+  "file": "Modules/Horizons/Horizons_RE_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 760,
+  "v_before": 28.22,
+  "target": 57.21,
+  "v_after": 58.22,
+  "per1000_before": 37.13,
+  "per1000_after": 76.6,
+  "peer_median": 75.28,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +50 CommerceChanges[2] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     0,
+     0,
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CAPSTONE_MEASURE",
+  "name": "National Standards Laboratory",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JM",
+  "file": "Modules/Horizons/Horizons_JM_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 760,
+  "v_before": 19.37,
+  "target": 57.21,
+  "v_after": 58.12,
+  "per1000_before": 25.49,
+  "per1000_after": 76.48,
+  "peer_median": 75.28,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +15 CommerceChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     3
+    ],
+    "new": [
+     0,
+     33
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CAPSTONE_TILE",
+  "name": "Roofers' Guildhall",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JT",
+  "file": "Modules/Horizons/Horizons_JT_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 760,
+  "v_before": 17.0,
+  "target": 57.21,
+  "v_after": 59.9,
+  "per1000_before": 22.37,
+  "per1000_after": 78.82,
+  "peer_median": 75.28,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +39 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     39
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CARBON_ELECTRODE_WORKS",
+  "name": "Carbon Electrode Works",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZK",
+  "file": "Modules/Horizons/Horizons_ZK_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 870,
+  "v_before": 2.41,
+  "target": 8.66,
+  "v_after": 10.01,
+  "per1000_before": 2.77,
+  "per1000_after": 11.51,
+  "peer_median": 9.95,
+  "dominated_before": "BUILDING_BUSINESS_SCHOOL",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CARPENTERS_FRAMING_YARD",
+  "name": "Carpenter's Framing Yard",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JT",
+  "file": "Modules/Horizons/Horizons_JT_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 1.35,
+  "target": 4.96,
+  "v_after": 5.97,
+  "per1000_before": 4.82,
+  "per1000_after": 21.32,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CARTRIDGE_WORKS",
+  "name": "Cartridge Works",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-RP",
+  "file": "Modules/Horizons/Horizons_RP_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 580,
+  "v_before": 0.07,
+  "target": 7.59,
+  "v_after": 7.77,
+  "per1000_before": 0.12,
+  "per1000_after": 13.4,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CEDAR_SHIPWRIGHTS",
+  "name": "Cedar Shipwrights",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-WM",
+  "file": "Modules/Horizons/Horizons_WM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 1.37,
+  "target": 4.96,
+  "v_after": 5.77,
+  "per1000_before": 4.89,
+  "per1000_after": 20.61,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CELLULOID_WORKS",
+  "name": "Celluloid Works",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TR",
+  "file": "Modules/Horizons/Horizons_TR_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 680,
+  "v_before": 2.47,
+  "target": 6.77,
+  "v_after": 7.57,
+  "per1000_before": 3.63,
+  "per1000_after": 11.13,
+  "peer_median": 9.95,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CHAN_CHAN",
+  "name": "Palaces of Chan Chan",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PG",
+  "file": "Modules/Horizons/Horizons_PG_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 1992,
+  "v_before": 14.43,
+  "target": 22.29,
+  "v_after": 25.71,
+  "per1000_before": 7.24,
+  "per1000_after": 12.91,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     20
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     6,
+     0,
+     4
+    ],
+    "new": [
+     11,
+     0,
+     7
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CHARGING_HUB",
+  "name": "Charging Hub",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZM",
+  "file": "Modules/Horizons/Horizons_ZM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2985,
+  "v_before": 5.26,
+  "target": 19.19,
+  "v_after": 19.86,
+  "per1000_before": 1.76,
+  "per1000_after": 6.65,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_HEATING_AND_COOLING_DISTRICT",
+  "note": "own effects capped at x6; filled +6 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     12
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CHHATRAPATI_SHIVAJI_TERMINUS",
+  "name": "Chhatrapati Shivaji Terminus",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PB",
+  "file": "Modules/Horizons/Horizons_PB_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "IND",
+  "icost": 3930,
+  "v_before": 22.8,
+  "target": 32.03,
+  "v_after": 32.52,
+  "per1000_before": 5.8,
+  "per1000_after": 8.27,
+  "peer_median": 8.15,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     4
+    ],
+    "new": [
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     8
+    ],
+    "new": [
+     12
+    ]
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 25,
+    "new": 35
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CIPHER_OFFICE",
+  "name": "Cipher Office",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HC",
+  "file": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 225,
+  "v_before": 0.49,
+  "target": 3.98,
+  "v_after": 4.09,
+  "per1000_before": 2.18,
+  "per1000_after": 18.18,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     -1,
+     0,
+     0,
+     3
+    ],
+    "new": [
+     -1,
+     0,
+     0,
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CITADELLE_LAFERRIERE",
+  "name": "Citadelle Laferriere",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PG",
+  "file": "Modules/Horizons/Horizons_PG_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 3330,
+  "v_before": 18.45,
+  "target": 30.77,
+  "v_after": 31.12,
+  "per1000_before": 5.54,
+  "per1000_after": 9.35,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iExperience",
+    "old": 4,
+    "new": 7
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CITIZEN_REGISTRY",
+  "name": "Citizen Registry",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TJ",
+  "file": "Modules/Horizons/Horizons_TJ_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 261,
+  "v_before": 2.03,
+  "target": 4.62,
+  "v_after": 5.03,
+  "per1000_before": 7.77,
+  "per1000_after": 19.29,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     5
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     1
+    ],
+    "new": [
+     2
+    ]
+   },
+   {
+    "tag": "iMilitaryProductionModifier",
+    "old": 10,
+    "new": 25
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CITIZEN_SCIENCE_HUB",
+  "name": "Citizen Science Hub",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZM",
+  "file": "Modules/Horizons/Horizons_ZM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2105,
+  "v_before": 6.51,
+  "target": 13.54,
+  "v_after": 14.91,
+  "per1000_before": 3.09,
+  "per1000_after": 7.08,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_ASTRONOMICAL_DATABASE",
+  "note": "beats BUILDING_UNIVERSITY at CommerceChanges[2]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     4,
+     1
+    ],
+    "new": [
+     0,
+     10,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CIVILIAN_CLIMATE_CORPS",
+  "name": "Civilian Climate Corps",
+  "rule": "RAISE",
+  "origin": "Horizons-r02-FW",
+  "file": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "NAN",
+  "icost": 8630,
+  "v_before": 23.31,
+  "target": 85.39,
+  "v_after": 87.56,
+  "per1000_before": 2.7,
+  "per1000_after": 10.15,
+  "peer_median": 9.89,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +33 YieldChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     5
+    ],
+    "new": [
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "tag": "iWorkerSpeedModifier",
+    "old": 25,
+    "new": 75
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     33
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CIVIL_DEFENCE_SHELTERS",
+  "name": "Civil Defence Shelters",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 5905,
+  "v_before": 6.12,
+  "target": 29.73,
+  "v_after": 29.82,
+  "per1000_before": 1.04,
+  "per1000_after": 5.05,
+  "peer_median": 5.04,
+  "dominated_before": "BUILDING_CISLUNAR_ION_CANNON",
+  "note": "no scalable effect; filled +15 YieldChanges[1], +9 CommerceChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CLEPSYDRA_TOWER",
+  "name": "Clepsydra Tower",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-ZI",
+  "file": "Modules/Horizons/Horizons_ZI_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 2.92,
+  "target": 4.96,
+  "v_after": 5.52,
+  "per1000_before": 10.43,
+  "per1000_after": 19.71,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2,
+     1
+    ],
+    "new": [
+     4,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_COILGUN_PROVING_GROUND",
+  "name": "Coilgun Proving Ground",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HN",
+  "file": "Modules/Horizons/Horizons_HN_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2865,
+  "v_before": 2.5,
+  "target": 18.42,
+  "v_after": 19.0,
+  "per1000_before": 0.87,
+  "per1000_after": 6.63,
+  "peer_median": 6.43,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +15 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_COKE_OVENS",
+  "name": "Coke Ovens",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r07-TG",
+  "file": "Modules/Horizons/Horizons_TG_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 555,
+  "v_before": -9.05,
+  "target": 7.26,
+  "v_after": 7.72,
+  "per1000_before": -16.31,
+  "per1000_after": 13.91,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +7 YieldChanges[1] (has production)",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_AIR_POLLUTION",
+    "old": 10,
+    "new": 5
+   },
+   {
+    "tag": "Properties",
+    "prop": "PROPERTY_FLAMMABILITY",
+    "old": 15,
+    "new": 8
+   },
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": -2,
+    "new": -1
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_COMPASS_MAKERS_SHOP",
+  "name": "Compass Maker's Shop",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-JI",
+  "file": "Modules/Horizons/Horizons_JI_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "MED",
+  "icost": 380,
+  "v_before": 1.22,
+  "target": 5.38,
+  "v_after": 6.06,
+  "per1000_before": 3.21,
+  "per1000_after": 15.95,
+  "peer_median": 14.16,
+  "dominated_before": "BUILDING_HZ_COURT_OF_PIEPOWDER",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     6
+    ]
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 10,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CONDOTTA_OFFICE",
+  "name": "Condotta Office",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-RW",
+  "file": "Modules/Horizons/Horizons_RW_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "MED",
+  "icost": 380,
+  "v_before": 0.05,
+  "target": 5.38,
+  "v_after": 6.42,
+  "per1000_before": 0.14,
+  "per1000_after": 16.88,
+  "peer_median": 14.16,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +2 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     -2,
+     0,
+     0,
+     1
+    ],
+    "new": [
+     -2,
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "iMilitaryProductionModifier",
+    "old": 20,
+    "new": 60
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CONSULAR_OFFICE",
+  "name": "Consular Office",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TJ",
+  "file": "Modules/Horizons/Horizons_TJ_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 475,
+  "v_before": 0.8,
+  "target": 6.22,
+  "v_after": 6.92,
+  "per1000_before": 1.69,
+  "per1000_after": 14.56,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +3 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 15,
+    "new": 45
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CORAL_CRYOBANK",
+  "name": "Coral Cryobank",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-NR",
+  "file": "Modules/Horizons/Horizons_NR_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 7805,
+  "v_before": 16.25,
+  "target": 39.3,
+  "v_after": 40.25,
+  "per1000_before": 2.08,
+  "per1000_after": 5.16,
+  "peer_median": 5.04,
+  "dominated_before": "BUILDING_FB9_DEEP_SPACE_MISSION_CONTROL",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     12
+    ],
+    "new": [
+     0,
+     36
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_CORK_WORKSHOP",
+  "name": "Cork Workshop",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TR",
+  "file": "Modules/Horizons/Horizons_TR_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ANC",
+  "icost": 200,
+  "v_before": 1.68,
+  "target": 4.0,
+  "v_after": 4.08,
+  "per1000_before": 8.38,
+  "per1000_after": 20.38,
+  "peer_median": 20.01,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_COVERED_SLIPWAY",
+  "name": "Covered Slipway",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-ZI",
+  "file": "Modules/Horizons/Horizons_ZI_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "MED",
+  "icost": 380,
+  "v_before": 1.01,
+  "target": 5.38,
+  "v_after": 5.41,
+  "per1000_before": 2.66,
+  "per1000_after": 14.24,
+  "peer_median": 14.16,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_COWRIE_EXCHANGE",
+  "name": "Cowrie Exchange",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-WM",
+  "file": "Modules/Horizons/Horizons_WM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 216,
+  "v_before": 1.94,
+  "target": 3.82,
+  "v_after": 3.87,
+  "per1000_before": 8.96,
+  "per1000_after": 17.93,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     4
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     5
+    ],
+    "new": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DIGITAL_CONTINUITY_OFFICE",
+  "name": "Digital Continuity Office",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-ZN",
+  "file": "Modules/Horizons/Horizons_ZN_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 7805,
+  "v_before": 11.65,
+  "target": 39.3,
+  "v_after": 39.65,
+  "per1000_before": 1.49,
+  "per1000_after": 5.08,
+  "peer_median": 5.04,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     8,
+     0,
+     0,
+     4
+    ],
+    "new": [
+     36,
+     0,
+     0,
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DISCOTHEQUE",
+  "name": "Discotheque",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r07-TS",
+  "file": "Modules/Horizons/Horizons_TS_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ATO",
+  "icost": 1605,
+  "v_before": -7.91,
+  "target": 10.83,
+  "v_after": 10.93,
+  "per1000_before": -4.93,
+  "per1000_after": 6.81,
+  "peer_median": 6.75,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_CRIME",
+    "old": 3,
+    "new": 2
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4,
+     0,
+     3
+    ],
+    "new": [
+     6,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DISQUISITIONES_ARITHMETICAE",
+  "name": "Disquisitiones Arithmeticae",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JQ",
+  "file": "Modules/Horizons/Horizons_JQ_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 3480,
+  "v_before": 17.62,
+  "target": 32.16,
+  "v_after": 33.08,
+  "per1000_before": 5.06,
+  "per1000_after": 9.51,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     8
+    ],
+    "new": [
+     0,
+     17
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     20
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DIVER_TRAINING_SCHOOL",
+  "name": "Diver Training School",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-ZK",
+  "file": "Modules/Horizons/Horizons_ZK_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 870,
+  "v_before": 3.48,
+  "target": 8.66,
+  "v_after": 9.08,
+  "per1000_before": 4.0,
+  "per1000_after": 10.44,
+  "peer_median": 9.95,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DOLLOND_OPTICAL_SHOP",
+  "name": "Dollond Optical Shop",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JI",
+  "file": "Modules/Horizons/Horizons_JI_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 3480,
+  "v_before": 19.72,
+  "target": 32.16,
+  "v_after": 35.67,
+  "per1000_before": 5.67,
+  "per1000_after": 10.25,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2,
+     4,
+     2
+    ],
+    "new": [
+     5,
+     9,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DOMESDAY_BOOK",
+  "name": "Domesday Book",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HC",
+  "file": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 1860,
+  "v_before": 13.93,
+  "target": 20.81,
+  "v_after": 21.05,
+  "per1000_before": 7.49,
+  "per1000_after": 11.32,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "GlobalCommerceModifiers",
+    "old": [
+     5
+    ],
+    "new": [
+     8
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 4,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DOWN_SURVEY",
+  "name": "Down Survey",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-LE",
+  "file": "Modules/Horizons/Horizons_LE_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 2970,
+  "v_before": 17.54,
+  "target": 27.44,
+  "v_after": 27.59,
+  "per1000_before": 5.91,
+  "per1000_after": 9.29,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     5,
+     5,
+     2
+    ],
+    "new": [
+     9,
+     9,
+     3
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DREDGE_YARD",
+  "name": "Dredge Yard",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-RO",
+  "file": "Modules/Horizons/Horizons_RO_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 870,
+  "v_before": 1.53,
+  "target": 8.66,
+  "v_after": 9.57,
+  "per1000_before": 1.76,
+  "per1000_after": 11.0,
+  "peer_median": 9.95,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 10,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DRIP_IRRIGATION_FARM",
+  "name": "Drip Irrigation Farm",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-ZL",
+  "file": "Modules/Horizons/Horizons_ZL_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ATO",
+  "icost": 1410,
+  "v_before": 1.2,
+  "target": 9.51,
+  "v_after": 10.2,
+  "per1000_before": 0.85,
+  "per1000_after": 7.23,
+  "peer_median": 6.75,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DROVE_ROAD_STATION",
+  "name": "Drove Road Station",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-JF",
+  "file": "Modules/Horizons/Horizons_JF_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 1.8,
+  "target": 4.96,
+  "v_after": 5.4,
+  "per1000_before": 6.43,
+  "per1000_after": 19.29,
+  "peer_median": 17.7,
+  "dominated_before": "BUILDING_ANIMAL_SNARE_TRAPS",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     3
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_DYEHOUSE",
+  "name": "Dyehouse",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TL",
+  "file": "Modules/Horizons/Horizons_TL_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ANC",
+  "icost": 153,
+  "v_before": 0.57,
+  "target": 3.06,
+  "v_after": 3.57,
+  "per1000_before": 3.7,
+  "per1000_after": 23.31,
+  "peer_median": 20.01,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2,
+     0,
+     1
+    ],
+    "new": [
+     5,
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_EARTHGUARD_DIRECTORATE",
+  "name": "Earthguard Directorate",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "TRA",
+  "icost": 13810,
+  "v_before": 28.9,
+  "target": 71.26,
+  "v_after": 71.5,
+  "per1000_before": 2.09,
+  "per1000_after": 5.18,
+  "peer_median": 5.16,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +30 YieldChanges[1], +12 CommerceChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     30
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ELECTRICAL_LABORATORY",
+  "name": "Electrical Laboratory",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r07-TE",
+  "file": "Modules/Horizons/Horizons_TE_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 680,
+  "v_before": 3.5,
+  "target": 6.77,
+  "v_after": 7.5,
+  "per1000_before": 5.15,
+  "per1000_after": 11.03,
+  "peer_median": 9.95,
+  "dominated_before": "BUILDING_ANATOMY_LAB",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     -5,
+     4
+    ],
+    "new": [
+     -5,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ELECTROLYTIC_REFINERY",
+  "name": "Electrolytic Refinery",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TG",
+  "file": "Modules/Horizons/Horizons_TG_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 710,
+  "v_before": 0.57,
+  "target": 7.06,
+  "v_after": 7.57,
+  "per1000_before": 0.8,
+  "per1000_after": 10.66,
+  "peer_median": 9.95,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ELECTROSYNTHESIS_CELL_HALL",
+  "name": "Electrosynthesis Cell Hall",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-NH",
+  "file": "Modules/Horizons/Horizons_NH_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 7805,
+  "v_before": 10.4,
+  "target": 39.3,
+  "v_after": 39.5,
+  "per1000_before": 1.33,
+  "per1000_after": 5.06,
+  "peer_median": 5.04,
+  "dominated_before": "BUILDING_FARMSCRAPER_II",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     6,
+     4
+    ],
+    "new": [
+     23,
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ENGINE_HOUSE",
+  "name": "Engine House",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TE",
+  "file": "Modules/Horizons/Horizons_TE_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 535,
+  "v_before": 1.51,
+  "target": 7.0,
+  "v_after": 7.01,
+  "per1000_before": 2.82,
+  "per1000_after": 13.1,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ERIE_CANAL",
+  "name": "Erie Canal",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PG",
+  "file": "Modules/Horizons/Horizons_PG_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 2850,
+  "v_before": 16.05,
+  "target": 26.33,
+  "v_after": 31.03,
+  "per1000_before": 5.63,
+  "per1000_after": 10.89,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     6
+    ],
+    "new": [
+     11
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 25,
+    "new": 45
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_EVER_NORMAL_GRANARY",
+  "name": "Ever-Normal Granary",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-CU",
+  "file": "Modules/Horizons/Horizons_CU_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 2.07,
+  "target": 4.96,
+  "v_after": 5.61,
+  "per1000_before": 7.39,
+  "per1000_after": 20.03,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "iHealth",
+    "old": 1,
+    "new": 3
+   },
+   {
+    "tag": "iFoodKept",
+    "old": 10,
+    "new": 25
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FACTORY_TIME_CLOCK",
+  "name": "Factory Time Clock",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r07-TK",
+  "file": "Modules/Horizons/Horizons_TK_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 800,
+  "v_before": -1.72,
+  "target": 7.96,
+  "v_after": 8.73,
+  "per1000_before": -2.16,
+  "per1000_after": 10.91,
+  "peer_median": 9.95,
+  "dominated_before": "BUILDING_COTTAGE_INDUSTRY",
+  "note": "own effects capped at x6; filled +5 YieldChanges[1] (has production)",
+  "edits": [
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FINERY_FORGE",
+  "name": "Finery Forge",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r07-TG",
+  "file": "Modules/Horizons/Horizons_TG_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "MED",
+  "icost": 310,
+  "v_before": -0.3,
+  "target": 4.39,
+  "v_after": 4.88,
+  "per1000_before": -0.96,
+  "per1000_after": 15.74,
+  "peer_median": 14.16,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_AIR_POLLUTION",
+    "old": 3,
+    "new": 2
+   },
+   {
+    "tag": "Properties",
+    "prop": "PROPERTY_FLAMMABILITY",
+    "old": 10,
+    "new": 5
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     2
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FIRE_DRUG_WORKSHOP",
+  "name": "Fire-Drug Workshop",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-RP",
+  "file": "Modules/Horizons/Horizons_RP_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "MED",
+  "icost": 332,
+  "v_before": 0.86,
+  "target": 4.7,
+  "v_after": 5.06,
+  "per1000_before": 2.6,
+  "per1000_after": 15.25,
+  "peer_median": 14.16,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FIRE_SETTING_GALLERY",
+  "name": "Fire-Setting Gallery",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-CM",
+  "file": "Modules/Horizons/Horizons_CM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ANC",
+  "icost": 153,
+  "v_before": 0.36,
+  "target": 3.06,
+  "v_after": 3.66,
+  "per1000_before": 2.34,
+  "per1000_after": 23.91,
+  "peer_median": 20.01,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FLOTATION_MILL",
+  "name": "Flotation Mill",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r08-CM",
+  "file": "Modules/Horizons/Horizons_CM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 870,
+  "v_before": -3.31,
+  "target": 8.66,
+  "v_after": 8.76,
+  "per1000_before": -3.8,
+  "per1000_after": 10.07,
+  "peer_median": 9.95,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_WATER_POLLUTION",
+    "old": 5,
+    "new": 3
+   },
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FLUE_GAS_FEED_PLANT",
+  "name": "Flue Gas Feed Plant",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-NH",
+  "file": "Modules/Horizons/Horizons_NH_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 7505,
+  "v_before": 15.33,
+  "target": 37.79,
+  "v_after": 44.53,
+  "per1000_before": 2.04,
+  "per1000_after": 5.93,
+  "peer_median": 5.04,
+  "dominated_before": "BUILDING_FARMSCRAPER_II",
+  "note": "beats BUILDING_FARMSCRAPER_II at YieldChanges[1]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     5
+    ],
+    "new": [
+     22,
+     6
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FLYWHEEL_STORAGE_HALL",
+  "name": "Flywheel Storage Hall",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZM",
+  "file": "Modules/Horizons/Horizons_ZM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2305,
+  "v_before": 4.4,
+  "target": 14.82,
+  "v_after": 15.4,
+  "per1000_before": 1.91,
+  "per1000_after": 6.68,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_AUTOMATED_SWITCHBOARD",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     4
+    ],
+    "new": [
+     0,
+     14
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FORTNIGHT_MIRROR_ARRAY",
+  "name": "Fortnight Mirror Array",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-WT",
+  "file": "Modules/Horizons/Horizons_WT_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 9455,
+  "v_before": 7.2,
+  "target": 82.16,
+  "v_after": 84.8,
+  "per1000_before": 0.76,
+  "per1000_after": 8.97,
+  "peer_median": 8.69,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +86 CommerceChanges[0], +8 YieldChanges[1] (no food in space)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     86
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_FRONTIER_MAGAZINE",
+  "name": "Frontier Magazine",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-CR",
+  "file": "Modules/Horizons/Horizons_CR_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 425,
+  "v_before": 0.46,
+  "target": 5.56,
+  "v_after": 6.28,
+  "per1000_before": 1.08,
+  "per1000_after": 14.78,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +3 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "iMilitaryProductionModifier",
+    "old": 15,
+    "new": 45
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_GAS_FERMENTATION_PLANT",
+  "name": "Gas-Fermentation Plant",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-NH",
+  "file": "Modules/Horizons/Horizons_NH_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 7505,
+  "v_before": 10.2,
+  "target": 37.79,
+  "v_after": 38.8,
+  "per1000_before": 1.36,
+  "per1000_after": 5.17,
+  "peer_median": 5.04,
+  "dominated_before": "BUILDING_FARMSCRAPER_II",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     8,
+     2
+    ],
+    "new": [
+     30,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_GELATI_ACADEMY",
+  "name": "Gelati Academy",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PF",
+  "file": "Modules/Horizons/Horizons_PF_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 760,
+  "v_before": 17.84,
+  "target": 57.21,
+  "v_after": 58.51,
+  "per1000_before": 23.48,
+  "per1000_after": 76.99,
+  "peer_median": 75.28,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     3,
+     3
+    ],
+    "new": [
+     0,
+     17,
+     17
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     30
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 11
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_GOLDSMITHS_WORKSHOP",
+  "name": "Goldsmiths' Workshop",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-RJ",
+  "file": "Modules/Horizons/Horizons_RJ_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ANC",
+  "icost": 200,
+  "v_before": 0.09,
+  "target": 4.0,
+  "v_after": 4.49,
+  "per1000_before": 0.45,
+  "per1000_after": 22.45,
+  "peer_median": 20.01,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2,
+     0,
+     1
+    ],
+    "new": [
+     6,
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_GOVERNORS_RESIDENCE",
+  "name": "Governor's Residence",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-CD",
+  "file": "Modules/Horizons/Horizons_CD_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 261,
+  "v_before": 1.53,
+  "target": 4.62,
+  "v_after": 5.63,
+  "per1000_before": 5.86,
+  "per1000_after": 21.57,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +1 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     1
+    ],
+    "new": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_GREAT_BARN",
+  "name": "Great Barn",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JT",
+  "file": "Modules/Horizons/Horizons_JT_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 0.75,
+  "target": 4.96,
+  "v_after": 5.47,
+  "per1000_before": 2.68,
+  "per1000_after": 19.54,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     6
+    ]
+   },
+   {
+    "tag": "iFoodKept",
+    "old": 10,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HABER_BOSCH_WORKS",
+  "name": "Haber-Bosch Works",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HT",
+  "file": "Modules/Horizons/Horizons_HT_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "ATO",
+  "icost": 6480,
+  "v_before": 12.67,
+  "target": 48.34,
+  "v_after": 50.07,
+  "per1000_before": 1.95,
+  "per1000_after": 7.73,
+  "peer_median": 7.46,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "GlobalYieldModifiers",
+    "old": [
+     9
+    ],
+    "new": [
+     15
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HABITAT_APPROACH_WATCH",
+  "name": "Habitat Approach Watch",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-CH",
+  "file": "Modules/Horizons/Horizons_CH_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2205,
+  "v_before": 4.4,
+  "target": 14.18,
+  "v_after": 14.6,
+  "per1000_before": 2.0,
+  "per1000_after": 6.62,
+  "peer_median": 6.43,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +2 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     24
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HABITAT_CIPHER_BUREAU",
+  "name": "Habitat Cipher Bureau",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "NAN",
+  "icost": 9310,
+  "v_before": 28.78,
+  "target": 92.12,
+  "v_after": 68.21,
+  "per1000_before": 3.09,
+  "per1000_after": 7.33,
+  "peer_median": 9.89,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +20 YieldChanges[1] (advisor); at round 9 caps (Nanotech): 74 % of the target",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     0,
+     40
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     80
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     0,
+     0,
+     5
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     20
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HAFTING_BENCH",
+  "name": "Hafting Bench",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HP",
+  "file": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "PRE",
+  "icost": 50,
+  "v_before": 0.13,
+  "target": 2.48,
+  "v_after": 3.43,
+  "per1000_before": 2.52,
+  "per1000_after": 68.52,
+  "peer_median": 49.53,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +3 YieldChanges[1] (workplace)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HANLIN_ACADEMY",
+  "name": "Hanlin Academy",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r11-PC",
+  "file": "Modules/Horizons/Horizons_PC_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 760,
+  "v_before": 14.39,
+  "target": 57.21,
+  "v_after": 59.41,
+  "per1000_before": 18.94,
+  "per1000_after": 78.18,
+  "peer_median": 75.28,
+  "dominated_before": "BUILDING_HZ_NIZAMIYYA",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     4,
+     2
+    ],
+    "new": [
+     0,
+     23,
+     12
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     30
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 12
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HARBOR_MOLE",
+  "name": "Harbor Mole",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-RO",
+  "file": "Modules/Horizons/Horizons_RO_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 1.34,
+  "target": 4.96,
+  "v_after": 5.26,
+  "per1000_before": 4.79,
+  "per1000_after": 18.79,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     5
+    ]
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 10,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HARBOR_TIME_BALL",
+  "name": "Harbor Time Ball",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TK",
+  "file": "Modules/Horizons/Horizons_TK_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 535,
+  "v_before": 1.26,
+  "target": 7.0,
+  "v_after": 7.84,
+  "per1000_before": 2.36,
+  "per1000_after": 14.65,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +5 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 10,
+    "new": 30
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HARBOUR_TIDE_POLE",
+  "name": "Harbour Tide Pole",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-JH",
+  "file": "Modules/Horizons/Horizons_JH_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 440,
+  "v_before": 1.6,
+  "target": 5.76,
+  "v_after": 6.4,
+  "per1000_before": 3.64,
+  "per1000_after": 14.55,
+  "peer_median": 13.09,
+  "dominated_before": "BUILDING_THIEVES_HIDEOUT",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HAUDENOSAUNEE_GRAND_COUNCIL",
+  "name": "Great Law of Peace",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PG",
+  "file": "Modules/Horizons/Horizons_PG_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 600,
+  "v_before": 12.55,
+  "target": 45.17,
+  "v_after": 45.85,
+  "per1000_before": 20.92,
+  "per1000_after": 76.42,
+  "peer_median": 75.28,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     21
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 5
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 11
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HOHOKAM_CANALS",
+  "name": "Hohokam Canals",
+  "rule": "RAISE",
+  "origin": "Horizons-r12-KB",
+  "file": "Modules/Horizons/Horizons_KB_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 1920,
+  "v_before": 14.65,
+  "target": 21.48,
+  "v_after": 21.9,
+  "per1000_before": 7.63,
+  "per1000_after": 11.41,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +2 YieldChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "iHealth",
+    "old": 3,
+    "new": 6
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HONRADO_CONCEJO_DE_LA_MESTA",
+  "name": "Honrado Concejo de la Mesta",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JF",
+  "file": "Modules/Horizons/Horizons_JF_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 2280,
+  "v_before": 16.61,
+  "target": 25.51,
+  "v_after": 27.62,
+  "per1000_before": 7.28,
+  "per1000_after": 12.11,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     4
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4
+    ],
+    "new": [
+     7
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     10
+    ],
+    "new": [
+     20
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HOUSEHOLD_SURVEY_OFFICE",
+  "name": "Household Survey Office",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZL",
+  "file": "Modules/Horizons/Horizons_ZL_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ATO",
+  "icost": 1685,
+  "v_before": 2.12,
+  "target": 11.37,
+  "v_after": 12.33,
+  "per1000_before": 1.26,
+  "per1000_after": 7.31,
+  "peer_median": 6.75,
+  "dominated_before": "BUILDING_HZ_CADASTRAL_OFFICE",
+  "note": "own effects capped at x6; filled +2 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     12
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HULL_CONSTABULARY",
+  "name": "Hull Constabulary",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "NAN",
+  "icost": 3385,
+  "v_before": 4.55,
+  "target": 18.5,
+  "v_after": 18.75,
+  "per1000_before": 1.34,
+  "per1000_after": 5.54,
+  "peer_median": 5.46,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +10 YieldChanges[1], +4 CommerceChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     10
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HULL_WALKER_BAY",
+  "name": "Hull Walker Bay",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-RH",
+  "file": "Modules/Horizons/Horizons_RH_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 5905,
+  "v_before": 10.25,
+  "target": 29.73,
+  "v_after": 29.75,
+  "per1000_before": 1.74,
+  "per1000_after": 5.04,
+  "peer_median": 5.04,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +12 CommerceChanges[0] (has production)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     6
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HUSUNI_KUBWA",
+  "name": "Husuni Kubwa",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PA",
+  "file": "Modules/Horizons/Horizons_PA_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 1800,
+  "v_before": 13.9,
+  "target": 20.14,
+  "v_after": 21.13,
+  "per1000_before": 7.72,
+  "per1000_after": 11.74,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4,
+     0,
+     2
+    ],
+    "new": [
+     6,
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 25,
+    "new": 40
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HYDROGEN_BACTERIA_FARM",
+  "name": "Hydrogen Bacteria Farm",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-NH",
+  "file": "Modules/Horizons/Horizons_NH_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 7505,
+  "v_before": 14.5,
+  "target": 37.79,
+  "v_after": 41.1,
+  "per1000_before": 1.93,
+  "per1000_after": 5.48,
+  "peer_median": 5.04,
+  "dominated_before": "BUILDING_FARMSCRAPER_II",
+  "note": "beats BUILDING_FARMSCRAPER_II at CommerceChanges[2]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     6
+    ],
+    "new": [
+     15
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 1,
+    "new": 3
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_HYDROPHONE_STATION",
+  "name": "Hydrophone Station",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r01-HT",
+  "file": "Modules/Horizons/Horizons_HT_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ATO",
+  "icost": 1130,
+  "v_before": -0.08,
+  "target": 7.62,
+  "v_after": 8.12,
+  "per1000_before": -0.07,
+  "per1000_after": 7.19,
+  "peer_median": 6.75,
+  "dominated_before": "BUILDING_SECURITY_BUREAU",
+  "note": "own effects capped at x6; filled +2 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     -2,
+     0,
+     0,
+     3
+    ],
+    "new": [
+     -2,
+     0,
+     0,
+     18
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_IWAKURA_MISSION",
+  "name": "Iwakura Mission",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PC",
+  "file": "Modules/Horizons/Horizons_PC_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "IND",
+  "icost": 1660,
+  "v_before": 15.25,
+  "target": 26.39,
+  "v_after": 29.32,
+  "per1000_before": 9.19,
+  "per1000_after": 17.66,
+  "peer_median": 15.9,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     4,
+     2
+    ],
+    "new": [
+     0,
+     7,
+     4
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     20
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 25,
+    "new": 45
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_JANTAR_MANTAR",
+  "name": "Jantar Mantar",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZQ",
+  "file": "Modules/Horizons/Horizons_ZQ_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 3480,
+  "v_before": 18.99,
+  "target": 32.16,
+  "v_after": 32.7,
+  "per1000_before": 5.46,
+  "per1000_after": 9.4,
+  "peer_median": 9.24,
+  "dominated_before": "BUILDING_HZ_ULUGH_BEG_OBSERVATORY",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     6
+    ],
+    "new": [
+     0,
+     11
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     20
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_KEYED_ARMOURY",
+  "name": "Keyed Armoury",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "NAN",
+  "icost": 3245,
+  "v_before": 2.6,
+  "target": 17.73,
+  "v_after": 18.4,
+  "per1000_before": 0.8,
+  "per1000_after": 5.67,
+  "peer_median": 5.46,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +10 YieldChanges[1], +6 CommerceChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     10
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_KINETIC_IMPACTOR_YARD",
+  "name": "Kinetic Impactor Yard",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-CR",
+  "file": "Modules/Horizons/Horizons_CR_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2985,
+  "v_before": 7.3,
+  "target": 19.19,
+  "v_after": 19.8,
+  "per1000_before": 2.45,
+  "per1000_after": 6.63,
+  "peer_median": 6.43,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +6 CommerceChanges[0] (has production)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     3
+    ],
+    "new": [
+     0,
+     10
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LARREYS_FLYING_AMBULANCES",
+  "name": "Larrey's Flying Ambulances",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JR",
+  "file": "Modules/Horizons/Horizons_JR_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 2640,
+  "v_before": 13.99,
+  "target": 24.39,
+  "v_after": 29.29,
+  "per1000_before": 5.3,
+  "per1000_after": 11.09,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 5
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LAUNCH_LICENSING_OFFICE",
+  "name": "Launch Licensing Office",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TJ",
+  "file": "Modules/Horizons/Horizons_TJ_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2505,
+  "v_before": 4.69,
+  "target": 16.11,
+  "v_after": 16.69,
+  "per1000_before": 1.87,
+  "per1000_after": 6.66,
+  "peer_median": 6.43,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4
+    ],
+    "new": [
+     19
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LED_FOUNDRY",
+  "name": "LED Foundry",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZM",
+  "file": "Modules/Horizons/Horizons_ZM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2985,
+  "v_before": 4.5,
+  "target": 19.19,
+  "v_after": 20.1,
+  "per1000_before": 1.51,
+  "per1000_after": 6.73,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_4D_PRINTING_STUDIO",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     4
+    ],
+    "new": [
+     0,
+     16
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LES_HALLES",
+  "name": "Les Halles",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TH",
+  "file": "Modules/Horizons/Horizons_TH_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 760,
+  "v_before": 24.65,
+  "target": 57.21,
+  "v_after": 57.35,
+  "per1000_before": 32.43,
+  "per1000_after": 75.46,
+  "peer_median": 75.28,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     12
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4,
+     0,
+     2
+    ],
+    "new": [
+     16,
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 8
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LICK_OBSERVATORY",
+  "name": "Lick Observatory",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-ZR",
+  "file": "Modules/Horizons/Horizons_ZR_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "IND",
+  "icost": 5220,
+  "v_before": 33.24,
+  "target": 42.54,
+  "v_after": 42.81,
+  "per1000_before": 6.37,
+  "per1000_after": 8.2,
+  "peer_median": 8.15,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     12
+    ],
+    "new": [
+     0,
+     17
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     15
+    ],
+    "new": [
+     0,
+     20
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LIME_KILN",
+  "name": "Lime Kiln",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r07-TA",
+  "file": "Modules/Horizons/Horizons_TA_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ANC",
+  "icost": 153,
+  "v_before": 0.87,
+  "target": 3.06,
+  "v_after": 3.87,
+  "per1000_before": 5.66,
+  "per1000_after": 25.26,
+  "peer_median": 20.01,
+  "dominated_before": "BUILDING_STONE_QUARRY",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LONG_LIFE_FOUNDRY",
+  "name": "Long-Life Foundry",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-NK",
+  "file": "Modules/Horizons/Horizons_NK_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 10155,
+  "v_before": 20.0,
+  "target": 88.25,
+  "v_after": 89.3,
+  "per1000_before": 1.97,
+  "per1000_after": 8.79,
+  "peer_median": 8.69,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +13 YieldChanges[1] (has production)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     73
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LOTTERY_OFFICE",
+  "name": "Lottery Office",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r07-TN",
+  "file": "Modules/Horizons/Horizons_TN_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 475,
+  "v_before": -7.45,
+  "target": 6.22,
+  "v_after": 6.56,
+  "per1000_before": -15.68,
+  "per1000_after": 13.81,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_CRIME",
+    "old": 3,
+    "new": 2
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     6
+    ],
+    "new": [
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LUNAR_CELL_VAULT",
+  "name": "Lunar Cell Vault",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-NR",
+  "file": "Modules/Horizons/Horizons_NR_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 10555,
+  "v_before": 16.8,
+  "target": 91.72,
+  "v_after": 92.6,
+  "per1000_before": 1.59,
+  "per1000_after": 8.77,
+  "peer_median": 8.69,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +18 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     12,
+     8
+    ],
+    "new": [
+     0,
+     47,
+     43
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MACHINE_STEWARDSHIP_DIRECTORATE",
+  "name": "Machine Stewardship Directorate",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BI",
+  "file": "Modules/Horizons/Horizons_BI_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "TRA",
+  "icost": 13310,
+  "v_before": 46.4,
+  "target": 68.68,
+  "v_after": 68.9,
+  "per1000_before": 3.49,
+  "per1000_after": 5.18,
+  "peer_median": 5.16,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     25
+    ],
+    "new": [
+     0,
+     30
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     15
+    ],
+    "new": [
+     0,
+     32
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MAGNETOMETER_STATION",
+  "name": "Magnetometer Station",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-ZM",
+  "file": "Modules/Horizons/Horizons_ZM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2985,
+  "v_before": 6.64,
+  "target": 19.19,
+  "v_after": 19.64,
+  "per1000_before": 2.22,
+  "per1000_after": 6.58,
+  "peer_median": 6.43,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     4
+    ],
+    "new": [
+     0,
+     17
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MANILA_GALLEON",
+  "name": "Manila Galleon",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HR",
+  "file": "Modules/Horizons/Horizons_HR_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 2730,
+  "v_before": 14.45,
+  "target": 25.23,
+  "v_after": 27.83,
+  "per1000_before": 5.29,
+  "per1000_after": 10.19,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4
+    ],
+    "new": [
+     7
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 50,
+    "new": 90
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MANSIO",
+  "name": "Mansio",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TC",
+  "file": "Modules/Horizons/Horizons_TC_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 243,
+  "v_before": 1.78,
+  "target": 4.3,
+  "v_after": 4.94,
+  "per1000_before": 7.33,
+  "per1000_after": 20.33,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1,
+     0,
+     0,
+     2
+    ],
+    "new": [
+     3,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 5,
+    "new": 15
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MANSIO_OF_THE_PASS",
+  "name": "Mansio of the Pass",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JP",
+  "file": "Modules/Horizons/Horizons_JP_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 1.16,
+  "target": 4.96,
+  "v_after": 5.08,
+  "per1000_before": 4.14,
+  "per1000_after": 18.14,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     5
+    ]
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 10,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MEZHYRICH",
+  "name": "Mammoth-Bone Huts of Mezhyrich",
+  "rule": "RAISE",
+  "origin": "Horizons-r13-FD",
+  "file": "Modules/Horizons/Horizons_FD_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "PRE",
+  "icost": 270,
+  "v_before": 5.28,
+  "target": 10.6,
+  "v_after": 12.48,
+  "per1000_before": 19.56,
+  "per1000_after": 46.22,
+  "peer_median": 39.26,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "iHappiness",
+    "old": 1,
+    "new": 4
+   },
+   {
+    "tag": "iHealth",
+    "old": 1,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MILITIA_DRILL_HALL",
+  "name": "Militia Drill Hall",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "NAN",
+  "icost": 3975,
+  "v_before": 4.03,
+  "target": 21.72,
+  "v_after": 22.23,
+  "per1000_before": 1.01,
+  "per1000_after": 5.59,
+  "peer_median": 5.46,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +10 YieldChanges[1], +9 CommerceChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     10
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MILLENNIAL_WORKSHOP",
+  "name": "Millennial Workshop",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-NK",
+  "file": "Modules/Horizons/Horizons_NK_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 10155,
+  "v_before": 14.6,
+  "target": 88.25,
+  "v_after": 88.7,
+  "per1000_before": 1.44,
+  "per1000_after": 8.73,
+  "peer_median": 8.69,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +26 YieldChanges[1] (has production)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     56
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     36
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MINT_OF_POTOSI",
+  "name": "Mint of Potosi",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HR",
+  "file": "Modules/Horizons/Horizons_HR_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 2550,
+  "v_before": 9.2,
+  "target": 23.56,
+  "v_after": 26.35,
+  "per1000_before": 3.61,
+  "per1000_after": 10.33,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     10
+    ],
+    "new": [
+     23
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MIRROR_MAKERS_WORKSHOP",
+  "name": "Mirror Maker's Workshop",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-CL",
+  "file": "Modules/Horizons/Horizons_CL_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 2.45,
+  "target": 4.96,
+  "v_after": 5.25,
+  "per1000_before": 8.75,
+  "per1000_after": 18.75,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1,
+     0,
+     1
+    ],
+    "new": [
+     3,
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MIRROR_SILVERING_WORKS",
+  "name": "Mirror Silvering Works",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZJ",
+  "file": "Modules/Horizons/Horizons_ZJ_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 580,
+  "v_before": 1.81,
+  "target": 7.59,
+  "v_after": 7.81,
+  "per1000_before": 3.11,
+  "per1000_after": 13.46,
+  "peer_median": 13.09,
+  "dominated_before": "BUILDING_ANIMAL_RACE_TRACK",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3,
+     0,
+     1
+    ],
+    "new": [
+     9,
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MODEL_TRAINING_CLUSTER",
+  "name": "Model Training Cluster",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r08-CN",
+  "file": "Modules/Horizons/Horizons_CN_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2985,
+  "v_before": 3.85,
+  "target": 19.19,
+  "v_after": 19.7,
+  "per1000_before": 1.29,
+  "per1000_after": 6.6,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_HZ_ELECTRICAL_STANDARDS_LABORATORY",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     -10,
+     8
+    ],
+    "new": [
+     -10,
+     20
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_MUSIC_HALL",
+  "name": "Music Hall",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-CS",
+  "file": "Modules/Horizons/Horizons_CS_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 870,
+  "v_before": 0.54,
+  "target": 8.66,
+  "v_after": 11.74,
+  "per1000_before": 0.62,
+  "per1000_after": 13.49,
+  "peer_median": 9.95,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3,
+     0,
+     2
+    ],
+    "new": [
+     5,
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_NAN_MADOL",
+  "name": "Nan Madol",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PG",
+  "file": "Modules/Horizons/Horizons_PG_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 1800,
+  "v_before": 14.35,
+  "target": 20.14,
+  "v_after": 21.2,
+  "per1000_before": 7.97,
+  "per1000_after": 11.78,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     6
+    ],
+    "new": [
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_NAVIGATION_INSTRUMENT_WORKS",
+  "name": "Navigation Instrument Works",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HI",
+  "file": "Modules/Horizons/Horizons_HI_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 830,
+  "v_before": 2.56,
+  "target": 8.26,
+  "v_after": 8.96,
+  "per1000_before": 3.08,
+  "per1000_after": 10.8,
+  "peer_median": 9.95,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_NAVIGLIO_GRANDE",
+  "name": "Naviglio Grande",
+  "rule": "RAISE",
+  "origin": "Horizons-r12-KB",
+  "file": "Modules/Horizons/Horizons_KB_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 2280,
+  "v_before": 16.97,
+  "target": 25.51,
+  "v_after": 28.65,
+  "per1000_before": 7.44,
+  "per1000_after": 12.57,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     6
+    ],
+    "new": [
+     0,
+     11
+    ]
+   },
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     15
+    ],
+    "new": [
+     0,
+     25
+    ]
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_NITRARY",
+  "name": "Nitrary",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r07-TR",
+  "file": "Modules/Horizons/Horizons_TR_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 410,
+  "v_before": 0.24,
+  "target": 5.37,
+  "v_after": 6.32,
+  "per1000_before": 0.58,
+  "per1000_after": 15.41,
+  "peer_median": 13.09,
+  "dominated_before": "BUILDING_HZ_TUNTIAN_GARRISON_FARM",
+  "note": "own effects capped at x6; filled +4 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "iMilitaryProductionModifier",
+    "old": 10,
+    "new": 30
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_NIZAMIYYA",
+  "name": "The Nizamiyya",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PA",
+  "file": "Modules/Horizons/Horizons_PA_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 600,
+  "v_before": 16.52,
+  "target": 45.17,
+  "v_after": 46.14,
+  "per1000_before": 27.53,
+  "per1000_after": 76.9,
+  "peer_median": 75.28,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     4,
+     2
+    ],
+    "new": [
+     0,
+     17,
+     8
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     30
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 8
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_OCEAN_CLEANUP",
+  "name": "The Ocean Cleanup",
+  "rule": "RAISE",
+  "origin": "Horizons-r02-FW",
+  "file": "Modules/Horizons/Horizons_FW_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "NAN",
+  "icost": 27930,
+  "v_before": 22.14,
+  "target": 46.36,
+  "v_after": 48.14,
+  "per1000_before": 0.79,
+  "per1000_after": 1.72,
+  "peer_median": 1.66,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +26 YieldChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     26
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_OPEN_COURSEWARE_STUDIO",
+  "name": "Open Courseware Studio",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZM",
+  "file": "Modules/Horizons/Horizons_ZM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2105,
+  "v_before": 6.74,
+  "target": 13.54,
+  "v_after": 14.74,
+  "per1000_before": 3.2,
+  "per1000_after": 7.0,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_ANIMAL_TESTING_LAB",
+  "note": "beats BUILDING_CITY_COLLEGE at CommerceChanges[1]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     3
+    ],
+    "new": [
+     0,
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ORBITAL_HERITAGE_TRUST",
+  "name": "Orbital Heritage Trust",
+  "rule": "RAISE",
+  "origin": "Horizons-r03-OW",
+  "file": "Modules/Horizons/Horizons_OW_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "NAN",
+  "icost": 20255,
+  "v_before": 88.0,
+  "target": 200.42,
+  "v_after": 131.0,
+  "per1000_before": 4.34,
+  "per1000_after": 6.47,
+  "peer_median": 9.89,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +20 YieldChanges[1] (advisor); at round 9 caps (Nanotech): 65 % of the target",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     20,
+     0,
+     30,
+     0
+    ],
+    "new": [
+     35,
+     0,
+     45,
+     0
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     20
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PALAESTRA",
+  "name": "Palaestra",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-LM",
+  "file": "Modules/Horizons/Horizons_LM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 2.44,
+  "target": 4.96,
+  "v_after": 5.44,
+  "per1000_before": 8.71,
+  "per1000_after": 19.43,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "iHealth",
+    "old": 1,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PARAKRAMA_SAMUDRA",
+  "name": "Parakrama Samudra",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PB",
+  "file": "Modules/Horizons/Horizons_PB_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 1992,
+  "v_before": 13.84,
+  "target": 22.29,
+  "v_after": 22.76,
+  "per1000_before": 6.95,
+  "per1000_after": 11.43,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     8
+    ],
+    "new": [
+     14
+    ]
+   },
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     10
+    ],
+    "new": [
+     15
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iFoodKept",
+    "old": 10,
+    "new": 15
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PARAPEGMA_STONE",
+  "name": "Parapegma Stone",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r08-XA",
+  "file": "Modules/Horizons/Horizons_XA_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 234,
+  "v_before": 1.6,
+  "target": 4.14,
+  "v_after": 4.8,
+  "per1000_before": 6.84,
+  "per1000_after": 20.51,
+  "peer_median": 17.7,
+  "dominated_before": "BUILDING_CLOUD_OBSERVERS_HUT",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     3
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     1
+    ],
+    "new": [
+     0,
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PARCHMENT_MAKER",
+  "name": "Parchment Maker",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TW",
+  "file": "Modules/Horizons/Horizons_TW_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 243,
+  "v_before": 1.54,
+  "target": 4.3,
+  "v_after": 6.34,
+  "per1000_before": 6.34,
+  "per1000_after": 26.09,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1,
+     1,
+     1
+    ],
+    "new": [
+     3,
+     3,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PATHFINDERS_LODGE",
+  "name": "Pathfinder's Lodge",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HA",
+  "file": "Modules/Horizons/Horizons_HA_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ANC",
+  "icost": 139,
+  "v_before": 0.38,
+  "target": 2.78,
+  "v_after": 3.68,
+  "per1000_before": 2.7,
+  "per1000_after": 26.44,
+  "peer_median": 20.01,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +3 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PERMANENT_MAGNET_WORKS",
+  "name": "Permanent Magnet Works",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZM",
+  "file": "Modules/Horizons/Horizons_ZM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 1845,
+  "v_before": 3.18,
+  "target": 11.86,
+  "v_after": 12.58,
+  "per1000_before": 1.72,
+  "per1000_after": 6.82,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_AUTOMATED_SWITCHBOARD",
+  "note": "beats BUILDING_HZ_RARE_EARTH_SEPARATION_PLANT at CommerceChanges[2]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     4
+    ],
+    "new": [
+     0,
+     12
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PICKET_FLEET_ACADEMY",
+  "name": "Picket Fleet Academy",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "GAL",
+  "icost": 20310,
+  "v_before": 21.5,
+  "target": 62.96,
+  "v_after": 63.5,
+  "per1000_before": 1.06,
+  "per1000_after": 3.13,
+  "peer_median": 3.1,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     20
+    ],
+    "new": [
+     0,
+     0,
+     90
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PIPELINE_PUMPING_STATION",
+  "name": "Pipeline Pumping Station",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-CM",
+  "file": "Modules/Horizons/Horizons_CM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 870,
+  "v_before": 2.95,
+  "target": 8.66,
+  "v_after": 9.35,
+  "per1000_before": 3.39,
+  "per1000_after": 10.75,
+  "peer_median": 9.95,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4
+    ],
+    "new": [
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PLASMA_PHYSICS_LAB",
+  "name": "Plasma Physics Laboratory",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r01-HN",
+  "file": "Modules/Horizons/Horizons_HN_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2305,
+  "v_before": 1.08,
+  "target": 14.82,
+  "v_after": 15.08,
+  "per1000_before": 0.47,
+  "per1000_after": 6.54,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_HZ_RADIOCHEMISTRY_LABORATORY",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     -8,
+     6
+    ],
+    "new": [
+     -8,
+     20
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PLAYING_CARD_MAKER",
+  "name": "Playing Card Maker",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r08-CA",
+  "file": "Modules/Horizons/Horizons_CA_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "MED",
+  "icost": 380,
+  "v_before": -2.0,
+  "target": 5.38,
+  "v_after": 6.5,
+  "per1000_before": -5.25,
+  "per1000_after": 17.12,
+  "peer_median": 14.16,
+  "dominated_before": "BUILDING_HZ_MASK_MAKERS_GUILD",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2,
+     0,
+     1
+    ],
+    "new": [
+     5,
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 1,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PORTSMOUTH_BLOCK_MILLS",
+  "name": "Portsmouth Block Mills",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HR",
+  "file": "Modules/Horizons/Horizons_HR_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 3330,
+  "v_before": 12.76,
+  "target": 30.77,
+  "v_after": 31.83,
+  "per1000_before": 3.83,
+  "per1000_after": 9.56,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     25
+    ],
+    "new": [
+     0,
+     65
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_POST_HOUSE",
+  "name": "Post House",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-CD",
+  "file": "Modules/Horizons/Horizons_CD_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 261,
+  "v_before": 1.16,
+  "target": 4.62,
+  "v_after": 4.68,
+  "per1000_before": 4.44,
+  "per1000_after": 17.93,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 10,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PROPELLANT_CASTING_PLANT",
+  "name": "Propellant Casting Plant",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r11-RP",
+  "file": "Modules/Horizons/Horizons_RP_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ATO",
+  "icost": 1685,
+  "v_before": -1.85,
+  "target": 11.37,
+  "v_after": 12.39,
+  "per1000_before": -1.1,
+  "per1000_after": 7.35,
+  "peer_median": 6.75,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_AIR_POLLUTION",
+    "old": 3,
+    "new": 2
+   },
+   {
+    "tag": "Properties",
+    "prop": "PROPERTY_FLAMMABILITY",
+    "old": 25,
+    "new": 13
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     3
+    ],
+    "new": [
+     0,
+     9
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PUBLIC_WEIGHERS_POST",
+  "name": "Public Weigher's Post",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JM",
+  "file": "Modules/Horizons/Horizons_JM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 1.16,
+  "target": 4.96,
+  "v_after": 5.08,
+  "per1000_before": 4.14,
+  "per1000_after": 18.14,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     5
+    ]
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 10,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_PUNAKHA_DZONG",
+  "name": "Punakha Dzong",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PB",
+  "file": "Modules/Horizons/Horizons_PB_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 2640,
+  "v_before": 13.74,
+  "target": 24.39,
+  "v_after": 24.99,
+  "per1000_before": 5.2,
+  "per1000_after": 9.47,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     5
+    ],
+    "new": [
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_QOLLQA_STOREHOUSES",
+  "name": "Qollqa Storehouses",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TF",
+  "file": "Modules/Horizons/Horizons_TF_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ANC",
+  "icost": 168,
+  "v_before": 1.46,
+  "target": 3.36,
+  "v_after": 3.88,
+  "per1000_before": 8.69,
+  "per1000_after": 23.1,
+  "peer_median": 20.01,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +2 YieldChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "iFoodKept",
+    "old": 10,
+    "new": 30
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_QUANTUM_KEY_DISTRIBUTION_LINK",
+  "name": "Quantum Key Distribution Link",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZM",
+  "file": "Modules/Horizons/Horizons_ZM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2985,
+  "v_before": 3.4,
+  "target": 19.19,
+  "v_after": 19.8,
+  "per1000_before": 1.14,
+  "per1000_after": 6.63,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_HZ_CERTIFICATE_AUTHORITY",
+  "note": "own effects capped at x6; filled +4 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     18
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_RADAR_SIGNATURE_RANGE",
+  "name": "Radar Signature Range",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HN",
+  "file": "Modules/Horizons/Horizons_HN_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 1845,
+  "v_before": 2.3,
+  "target": 11.86,
+  "v_after": 12.9,
+  "per1000_before": 1.25,
+  "per1000_after": 6.99,
+  "peer_median": 6.43,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +6 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_RAFT_LANDING",
+  "name": "Raft Landing",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HP",
+  "file": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "PRE",
+  "icost": 56,
+  "v_before": 1.06,
+  "target": 2.77,
+  "v_after": 3.06,
+  "per1000_before": 18.93,
+  "per1000_after": 54.64,
+  "peer_median": 49.53,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_RAILHEAD_STOCKYARDS",
+  "name": "Railhead Stockyards",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZK",
+  "file": "Modules/Horizons/Horizons_ZK_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 870,
+  "v_before": -13.87,
+  "target": 8.66,
+  "v_after": 9.53,
+  "per1000_before": -15.94,
+  "per1000_after": 10.96,
+  "peer_median": 9.95,
+  "dominated_before": "BUILDING_BUSINESS_SCHOOL",
+  "note": "own effects capped at x6; filled +4 YieldChanges[1] (has production)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     16
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_RARE_EARTH_SEPARATION_PLANT",
+  "name": "Rare Earth Separation Plant",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r07-TG",
+  "file": "Modules/Horizons/Horizons_TG_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 1845,
+  "v_before": -19.58,
+  "target": 11.86,
+  "v_after": 12.02,
+  "per1000_before": -10.61,
+  "per1000_after": 6.51,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_BUSINESS_SCHOOL",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     3
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2,
+     3
+    ],
+    "new": [
+     10,
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_REGISTAN",
+  "name": "Registan of Samarkand",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PC",
+  "file": "Modules/Horizons/Horizons_PC_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 2460,
+  "v_before": 12.76,
+  "target": 22.73,
+  "v_after": 23.27,
+  "per1000_before": 5.19,
+  "per1000_after": 9.46,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     3,
+     4
+    ],
+    "new": [
+     0,
+     6,
+     8
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     20
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_REGOLITH_HAULER_DEPOT",
+  "name": "Regolith Hauler Depot",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r11-RH",
+  "file": "Modules/Horizons/Horizons_RH_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 5905,
+  "v_before": 12.8,
+  "target": 29.73,
+  "v_after": 30.5,
+  "per1000_before": 2.17,
+  "per1000_after": 5.17,
+  "peer_median": 5.04,
+  "dominated_before": "BUILDING_HZ_PRESSURIZED_ROVER_GARAGE",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     8
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     4
+    ],
+    "new": [
+     0,
+     14
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_RESCUE_COORDINATION_CENTRE",
+  "name": "Rescue Coordination Centre",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "NAN",
+  "icost": 8970,
+  "v_before": 39.0,
+  "target": 88.76,
+  "v_after": 89.4,
+  "per1000_before": 4.35,
+  "per1000_after": 9.97,
+  "peer_median": 9.89,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +24 CommerceChanges[0] (no food in space)",
+  "edits": [
+   {
+    "tag": "iHappiness",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     24
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ROAD_CUTTING_GANG",
+  "name": "Road Cutting Gang",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JP",
+  "file": "Modules/Horizons/Horizons_JP_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 2.2,
+  "target": 4.96,
+  "v_after": 5.5,
+  "per1000_before": 7.86,
+  "per1000_after": 19.64,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ROCKET_MANUFACTORY",
+  "name": "Rocket Manufactory",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r11-RP",
+  "file": "Modules/Horizons/Horizons_RP_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 580,
+  "v_before": -0.62,
+  "target": 7.59,
+  "v_after": 8.4,
+  "per1000_before": -1.06,
+  "per1000_after": 14.48,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_AIR_POLLUTION",
+    "old": 3,
+    "new": 2
+   },
+   {
+    "tag": "Properties",
+    "prop": "PROPERTY_FLAMMABILITY",
+    "old": 25,
+    "new": 13
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     7
+    ]
+   },
+   {
+    "tag": "iMilitaryProductionModifier",
+    "old": 10,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ROCKET_TEST_STAND",
+  "name": "Rocket Test Stand",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r14-ZL",
+  "file": "Modules/Horizons/Horizons_ZL_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ATO",
+  "icost": 1685,
+  "v_before": -1.06,
+  "target": 11.37,
+  "v_after": 11.84,
+  "per1000_before": -0.63,
+  "per1000_after": 7.03,
+  "peer_median": 6.75,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +1 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_AIR_POLLUTION",
+    "old": 2,
+    "new": 1
+   },
+   {
+    "tag": "Properties",
+    "prop": "PROPERTY_FLAMMABILITY",
+    "old": 10,
+    "new": 5
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     12
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_RUBBER_GOODS_WORKS",
+  "name": "Rubber Goods Works",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r07-TG",
+  "file": "Modules/Horizons/Horizons_TG_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 710,
+  "v_before": -1.8,
+  "target": 7.06,
+  "v_after": 7.27,
+  "per1000_before": -2.54,
+  "per1000_after": 10.24,
+  "peer_median": 9.95,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_AIR_POLLUTION",
+    "old": 3,
+    "new": 2
+   },
+   {
+    "tag": "Properties",
+    "prop": "PROPERTY_FLAMMABILITY",
+    "old": 15,
+    "new": 8
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     4
+    ],
+    "new": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_RUM_DISTILLERY",
+  "name": "Rum Distillery",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r07-TH",
+  "file": "Modules/Horizons/Horizons_TH_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "MED",
+  "icost": 380,
+  "v_before": -3.16,
+  "target": 5.38,
+  "v_after": 6.05,
+  "per1000_before": -8.33,
+  "per1000_after": 15.92,
+  "peer_median": 14.16,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_CRIME",
+    "old": 2,
+    "new": 1
+   },
+   {
+    "tag": "Properties",
+    "prop": "PROPERTY_FLAMMABILITY",
+    "old": 5,
+    "new": 3
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     7
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SCREENED_COMMAND_POST",
+  "name": "Screened Command Post",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "NAN",
+  "icost": 3805,
+  "v_before": 5.2,
+  "target": 20.79,
+  "v_after": 21.0,
+  "per1000_before": 1.37,
+  "per1000_after": 5.52,
+  "peer_median": 5.46,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +10 YieldChanges[1], +6 CommerceChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     10
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SEDIMENT_CORE_DNA_STORE",
+  "name": "Sediment Core DNA Store",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZN",
+  "file": "Modules/Horizons/Horizons_ZN_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "NAN",
+  "icost": 4655,
+  "v_before": 8.39,
+  "target": 25.44,
+  "v_after": 29.39,
+  "per1000_before": 1.8,
+  "per1000_after": 6.31,
+  "peer_median": 5.46,
+  "dominated_before": "BUILDING_ANIMAL_TESTING_LAB",
+  "note": "beats BUILDING_UNIVERSITY at CommerceChanges[1]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     26
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SEMAPHORE_GANTRY",
+  "name": "Semaphore Gantry",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-JS",
+  "file": "Modules/Horizons/Horizons_JS_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 870,
+  "v_before": 2.4,
+  "target": 8.66,
+  "v_after": 8.8,
+  "per1000_before": 2.76,
+  "per1000_after": 10.11,
+  "peer_median": 9.95,
+  "dominated_before": "BUILDING_BUSINESS_SCHOOL",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SEMAPHORE_TOWER",
+  "name": "Semaphore Tower",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TW",
+  "file": "Modules/Horizons/Horizons_TW_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 580,
+  "v_before": 1.43,
+  "target": 7.59,
+  "v_after": 8.53,
+  "per1000_before": 2.46,
+  "per1000_after": 14.7,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +1 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     0,
+     18
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SENSOR_RETROFIT_WORKS",
+  "name": "Sensor Retrofit Works",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-NK",
+  "file": "Modules/Horizons/Horizons_NK_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2865,
+  "v_before": 5.5,
+  "target": 18.42,
+  "v_after": 19.3,
+  "per1000_before": 1.92,
+  "per1000_after": 6.74,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_AUTOMATED_PARKING_GARAGE",
+  "note": "beats BUILDING_SUPERCRITICAL_CO2_TURBINE at CommerceChanges[2]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     17
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SHEARING_SHED",
+  "name": "Shearing Shed",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-JF",
+  "file": "Modules/Horizons/Horizons_JF_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 1.9,
+  "target": 4.96,
+  "v_after": 5.7,
+  "per1000_before": 6.79,
+  "per1000_after": 20.36,
+  "peer_median": 17.7,
+  "dominated_before": "BUILDING_ANIMAL_SNARE_TRAPS",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SIEGE_GRANARY",
+  "name": "Siege Granary",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-CR",
+  "file": "Modules/Horizons/Horizons_CR_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ANC",
+  "icost": 200,
+  "v_before": 0.38,
+  "target": 4.0,
+  "v_after": 4.8,
+  "per1000_before": 1.89,
+  "per1000_after": 23.99,
+  "peer_median": 20.01,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +4 YieldChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "iFoodKept",
+    "old": 10,
+    "new": 30
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SIGNAL_DRUMS",
+  "name": "Signal Drums",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TW",
+  "file": "Modules/Horizons/Horizons_TW_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "PRE",
+  "icost": 62,
+  "v_before": 1.2,
+  "target": 3.07,
+  "v_after": 3.2,
+  "per1000_before": 19.35,
+  "per1000_after": 51.61,
+  "peer_median": 49.53,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "new": [
+     0,
+     0,
+     3,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SMALL_ARMS_RANGE",
+  "name": "Small Arms Proving Range",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HI",
+  "file": "Modules/Horizons/Horizons_HI_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 770,
+  "v_before": 1.27,
+  "target": 7.66,
+  "v_after": 8.12,
+  "per1000_before": 1.66,
+  "per1000_after": 10.55,
+  "peer_median": 9.95,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +5 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "iMilitaryProductionModifier",
+    "old": 5,
+    "new": 15
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SPEAR_HARDENING_PIT",
+  "name": "Spear Hardening Pit",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HP",
+  "file": "Modules/Horizons/Horizons_HP_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "PRE",
+  "icost": 40,
+  "v_before": 0.09,
+  "target": 1.98,
+  "v_after": 2.29,
+  "per1000_before": 2.27,
+  "per1000_after": 57.27,
+  "peer_median": 49.53,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +2 YieldChanges[1] (workplace)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SPECIMEN_HOUSE",
+  "name": "Naturalist's Specimen House",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r01-HA",
+  "file": "Modules/Horizons/Horizons_HA_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ANC",
+  "icost": 125,
+  "v_before": 0.87,
+  "target": 2.5,
+  "v_after": 2.87,
+  "per1000_before": 6.96,
+  "per1000_after": 22.96,
+  "peer_median": 20.01,
+  "dominated_before": "BUILDING_ELDER_COUNCIL",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     -1,
+     1
+    ],
+    "new": [
+     -1,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SPLINT_BINDER",
+  "name": "Splint Binder",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-XA",
+  "file": "Modules/Horizons/Horizons_XA_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "PRE",
+  "icost": 30,
+  "v_before": 0.4,
+  "target": 1.49,
+  "v_after": 2.4,
+  "per1000_before": 13.33,
+  "per1000_after": 80.0,
+  "peer_median": 49.53,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "iHealth",
+    "old": 1,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_STANDARD_MEASURES_SHRINE",
+  "name": "Standard Measures Shrine",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-JM",
+  "file": "Modules/Horizons/Horizons_JM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 2.2,
+  "target": 4.96,
+  "v_after": 5.2,
+  "per1000_before": 7.86,
+  "per1000_after": 18.57,
+  "peer_median": 17.7,
+  "dominated_before": "BUILDING_HZ_NORTHERN_VINEYARD",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2,
+     0,
+     1
+    ],
+    "new": [
+     5,
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SUBSTATION",
+  "name": "Substation",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TE",
+  "file": "Modules/Horizons/Horizons_TE_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 800,
+  "v_before": 1.36,
+  "target": 7.96,
+  "v_after": 9.06,
+  "per1000_before": 1.7,
+  "per1000_after": 11.32,
+  "peer_median": 9.95,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +7 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SURVEY_SLOOP_YARD",
+  "name": "Survey Sloop Yard",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JH",
+  "file": "Modules/Horizons/Horizons_JH_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "REN",
+  "icost": 580,
+  "v_before": 1.88,
+  "target": 7.59,
+  "v_after": 8.48,
+  "per1000_before": 3.24,
+  "per1000_after": 14.62,
+  "peer_median": 13.09,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +1 YieldChanges[1] (has production)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SYNTHETIC_WARDEN_CORPS",
+  "name": "Synthetic Warden Corps",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 6155,
+  "v_before": 5.95,
+  "target": 30.99,
+  "v_after": 31.25,
+  "per1000_before": 0.97,
+  "per1000_after": 5.08,
+  "peer_median": 5.04,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +15 YieldChanges[1], +11 CommerceChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TABULA_ROGERIANA",
+  "name": "Tabula Rogeriana",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HC",
+  "file": "Modules/Horizons/Horizons_HC_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 2136,
+  "v_before": 16.54,
+  "target": 23.9,
+  "v_after": 26.45,
+  "per1000_before": 7.74,
+  "per1000_after": 12.39,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     4,
+     4
+    ],
+    "new": [
+     0,
+     6,
+     6
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 3,
+    "new": 5
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 30,
+    "new": 45
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TANK_FARM",
+  "name": "Tank Farm",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZK",
+  "file": "Modules/Horizons/Horizons_ZK_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 870,
+  "v_before": 1.23,
+  "target": 8.66,
+  "v_after": 9.43,
+  "per1000_before": 1.41,
+  "per1000_after": 10.84,
+  "peer_median": 9.95,
+  "dominated_before": "BUILDING_BUSINESS_SCHOOL",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     3
+    ],
+    "new": [
+     0,
+     9
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     1
+    ],
+    "new": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TECHNICAL_TEXTILE_MILL",
+  "name": "Technical Textile Mill",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r14-ZM",
+  "file": "Modules/Horizons/Horizons_ZM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "INF",
+  "icost": 2105,
+  "v_before": 3.68,
+  "target": 13.54,
+  "v_after": 14.58,
+  "per1000_before": 1.75,
+  "per1000_after": 6.93,
+  "peer_median": 6.43,
+  "dominated_before": "BUILDING_AUTOMATED_SWITCHBOARD",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     3
+    ],
+    "new": [
+     0,
+     10
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TERSANE_I_AMIRE",
+  "name": "Tersane-i Amire",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PA",
+  "file": "Modules/Horizons/Horizons_PA_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 760,
+  "v_before": 6.57,
+  "target": 57.21,
+  "v_after": 58.22,
+  "per1000_before": 8.64,
+  "per1000_after": 76.6,
+  "peer_median": 75.28,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +24 YieldChanges[1] (has production)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     3
+    ],
+    "new": [
+     0,
+     42
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 6
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_THERMAL_DECOY_FIELD",
+  "name": "Thermal Decoy Field",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "NAN",
+  "icost": 3245,
+  "v_before": 2.99,
+  "target": 17.73,
+  "v_after": 17.99,
+  "per1000_before": 0.92,
+  "per1000_after": 5.54,
+  "peer_median": 5.46,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +10 YieldChanges[1], +5 CommerceChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     10
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TILERS_YARD",
+  "name": "Tiler's Yard",
+  "rule": "RAISE",
+  "origin": "Horizons-r14-JT",
+  "file": "Modules/Horizons/Horizons_JT_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "CLA",
+  "icost": 280,
+  "v_before": 2.0,
+  "target": 4.96,
+  "v_after": 5.0,
+  "per1000_before": 7.14,
+  "per1000_after": 17.86,
+  "peer_median": 17.7,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "iHealth",
+    "old": 1,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TIME_SERVICE_OFFICE",
+  "name": "Time Service Office",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r07-TK",
+  "file": "Modules/Horizons/Horizons_TK_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 800,
+  "v_before": 2.65,
+  "target": 7.96,
+  "v_after": 8.76,
+  "per1000_before": 3.31,
+  "per1000_after": 10.95,
+  "peer_median": 9.95,
+  "dominated_before": "BUILDING_HZ_NOTARYS_OFFICE",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     10
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     1
+    ],
+    "new": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TOMIOKA_SILK_MILL",
+  "name": "Tomioka Silk Mill",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PC",
+  "file": "Modules/Horizons/Horizons_PC_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "IND",
+  "icost": 3630,
+  "v_before": 21.35,
+  "target": 29.58,
+  "v_after": 30.12,
+  "per1000_before": 5.88,
+  "per1000_after": 8.3,
+  "peer_median": 8.15,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     4
+    ],
+    "new": [
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     15
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     6,
+     0,
+     2
+    ],
+    "new": [
+     8,
+     0,
+     3
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TOPSOIL_COMPOSTING_YARDS",
+  "name": "Topsoil Composting Yards",
+  "rule": "RAISE",
+  "origin": "Horizons-r08-WT",
+  "file": "Modules/Horizons/Horizons_WT_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 8755,
+  "v_before": 15.0,
+  "target": 76.08,
+  "v_after": 77.6,
+  "per1000_before": 1.71,
+  "per1000_after": 8.86,
+  "peer_median": 8.69,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +24 YieldChanges[1], +4 CommerceChanges[0] (workplace)",
+  "edits": [
+   {
+    "tag": "iHealth",
+    "old": 1,
+    "new": 4
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     24
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TORCH_EXCLUSION_PATROL",
+  "name": "Torch Exclusion Patrol",
+  "rule": "RAISE",
+  "origin": "Horizons-r09-BM",
+  "file": "Modules/Horizons/Horizons_BM_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 11355,
+  "v_before": 18.16,
+  "target": 98.67,
+  "v_after": 99.06,
+  "per1000_before": 1.6,
+  "per1000_after": 8.72,
+  "peer_median": 8.69,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +19 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     15
+    ],
+    "new": [
+     90
+    ]
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     19
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TRANS_SIBERIAN_RAILWAY",
+  "name": "Trans-Siberian Railway",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PC",
+  "file": "Modules/Horizons/Horizons_PC_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "IND",
+  "icost": 4800,
+  "v_before": 28.2,
+  "target": 39.12,
+  "v_after": 39.68,
+  "per1000_before": 5.88,
+  "per1000_after": 8.27,
+  "peer_median": 8.15,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     6
+    ],
+    "new": [
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     6
+    ],
+    "new": [
+     8
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 50,
+    "new": 65
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TREATY_ARCHIVE",
+  "name": "Treaty Archive",
+  "rule": "RAISE",
+  "origin": "Horizons-r07-TJ",
+  "file": "Modules/Horizons/Horizons_TJ_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ANC",
+  "icost": 200,
+  "v_before": 1.47,
+  "target": 4.0,
+  "v_after": 4.02,
+  "per1000_before": 7.37,
+  "per1000_after": 20.12,
+  "peer_median": 20.01,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     1,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     3,
+     5
+    ]
+   },
+   {
+    "tag": "iForeignTradeRouteModifier",
+    "old": 5,
+    "new": 15
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TRIBUNAL_OF_WATERS",
+  "name": "Tribunal of Waters",
+  "rule": "RAISE",
+  "origin": "Horizons-r12-KB",
+  "file": "Modules/Horizons/Horizons_KB_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 640,
+  "v_before": 13.25,
+  "target": 48.18,
+  "v_after": 48.2,
+  "per1000_before": 20.7,
+  "per1000_after": 75.31,
+  "peer_median": 75.28,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +36 CommerceChanges[2] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     48
+    ]
+   },
+   {
+    "tag": "iHappiness",
+    "old": 1,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_TYPING_POOL",
+  "name": "Typing Pool",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "Horizons-r07-TW",
+  "file": "Modules/Horizons/Horizons_TW_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "IND",
+  "icost": 740,
+  "v_before": 1.94,
+  "target": 7.36,
+  "v_after": 7.54,
+  "per1000_before": 2.62,
+  "per1000_after": 10.19,
+  "peer_median": 9.95,
+  "dominated_before": "BUILDING_HZ_CADASTRAL_OFFICE",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_UPPER_RHINE_CORRECTION",
+  "name": "The Upper Rhine Correction",
+  "rule": "RAISE",
+  "origin": "Horizons-r12-KB",
+  "file": "Modules/Horizons/Horizons_KB_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "REN",
+  "icost": 3480,
+  "v_before": 16.3,
+  "target": 32.16,
+  "v_after": 32.85,
+  "per1000_before": 4.68,
+  "per1000_after": 9.44,
+  "peer_median": 9.24,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +4 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 5
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 2,
+    "new": 4
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_URANIBORG",
+  "name": "Uraniborg",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HR",
+  "file": "Modules/Horizons/Horizons_HR_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 2550,
+  "v_before": 17.65,
+  "target": 28.53,
+  "v_after": 30.95,
+  "per1000_before": 6.92,
+  "per1000_after": 12.14,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     -20,
+     10,
+     4
+    ],
+    "new": [
+     -20,
+     18,
+     7
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_WALLS_OF_BENIN",
+  "name": "Walls of Benin",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PA",
+  "file": "Modules/Horizons/Horizons_PA_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 1800,
+  "v_before": 13.75,
+  "target": 20.14,
+  "v_after": 21.25,
+  "per1000_before": 7.64,
+  "per1000_after": 11.81,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_WAR_GALLEY_SLIP",
+  "name": "War Galley Slip",
+  "rule": "RAISE",
+  "origin": "Horizons-r01-HA",
+  "file": "Modules/Horizons/Horizons_HA_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "ANC",
+  "icost": 139,
+  "v_before": 0.31,
+  "target": 2.78,
+  "v_after": 3.61,
+  "per1000_before": 2.25,
+  "per1000_after": 25.99,
+  "peer_median": 20.01,
+  "dominated_before": "",
+  "note": "no scalable effect; filled +3 YieldChanges[1] (advisor)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_WATER_BLOWN_FURNACE",
+  "name": "Water-Blown Furnace",
+  "rule": "FIX-NEGATIVE",
+  "origin": "Horizons-r07-TG",
+  "file": "Modules/Horizons/Horizons_TG_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "MED",
+  "icost": 310,
+  "v_before": -2.53,
+  "target": 4.39,
+  "v_after": 5.16,
+  "per1000_before": -8.16,
+  "per1000_after": 16.66,
+  "peer_median": 14.16,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "PropertyManipulators",
+    "prop": "PROPERTY_AIR_POLLUTION",
+    "old": 5,
+    "new": 3
+   },
+   {
+    "tag": "Properties",
+    "prop": "PROPERTY_FLAMMABILITY",
+    "old": 10,
+    "new": 5
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     1
+    ],
+    "new": [
+     0,
+     5
+    ]
+   },
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_WATER_BOARD",
+  "name": "Water Board",
+  "rule": "RAISE",
+  "origin": "Horizons-r12-KB",
+  "file": "Modules/Horizons/Horizons_KB_CIV4BuildingInfos.xml",
+  "cls": "national wonder",
+  "era": "MED",
+  "icost": 664,
+  "v_before": 9.57,
+  "target": 49.99,
+  "v_after": 50.06,
+  "per1000_before": 14.41,
+  "per1000_after": 75.4,
+  "peer_median": 75.28,
+  "dominated_before": "",
+  "note": "own effects capped at x6; filled +18 YieldChanges[0] (advisor)",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     3
+    ],
+    "new": [
+     18
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 6
+   },
+   {
+    "tag": "iWorkerSpeedModifier",
+    "old": 10,
+    "new": 30
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_ZHAOZHOU_BRIDGE",
+  "name": "Zhaozhou Bridge",
+  "rule": "RAISE",
+  "origin": "Horizons-r11-PC",
+  "file": "Modules/Horizons/Horizons_PC_CIV4BuildingInfos.xml",
+  "cls": "world wonder",
+  "era": "MED",
+  "icost": 1800,
+  "v_before": 13.02,
+  "target": 20.14,
+  "v_after": 21.09,
+  "per1000_before": 7.23,
+  "per1000_after": 11.71,
+  "peer_median": 11.19,
+  "dominated_before": "",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     3,
+     3
+    ],
+    "new": [
+     0,
+     5,
+     5
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iTradeRoutes",
+    "old": 1,
+    "new": 2
+   },
+   {
+    "tag": "iTradeRouteModifier",
+    "old": 20,
+    "new": 30
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_JOVIAN_VOLATILES_IMPORTER",
+  "name": "Jovian Volatiles Importer",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings2_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 14555,
+  "v_before": 19.0,
+  "target": 126.48,
+  "v_after": 127.2,
+  "per1000_before": 1.31,
+  "per1000_after": 8.74,
+  "peer_median": 8.69,
+  "dominated_before": "BUILDING_ANIMAMATERIAL_FACTORY",
+  "note": "own effects capped at x6; filled +12 YieldChanges[1] (has production)",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     72
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     10
+    ],
+    "new": [
+     60
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_ORBITAL_FARM_RECEIVING_DEPOT",
+  "name": "Orbital Farm Receiving Depot",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings2_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "TRA",
+  "icost": 7855,
+  "v_before": 12.0,
+  "target": 39.55,
+  "v_after": 47.4,
+  "per1000_before": 1.53,
+  "per1000_after": 6.03,
+  "peer_median": 5.04,
+  "dominated_before": "BUILDING_FARMSCRAPER_II",
+  "note": "beats BUILDING_FARMSCRAPER_III at CommerceChanges[2]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     8
+    ],
+    "new": [
+     26
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     5
+    ],
+    "new": [
+     26,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_PATHFINDER_PROBE_FOUNDRY",
+  "name": "Pathfinder Probe Foundry",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings2_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 13255,
+  "v_before": 25.5,
+  "target": 115.19,
+  "v_after": 115.3,
+  "per1000_before": 1.92,
+  "per1000_after": 8.7,
+  "peer_median": 8.69,
+  "dominated_before": "BUILDING_NANOTECH_COMPLEX",
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     5
+    ],
+    "new": [
+     0,
+     23
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     20
+    ],
+    "new": [
+     0,
+     90
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_PLANETARY_CORE_TAP",
+  "name": "Planetary Core Tap",
+  "rule": "RETIRE-OR-MERGE",
+  "origin": "FutureBuildings",
+  "file": "Modules/FutureBuildings/FutureBuildings2_CIV4BuildingInfos.xml",
+  "cls": "ordinary",
+  "era": "GAL",
+  "icost": 14055,
+  "v_before": 33.0,
+  "target": 122.14,
+  "v_after": 124.9,
+  "per1000_before": 2.35,
+  "per1000_after": 8.89,
+  "peer_median": 8.69,
+  "dominated_before": "BUILDING_D_T_FUSION_POWER_PLANT",
+  "note": "own effects capped at x6; filled +33 YieldChanges[1] (has production); beats BUILDING_D_T_FUSION_POWER_PLANT at CommerceChanges[2]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     93
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [],
+    "new": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ }
+]

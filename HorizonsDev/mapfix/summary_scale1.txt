@@ -1,0 +1,62 @@
+﻿scale x1, Earth option 0 (rEarth 0.42), seed 1; cell = before/after, single number = identical
+grid (plots)          36x36       42x42       48x48       56x56       64x64       72x72       80x80       88x88       
+world size            DUEL        TINY        SMALL       STANDARD    LARGE       HUGE        GIANT       GIGANTIC    
+
+[1] plots inside each body disc (geometry; independent of the seed)
+MOON                  4           4           4           6           8           10          12          14          
+SUN                   6           8           10          14          16          24          28          32          
+MERCURY               1           1           2           2           2           3           4           6           
+VENUS                 2           1           3           5           7           6           8           11          
+MARS                  3           4           5           7           8           10          14          16          
+JUPITER               3           5           4           8           9           9           17          18          
+SATURN                3           4           4           6           9           10          13          16          
+URANUS                0/4         0/5         0/4         0/5         0/4         0/5         0/4         0/8         
+NEPTUNE               0/4         0/6         0/6         0/4         0/5         0/4         0/6         0/8         
+SATURN if unclipped   3           4           4           6           9           10          13          16          
+
+[2] zone plot counts (identical before/after by construction of the patch; verified)
+EARTH                 148         208         268         376         484         608         740         912         
+RIM                   32          40          48          56          76          116         140         148         
+CIS                   196         252         332         448         600         744         924         1128        
+INNER                 676         936         1228        1680        2180        2732        3392        4092        
+OUTER                 204         280         368         492         644         840         1024        1244        
+TNO                   40          48          60          84          112         144         180         220         
+
+[3] plots per terrain type
+MERCURY               1           1           2           2           2           3           4           6           
+VENUS                 0           0           0           1           3           1/0         6           6/4         
+VENUS_LOWLANDS        0           1/0         1/2         1/4         3           3/2         1           3/4         
+VENUS_HIGHLANDS       2           0/1         2/1         3/0         1           2/4         1           2/3         
+ASTEROID_SURFACE      11/13       20/19       23/27       23/28       36/35       38/39       48/47       52/58       
+JUPITER               3           5/4         4           7/6         6           7/6         15/14       15/14       
+IO                    0           0           0           0           1           1           1           1/2         
+GANYMEDE              0           0/1         0           0/1         0           0/1         0/1         0/1         
+EUROPA                0           0           0           1/0         1           0           0           2/1         
+CALLISTO              0           0           0           0/1         1           1           1           0           
+SATURN                3           3/2         3/4         6           6           7/9         13          14/13       
+TITAN                 0           1           0           0           2           2/1         0           0/2         
+ENCELADUS             0           0/1         1/0         0           1           1/0         0           2/1         
+URANUS                0/3         0/3         0/3         0/3         0/3         0/4         0/3         0/6         
+UMBRIEL               0/1         0/2         0/1         0/2         0/1         0/1         0/1         0/2         
+NEPTUNE               0/3         0/4         0/3         0/3         0/3         0/3         0/4         0/5         
+TRITON                0/1         0/2         0/3         0/1         0/2         0/1         0/2         0/3         
+KUIPER_BELT_OBJECT    7/4         4           2           10/8        7           9/8         12/13       17/13       
+SUN                   6           8           10          14          16          24          28          32          
+INNER_SOLAR_SYSTEM    653/651     902/903     1185/1181   1629/1624   2111/2112   2651/2650   3290/3291   3975/3969   
+OUTER_SOLAR_SYSTEM    198/196     271/265     360/354     478/474     626/621     821/817     994/989     1210/1204   
+TRANSNEPTUNIAN_SPACE  33/30       44/39       58/54       74/71       105/101     135/131     168/162     203/197     
+CISLUNAR_SPACE        192         248         328         442         592         734         912         1114        
+LUNAR_DOME            0           0           0           0           0           1           2           2/3         
+LUNAR_MARE            1           2/1         3/2         5/2         0           1/3         2           5/4         
+LUNAR_HIGHLAND        2           1/2         0           1/0         1           6/1         3           3/2         
+LUNAR_REGOLITH        1           1           0/1         0/3         6           2/4         3           2/4         
+LUNAR_RILLE           0           0           1           0/1         1           0/1         2           2/1         
+MARTIAN_PERMAFROST    0           0           0           0           0           0           0           1/0         
+MARTIAN_DESERT        2           1           1           2/1         2           1/4         1           2/1         
+MARTIAN_DUNES         0           1/0         1/0         0/1         2           5/0         3           3/1         
+MARTIAN_BARREN        1           0/2         1/4         2/1         0/1         2/1         2/3         5/4         
+MARTIAN_PLAINS        0           0           0           2           2/1         0/4         5           3/8         
+MARTIAN_ROCKY         0           2/1         2/0         1/2         2           2/1         3/2         2           
+(Earth land)          31          63          65          99          120         157         191         239         
+(Earth water)         149         185         251         333         440         567         689         821         
+invalid (-1)          0           0           0           0           0           0           0           0           

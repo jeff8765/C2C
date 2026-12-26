@@ -1,0 +1,18 @@
+GC.getGame().setAIAutoPlay(0, 0)
+import CvEventInterface
+cap = capital()
+iC = T("BUILDING_DYSON_SWARM_COORDINATOR")
+iK = T("BUILDING_HZ_SW_KEYSTONE")
+cap.clearOrderQueue()
+iP = GC.getInfoTypeForString("PROCESS_RESEARCH")
+cap.pushOrder(OrderTypes.ORDER_MAINTAIN, iP, -1, False, False, False, True)
+if not cap.hasBuilding(iC):
+    cap.changeHasBuilding(iC, True)
+CvEventInterface.getEventManager().handleEvent(("buildingBuilt", cap, iC, False, False, False, False, False, False))
+say("E7: Coordinator placed + buildingBuilt dispatched through the event manager at turn %d: Keystone in capital %d (team %d); messages %s" % (GC.getGame().getGameTurn(), cap.hasBuilding(iK), GC.getTeam(0).getBuildingCount(iK), NEWS[-2:]))
+do(clean)
+do(tabTimed, "tabNEk_1024")
+wait(3)
+shot("tabNEk_1024", False)
+do(tabClose)
+do(autoplay, 1)

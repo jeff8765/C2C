@@ -1,0 +1,26 @@
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+== Modules\Horizons\Horizons_RW_CIV4CivicInfos.xml
+  WARN  [CIVIC_HZ_R11FIX_DOCTRINE] R11-C1 a civic outside the civics batches IA IB IC ID IE of BATCHES_R11.tsv: say why in notes
+
+== Modules\Horizons\Horizons_RW_CIV4ProjectInfo.xml
+  ERROR [PROJECT_HZ_R11FIX_MUSTER_ROLLS] R11-CUT <TechPrereq> TECH_ORCHARDS is at live column 23: nothing of round 11 at column 24 or earlier (DECISIONS_R11 3; the player already has or nearly has it)
+
+== XML\GameText\Modules\Horizons\Horizons_RW_CIV4GameText.xml
+  WARN  [TXT_KEY_BUILDING_HZ_R11FIX_ORBITAL_DRILL_PEDIA] R11-WORDS building space pedia has 115 words; PRIMER 5 wants 60-110
+
+---- summary ----
+files: 9  (BuildingInfo x1, CivicInfo x1, EventInfo x1, EventTriggerInfo x1, ProjectInfo x1, PromotionInfo x1, TEXT x1, UnitArtInfo x1, UnitInfo x1)
+new buildings: 3 (WW 1, NW 0, regular 2); events: 3; triggers: 1; text keys: 25
+other staged batches read for cross-batch references: 216 (1274 Types, 17464 text keys)
+round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 1 (+0 options); technologies in this run: 0
+round 7 note: round 8: 175 technologies from TECH_PLAN_R8.tsv (cost_col; pos = cost_col + 0.5)
+round 11: judged against the installed game (R11-BASE, hz_refs_r11_installed.json); 0 round-11 technologies (no plan or draft yet); batches RW; cut-off live column 24; 24 rules (validate_r11.py --rules)
+part A: ERRORS 1, WARNINGS 2
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+ERRORS: 1  WARNINGS: 2

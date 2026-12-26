@@ -1,0 +1,63 @@
+$ python tools\integrate.py remove KA KB KT KS KE KP KX
+(exit 0)
+tech unit: taking the core patch off (before the round-12 Act I files go and round 11's unit comes back)
+  core tech file reverted by apply_core_patch_techs.py: its original, 1106602 bytes, sha256 009688077074; backup removed
+  removed Assets\Modules\Horizons\Horizons_KA_CIV4ArtDefines_Improvement.xml
+  removed Assets\Modules\Horizons\Horizons_KA_CIV4ArtDefines_Unit.xml
+  removed Assets\Modules\Horizons\Horizons_KA_CIV4BuildInfos.xml
+  removed Assets\Modules\Horizons\Horizons_KA_CIV4ImprovementInfos.xml
+  removed Assets\Modules\Horizons\Horizons_KA_CIV4UnitInfos.xml
+  removed Assets\Modules\Horizons\Horizons_KA_GlobalDefines.xml
+  removed Assets\Modules\Horizons\Horizons_KB_CIV4BuildingInfos.xml
+  removed Assets\Modules\Horizons\Horizons_KE_CIV4EventInfos.xml
+  removed Assets\Modules\Horizons\Horizons_KE_CIV4EventTriggerInfos.xml
+  removed Assets\Modules\Horizons\Horizons_KS_CIV4ArtDefines_Feature.xml
+  removed Assets\Modules\Horizons\Horizons_KS_CIV4BuildInfos.xml
+  removed Assets\Modules\Horizons\Horizons_KS_CIV4FeatureInfos.xml
+  removed Assets\Modules\Horizons\Horizons_KS_CIV4ImprovementInfos.xml
+  removed Assets\Modules\Horizons\Horizons_KS_CIV4ProjectInfo.xml
+  removed Assets\Modules\Horizons\Horizons_KX_CIV4Hints.xml
+  removed Assets\Modules\Horizons\Horizons_KX_CIV4NewConceptInfos.xml
+  removed Assets\Modules\Horizons\zDepend_Horizons_KA_CIV4ImprovementInfos.xml
+  removed Assets\Modules\Horizons\zDepend_Horizons_KA_CIV4UnitInfos.xml
+  removed Assets\Modules\Horizons\zDepend_Horizons_KS_CIV4UnitInfos.xml
+  removed Assets\XML\GameText\Modules\Horizons\Horizons_KA_CIV4GameText.xml
+  removed Assets\XML\GameText\Modules\Horizons\Horizons_KB_CIV4GameText.xml
+  removed Assets\XML\GameText\Modules\Horizons\Horizons_KE_CIV4GameText.xml
+  removed Assets\XML\GameText\Modules\Horizons\Horizons_KP_CIV4GameText.xml
+  removed Assets\XML\GameText\Modules\Horizons\Horizons_KS_CIV4GameText.xml
+  removed Assets\XML\GameText\Modules\Horizons\Horizons_KT_CIV4GameText.xml
+  removed Assets\XML\GameText\Modules\Horizons\Horizons_KX_CIV4GameText.xml
+  Horizons_PH_CIV4BuildingInfos.xml: 1 re-homed lines put back to their old technology
+  Horizons_WN_CIV4BuildInfos.xml: 1 re-homed lines put back to their old technology
+  Horizons_WN_CIV4ImprovementInfos.xml: 1 re-homed lines put back to their old technology
+  3 re-homes of earlier batches undone
+  Horizons_CIV4ArtDefines_Building.xml: 47 entries of the removed batches taken out
+  Horizons_CIV4ArtDefines_Movie.xml: 38 entries of the removed batches taken out
+  removed 196 pictures and models that only the removed batches used
+core patch KA (apply_core_patch_r12.py): revert
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/XML/Schema/C2C_CIV4UnitSchema.xml: KA blocks removed
+    backup identical to the reverted file: removed
+core patch KA (apply_core_patch_r12defs.py): revert
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/XML/GlobalDefinesAlt.xml: nothing to revert
+core patch KP (apply_core_patch_kp.py): revert
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/Python/EntryPoints/CvRandomEventInterface.py: KP blocks removed
+    backup kept (it differs from the reverted file: other patches of the pack)
+Assets/Config/init.xml: KP blocks removed
+    backup kept (it differs from the reverted file: other patches of the pack)
+  removed Assets\Python\Contrib\HzWorldwright.py
+  removed Assets\Python\Contrib\HzWorldwrightData.py
+    in use now: rebuilt14  (10407936 bytes, sha1 dcd90ab698c5)
+engine unit: rebuilt14 in use again (as before round 12 Act I)
+round-11 state: round-11 batch files that Act I had replaced put back (C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx\backups_r11_state; Acts II / III stay)
+  XML/GameText/Modules/Horizons/Horizons_KZ_CIV4GameText.xml: back as round 11 had it
+tech unit: the archived round-11 unit comes back (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\tools\tech_units\r11)
+  tech unit preflight ok (scratch copy): check, apply, apply again, revert; 518 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 501 of them; core file 1106602 -> 1135164 bytes; every prerequisite resolves; revert = original bytes
+  module tech file Horizons_TX_CIV4TechInfos.xml replaced by the unit's (518 technologies)
+  core tech file patched (1135164 bytes, sha256 6c693afdeff9; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+  tech unit swapped: r11 (518 technologies), core tech file sha 6c693afdeff9
+removed 26 files of batches KA KB KT KS KE KP KX, 85 art-define entries, 196 pictures (start a new game afterwards)
+NOTE: saves made while round 12 Act I was installed hold round-12 technology, building, build, improvement, feature and unit Types and CANNOT be loaded after this removal. Acts II (models) and III (the History screen) leave no Type in a save. Saves from before the round-12 install and new games are fine.

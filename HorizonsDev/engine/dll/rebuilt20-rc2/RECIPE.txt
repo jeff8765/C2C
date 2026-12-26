@@ -1,0 +1,18 @@
+rebuilt20-rc2 (second build, not installed: W2 cost the AIs half their production - NOTES_REBUILT20.md)
+rebuilt20 recipe (2026-12-13, audit-ai) = rebuilt20-rc2: rebuilt19b + engine/apply_patches20.py (the rc2 text) items
+P1 W2 P2 P3 P4 W1 P6 P7 Y1 Y2 Y3 (the city AI's building valuation; paper engine/NOTES_REBUILT20.md, findings
+content/audit/ai/AI_AUDIT.md). rc1 (engine/dll/rebuilt20-rc1) differed in P1 (WONDEROK in the first call) and W1
+(national wonders in the WORLDWONDER bucket); its bench result is in NOTES_REBUILT20.md.
+base: C:/Users/jeffr/HorizonsStore/engine/c2cbuild19b/Sources (= rebuilt19b, DLL sha1 66080eb1552a, the engine in use
+      on 2026-12-13, confirmed by dllswap.py status)
+tree: robocopy c2cbuild19b -> C:/Users/jeffr/HorizonsStore/engine/c2cbuild20b (*.log excluded); Build/unity/Unity*.cpp
+      deleted; the copied DLL / PDB renamed *.rebuilt19b-copy.*.old; then
+      python apply_patches20.py --src=C:/Users/jeffr/HorizonsStore/engine/c2cbuild20b/Sources   (11 items, 1 file: CvCityAI.cpp)
+      (copies of apply_patches20.py, r20patch.py, build20b.sh in scripts/)
+build: bash build20b.sh 20b, 2026-12-13 14:46 - 17:11:47 (link.exe at BelowNormal beside bench games, raised to Normal
+       at 15:46), exit=0; compiler warning only rebuilt18's C4244 in CvPlayer.cpp(7229); LNK4089 as before
+patch: rebuilt20.patch (diff of CvCityAI.cpp against rebuilt19b, 21 marker lines "Horizons r20")
+interface: engine/pecompare.py vs rebuilt19b -> "compatible at the interface level"
+save format: unchanged (no saved member, no header change); saves move both ways between rebuilt19b and rebuilt20
+grow engine: contains rebuilt19b's Sun Room grow; tools name it with the grow engines (hz_p161 GROW_PREFIX,
+       hz_r12 ENGINE_PREFIX, strata_unit DLL_PREFIX, 2026-12-13)

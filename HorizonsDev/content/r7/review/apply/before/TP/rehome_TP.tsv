@@ -1,0 +1,7 @@
+type	kind	old_tech	new_tech	why
+BUILDING_CARAVAN_POST	building	TECH_TRADE	TECH_HZ_CARAVAN_TRADE	A caravan post is the subject of Caravan Trade. rehome_check.py: SAFE-SAME, column 25 -> 25.5; ten caravan and merchant units that need the post in the city (Supply Caravan, Food Caravan ...) wait half a column more.
+BUILDING_CENTRAL_BANK	building	TECH_MERCANTILISM	TECH_HZ_CENTRAL_BANKING	The Central Bank National Wonder is exactly the subject of Central Banking. rehome_check.py: SAFE-LATER, column 54 -> 55.5, nothing stranded.
+BUILDING_ADVERTISING_AGENCY	building	TECH_PROPAGANDA	TECH_HZ_ADVERTISING	An advertising agency is the subject of Advertising (the first agents worked in the 1840s). rehome_check.py: SAFE-EARLIER, column 72 -> 64.
+BUILDING_BLOCKCHAIN_AUTHENTICATION	building	TECH_DIRECT_MERCHANDISING	TECH_HZ_DISTRIBUTED_LEDGERS	Blockchain authentication is a distributed ledger. rehome_check.py: SAFE-EARLIER, column 93 -> 90.5.
+BUILDING_BLOCKCHAIN_FINANCIAL_SERVICES	building	TECH_DIRECT_MERCHANDISING	TECH_HZ_DISTRIBUTED_LEDGERS	Blockchain financial services are distributed-ledger finance. rehome_check.py: SAFE-EARLIER, column 93 -> 90.5 (it needs Blockchain Authentication in the city: move both together).
+BUILDING_SMART_CONTRACTS	building	TECH_DIRECT_MERCHANDISING	TECH_HZ_DISTRIBUTED_LEDGERS	Smart contracts run on distributed ledgers. rehome_check.py: SAFE-EARLIER, column 93 -> 90.5 (it needs Blockchain Authentication in the city: move together).

@@ -1,0 +1,288 @@
+﻿free cells per column (x_new [old]): row, "*" = some arrow passes through it
+   1 [1    ] PREHISTORIC 3 5 7 11 13 15 19
+   2 [2    ] PREHISTORIC 1* 3 7 9 11 15 17* 19
+   3 [3    ] PREHISTORIC 1* 9 19
+   4 [4    ] PREHISTORIC 3* 11* 13* 19
+   5 [5    ] PREHISTORIC 9* 15 19
+   6 [6    ] PREHISTORIC 1* 13* 15 19
+   7 [7    ] PREHISTORIC 17* 19
+   8 [8    ] PREHISTORIC 7* 13* 15* 19
+   9 [9    ] PREHISTORIC 1* 11* 19
+  10 [10   ] PREHISTORIC 17* 19
+  11 [11   ] PREHISTORIC 13 15 19
+  12 [12   ] PREHISTORIC 1* 3* 7 13 15 19
+  13 [13   ] PREHISTORIC 5* 13 15 19
+  14 [14   ] PREHISTORIC 7 13 17*
+  15 [15   ] PREHISTORIC 3 5 13 15 19
+  16 [16   ] PREHISTORIC 1 9* 17* 19
+  17 [17   ] PREHISTORIC 1 3 5 7 9* 11 19
+  18 [18   ] PREHISTORIC 1 3 5 7 11 15 17 19
+  19 [19   ] ANCIENT     1 3 5 7 11 13 15 17 19
+  20 [20   ] ANCIENT     1 7 11 13 15 19
+  21 [21   ] ANCIENT     1
+  22 [22   ] ANCIENT     15
+  23 [23   ] ANCIENT     
+  24 [24   ] ANCIENT     
+  25 [25   ] ANCIENT     19
+  26 [25+  ] ANCIENT     1* 7* 13* 15* 17* 19*
+  27 [26   ] ANCIENT     9
+  28 [27   ] ANCIENT     
+  29 [28   ] ANCIENT     1
+  30 [29   ] ANCIENT     19
+  31 [30   ] ANCIENT     
+  32 [31   ] ANCIENT     17
+  33 [32   ] CLASSICAL   1 3 5 7 9 13 15 17 19
+  34 [33   ] CLASSICAL   
+  35 [34   ] CLASSICAL   
+  36 [35   ] CLASSICAL   
+  37 [36   ] CLASSICAL   1
+  38 [36+  ] CLASSICAL   1 3 9* 11* 13* 15* 19*
+  39 [37   ] CLASSICAL   1 3 7* 9*
+  40 [38   ] CLASSICAL   1 3 5 11* 13*
+  41 [39   ] CLASSICAL   1 15 17
+  42 [40   ] CLASSICAL   1 7 11 15 17
+  43 [41   ] MEDIEVAL    1 3 5 7 11 13 15 17 19
+  44 [42   ] MEDIEVAL    3 19
+  45 [43   ] MEDIEVAL    7*
+  46 [44   ] MEDIEVAL    9
+  47 [45   ] MEDIEVAL    1 7*
+  48 [45+  ] MEDIEVAL    1 3* 5 11* 15* 17* 19*
+  49 [46   ] MEDIEVAL    1 9* 15
+  50 [47   ] MEDIEVAL    5*
+  51 [48   ] MEDIEVAL    1 11 13
+  52 [49   ] MEDIEVAL    15 17 19
+  53 [50   ] RENAISSANCE 1 3 5 7 11 13 15 17 19
+  54 [51   ] RENAISSANCE 1 3 19
+  55 [52   ] RENAISSANCE 1
+  56 [53   ] RENAISSANCE 5
+  57 [53+  ] RENAISSANCE 1 3* 5* 7 11* 13* 19
+  58 [54   ] RENAISSANCE 1 7 17 19
+  59 [55   ] RENAISSANCE 5* 19
+  60 [55+  ] RENAISSANCE 1 3 5* 11* 19
+  61 [56   ] RENAISSANCE 1 3 7 17 19
+  62 [57   ] RENAISSANCE 3 15 17 19
+  63 [58   ] RENAISSANCE 
+  64 [59   ] RENAISSANCE 5 15
+  65 [60   ] RENAISSANCE 1 3 5 13 17 19
+  66 [61   ] INDUSTRIAL  1 3 5 7 11 13 15 17 19
+  67 [62   ] INDUSTRIAL  
+  68 [63   ] INDUSTRIAL  
+  69 [64   ] INDUSTRIAL  19*
+  70 [65   ] INDUSTRIAL  3
+  71 [66   ] INDUSTRIAL  
+  72 [67   ] INDUSTRIAL  
+  73 [68   ] INDUSTRIAL  
+  74 [68+  ] INDUSTRIAL  1* 3* 5* 15* 19*
+  75 [69   ] INDUSTRIAL  7 9* 19*
+  76 [70   ] INDUSTRIAL  15 17
+  77 [71   ] ATOMIC      1 3 5 7 11 13 15 17 19
+  78 [72   ] ATOMIC      5 17
+  79 [73   ] ATOMIC      7*
+  80 [74   ] ATOMIC      
+  81 [75   ] ATOMIC      
+  82 [76   ] ATOMIC      11*
+  83 [76+  ] ATOMIC      1* 3* 7* 9* 11* 13* 17*
+  84 [77   ] ATOMIC      9* 11*
+  85 [78   ] ATOMIC      1* 3* 19*
+  86 [79   ] ATOMIC      
+  87 [80   ] ATOMIC      19*
+  88 [81   ] ATOMIC      5* 9*
+  89 [81+  ] ATOMIC      1* 3* 5* 7* 9* 11* 19*
+  90 [82   ] ATOMIC      3* 7* 13
+  91 [83   ] ATOMIC      1 3* 7* 9*
+  92 [84   ] ATOMIC      1 5 11* 17*
+  93 [85   ] ATOMIC      1 5 7 19
+  94 [86   ] INFORMATION 1 3 5 7 11 13 15 17 19
+  95 [87   ] INFORMATION 
+  96 [87+  ] INFORMATION 1* 3* 5* 7* 9* 17*
+  97 [88   ] INFORMATION 17* 19
+  98 [89   ] INFORMATION 7 15*
+  99 [90   ] INFORMATION 5* 17* 19
+ 100 [90+  ] INFORMATION 1* 3* 5* 9* 11* 17* 19
+ 101 [91   ] INFORMATION 7 15* 19
+ 102 [92   ] INFORMATION 5* 7 9*
+ 103 [92+  ] INFORMATION 3* 5* 9* 15* 19*
+ 104 [93   ] INFORMATION 1 3* 7 11*
+ 105 [94   ] INFORMATION 3* 19*
+ 106 [95   ] INFORMATION 1 9 15 17*
+ 107 [96   ] INFORMATION 1* 3* 7* 9 13* 17* 19*
+ 108 [97   ] INFORMATION 5* 9* 11* 17*
+ 109 [98   ] INFORMATION 3 7 11 13 19
+ 110 [99   ] NANOTECH    1 3 5 7 11 13 15 17 19
+ 111 [100  ] NANOTECH    
+ 112 [101  ] NANOTECH    
+ 113 [102  ] NANOTECH    
+ 114 [103  ] NANOTECH    19*
+ 115 [104  ] NANOTECH    
+ 116 [105  ] NANOTECH    
+ 117 [106  ] NANOTECH    15
+ 118 [106+ ] NANOTECH    1 3* 7 9* 13* 19
+ 119 [107  ] NANOTECH    1 7 15 19
+ 120 [108  ] NANOTECH    5 19
+ 121 [109  ] NANOTECH    3
+ 122 [110  ] TRANSHUMAN  1 3 5 7 11 13 15 17 19
+ 123 [111  ] TRANSHUMAN  
+ 124 [112  ] TRANSHUMAN  15
+ 125 [113  ] TRANSHUMAN  
+ 126 [114  ] TRANSHUMAN  13
+ 127 [115  ] TRANSHUMAN  13 19
+ 128 [116  ] TRANSHUMAN  
+ 129 [117  ] TRANSHUMAN  11* 13*
+ 130 [118  ] TRANSHUMAN  1* 5* 9* 11 15 17 19
+ 131 [119  ] TRANSHUMAN  3 11 17 19
+ 132 [120  ] TRANSHUMAN  1 3* 5* 11 13 15 17 19
+ 133 [121  ] TRANSHUMAN  1 9* 11* 13* 15 17 19
+ 134 [122  ] TRANSHUMAN  1 9 11 15 17 19
+ 135 [123  ] GALACTIC    1 3 5 7 11 13 15 17 19
+ 136 [124  ] GALACTIC    7* 9* 13 19
+ 137 [125  ] GALACTIC    1 9 11 15 17 19
+ 138 [126  ] GALACTIC    1 5 7 11 17 19
+ 139 [127  ] GALACTIC    1* 3* 15 17 19
+ 140 [128  ] GALACTIC    5 7 9 13* 15 17 19
+ 141 [129  ] GALACTIC    1 9 11* 17 19
+ 142 [130  ] GALACTIC    1* 3* 5* 7* 9* 17 19
+ 143 [131  ] GALACTIC    5* 7* 11* 17 19
+ 144 [132  ] GALACTIC    11 17 19
+ 145 [133  ] GALACTIC    3 13 17 19
+ 146 [134  ] GALACTIC    5 7 11* 13 15 19
+ 147 [135  ] GALACTIC    1 5 7 11 13 15 17 19
+ 148 [136  ] GALACTIC    1 3* 5* 7* 9* 11 13 15 17 19
+ 149 [137  ] GALACTIC    1 3 5 7 11 13 15 17 19
+
+hypothetical inserted column after x_new: rows no arrow would pass through
+after    1 [1    ] PREHISTORIC crossed by  4 arrows; clean rows: 3 15 19
+after    2 [2    ] PREHISTORIC crossed by  8 arrows; clean rows: 9 19
+after    3 [3    ] PREHISTORIC crossed by  9 arrows; clean rows: 19
+after    4 [4    ] PREHISTORIC crossed by  8 arrows; clean rows: 15 19
+after    5 [5    ] PREHISTORIC crossed by  8 arrows; clean rows: 15 19
+after    6 [6    ] PREHISTORIC crossed by  9 arrows; clean rows: 19
+after    7 [7    ] PREHISTORIC crossed by  9 arrows; clean rows: 19
+after    8 [8    ] PREHISTORIC crossed by  9 arrows; clean rows: 19
+after    9 [9    ] PREHISTORIC crossed by  9 arrows; clean rows: 19
+after   10 [10   ] PREHISTORIC crossed by  7 arrows; clean rows: 13 15 19
+after   11 [11   ] PREHISTORIC crossed by  6 arrows; clean rows: 7 13 15 19
+after   12 [12   ] PREHISTORIC crossed by  7 arrows; clean rows: 13 15 19
+after   13 [13   ] PREHISTORIC crossed by  8 arrows; clean rows: 7 13
+after   14 [14   ] PREHISTORIC crossed by  5 arrows; clean rows: 3 5 13 15 19
+after   15 [15   ] PREHISTORIC crossed by  8 arrows; clean rows: 1 19
+after   16 [16   ] PREHISTORIC crossed by  6 arrows; clean rows: 1 3 5 7 19
+after   17 [17   ] PREHISTORIC crossed by  2 arrows; clean rows: 1 3 5 7 11 15 17 19
+after   18 [18   ] PREHISTORIC crossed by  1 arrows; clean rows: 1 3 5 7 11 13 15 17 19
+after   19 [19   ] ANCIENT     crossed by  4 arrows; clean rows: 1 19
+after   20 [20   ] ANCIENT     crossed by  9 arrows; clean rows: 1
+after   21 [21   ] ANCIENT     crossed by  9 arrows; clean rows: 
+after   22 [22   ] ANCIENT     crossed by 10 arrows; clean rows: 
+after   23 [23   ] ANCIENT     crossed by 10 arrows; clean rows: 
+after   24 [24   ] ANCIENT     crossed by  9 arrows; clean rows: 19
+after   25 [25   ] ANCIENT     crossed by 10 arrows; clean rows: 15 19
+after   27 [26   ] ANCIENT     crossed by 10 arrows; clean rows: 
+after   28 [27   ] ANCIENT     crossed by  9 arrows; clean rows: 1
+after   29 [28   ] ANCIENT     crossed by  9 arrows; clean rows: 
+after   30 [29   ] ANCIENT     crossed by 10 arrows; clean rows: 
+after   31 [30   ] ANCIENT     crossed by  9 arrows; clean rows: 17
+after   32 [31   ] ANCIENT     crossed by  1 arrows; clean rows: 1 3 5 7 9 13 15 17 19
+after   33 [32   ] CLASSICAL   crossed by 10 arrows; clean rows: 
+after   34 [33   ] CLASSICAL   crossed by 10 arrows; clean rows: 
+after   35 [34   ] CLASSICAL   crossed by 10 arrows; clean rows: 
+after   36 [35   ] CLASSICAL   crossed by  9 arrows; clean rows: 1
+after   37 [36   ] CLASSICAL   crossed by  8 arrows; clean rows: 1 3
+after   39 [37   ] CLASSICAL   crossed by  7 arrows; clean rows: 1 3 5
+after   40 [38   ] CLASSICAL   crossed by  7 arrows; clean rows: 1 15
+after   41 [39   ] CLASSICAL   crossed by  5 arrows; clean rows: 1 7 11 15 17
+after   42 [40   ] CLASSICAL   crossed by  1 arrows; clean rows: 1 3 5 7 11 13 15 17 19
+after   43 [41   ] MEDIEVAL    crossed by  8 arrows; clean rows: 19
+after   44 [42   ] MEDIEVAL    crossed by 10 arrows; clean rows: 
+after   45 [43   ] MEDIEVAL    crossed by  9 arrows; clean rows: 
+after   46 [44   ] MEDIEVAL    crossed by  9 arrows; clean rows: 1
+after   47 [45   ] MEDIEVAL    crossed by  7 arrows; clean rows: 1 5 17
+after   49 [46   ] MEDIEVAL    crossed by 10 arrows; clean rows: 
+after   50 [47   ] MEDIEVAL    crossed by  7 arrows; clean rows: 1 11 13
+after   51 [48   ] MEDIEVAL    crossed by  7 arrows; clean rows: 15 17 19
+after   52 [49   ] MEDIEVAL    crossed by  1 arrows; clean rows: 1 3 5 7 11 13 15 17 19
+after   53 [50   ] RENAISSANCE crossed by  7 arrows; clean rows: 1 3 19
+after   54 [51   ] RENAISSANCE crossed by  9 arrows; clean rows: 1
+after   55 [52   ] RENAISSANCE crossed by  9 arrows; clean rows: 5
+after   56 [53   ] RENAISSANCE crossed by  7 arrows; clean rows: 1 5 7 11 19
+after   58 [54   ] RENAISSANCE crossed by  9 arrows; clean rows: 19
+after   59 [55   ] RENAISSANCE crossed by  7 arrows; clean rows: 1 3 19
+after   61 [56   ] RENAISSANCE crossed by  6 arrows; clean rows: 15 17 19
+after   62 [57   ] RENAISSANCE crossed by 10 arrows; clean rows: 
+after   63 [58   ] RENAISSANCE crossed by  8 arrows; clean rows: 15
+after   64 [59   ] RENAISSANCE crossed by  4 arrows; clean rows: 1 3 5 17 19
+after   65 [60   ] RENAISSANCE crossed by  1 arrows; clean rows: 1 3 5 7 11 13 15 17 19
+after   66 [61   ] INDUSTRIAL  crossed by 10 arrows; clean rows: 
+after   67 [62   ] INDUSTRIAL  crossed by 10 arrows; clean rows: 
+after   68 [63   ] INDUSTRIAL  crossed by 10 arrows; clean rows: 
+after   69 [64   ] INDUSTRIAL  crossed by  9 arrows; clean rows: 3
+after   70 [65   ] INDUSTRIAL  crossed by 10 arrows; clean rows: 
+after   71 [66   ] INDUSTRIAL  crossed by 10 arrows; clean rows: 
+after   72 [67   ] INDUSTRIAL  crossed by 10 arrows; clean rows: 
+after   73 [68   ] INDUSTRIAL  crossed by 10 arrows; clean rows: 3
+after   75 [69   ] INDUSTRIAL  crossed by  8 arrows; clean rows: 15 17
+after   76 [70   ] INDUSTRIAL  crossed by  1 arrows; clean rows: 1 3 5 7 11 13 15 17 19
+after   77 [71   ] ATOMIC      crossed by  8 arrows; clean rows: 
+after   78 [72   ] ATOMIC      crossed by 10 arrows; clean rows: 
+after   79 [73   ] ATOMIC      crossed by 10 arrows; clean rows: 
+after   80 [74   ] ATOMIC      crossed by 10 arrows; clean rows: 
+after   81 [75   ] ATOMIC      crossed by 10 arrows; clean rows: 
+after   82 [76   ] ATOMIC      crossed by  9 arrows; clean rows: 1 7
+after   84 [77   ] ATOMIC      crossed by 10 arrows; clean rows: 
+after   85 [78   ] ATOMIC      crossed by 10 arrows; clean rows: 
+after   86 [79   ] ATOMIC      crossed by 10 arrows; clean rows: 
+after   87 [80   ] ATOMIC      crossed by 10 arrows; clean rows: 
+after   88 [81   ] ATOMIC      crossed by 10 arrows; clean rows: 1
+after   90 [82   ] ATOMIC      crossed by  9 arrows; clean rows: 1
+after   91 [83   ] ATOMIC      crossed by  8 arrows; clean rows: 1 5
+after   92 [84   ] ATOMIC      crossed by  6 arrows; clean rows: 1 5 7 19
+after   93 [85   ] ATOMIC      crossed by  1 arrows; clean rows: 1 3 5 7 11 13 15 17 19
+after   94 [86   ] INFORMATION crossed by 10 arrows; clean rows: 
+after   95 [87   ] INFORMATION crossed by 10 arrows; clean rows: 3 9
+after   97 [88   ] INFORMATION crossed by  9 arrows; clean rows: 
+after   98 [89   ] INFORMATION crossed by  9 arrows; clean rows: 19
+after   99 [90   ] INFORMATION crossed by  9 arrows; clean rows: 1 19
+after  101 [91   ] INFORMATION crossed by  9 arrows; clean rows: 7
+after  102 [92   ] INFORMATION crossed by 10 arrows; clean rows: 
+after  104 [93   ] INFORMATION crossed by 10 arrows; clean rows: 
+after  105 [94   ] INFORMATION crossed by  7 arrows; clean rows: 1 9
+after  106 [95   ] INFORMATION crossed by  9 arrows; clean rows: 1 9
+after  107 [96   ] INFORMATION crossed by  9 arrows; clean rows: 9
+after  108 [97   ] INFORMATION crossed by  5 arrows; clean rows: 3 7 11 13 19
+after  109 [98   ] INFORMATION crossed by  3 arrows; clean rows: 17 19
+after  110 [99   ] NANOTECH    crossed by 10 arrows; clean rows: 
+after  111 [100  ] NANOTECH    crossed by 10 arrows; clean rows: 
+after  112 [101  ] NANOTECH    crossed by 10 arrows; clean rows: 
+after  113 [102  ] NANOTECH    crossed by 10 arrows; clean rows: 
+after  114 [103  ] NANOTECH    crossed by 10 arrows; clean rows: 
+after  115 [104  ] NANOTECH    crossed by 10 arrows; clean rows: 
+after  116 [105  ] NANOTECH    crossed by  9 arrows; clean rows: 15
+after  117 [106  ] NANOTECH    crossed by  7 arrows; clean rows: 1 7 19
+after  119 [107  ] NANOTECH    crossed by  8 arrows; clean rows: 5 19
+after  120 [108  ] NANOTECH    crossed by  9 arrows; clean rows: 3
+after  121 [109  ] NANOTECH    crossed by  6 arrows; clean rows: 17 19
+after  122 [110  ] TRANSHUMAN  crossed by 10 arrows; clean rows: 
+after  123 [111  ] TRANSHUMAN  crossed by  9 arrows; clean rows: 15
+after  124 [112  ] TRANSHUMAN  crossed by 10 arrows; clean rows: 
+after  125 [113  ] TRANSHUMAN  crossed by  9 arrows; clean rows: 13
+after  126 [114  ] TRANSHUMAN  crossed by  8 arrows; clean rows: 
+after  127 [115  ] TRANSHUMAN  crossed by 10 arrows; clean rows: 
+after  128 [116  ] TRANSHUMAN  crossed by  9 arrows; clean rows: 
+after  129 [117  ] TRANSHUMAN  crossed by  6 arrows; clean rows: 11 15 17 19
+after  130 [118  ] TRANSHUMAN  crossed by  6 arrows; clean rows: 3 11 17 19
+after  131 [119  ] TRANSHUMAN  crossed by  4 arrows; clean rows: 1 3 11 13 15 17 19
+after  132 [120  ] TRANSHUMAN  crossed by  4 arrows; clean rows: 1 11 13 15 17 19
+after  133 [121  ] TRANSHUMAN  crossed by  4 arrows; clean rows: 1 9 11 15 17 19
+after  134 [122  ] TRANSHUMAN  crossed by  2 arrows; clean rows: 1 11 13 15 17 19
+after  135 [123  ] GALACTIC    crossed by  7 arrows; clean rows: 19
+after  136 [124  ] GALACTIC    crossed by  4 arrows; clean rows: 1 9 11 17 19
+after  137 [125  ] GALACTIC    crossed by  4 arrows; clean rows: 1 11 17 19
+after  138 [126  ] GALACTIC    crossed by  7 arrows; clean rows: 1 17 19
+after  139 [127  ] GALACTIC    crossed by  4 arrows; clean rows: 5 7 9 15 17 19
+after  140 [128  ] GALACTIC    crossed by  7 arrows; clean rows: 1 9 17 19
+after  141 [129  ] GALACTIC    crossed by  6 arrows; clean rows: 1 3 5 9 17 19
+after  142 [130  ] GALACTIC    crossed by  7 arrows; clean rows: 5 7 17 19
+after  143 [131  ] GALACTIC    crossed by  7 arrows; clean rows: 17 19
+after  144 [132  ] GALACTIC    crossed by  6 arrows; clean rows: 17 19
+after  145 [133  ] GALACTIC    crossed by  5 arrows; clean rows: 13 19
+after  146 [134  ] GALACTIC    crossed by  2 arrows; clean rows: 1 5 7 11 13 15 17 19
+after  147 [135  ] GALACTIC    crossed by  1 arrows; clean rows: 1 5 7 9 11 13 15 17 19
+after  148 [136  ] GALACTIC    crossed by  1 arrows; clean rows: 1 3 5 7 11 13 15 17 19

@@ -1,0 +1,65 @@
+XML Modules\Thunderbrd\Traits\C2C_TB_CIV4TraitInfos.xml  TRAIT_SPIRITUAL  [TechType]
+XML Modules\Thunderbrd\Traits\C2C_TB_CIV4TraitInfos.xml  TRAIT_SPIRITUAL1  [TechType]
+XML Modules\Thunderbrd\Traits\C2C_TB_CIV4TraitInfos.xml  TRAIT_ANTI_CLERICAL  [TechType]
+XML Modules\Thunderbrd\Traits\C2C_TB_CIV4TraitInfos.xml  TRAIT_PIOUS  [TechType]
+XML Modules\Thunderbrd\Traits\C2C_TB_CIV4TraitInfos.xml  TRAIT_PIOUS1  [TechType]
+XML Modules\Thunderbrd\Traits\C2C_TB_CIV4TraitInfos.xml  TRAIT_PIOUS2  [TechType]
+XML Modules\Thunderbrd\Traits\C2C_TB_CIV4TraitInfos.xml  TRAIT_FANATICAL  [TechType]
+XML Modules\Thunderbrd\Traits\C2C_TB_CIV4TraitInfos.xml  TRAIT_FANATICAL1  [TechType]
+XML Modules\Thunderbrd\Traits\C2C_TB_CIV4TraitInfos.xml  TRAIT_ZEALOUS2  [TechType]
+XML Modules\zWIP\RebalanceMonasteryScience\MonasteryScience_CIV4BuildingInfos.xml  BUILDING_SHINTO_MONASTERY  [Type]
+XML Modules\zWIP\SlowReligionSpread\philipschall_CIV4UnitInfos.xml  UNIT_SHINTO_MISSIONARY  [Type]
+XML XML\Art\CIV4ArtDefines_Building.xml  ART_DEF_BUILDING_SHINTO_JINGU  [Type]
+XML XML\Art\CIV4ArtDefines_Building.xml  ART_DEF_BUILDING_SHINTO_MONASTERY  [Type]
+XML XML\Art\CIV4ArtDefines_Building.xml  ART_DEF_BUILDING_SHINTO_TEMPLE  [Type]
+XML XML\Art\CIV4ArtDefines_Movie.xml  ART_DEF_MOVIE_SHRINE_SHINTO  [Type]
+XML XML\Art\CIV4ArtDefines_Unit.xml  ART_DEF_UNIT_SHINTO_MISSIONARY  [TrainSound,Type]
+XML XML\Audio\Audio2DScripts.xml  ?  [ScriptID,SoundID]
+XML XML\Audio\Audio3DScripts.xml  ?  [ScriptID,SoundID]
+XML XML\Audio\AudioDefines.xml  ?  [SoundID]
+XML XML\Buildings\GreatWonders_CIV4BuildingInfos.xml  BUILDING_GREAT_MOSQUE_OF_DJENNE  [BuildingType]
+XML XML\Buildings\GreatWonders_CIV4BuildingInfos.xml  BUILDING_ITSUKUSHIMA_SHRINE  [PrereqReligion,ReligionType,StateReligion]
+XML XML\Buildings\GreatWonders_CIV4BuildingInfos.xml  BUILDING_MATSUMOTO_CASTLE  [ConstructSound,PrereqReligion,ReligionType,StateReligion]
+XML XML\Buildings\Regular_CIV4BuildingInfos.xml  BUILDING_SHINTO_JINGU  [ArtDefineTag,BuildingType,Civilopedia,ConstructSound,Description,PrereqReligion,ReligionType,Type]
+XML XML\Buildings\Regular_CIV4BuildingInfos.xml  BUILDING_SHINTO_MONASTERY  [ArtDefineTag,Civilopedia,ConstructSound,Description,PrereqReligion,ReligionType,Type]
+XML XML\Buildings\Regular_CIV4BuildingInfos.xml  BUILDING_SHINTO_TEMPLE  [ArtDefineTag,Civilopedia,ConstructSound,Description,PrereqReligion,ReligionType,Type]
+XML XML\Buildings\SpecialBuildings_CIV4BuildingInfos.xml  BUILDING_NATIONAL_BELIEF_KARMA  [BuildingType]
+XML XML\Buildings\SpecialBuildings_CIV4BuildingInfos.xml  BUILDING_THE_ISE_JINGU  [ConstructSound,GlobalReligionCommerce,HolyCity,MovieDefineTag,ReligionType]
+XML XML\Civilizations\CIV4CivicInfos.xml  CIVIC_CHURCH  [BuildingType]
+XML XML\Civilizations\CIV4CivicInfos.xml  CIVIC_RELIGIOUS  [BuildingType]
+XML XML\Civilizations\CIV4LeaderHeadInfos.xml  LEADER_TOKUGAWA  [FavoriteReligion]
+XML XML\Civilizations\CIV4LeaderHeadInfos.xml  LEADER_HIROHITO  [FavoriteReligion]
+XML XML\Civilizations\CIV4LeaderHeadInfos.xml  LEADER_MEIJI  [FavoriteReligion]
+XML XML\Civilizations\CIV4TraitInfos.xml  TRAIT_SPIRITUAL  [BuildingType]
+XML XML\Civilizations\CIV4TraitInfos.xml  TRAIT_ANTI_CLERICAL  [BuildingType]
+XML XML\Civilizations\CIV4TraitInfos.xml  TRAIT_SPIRITUAL1  [BuildingType]
+XML XML\Civilizations\CIV4TraitInfos.xml  TRAIT_ANTI_CLERICAL1  [BuildingType]
+XML XML\Events\CIV4EventInfos.xml  EVENT_ANTIMONARCHISTS_2  [Building]
+XML XML\Events\CIV4EventTriggerInfos.xml  EVENTTRIGGER_HYMNS_AND_SCULPTURES  [Building]
+XML XML\Events\CIV4EventTriggerInfos.xml  EVENTTRIGGER_HOLY_RITUAL  [Building]
+XML XML\Events\CIV4EventTriggerInfos.xml  EVENTTRIGGER_STAINED_GLASS  [Building]
+XML XML\Events\CIV4EventTriggerInfos.xml  EVENTTRIGGER_SECRET_KNOWLEDGE  [Building]
+XML XML\Events\CIV4EventTriggerInfos.xml  EVENTTRIGGER_WININGMONKS  [Building]
+XML XML\GameInfo\CIV4ReligionInfo.xml  RELIGION_SHINTO  [Adjective,Civilopedia,Description,FreeUnit,MovieSound,Sound,TechPrereq,Type]
+TXT XML\GameText\Buildings_CIV4GameText.xml  TXT_KEY_BUILDING_SHINTO_JINGU
+TXT XML\GameText\Buildings_CIV4GameText.xml  TXT_KEY_BUILDING_SHINTO_JINGU_PEDIA
+TXT XML\GameText\Buildings_CIV4GameText.xml  TXT_KEY_BUILDING_SHINTO_MONASTERY
+TXT XML\GameText\Buildings_CIV4GameText.xml  TXT_KEY_BUILDING_SHINTO_MONASTERY_PEDIA
+TXT XML\GameText\Buildings_CIV4GameText.xml  TXT_KEY_BUILDING_SHINTO_TEMPLE
+TXT XML\GameText\Buildings_CIV4GameText.xml  TXT_KEY_BUILDING_SHINTO_TEMPLE_PEDIA
+TXT XML\GameText\Combat_CIV4GameText.xml  TXT_KEY_UNITCOMBAT_RELIGION_SHINTO
+TXT XML\GameText\Global_CIV4GameText.xml  TXT_KEY_TECH_SHINTO
+TXT XML\GameText\Global_CIV4GameText.xml  TXT_KEY_TECH_SHINTO_ADJECTIVE
+TXT XML\GameText\Global_CIV4GameText.xml  TXT_KEY_TECH_SHINTO_PEDIA
+TXT XML\GameText\Global_CIV4GameText.xml  TXT_KEY_TECH_SHINTO_QUOTE
+TXT XML\GameText\Global_CIV4GameText.xml  TXT_KEY_UNIT_SHINTO_MISSIONARY
+TXT XML\GameText\Global_CIV4GameText.xml  TXT_KEY_UNIT_SHINTO_MISSIONARY_PEDIA
+XML XML\Misc\CIV4EffectInfos.xml  EFFECT_MISSIONARY_ACTIVE_SHINTO  [Type]
+XML XML\Technologies\CIV4TechInfos.xml  TECH_SHINTO  [Civilopedia,Description,Quote,Sound,Type]
+XML XML\Units\CIV4PromotionInfos.xml  PROMOTION_BUSHIDO  [StateReligionPrereq]
+XML XML\Units\CIV4PromotionInfos.xml  PROMOTION_BUSHIDO1  [StateReligionPrereq]
+XML XML\Units\CIV4PromotionInfos.xml  PROMOTION_BUSHIDO2  [StateReligionPrereq]
+XML XML\Units\CIV4PromotionInfos.xml  PROMOTION_BUSHIDO3  [StateReligionPrereq]
+XML XML\Units\CIV4UnitCombatInfos.xml  UNITCOMBAT_RELIGION_SHINTO  [Description,ReligionType,Type]
+XML XML\Units\U_Land_CIV4UnitInfos.xml  UNIT_SHINTO_MISSIONARY  [BuildingType,Capture,Civilopedia,Description,EarlyArtDefineTag,PrereqReligion,ReligionType,Type]
+XML XML\Units\U_Land_CIV4UnitInfos.xml  UNIT_PROPHET  [ReligionType]

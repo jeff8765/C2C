@@ -1,0 +1,16 @@
+type	class	tech	cost	effect
+BUILDING_HZ_CHOIR_SCHOOL	REG	TECH_HZ_POLYPHONY	344	+2 culture, +1 research, an artist slot, +4 education
+BUILDING_HZ_COURT_THEATRE	REG	TECH_HZ_OPERA	425	+3 culture, +1 happiness, an artist slot, +1 Great Artist point, +2 tourism; needs a Theatre and Furniture
+BUILDING_HZ_BALLET_SCHOOL	REG	TECH_HZ_OPERA	425	+2 culture, +1 happiness, two artist slots, +4 education; needs a Court Theatre or an Opera House
+BUILDING_HZ_SOUND_ARCHIVE	REG	TECH_HZ_SOUND_RECORDING	800	+3 culture, +2 research, +1 research and +1 culture with Phonographs, +6 education
+BUILDING_HZ_SWING_BALLROOM	REG	TECH_HZ_JAZZ	950	+2 happiness (+1 each with Brass and Woodwind Instruments), +3 culture, +2 gold, an artist slot; needs a Dance Hall or Night Club
+BUILDING_HZ_RECORD_PRESSING_PLANT	REG	TECH_HZ_ROCK_AND_ROLL	1130	+4 gold, +2 culture, +2 gold and +2 culture with Hit Singles, +3 air pollution; needs power, Plastic and a Factory
+BUILDING_HZ_DISCOTHEQUE	REG	TECH_HZ_ELECTRONIC_MUSIC	1605	+2 happiness (+1 with Hit Singles), +4 gold, +3 culture, an artist slot, +3 crime; needs power and a Night Club or similar
+BUILDING_HZ_SYNTHESIZER_WORKSHOP	REG	TECH_HZ_ELECTRONIC_MUSIC	1605	+2 production, +2 research, +3 culture, an engineer and an artist slot; needs power and Microchips
+BUILDING_HZ_CONTENT_DELIVERY_HUB	REG	TECH_HZ_STREAMING_MEDIA	2305	+5 gold, +4 culture, +1 happiness (+1 each with Hit Singles and Hit Movies); needs power and a Computer Network or Cloud Server
+BUILDING_HZ_MAGNUS_LIBER_ORGANI	WW	TECH_HZ_POLYPHONY	2064	+6 culture (doubles), +2 Great Artist points, +1 happiness from every Choir School of the owner, +10 education; needs a Choir School
+BUILDING_HZ_TEATRO_SAN_CASSIANO	WW	TECH_HZ_OPERA	2550	+5 culture (doubles), +4 gold, two artist slots, +2 gold per artist in the city, +2 Great Artist points, +8 tourism; needs a Theatre
+BUILDING_HZ_PRESERVATION_HALL	WW	TECH_HZ_JAZZ	5700	+8 culture (doubles), two free artists, +1 happiness with Brass Instruments, +2 Great Artist points, +10 education, +10 tourism; needs a Swing Ballroom or Jazz Club
+BUILDING_HZ_SUN_STUDIO	WW	TECH_HZ_ROCK_AND_ROLL	6780	+6 culture (doubles), +3 Great Artist points, +25 percent great people in the city, two free celebrities, +8 tourism; needs a Record Pressing Plant or Recording Studio
+BUILDING_HZ_COLOGNE_ELECTRONIC_STUDIO	WW	TECH_HZ_ELECTRONIC_MUSIC	9630	+6 culture (doubles), +10 percent research and culture, an artist and a scientist slot, +2 Great Artist points, +6 tourism; needs power and a Synthesizer Workshop
+BUILDING_HZ_MUSIKVEREIN	NW	TECH_HZ_SOUND_RECORDING	1600	+8 culture, three artist slots, +2 Great Artist points, +8 education, +6 tourism; +1 culture on every Choir School, Court Theatre, Ballet School, Sound Archive, Swing Ballroom and Discotheque of the owner; needs three Choir Schools and two Court Theatres

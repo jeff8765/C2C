@@ -1,0 +1,16 @@
+kind	type	name	tech	and_techs	cost	cost_col	cats	summary
+REG	BUILDING_HZ_HARBOR_MOLE	Harbor Mole	TECH_HZ_ARTIFICIAL_HARBORS		280	40	MAPCATEGORY_EARTH	coastal; +1 gold, +10 percent trade-route yield, +10 percent sea-unit production
+WW	BUILDING_HZ_COTHON_OF_CARTHAGE	Cothon of Carthage	TECH_HZ_ARTIFICIAL_HARBORS		1680	40	MAPCATEGORY_EARTH	coastal; +50 percent sea-unit production, +4 experience for ships, +1 trade route, +6 gold, +3 culture, +1 happy, Great Merchant points, tourism 3; needs pop 5 and a Harbor Mole
+REG	BUILDING_HZ_BONDED_WAREHOUSE	Bonded Warehouse	TECH_HZ_FREE_PORTS		870	70	MAPCATEGORY_EARTH	coastal; +3 gold, +15 percent foreign trade-route yield, 1 Merchant slot
+WW	BUILDING_HZ_PORTO_MEDICEO	Porto Mediceo	TECH_HZ_FREE_PORTS		5220	70	MAPCATEGORY_EARTH	coastal; +1 trade route, +50 percent foreign trade-route yield, +8 gold, +4 culture (doubles), +2 happy, Great Merchant points, tourism 4; needs pop 6 and a Bonded Warehouse
+REG	BUILDING_HZ_WET_DOCK	Wet Dock	TECH_HZ_ENCLOSED_DOCKS		580	60	MAPCATEGORY_EARTH	coastal; +2 gold, +15 percent sea-unit production, ships heal 5 more per turn, crime -10
+NW	BUILDING_HZ_CAPSTONE_HARBOR	West India Docks	TECH_HZ_ENCLOSED_DOCKS		1160	60	MAPCATEGORY_EARTH	capstone: every Wet Dock and Harbor Mole +1 gold; +3 gold, crime -10, Great Merchant points, Tradition of the Harbor for ships trained here; needs 2 Wet Docks and 2 Harbor Moles (not scaled by map size)
+REG	BUILDING_HZ_DREDGE_YARD	Dredge Yard	TECH_HZ_FREE_PORTS		870	70	MAPCATEGORY_EARTH	coastal; +2 production, +10 percent trade-route yield, +10 percent sea-unit production, water pollution 3
+REG	BUILDING_HZ_STORM_SURGE_BARRIER	Storm Surge Barrier	TECH_HZ_COASTAL_ENGINEERING		1685	85	MAPCATEGORY_EARTH	coastal; +2 health, +1 happy, +1 production
+WW	BUILDING_HZ_AFSLUITDIJK	Afsluitdijk	TECH_HZ_COASTAL_ENGINEERING		10110	85	MAPCATEGORY_EARTH	coastal; +3 health, +2 happy, +4 production, +4 culture (doubles), every Storm Surge Barrier +1 happy, Great Engineer points, tourism 4; needs pop 10 and a Storm Surge Barrier
+REG	BUILDING_HZ_OFFSHORE_LAUNCH_PAD	Offshore Launch Pad	TECH_HZ_OCEAN_LAUNCH_PLATFORMS		1685	85	MAPCATEGORY_EARTH	coastal; space units +15 percent production, +2 gold, +4 research
+WW	BUILDING_HZ_SAN_MARCO_PLATFORM	San Marco Platform	TECH_HZ_OCEAN_LAUNCH_PLATFORMS		10110	85	MAPCATEGORY_EARTH	coastal; space units +40 percent production, +30 research, +4 culture, +2 happy, Great Scientist points, tourism 3; needs pop 10 and an Offshore Launch Pad
+REG	BUILDING_HZ_SINTERED_LANDING_PAD	Sintered Landing Pad	TECH_HZ_LUNAR_LANDING_FIELDS		4655	109	MAPCATEGORY_LUNAR	Moon cities: +4 production, +12 gold, +1 health
+REG	BUILDING_HZ_LANDER_BERTH	Lander Berth	TECH_HZ_LUNAR_LANDING_FIELDS		4655	109	MAPCATEGORY_CISLUNAR,MAPCATEGORY_SOLAR_SYSTEM	orbital cities: +3 production, +14 gold, +4 research, 1 Merchant slot
+UNIT	UNIT_HZ_REVENUE_CUTTER	Revenue Cutter	TECH_HZ_ENCLOSED_DOCKS		470	60	MAPCATEGORY_EARTH	Frigate x64 (350 hammers, strength 18, 5 moves) -> Coast Guard Cutter x99 (1200, 43, 6)
+UNIT	UNIT_HZ_STEAM_TUG	Steam Tug	TECH_HZ_FREE_PORTS		600	70	MAPCATEGORY_EARTH	no upgrade line (the live Hospital Ship x87, 830 hammers, heals ships and people; UR Destroyer Tender x101 heals ships)

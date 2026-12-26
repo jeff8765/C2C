@@ -1,0 +1,153 @@
+﻿process 26132: 23 threads, sampling thread 52904 (1438 ms cpu in 1.5 s); memory 1121 MB; CvGameCoreDLL at 08420000
+samples 1962 (failed 0) in 30.0 s
+cpu by thread during sampling: 52904*: 28.3 s, 21524: 19.5 s, 28140: 0.1 s, 55408: 0.0 s, 24212: 0.0 s; memory now 1121 MB
+symbols: init True, module loaded
+stacks rebuilt for 4% of samples, mean depth 6.0
+
+== time by module (self)
+  56.8%  Civ4BeyondSword.exe
+  19.5%  D3D9.DLL
+   5.2%  ntdll.dll
+   4.9%  nvd3dum.dll
+   3.7%  d3dx9_31.dll
+   3.5%  CvGameCoreDLL.dll
+   2.7%  win32u.dll
+   1.0%  MSVCR71.dll
+   1.0%  KERNEL32.DLL
+   0.5%  python24.dll
+   0.3%  gameoverlayrenderer.dll
+   0.3%  MSVCP71.dll
+
+== functions by self time
+ 56.83%  [Civ4BeyondSword.exe]
+ 19.52%  [D3D9.DLL]
+  5.20%  [ntdll.dll]
+  4.89%  [nvd3dum.dll]
+  3.67%  [d3dx9_31.dll]
+  2.70%  [win32u.dll]
+  0.97%  [MSVCR71.dll]
+  0.97%  [KERNEL32.DLL]
+  0.51%  [python24.dll]
+  0.46%  CvPlotPaging::UpdatePaging
+  0.36%  CvPlayer::nextUnitExternal
+  0.31%  [gameoverlayrenderer.dll]
+  0.31%  [MSVCP71.dll]
+  0.31%  [d3dx9_33.dll]
+  0.31%  CvPlot::isVisible
+  0.25%  idinfo_iterator_base<CvPlot::unit_iterator,CvUnit>::increment
+  0.25%  CvPlayer::getUnit
+  0.20%  CvPlot::isRevealed
+  0.15%  std::vector<CvReplayMessage const *,std::allocator<CvReplayMessage const *> >::vector<CvReplayMessage const *,std::allocator<CvReplayMessage const *> ...
+  0.15%  ?
+  0.10%  [USER32.dll]
+  0.10%  CvUnit::HPValueTotalPreCheck
+  0.10%  CvUnit::getVisualOwner
+  0.10%  std::_Unguarded_partition<std::vector<TechResearchDist,std::allocator<TechResearchDist> >::iterator>
+  0.10%  CvPlayer::firstCityExternal
+  0.10%  [msvcrt.dll]
+  0.10%  boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi::list2<boost155::reference_wrapper<CvPla...
+  0.05%  CvGlobals::getInstance
+  0.05%  boost155::iterator_range<copy_iterator<CvCity> >::iterator_range<copy_iterator<CvCity> ><copy_iterator<CvCity> >
+  0.05%  CvPlot::isLayoutStateDifferent
+  0.05%  CvUnitAI::AI_getBirthmark
+  0.05%  CvGlobals::getPlayerColorInfo
+  0.05%  CvPlayer::getSelectionGroup
+  0.05%  CvSelectionGroup::doDelayedDeath
+  0.05%  FFreeListTrashArray<CvCityAI>::nextIter
+  0.05%  CvMap::updateFlagSymbolsInternal
+  0.05%  CvGlobals::getInterface
+  0.05%  std::_Tree<std::_Tmap_traits<char const *,CvArtInfoMisc *,CvArtFileMgr::ltstr,std::allocator<std::pair<char const * const,CvArtInfoMisc *> >,0> >::_Lb...
+  0.05%  CvPlot::isLayoutDirty
+  0.05%  plotCityXY
+
+== functions by inclusive time
+  56.8%  [Civ4BeyondSword.exe]
+  19.5%  [D3D9.DLL]
+   5.2%  [ntdll.dll]
+   4.9%  [nvd3dum.dll]
+   3.7%  [d3dx9_31.dll]
+   2.7%  [win32u.dll]
+   2.5%  CvGame::update
+   1.7%  std::for_each<CvPlayer::group_iterator,CvSelectionGroup::fn::updateTimers>
+   1.7%  boost155::range::for_each<boost155::iterator_range<CvPlayer::group_iterator>,CvSelectionGroup::fn::updateTimers>
+   1.7%  CvPlayer::updateTimers
+   1.7%  CvGame::updateTimers
+   1.6%  CvSelectionGroup::updateTimers
+   1.6%  CvSelectionGroup::doDelayedDeath
+   1.0%  [MSVCR71.dll]
+   1.0%  boost155::range_detail::filtered_range<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi::list2<boost155::reference_...
+   1.0%  boost155::range_detail::operator|<boost155::iterator_range<copy_iterator<CvUnit> >,boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit ...
+   1.0%  [KERNEL32.DLL]
+   0.9%  std::vector<CvReplayMessage const *,std::allocator<CvReplayMessage const *> >::vector<CvReplayMessage const *,std::allocator<CvReplayMessage const *> ...
+   0.8%  CvMalloc
+   0.8%  std::allocator<std::list<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,FVariable *>,std::allocator<std::pair<s...
+   0.7%  CvPlotPaging::UpdatePaging
+   0.5%  [python24.dll]
+   0.5%  boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi::list2<boost155::reference_wrapper<CvPla...
+   0.5%  boost155::make_filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi::list2<boost155::reference_wrapper<...
+   0.5%  idinfo_iterator_base<CvPlot::unit_iterator,CvUnit>::increment
+   0.4%  CvPlot::isFighting
+   0.4%  CvPlayer::nextUnitExternal
+   0.3%  [gameoverlayrenderer.dll]
+   0.3%  Win32::getToplevelWindow
+   0.3%  Win32::getCursorPos
+   0.3%  [MSVCP71.dll]
+   0.3%  [d3dx9_33.dll]
+   0.3%  CvPlot::isVisible
+   0.3%  CvSelectionGroup::units
+   0.3%  CvSelectionGroup::units_safe
+   0.3%  CvPlayer::getUnit
+   0.2%  boost155::iterator_range<copy_iterator<CvUnit> >::begin
+   0.2%  boost155::range_detail::range_begin<boost155::iterator_range<copy_iterator<CvCity> > const >
+   0.2%  boost155::range_adl_barrier::begin<boost155::iterator_range<copy_iterator<CvUnit> > >
+   0.2%  boost155::iterator_range<boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi::list2<boost155...
+   0.2%  CvPlot::isRevealed
+   0.2%  ?
+   0.2%  CvSelectionGroup::isCombat
+   0.2%  boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi::list2<boost155::reference_wrapper<CvPla...
+   0.2%  CvPlayer::firstCityExternal
+   0.2%  CvPlot::units
+   0.1%  [USER32.dll]
+   0.1%  CvUnit::HPValueTotalPreCheck
+   0.1%  CvUnit::getMaxHP
+   0.1%  CvPlot::isLayoutStateDifferent
+   0.1%  CvUnit::getVisualOwner
+   0.1%  copy_iterator<CvUnit>::copy_iterator<CvUnit><CvPlot::unit_iterator>
+   0.1%  CvSelectionGroup::beginUnitsSafe
+   0.1%  std::_Unguarded_partition<std::vector<TechResearchDist,std::allocator<TechResearchDist> >::iterator>
+   0.1%  std::_Sort<std::vector<PlotDist,std::allocator<PlotDist> >::iterator,int>
+   0.1%  boost155::iterator_range<copy_iterator<CvCity> >::iterator_range<copy_iterator<CvCity> >
+   0.1%  [msvcrt.dll]
+   0.1%  CvViewport::isWrapY
+   0.1%  postEvent
+   0.1%  CvDllPythonEvents::reportGenericEvent
+   0.1%  boost155::iterator_range<copy_iterator<CvCity> >::end
+   0.1%  boost155::range_detail::range_end<boost155::iterator_range<copy_iterator<CvCity> > const >
+   0.1%  boost155::range_adl_barrier::end<boost155::iterator_range<copy_iterator<CvCity> > >
+   0.1%  boost155::iterator_range<boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi::list2<boost155...
+   0.1%  boost155::range_detail::range_begin<boost155::range_detail::filtered_range<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost...
+   0.1%  boost155::range_adl_barrier::begin<boost155::range_detail::filtered_range<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost1...
+   0.1%  boost155::iterator_range_detail::iterator_range_impl<boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),b...
+   0.1%  boost155::iterator_range<boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi::list2<boost155...
+   0.1%  boost155::foreach_detail_::contain<boost155::range_detail::filtered_range<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost1...
+   0.1%  CvViewport::plotXToPointX
+   0.1%  CvGlobals::getInstance
+   0.1%  CvSelectionGroup::isBusy
+   0.1%  boost155::iterator_range<copy_iterator<CvCity> >::iterator_range<copy_iterator<CvCity> ><copy_iterator<CvCity> >
+   0.1%  CvUnitAI::AI_getBirthmark
+   0.1%  boost155::filter_iterator<boost155::_bi::bind_t<bool,bool (__cdecl*)(CvPlayer const &,CvUnit *),boost155::_bi::list2<boost155::reference_wrapper<CvPla...
+   0.1%  CvGlobals::getPlayerColorInfo
+   0.1%  CvPlayer::getSelectionGroup
+   0.1%  CvUnit::getGroup
+   0.1%  FFreeListTrashArray<CvCityAI>::nextIter
+   0.1%  getUnit
+
+== call tree (branches of at least 2% of all samples)
+ 56.6% [Civ4BeyondSword.exe]
+ 19.5% [D3D9.DLL]
+  4.9% [nvd3dum.dll]
+  4.3% [ntdll.dll]
+  3.7% [d3dx9_31.dll]
+  2.5% CvGame::update
+  2.4% [win32u.dll]
+

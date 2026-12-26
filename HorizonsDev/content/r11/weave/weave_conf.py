@@ -1,0 +1,218 @@
+# -*- coding: utf-8 -*-
+"""weave_conf.py - every path and constant of the ROUND-11 tech weave (rounds 7 + 8 + 11 in ONE plan, one module tech
+file, one core patch).  Copied from content\\r8\\weave\\weave_conf.py on 2026-11-28; WEAVE_SETUP_R11.md (content\\r11)
+lists every change against round 8's copy.
+
+One profile, r11 (HZ_WEAVE_PROFILE may be unset or 'r11'):
+
+  plan          HorizonsDev\\content\\r11\\TECH_PLAN_R11.tsv - the rows of rounds 7 and 8 CARRIED from the freeze
+                (r8_frozen\\TECH_PLAN_R8.tsv, every field unchanged but x_new), then the round-11 rows (`round` 11)
+  sources       weave_src_r11.py (round 11's decisions); rounds 7 and 8 are NOT rebuilt from weave_src.py /
+                weave_src_r8.py (kept here as records only) - they are installed and frozen
+  work files    this folder; emitted files in weave\\out
+
+HZ_WEAVE_R11_EMPTY=1 (regress_r8.py): the round-11 block is taken as EMPTY and EVERYTHING (plan included) is written
+into weave\\_regress_r8\\ - the real plan and out\\ are never touched by the regression.
+
+Read-only inputs outside this folder: the pristine core tech file (<mod>\\Assets\\XML\\Technologies\\
+CIV4TechInfos.xml.pre-horizons.bak while the live file is patched), the authors' tables and staged texts under
+HorizonsDev\\staging, content\\r11\\BATCHES_R11.tsv (which batches are round-11 threads), and the optional
+content\\r11\\TECH_DRAFT_R11.tsv / TECH_RENAMES_R11.tsv.  Everything the tool writes lands in this folder, except the
+plan file.
+"""
+import csv
+import os
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+R11 = os.path.dirname(HERE)                                       # HorizonsDev\content\r11
+MOD = os.path.normpath(os.path.join(R11, '..', '..', '..'))
+
+PROFILE = (os.environ.get('HZ_WEAVE_PROFILE') or 'r11').strip().lower()
+if PROFILE != 'r11':
+    raise SystemExit('this copy of the weave (content\\r11\\weave) has the one profile r11, not %r - round 8\'s tool is '
+                     'content\\r8\\weave' % PROFILE)
+
+# ---- inputs (copies made on 2026-11-28 from content\r8; never edited) ---------------------------------------------
+INPUTS = os.path.join(HERE, 'inputs')
+GRAPH = os.path.join(INPUTS, 'tech_graph.tsv')                    # the UNWOVEN core tree (944 techs), = r7's and r8's
+FROZEN = os.path.join(HERE, 'r7_frozen')
+R7_PLAN_FROZEN = os.path.join(FROZEN, 'TECH_PLAN_R7.tsv')         # round 7 as installed: the first freeze (in force)
+R7_DRAFT = os.path.join(FROZEN, 'TECH_PLAN_R7_draft.tsv')
+R7_RENAMES = os.path.join(FROZEN, 'TECH_RENAMES_R7.tsv')
+R8_FROZEN = os.path.join(HERE, 'r8_frozen')
+R8_PLAN_FROZEN = os.path.join(R8_FROZEN, 'TECH_PLAN_R8.tsv')      # rounds 7 + 8 as installed: the second freeze
+R8_COLUMNS_FROZEN = os.path.join(R8_FROZEN, 'columns_R8.tsv')     # the 27 inserted columns of rounds 7 + 8
+# sha256 of content\r8\TECH_PLAN_R8.tsv as the installed round-8 unit was emitted from it (core_patch_techs.json,
+# plan_sha256, 2026-11-15 09:37) and of content\r8\weave\columns.tsv at that emit; build refuses other files
+R8_PLAN_SHA256 = 'c3804bb87ad32965f4dbeae3008db0ef55977fb740549ca8297f0604eeb3fff3'
+R8_COLUMNS_SHA256 = 'd5a002673f15dec0288dde844228fecab14a87acf9c57f2332c91207d7304e40'
+R11_DRAFT = os.path.join(R11, 'TECH_DRAFT_R11.tsv')               # the coordinator's draft (batch thread priority type
+#   name era from also to note ...; prerequisites as "Name (TECH_TYPE)"); without it each N(...) is its own draft row
+R11_SKIP_PRIORITIES = ('spare',)     # draft rows of these priorities are optional: used only if weave_src_r11 has them
+R11_SKIP_THREADS = ('#',)            # draft threads (prefixes) not placed yet: optional likewise ('#' = none)
+# `must` rows the architect could not place (TECH_WEAVE_REPORT_R11.md, drops; added 2026-11-28 by the architect):
+# treated like spare rows (optional) by build.  Empty = every must row needs an entry.
+R11_DROPPED = ('TECH_HZ_MASS_EMIGRATION', 'TECH_HZ_STEAM_DREDGING', 'TECH_HZ_REMEMBRANCE', 'TECH_HZ_MATERIALS_HANDLING',
+               'TECH_HZ_OPERATIONAL_ART', 'TECH_HZ_REFUGEE_PROTECTION', 'TECH_HZ_CRYOGENIC_DEPOTS',
+               'TECH_HZ_INTERSPECIES_COMMUNICATION', 'TECH_HZ_SWARM_ROBOTICS', 'TECH_HZ_INDUCED_TORPOR',
+               'TECH_HZ_CREWED_OUTER_PLANET_EXPEDITIONS')
+R11_RENAMES = os.path.join(R11, 'TECH_RENAMES_R11.tsv')           # optional (format of round 7's renames)
+R11_EMPTY = (os.environ.get('HZ_WEAVE_R11_EMPTY') or '').strip() == '1'
+
+# ---- rounds -------------------------------------------------------------------------------------------------------
+ROUND_COLUMN = True
+ROUNDS = (7, 8, 11)
+FROZEN_ROUNDS = (7, 8)               # their rows (and their columns, and the cost of their columns) never change
+CURRENT_ROUND = 11
+
+# ---- round 11's own rules (DECISIONS_R11.md 3, coordinator 2026-11-28) ---------------------------------------------
+CUTOFF_COL = 24                      # no round-11 tech, no inserted column, no new prerequisite at live column <= 24
+MAX_ARROW_R11 = 8                    # = round 8's MAX_ARROW_R8 (a true source beats a short arrow); round 7 keeps 3
+R11_COLUMNS_AT_ERA_ENDS = True       # a round-11 column stands only right of the LAST old column of an era
+
+# ---- the profile -------------------------------------------------------------------------------------------------
+if R11_EMPTY:
+    WORK = os.path.join(HERE, '_regress_r8')
+    PLAN = os.path.join(WORK, 'TECH_PLAN_R11.tsv')
+else:
+    WORK = HERE
+    PLAN = os.path.join(R11, 'TECH_PLAN_R11.tsv')
+REPORT = os.path.join(WORK, 'TECH_WEAVE_REPORT_R11.md')
+PLAN_NAME = os.path.basename(PLAN)
+COLUMNS = os.path.join(WORK, 'columns.tsv')
+GRID_AFTER = os.path.join(WORK, 'grid_after.tsv')
+CHANGES = os.path.join(WORK, 'changes_existing.tsv')
+PICS = os.path.join(WORK, 'pics')
+DEVIATIONS = os.path.join(R8_FROZEN, 'deviations.tsv')            # round 7's (read only; round 11 does not rebuild it)
+PRUNED = os.path.join(R8_FROZEN, 'pruned_ands.tsv')               # round 7's (read only)
+DEVIATIONS_R8 = os.path.join(R8_FROZEN, 'deviations_r8.tsv')      # round 8's (read only)
+PRUNED_R8 = os.path.join(R8_FROZEN, 'pruned_ands_r8.tsv')         # round 8's (read only)
+DEVIATIONS_R11 = os.path.join(WORK, 'deviations_r11.tsv')
+PRUNED_R11 = os.path.join(WORK, 'pruned_ands_r11.tsv')
+OUT = os.path.join(WORK, 'out')
+VERIFY_LOG = os.path.join(WORK, 'verify_last.txt')
+VERIFY_SCRATCH = os.path.join(WORK, '_verify')
+
+# ---- what the emitted files say about themselves -------------------------------------------------------------------
+# The file NAMES stay round 7's: the tech unit of batch TX is replaced as a whole (the round-11 install swaps the
+# round-8 unit for this one; removing round 11 puts tools\tech_units\r8 back), so the installed
+# Horizons_TX_CIV4TechInfos.xml is overwritten in place and never coexists with a second module tech file.
+WEAVE_BATCH = 'TX'
+MODULE_XML = 'Horizons_TX_CIV4TechInfos.xml'
+PLACEHOLDER = 'Horizons_TX_placeholder_CIV4GameText.xml'
+MODULE_HEADER = ('<!-- Horizons module, batch TX (round 7 Tapestry + round 8 Crescendo + round 11 Grandeur): the %d '
+                 'technologies of the tech weave. Grid cell, era, cost and prerequisites come from '
+                 'HorizonsDev/content/r11/TECH_PLAN_R11.tsv; advisor, flavours and effect from the threads\' '
+                 'techs_<thread>.tsv. The changes to existing techs are NOT here: they are made by '
+                 'apply_core_patch_techs.py, and the two belong together (install and remove them in one step). '
+                 'COST_FACTOR %s. Generated by HorizonsDev/content/r11/weave/techweave.py emit; do not edit by hand. -->')
+PATCH_ABOUT = ('Round 7 + round 8 + round 11 tech weave: old and new iGridX / OrPreReqs / AndPreReqs of every existing '
+               'ENABLED tech that changes. Written by techweave.py emit; read by apply_core_patch_techs.py beside it.')
+
+# ---- staging folders whose GameText may define the texts of new techs ----------------------------------------------
+# round 7: every two-letter folder starting with T.  Round 8: the batches of its 28 threads.  Round 11: the rows of
+# content\r11\BATCHES_R11.tsv with group `thread` whose status is not `dropped`, read at run time.
+R8_THREADS = ('CA', 'CB', 'CS', 'CT', 'CI', 'CL', 'CF', 'CM', 'CW', 'CV', 'CD', 'CH', 'CR', 'CU', 'CP', 'CZ', 'CG',
+              'CC', 'CO', 'CN', 'DS', 'DV', 'DG', 'DC', 'DK', 'DF', 'FA', 'FB')
+R8_TEXT_BATCHES = R8_THREADS
+BATCHES_R11 = os.path.join(R11, 'BATCHES_R11.tsv')
+
+
+def read_r11_threads(path=BATCHES_R11):
+    """Codes of BATCHES_R11.tsv with group `thread` and status not `dropped`, in file order (a code listed twice counts
+    once).  An absent file gives ()."""
+    out = []
+    if not os.path.exists(path):
+        return ()
+    with open(path, encoding='utf-8', newline='') as f:
+        for r in csv.DictReader(f, delimiter='\t'):
+            code = (r.get('code') or '').strip()
+            if (r.get('group') or '').strip().lower() != 'thread' or (r.get('status') or '').strip().lower() == 'dropped':
+                continue
+            if len(code) == 2 and code not in out:
+                out.append(code)
+    return tuple(out)
+
+
+R11_THREADS = read_r11_threads()
+R11_TEXT_BATCHES = R11_THREADS
+
+
+def is_text_batch(name):
+    if len(name) == 2 and name.startswith('T'):
+        return True
+    return name in R8_TEXT_BATCHES or name in R11_TEXT_BATCHES
+
+
+# neutral author defaults (advisor, two flavours) of round-8 threads; round 7's stay in weave_emit.THREAD_DEFAULTS.
+# Used only for a tech its batch's techs_<thread>.tsv has no row for.
+R8_THREAD_DEFAULTS = {
+    'CA': ('ADVISOR_CULTURE', (('FLAVOR_CULTURE', 4), ('FLAVOR_GROWTH', 2))),       # games and sport
+    'CB': ('ADVISOR_CULTURE', (('FLAVOR_CULTURE', 6), ('FLAVOR_GOLD', 2))),         # the arts
+    'CS': ('ADVISOR_CULTURE', (('FLAVOR_CULTURE', 5), ('FLAVOR_GOLD', 2))),         # the stage
+    'CT': ('ADVISOR_CULTURE', (('FLAVOR_CULTURE', 4), ('FLAVOR_SCIENCE', 3))),      # the written word
+    'CI': ('ADVISOR_ECONOMY', (('FLAVOR_GOLD', 4), ('FLAVOR_CULTURE', 3))),         # travel and hospitality
+    'CL': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 5), ('FLAVOR_PRODUCTION', 2))),   # light and lenses
+    'CF': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 4), ('FLAVOR_PRODUCTION', 3))),   # chemistry
+    'CM': ('ADVISOR_ECONOMY', (('FLAVOR_PRODUCTION', 5), ('FLAVOR_GOLD', 2))),      # mining
+    'CW': ('ADVISOR_ECONOMY', (('FLAVOR_PRODUCTION', 3), ('FLAVOR_GOLD', 3))),      # roads and transit
+    'CV': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 4), ('FLAVOR_PRODUCTION', 3))),   # flight
+    'CD': ('ADVISOR_ECONOMY', (('FLAVOR_GOLD', 3), ('FLAVOR_CULTURE', 3))),         # administration and diplomacy
+    'CH': ('ADVISOR_MILITARY', (('FLAVOR_ESPIONAGE', 5), ('FLAVOR_SCIENCE', 2))),   # secrets
+    'CR': ('ADVISOR_MILITARY', (('FLAVOR_MILITARY', 3), ('FLAVOR_PRODUCTION', 3))), # ramparts
+    'CU': ('ADVISOR_GROWTH', (('FLAVOR_GROWTH', 4), ('FLAVOR_PRODUCTION', 2))),     # relief and safety
+    'CP': ('ADVISOR_RELIGION', (('FLAVOR_RELIGION', 4), ('FLAVOR_CULTURE', 3))),    # religious thought
+    'CZ': ('ADVISOR_GROWTH', (('FLAVOR_GROWTH', 4), ('FLAVOR_SCIENCE', 3))),        # animals
+    'CG': ('ADVISOR_GROWTH', (('FLAVOR_GROWTH', 4), ('FLAVOR_CULTURE', 3))),        # gardens
+    'CC': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 4), ('FLAVOR_GROWTH', 3))),       # weather and climate
+    'CO': ('ADVISOR_GROWTH', (('FLAVOR_GROWTH', 4), ('FLAVOR_GOLD', 2))),           # the home
+    'CN': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 5), ('FLAVOR_CULTURE', 2))),      # the mind
+    'DS': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 5), ('FLAVOR_PRODUCTION', 4))),   # destinies: the Sun
+    'DV': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 5), ('FLAVOR_PRODUCTION', 3))),   # the voyage
+    'DG': ('ADVISOR_GROWTH', (('FLAVOR_GROWTH', 5), ('FLAVOR_SCIENCE', 3))),        # the garden worlds
+    'DC': ('ADVISOR_CULTURE', (('FLAVOR_CULTURE', 4), ('FLAVOR_GOLD', 3))),         # the commons
+    'DK': ('ADVISOR_CULTURE', (('FLAVOR_CULTURE', 5), ('FLAVOR_SCIENCE', 3))),      # the keepers
+    'DF': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 5), ('FLAVOR_CULTURE', 2))),      # the filters
+    'FA': ('ADVISOR_RELIGION', (('FLAVOR_RELIGION', 10), ('FLAVOR_CULTURE', 5))),   # religion leaves
+    'FB': ('ADVISOR_RELIGION', (('FLAVOR_RELIGION', 10), ('FLAVOR_CULTURE', 5))),
+}
+# round 11's threads (BATCHES_R11.tsv, 2026-11-28 candidates).  A thread missing here gets weave_emit.FALLBACK_DEFAULT.
+R11_THREAD_DEFAULTS = {
+    'RW': ('ADVISOR_MILITARY', (('FLAVOR_MILITARY', 3), ('FLAVOR_PRODUCTION', 3))),  # the Sword
+    'RP': ('ADVISOR_MILITARY', (('FLAVOR_MILITARY', 3), ('FLAVOR_SCIENCE', 3))),     # the Powder
+    'RH': ('ADVISOR_MILITARY', (('FLAVOR_MILITARY', 3), ('FLAVOR_GROWTH', 3))),      # the Saddle
+    'RC': ('ADVISOR_CULTURE', (('FLAVOR_CULTURE', 4), ('FLAVOR_GOLD', 3))),          # the Crown
+    'RF': ('ADVISOR_CULTURE', (('FLAVOR_CULTURE', 4), ('FLAVOR_SCIENCE', 2))),       # the Forum
+    'RM': ('ADVISOR_ECONOMY', (('FLAVOR_GOLD', 3), ('FLAVOR_GROWTH', 3))),           # the Trek
+    'RG': ('ADVISOR_ECONOMY', (('FLAVOR_PRODUCTION', 4), ('FLAVOR_GOLD', 3))),       # the Guild
+    'RB': ('ADVISOR_ECONOMY', (('FLAVOR_GOLD', 5), ('FLAVOR_CULTURE', 2))),          # the Bazaar
+    'RU': ('ADVISOR_ECONOMY', (('FLAVOR_GOLD', 3), ('FLAVOR_SCIENCE', 3))),          # the Courier
+    'RJ': ('ADVISOR_ECONOMY', (('FLAVOR_GOLD', 4), ('FLAVOR_CULTURE', 3))),          # the Jewel
+    'RK': ('ADVISOR_ECONOMY', (('FLAVOR_PRODUCTION', 4), ('FLAVOR_CULTURE', 2))),    # the Kiln
+    'RO': ('ADVISOR_ECONOMY', (('FLAVOR_GOLD', 4), ('FLAVOR_PRODUCTION', 2))),       # the Harbor
+    'RD': ('ADVISOR_GROWTH', (('FLAVOR_GROWTH', 5), ('FLAVOR_CULTURE', 2))),         # the Cradle
+    'RA': ('ADVISOR_GROWTH', (('FLAVOR_GROWTH', 4), ('FLAVOR_RELIGION', 2))),        # the Alms
+    'RT': ('ADVISOR_CULTURE', (('FLAVOR_CULTURE', 4), ('FLAVOR_RELIGION', 3))),      # the Tomb
+    'RE': ('ADVISOR_GROWTH', (('FLAVOR_GROWTH', 4), ('FLAVOR_CULTURE', 3))),         # the Feast
+    'RL': ('ADVISOR_CULTURE', (('FLAVOR_CULTURE', 4), ('FLAVOR_SCIENCE', 3))),       # the Tongue
+    'RY': ('ADVISOR_GROWTH', (('FLAVOR_GROWTH', 3), ('FLAVOR_GOLD', 3))),            # the Street
+    'RN': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 4), ('FLAVOR_GOLD', 3))),          # the Net
+    'RZ': ('ADVISOR_ECONOMY', (('FLAVOR_PRODUCTION', 4), ('FLAVOR_CULTURE', 3))),    # the Dome
+    'RX': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 5), ('FLAVOR_GROWTH', 3))),        # the Helix
+    'RR': ('ADVISOR_ECONOMY', (('FLAVOR_PRODUCTION', 5), ('FLAVOR_SCIENCE', 2))),    # the Gear
+    'RV': ('ADVISOR_CULTURE', (('FLAVOR_CULTURE', 4), ('FLAVOR_SCIENCE', 3))),       # the Screen
+    'RQ': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 4), ('FLAVOR_CULTURE', 3))),       # the Quest
+    'LB': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 4), ('FLAVOR_PRODUCTION', 3))),    # the Beacon
+    'LF': ('ADVISOR_GROWTH', (('FLAVOR_GROWTH', 4), ('FLAVOR_SCIENCE', 3))),         # the Frost
+    'LQ': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 6), ('FLAVOR_PRODUCTION', 2))),    # the Quantum
+    'LE': ('ADVISOR_ECONOMY', (('FLAVOR_GOLD', 5), ('FLAVOR_SCIENCE', 2))),          # the Ledger
+    'LM': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 4), ('FLAVOR_CULTURE', 3))),       # the Mirror
+    'LA': ('ADVISOR_SCIENCE', (('FLAVOR_SCIENCE', 4), ('FLAVOR_GROWTH', 3))),        # the Fathom
+}
+# religion leaves (plan column leaf = 1) are written as the 29 live founding techs are (core CIV4TechInfos.xml, read
+# 2026-11-15: all 29 have Advisor ADVISOR_RELIGION, bGlobal 1, FirstFreeProphet UNIT_PROPHET and NO bTrade)
+LEAF_ADVISOR = 'ADVISOR_RELIGION'
+LEAF_PROPHET = 'UNIT_PROPHET'
+
+# the freeze: what a row of an earlier round may change in this weave (nothing else)
+FROZEN_MAY_CHANGE = ('x_new',)

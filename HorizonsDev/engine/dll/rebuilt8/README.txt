@@ -1,0 +1,1 @@
+rebuilt8 = the final round-10 DLL: a byte-for-byte copy of rebuilt8-rc3 (DLL sha1 b1a184b308ac5106fc21de363a68e5aced99de04, 10,391,552 bytes; PDB sha1 5a9a4dab072b510ff08f5eb1199b54bf898d2279) - DECISIONS_R10 46. Registered by r10-tools 2026-11-17 for Stage 5.

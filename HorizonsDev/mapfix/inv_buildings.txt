@@ -1,0 +1,114 @@
+﻿
+==============================================================================================================
+BUILDINGS with PrereqOrTerrain on ice-giant terrains (all *BuildingInfos*.xml)
+==============================================================================================================
+
+TERRAIN_URANUS: 12 buildings
+
+TERRAIN_UMBRIEL: 9 buildings
+
+TERRAIN_NEPTUNE: 14 buildings
+
+TERRAIN_TRITON: 8 buildings
+
+BUILDING_FB5_AEROSTAT_ANCHORAGE                tech=TECH_HYPERSONIC_FLIGHT             cost=3255   cats=JOVIAN
+      OR-terrains: JUPITER,SATURN,URANUS,NEPTUNE   [Modules\FutureBuildings\FutureBuildings5_CIV4BuildingInfos.xml]
+BUILDING_FB5_CLOUD_DECK_HABITAT                tech=TECH_NANO_ARCHITECTURE             cost=3755   cats=JOVIAN
+      OR-terrains: JUPITER,SATURN,URANUS,NEPTUNE   [Modules\FutureBuildings\FutureBuildings5_CIV4BuildingInfos.xml]
+BUILDING_FB5_HELIUM_THREE_SCOOP                tech=TECH_FUSION                        cost=4655   cats=JOVIAN
+      OR-terrains: JUPITER,SATURN,URANUS,NEPTUNE   [Modules\FutureBuildings\FutureBuildings5_CIV4BuildingInfos.xml]
+BUILDING_FB5_JOVIAN_AEROSTAT_ARCOLOGY          tech=TECH_ORGANIC_CITIES                cost=9455   cats=JOVIAN
+      OR-terrains: JUPITER,SATURN,URANUS,NEPTUNE   [Modules\FutureBuildings\FutureBuildings5_CIV4BuildingInfos.xml]
+BUILDING_FB5_METALLIC_HYDROGEN_TAP             tech=TECH_ATOMIC_SCALE_ENGINEERING      cost=13255  cats=JOVIAN
+      OR-terrains: JUPITER,SATURN,URANUS,NEPTUNE   [Modules\FutureBuildings\FutureBuildings5_CIV4BuildingInfos.xml]
+BUILDING_FB5_NITROGEN_GEYSER_STATION           tech=TECH_CRYONICS                      cost=6055   cats=SOLAR_SYSTEM
+      OR-terrains: TRITON   <-- ONLY ice-giant terrains   [Modules\FutureBuildings\FutureBuildings5_CIV4BuildingInfos.xml]
+BUILDING_DEEP_SPACE_BIOFORMING_STUDIO          tech=TECH_HUMAN_TRANSMUTATION           cost=1867   cats=SOLAR_SYSTEM
+      OR-terrains: MERCURY,ASTEROID_SURFACE,CALLISTO,EUROPA,GANYMEDE,IO,ENCELADUS,UMBRIEL,TRITON,KUIPER_BELT_OBJECT   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_JOVIAN_FUSION_CANDLE                  tech=TECH_ORBITAL_ENGINEERING           cost=10707  cats=SOLAR_SYSTEM
+      OR-terrains: JUPITER,SATURN,URANUS,NEPTUNE   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_JOVIAN_ANTIMATTER_HARVESTER           tech=TECH_ANTIMATTER_PRODUCTION         cost=4123   cats=SOLAR_SYSTEM
+      OR-terrains: JUPITER,SATURN,URANUS,NEPTUNE   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_MIRANDA_BASE_JUMPING                  tech=TECH_FUSION_SPACECRAFT             cost=5111   cats=SOLAR_SYSTEM
+      OR-terrains: UMBRIEL   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_NEPTUNE_CHANDELIER_CITY               tech=TECH_ADAPTIVE_ARCHITECTURE         cost=8676   cats=SOLAR_SYSTEM
+      OR-terrains: NEPTUNE   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_NEPTUNE_ORBITAL_RING                  tech=TECH_PLANET_CRACKING               cost=23432  cats=SOLAR_SYSTEM
+      OR-terrains: NEPTUNE   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_NEPTUNE_VOLATILE_MINE                 tech=TECH_PLANET_CRACKING               cost=7810   cats=SOLAR_SYSTEM
+      OR-terrains: NEPTUNE   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_NEPTUNE_WIND_TURBINE                  tech=TECH_ADVANCED_WARMACHINES          cost=1867   cats=SOLAR_SYSTEM
+      OR-terrains: NEPTUNE   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_URANIAN_LUNAR_HEATING                 tech=TECH_SHIELDING                     cost=1452   cats=SOLAR_SYSTEM
+      OR-terrains: UMBRIEL   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_URANIAN_LUNAR_MAGNETIC_FIELD          tech=TECH_PLANETARY_DEFENSES            cost=2363   cats=SOLAR_SYSTEM
+      OR-terrains: UMBRIEL   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_DEEP_SPACE_ORBITAL_BASE               tech=TECH_KUIPER_BELT_EXPLORATION       cost=959    cats=SOLAR_SYSTEM
+      OR-terrains: MERCURY,ASTEROID_SURFACE,CALLISTO,EUROPA,GANYMEDE,IO,ENCELADUS,UMBRIEL,TRITON,KUIPER_BELT_OBJECT   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_DEEP_SPACE_SOLAR_ARRAY_OUTER_SOLAR_SYSTEM tech=TECH_DEEP_SPACE_COLONIES           cost=823    cats=SOLAR_SYSTEM
+      OR-terrains: OUTER_SOLAR_SYSTEM,JUPITER,SATURN,URANUS,NEPTUNE,EUROPA,INNER_SOLAR_SYSTEM,MERCURY,ASTEROID_SURFACE   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_DEEP_SPACE_SOLAR_ARRAY_TRANSNEPTUNIAN tech=TECH_SOLAR_ORDNANCE                cost=2959   cats=SOLAR_SYSTEM
+      OR-terrains: TRANSNEPTUNIAN_SPACE,KUIPER_BELT_OBJECT,OUTER_SOLAR_SYSTEM,JUPITER,SATURN,URANUS,NEPTUNE,EUROPA,INNER_SOLAR_SYSTEM,MERCURY,ASTEROID_SURFACE   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_TERRAFORMED_NEPTUNE                   tech=TECH_JOVIAN_TERRAFORMING           cost=42829  cats=SOLAR_SYSTEM
+      OR-terrains: NEPTUNE   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_TERRAFORMED_OBERON                    tech=TECH_LUNAR_TERRAFORMING            cost=22747  cats=SOLAR_SYSTEM
+      OR-terrains: UMBRIEL   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_TERRAFORMED_TITANIA                   tech=TECH_LUNAR_TERRAFORMING            cost=22747  cats=SOLAR_SYSTEM
+      OR-terrains: UMBRIEL   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_TERRAFORMED_TRITON                    tech=TECH_LUNAR_TERRAFORMING            cost=22747  cats=SOLAR_SYSTEM
+      OR-terrains: TRITON   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_TERRAFORMED_URANUS                    tech=TECH_JOVIAN_TERRAFORMING           cost=42829  cats=SOLAR_SYSTEM
+      OR-terrains: URANUS   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_TRITON_COLONY                         tech=TECH_KUIPER_BELT_EXPLORATION       cost=959    cats=SOLAR_SYSTEM
+      OR-terrains: TRITON   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_TRITON_GEOTHERMAL_POWER_PLANT         tech=TECH_ASTROGATION_CONSTELLATION     cost=1272   cats=SOLAR_SYSTEM
+      OR-terrains: TRITON   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_TRITON_HEAT_RING                      tech=TECH_ADVANCED_SHIELDING            cost=1867   cats=SOLAR_SYSTEM
+      OR-terrains: TRITON   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_TRITON_MILITARY_BASE                  tech=TECH_LAUNCH_ARCOLOGY               cost=18377  cats=SOLAR_SYSTEM
+      OR-terrains: TRITON   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_UMBRIEL_COLONY                        tech=TECH_KUIPER_BELT_EXPLORATION       cost=959    cats=SOLAR_SYSTEM
+      OR-terrains: UMBRIEL   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_URANIAN_SF6_GENERATOR                 tech=TECH_ARTIFICIAL_NUCLEOSYNTHESIS    cost=1650   cats=SOLAR_SYSTEM
+      OR-terrains: UMBRIEL   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_URANUS_FLOATING_CITY                  tech=TECH_COLONY_ARCOLOGY               cost=4123   cats=SOLAR_SYSTEM
+      OR-terrains: URANUS   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+BUILDING_URANUS_HELIUM_3_MINE                  tech=TECH_NUCLEAR_PULSE_PROPULSION      cost=9926   cats=SOLAR_SYSTEM
+      OR-terrains: URANUS   <-- ONLY ice-giant terrains   [Modules\Pepper2000\P2K_CIV4BuildingInfos.xml]
+
+PrereqOrTerrain usage count per space terrain (all building files):
+    TERRAIN_MERCURY                15
+    TERRAIN_ASTEROID_SURFACE       22
+    TERRAIN_JUPITER                15
+    TERRAIN_IO                     6
+    TERRAIN_GANYMEDE               6
+    TERRAIN_EUROPA                 13
+    TERRAIN_CALLISTO               9
+    TERRAIN_SATURN                 12
+    TERRAIN_ENCELADUS              3
+    TERRAIN_LAVA_OCEAN             2
+    TERRAIN_METHANE_OCEAN          2
+    TERRAIN_SUBSURFACE_OCEAN       3
+    TERRAIN_URANUS                 12
+    TERRAIN_UMBRIEL                9
+    TERRAIN_NEPTUNE                14
+    TERRAIN_TRITON                 8
+    TERRAIN_KUIPER_BELT_OBJECT     28
+    TERRAIN_SUN                    3
+    TERRAIN_INNER_SOLAR_SYSTEM     6
+    TERRAIN_OUTER_SOLAR_SYSTEM     9
+    TERRAIN_TRANSNEPTUNIAN_SPACE   12
+    TERRAIN_RED_DWARF              6
+    TERRAIN_SUN_LIKE_STAR          1
+    TERRAIN_ORION_ARM              2
+    TERRAIN_MILKY_WAY              4
+    TERRAIN_NEUTRON_STAR           4
+    TERRAIN_NEBULA                 1
+    TERRAIN_STAR_CLUSTER           4
+    TERRAIN_GALACTIC_CORE          4
+    TERRAIN_LOCAL_GROUP            5
+    TERRAIN_VIRGO_SUPERCLUSTER     9
+    TERRAIN_OBSERVABLE_UNIVERSE    16
+    TERRAIN_INTERGALACTIC_VOID     2
+    TERRAIN_DISTANT_PAST           4
+    TERRAIN_DISTANT_FUTURE         1

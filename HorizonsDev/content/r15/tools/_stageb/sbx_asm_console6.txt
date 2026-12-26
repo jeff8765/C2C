@@ -1,0 +1,102 @@
+=== B5 assemble: exit 1, 662.0 s
+  |   ERROR [CIVIC_HZ_SHARECROPPING] R14-CIVIC CIVIC_HZ_SHARECROPPING is a LIVE civic (category CIVICOPTION_AGRICULTURE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_MUNICIPAL_REFUSE_COLLECTION] R14-CIVIC CIVIC_HZ_MUNICIPAL_REFUSE_COLLECTION is a LIVE civic (category CIVICOPTION_GARBAGE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_PAY_AS_YOU_THROW] R14-CIVIC CIVIC_HZ_PAY_AS_YOU_THROW is a LIVE civic (category CIVICOPTION_GARBAGE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_CLIENT_KINGDOMS] R14-CIVIC CIVIC_HZ_CLIENT_KINGDOMS is a LIVE civic (category CIVICOPTION_HZ_FOREIGN): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_CAPITULATIONS] R14-CIVIC CIVIC_HZ_CAPITULATIONS is a LIVE civic (category CIVICOPTION_HZ_FOREIGN): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_DEVELOPMENT_ASSISTANCE] R14-CIVIC CIVIC_HZ_DEVELOPMENT_ASSISTANCE is a LIVE civic (category CIVICOPTION_HZ_FOREIGN): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_DETENTE] R14-CIVIC CIVIC_HZ_DETENTE is a LIVE civic (category CIVICOPTION_HZ_FOREIGN): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_PROBATION] R14-CIVIC CIVIC_HZ_PROBATION is a LIVE civic (category CIVICOPTION_HZ_JUSTICE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_PROBLEM_SOLVING_COURTS] R14-CIVIC CIVIC_HZ_PROBLEM_SOLVING_COURTS is a LIVE civic (category CIVICOPTION_HZ_JUSTICE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_RIGHT_TO_COUNSEL] R14-CIVIC CIVIC_HZ_RIGHT_TO_COUNSEL is a LIVE civic (category CIVICOPTION_HZ_JUSTICE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_SPACE_RACE] R14-CIVIC CIVIC_HZ_SPACE_RACE is a LIVE civic (category CIVICOPTION_HZ_PURPOSE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_DEVELOPMENTAL_STATE] R14-CIVIC CIVIC_HZ_DEVELOPMENTAL_STATE is a LIVE civic (category CIVICOPTION_HZ_PURPOSE): never restate or move a live civic
+  | 
+  | == ZX\Modules\Horizons\Horizons_ZX_CIV4CivicInfos.xml
+  |   ERROR [CIVIC_HZ_SEEKER_SPIRITUALITY] R14-CIVIC CIVIC_HZ_SEEKER_SPIRITUALITY is a LIVE civic (category CIVICOPTION_RELIGION): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_INFLATION_TARGETING] R14-CIVIC CIVIC_HZ_INFLATION_TARGETING is a LIVE civic (category CIVICOPTION_CURRENCY): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_FOUR_DAY_WEEK] R14-CIVIC CIVIC_HZ_FOUR_DAY_WEEK is a LIVE civic (category CIVICOPTION_WORKFORCE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_FREE_MOVEMENT_AREA] R14-CIVIC CIVIC_HZ_FREE_MOVEMENT_AREA is a LIVE civic (category CIVICOPTION_IMMIGRATION): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_REGULARIZATION] R14-CIVIC CIVIC_HZ_REGULARIZATION is a LIVE civic (category CIVICOPTION_IMMIGRATION): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_REGENERATIVE_AGRICULTURE] R14-CIVIC CIVIC_HZ_REGENERATIVE_AGRICULTURE is a LIVE civic (category CIVICOPTION_AGRICULTURE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_LAND_SPARING] R14-CIVIC CIVIC_HZ_LAND_SPARING is a LIVE civic (category CIVICOPTION_AGRICULTURE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_HAZARDOUS_WASTE_MANIFESTS] R14-CIVIC CIVIC_HZ_HAZARDOUS_WASTE_MANIFESTS is a LIVE civic (category CIVICOPTION_GARBAGE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_ZERO_WASTE] R14-CIVIC CIVIC_HZ_ZERO_WASTE is a LIVE civic (category CIVICOPTION_GARBAGE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_REGIONAL_INTEGRATION] R14-CIVIC CIVIC_HZ_REGIONAL_INTEGRATION is a LIVE civic (category CIVICOPTION_HZ_FOREIGN): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_CLIMATE_DIPLOMACY] R14-CIVIC CIVIC_HZ_CLIMATE_DIPLOMACY is a LIVE civic (category CIVICOPTION_HZ_FOREIGN): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_UNIVERSAL_JURISDICTION] R14-CIVIC CIVIC_HZ_UNIVERSAL_JURISDICTION is a LIVE civic (category CIVICOPTION_HZ_JUSTICE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_PARLIAMENTARY_OMBUDSMAN] R14-CIVIC CIVIC_HZ_PARLIAMENTARY_OMBUDSMAN is a LIVE civic (category CIVICOPTION_HZ_JUSTICE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_TRUTH_COMMISSIONS] R14-CIVIC CIVIC_HZ_TRUTH_COMMISSIONS is a LIVE civic (category CIVICOPTION_HZ_JUSTICE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_SUSTAINABLE_DEVELOPMENT] R14-CIVIC CIVIC_HZ_SUSTAINABLE_DEVELOPMENT is a LIVE civic (category CIVICOPTION_HZ_PURPOSE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_MOONSHOT_MISSIONS] R14-CIVIC CIVIC_HZ_MOONSHOT_MISSIONS is a LIVE civic (category CIVICOPTION_HZ_PURPOSE): never restate or move a live civic
+  |   ERROR [CIVIC_HZ_WELLBEING_BUDGET] R14-CIVIC CIVIC_HZ_WELLBEING_BUDGET is a LIVE civic (category CIVICOPTION_HZ_PURPOSE): never restate or move a live civic
+  | 
+  | ---- summary ----
+  | files: 82  (BuildingInfo x38, CivicInfo x3, TEXT x41)
+  | new buildings: 510 (WW 100, NW 26, regular 384); events: 0; triggers: 0; text keys: 2132
+  | other staged batches read for cross-batch references: 237 (425 Types, 19029 text keys)
+  | round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 51 (+0 options); technologies in this run: 0
+  | round 7 note: 224 round-11 technologies from content\r11\TECH_PLAN_R11.tsv
+  | round 7 note: round 8: 175 technologies from TECH_PLAN_R8.tsv (cost_col; pos = cost_col + 0.5)
+  | round 14 (round 11 base): judged against the installed game (R11-BASE, hz_refs_r14.json); 112 round-14 planned technologies (techs_r14.tsv); batches JD JM JV JT JL JI JP JF JY JQ JH JO JE JN JU JS NP NM NX JR JG NF NH NL
+  | round 11 note: R11-LANG the ladder after the install (civic@new column=gold/research): NONVERBAL@-1=0/0 NATIVE_LANGUAGE@1=6/6 TRADE_LANGUAGE@25=13/13 INTERPRETERS@29=19/19 HZ_SACRED_LANGUAGE@40=22/23 HZ_VERNACULAR@55=25/
+  | round 11 note: the installed Horizons module is newer than hz_refs_r11_installed.json: run python tools\build_refs_r11.py
+  | round 11 note: R11-LANG the new grid orders the ladder otherwise than decision 6.4 reads it - values follow positions (SWAP): CIVIC_CODIFIED 34/35, CIVIC_HZ_AUXILIARY_LANGUAGE 38/38
+  | round 11 note: R11-SPACE BUILDING_HZ_LUNAR_CELL_VAULT lists the named world(s) LUNAR (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+  | round 11 note: R11-SPACE BUILDING_HZ_MOON_VILLAGE lists the named world(s) LUNAR (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+  | round 11 note: R11-SPACE BUILDING_HZ_INTERNATIONAL_LUNAR_RESEARCH_STATION lists the named world(s) LUNAR (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+  | round 11 note: R11-SPACE BUILDING_HZ_MARS_ICE_HOME lists the named world(s) MARTIAN (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+  | round 11 note: the installed Horizons module is newer than hz_refs_r9_installed.json: run python build_refs_r9.py
+  | part A: ERRORS 51, WARNINGS 5
+  | 
+  | == part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+  | 
+  | == part C: no improvements staged - R11-ART and the KFM rule not needed
+  | 
+  | == R10-N1: 0 great-person names in the given batches, ERRORS 0
+  | ERRORS: 51  WARNINGS: 5
+  | 
+  | === staging put back to the state before the assembly (end of the assembly): 8 paths (restored KX\notes_KX.md, restored KX\XML\GameText\Modules\Horizons\Horizons_KX_CIV4GameText.xml, restored KZ\notes_KZ.md, restored KZ\
+  |     list: backups\assemble_staging_restore.log - the assembly's generated and re-homed files live only in final/
+  | FAILED: validate the round-14 unit (content/r14/tools/validate_r14.py, 41 batches) (exit 1)
+=== B6 integrate check: exit 1, 6.4 s
+  |   TX (apply_core_patch_tx.py): staged, but final/ does not carry batch TX - not applied by install
+  |   DA (apply_core_patch_da.py): staged, but final/ does not carry batch DA - not applied by install
+  |   BA (apply_core_patch_ba.py): staged, but final/ does not carry batch BA - not applied by install
+  |   GX (apply_core_patch_gx.py): staged, but final/ does not carry batch GX - not applied by install
+  |   GX (apply_core_patch_r10.py): staged, but final/ does not carry batch GX - not applied by install
+  |   GU (apply_core_patch_gu.py): staged, but final/ does not carry batch GU - not applied by install
+  |   LG (apply_core_patch_lg.py): staged, but final/ does not carry batch LG - not applied by install
+  |   KA (apply_core_patch_r12.py): staged, but final/ does not carry batch KA - not applied by install
+  |   KA (apply_core_patch_r12defs.py): staged, but final/ does not carry batch KA - not applied by install
+  |   KP (apply_core_patch_kp.py): staged, but final/ does not carry batch KP - not applied by install
+  |   JK (apply_core_patch_jk.py): staged, but final/ does not carry batch JK - not applied by install
+  |   DT (apply_core_patch_dt.py): staged, but final/ does not carry batch DT - not applied by install
+  |   LV (apply_core_patch_lv.py): staged, but final/ does not carry batch LV - not applied by install
+  |   core_patch.py check (no batch with a table in final/): ok
+  | tech unit (module tech file + patch of the core tech file):
+  |   installed: 944 core technologies + 652 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+  | round 9: final/ carries 0 batches (-); installed 15 (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); round-8 state archive: 6 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the S
+  | round 10: final/ carries 0 batches (-); installed 8 (GX GW GS GL GO GE GU GK); round-9 state archive: 71 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Swor
+  |   engine unit: in use rebuilt16 (sha1 dfdc436ff5e3); record before round 10 rebuilt7g, round 10 uses rebuilt16 (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\
+  |   !!! round 10 is installed only in part (installed: GX GW GS GL GO GE GU GK; final/ carries: none) - an install or a removal was interrupted: run "python tools/integrate.py install --dll rebuilt16" again to complete it,
+  |   !!! round 10: GX apply_core_patch_r10.py: not (all) applied - lsystem PROBLEM no generated plot-art file in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mo
+  | round 11: final/ carries 0 batches (-); installed 58 (RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC EA EB EC WM W
+  |   technology plan: final; archived round-8 unit (tools/tech_units/r8): ok; fingerprint of the round-10 game (tools/fingerprint_before_install_r11.json): present
+  |   note: installed round-11 batches differ from final/ (installed: RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC E
+  | round 12 Act I: final/ carries -; installed KA KB KT KS KE KP KX
+  | round 12 Act II: final/ carries -; installed VK VL
+  | round 12 Act III: final/ carries -; installed JK
+  |   round-11 state archive: 27 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\backups
+  |   note: installed round-12 batches that final/ does not carry: KA KB KT KS KE KP KX VK VL JK - install refuses; remove them first
+  |   generation installed: r14; final/ carries: none (round-7 archive ok)
+  |   final/ carries no module tech file: install would take the core patch off and remove the module tech file
+  | great-person names (installed): 750 unique names; each with its name text and its _PEDIA text
+  | game fonts (resource glyph cells):
+  |   GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak)
+  |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak)
+  | victories (installed):
+  |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+  |   VICTORY_HZ_GARDEN: 5 threshold buildings
+  |   VICTORY_HZ_CONCORD: 5 threshold buildings
+  |   VICTORY_HZ_CHRONICLE: 4 threshold buildings

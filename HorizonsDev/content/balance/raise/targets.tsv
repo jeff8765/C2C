@@ -1,0 +1,224 @@
+type	name	origin	rule	source
+BUILDING_ANTIMATTER_ARSENAL	Antimatter Arsenal	FutureBuildings	RETIRE-OR-MERGE	both
+BUILDING_CRYOSUPPRESSION_GRID	Cryosuppression Grid	FutureBuildings	RETIRE-OR-MERGE	both
+BUILDING_DEEP_CRUST_FOUNDRY	Deep Crust Foundry	FutureBuildings	RETIRE-OR-MERGE	both
+BUILDING_DISINTEGRATOR_TRAINING_RANGE	Disintegrator Training Range	FutureBuildings	RAISE	both
+BUILDING_FB11_HULL_RESONANCE_DETERRENT	Hull Resonance Deterrent	FutureBuildings	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_FB8_ANTIMATTER_BUNKERAGE	Antimatter Bunkerage Depot	FutureBuildings	RETIRE-OR-MERGE	both
+BUILDING_FB9_ANTIMATTER_DEPOT	Antimatter Handling Depot	FutureBuildings	RETIRE-OR-MERGE	both
+BUILDING_FB9_FIRE_DIRECTION_CENTER	Orbital Fire Direction Center	FutureBuildings	RAISE	both
+BUILDING_FB9_PULSE_DRIVE_TEST_RANGE	Pulse Drive Test Range	FutureBuildings	RETIRE-OR-MERGE	both
+BUILDING_HZ_ABLATIVE_HULL_ARMOUR	Ablative Hull Armour	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_ACETATE_PLANT	Acetate Plant	Horizons-r14-NH	RETIRE-OR-MERGE	both
+BUILDING_HZ_ACTUARYS_OFFICE	Actuary's Office	Horizons-r07-TN	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_AIRSHIP_MOORING_MAST	Airship Mooring Mast	Horizons-r01-HT	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_ALFALFA_HAY_BARNS	Alfalfa Hay Barns	Horizons-r11-WM	RAISE	both
+BUILDING_HZ_ALUMINA_REFINERY	Alumina Refinery	Horizons-r07-TG	RETIRE-OR-MERGE	both
+BUILDING_HZ_AMALGAMATION_PATIO	Amalgamation Patio	Horizons-r08-CM	FIX-NEGATIVE	both
+BUILDING_HZ_AMMONIA_SYNTHESIS_PLANT	Ammonia Synthesis Plant	Horizons-r07-TF	FIX-NEGATIVE	both
+BUILDING_HZ_AMSTERDAM_BOURSE	Amsterdam Bourse	Horizons-r01-HR	FIX-NEGATIVE	both
+BUILDING_HZ_ANNIHILATION_SAFETY_OFFICE	Annihilation Safety Office	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_ANTI_BALLISTIC_MISSILE_BATTERY	Anti-Ballistic Missile Battery	Horizons-r14-ZM	FIX-NEGATIVE	both
+BUILDING_HZ_ARCHIVE_OF_DEEDS	Archive of Deeds	Horizons-r14-JD	RAISE	both
+BUILDING_HZ_ASTEROID_RETRIEVAL_DIRECTORATE	Asteroid Retrieval Directorate	Horizons-r09-BI	RAISE	both
+BUILDING_HZ_ASWAN_LOW_DAM	Aswan Low Dam	Horizons-r11-PA	RAISE	both
+BUILDING_HZ_AUTOMATIC_HATCH_NETWORK	Automatic Hatch Network	Horizons-r09-BM	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_AYUTTHAYA	Port of Ayutthaya	Horizons-r11-PB	RAISE	both
+BUILDING_HZ_BALLISTA_RANGE	Ballista Range	Horizons-r01-HC	RAISE	both
+BUILDING_HZ_BAR_PILOTS_LOOKOUT	Bar Pilots' Lookout	Horizons-r14-JH	RAISE	both
+BUILDING_HZ_BATTERY_STORAGE_FARM	Battery Storage Farm	Horizons-r07-TE	RAISE	both
+BUILDING_HZ_BATTERY_SWAP_STATION	Battery Swap Station	Horizons-r14-ZM	RETIRE-OR-MERGE	both
+BUILDING_HZ_BAYAN_OBO	Bayan Obo Mines	Horizons-r07-TG	FIX-NEGATIVE	both
+BUILDING_HZ_BEDFORD_LEVEL	Bedford Level	Horizons-r12-KB	RAISE	both
+BUILDING_HZ_BENIN_BRONZE_CASTERS	Guild of Benin Bronze Casters	Horizons-r11-PA	RAISE	both
+BUILDING_HZ_BETEL_VINE_HOUSE	Betel Vine House	Horizons-r07-TR	RETIRE-OR-MERGE	both
+BUILDING_HZ_BIOMINING_LEACH_HEAP	Biomining Leach Heap	Horizons-r14-ZN	RETIRE-OR-MERGE	both
+BUILDING_HZ_BLACK_CHAMBER	Black Chamber	Horizons-r08-CH	RAISE	both
+BUILDING_HZ_BLASTING_WORKS	Blasting Works	Horizons-r01-HI	RETIRE-OR-MERGE	both
+BUILDING_HZ_BOARDING_DRILL_HALL	Boarding Drill Hall	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_BORING_MILL	Boring Mill	Horizons-r11-RP	RAISE	both
+BUILDING_HZ_BRATTAHLID	Brattahlid	Horizons-r13-YA	RAISE	both
+BUILDING_HZ_BRIDGE_HOSPITAL	Bridge Hospital	Horizons-r14-NK	RETIRE-OR-MERGE	both
+BUILDING_HZ_CANAL_COLONY	Canal Colony	Horizons-r14-ZK	RETIRE-OR-MERGE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_CANOE_HOUSE	Canoe House	Horizons-r07-TQ	RAISE	both
+BUILDING_HZ_CAPSTONE_CLOCKWORK_ARK	Institute of Reliability	Horizons-r14-NK	RAISE	audit 2026-12-12 only
+BUILDING_HZ_CAPSTONE_FEAST	Compagnie della Calza	Horizons-r11-RE	RAISE	both
+BUILDING_HZ_CAPSTONE_MEASURE	National Standards Laboratory	Horizons-r14-JM	RAISE	both
+BUILDING_HZ_CAPSTONE_TILE	Roofers' Guildhall	Horizons-r14-JT	RAISE	both
+BUILDING_HZ_CARBON_ELECTRODE_WORKS	Carbon Electrode Works	Horizons-r14-ZK	RETIRE-OR-MERGE	both
+BUILDING_HZ_CARPENTERS_FRAMING_YARD	Carpenter's Framing Yard	Horizons-r14-JT	RAISE	both
+BUILDING_HZ_CARTRIDGE_WORKS	Cartridge Works	Horizons-r11-RP	RAISE	both
+BUILDING_HZ_CEDAR_SHIPWRIGHTS	Cedar Shipwrights	Horizons-r11-WM	RAISE	both
+BUILDING_HZ_CELLULOID_WORKS	Celluloid Works	Horizons-r07-TR	RAISE	audit 2026-12-12 only
+BUILDING_HZ_CHAN_CHAN	Palaces of Chan Chan	Horizons-r11-PG	RAISE	both
+BUILDING_HZ_CHARGING_HUB	Charging Hub	Horizons-r14-ZM	RETIRE-OR-MERGE	both
+BUILDING_HZ_CHHATRAPATI_SHIVAJI_TERMINUS	Chhatrapati Shivaji Terminus	Horizons-r11-PB	RAISE	both
+BUILDING_HZ_CIPHER_OFFICE	Cipher Office	Horizons-r01-HC	RAISE	both
+BUILDING_HZ_CITADELLE_LAFERRIERE	Citadelle Laferriere	Horizons-r11-PG	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_CITIZEN_REGISTRY	Citizen Registry	Horizons-r07-TJ	RAISE	both
+BUILDING_HZ_CITIZEN_SCIENCE_HUB	Citizen Science Hub	Horizons-r14-ZM	RETIRE-OR-MERGE	audit 2026-12-12 only
+BUILDING_HZ_CIVILIAN_CLIMATE_CORPS	Civilian Climate Corps	Horizons-r02-FW	RAISE	both
+BUILDING_HZ_CIVIL_DEFENCE_SHELTERS	Civil Defence Shelters	Horizons-r09-BM	RETIRE-OR-MERGE	both
+BUILDING_HZ_CLEPSYDRA_TOWER	Clepsydra Tower	Horizons-r14-ZI	RAISE	audit 2026-12-12 only
+BUILDING_HZ_COILGUN_PROVING_GROUND	Coilgun Proving Ground	Horizons-r01-HN	RAISE	both
+BUILDING_HZ_COKE_OVENS	Coke Ovens	Horizons-r07-TG	FIX-NEGATIVE	both
+BUILDING_HZ_COMPASS_MAKERS_SHOP	Compass Maker's Shop	Horizons-r14-JI	RETIRE-OR-MERGE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_CONDOTTA_OFFICE	Condotta Office	Horizons-r11-RW	RAISE	both
+BUILDING_HZ_CONSULAR_OFFICE	Consular Office	Horizons-r07-TJ	RAISE	both
+BUILDING_HZ_CORAL_CRYOBANK	Coral Cryobank	Horizons-r14-NR	RETIRE-OR-MERGE	both
+BUILDING_HZ_CORK_WORKSHOP	Cork Workshop	Horizons-r07-TR	RAISE	both
+BUILDING_HZ_COVERED_SLIPWAY	Covered Slipway	Horizons-r14-ZI	RAISE	both
+BUILDING_HZ_COWRIE_EXCHANGE	Cowrie Exchange	Horizons-r11-WM	RAISE	both
+BUILDING_HZ_DIGITAL_CONTINUITY_OFFICE	Digital Continuity Office	Horizons-r14-ZN	RAISE	both
+BUILDING_HZ_DISCOTHEQUE	Discotheque	Horizons-r07-TS	FIX-NEGATIVE	both
+BUILDING_HZ_DISQUISITIONES_ARITHMETICAE	Disquisitiones Arithmeticae	Horizons-r14-JQ	RAISE	both
+BUILDING_HZ_DIVER_TRAINING_SCHOOL	Diver Training School	Horizons-r14-ZK	RAISE	audit 2026-12-12 only
+BUILDING_HZ_DOLLOND_OPTICAL_SHOP	Dollond Optical Shop	Horizons-r14-JI	RAISE	both
+BUILDING_HZ_DOMESDAY_BOOK	Domesday Book	Horizons-r01-HC	RAISE	both
+BUILDING_HZ_DOWN_SURVEY	Down Survey	Horizons-r11-LE	RAISE	audit 2026-12-12 only
+BUILDING_HZ_DREDGE_YARD	Dredge Yard	Horizons-r11-RO	RAISE	both
+BUILDING_HZ_DRIP_IRRIGATION_FARM	Drip Irrigation Farm	Horizons-r14-ZL	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_DROVE_ROAD_STATION	Drove Road Station	Horizons-r14-JF	RETIRE-OR-MERGE	both
+BUILDING_HZ_DYEHOUSE	Dyehouse	Horizons-r07-TL	RAISE	both
+BUILDING_HZ_EARTHGUARD_DIRECTORATE	Earthguard Directorate	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_ELECTRICAL_LABORATORY	Electrical Laboratory	Horizons-r07-TE	RETIRE-OR-MERGE	audit 2026-12-12 only
+BUILDING_HZ_ELECTROLYTIC_REFINERY	Electrolytic Refinery	Horizons-r07-TG	RAISE	both
+BUILDING_HZ_ELECTROSYNTHESIS_CELL_HALL	Electrosynthesis Cell Hall	Horizons-r14-NH	RETIRE-OR-MERGE	both
+BUILDING_HZ_ENGINE_HOUSE	Engine House	Horizons-r07-TE	RAISE	both
+BUILDING_HZ_ERIE_CANAL	Erie Canal	Horizons-r11-PG	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_EVER_NORMAL_GRANARY	Ever-Normal Granary	Horizons-r08-CU	RAISE	both
+BUILDING_HZ_FACTORY_TIME_CLOCK	Factory Time Clock	Horizons-r07-TK	RETIRE-OR-MERGE	both
+BUILDING_HZ_FINERY_FORGE	Finery Forge	Horizons-r07-TG	FIX-NEGATIVE	both
+BUILDING_HZ_FIRE_DRUG_WORKSHOP	Fire-Drug Workshop	Horizons-r11-RP	RAISE	both
+BUILDING_HZ_FIRE_SETTING_GALLERY	Fire-Setting Gallery	Horizons-r08-CM	RAISE	both
+BUILDING_HZ_FLOTATION_MILL	Flotation Mill	Horizons-r08-CM	FIX-NEGATIVE	both
+BUILDING_HZ_FLUE_GAS_FEED_PLANT	Flue Gas Feed Plant	Horizons-r14-NH	RETIRE-OR-MERGE	both
+BUILDING_HZ_FLYWHEEL_STORAGE_HALL	Flywheel Storage Hall	Horizons-r14-ZM	RETIRE-OR-MERGE	both
+BUILDING_HZ_FORTNIGHT_MIRROR_ARRAY	Fortnight Mirror Array	Horizons-r08-WT	RAISE	both
+BUILDING_HZ_FRONTIER_MAGAZINE	Frontier Magazine	Horizons-r08-CR	RAISE	both
+BUILDING_HZ_GAS_FERMENTATION_PLANT	Gas-Fermentation Plant	Horizons-r14-NH	RETIRE-OR-MERGE	both
+BUILDING_HZ_GELATI_ACADEMY	Gelati Academy	Horizons-r11-PF	RAISE	both
+BUILDING_HZ_GOLDSMITHS_WORKSHOP	Goldsmiths' Workshop	Horizons-r11-RJ	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_GOVERNORS_RESIDENCE	Governor's Residence	Horizons-r08-CD	RAISE	both
+BUILDING_HZ_GREAT_BARN	Great Barn	Horizons-r14-JT	RAISE	both
+BUILDING_HZ_HABER_BOSCH_WORKS	Haber-Bosch Works	Horizons-r01-HT	RAISE	both
+BUILDING_HZ_HABITAT_APPROACH_WATCH	Habitat Approach Watch	Horizons-r08-CH	RAISE	both
+BUILDING_HZ_HABITAT_CIPHER_BUREAU	Habitat Cipher Bureau	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_HAFTING_BENCH	Hafting Bench	Horizons-r01-HP	RAISE	both
+BUILDING_HZ_HANLIN_ACADEMY	Hanlin Academy	Horizons-r11-PC	RETIRE-OR-MERGE	both
+BUILDING_HZ_HARBOR_MOLE	Harbor Mole	Horizons-r11-RO	RAISE	both
+BUILDING_HZ_HARBOR_TIME_BALL	Harbor Time Ball	Horizons-r07-TK	RAISE	both
+BUILDING_HZ_HARBOUR_TIDE_POLE	Harbour Tide Pole	Horizons-r14-JH	RETIRE-OR-MERGE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_HAUDENOSAUNEE_GRAND_COUNCIL	Great Law of Peace	Horizons-r11-PG	RAISE	both
+BUILDING_HZ_HOHOKAM_CANALS	Hohokam Canals	Horizons-r12-KB	RAISE	both
+BUILDING_HZ_HONRADO_CONCEJO_DE_LA_MESTA	Honrado Concejo de la Mesta	Horizons-r14-JF	RAISE	both
+BUILDING_HZ_HOUSEHOLD_SURVEY_OFFICE	Household Survey Office	Horizons-r14-ZL	RETIRE-OR-MERGE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_HULL_CONSTABULARY	Hull Constabulary	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_HULL_WALKER_BAY	Hull Walker Bay	Horizons-r11-RH	RAISE	both
+BUILDING_HZ_HUSUNI_KUBWA	Husuni Kubwa	Horizons-r11-PA	RAISE	both
+BUILDING_HZ_HYDROGEN_BACTERIA_FARM	Hydrogen Bacteria Farm	Horizons-r14-NH	RETIRE-OR-MERGE	both
+BUILDING_HZ_HYDROPHONE_STATION	Hydrophone Station	Horizons-r01-HT	RETIRE-OR-MERGE	both
+BUILDING_HZ_IWAKURA_MISSION	Iwakura Mission	Horizons-r11-PC	RAISE	both
+BUILDING_HZ_JANTAR_MANTAR	Jantar Mantar	Horizons-r14-ZQ	RETIRE-OR-MERGE	both
+BUILDING_HZ_KEYED_ARMOURY	Keyed Armoury	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_KINETIC_IMPACTOR_YARD	Kinetic Impactor Yard	Horizons-r08-CR	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_LARREYS_FLYING_AMBULANCES	Larrey's Flying Ambulances	Horizons-r14-JR	RAISE	both
+BUILDING_HZ_LAUNCH_LICENSING_OFFICE	Launch Licensing Office	Horizons-r07-TJ	RAISE	both
+BUILDING_HZ_LED_FOUNDRY	LED Foundry	Horizons-r14-ZM	RETIRE-OR-MERGE	both
+BUILDING_HZ_LES_HALLES	Les Halles	Horizons-r07-TH	RAISE	both
+BUILDING_HZ_LICK_OBSERVATORY	Lick Observatory	Horizons-r14-ZR	RAISE	audit 2026-12-12 only
+BUILDING_HZ_LIME_KILN	Lime Kiln	Horizons-r07-TA	RETIRE-OR-MERGE	both
+BUILDING_HZ_LONG_LIFE_FOUNDRY	Long-Life Foundry	Horizons-r14-NK	RAISE	both
+BUILDING_HZ_LOTTERY_OFFICE	Lottery Office	Horizons-r07-TN	FIX-NEGATIVE	both
+BUILDING_HZ_LUNAR_CELL_VAULT	Lunar Cell Vault	Horizons-r14-NR	RAISE	both
+BUILDING_HZ_MACHINE_STEWARDSHIP_DIRECTORATE	Machine Stewardship Directorate	Horizons-r09-BI	RAISE	both
+BUILDING_HZ_MAGNETOMETER_STATION	Magnetometer Station	Horizons-r14-ZM	RAISE	both
+BUILDING_HZ_MANILA_GALLEON	Manila Galleon	Horizons-r01-HR	RAISE	both
+BUILDING_HZ_MANSIO	Mansio	Horizons-r07-TC	RAISE	both
+BUILDING_HZ_MANSIO_OF_THE_PASS	Mansio of the Pass	Horizons-r14-JP	RAISE	both
+BUILDING_HZ_MEZHYRICH	Mammoth-Bone Huts of Mezhyrich	Horizons-r13-FD	RAISE	both
+BUILDING_HZ_MILITIA_DRILL_HALL	Militia Drill Hall	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_MILLENNIAL_WORKSHOP	Millennial Workshop	Horizons-r14-NK	RAISE	both
+BUILDING_HZ_MINT_OF_POTOSI	Mint of Potosi	Horizons-r01-HR	RAISE	both
+BUILDING_HZ_MIRROR_MAKERS_WORKSHOP	Mirror Maker's Workshop	Horizons-r08-CL	RAISE	both
+BUILDING_HZ_MIRROR_SILVERING_WORKS	Mirror Silvering Works	Horizons-r14-ZJ	RETIRE-OR-MERGE	both
+BUILDING_HZ_MODEL_TRAINING_CLUSTER	Model Training Cluster	Horizons-r08-CN	RETIRE-OR-MERGE	both
+BUILDING_HZ_MUSIC_HALL	Music Hall	Horizons-r08-CS	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_NAN_MADOL	Nan Madol	Horizons-r11-PG	RAISE	both
+BUILDING_HZ_NAVIGATION_INSTRUMENT_WORKS	Navigation Instrument Works	Horizons-r01-HI	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_NAVIGLIO_GRANDE	Naviglio Grande	Horizons-r12-KB	RAISE	both
+BUILDING_HZ_NITRARY	Nitrary	Horizons-r07-TR	RETIRE-OR-MERGE	both
+BUILDING_HZ_NIZAMIYYA	The Nizamiyya	Horizons-r11-PA	RAISE	both
+BUILDING_HZ_OCEAN_CLEANUP	The Ocean Cleanup	Horizons-r02-FW	RAISE	both
+BUILDING_HZ_OPEN_COURSEWARE_STUDIO	Open Courseware Studio	Horizons-r14-ZM	RETIRE-OR-MERGE	audit 2026-12-12 only
+BUILDING_HZ_ORBITAL_HERITAGE_TRUST	Orbital Heritage Trust	Horizons-r03-OW	RAISE	both
+BUILDING_HZ_PALAESTRA	Palaestra	Horizons-r11-LM	RAISE	both
+BUILDING_HZ_PARAKRAMA_SAMUDRA	Parakrama Samudra	Horizons-r11-PB	RAISE	both
+BUILDING_HZ_PARAPEGMA_STONE	Parapegma Stone	Horizons-r08-XA	RETIRE-OR-MERGE	both
+BUILDING_HZ_PARCHMENT_MAKER	Parchment Maker	Horizons-r07-TW	RAISE	both
+BUILDING_HZ_PATHFINDERS_LODGE	Pathfinder's Lodge	Horizons-r01-HA	RAISE	both
+BUILDING_HZ_PERMANENT_MAGNET_WORKS	Permanent Magnet Works	Horizons-r14-ZM	RETIRE-OR-MERGE	both
+BUILDING_HZ_PICKET_FLEET_ACADEMY	Picket Fleet Academy	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_PIPELINE_PUMPING_STATION	Pipeline Pumping Station	Horizons-r08-CM	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_PLASMA_PHYSICS_LAB	Plasma Physics Laboratory	Horizons-r01-HN	RETIRE-OR-MERGE	both
+BUILDING_HZ_PLAYING_CARD_MAKER	Playing Card Maker	Horizons-r08-CA	RETIRE-OR-MERGE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_PORTSMOUTH_BLOCK_MILLS	Portsmouth Block Mills	Horizons-r01-HR	RAISE	both
+BUILDING_HZ_POST_HOUSE	Post House	Horizons-r08-CD	RAISE	both
+BUILDING_HZ_PROPELLANT_CASTING_PLANT	Propellant Casting Plant	Horizons-r11-RP	FIX-NEGATIVE	both
+BUILDING_HZ_PUBLIC_WEIGHERS_POST	Public Weigher's Post	Horizons-r14-JM	RAISE	both
+BUILDING_HZ_PUNAKHA_DZONG	Punakha Dzong	Horizons-r11-PB	RAISE	both
+BUILDING_HZ_QOLLQA_STOREHOUSES	Qollqa Storehouses	Horizons-r07-TF	RAISE	both
+BUILDING_HZ_QUANTUM_KEY_DISTRIBUTION_LINK	Quantum Key Distribution Link	Horizons-r14-ZM	RETIRE-OR-MERGE	both
+BUILDING_HZ_RADAR_SIGNATURE_RANGE	Radar Signature Range	Horizons-r01-HN	RAISE	both
+BUILDING_HZ_RAFT_LANDING	Raft Landing	Horizons-r01-HP	RAISE	both
+BUILDING_HZ_RAILHEAD_STOCKYARDS	Railhead Stockyards	Horizons-r14-ZK	RETIRE-OR-MERGE	both
+BUILDING_HZ_RARE_EARTH_SEPARATION_PLANT	Rare Earth Separation Plant	Horizons-r07-TG	RETIRE-OR-MERGE	both
+BUILDING_HZ_REGISTAN	Registan of Samarkand	Horizons-r11-PC	RAISE	both
+BUILDING_HZ_REGOLITH_HAULER_DEPOT	Regolith Hauler Depot	Horizons-r11-RH	RETIRE-OR-MERGE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_RESCUE_COORDINATION_CENTRE	Rescue Coordination Centre	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_ROAD_CUTTING_GANG	Road Cutting Gang	Horizons-r14-JP	RAISE	both
+BUILDING_HZ_ROCKET_MANUFACTORY	Rocket Manufactory	Horizons-r11-RP	FIX-NEGATIVE	both
+BUILDING_HZ_ROCKET_TEST_STAND	Rocket Test Stand	Horizons-r14-ZL	FIX-NEGATIVE	both
+BUILDING_HZ_RUBBER_GOODS_WORKS	Rubber Goods Works	Horizons-r07-TG	FIX-NEGATIVE	both
+BUILDING_HZ_RUM_DISTILLERY	Rum Distillery	Horizons-r07-TH	FIX-NEGATIVE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_SCREENED_COMMAND_POST	Screened Command Post	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_SEDIMENT_CORE_DNA_STORE	Sediment Core DNA Store	Horizons-r14-ZN	RETIRE-OR-MERGE	both
+BUILDING_HZ_SEMAPHORE_GANTRY	Semaphore Gantry	Horizons-r14-JS	RETIRE-OR-MERGE	both
+BUILDING_HZ_SEMAPHORE_TOWER	Semaphore Tower	Horizons-r07-TW	RAISE	both
+BUILDING_HZ_SENSOR_RETROFIT_WORKS	Sensor Retrofit Works	Horizons-r14-NK	RETIRE-OR-MERGE	both
+BUILDING_HZ_SHEARING_SHED	Shearing Shed	Horizons-r14-JF	RETIRE-OR-MERGE	both
+BUILDING_HZ_SIEGE_GRANARY	Siege Granary	Horizons-r08-CR	RAISE	both
+BUILDING_HZ_SIGNAL_DRUMS	Signal Drums	Horizons-r07-TW	RAISE	both
+BUILDING_HZ_SMALL_ARMS_RANGE	Small Arms Proving Range	Horizons-r01-HI	RAISE	both
+BUILDING_HZ_SPEAR_HARDENING_PIT	Spear Hardening Pit	Horizons-r01-HP	RAISE	both
+BUILDING_HZ_SPECIMEN_HOUSE	Naturalist's Specimen House	Horizons-r01-HA	RETIRE-OR-MERGE	both
+BUILDING_HZ_SPLINT_BINDER	Splint Binder	Horizons-r08-XA	RAISE	both
+BUILDING_HZ_STANDARD_MEASURES_SHRINE	Standard Measures Shrine	Horizons-r14-JM	RETIRE-OR-MERGE	both
+BUILDING_HZ_SUBSTATION	Substation	Horizons-r07-TE	RAISE	both
+BUILDING_HZ_SURVEY_SLOOP_YARD	Survey Sloop Yard	Horizons-r14-JH	RAISE	both
+BUILDING_HZ_SYNTHETIC_WARDEN_CORPS	Synthetic Warden Corps	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_TABULA_ROGERIANA	Tabula Rogeriana	Horizons-r01-HC	RAISE	both
+BUILDING_HZ_TANK_FARM	Tank Farm	Horizons-r14-ZK	RETIRE-OR-MERGE	both
+BUILDING_HZ_TECHNICAL_TEXTILE_MILL	Technical Textile Mill	Horizons-r14-ZM	RETIRE-OR-MERGE	both
+BUILDING_HZ_TERSANE_I_AMIRE	Tersane-i Amire	Horizons-r11-PA	RAISE	both
+BUILDING_HZ_THERMAL_DECOY_FIELD	Thermal Decoy Field	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_TILERS_YARD	Tiler's Yard	Horizons-r14-JT	RAISE	both
+BUILDING_HZ_TIME_SERVICE_OFFICE	Time Service Office	Horizons-r07-TK	RETIRE-OR-MERGE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_TOMIOKA_SILK_MILL	Tomioka Silk Mill	Horizons-r11-PC	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_TOPSOIL_COMPOSTING_YARDS	Topsoil Composting Yards	Horizons-r08-WT	RAISE	both
+BUILDING_HZ_TORCH_EXCLUSION_PATROL	Torch Exclusion Patrol	Horizons-r09-BM	RAISE	both
+BUILDING_HZ_TRANS_SIBERIAN_RAILWAY	Trans-Siberian Railway	Horizons-r11-PC	RAISE	audit 2026-12-13 only (finer property grid)
+BUILDING_HZ_TREATY_ARCHIVE	Treaty Archive	Horizons-r07-TJ	RAISE	both
+BUILDING_HZ_TRIBUNAL_OF_WATERS	Tribunal of Waters	Horizons-r12-KB	RAISE	both
+BUILDING_HZ_TYPING_POOL	Typing Pool	Horizons-r07-TW	RETIRE-OR-MERGE	both
+BUILDING_HZ_UPPER_RHINE_CORRECTION	The Upper Rhine Correction	Horizons-r12-KB	RAISE	both
+BUILDING_HZ_URANIBORG	Uraniborg	Horizons-r01-HR	RAISE	both
+BUILDING_HZ_WALLS_OF_BENIN	Walls of Benin	Horizons-r11-PA	RAISE	both
+BUILDING_HZ_WAR_GALLEY_SLIP	War Galley Slip	Horizons-r01-HA	RAISE	both
+BUILDING_HZ_WATER_BLOWN_FURNACE	Water-Blown Furnace	Horizons-r07-TG	FIX-NEGATIVE	both
+BUILDING_HZ_WATER_BOARD	Water Board	Horizons-r12-KB	RAISE	both
+BUILDING_HZ_ZHAOZHOU_BRIDGE	Zhaozhou Bridge	Horizons-r11-PC	RAISE	both
+BUILDING_JOVIAN_VOLATILES_IMPORTER	Jovian Volatiles Importer	FutureBuildings	RETIRE-OR-MERGE	both
+BUILDING_ORBITAL_FARM_RECEIVING_DEPOT	Orbital Farm Receiving Depot	FutureBuildings	RETIRE-OR-MERGE	both
+BUILDING_PATHFINDER_PROBE_FOUNDRY	Pathfinder Probe Foundry	FutureBuildings	RETIRE-OR-MERGE	both
+BUILDING_PLANETARY_CORE_TAP	Planetary Core Tap	FutureBuildings	RETIRE-OR-MERGE	both

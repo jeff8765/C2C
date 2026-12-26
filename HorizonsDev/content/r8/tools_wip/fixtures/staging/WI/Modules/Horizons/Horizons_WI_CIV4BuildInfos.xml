@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4BuildInfos>
+  <BuildInfos>
+    <BuildInfo>
+      <Type>BUILD_HZ_FIX_SALTPAN</Type>
+      <Description>TXT_KEY_BUILD_HZ_FIX_SALTPAN</Description>
+      <PrereqTech>TECH_HZ_PLAYING_CARDS</PrereqTech>
+      <iTime>500</iTime>
+      <iCost>30</iCost>
+      <ImprovementType>IMPROVEMENT_HZ_FIX_SALTPAN</ImprovementType>
+      <EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+      <Button>Art/Interface/Buttons/Horizons/hz_impr_fix_saltpan.dds</Button>
+    </BuildInfo>
+    <BuildInfo>
+      <Type>BUILD_HZ_FIX_LANE</Type>
+      <Description>TXT_KEY_BUILD_HZ_FIX_LANE</Description>
+      <PrereqTech>TECH_HZ_INTERSTELLAR_PRECURSORS</PrereqTech>
+      <iTime>800</iTime>
+      <iCost>30</iCost>
+      <RouteType>ROUTE_HZ_FIX_LANE</RouteType>
+      <EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+      <Button>Art/Interface/Buttons/Horizons/hz_impr_fix_lane.dds</Button>
+    </BuildInfo>
+  </BuildInfos>
+</Civ4BuildInfos>

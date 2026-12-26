@@ -1,0 +1,71 @@
+source C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\Assets\XML\Buildings\CIV4PlotLSystem.xml.pre-horizons.bak
+table C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r10\LAYERS_R10.tsv + C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r10\CONTENT_R10.tsv + models C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r10\engine\gfx\layer_models.tsv, staging C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\staging (45 complementary Types drawn, 0 skipped)
+out C:\Users\jeffr\AppData\Local\Temp\hz_layout_ejgtsg9h\Assets\XML\Buildings\CIV4PlotLSystem.xml (1079684 bytes, well-formed)
+
+generic production: 0 complementary Types excluded (attribute 371 chars, 16 items)
+production (unnamed): complementary Types taken out: IMPROVEMENT_WINDMILL,IMPROVEMENT_WATERMILL
+production LandImprovementProd: complementary Types taken out: IMPROVEMENT_WINDMILL,IMPROVEMENT_WATERMILL
+
+type	home	translate	scale	art	placeholder	note
+WINDMILL	NE	4,4	-	models table: Art/Structures/Improvements/WindMill/WindMill.nif		model: decision 40: the live stone windmill with its live KFM, every era (the era split never took effect; the turbine look belongs to the Modern Windmill)
+MODERN_WINDMILL	NE	4,4	1	models table: Art/Terrain/Horizons/hz_impr_wind_turbine/hz_impr_wind_turbine.nif		model: r10-art-a handback 0.3
+WATERMILL	CN	0.8,3.8	0.6	art define ART_DEF_IMPROVEMENT_WATERMILL: Art/Structures/Improvements/WaterMill/WaterMill.nif	PLACEHOLDER	PLACEHOLDER: live model (68 x 80, centre -21,5) shrunk into N
+HYDRO_DAM	CN	-0.6,3.9	0.35	art define ART_DEF_IMPROVEMENT_HYDRO_DAM: Art/Structures/Improvements/HydroPlant/watermill.nif	PLACEHOLDER	PLACEHOLDER: live model (147 wide, centre 26,5) shrunk into N
+WOODEN_WATCHTOWER	NW	-4,4	0.8	art define ART_DEF_IMPROVEMENT_WOODEN_WATCHTOWER: Art/Structures/Improvements/Woodentower/wooden_tower.blend.nif		rc3 picture: at 1.5 it towered over the mine; 0.8 (decision 36)
+STONE_WATCHTOWER	NW	-4,4	0.6	art define ART_DEF_IMPROVEMENT_STONE_WATCHTOWER: Art/Structures/Improvements/stone_tower/watchtower_eu.blend.nif		
+STEEL_WATCHTOWER	NW	-4,4	0.6	art define ART_DEF_IMPROVEMENT_STEEL_WATCHTOWER: Art/Structures/Improvements/stone_tower/watchtower_eu.blend.nif		
+RADAR_TOWER	NW	-4,4	0.4	art define ART_DEF_IMPROVEMENT_RADAR_TOWER: Art/Structures/Improvements/radar/Radar.nif		towers lowered after the rc3 pictures (stone 0.7 -> 0.6)
+RADIO_TOWER	NW	-3.6,5	1.2	art define ART_DEF_IMPROVEMENT_RADIO_TOWER: Art/terrain/Improvements/RadioTower/RadioTower.nif		lowered with the towers; off-centre model: translate recomputed for 1.2
+GROUNDWATER_WELL	CW	-5,0	1	models table: Art/Terrain/Horizons/hz_impr_groundwater_well/hz_impr_groundwater_well.nif		model: r10-art-a handback 0.3 (centred model: the OilWell OVERRIDE does not apply)
+SOLAR_PANELS	BAND	0,0	1	models table: Art/Terrain/Horizons/hz_impr_solar_panels/hz_impr_solar_panels_band.nif		model: r10-art-a merged band model in tile coordinates (one production, one ArtRef, bApplyRotation:0)
+ARCHEOLOGICAL_SITE	CN	0,4	1	models table: Art/Terrain/Horizons/hz_impr_archaeological_site/hz_impr_archaeological_site.nif		model: r10-art-e E1 (the live art define stays ForestPreserve.nif: the new model reaches the game only through this row)
+FOSSIL_DIG_SITE	CN	0,4	1	models table: Art/Terrain/Horizons/hz_impr_fossil_dig_site/hz_impr_fossil_dig_site.nif		model: r10-art-e E2 (the live art define stays ForestPreserve.nif: the new model reaches the game only through this row)
+SEA_MILL	NE	4,4	0.8	models table: Art/Terrain/Horizons/hz_impr_offshore_turbine/hz_impr_offshore_turbine.nif		model: r10-art-a handback 0.3 (smaller than the farm, as the live 0.75 vs 1.0)
+TIDAL_HARNESS	CN	0.6,3.7	0.5	art define ART_DEF_IMPROVEMENT_TIDAL_HARNESS: Art/Structures/Improvements/Tidal Harness/Tidal.nif	PLACEHOLDER	PLACEHOLDER: Tidal.nif (106 x 107, centre -18,10) shrunk into N
+HZ_TIDE_MILL	CN	0.8,3.8	0.6	art define ART_DEF_IMPROVEMENT_HZ_TIDE_MILL: Art/Structures/Improvements/WaterMill/WaterMill.nif	PLACEHOLDER	PLACEHOLDER: its art define names WaterMill.nif, placed as the watermill
+AQUATIC_ANTI_AIR_DEFENSE	NW	-4,4	0.6	art define ART_DEF_IMPROVEMENT_AQUATIC_ANTI_AIR_DEFENSE: Art/Structures/Improvements/Anti-Air Defense/SquadronDefense.nif		no acts-as-city flag, so allowed (core G3)
+COLONY_SOLAR_ARRAY	BAND	0,0	1	models table: Art/Terrain/Horizons/hz_impr_colony_solar_array/hz_impr_colony_solar_array_band.nif		model: r10-art-a merged band model in tile coordinates (one production, one ArtRef, bApplyRotation:0)
+SPACE_SOLAR_ARRAY	BAND	S	-	S stand-in x0.45	PLACEHOLDER (1 of 1 pieces stand-in)	v2: carries AND refuses SPACE_COLLECTOR: one collector per tile (decision 24 item 7); PENDING decision 16
+SOLAR_CONCENTRATOR	BAND	S	-	S stand-in x0.45	PLACEHOLDER (1 of 1 pieces stand-in)	v2: one collector per tile; PENDING decision 16
+HZ_MIRROR_SWARM	BAND	S	-	S stand-in x0.45	PLACEHOLDER (1 of 1 pieces stand-in)	v2: one collector per tile; PENDING decision 16
+LISTENING_NODE	NW	-4,4	0.4	art define ART_DEF_IMPROVEMENT_LISTENING_NODE: Art/Structures/Improvements/radar/Radar.nif		its live Radar.nif, as the Radar Tower
+HZ_PHOTOVOLTAIC_PARK	BAND	0,0	1	models table: Art/Terrain/Horizons/hz_impr_photovoltaic_park/hz_impr_photovoltaic_park_band.nif		model: r10-art-a merged band model in tile coordinates (one production, one ArtRef, bApplyRotation:0)
+HZ_TANDEM_SOLAR_PARK	BAND	0,0	1	models table: Art/Terrain/Horizons/hz_impr_tandem_solar_park/hz_impr_tandem_solar_park_band.nif		model: r10-art-a merged band model in tile coordinates (one production, one ArtRef, bApplyRotation:0)
+HZ_AIRBORNE_WIND	NW	-4,4	1	models table: Art/Terrain/Horizons/hz_impr_airborne_wind/hz_impr_airborne_wind.nif		model: r10-art-e E8
+HZ_APIARY	CE	5,0	0.5	art define ART_DEF_IMPROVEMENT_HZ_APIARY: Art/Structures/Improvements/Camp/Camp.nif	PLACEHOLDER	NEW Type: stand-in Art/Structures/Improvements/Camp/Camp.nif at its batch scale 0.5
+HZ_WAYSIDE_SHRINE	CN	0,4	1	models table: Art/Terrain/Horizons/hz_impr_wayside_shrine/hz_impr_wayside_shrine.nif		model: r10-art-e E3
+HZ_TERRACES	BAND	SW S SE (goal S + szExtra)	-	SW stand-in x0.35; S stand-in x0.35; SE stand-in x0.35	PLACEHOLDER (3 of 3 pieces stand-in)	NEW Type: stand-in Art/Structures/Improvements/Farm/an_eu_farm01.nif at its batch scale 1.0
+HZ_QANAT	CW	-5,0	0.6	art define ART_DEF_IMPROVEMENT_HZ_QANAT: Art/Structures/Improvements/Windtrap/Windtrap.nif	PLACEHOLDER	NEW Type: stand-in Art/Structures/Improvements/Windtrap/Windtrap.nif at its batch scale 0.6
+HZ_HEDGEROWS	BAND	SW S SE (goal S + szExtra)	-	SW stand-in x0.17; S stand-in x0.17; SE stand-in x0.17	PLACEHOLDER (3 of 3 pieces stand-in)	NEW Type: stand-in Art/Terrain/Features/New Forest/new forest.nif at its batch scale 0.5
+HZ_SHELTERBELT	BAND	SW S SE (goal S + szExtra)	-	SW stand-in x0.21; S stand-in x0.21; SE stand-in x0.21	PLACEHOLDER (3 of 3 pieces stand-in)	NEW Type: stand-in Art/Structures/Improvements/hybridforest/ForestPreserve.nif at its batch scale 0.6
+HZ_WAYSIDE_INN	NW	-4,4	1	models table: Art/Terrain/Horizons/hz_impr_wayside_inn/hz_impr_wayside_inn.nif		model: r10-art-e E4
+HZ_PUMPJACK	CE	5,0	1	models table: Art/Terrain/Horizons/hz_impr_pumpjack/hz_impr_pumpjack.nif		model: r10-art-e E5 (static: no KFM)
+HZ_BROADCAST_MAST	NW	-3.5,5.2	1.5	art define ART_DEF_IMPROVEMENT_HZ_BROADCAST_MAST: Art/terrain/Improvements/RadioTower/RadioTower.nif		RadioTower.nif lowered with the towers (plan 1.8); translate for 1.5
+HZ_CENTRE_PIVOT	CW	-5,0	0.6	art define ART_DEF_IMPROVEMENT_HZ_CENTRE_PIVOT: Art/Structures/Improvements/Greenhouse/greenhouse.nif	PLACEHOLDER	NEW Type: stand-in Art/Structures/Improvements/Greenhouse/greenhouse.nif at its batch scale 0.6
+HZ_SEISMIC_SURVEY	CE	5,0	1	models table: Art/Terrain/Horizons/hz_impr_seismic_survey/hz_impr_seismic_survey.nif		model: r10-art-e E6
+HZ_RECTENNA_FIELD	BAND	0,0	1	models table: Art/Terrain/Horizons/hz_impr_rectenna_field/hz_impr_rectenna_field_band.nif		model: r10-art-a merged band model in tile coordinates (one production, one ArtRef, bApplyRotation:0)
+HZ_CARBON_CAPTURE	CE	4.8,0	1	models table: Art/Terrain/Horizons/hz_impr_carbon_capture/hz_impr_carbon_capture.nif		model: r10-art-e E7 (34 wide: 4.8 keeps it inside the plot)
+HZ_NAVIGATION_BUOY	CW	-5,0	0.3	art define ART_DEF_IMPROVEMENT_HZ_NAVIGATION_BUOY: Art/Structures/buildings/Lighthouse/Lighthouse.nif	PLACEHOLDER	NEW Type: stand-in Art/Structures/buildings/Lighthouse/Lighthouse.nif at its batch scale 0.3
+HZ_ARTIFICIAL_REEF	CE	5,0	0.25	art define ART_DEF_IMPROVEMENT_HZ_ARTIFICIAL_REEF: Art/terrain/features/coral/coral.nif	PLACEHOLDER	NEW Type: stand-in Art/terrain/features/coral/coral.nif at its batch scale 0.25
+HZ_OFFSHORE_WIND_FARM	NE	4,4	1	models table: Art/Terrain/Horizons/hz_impr_offshore_turbine/hz_impr_offshore_turbine.nif		model: r10-art-a handback 0.3
+HZ_FLOATING_SOLAR	BAND	SW S SE (goal S + szExtra)	-	SW stand-in x0.28; S stand-in x0.28; SE stand-in x0.28	PLACEHOLDER (3 of 3 pieces stand-in)	NEW Type: stand-in Art/Structures/Improvements/Solar/soltown.nif at its batch scale 0.8
+HZ_WAVE_CONVERTER	BAND	SW S SE (goal S + szExtra)	-	SW stand-in x0.21; S stand-in x0.21; SE stand-in x0.21	PLACEHOLDER (3 of 3 pieces stand-in)	NEW Type: stand-in Art/Structures/Improvements/Tidal Harness/Tidal.nif at its batch scale 0.6
+HZ_PROPELLANT_DEPOT	CE	5,0	0.2	art define ART_DEF_IMPROVEMENT_HZ_PROPELLANT_DEPOT: Art/Units/FinalFrontier_Starbase/Starbase.nif	PLACEHOLDER	NEW Type: stand-in Art/Units/FinalFrontier_Starbase/Starbase.nif at its batch scale 0.2
+HZ_LASER_RELAY	NE	4,4	0.45	art define ART_DEF_IMPROVEMENT_HZ_LASER_RELAY: Art/Structures/Improvements/radar/Radar.nif	PLACEHOLDER	NEW Type: stand-in Art/Structures/Improvements/radar/Radar.nif at its batch scale 0.45
+
+improvements that are a picture of the whole tile (ground_fields.tsv): model without ground + ground piece
+HZ_CATTLE_RANCH	hz_impr_steppe_farmstead	scale 0.9
+HZ_STEPPE_FARMSTEAD	hz_impr_steppe_farmstead	scale 0.9
+HZ_OPEN_SKY_FIELDS	hz_impr_open_sky_fields	scale 0.9
+HZ_POLDER	hz_impr_open_sky_fields	scale 0.9
+HZ_OPEN_AIR_TOWNSHIP	hz_impr_open_air_township	scale 0.9
+HZ_BOREAL_WOODLAND	hz_impr_boreal_woodland	scale 0.9
+HZ_FROST_HARDY_ORCHARD	hz_impr_frost_hardy_orchard	scale 0.9
+HZ_PIONEER_CRUST	hz_impr_pioneer_crust	scale 0.9
+HZ_TUNDRA_MEADOW	hz_impr_tundra_meadow	scale 0.9
+HZ_REGOLITH_GARDENS	hz_impr_regolith_gardens	scale 0.9
+
+KFM rule (decision 40): 55 ArtRefs checked, 0 errors; ArtRef with KFM on an art define without: none
+art-define overrides: 5 (ART_DEF_IMPROVEMENT_ARCHEOLOGICAL_SITE, ART_DEF_IMPROVEMENT_FOSSIL_DIG_SITE, ART_DEF_IMPROVEMENT_GROUNDWATER_WELL, ART_DEF_IMPROVEMENT_MODERN_WINDMILL, ART_DEF_IMPROVEMENT_SEA_MILL) -> C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r10\engine\gfx\artdefine_overrides.tsv
+
+longest Attribute value 371 characters (limit 883)

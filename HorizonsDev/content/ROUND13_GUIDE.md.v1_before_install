@@ -1,0 +1,313 @@
+# Round 13 "Deep Time" - the round's reference, VERSION 1 (2026-12-05 evening, written by the tools agent for the coordinator)
+
+Version 0 (the intent, written before any research) is kept as `content\ROUND13_GUIDE.v0.md`. Version 1 describes the
+round AS BUILT and STAGED: decisions 1-31 of `content\r13\DECISIONS_R13.md`, with 33 and 34 c folded in (32 and the
+rest of 34 are r13-eng's work in progress; a later decision overrides an earlier one),
+the staged batches, `content\r13\BENCH_R13.md` (what the bench saw), `content\r13\engine\ENGINE_BUILD_R16.md` and
+`tools\R13_TOOLS.md`. Where this guide and a decision differ, the decision rules. Every line that waits for a bench
+result is marked **(PENDING)**. Install and removal: `content\r13\INSTALL_R13.md`; what a person should look at:
+`content\r13\SMOKE_R13.md`.
+
+Status (2026-12-05 late): Acts 0, I and II STAGED; NOT INSTALLED. Act III deferred to its own round (decision 28).
+The code review's fixes (`content\r13\review\review_DT.md`: M1, M2, S1-S6, notes 2, 3, 5, 7, 8, 10) and decisions 30
+(a city keeps its land road) and 31 (units never hold land) are BUILT in the staged DT (`staging\DT\_work\notes_DT.md`,
+"Review fixes and decision 30" and "Second look fixes": `test_dt.py` 0 of 481 checks failed in Python 3.11 and in the
+game's 2.4.1; `validate_r13.py` ERRORS 0); note 11 and the warm-ring capital rule are in the map script
+(`mapfix\v4\CHANGES.md`). The tools' full sandbox proof ran again on these files (2026-12-05 late): `prove_r13.py` ALL
+PASS (40 checks), `validate_r13.py` ERRORS 0 / WARNINGS 34, `art_wiring_r13.py` 0 problems; the bench's Stage C part 2 (C0, C4-C7) runs on the fixed files now **(PENDING)**. Engine: `rebuilt16-rc1`
+passed the bench's Stage R (the AIs expand); the final `rebuilt16` is built from an rc2 **(PENDING)**; not installed.
+The tools know rebuilt16 (integrate.py check / install / remove with either engine in use; sandbox proof
+`tools\r13proof\prove_engine_r13.py`). The local catalogue page was rebuilt from these staged files.
+
+## The request and the shape
+
+The player, 2026-12-05: "You've done a lot of great work on the mod, let's do another expansion! Be creative!" The
+coordinator chose the theme (decision 1): **the world itself becomes a character with a history.** Caveman2Cosmos
+begins in the Pleistocene, so a new game can begin in an Ice Age and thaw into the Holocene; afterwards the climate
+keeps moving through the real epochs of history. The map changes only through plots the player can see, every change
+is forecast, city plots never change, and no city is ever cut off by the sea (decision 21, the PLAYER's concern).
+
+Scope fences (decision 4): no new technologies and no tech-tree change; Earth only (the other Sol bodies keep round
+12's terraforming); no hidden empire-wide modifiers. One engine change came after all - the rivals patch, which is not
+part of the climate (decision 24). Cut-off (decision 5): the player's game knew columns up to 32; nothing buildable of
+round 13 sits at column 34 or earlier unless it is gated on the Ice Age world.
+
+| act | what | status |
+|---|---|---|
+| 0 | repairs found on the way: WA's megafauna on the core latitude scale; AIs that stop at one city | WA staged (all 16 spawn rules); rivals patch rc1 tested (Stage R: 24 new AI cities against 6), final `rebuilt16` from rc2 **(PENDING)** |
+| I | The Thaw - Ice Age start on the Sol map, six states T0-T5 | staged: DT DM FD (+ DX) |
+| II | The Long Seasons - epochs L1-L8 and three volcanic winters, in every game | staged: YA (+ DT, DX) |
+| III | The Anthropocene | DEFERRED to a later round (decision 28); batch code NC reserved |
+
+## Act 0 - repairs
+
+- **Megafauna latitudes (decisions 13, 17).** Round 8's batch WA wrote its 16 spawn rules in real degrees; on the Sol
+  map Earth's pole is at engine latitude 14, so most never fired. All 16 are rescaled by 14 / 90 through WA's generator
+  (`staging\WA\_work\gen_wa.py`): e.g. Woolly Rhinoceros 6..12, Irish Elk 6..10, Diprotodon -6..-2 (full list in
+  `tools\R13_TOOLS.md` F1). The Woolly Rhinoceros and the Irish Elk also spawn on Shelf Plain - through a DT-owned
+  merge file `zDepend_Horizons_DT_CIV4SpawnInfos.xml` (both rules restated whole), so WA never names a terrain that
+  exists only with DT.
+- **Rivals (decisions 18, 24).** The bench proved that no AI city ever reached the settler block and that Carthage's
+  Tribe waited for an escort request nobody could answer. Engine `rebuilt16-rc1` = rebuilt15b + three AI items, gated
+  to AI seats with 1-3 cities in eras up to 2 (never a human seat, also not on autoplay): R1 early settler first, R2 a
+  settler that waited more than max(10, 10 x speed percent / 100) turns founds or walks with what it has, R3 the escort
+  request asks for a city defender when the seat has no escort-type unit (the root cause). No save-format change: saves
+  move freely between rebuilt15b and rebuilt16. DLL sha1 `f77dcc507c44...`, `content\r13\engine\dll\rebuilt16-rc1\`.
+  Test (bench Stage R, BENCH_R13.md "Stage R verdict"): on the player's save, 150 turns, rc1 against rebuilt15b: 24 new
+  AI cities (rebuilt15b: 6), 14 of 17 AIs grew (4); Carthage's stuck Tribe founds at once (T1904; rebuilt15b T1932);
+  turns not slower (mean 9.74 s against 13.44 s; new game 1.19 against 1.19 s); no error; saves load both ways. Verdict:
+  safe to install as rebuilt16, with notes: the human half of the gate was not exercised by a seat with fewer than 4
+  cities; one Maya settler with no reachable site waits for ever (R2 log line every turn, harmless); Inca lost its
+  capital to barbarians under rc1 (whether an R3 escort took its defender away is UNVERIFIED); R1 logs "found no
+  settler-kind unit" 25 times (harmless). The final `rebuilt16` is built from an rc2 **(PENDING)**.
+  Decision 18's two balance options (when the Tribe can be trained; what Chieftain means for AIs) wait for the player.
+
+## Act I - The Thaw (new games on the Sol map)
+
+**The map option (decision 6).** `C2C_Sol.py` revision 4 (`mapfix\v4`, batch DM) has a second custom option, "World
+age": **Ice Age (the world thaws as history advances)** (default) or **Holocene (today's Earth)**. The Holocene map
+the script generates is the baseline; the glacial pass (parameter set G2L, shelf rule S3 bold) runs at the end of
+`afterGeneration` and stores every changed plot's baseline in its script data for DT. A game set up before revision 4
+reports Holocene. The option can be set only on the custom-game setup screen (no ini key; the engine does not expose
+it to Python). Other map scripts start in today's world; Act II works on any map.
+
+**The depth of the ice (decision 29).** On the game's own Earth (one large continent, 3,956 Holocene land plots) the
+first sheet was only a coastal strip in the north. The cold lines now move `shift10` = 180 (was 135) towards the
+equator at the glacial maximum (`HzDeepTimeRules.py` line 17): ice on 22.8 percent and the cold zone on 33.2 percent
+of the land, measured by the map agent on that map (135 gave 17.6 / 28.3); the map agent re-proved v4 with 180
+(`mapfix\v4\CHANGES.md`): the Holocene option identical to v3, no bad capital, 0 fallbacks; on the player's setup (very
+low sea) the emulator's 8 Giant seeds give ice 28.2-43.1 percent and cold 40.4-57.6 percent of the land at T0 - usually
+more than the third decision 29 aims at, while the game's own map gives 22.8 / 33.2. Decision 33 (after bench C4: Giant,
+Snail, 18 civs, 300 turns): the depth STAYS at 180 - the AIs of the Ice Age world were ahead of the Holocene baseline at
+every 50-turn mark (techs 17 / 20 / 24 against 14 / 17 / 21 at turn 300), turns were faster (3.0 s against 7.2 s) and
+every capital placed by the map script lived. The ice share differs by seed (see Known limits).
+
+**Shelf Plain (decisions 7, 17, 21, 25, 27).** `TERRAIN_HZ_SHELF`, the only new terrain: the dry continental shelf.
+Land, **1 food, 0 production, 1 commerce** (decision 27, replacing 2 / 1 / 0), movement 1, `bFound` 0 - no city can
+be founded on it (verified for the human and the AI, bench C2a). Its name is the warning; the pedia tells the real
+story (Beringia, Doggerland, Sunda, Sahul, the Colinda's antler point). Always flat, no bonus, no feature. Only
+fresh-water shelf plots (river mouths, lake edges) take the farm / cottage line; they are lost when the plot drowns,
+and the forecast counts them. Its button and the markers' button are painted (`hz_terrain_shelf`, `hz_mark_ice_age`).
+
+**Four guarantees: no city is ever cut off by the sea (decisions 21 and 30, binding).**
+1. Starts are chosen as if the sea had already risen: `goodStartPlot` counts every shelf plot as WATER, and the
+   Holocene land area of the start must have at least `MIN_START_AREA` = 40 plots (v3's smallest start area on the
+   proof maps was 8). The old rule (not on shelf, at most 3 shelf neighbours) stays. Warm-ring rule (map script v4,
+   after decision 29): on an Ice Age map a start also needs `MIN_WARM_RING` = 12 of the 24 plots of rings 1-2 to be
+   warm land on the T0 map (not water, peak, ice, permafrost, tundra, jagged, Shelf Plain or dry shelf); else 8
+   (`MIN_WARM_RING_LOW`), else the best available, each step counted as a fallback. Proof on the player's setup: the
+   worst capital 2-7 -> 12-13 warm plots, 0 fallbacks; Holocene starts unchanged. Whether the real found value picks
+   well inside the warm set: bench C0 / C1 **(PENDING)**.
+2. No city on Shelf Plain (`bFound` 0; `CvPlayer::canFound`, the AI's found values and every start search refuse it).
+3. A city holds its doorstep: the eight plots around ANY city (any owner) never drown and never turn to water; a razed
+   city releases them. When T5 is complete every Shelf Plain still dry becomes `TERRAIN_PLAINS` for good. A city can
+   still lose Shelf Plain in its outer rings, which become workable coast.
+4. A city keeps its land road (decision 30, from the review): at the end of the thaw every city stands on a land area of
+   at least `CITY_AREA_FLOOR` = 40 plots, or on the land area it was founded on if that never was larger. When a city
+   is founded during Act I, and at each state's begin, DT reads the city's final land area from the rules' target map;
+   if it is too small, the shortest path of shelf plots to the nearest large final land area is HELD like a doorstep (a
+   causeway; Shelf Plain on it becomes Plains at the end of Act I). The overlay shows held plots in their own colour,
+   the begin message says "a land road to <city> is kept". BUILT (notes_DT.md; tests X1-X5 on five islands of the test
+   map); the cyan overlay colour and the message need eyes (smoke test D16) **(PENDING)**.
+
+**Units never hold land (decision 31).** A unit on a plot that is due to drown never keeps it: it goes to the nearest
+plot it may legally enter with no enemy on it, searched over the whole map; else to its owner's nearest city; only an
+NPC unit (animal, barbarian) with neither is removed. The owner is told when a unit went further than 6 plots. At the
+end of Act I a plot stays Plains only when it is held for a doorstep or a land road; the log counts plots kept without
+such a reason (it must be 0).
+
+**The states (decision 10; values of `staging\DT\Python\Contrib\HzDeepTimeData.py`).** Cold: 1 = glacial maximum,
+0 = baseline, may go back up. Sea: share of the shelf still dry, never goes back up. Green: the humid subtropics.
+
+| state | name | key column | cold | sea | green | real model |
+|---|---|---|---|---|---|---|
+| T0 | The Glacial Maximum | start | 1.00 | 1.00 | - | Last Glacial Maximum, 26,000-19,000 years ago |
+| T1 | The First Warmth | 6 | 0.70 | 0.75 | - | Bolling-Allerod, Meltwater Pulse 1A |
+| T2 | The Cold Returns | 9 | 0.85 | 0.75 | - | Younger Dryas |
+| T3 | Dawn of the Holocene | 12 | 0.40 | 0.40 | on | 11,700 years ago; Bering bridge cut |
+| T4 | The Great Drowning | 15 | 0.20 | 0.00 | on | 8.2-kiloyear event, Lake Agassiz, Doggerland |
+| T5 | The Climatic Optimum | 18 | 0.00 | 0.00 | on | Holocene thermal maximum, African Humid Period |
+
+An Ice Age map always thaws, whatever the answer to the question.
+
+**Schedule, pace, forecast (decisions 9, 23).** A state is scheduled the first time any living major team acquires a
+technology of its column or later (hook `techAcquired`, no per-turn scan); it begins `FORECAST` = 8 turns later at
+Normal (scaled by game speed, at most 24). It plays out by COST, not by a fixed span: each turn at most `TURN_BUDGET`
+= 14 units (terrain change with redraw 1, drowning 3, feature-only change 0.02; about 1.6 s on the player's PC), at
+least `SPAN` = 12 turns at Normal (scaled, at most 40). Drownings that would cut a land bridge or open a strait wait for
+the state's last turn and ONE area recalculation. A state still running when the next begins is overtaken (the new
+target is diffed from the map as it is). Messages: the forecast (with, before a drowning, the count of plots within
+reach of the player's cities and of their improvements and routes) and the begin. The forecast overlay (Alt+Ctrl+F,
+also on the World page): blue = drowns / lake fills, white = freezes / sea ice forms, green = thaws, greens, emerges,
+sea ice melts, lake falls dry, yellow = dries. Drowned shelf plots without a stored sea bonus get a fishing bonus by
+plot hash (250 per mille).
+
+**The question (decision 8).** Asked once to a human seat, from `ASK_AFTER` = 2 turns after activation: **Living**
+(everything), **Gentle** (forecasts, stories and epoch builds, but no map change after the thaw), **Still** (nothing
+after the thaw; the core global-warming event as the core wrote it). Until answered, and with no human seat: Living.
+
+**Markers and gates (decisions 11, 15, 22).** Hidden marker buildings granted by DT in every city: `..._ICE_AGE` (a game
+that began glacial; never otherwise - this keeps Act I content inert in the running game), `..._DROWNED_LAND` (a player
+who lost at least 6 owned shelf plots), `..._EPOCH_<state>` (while it lasts), `..._SEEN_<state>` (once it began or was
+marked past). 13 marker Types are staged (those the authors' tables name).
+
+**FD - Act I content (decision 16).** 8 World Wonders + 2 National Wonders of the Ice Age world, all gated on
+`BUILDING_HZ_MARK_ICE_AGE` (Prehistoric / early Ancient technologies allowed here only): Ohalo II, Xianren Cave,
+Chauvet Cave, Mammoth-Bone Huts of Mezhyrich, Sungir Burials, Shigir Idol, Cave of Swimmers, Star Carr (World);
+Yana Rhinoceros Horn Site, Cantre'r Gwaelod (National; Cantre'r Gwaelod also needs DROWNED_LAND). 24 stories, four
+per state T0-T5 (50 event choices), story lane game turn mod 8 = 5 (`STORY_SHIFT`).
+
+## Act II - The Long Seasons (every game, from where it stands)
+
+**The epochs (decisions 10, 20).** Rows = cold offset in plot rows against the baseline (+ colder: ice, tundra and
+tree line toward the equator); dry = desert steps. Mid-game activation: the map as it is is the baseline, the
+current epoch's dials count as zero, later ones are taken minus them (dry never below zero).
+
+| state | name | column | rows / dry | real model |
+|---|---|---|---|---|
+| L1 | The Drying | 24 | 0 / 0, green off (nothing on a map that never was green) | end of the African Humid Period |
+| L2 | The Great Drought | 29 | 0 / +1 | 4.2-kiloyear event, about 2200 BC |
+| W | The Winter of Thera | 31 | +1 row for `WINTER` turns | Thera, about 1600 BC |
+| L3 | The Bronze Age Crisis | 33 | 0 / +2 for `SHORT` = 24 turns (scaled, max 72), then L2's 0 / +1 | the drought decades around 1200 BC |
+| L4 | The Roman Optimum | 38 | -1 / 0 | Roman Warm Period |
+| L5 | The Dust Veil | 45 | +1 / 0 | AD 536 and the Late Antique Little Ice Age |
+| L6 | The Medieval Warmth | 50 | -1 / +1 | Medieval Climate Anomaly |
+| W | The Winter of Samalas | 57 | +1 row for `WINTER` turns | Samalas, 1257 |
+| L7 | The Little Ice Age | 58 | +1 / 0; deep phase L7D at column 66: +2 / 0 | 1300-1850; Maunder Minimum |
+| W | The Year Without a Summer | 76 | +1 row for `WINTER` turns | Tambora 1815 / 1816 |
+| L8 | The Modern Warming | 80 | 0 / 0 | since about 1850 |
+
+`WINTER` = 6 turns at Normal (scaled, at most 18). A winter stays partial (decision 26): under the cost budget its end
+overtakes its frost; the player sees the frost bite part of the margin and ease. A drying plot beside a river gets
+flood plains where the feature is valid. The player's running game (leading column 32 at the census) meets L3 at
+column 33 first; Thera is marked past silently.
+
+**Worked land holds (decision 8).** In Acts II and III a plot changes only if it has NO improvement and is not a city
+plot: the climate never removes an improvement. That is the player's counter-play.
+
+**YA - Act II content (decisions 16, 22).** 12 buildables at column 35 or later: 8 World Wonders and 2 National Wonders
+gated on `BUILDING_HZ_MARK_SEEN_<state>` ("because it happened": buildable from the epoch on, never withdrawn) - Nilometer
+of Roda (L2), Temple of Ramesses III (L3), Via Claudia Augusta (L4), Brattahlid and L'Anse aux Meadows (L6), The Hunters
+in the Snow and the Ice Palace of Saint Petersburg (L7), Summit Station (Samalas), Hohenheim Academy (Tambora, National),
+Glacier Survey (L8, National); and 2 ordinary buildings only while the epoch lasts (`..._EPOCH_`): Northern Vineyard (L4
+or L6) and Frost Fair (L7) - unfinished work stops when the epoch ends. 30 stories, three per epoch and two per winter
+(65 event choices). Under Still no new epoch begins, so nothing of the epochs ahead is offered.
+
+**The core global-warming event (decisions 11, 28).** DT restates `EVENTTRIGGER_GLOBALWARMING` with a Python guard: it
+cannot fire under Living or Gentle (or before the answer), and runs as the core wrote it under Still.
+
+**The World page.** DT patches round 12's History screen (`HzHistory.py`) with a World tab: the climate now and its real
+model, the forecast, the running change ("N of M plots"), the answer, a cold curve, what the climate has done, the
+player's drowned plots, and the past states with their years.
+
+## Act III - deferred (decision 28)
+
+Round 13 ships Acts 0, I and II. Kept for the late game: L8 with its stories and builds, and the guard on the core
+global-warming event. Decision 12's design (emission index, warming states W1-W4, mitigation, sea defences from
+existing content) is the starting point of a later round. The guide pages say "The late game's own warming is not part
+of this version."
+
+## Batches (staged; counts read from the staged files 2026-12-05 late)
+
+| code | act | content | counts |
+|---|---|---|---|
+| DT | all | run time `HzDeepTime.py` (92,480 bytes) + `HzDeepTimeData.py` (generated by `_work\gen_dt.py`) + `HzDeepTimeRules.py` (authored in `staging\DM`, decision 19); Shelf Plain + art define; markers; the question; global-warming guard; two shelf spawn rules; texts; three core patches by `tools\apply_core_patch_dt.py` (init.xml events line, CvRandomEventInterface wrappers, World tab in HzHistory.py) | 1 terrain, 13 markers + 13 art defines, 2 triggers, 3 events, 2 spawn rules, 91 texts, 3 pictures |
+| DM | I | `mapfix\v4\C2C_Sol.py` alone (57,642 bytes, sha1 `fef746fb37a0`; v3 = `f0e068244afe`, 45,848 bytes); needs DT | 1 map script |
+| FD | I | Ice Age wonders and stories | 10 buildings, 24 triggers, 50 events, 138 texts, 34 picture ids (44 pictures) |
+| DX | I + II | guide pages and hints (`tools\gen_dx.py`, every number read from DT / FD / YA / the map script) | 2 Concepts pages, 8 hints, 12 texts |
+| YA | II | epoch builds and stories | 12 buildings, 30 triggers, 65 events, 173 texts, 42 picture ids (52 pictures) |
+| WA | 0 (round 8) | the regenerated spawn file only | 16 spawn rules rescaled |
+| NC | III | reserved | - |
+
+Pictures: 99 masters promoted to `art\prod` (DT 3, FD 44, YA 52); painter's notes of weaker pictures in
+`art\out\r13_fd\WEAK.md` (9 items) and `art\out\r13_ya\WEAK.md` (8 items).
+
+## What the bench measured (BENCH_R13.md; Giant 164 x 164, Snail, 18 civs unless said)
+
+- **Cost per plot** (Stage A2, the player's save): a terrain change costs 0.02-0.05 ms in the DLL and 112-117 ms with
+  the redraw (the exe's `RebuildPlot`); a feature change about 1 ms; a drowning 0.2-0.35 s mean (max 2.65 s), with or
+  without graphics; one `recalculateAreas` 2.5-3.0 s, maintenance identical before and after (round 12's E2 holds);
+  0 of 115 units lost on drowned or cut plots. These numbers set decision 23's cost units.
+- **An Ice Age map** (Stage C1, the game's own generation, with the sheet of before decision 29 - every land / ice
+  number of this item changes with `shift10` 180: the map re-proof is done (see decision 29's paragraph), the game's
+  own numbers at 180 come from bench C0 / C4 **(PENDING)**): land 3,956 -> 4,275 plots at T0, ice 17.2 percent of land,
+  cold zone 27.7 percent, 336 dry shelf plots (166 Shelf Plain), 17 pluvial lake plots, 1,165 sea-ice plots; 2,962
+  plots stored by DT, nothing left in plot script data; save / reload identical. Capitals: none on shelf, ice or
+  permafrost; Kongo's AI moved its first city one plot (3 shelf neighbours - the AI's first move can undo part of
+  guarantee 1). Memory peak 2,948 MB at turn 3, 3,100 MB in the long run (largest free block at least 938 MB).
+- **The whole thaw** (Stage C3, every key column given at once): T1 1,386 plot changes, T2 558, T3 1,733, T4 1,201, T5
+  302; turns 27-499 = 472 turns of thaw at Snail, 336 of them pulse turns. A pulse turn costs about +1.2 to +1.9 s
+  over the quiet turns around it; the held (last) turn of T1 / T3 / T4 +5 to +10 s once per state; maintenance
+  identical around every area rebuild. Guarantee 3 in the game: a test city with 3 shelf neighbours kept all eight
+  (they became Plains), 0 drownings next to any city in the whole thaw, Shelf Plain on the map at the end: 0.
+- **End of the thaw** (C23c): of 3,114 stored plots 3,096 at the target, 1 held, 12 changed by others, **5 unexplained**
+  (2 JAGGED -> ROCKY, 1 hills where the target is flat, 2 coast-family water terrains). Something outside DT re-terrains
+  plots (also 1 BARREN -> ROCKY in a Holocene run) - UNVERIFIED what.
+- **The normaliser fault (C23, decision 27).** `CvGame::normalizeRemoveBadTerrain` (CvGame.cpp 1622-1677) replaced poor
+  terrain around capitals with ANY land terrain of food > 0 and food + production > 1, last index wins - so it laid the
+  2 / 1 / 0 Shelf Plain beside capitals, also on Holocene maps and on every map script once DT is installed. Fix
+  without an engine change: Shelf Plain 1 / 0 / 1, which that loop (and `normalizeAddGoodTerrain`) can never pick;
+  plus DT's safety net: a Shelf Plain plot without a stored baseline becomes Plains at activation and at every load.
+  Bench re-check of a Holocene game and an Ice Age game with 1 / 0 / 1 **(PENDING)**.
+- **A5** (the silent end of the 305-turn rivals baseline run r13_A1e): re-run with saves every 25 turns, it did NOT
+  recur - the same game (identical per-turn state lines on turns 0-304) ran on to turn 400 and ended by its scenario;
+  no player died or was born, PythonErr.log empty, memory peak 3,067 MB. The first end stays unexplained (a
+  non-deterministic engine fault or the process ended from outside - UNVERIFIED); the long C4 runs show whether it
+  recurs.
+
+## Known limits
+
+- **Pictures owed (decision 25):** no foreground picture session has been agreed; the look of Shelf Plain and its
+  seams, the ice margin, sea ice, rivers across ice, the real hover text, the World page and the overlay are not seen
+  **(PENDING the player's agreement or the smoke test)**.
+- Weaker paintings: the two `WEAK.md` lists above (e.g. Chauvet's cave lions, the summit station's aircraft).
+- 5 unexplained plots at the end of the thaw (above); harmless to play, UNVERIFIED cause.
+- World age can be chosen only on the setup screen; an existing game cannot be switched.
+- The ice share differs by seed (decision 33): 20.8 to 42.2 percent of the land in four measured worlds, at the same
+  `shift10` 180. The warm-ring capital rule protects a start on an icy seed; `Regenerate Map` gives another seed.
+- Rivers still show on the ice (the rules never touch rivers); a bay sealed off by shelf reads as a lake until the sea
+  returns (decision 29).
+- A volcanic winter stays partial (decision 26).
+- The AI's first move may put a capital beside more shelf than guarantee 1 allows (Kongo); guarantee 3 still holds.
+- The drowning forecast says "1 plots" (no singular form).
+- Shelf Plain spawn: the terrain XML's comment "no spawn rule lists it" is stale (two WA rules do, via DT's merge file).
+- Saves made with round 13 installed hold round-13 Types and cannot be loaded after its removal (integrate prints the
+  note). The running game: no Ice Age content (no record of a glacial map), Act II from its leading column.
+
+## Install, remove
+
+Full sequence and checks: `content\r13\INSTALL_R13.md`. In short (from `<mod>\HorizonsDev`, game closed, no test
+stage, frontier re-read, the review's fixes in - INSTALL_R13.md P0-P10):
+
+    python tools\assemble.py --no-pack-models --dll rebuilt15b --r13-acts=I,II
+    python tools\integrate.py check --dll rebuilt15b
+    python tools\integrate.py install --dll rebuilt15b
+    python tools\integrate.py check --deep --dll rebuilt15b
+
+Remove (any order is sorted; DT goes last, `remove DM` puts the map script v3 back):
+
+    python tools\integrate.py remove YA                 (Act II's content alone)
+    python tools\integrate.py remove DT DM FD DX YA     (all of round 13)
+
+The engine swap to `rebuilt16` is a separate, optional step (INSTALL_R13.md section E): integrate.py knows rebuilt16
+since 2026-12-05 late - `python tools\integrate.py engine use <variant>`, or `--dll <variant>` in place of
+`--dll rebuilt15b` in the commands above; both records follow and removing round 12 Act I still puts rebuilt14 back
+(`<variant>` = the final rebuilt16 folder, built from rc2 **(PENDING)**).
+
+## The catalogue
+
+The page is built locally before the install with round 13 read from the staged files (`content\r11\catalog_wip`:
+`sh run13.sh`, `python build_images.py <art\prod> --keep=r11_state/images.json`, `sh page13.sh`, `python check_r13.py`
+-> `CHECK_R13.md`); nothing is published. Rebuilt 2026-12-05 late from the staged files with the review fixes, decisions
+30-31, the warm-ring rule and Stage R's result. While the bench holds a test stage in the game, the game is read from a
+copy without it: `python make_catroot.py <dir>` (a path outside the mod without "Horizons" in it), then `CAT_ROOT=<dir>` before `sh run13.sh` and `python check_r13.py`.
+After the install, `build_r13.py` must learn to read the installed files.
+
+## Places
+
+- Decisions: `content\r13\DECISIONS_R13.md`; bench: `content\r13\BENCH_R13.md`; interface DT / DM:
+  `content\r13\INTERFACE_DT_DM.md`; epochs paper: `content\r13\EPOCHS_R13.md`; research: `content\r13\research\`.
+- Tools: `tools\hz_r13.py` (registry), `tools\R13_TOOLS.md`, `tools\validate_r13.py`, `tools\gen_dx.py`,
+  `tools\r13_shelf_spawns.py`, `tools\apply_core_patch_dt.py`, proofs in `tools\r13proof\`.
+- Engine: `content\r13\engine\` (scripts, `ENGINE_BUILD_R16.md`, `dll\rebuilt16-rc1\`).
+- Map: `mapfix\v4\C2C_Sol.py`, notes `mapfix\v4\CHANGES.md`.

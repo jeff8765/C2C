@@ -1,0 +1,14 @@
+--- a/PrivateMaps/C2C_Sol.py
++++ b/PrivateMaps/C2C_Sol.py
+@@ -169,6 +169,11 @@
+ def generatePlotTypes():
+ 	NiTextOut("Setting Plot Types (Python Sol) ...")
+ 	fractal_world = SolFractalWorld()
++	# FractalWorld.generatePlotTypes() reads self.continentsFrac, which only
++	# initFractal() creates. Without this call CyFractal.getHeight() runs on an
++	# empty fractal and the DLL dereferences a NULL array. Rifts are switched
++	# off because the rift code assumes an X-wrapping map.
++	fractal_world.initFractal(rift_grain = -1, has_center_rift = False)
+ 	return fractal_world.generatePlotTypes()
+ 
+ # ------------------------------------------------------------------ terrain

@@ -1,0 +1,21 @@
+--- base/Assets/Python/Screens/Worldbuilder/WorldBuilder.py
++++ pkg/Assets/Python/Screens/Worldbuilder/WorldBuilder.py
+@@ -1,3 +1,4 @@
+ from CvPythonExtensions import *
++import MultipleImprovements
+ import HandleInputUtil
+ import WBPlotScreen
+@@ -292,5 +293,5 @@
+ 	## Python Effects ##
+ 		elif self.iPlayerAddMode == "Improvements":
+-			self.m_pCurrentPlot.setImprovementType(self.iSelection)
++			MultipleImprovements.placeImprovement(self.m_pCurrentPlot, self.iSelection)
+ 		elif self.iPlayerAddMode == "Bonus":
+ 			self.m_pCurrentPlot.setBonusType(self.iSelection)
+@@ -375,5 +376,5 @@
+ 				pCity.kill()
+ 		elif self.iPlayerAddMode == "Improvements":
+-			self.m_pCurrentPlot.setImprovementType(-1)
++			MultipleImprovements.removeImprovement(self.m_pCurrentPlot, self.iSelection)
+ 			return 1
+ 		elif self.iPlayerAddMode == "Bonus":

@@ -1,0 +1,19 @@
+rebuilt7h-trace (agent r10-eng-core1, 2026-11-17, decision 30): DIAGNOSTIC, never installed for play
+base: HZ\engine\c2c\Sources, git a08cb8cc67b509a897408a6435780fb7ddaaf4e1 (tag v44.BETA.8419) + rounds 1-7 as in the canonical tree
+scripts, in this order, each run as: python <script> --src=<copy>\Sources
+  9641eea0cf9702945dc098d29432001282759adf  engine/apply_patches7g.py
+  01358b3d2090d85e63fa203c567b9d2b527d17b0  content/r10/engine/apply_patches8det.py
+  7e218d689711dca46b56c52143e82efca6ba5d57  content/r10/engine/apply_patches8trace.py   (VERSION 2)
+tree = fresh canonical + the three scripts (diff -rq equal); CvPlot 544
+build: dll\rebuilt7h-trace\build.sh 7htrace, incremental in scratchpad\c2cbuildctl1 (CvPlot files restored from canonical), 02:29:28 - 03:00:23,
+       exit=0, warnings CvPlayer.cpp(7226) C4244 + LNK4089 only; pecompare vs rebuilt7g: compatible at the interface level
+switch: file <mod>\HorizonsDev\bench\rng_trace_on.txt, first line = trace file path (ENGINE_PARITY_FIX.md 7.5)
+result (VERSION 2, rebuilt 2026-11-17 04:05:20, log build7htrace2_FinalRelease.log, exit=0, C4244 + LNK4089 only,
+        pecompare vs rebuilt7g: compatible at the interface level):
+  dc82bed6948ea77ccbdd4103c6a7cca4179cc128 *CvGameCoreDLL.dll   (10,334,208 bytes)
+  fb71cb7b14f96df106d67f4787bf30cc1c35cbf8 *CvGameCoreDLL.pdb
+version 1 (SUPERSEDED: killed the game at start-up when the switch file was present, ENGINE_PARITY_FIX.md 7.7):
+  44c5bb1508ff70eaf39a452654877443246e3be6 *CvGameCoreDLL.dll
+  cb576a5ce2bb1a7a073cd0215c49fbc42ea03591 *CvGameCoreDLL.pdb
+version 2 arms only inside CvGame::getSorenRandNum / getMapRandNum once the game is final-initialised;
+CvRandom::get does nothing but two pointer compares while not armed; CvGame::reset / uninit disarm.

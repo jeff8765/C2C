@@ -1,0 +1,318 @@
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+== PA\Modules\Horizons\Horizons_PA_CIV4BuildingInfos.xml
+  ERROR [BUILDING_HZ_PYRAMIDS_OF_MEROE] iCost cannot be checked: TECH_HZ_MAUSOLEA has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_TERSANE_I_AMIRE] iCost cannot be checked: TECH_HZ_ARSENAL_PRODUCTION has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+
+== PC\Modules\Horizons\Horizons_PC_CIV4BuildingInfos.xml
+  ERROR [BUILDING_HZ_FAST_TELESCOPE] iCost cannot be checked: TECH_HZ_MULTI_MESSENGER_ASTRONOMY has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+
+== PF\Modules\Horizons\Horizons_PF_CIV4BuildingInfos.xml
+  ERROR [BUILDING_HZ_TALLINN_SONG_FESTIVAL_GROUNDS] iCost cannot be checked: TECH_HZ_SELF_DETERMINATION has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+
+== PG\Modules\Horizons\Horizons_PG_CIV4BuildingInfos.xml
+  ERROR [BUILDING_HZ_HAUDENOSAUNEE_GRAND_COUNCIL] iCost cannot be checked: TECH_HZ_THING_ASSEMBLIES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+
+== RE\Modules\Horizons\Horizons_RE_CIV4BuildingInfos.xml
+  ERROR [BUILDING_HZ_AKITU_HOUSE] iCost cannot be checked: TECH_HZ_NEW_YEAR_FESTIVALS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_AVENUE_OF_SPHINXES] iCost cannot be checked: TECH_HZ_NEW_YEAR_FESTIVALS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_THEORIC_FUND] iCost cannot be checked: TECH_HZ_CIVIC_FESTIVALS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_MASK_MAKERS_GUILD] iCost cannot be checked: TECH_HZ_CARNIVAL_SEASON has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_ABBEY_OF_MISRULE] iCost cannot be checked: TECH_HZ_CARNIVAL_SEASON has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_CAPSTONE_FEAST] iCost cannot be checked: TECH_HZ_CARNIVAL_SEASON has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_PLEASURE_GROUND] iCost cannot be checked: TECH_HZ_PLEASURE_GARDENS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_VAUXHALL_GARDENS] iCost cannot be checked: TECH_HZ_PLEASURE_GARDENS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_EXHIBITION_HALL] iCost cannot be checked: TECH_HZ_WORLD_EXHIBITIONS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_ROYAL_EXHIBITION_BUILDING] iCost cannot be checked: TECH_HZ_WORLD_EXHIBITIONS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_ORGANISING_COMMITTEE] iCost cannot be checked: TECH_HZ_MEGA_EVENTS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_TOWER_OF_THE_SUN] iCost cannot be checked: TECH_HZ_MEGA_EVENTS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  WARN  [BUILDING_HZ_HABITAT_FESTIVAL_HALL] R11-SPACE R9-E9 per-citizen effect iHappinessPercentPerPopulation +2: forbidden in batch RE - accepted as round 9's BH exception (DECISIONS_R11 10: RY's Habitat Planning Office); only for a habitat / commons building (round 9 guide 5, 6.6, 6.9)
+
+== RH\Modules\Horizons\Horizons_RH_CIV4BuildingInfos.xml
+  ERROR [BUILDING_HZ_FELT_MAKERS_YARD] iCost cannot be checked: TECH_HZ_PASTORAL_NOMADISM has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_ARZHAN_KURGAN] iCost cannot be checked: TECH_HZ_PASTORAL_NOMADISM has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_CAMEL_SADDLER] iCost cannot be checked: TECH_HZ_CAMEL_SADDLES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_GREAT_COLONNADE_OF_PALMYRA] iCost cannot be checked: TECH_HZ_CAMEL_SADDLES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_RIDING_ACADEMY] iCost cannot be checked: TECH_HZ_RIDING_ACADEMIES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_WINTER_RIDING_SCHOOL] iCost cannot be checked: TECH_HZ_RIDING_ACADEMIES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_VETERINARY_COLLEGE] iCost cannot be checked: TECH_HZ_VETERINARY_SCHOOLS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_CAPSTONE_SADDLE] iCost cannot be checked: TECH_HZ_VETERINARY_SCHOOLS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_ESTANCIA] iCost cannot be checked: TECH_HZ_RANCHING has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_UNION_STOCK_YARDS] iCost cannot be checked: TECH_HZ_RANCHING has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_GENOMIC_BREEDING_CENTRE] iCost cannot be checked: TECH_HZ_LIVESTOCK_GENOMICS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_GAIT_LABORATORY] iCost cannot be checked: TECH_HZ_LEGGED_ROBOTS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+
+== RJ\Modules\Horizons\Horizons_RJ_CIV4BuildingInfos.xml
+  ERROR [BUILDING_HZ_GOLDSMITHS_WORKSHOP] iCost cannot be checked: TECH_HZ_GOLDSMITHING has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_GOLD_REFINERY_OF_SARDIS] iCost cannot be checked: TECH_HZ_GOLDSMITHING has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_ENAMELLERS_WORKSHOP] iCost cannot be checked: TECH_HZ_ENAMELLING has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_PALA_D_ORO] iCost cannot be checked: TECH_HZ_ENAMELLING has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_LAPIDARY_MILL] iCost cannot be checked: TECH_HZ_GEM_CUTTING has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_PEACOCK_THRONE] iCost cannot be checked: TECH_HZ_GEM_CUTTING has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_PIETRE_DURE_WORKSHOP] iCost cannot be checked: TECH_HZ_ROYAL_MANUFACTORIES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_GOBELINS_MANUFACTORY] iCost cannot be checked: TECH_HZ_ROYAL_MANUFACTORIES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_CAPSTONE_JEWEL] iCost cannot be checked: TECH_HZ_ROYAL_MANUFACTORIES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_SYNTHETIC_RUBY_WORKS] iCost cannot be checked: TECH_HZ_SYNTHETIC_GEMS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_DIAMOND_PRESS_WORKS] iCost cannot be checked: TECH_HZ_DIAMOND_SYNTHESIS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+
+== RO\Modules\Horizons\Horizons_RO_CIV4BuildingInfos.xml
+  ERROR [BUILDING_HZ_HARBOR_MOLE] iCost cannot be checked: TECH_HZ_ARTIFICIAL_HARBORS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_COTHON_OF_CARTHAGE] iCost cannot be checked: TECH_HZ_ARTIFICIAL_HARBORS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_BONDED_WAREHOUSE] iCost cannot be checked: TECH_HZ_FREE_PORTS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_PORTO_MEDICEO] iCost cannot be checked: TECH_HZ_FREE_PORTS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_WET_DOCK] iCost cannot be checked: TECH_HZ_ENCLOSED_DOCKS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_CAPSTONE_HARBOR] iCost cannot be checked: TECH_HZ_ENCLOSED_DOCKS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_DREDGE_YARD] iCost cannot be checked: TECH_HZ_FREE_PORTS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_STORM_SURGE_BARRIER] iCost cannot be checked: TECH_HZ_COASTAL_ENGINEERING has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_AFSLUITDIJK] iCost cannot be checked: TECH_HZ_COASTAL_ENGINEERING has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_OFFSHORE_LAUNCH_PAD] iCost cannot be checked: TECH_HZ_OCEAN_LAUNCH_PLATFORMS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_SAN_MARCO_PLATFORM] iCost cannot be checked: TECH_HZ_OCEAN_LAUNCH_PLATFORMS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+
+== RP\Modules\Horizons\Horizons_RP_CIV4BuildingInfos.xml
+  ERROR [BUILDING_HZ_FIRE_DRUG_WORKSHOP] iCost cannot be checked: TECH_HZ_FIRE_LANCES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_BORING_MILL] iCost cannot be checked: TECH_HZ_CANNON_FOUNDING has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_TSAR_CANNON] iCost cannot be checked: TECH_HZ_CANNON_FOUNDING has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_GUNNERY_SCHOOL] iCost cannot be checked: TECH_HZ_GUNNERY has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_ROYAL_ARTILLERY_COLLEGE] iCost cannot be checked: TECH_HZ_GUNNERY has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_ROCKET_MANUFACTORY] iCost cannot be checked: TECH_HZ_WAR_ROCKETS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_SRIRANGAPATNA_FORT] iCost cannot be checked: TECH_HZ_WAR_ROCKETS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_CAPSTONE_POWDER] iCost cannot be checked: TECH_HZ_WAR_ROCKETS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_CARTRIDGE_WORKS] iCost cannot be checked: TECH_HZ_PERCUSSION_IGNITION has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_ROYAL_SMALL_ARMS_FACTORY] iCost cannot be checked: TECH_HZ_PERCUSSION_IGNITION has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_PROPELLANT_CASTING_PLANT] iCost cannot be checked: TECH_HZ_SOLID_PROPELLANTS has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+
+== RW\Modules\Horizons\Horizons_RW_CIV4BuildingInfos.xml
+  ERROR [BUILDING_HZ_HALL_OF_STRATEGISTS] iCost cannot be checked: TECH_HZ_MILITARY_TREATISES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_CAMPUS_MARTIUS] iCost cannot be checked: TECH_HZ_MILITARY_TREATISES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_CONDOTTA_OFFICE] iCost cannot be checked: TECH_HZ_FREE_COMPANIES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_GATTAMELATA] iCost cannot be checked: TECH_HZ_FREE_COMPANIES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_PIKE_YARD] iCost cannot be checked: TECH_HZ_PIKE_SQUARES has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_DRILL_GROUND] iCost cannot be checked: TECH_HZ_MILITARY_DRILL has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_DUYTSCHE_MATHEMATIQUE] iCost cannot be checked: TECH_HZ_MILITARY_DRILL has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_KRIEGSSPIEL_ROOM] iCost cannot be checked: TECH_HZ_GENERAL_STAFF has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_CAPSTONE_SWORD] iCost cannot be checked: TECH_HZ_GENERAL_STAFF has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_ARMY_GROUP_HQ] iCost cannot be checked: TECH_HZ_GENERAL_STAFF has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_FRUNZE_ACADEMY] iCost cannot be checked: TECH_HZ_GENERAL_STAFF has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+  ERROR [BUILDING_HZ_JOINT_OPERATIONS_CENTRE] iCost cannot be checked: TECH_HZ_NETWORK_CENTRIC_WARFARE has no row in content/r7/cost_columns.tsv (the live grid column is never used for costs; add the technology with tools/build_cost_columns.py)
+
+---- summary ----
+files: 30  (BuildingInfo x11, TEXT x11, UnitArtInfo x4, UnitInfo x4)
+new buildings: 201 (WW 124, NW 26, regular 51); events: 0; triggers: 0; text keys: 791
+other staged batches read for cross-batch references: 273 (202 Types, 20615 text keys)
+round 11: judged against the installed game (R11-BASE, hz_refs_r11_installed.json); 202 round-11 technologies (TECH_PLAN_R11.tsv); batches PA PB PC PF PG RE RH RJ RO RP RW; cut-off live column 24; 24 rules (validate_r11.py --rules)
+round 11 note: R11-REINST 1008 Types / text keys are defined by the INSTALLED copy of the same file (this batch as installed) - not counted as clashes
+round 11 note: TECH_HZ_MILITARY_TREATISES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FREE_COMPANIES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PIKE_SQUARES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MILITARY_DRILL of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GENERAL_STAFF of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_NETWORK_CENTRIC_WARFARE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SPACEPOWER_DOCTRINE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FIRE_LANCES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CANNON_FOUNDING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GUNNERY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_WAR_ROCKETS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PERCUSSION_IGNITION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SOLID_PROPELLANTS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_EXPLOSIVE_EXCAVATION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PASTORAL_NOMADISM of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CAMEL_SADDLES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_RIDING_ACADEMIES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_VETERINARY_SCHOOLS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_RANCHING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_LIVESTOCK_GENOMICS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_LEGGED_ROBOTS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_COURT_CEREMONIAL of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CORONATION_RITES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ORDERS_OF_KNIGHTHOOD of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_COURT_SOCIETY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_NATIONAL_SYMBOLS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SELF_DETERMINATION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DIGITAL_STATEHOOD of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MIXED_CONSTITUTION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_THING_ASSEMBLIES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PAMPHLETEERING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_POLITICAL_PARTIES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MASS_PETITIONS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_OPINION_POLLING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CITIZENS_ASSEMBLIES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_INTERGENERATIONAL_REPRESENTATION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DAUGHTER_COLONIES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FRONTIER_SETTLEMENT of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DIASPORAS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FOUNDER_POPULATIONS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GUEST_WORK of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_COLLEGIA of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ARSENAL_PRODUCTION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PUTTING_OUT_SYSTEM of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FACTORY_SYSTEM of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SCIENTIFIC_MANAGEMENT of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_OCCUPATIONAL_SAFETY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_TELEROBOTICS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MARKET_WARDENS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_TRADE_FAIRS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DEPARTMENT_STORES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MAIL_ORDER of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CONSUMER_PROTECTION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ELECTRONIC_COMMERCE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PERSONAL_FABRICATION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MERCHANT_COURIERS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PUBLIC_POST of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_POSTAL_REFORM of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_OPERATIONS_RESEARCH of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SUPPLY_CHAINS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ORBITAL_REFUELING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GOLDSMITHING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ENAMELLING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GEM_CUTTING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ROYAL_MANUFACTORIES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SYNTHETIC_GEMS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DIAMOND_SYNTHESIS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MICROGRAVITY_CRYSTAL_GROWTH of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PORCELAIN_MAKING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PLATE_GLASS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_OPTICAL_GLASS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GLASS_FIBER of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_TECHNICAL_CERAMICS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_THERMAL_PROTECTION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_REGOLITH_GLASS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ARTIFICIAL_HARBORS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FREE_PORTS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ENCLOSED_DOCKS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_COASTAL_ENGINEERING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_OCEAN_LAUNCH_PLATFORMS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_LUNAR_LANDING_FIELDS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MIDWIFERY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FOUNDLING_HOSPITALS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_OBSTETRICS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CHILD_PROTECTION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FAMILY_PLANNING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GERONTOLOGY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SPACEBORN_CHILDHOOD of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ALMSGIVING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PIOUS_ENDOWMENTS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_POOR_RELIEF of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MUTUAL_AID of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PHILANTHROPY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_WELFARE_STATE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_LIFE_SUPPORT_RIGHTS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CATACOMB_BURIAL of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MAUSOLEA of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PARISH_REGISTERS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GARDEN_CEMETERIES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ANCIENT_DNA of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DIGITAL_AFTERLIFE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_NEW_YEAR_FESTIVALS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CIVIC_FESTIVALS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CARNIVAL_SEASON of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PLEASURE_GARDENS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_WORLD_EXHIBITIONS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MEGA_EVENTS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_STATION_FESTIVALS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_LEXICOGRAPHY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_STANDARD_LANGUAGES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SIGN_LANGUAGES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DECIPHERMENT of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CONSTRUCTED_LANGUAGES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MACHINE_TRANSLATION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_COLONY_DIALECTS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PLANNED_TOWNS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_BOULEVARD_PLANNING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GARDEN_CITIES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_NEW_TOWNS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SLUM_UPGRADING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ARCOLOGY_THEORY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SPACE_SETTLEMENT_DESIGN of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FISH_SALTING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_HERRING_FISHERY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SALT_COD_TRADE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FISH_HATCHERIES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FISHERIES_SCIENCE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FISHERIES_MANAGEMENT of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_HABITAT_AQUACULTURE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_STAR_CATALOGUES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_NAKED_EYE_OBSERVATORIES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CELESTIAL_MECHANICS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ASTROPHOTOGRAPHY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_HELIOPHYSICS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SPACE_TELESCOPES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MULTI_MESSENGER_ASTRONOMY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_HYPERTELESCOPES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CELL_THEORY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_NATURAL_SELECTION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MENDELIAN_INHERITANCE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DNA_SEQUENCING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GENOME_EDITING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GENE_DRIVES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_EXTREMOPHILE_ENGINEERING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_AUTOMATA of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_INGENIOUS_DEVICES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PROGRAMMABLE_AUTOMATA of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FEEDBACK_CONTROL of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_NUMERICAL_CONTROL of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MICROELECTROMECHANICAL_SYSTEMS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SELF_REPAIRING_MACHINES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CAMERA_OBSCURA of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MAGIC_LANTERN of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DOCUMENTARY_FILM of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_VIDEOTAPE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_OVERVIEW_IMAGERY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DIGITAL_IMAGING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_VOLUMETRIC_CAPTURE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PRESSURE_PHYSIOLOGY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_POLAR_EXPLORATION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_STRATOSPHERIC_BALLOONING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_BATHYSCAPHES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ANALOG_MISSIONS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_STREET_LIGHTING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_LIGHTHOUSE_OPTICS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ARC_LIGHTING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GAS_DISCHARGE_LAMPS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_LASER_MACHINING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SOLID_STATE_LIGHTING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ORBITAL_REFLECTORS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ARTIFICIAL_COLD of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ICE_TRADE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GAS_LIQUEFACTION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_CRYOPRESERVATION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_LASER_COOLING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_AIR_PRESSURE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_STATISTICAL_MECHANICS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FIELD_THEORY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SOLID_STATE_PHYSICS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PARTICLE_PHYSICS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_QUANTUM_ENTANGLEMENT of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DARK_MATTER_SEARCHES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PRICE_THEORY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_POLITICAL_ARITHMETIC of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MARGINALISM of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_NATIONAL_ACCOUNTS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GAME_THEORY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MECHANISM_DESIGN of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_NATURAL_CAPITAL_ACCOUNTS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_GYMNASIA of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_BARBERING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DENTISTRY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PHYSICAL_CULTURE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PLASTIC_SURGERY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_MICROGRAVITY_FITNESS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DIVING_BELL of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_HELMET_DIVING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SUBMARINE_CABLES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SATURATION_DIVING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_OFFSHORE_ENGINEERING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_UNDERWATER_HABITATS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_EXTRATERRESTRIAL_SUBMERSIBLES of the round-11 plan is already a technology of the installed game
+round 11 note: the installed Horizons module is newer than hz_refs_r11_installed.json: run python tools\build_refs_r11.py
+round 11 note: R11-SPACE BUILDING_HZ_REGOLITH_HAULER_DEPOT lists the named world(s) LUNAR, MARTIAN (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_SINTERED_LANDING_PAD lists the named world(s) LUNAR (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: R11-SPACE BUILDING_HZ_LUNAR_EXCAVATION_WORKS lists the named world(s) LUNAR (R9-M2 of round 9; allowed in round 11 by DECISIONS_R11 10 where the thing belongs to that world)
+round 11 note: the installed Horizons module is newer than hz_refs_r9_installed.json: run python build_refs_r9.py
+part A: ERRORS 74, WARNINGS 1
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements staged - R11-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+ERRORS: 74  WARNINGS: 1

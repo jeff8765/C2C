@@ -1,0 +1,89 @@
+PASS  Z1 importing HzVoyagesScreen makes no engine call (nothing runs while the tab is closed)
+PASS  A0 1024x768: 0 ships - 12 stars, no ship dot, the empty-ledger text, no fault
+PASS  A1 1024x768: 1 own ship under way - one row, one dot, 40 percent, next word in 16 turns, nothing given yet
+PASS  A12 1024x768: 12 ships - twelve rows, twelve dots, no label forced onto another, every cell inside its column, no widget off the page
+PASS  A0 1600x900: 0 ships - 12 stars, no ship dot, the empty-ledger text, no fault
+PASS  A1 1600x900: 1 own ship under way - one row, one dot, 40 percent, next word in 16 turns, nothing given yet
+PASS  A12 1600x900: 12 ships - twelve rows, twelve dots, no label forced onto another, every cell inside its column, no widget off the page
+PASS  A0 1920x1080: 0 ships - 12 stars, no ship dot, the empty-ledger text, no fault
+PASS  A1 1920x1080: 1 own ship under way - one row, one dot, 40 percent, next word in 16 turns, nothing given yet
+PASS  A12 1920x1080: 12 ships - twelve rows, twelve dots, no label forced onto another, every cell inside its column, no widget off the page
+PASS  A0 1366x768: 0 ships - 12 stars, no ship dot, the empty-ledger text, no fault
+PASS  A1 1366x768: 1 own ship under way - one row, one dot, 40 percent, next word in 16 turns, nothing given yet
+PASS  A12 1366x768: 12 ships - twelve rows, twelve dots, no label forced onto another, every cell inside its column, no widget off the page
+PASS  A0 2560x1440: 0 ships - 12 stars, no ship dot, the empty-ledger text, no fault
+PASS  A1 2560x1440: 1 own ship under way - one row, one dot, 40 percent, next word in 16 turns, nothing given yet
+PASS  A12 2560x1440: 12 ships - twelve rows, twelve dots, no label forced onto another, every cell inside its column, no widget off the page
+PASS  B1 unmet owner: 'an unknown power', no adjective of that civilization anywhere on the page, no stage name, no next word, nothing given, grey
+PASS  B2 unmet owner whose colony reached stage 4: the stage stays unheard ('no word reaches us'), arrival only expected ('?')
+PASS  B3 orphan (owner destroyed, met): owner '(gone)' in grey, stage still announced (world news; stage 4 by now), no next word
+PASS  B4 orphan of a reused slot: the OLD civilization's adjective (not the new one in that slot)
+PASS  B5 own ship arriving after the game's last turn: arrival 'after the game's end' (cut to its column), next word too
+PASS  B6 own colony at stage 4: confirmed year (no '?'), 'Daughter world', 'all four heard', the stage-4 marker as the gift (a pedia link to that building)
+PASS  B7 own colony at stage 2: 'Foothold', next word in 11 turns, the foothold marker
+PASS  B8 met rival at stage 1: its adjective in its colour, confirmed arrival, 'Landfall', no next word, nothing given
+PASS  B9 a black player colour is lightened for its text: a grey of contrast >= 4.5 on the panel (patch 15.1: by contrast, [u'140', u'140', u'140'])
+PASS  B10 own ship launched 5 turns ago (30-turn voyage): 'under way 16%', arrival expected ('?')
+PASS  B11 the chart: rings, rim, Sun, 12 stars, 12 ship lines and dots drawn as lines on one canvas (count 295)
+PASS  B12 TRAPPIST-1 sits on the rim with its distance written
+PASS  B13 the stars' own-ship labels are gold, the others light
+PASS  B14 no text key missing and none called with the wrong arguments
+PASS  C1 a click on an own row opens its card: the star's facts, light time, the voyage, both stage texts so far with their years, the next word
+PASS  C2 a second click on the same row closes the card (summary again)
+PASS  C3 a click on a star of an unknown power's ship: facts and 'an unknown power', nothing of its stage
+PASS  C4 card of the own ship that arrives after the end: the year and 'after the game's last turn'
+PASS  C5 card of an orphan ship: the owner's adjective, the last word heard, the orphan line
+PASS  C6 [Close] closes the card
+PASS  C7 a name that is not this page's is left to HzHistory (False, nothing drawn)
+PASS  C8 a row index from an older drawing that no longer exists is ignored (page redrawn, no card)
+PASS  C9 1024x768: the card of an own ship drawn beside the twelve rows, no fault
+PASS  C9 1600x900: the card of an own ship drawn beside the twelve rows, no fault
+PASS  C9 1920x1080: the card of an own ship drawn beside the twelve rows, no fault
+PASS  C9 1366x768: the card of an own ship drawn beside the twelve rows, no fault
+PASS  C9 2560x1440: the card of an own ship drawn beside the twelve rows, no fault
+PASS  C10 redrawing deletes every widget of the old page (only the new page's names remain)
+PASS  D1 no ledger in the save yet (round 15 just installed): the empty text, chart without ships, no error
+PASS  D2 a damaged ledger (LV's _peek refuses it): the empty text, no error, nothing written to the record
+PASS  D3 drawing never writes the ledger
+PASS  D4 the ledger call raises: the 'cannot be read' text, the failure logged ONCE
+PASS  D5 ... drawn again: not logged a second time
+PASS  D6 the ledger answers something that is not a list: the 'cannot be read' text
+PASS  D7 fourteen rows (cannot happen in a normal game): twelve drawn and 'and 2 more'
+PASS  D8 module HzVoyages absent: the 'not installed' notice, no error, no fault
+PASS  D9 ... the popup text says the same
+PASS  D10 the player-colour call fails: the page still draws all twelve rows (owner colours fall back)
+PASS  D11 a screen call fails inside the page: logged once, the 'could not be drawn' notice instead, the History screen goes on
+PASS  D12 the chart plate: drawn from its art define when present; without the define (ERROR answer) a plain canvas
+PASS  E1 with HzHistory.registerTab: tab code 3 'HzHistTabVoyages' labelled 'Voyages' with this module's page and input; no hot key; no engine call but the label's text
+PASS  E2 HzHistory without the registry (round 13's patch missing): Alt Ctrl V bound to the popup
+PASS  E3 HzHistory absent: Alt Ctrl V bound as well
+PASS  E4 Alt Ctrl V: one popup, launched immediately, a line per ship with the same cells as the table (unknown power, after the end, stages)
+PASS  E5 popup with no ledger: the empty text
+PASS  F1 HzVoyages' BUG class (batch LV) imports this module and registers the Voyages tab (code 3) once
+PASS  G1 the module's star table equals the fetched coordinates (12 stars)
+PASS  G2 the star keys are LV's twelve ship keys
+PASS  G3 directions: Alpha Centauri (14h40) lower right of the Sun at 4.37 / 17.5 of the radius; Tau Ceti (1h44) upper left; TRAPPIST-1 on the rim
+PASS  P1 project not completed (or not in the XML): the card is as before (no Atlas lines, no planet), labels without counts, no error
+PASS  P2 project completed by the viewer's team: the own Alpha Centauri card lists Proxima d, b (confirmed), Proxima c (a disputed signal, candidate) and Alpha Centauri Ab (candidate); nothing refuted (no Bb)
+PASS  P3 the planets are facts about the star: shown on an unknown power's card (Teegarden's Star, still nothing of its owner), a met rival's (Epsilon Eridani) and an orphan's (Luyten's Star: 2 confirmed, 2 candidates)
+PASS  P4 a star without planets says so plainly: Tau Ceti its own line (candidates proposed, none named), a star with an empty list 'No planet ... was known', a star the Atlas lacks 'no entry'
+PASS  P5 with the Atlas the star labels add the count of confirmed planets where it fits (per size [5, 10, 10, 5, 11]), each count right, Tau Ceti without one, no label on another or off the canvas, no fault
+PASS  P6 a planet name of 40 characters at 1024 x 768: its line drawn whole (80 characters), estimated 518 px inside the card's 614 px (one line, no wrap), no fault
+PASS  P7 with the Atlas every clickable widget name is still free of digits (24 star labels opened their cards by the exe-cut name)
+PASS  P8 the project is asked only while the tab is drawn: one getProjectCount per drawing (1, then 2 after a click)
+PASS  P9 a failing project call: the page and card drawn as without the Atlas, logged once, no 'could not be drawn' notice
+PASS  Q1 F2 a label with the Atlas count touches its own star (within 8 px of it, 41 such labels at 5 sizes); a plain label stays within five lines of its star, with and without the Atlas
+PASS  Q2 F2 at 1024 x 768 with the Atlas: Alpha Centauri and Wolf 1061 (V12: far from their stars) are beside them, with or without the count: ((False, 7), (False, 7))
+PASS  Q3 F3 twelve ships of the test world at 1920, 1024, 1366 and 2560 px (needed / table width {1920: (1289, 1096), 1024: (963, 992), 1366: (963, 1334), 2560: (1289, 1480)}): a cell is cut only in a column narrower than its text needs, and only when the whole table lacks the room; every cell inside its column
+PASS  Q3b F3 the texts of picture V13 (1920 x 1080, cut there: 'Teegarden's Star, 12.5.', 'Daughter World of .') and at 1024 x 768 ('Daughter World of Alpha.'): all whole now {1920: [], 1024: []}
+PASS  Q4 F3 _fit keeps a text that fits whole and never leaves a space before the cut's dot: (u'Alpha Centauri Daughter World', u'Daughter World of.')
+PASS  Q5 F4 Rome's purple 114/0/124 (old rule: r + g + b = 0.93, not lightened, contrast 1.6): the owner text '<color=177,115,183>' has contrast 4.7 on the panel and keeps its hue (295 -> 294 degrees)
+PASS  Q6 F4 its line and dot take colour 6 (magenta, contrast 5.9 on the plate, hue 300) instead of the purple (contrast 1.8); a bright colour keeps its own (player 0: 100)
+PASS  Q7 F4 the page with the purple owner draws without fault, the scan of colour infos cached (one per colour)
+PASS  N1 the page checker catches a duplicate widget, one off the screen, one not registered through scr.add, a cell wider than its column and two overlapping chart labels
+PASS  N2 the overlap check had something to check: 33 chart boxes (Sun, its label, 4 hours, 3 rings, 12 stars, 12 labels)
+interpreter: Python 2.4.1
+RESULT: 84 checks, 0 failed
+
+--- stderr of the modules (first 40 lines) ---
+HzVoyagesScreen: the Atlas project failed (ValueError: fake failure in getProjectCount) - a plain notice is drawn; not logged again

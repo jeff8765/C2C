@@ -1,0 +1,14 @@
+rebuilt16-rc2 recipe (2026-12-05, engineer r13-rivals): rebuilt15b + the rivals patch R1-R3, rc2 version (ENGINE_BUILD_R16.md section 9)
+changes against rc1: R3 lends a city defender to a settler only if its city can spare it (CvContractBroker::findBestUnit: not in danger,
+       another defender stays, AI_isDefended / military happiness with the units already promised); R2 never leaves with a city's last
+       defender, retreats to a city when outside with no site, logs once per unit and state; R3 logs once per unit and type; R1 needs a
+       site reachable from the city (generatePathForHypotheticalUnit, MOVE_SAFE_TERRITORY) and logs tenders correctly
+base: C:/Users/jeffr/HorizonsStore/engine/c2cbuild15/Sources (read-only rebuilt15b source, DLL sha1 6e189f3f0a7f)
+then: python apply_patches16rivals.py --src=<copy>/Sources   (copies in scripts/, with r16patch.py and build16.sh)
+proof: fresh copy of c2cbuild15/Sources + the script = c2cbuild16/Sources: 857 files, 0 differing (3 files changed: CvCityAI.cpp,
+       CvUnitAI.cpp, CvContractBroker.cpp; +336 / -1 lines)
+build: bash build16.sh 16rc2 in C:/Users/jeffr/HorizonsStore/engine/c2cbuild16, 15:31:27-16:04:36 (incremental: Unity3.obj = CvCityAI +
+       CvContractBroker, Unity15.obj = CvUnitAI), exit=0, no compiler warning, LNK4089 as rebuilt15b
+interface: engine/pecompare.py vs rebuilt15b -> exports 1302 = 1302, "compatible at the interface level"
+save format: unchanged; no header, XML tag or Python API change
+result: sha1.txt. NOT installed (in use: rebuilt15b).

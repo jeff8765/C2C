@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, round 11, batch RH: unit art defines. Every model, animation and shadow is a live one; new are the Type, the Button and (where given) the scale -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- Cattle Drive Outfit: clone of ART_DEF_UNIT_GAUCHO_CAVALRY (model Art/unique/Gaucho/Gaucho_Cavalry/MountedBandeirantes.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_CATTLE_DRIVE_OUTFIT</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_cattle_drive_outfit.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<bActAsLand>0</bActAsLand>
+			<bActAsAir>0</bActAsAir>
+			<NIF>Art/unique/Gaucho/Gaucho_Cavalry/MountedBandeirantes.nif</NIF>
+			<KFM>Art/Units/Cuirassier/Cuirassier.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>HorseBip Spine1</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bActAsRanged>0</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Robot Mule: clone of ART_DEF_UNIT_HZ_QUADRUPED_SCOUT (model Art/Units/scifi/scout_droid/Mech.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_ROBOT_MULE</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_robot_mule.dds</Button>
+			<fScale>0.6</fScale>
+			<fInterfaceScale>0.6</fInterfaceScale>
+			<NIF>Art/Units/scifi/scout_droid/Mech.nif</NIF>
+			<KFM>Art/Units/scifi/scout_droid/Mech.kfm</KFM>
+			<SHADERNIF>Art/Units/scifi/scout_droid/Mech_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_MECH_SERVO</SelectionSound>
+			<ActionSound>AS3D_UN_MECH_SERVO</ActionSound>
+		</UnitArtInfo>
+		<!-- Lava-Tube Walker: clone of ART_DEF_UNIT_HZ_QUADRUPED_SCOUT (model Art/Units/scifi/scout_droid/Mech.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_LAVA_TUBE_WALKER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_lava_tube_walker.dds</Button>
+			<fScale>0.5</fScale>
+			<fInterfaceScale>0.6</fInterfaceScale>
+			<NIF>Art/Units/scifi/scout_droid/Mech.nif</NIF>
+			<KFM>Art/Units/scifi/scout_droid/Mech.kfm</KFM>
+			<SHADERNIF>Art/Units/scifi/scout_droid/Mech_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_MECH_SERVO</SelectionSound>
+			<ActionSound>AS3D_UN_MECH_SERVO</ActionSound>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

@@ -1,0 +1,25 @@
+round 16 pictures (rendered = master in art\prod; scene = scene function written, not rendered; alias = made at pack time from its target)
+
+SW  (no art_SW.tsv yet)
+
+SU  (no art_SU.tsv yet)
+
+ST  7 ids
+  icon       7 | rendered 0 | scene not rendered 7 | missing 0 | aliases ready 0, waiting 0
+           scene, not rendered: hz_sw_first_field, hz_sw_stage, hz_sw_beam_research, hz_sw_beam_industry, hz_sw_receiver, hz_sw_beam_mirror, hz_sw_feedstock
+
+MF  5 ids
+  icon       5 | rendered 0 | scene not rendered 5 | missing 0 | aliases ready 0, waiting 0
+           scene, not rendered: hz_sw_collector_cohort, hz_sw_feat_berth, hz_sw_feat_field, hz_sw_feat_veil, hz_sw_feat_quarry
+
+DY  1 ids
+  icon       1 | rendered 0 | scene not rendered 1 | missing 0 | aliases ready 0, waiting 0
+           scene, not rendered: hz_sw_keystone
+
+SF  6 ids
+  event      6 | rendered 0 | scene not rendered 6 | missing 0 | aliases ready 0, waiting 0
+           scene, not rendered: hz_sw_ev_fields, hz_sw_ev_quarry, hz_sw_ev_glitter, hz_sw_ev_rings, hz_sw_ev_beam, hz_sw_ev_mirrors
+
+Painters: put scenes in art/icons_rd_<name>.py (ICONS = {id: function}); render one id with
+    PAINT_MODE=<icon|splash|event|portrait|flag> python build_art.py render <id>
+and look at prod/<mode>/<id>.png (or python r2_sheet.py <mode> <id> out\<sheet>.png).

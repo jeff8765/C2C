@@ -1,0 +1,5 @@
+do(hideGP)
+tabTimed("tabclick")
+w = tabWidgets()
+say("WIDGETS %s" % [(k, w[k][0], w[k][1]) for k in sorted(w.keys()) if k.startswith("HzSwDial") and (k.endswith("Up") or k.endswith("Down"))])
+say("DIAL %s mk %s; %s" % (HzSunward._peek()["p"][0]["d"], HzSunward._peek()["p"][0]["mk"], ship15()))

@@ -1,0 +1,32 @@
+# Fact check raw (part 1)
+
+1. CONFIRMED - Cedrus libani - "most common at about 1,300-3,000 m" in Lebanon and Turkey; var. libani native to Lebanon, western Syria, south-central Turkey (also found down to 500 m in Turkey).
+2. CONFIRMED - Khufu ship - "Created around 2500 BC"; found 1954 (Kamal el-Mallakh); mainly Lebanon cedar.
+3. CONFIRMED - Bitumen - Sumerians used it as "mortar between bricks and stones", waterproofing; Herodotus: hot bitumen used as mortar in Babylon's walls. (Is/Hit and "baked" bricks not seen in the part fetched.)
+4. CONFIRMED - Bitumen - Romans called the Dead Sea "Palus Asphaltites" (Asphalt Lake). (Page says Romans/Latin; Greek not seen.)
+5. CONFIRMED - Bitumen - refined rock asphalt "was used to waterproof the Great Bath in Mohenjo-daro".
+6. CONFIRMED - Pitch Lake - "During his 1595 expedition... Raleigh used the lake's asphalt to seal his ship's seams."
+7. PARTLY WRONG - Cardamom - "currently the third most expensive spice" after saffron and vanilla (OK); native to Indian subcontinent/Indonesia, India to Malaysia (OK); Guatemala is NOT largest now: 2022 India 41,000 t, Indonesia 40,565 t, Guatemala 36,407 t third (Guatemala led from 1979-80 earlier); introduced "before World War I by the German coffee planter Oscar Majus Kloeffer" (no exact year on page).
+8. CONFIRMED - Wiktionary garble - "from Medieval Latin garbellare (or similar Italian word), ultimately from Arabic gharbala (to sift)"; obsolete sense: sift spices.
+9. NOT ON PAGE - Worshipful Company of Grocers - no mention of garbler; page only says Company maintained purity standards for spices.
+10. PARTLY WRONG - Vitellaria - "dry savannah belt from Senegal in the west to Sudan and South Sudan in the east" (Uganda is only one of 19 countries, not the limit); "first fruit when it is 10 to 15 years old"; full production 20-30 years.
+11. NOT ON PAGE - Shea butter - no Ibn Battuta or Mungo Park; only "testa found at Saouga... evidence of production by the 14th century".
+12. PARTLY CONFIRMED - Alfalfa - Pliny: introduced to Greece around 490 BC when "the Persians invaded Greek territory", "Median grass"; name via Spanish from Arabic dialect. Herba medica not seen on page.
+13. NOT ON PAGE - Alfalfa - no Zhang Qian, Emperor Wu, Ferghana, Sima Qian or herba medica found in the ~120k chars read (last ~36k unread).
+14. PARTLY CONFIRMED - Monetaria moneta / Shell money - "found widely in Indo-Pacific tropical waters"; Maldives "provided the main source of cowrie shells". Ibn Battuta/Bengal rice NOT ON PAGE (Shell money: 30,000 rupees annual Bengal import, early 19th c.).
+15. PARTLY CONFIRMED - Shell money - used in China "over three thousand years"; British West Africa tax payments to early 20th c., use "persisted until the 1960s"; "Between 1500 and 1875 at least 30 billion cowries were imported to the Bight of Benin". (Monetaria page says late 19th c.)
+16. CONFIRMED - Shell money - radical 貝 "originated as a pictograph of a cowrie shell", in 買 (buy), 財 (wealth).
+17. PARTLY WRONG - Kipper / Great Yarmouth - Kipper page: Seahouses named as a possible origin; John Woodger and 1843 NOT ON PAGE; Great Yarmouth page has no red herring or herring fair; "hard-smoked" not on page. Kipper page says Thomas Nashe 1599 wrote of Lothingland (Yarmouth area) fisherman discovering herring smoking.
+18. PARTLY CONFIRMED - Atlantic herring - "one of the most abundant fish species in the world" [citation needed]; Scania market only a link; Skanor/Falsterbo/Hanseatic League and gutting/salting at sea NOT ON PAGE.
+19. PARTLY WRONG - Tamarind - "indigenous to tropical Africa"; Arabic tamr hindi "Indian date"; 16th c. Spanish and Portuguese introduced to Mexico/Central America; Mexican tamarind candies (Pulparindo) but NO Mexican drink on page; timber hard, dark red heartwood.
+20. PARTLY CONFIRMED - Lignum vitae - Caribbean/northern South America; "densest wood traded, sinks in water"; exported to Europe since 16th c.; sheaves, mallets, lawn bowls, propeller-shaft bearings; CITES Appendix II. NOT ON PAGE (summary): syphilis resin use; "self-lubricating" stated only re Harrison's clocks.
+21. CONFIRMED - Lignum vitae - "John Harrison used it in his clocks because it is self-lubricating".
+22. PARTLY CONFIRMED - Portsmouth Block Mills - first machines installed January 1803; Marc Brunel designed (patent), Maudslay made machines (engaged by Bentham); sheaves cut from lignum vitae trunk; blocks for Royal Navy implied; 10 men = 110 craftsmen.
+23. CONFIRMED (details differ) - Makassan contact - fleets from "at least about 1720" (earliest recorded 1751, some propose 1640); South Australia stopped licences July 1906, last perahu left Arnhem Land 1907; Flinders met fleet 1803 (captain Pobasso); trepang boiled, dried, smoked; Yolngu traded. Sulawesi/Chinese market not in the excerpt.
+24. CONFIRMED - Vega Archipelago - UNESCO World Heritage Site 2004; "eider houses (built for eider ducks to nest)".
+25. PARTLY WRONG - Common eider - harvesting "after the ducklings leave the nest" confirmed; Iceland supplying most of world eiderdown NOT ON PAGE.
+26. PARTLY WRONG - Sisal - native southern Mexico, named for Sisal, Yucatan: confirmed; Brazil largest producer (86,061 t 2020), Tanzania second (36,379 t): confirmed; 1893 German East Africa NOT ON PAGE (only botanist Hindorf mentioned); Tanganyika leading producer NOT on page; twine and rope confirmed, sacks not mentioned.
+27. PARTLY WRONG - Carnauba wax - Copernicia prunifera, NE Brazil, leaves dried and beaten, "Among the hardest of natural waxes", car/shoe/floor polish, sweets coating (E903); candles and "tree of life" NOT ON PAGE (page nickname: "Queen of Waxes"); Ceara/Piaui/RN states and pills not on page.
+28. PARTLY CONFIRMED - Monazite - reddish-brown phosphate of rare earths, thorium ore; placer/beach sands; only significant lanthanide source until bastnasite displaced it in 1960s; radioactive; thorium for Welsbach mantles; Brazil mentioned; Kerala/Travancore NOT ON PAGE (just "India"); Australia Pilbara mentioned.
+29. PARTLY WRONG - Gas mantle - "In 1891 he perfected a mixture of 99% thorium dioxide and 1% cerium dioxide"; commercial introduction 1892 (not 1890-91 as claim); electric-bulb competition not stated (page: important for street lighting until early 1900s).
+30. NOT ON PAGE - Palermo Stone - no ships, cedar or meru wood; page gives no Sneferu entries (claim is true of the stone's Sneferu entry per general knowledge, but unverified here).

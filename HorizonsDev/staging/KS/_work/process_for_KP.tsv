@@ -1,0 +1,151 @@
+kind	body	stage	key	value	note
+change	all	-	V2_2026-12-01	second pass: columns unchanged; NEW rows global RATE_FROM_PLOTS and N_COUNT, stage TARGET_TURNS and MIN_MILLI; stage BASE_MILLI is now a Giant reference only; NEW accelerator M1 +25 PROJECT_HZ_DARK_POLAR_CAPS; global ACCUMULATE stores N under a second key KS_TERRAFORM_N	rows of kind "change" carry no rule; skip them
+global	all	-	RUN	once per game turn from onBeginGameTurn, after every player's turn of the previous round; never from a unit or build event	
+global	all	-	SPEED	rate per turn = base_milli x min(CAP, 100 + sum of active bonus percents) / 100 x 600 / GC.getGameSpeedInfo(GAME.getGameSpeedType()).getSpeedPercent(), integer arithmetic (floor) in thousandths of a plot	Snail 600 = the base (live CIV4GameSpeedInfo.xml); Normal 100 = 6 x; Eternity 1000 = 0.6 x
+global	all	-	CAP	250	the multiplier cap in percent (x 2.5)
+global	all	-	RATE_FROM_PLOTS	base_milli of a stage (used in row SPEED) = max(MIN_MILLI of the stage, 1000 x N // TARGET_TURNS of the stage); N = the count of row N_COUNT. BASE_MILLI rows are the Giant reference values only (what this rule gives for about 75 / 80 / 65 plots) and are NOT used	second pass (decision of 2026-12-01 evening): the pace no longer depends on the map size
+global	all	-	N_COUNT	N = the number of body plots whose terrain is in the stage's FROM_TERRAINS, that are not city plots, and whose feature is NONE or one of the body's own stage features - counted once, on the turn the stage first becomes active, in the running game; then fixed	state: SdToolKit.sdSetGlobal("Horizons", "KS_TERRAFORM_N", {stage id: N}) - a key of its own beside KS_TERRAFORM; a stage active without a stored N (an older state) counts N at once
+global	all	-	ACCUMULATE	per (body, stage) an integer accumulator acc (thousandths): acc += rate each turn while the stage is active; then while acc >= 1000 and a candidate exists and the turn budget allows: convert one plot, acc -= 1000	state in SdToolKit.sdSetGlobal("Horizons", "KS_TERRAFORM", {stage id: acc}) and the N of row N_COUNT under "KS_TERRAFORM_N"; activity is re-derived every turn
+global	all	-	ACC_LIMIT	acc = min(acc, 3000 + 2 x rate) after the conversions; with NO candidate left: acc = min(acc, 1000)	no banking: a stage that waits for plots does not burst later
+global	all	-	BUDGET	at most 40 feature changes and 15 terrain changes per game turn over all bodies (round-12 budget 50 / 20, ENGINE_MAP_EARTHAI 1.6); what is left over stays in the accumulators	
+global	all	-	ORDER_OF_WORK	bodies Mars, Moon, Venus; inside a body the LATER stage first (3, 2, 1) and the housekeeping (row HOUSEKEEP) before stage 1; a plot changed this turn is not touched again this turn	so a plot advances at most one stage per turn
+global	all	-	ACTIVE_STAGE	a stage is active when its trigger row holds; triggers read lasting game counts only (CyGame.getProjectCreatedCount, CyGame.getBuildingCreatedCount for world wonders), so a stage once started never stops, even if a wonder is lost later	
+global	all	-	EXISTS	"any <building>" = at least one alive team has it: sum over alive teams of CyTeam.getBuildingCount(iBuilding) > 0 (c2cbuild14 CvTeam::changeBuildingCount, kept by CvCity::handleBuildingCounts); "WW <building> built" = CyGame.getBuildingCreatedCount(iBuilding) > 0; "project built" = CyGame.getProjectCreatedCount(iProject) > 0; "tech known" = any alive team isHasTech	every bonus counts once, however many copies exist
+global	all	-	BODY_PLOTS	a plot belongs to a body when its terrain is in the body's ALL_TERRAINS row; the list is built once per session by one pass over the map (the HzCrescendo._marsPlots pattern) and rebuilt when the map size changes	Giant (164 x 164) = 26,896 plots; one pass is cheap (round 8: 21,600 plots in about 0.05 s)
+global	all	-	BODY_CITIES	a city is on a body when its plot's terrain is in the body's ALL_TERRAINS row (any owner)	
+global	all	-	DISTANCE	step distance d = max(|dx|, |dy|) (the Sol map does not wrap)	
+global	all	-	RING_ORDER	candidates sorted by the key (tier, d, plot index): tier 0 = d <= 3 from a SEED city of this stage (d to the nearest seed city); tier 1 = d <= 3 from any city on the body (d to the nearest such city); tier 2 = every other candidate (d = 0); plot index = y x width + x. No random numbers.	the cities that invested see their land change first; deterministic for the bench
+global	all	-	CANDIDATE_BASE	every candidate: on the body, terrain in the stage's FROM_TERRAINS, not a city plot, and its feature exactly the stage's FROM_FEATURE (NONE = no feature at all; this alone keeps natural wonders, craters, asteroids and any other feature out)	never call CyPlot.canHaveFeature: it refuses every plot with an improvement or a round-10 layer that does not list the feature (CvPlot.cpp 5480-5495) - i.e. all worked land
+global	all	-	PLACE	a feature stage: plot.setFeatureType(iNew, 0)	setFeatureType checks nothing (CvPlot.cpp 7085 ff.); replacing feature A by B keeps every improvement and layer (7208-7220 run only when the plot ends with NO feature)
+global	all	-	SWITCH	a terrain stage (M3, L3): plot.setFeatureType(-1, 0) FIRST, then plot.setTerrainType(iGreen, True, True)	removing the stage feature first keeps the plot from carrying a stage feature on green ground; the improvement and layers stay (setTerrainType re-tests nothing, CvPlot.cpp 7021-7067); the plot yields 1/0/2 before and after (Lichen Fields / Lunar Heath = Green Mars / Green Moon)
+global	all	-	HOUSEKEEP	each turn, before stage 1 of Mars / the Moon: a body plot whose terrain is the GREEN terrain and whose feature is one of the body's stage features (a hand Terraform build turned it green under the feature) loses the feature: plot.setFeatureType(-1, 0); counts against the feature budget	the stage features are not valid on green terrain (their TerrainBooleans); a green plot is never a candidate
+global	all	-	MESSAGE	when a stage becomes active for the first time: one interface message to every human player (text key of the KX / KP batch); nothing per plot	optional, KP decides
+global	all	-	AI	nothing: AI players receive the yields like the player; no AI worker job is added	plan R4
+body	Mars	-	STAGE1_TERRAINS	TERRAIN_MARTIAN_PLAINS TERRAIN_MARTIAN_BARREN TERRAIN_MARTIAN_ROCKY TERRAIN_MARTIAN_PERMAFROST TERRAIN_MARTIAN_DESERT TERRAIN_MARTIAN_DUNES	the FROM_TERRAINS of every stage of the body
+body	Mars	-	ALL_TERRAINS	TERRAIN_MARTIAN_PLAINS TERRAIN_MARTIAN_BARREN TERRAIN_MARTIAN_ROCKY TERRAIN_MARTIAN_PERMAFROST TERRAIN_MARTIAN_DESERT TERRAIN_MARTIAN_DUNES TERRAIN_MARTIAN_ICE TERRAIN_GREEN_MARS	body plots and cities on the body
+body	Mars	-	GREEN_TERRAIN	TERRAIN_GREEN_MARS	the live P2K terrain of the last stage
+body	Mars	-	PLOTS	Giant = 164x164 since 2026-11-17 (emulated, count_bodies.py): 97 plots = 16 ice cap + 81 others (Plains 26, Barren 23, Rocky 11, Permafrost 11, Desert 6, Dunes 4); minus city plots and the round-6 wonders Olympus Mons / Valles Marineris if placed there: about 75 stage plots	
+body	Moon	-	STAGE1_TERRAINS	TERRAIN_LUNAR_REGOLITH TERRAIN_LUNAR_MARE TERRAIN_LUNAR_HIGHLAND TERRAIN_LUNAR_RILLE TERRAIN_LUNAR_DOME	the FROM_TERRAINS of every stage of the body
+body	Moon	-	ALL_TERRAINS	TERRAIN_LUNAR_REGOLITH TERRAIN_LUNAR_MARE TERRAIN_LUNAR_HIGHLAND TERRAIN_LUNAR_RILLE TERRAIN_LUNAR_DOME TERRAIN_GREEN_MOON	body plots and cities on the body
+body	Moon	-	GREEN_TERRAIN	TERRAIN_GREEN_MOON	the live P2K terrain of the last stage
+body	Moon	-	PLOTS	Giant: 89 plots (Regolith 31, Mare 22, Highland 18, Rille 11, Dome 7); up to 5 crater features and the wonders Tycho / Shackleton are not featureless: about 80 stage plots	
+body	Venus	-	STAGE1_TERRAINS	TERRAIN_VENUS TERRAIN_VENUS_LOWLANDS TERRAIN_VENUS_HIGHLANDS	the FROM_TERRAINS of every stage of the body
+body	Venus	-	ALL_TERRAINS	TERRAIN_VENUS TERRAIN_VENUS_LOWLANDS TERRAIN_VENUS_HIGHLANDS	body plots and cities on the body
+body	Venus	-	GREEN_TERRAIN	NONE	Venus gets no terrain change
+body	Venus	-	PLOTS	Giant: 69 plots (Venus 28, Lowlands 21, Highlands 20 by the 40/30/30 quota); minus Maxwell Montes and city plots: about 65 stage plots	
+stage	Mars	M1	FROM_FEATURE	NONE	
+stage	Mars	M1	FROM_TERRAINS	TERRAIN_MARTIAN_PLAINS TERRAIN_MARTIAN_BARREN TERRAIN_MARTIAN_ROCKY TERRAIN_MARTIAN_PERMAFROST TERRAIN_MARTIAN_DESERT TERRAIN_MARTIAN_DUNES	
+stage	Mars	M1	TO	FEATURE_HZ_THAW_FIELDS	feature (row PLACE)
+stage	Mars	M1	TRIGGER	project PROJECT_HZ_LIFE_DETECTION_SURVEY built AND project PROJECT_HZ_COMING_MARTIAN_SPRING built	
+stage	Mars	M1	BASE_MILLI	1000	Giant REFERENCE only (1 plot per 1 Snail turns for about 75 plots): KP uses TARGET_TURNS (row RATE_FROM_PLOTS)
+stage	Mars	M1	TARGET_TURNS	75	Snail turns for the whole body at base rate (no accelerator); scaled by game speed and the accelerators as in row SPEED
+stage	Mars	M1	MIN_MILLI	100	the least base rate: 1 plot per 10 Snail turns, however small the body
+stage	Mars	M1	SEEDS	BUILDING_MARTIAN_ALBEDO_REDUCTION BUILDING_MARTIAN_CFC_GENERATOR BUILDING_MARTIAN_CO2_SUBLIMATION BUILDING_MARTIAN_ORBITAL_MIRROR_ARRAY BUILDING_MARTIAN_AMMONIA_BOMBARDMENT	cities on the body holding (active) any of these are the seed cities of the ring order
+stage	Mars	M2	FROM_FEATURE	FEATURE_HZ_THAW_FIELDS	
+stage	Mars	M2	FROM_TERRAINS	TERRAIN_MARTIAN_PLAINS TERRAIN_MARTIAN_BARREN TERRAIN_MARTIAN_ROCKY TERRAIN_MARTIAN_PERMAFROST TERRAIN_MARTIAN_DESERT TERRAIN_MARTIAN_DUNES	
+stage	Mars	M2	TO	FEATURE_HZ_LICHEN_FIELDS	feature (row PLACE)
+stage	Mars	M2	TRIGGER	project PROJECT_HZ_ECOPOIESIS_TRIALS built (it needs the Coming Martian Spring, which needs the survey)	
+stage	Mars	M2	BASE_MILLI	500	Giant REFERENCE only (1 plot per 2 Snail turns for about 75 plots): KP uses TARGET_TURNS (row RATE_FROM_PLOTS)
+stage	Mars	M2	TARGET_TURNS	150	Snail turns for the whole body at base rate (no accelerator); scaled by game speed and the accelerators as in row SPEED
+stage	Mars	M2	MIN_MILLI	50	the least base rate: 1 plot per 20 Snail turns, however small the body
+stage	Mars	M2	SEEDS	BUILDING_MARTIAN_ECOPOIESIS_REACTOR BUILDING_MARTIAN_ALGAE_DESIGNER BUILDING_FB4_MARTIAN_MICROBIOME_VATS	cities on the body holding (active) any of these are the seed cities of the ring order
+stage	Mars	M3	FROM_FEATURE	FEATURE_HZ_LICHEN_FIELDS	
+stage	Mars	M3	FROM_TERRAINS	TERRAIN_MARTIAN_PLAINS TERRAIN_MARTIAN_BARREN TERRAIN_MARTIAN_ROCKY TERRAIN_MARTIAN_PERMAFROST TERRAIN_MARTIAN_DESERT TERRAIN_MARTIAN_DUNES	
+stage	Mars	M3	TO	TERRAIN_GREEN_MARS	terrain switch (rows SWITCH, HOUSEKEEP)
+stage	Mars	M3	TRIGGER	WW BUILDING_TERRAFORMED_MARS built OR project PROJECT_HZ_DG_FIRST_SOWING built (by any team)	
+stage	Mars	M3	BASE_MILLI	333	Giant REFERENCE only (1 plot per 3 Snail turns for about 75 plots): KP uses TARGET_TURNS (row RATE_FROM_PLOTS)
+stage	Mars	M3	TARGET_TURNS	225	Snail turns for the whole body at base rate (no accelerator); scaled by game speed and the accelerators as in row SPEED
+stage	Mars	M3	MIN_MILLI	33	the least base rate: 1 plot per 30 Snail turns, however small the body
+stage	Mars	M3	SEEDS	BUILDING_MARTIAN_BIOTIC_SEA BUILDING_MARTIAN_ECOSYSTEM BUILDING_HZ_HELLAS_LAKE_DISTRICT BUILDING_EFFECT_TERRAFORMED_MARS	cities on the body holding (active) any of these are the seed cities of the ring order
+stage	Mars	M3	EXTRA	SKIP_BONUS, SKIP_IMPROVEMENT (terrain switch)	
+stage	Moon	L1	FROM_FEATURE	NONE	
+stage	Moon	L1	FROM_TERRAINS	TERRAIN_LUNAR_REGOLITH TERRAIN_LUNAR_MARE TERRAIN_LUNAR_HIGHLAND TERRAIN_LUNAR_RILLE TERRAIN_LUNAR_DOME	
+stage	Moon	L1	TO	FEATURE_HZ_ROOFED_VALES	feature (row PLACE)
+stage	Moon	L1	TRIGGER	project PROJECT_HZ_LIFE_DETECTION_SURVEY built AND project PROJECT_HZ_LUNAR_WORLDHOUSE built	
+stage	Moon	L1	BASE_MILLI	1000	Giant REFERENCE only (1 plot per 1 Snail turns for about 80 plots): KP uses TARGET_TURNS (row RATE_FROM_PLOTS)
+stage	Moon	L1	TARGET_TURNS	80	Snail turns for the whole body at base rate (no accelerator); scaled by game speed and the accelerators as in row SPEED
+stage	Moon	L1	MIN_MILLI	100	the least base rate: 1 plot per 10 Snail turns, however small the body
+stage	Moon	L1	SEEDS	BUILDING_LUNAR_SOIL_GENERATOR BUILDING_LUNAR_GREENHOUSE_COMPLEX	cities on the body holding (active) any of these are the seed cities of the ring order
+stage	Moon	L2	FROM_FEATURE	FEATURE_HZ_ROOFED_VALES	
+stage	Moon	L2	FROM_TERRAINS	TERRAIN_LUNAR_REGOLITH TERRAIN_LUNAR_MARE TERRAIN_LUNAR_HIGHLAND TERRAIN_LUNAR_RILLE TERRAIN_LUNAR_DOME	
+stage	Moon	L2	TO	FEATURE_HZ_LUNAR_HEATH	feature (row PLACE)
+stage	Moon	L2	TRIGGER	project PROJECT_HZ_SKY_FOR_THE_MOON built	
+stage	Moon	L2	BASE_MILLI	500	Giant REFERENCE only (1 plot per 2 Snail turns for about 80 plots): KP uses TARGET_TURNS (row RATE_FROM_PLOTS)
+stage	Moon	L2	TARGET_TURNS	160	Snail turns for the whole body at base rate (no accelerator); scaled by game speed and the accelerators as in row SPEED
+stage	Moon	L2	MIN_MILLI	50	the least base rate: 1 plot per 20 Snail turns, however small the body
+stage	Moon	L2	SEEDS	BUILDING_LUNAR_COMETARY_BOMBARDMENT BUILDING_HZ_MINI_MAGNETOSPHERE_CANOPY	cities on the body holding (active) any of these are the seed cities of the ring order
+stage	Moon	L3	FROM_FEATURE	FEATURE_HZ_LUNAR_HEATH	
+stage	Moon	L3	FROM_TERRAINS	TERRAIN_LUNAR_REGOLITH TERRAIN_LUNAR_MARE TERRAIN_LUNAR_HIGHLAND TERRAIN_LUNAR_RILLE TERRAIN_LUNAR_DOME	
+stage	Moon	L3	TO	TERRAIN_GREEN_MOON	terrain switch (rows SWITCH, HOUSEKEEP)
+stage	Moon	L3	TRIGGER	WW BUILDING_TERRAFORMED_LUNA built OR project PROJECT_HZ_DG_FIRST_SOWING built (by any team)	
+stage	Moon	L3	BASE_MILLI	333	Giant REFERENCE only (1 plot per 3 Snail turns for about 80 plots): KP uses TARGET_TURNS (row RATE_FROM_PLOTS)
+stage	Moon	L3	TARGET_TURNS	240	Snail turns for the whole body at base rate (no accelerator); scaled by game speed and the accelerators as in row SPEED
+stage	Moon	L3	MIN_MILLI	33	the least base rate: 1 plot per 30 Snail turns, however small the body
+stage	Moon	L3	SEEDS	BUILDING_EFFECT_TERRAFORMED_LUNA BUILDING_LUNAR_SOIL_GENERATOR	cities on the body holding (active) any of these are the seed cities of the ring order
+stage	Moon	L3	EXTRA	SKIP_BONUS, SKIP_IMPROVEMENT, SKIP_RILLE_MARE (terrain switch)	
+stage	Venus	V1	FROM_FEATURE	NONE	
+stage	Venus	V1	FROM_TERRAINS	TERRAIN_VENUS TERRAIN_VENUS_LOWLANDS TERRAIN_VENUS_HIGHLANDS	
+stage	Venus	V1	TO	FEATURE_HZ_COOLING_CRUST	feature (row PLACE)
+stage	Venus	V1	TRIGGER	project PROJECT_HZ_LIFE_DETECTION_SURVEY built AND WW BUILDING_HZ_VENUS_SUNSHADE built (no project of its own)	
+stage	Venus	V1	BASE_MILLI	1000	Giant REFERENCE only (1 plot per 1 Snail turns for about 65 plots): KP uses TARGET_TURNS (row RATE_FROM_PLOTS)
+stage	Venus	V1	TARGET_TURNS	65	Snail turns for the whole body at base rate (no accelerator); scaled by game speed and the accelerators as in row SPEED
+stage	Venus	V1	MIN_MILLI	100	the least base rate: 1 plot per 10 Snail turns, however small the body
+stage	Venus	V1	SEEDS	BUILDING_HZ_VENUS_SUNSHADE BUILDING_VENUS_BIOTIC_ATMOSPHERE	cities on the body holding (active) any of these are the seed cities of the ring order
+stage	Venus	V2	FROM_FEATURE	FEATURE_HZ_COOLING_CRUST	
+stage	Venus	V2	FROM_TERRAINS	TERRAIN_VENUS TERRAIN_VENUS_LOWLANDS TERRAIN_VENUS_HIGHLANDS	
+stage	Venus	V2	TO	FEATURE_HZ_CARBON_SNOWFIELDS	feature (row PLACE)
+stage	Venus	V2	TRIGGER	project PROJECT_HZ_GREAT_FREEZE_OUT built AND stage V1 active	
+stage	Venus	V2	BASE_MILLI	500	Giant REFERENCE only (1 plot per 2 Snail turns for about 65 plots): KP uses TARGET_TURNS (row RATE_FROM_PLOTS)
+stage	Venus	V2	TARGET_TURNS	130	Snail turns for the whole body at base rate (no accelerator); scaled by game speed and the accelerators as in row SPEED
+stage	Venus	V2	MIN_MILLI	50	the least base rate: 1 plot per 20 Snail turns, however small the body
+stage	Venus	V2	SEEDS	BUILDING_VENUS_CO2_REMOVAL BUILDING_VENUS_CALCIUM_CARBONATE_STRUCTURES	cities on the body holding (active) any of these are the seed cities of the ring order
+stage	Venus	V3	FROM_FEATURE	FEATURE_HZ_CARBON_SNOWFIELDS	
+stage	Venus	V3	FROM_TERRAINS	TERRAIN_VENUS TERRAIN_VENUS_LOWLANDS TERRAIN_VENUS_HIGHLANDS	
+stage	Venus	V3	TO	FEATURE_HZ_TEMPERATE_BASINS	feature (row PLACE)
+stage	Venus	V3	TRIGGER	WW BUILDING_TERRAFORMED_VENUS built AND stage V2 active	
+stage	Venus	V3	BASE_MILLI	333	Giant REFERENCE only (1 plot per 3 Snail turns for about 65 plots): KP uses TARGET_TURNS (row RATE_FROM_PLOTS)
+stage	Venus	V3	TARGET_TURNS	195	Snail turns for the whole body at base rate (no accelerator); scaled by game speed and the accelerators as in row SPEED
+stage	Venus	V3	MIN_MILLI	33	the least base rate: 1 plot per 30 Snail turns, however small the body
+stage	Venus	V3	SEEDS	BUILDING_VENUS_HYDROGEN_BOMBARDMENT BUILDING_VENUS_OXYGEN_GENERATOR BUILDING_EFFECT_TERRAFORMED_VENUS	cities on the body holding (active) any of these are the seed cities of the ring order
+stage	Venus	V3	EXTRA	the end of the Venus line: Venus keeps its terrains for ever (the live Venus Spin Works needs them)	
+accel	Mars	M1	+50	WW built: BUILDING_HZ_MARTIAN_POLAR_MIRROR	any one of the Types is enough; counted once
+accel	Mars	M1	+50	WW built: BUILDING_HZ_SUPER_GREENHOUSE_WORKS	any one of the Types is enough; counted once
+accel	Mars	M1	+50	tech known: TECH_HZ_SUPER_GREENHOUSE_GASES	any one of the Types is enough; counted once
+accel	Mars	M1	+25	project built: PROJECT_HZ_DARK_POLAR_CAPS	any one of the Types is enough; counted once
+accel	Mars	M1	+25	WW built / project built: BUILDING_HZ_MARTIAN_MAGNETIC_SHIELD OR PROJECT_HZ_DG_L1_SHIELD	any one of the Types is enough; counted once
+accel	Mars	M2	+50	project built / WW built: PROJECT_HZ_DG_ICE_CONVOYS OR BUILDING_HZ_SNOW_LINE_AQUEDUCT	any one of the Types is enough; counted once
+accel	Mars	M2	+50	any building: BUILDING_MARTIAN_ECOPOIESIS_REACTOR	any one of the Types is enough; counted once
+accel	Mars	M2	+50	any building: BUILDING_FB4_PERCHLORATE_REMEDIATION_WORKS OR BUILDING_HZ_PERCHLORATE_BIOREMEDIATION_PLANT	any one of the Types is enough; counted once
+accel	Mars	M3	+50	WW built: BUILDING_HZ_HELLAS_LAKE_DISTRICT	any one of the Types is enough; counted once
+accel	Mars	M3	+50	any building: BUILDING_MARTIAN_BIOTIC_SEA	any one of the Types is enough; counted once
+accel	Mars	M3	+50	any building: BUILDING_MARTIAN_ECOSYSTEM	any one of the Types is enough; counted once
+accel	Moon	L1	+50	any building: BUILDING_LUNAR_SOIL_GENERATOR	any one of the Types is enough; counted once
+accel	Moon	L1	+50	any building: BUILDING_LUNAR_GREENHOUSE_COMPLEX	any one of the Types is enough; counted once
+accel	Moon	L1	+25	any building: BUILDING_HZ_MINI_MAGNETOSPHERE_CANOPY	any one of the Types is enough; counted once
+accel	Moon	L2	+50	project built: PROJECT_HZ_DG_ICE_CONVOYS	any one of the Types is enough; counted once
+accel	Moon	L2	+50	any building: BUILDING_LUNAR_COMETARY_BOMBARDMENT	any one of the Types is enough; counted once
+accel	Moon	L3	+50	any building: BUILDING_SELENE_TERRAFORMING_DIRECTORATE	any one of the Types is enough; counted once
+accel	Venus	V1	+50	any building: BUILDING_HZ_VENUS_SHADE_DIRECTORATE	any one of the Types is enough; counted once
+accel	Venus	V1	+25	any building: BUILDING_VENUS_BIOTIC_ATMOSPHERE	any one of the Types is enough; counted once
+accel	Venus	V2	+50	any building: BUILDING_VENUS_CO2_REMOVAL	any one of the Types is enough; counted once
+accel	Venus	V2	+50	any building: BUILDING_VENUS_CALCIUM_CARBONATE_STRUCTURES	any one of the Types is enough; counted once
+accel	Venus	V3	+50	WW built: BUILDING_ARTIFICIAL_VENUS_ROTATION	any one of the Types is enough; counted once
+accel	Venus	V3	+50	any building: BUILDING_VENUS_HYDROGEN_BOMBARDMENT	any one of the Types is enough; counted once
+accel	Venus	V3	+50	any building: BUILDING_VENUS_OXYGEN_GENERATOR	any one of the Types is enough; counted once
+skip	all	-	SKIP_CITY	a city plot is never a candidate (a city founded on a stage plot clears the feature itself: iPopDestroys 1, CvCity.cpp 325-329)	
+skip	all	-	SKIP_FEATURE	stage 1 needs a plot with NO feature; stages 2-3 need exactly the previous stage's feature: natural wonders (FEATURE_PLATY_*), lunar craters, asteroids and any other feature are never touched	
+skip	Mars	-	SKIP_ICE	TERRAIN_MARTIAN_ICE (the polar caps) is not in any FROM_TERRAINS row; the caps stay ice	
+skip	Mars, Moon	-	SKIP_GREEN	a plot already GREEN (hand Terraform build) is never a candidate; see HOUSEKEEP	
+skip	M3, L3	-	SKIP_BONUS	a plot with a bonus whose TerrainBooleans do not list the green terrain keeps its terrain (and its stage-2 feature): gc.getBonusInfo(b).isTerrain(iGreen) == False. Today that is EVERY bonus that can stand on Mars or the Moon (7 live bonuses list Martian or lunar terrains, none a green one: Bauxite / Iron / Titanium Ore, Carbon Dioxide Ice, Helium 3, Extraterrestrial Microbes, Martian Blueberries)	
+skip	M3, L3	-	SKIP_IMPROVEMENT	a plot whose primary improvement or any complementary layer (plot.getImprovementInLayer(1..)) is not valid on the green terrain keeps its terrain: gc.getImprovementInfo(i).getTerrainMakesValid(iGreen) == False AND the improvement is not valid through hills / fresh water / river side / a feature. Today: IMPROVEMENT_HZ_RODWELL (Martian Ice, Permafrost) and IMPROVEMENT_HZ_REGOLITH_BRICKWORKS (Martian Desert, Dunes); every other live Martian / lunar improvement and layer lists the green terrain (chk_impr.py)	
+skip	L3	-	SKIP_RILLE_MARE	a TERRAIN_LUNAR_RILLE (or _MARE) plot keeps its terrain if it is the LAST plot of that terrain owned by a lunar city's team inside that city's work radius (city.getCityIndexPlot(i), i < city.getNumCityPlots()) for any lunar city; the live BUILDING_HZ_LUNAR_ARK needs Rille and BUILDING_HZ_TRANQUILLITY_HELIUM_WORKS needs Mare in the radius to be built (CvCity::isValidTerrainForBuildings, construction-only)	
+skip	Venus	-	SKIP_VENUS_TERRAIN	no terrain of Venus is ever changed (BUILDING_HZ_VENUS_SPIN_WORKS needs one); V3 is a feature	
+estimate	Mars	M1	TURNS_SNAIL	base 75, all accelerators 30	about 75 stage plots on a Giant map; the stage can never run ahead of the stage before it (it converts only plots that one made)
+estimate	Mars	M2	TURNS_SNAIL	base 150, all accelerators 60	about 75 stage plots on a Giant map; the stage can never run ahead of the stage before it (it converts only plots that one made)
+estimate	Mars	M3	TURNS_SNAIL	base 225, all accelerators 90	about 75 stage plots on a Giant map; the stage can never run ahead of the stage before it (it converts only plots that one made)
+estimate	Moon	L1	TURNS_SNAIL	base 80, all accelerators 35	about 80 stage plots on a Giant map; the stage can never run ahead of the stage before it (it converts only plots that one made)
+estimate	Moon	L2	TURNS_SNAIL	base 160, all accelerators 80	about 80 stage plots on a Giant map; the stage can never run ahead of the stage before it (it converts only plots that one made)
+estimate	Moon	L3	TURNS_SNAIL	base 240, all accelerators 160	about 80 stage plots on a Giant map; the stage can never run ahead of the stage before it (it converts only plots that one made)
+estimate	Venus	V1	TURNS_SNAIL	base 65, all accelerators 37	about 65 stage plots on a Giant map; the stage can never run ahead of the stage before it (it converts only plots that one made)
+estimate	Venus	V2	TURNS_SNAIL	base 130, all accelerators 65	about 65 stage plots on a Giant map; the stage can never run ahead of the stage before it (it converts only plots that one made)
+estimate	Venus	V3	TURNS_SNAIL	base 195, all accelerators 78	about 65 stage plots on a Giant map; the stage can never run ahead of the stage before it (it converts only plots that one made)

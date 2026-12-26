@@ -1,0 +1,350 @@
+plan: 652 new techs, 51 inserted columns
+--- per era ---
+era            cols before  cols after  techs before  new  techs after
+PREHISTORIC             18          18            98    7          105
+ANCIENT                 13          16            94   37          131
+CLASSICAL                9          13            59   45          104
+MEDIEVAL                 9          15            54   71          125
+RENAISSANCE             11          18            59   95          154
+INDUSTRIAL              10          19            67   94          161
+ATOMIC                  15          27           102  118          220
+INFORMATION             13          18            79   56          135
+NANOTECH                11          14            85   39          124
+TRANSHUMAN              13          15            76   52          128
+STELLAR                 15          15            51   38           89
+--- per column ---
+x_new  old    era           cost      before  after
+    1  1      PREHISTORIC          3      3      3
+    2  2      PREHISTORIC          4      2      2
+    3  3      PREHISTORIC          5      7      7
+    4  4      PREHISTORIC          7      6      7
+    5  5      PREHISTORIC          9      7      7
+    6  6      PREHISTORIC         11      6      6
+    7  7      PREHISTORIC         13      8      8
+    8  8      PREHISTORIC         15      6      6
+    9  9      PREHISTORIC         17      7      8
+   10  10     PREHISTORIC         20      8      8
+   11  11     PREHISTORIC         23      6      7
+   12  12     PREHISTORIC         26      4      5
+   13  13     PREHISTORIC         30      6      6
+   14  14     PREHISTORIC         34      6      9
+   15  15     PREHISTORIC         39      5      5
+   16  16     PREHISTORIC         45      6      6
+   17  17     PREHISTORIC         52      3      3
+   18  18     PREHISTORIC         60      2      2
+   19  19     ANCIENT             74      1      1
+   20  20     ANCIENT             84      4      4
+   21  21     ANCIENT             96      7     10
+   22  22     ANCIENT            110      8      9
+   23  23     ANCIENT            126      8     10
+   24  24     ANCIENT            144      9     10
+   25  25     ANCIENT            164      8     10
+   26  25+    ANCIENT            175      -      4
+   27  26     ANCIENT            187      8     10
+   28  27     ANCIENT            213      7     10
+   29  28     ANCIENT            242      9     10
+   30  29     ANCIENT            274      9     10
+   31  30     ANCIENT            309      9     10
+   32  31     ANCIENT            348      7     10
+   33  31+1   ANCIENT            374      -      9
+   34  31+2   ANCIENT            387      -      4
+   35  32     CLASSICAL          401      1      1
+   36  33     CLASSICAL          448     10     10
+   37  34     CLASSICAL          499     10     10
+   38  35     CLASSICAL          554     10     10
+   39  36     CLASSICAL          614      7     10
+   40  36+    CLASSICAL          646      -      5
+   41  37     CLASSICAL          679      6      7
+   42  38     CLASSICAL          749      3      9
+   43  39     CLASSICAL          824      7      9
+   44  40     CLASSICAL          904      5     10
+   45  40+1   CLASSICAL          970      -      9
+   46  40+2   CLASSICAL         1004      -      9
+   47  40+3   CLASSICAL         1022      -      5
+   48  41     MEDIEVAL          1040      1      1
+   49  42     MEDIEVAL          1132      6     10
+   50  43     MEDIEVAL          1230      7      9
+   51  44     MEDIEVAL          1334      7     10
+   52  45     MEDIEVAL          1445      7      9
+   53  45+    MEDIEVAL          1503      -      6
+   54  46     MEDIEVAL          1563      6      9
+   55  47     MEDIEVAL          1688      7     10
+   56  48     MEDIEVAL          1820      7     10
+   57  49     MEDIEVAL          1960      6     10
+   58  49+1   MEDIEVAL          2080      -      9
+   59  49+2   MEDIEVAL          2111      -      8
+   60  49+3   MEDIEVAL          2143      -      9
+   61  49+4   MEDIEVAL          2175      -      9
+   62  49+5   MEDIEVAL          2191      -      6
+   63  50     RENAISSANCE       2208      1      1
+   64  51     RENAISSANCE       2364      5     10
+   65  52     RENAISSANCE       2528      7     10
+   66  53     RENAISSANCE       2701      9     10
+   67  53+    RENAISSANCE       2791      -      7
+   68  54     RENAISSANCE       2883      6     10
+   69  55     RENAISSANCE       3074      6      9
+   70  55+    RENAISSANCE       3172      -      8
+   71  56     RENAISSANCE       3274      5      9
+   72  57     RENAISSANCE       3484      5     10
+   73  58     RENAISSANCE       3704      8     10
+   74  59     RENAISSANCE       3934      4     10
+   75  60     RENAISSANCE       4174      3      7
+   76  60+1   RENAISSANCE       4534      -      8
+   77  60+2   RENAISSANCE       4629      -      9
+   78  60+3   RENAISSANCE       4725      -      9
+   79  60+4   RENAISSANCE       4824      -      9
+   80  60+5   RENAISSANCE       4874      -      8
+   81  61     INDUSTRIAL        4925      1      1
+   82  62     INDUSTRIAL        5187      8     10
+   83  63     INDUSTRIAL        5460      7     10
+   84  64     INDUSTRIAL        5745      5     10
+   85  65     INDUSTRIAL        6042      4     10
+   86  66     INDUSTRIAL        6351      8     10
+   87  67     INDUSTRIAL        6673     10     10
+   88  68     INDUSTRIAL        7008     10     10
+   89  68+    INDUSTRIAL        7180      -      7
+   90  69     INDUSTRIAL        7356      7      9
+   91  70     INDUSTRIAL        7718      7     10
+   92  70+1   INDUSTRIAL        7975      -      9
+   93  70+2   INDUSTRIAL        8241      -      6
+   94  70+3   INDUSTRIAL        8516      -      7
+   95  70+4   INDUSTRIAL        8800      -      8
+   96  70+5   INDUSTRIAL        8873      -      8
+   97  70+6   INDUSTRIAL        8946      -      8
+   98  70+7   INDUSTRIAL        9020      -      9
+   99  70+8   INDUSTRIAL        9057      -      9
+  100  71     ATOMIC            9094      1      1
+  101  72     ATOMIC            9484      6     10
+  102  73     ATOMIC            9889      8      9
+  103  74     ATOMIC           10309     10     10
+  104  75     ATOMIC           10744      9     10
+  105  76     ATOMIC           11196      9     10
+  106  76+    ATOMIC           11428      -      6
+  107  77     ATOMIC           11665      8      9
+  108  78     ATOMIC           12152      5      7
+  109  79     ATOMIC           12657      8     10
+  110  80     ATOMIC           13181      8     10
+  111  81     ATOMIC           13724      7      9
+  112  81+    ATOMIC           14003      -      6
+  113  82     ATOMIC           14287      7      8
+  114  83     ATOMIC           14870      5      7
+  115  84     ATOMIC           15474      5      9
+  116  85     ATOMIC           16099      6     10
+  117  85+1   ATOMIC           16834      -      9
+  118  85+2   ATOMIC           17602      -      6
+  119  85+3   ATOMIC           18406      -      8
+  120  85+4   ATOMIC           18571      -      8
+  121  85+5   ATOMIC           18738      -      8
+  122  85+6   ATOMIC           18905      -      9
+  123  85+7   ATOMIC           19075      -      9
+  124  85+8   ATOMIC           19118      -      9
+  125  85+9   ATOMIC           19160      -      9
+  126  85+10  ATOMIC           19203      -      4
+  127  86     INFORMATION      19246      1      1
+  128  87     INFORMATION      19916      9     10
+  129  87+    INFORMATION      20260      -      6
+  130  88     INFORMATION      20610      8     10
+  131  89     INFORMATION      21329      7      9
+  132  90     INFORMATION      22074      7      8
+  133  90+    INFORMATION      22457      -      6
+  134  91     INFORMATION      22847      7      9
+  135  92     INFORMATION      23650      7      8
+  136  92+    INFORMATION      24064      -      6
+  137  93     INFORMATION      24485      6      8
+  138  94     INFORMATION      25354      7      8
+  139  95     INFORMATION      26259      6      9
+  140  96     INFORMATION      27203      3      5
+  141  97     INFORMATION      28189      6      8
+  142  98     INFORMATION      29220      5     10
+  143  98+1   INFORMATION      31120      -      5
+  144  98+2   INFORMATION      33144      -      9
+  145  99     NANOTECH         35299      1      1
+  146  100    NANOTECH         36429     10     10
+  147  101    NANOTECH         37614      8     10
+  148  102    NANOTECH         38858     10     10
+  149  103    NANOTECH         40165      9     10
+  150  104    NANOTECH         41539      8     10
+  151  105    NANOTECH         42984      7     10
+  152  106    NANOTECH         44505      9     10
+  153  106+   NANOTECH         45299      -     10
+  154  107    NANOTECH         46107      6     10
+  155  108    NANOTECH         47795      8     10
+  156  109    NANOTECH         49574      9     10
+  157  109+1  NANOTECH         53253      -      4
+  158  109+2  NANOTECH         57204      -      9
+  159  110    TRANSHUMAN       61449      1      1
+  160  111    TRANSHUMAN       63426      8     10
+  161  112    TRANSHUMAN       65511      9     10
+  162  113    TRANSHUMAN       67710     10     10
+  163  114    TRANSHUMAN       70029      8     10
+  164  115    TRANSHUMAN       72474      8     10
+  165  116    TRANSHUMAN       75052     10     10
+  166  117    TRANSHUMAN       77770      6     10
+  167  118    TRANSHUMAN       80635      2      7
+  168  119    TRANSHUMAN       83654      6     10
+  169  120    TRANSHUMAN       86834      2      8
+  170  121    TRANSHUMAN       90183      2     10
+  171  122    TRANSHUMAN       93709      4      9
+  172  122+1  TRANSHUMAN      102440      -      7
+  173  122+2  TRANSHUMAN      111986      -      6
+  174  123    STELLAR         122420      1      1
+  175  124    STELLAR         126324      5      8
+  176  125    STELLAR         130429      3     10
+  177  126    STELLAR         134744      3     10
+  178  127    STELLAR         139278      4      8
+  179  128    STELLAR         144040      3      9
+  180  129    STELLAR         149039      4      9
+  181  130    STELLAR         154284      3      5
+  182  131    STELLAR         159944      5      6
+  183  132    STELLAR         166029      7      9
+  184  133    STELLAR         172549      6      6
+  185  134    STELLAR         179514      4      5
+  186  135    STELLAR         186934      2      2
+  187  136    STELLAR         194821      0      0
+  188  137    STELLAR        6000000      1      1
+--- information ---
+amendments (installed pack techs whose AND list gains a round-12 tech): 43
+     TECH_HZ_SYNTHETIC_DYES += TECH_HZ_COLOUR_THEORY
+     TECH_HZ_SYNTHETIC_FIBERS += TECH_HZ_MACHINE_COMBING
+     TECH_HZ_CELLULAR_AGRICULTURE += TECH_HZ_SINGLE_CELL_PROTEIN
+     TECH_HZ_MECHANICAL_COMPUTATION += TECH_HZ_SYMBOLIC_ALGEBRA
+     TECH_HZ_SATELLITE_NAVIGATION += TECH_HZ_SATELLITE_ALTIMETRY
+     TECH_HZ_PENDULUM_CLOCK += TECH_HZ_CLOCK_CHIMES
+     TECH_HZ_OCEANOGRAPHY += TECH_HZ_HYDROGRAPHIC_SURVEY
+     TECH_HZ_MEDICAL_IMAGING += TECH_HZ_TRAUMA_SYSTEMS
+     TECH_HZ_HUMAN_RIGHTS += TECH_HZ_SECRET_BALLOT
+     TECH_HZ_SPACE_LAW += TECH_HZ_PLANETARY_QUARANTINE
+     TECH_HZ_DOUBLE_ENTRY_BOOKKEEPING += TECH_HZ_WOOL_STAPLE
+     TECH_HZ_CANAL_LOCKS += TECH_HZ_FLASH_LOCKS
+     TECH_HZ_EARTHQUAKE_ENGINEERING += TECH_HZ_SOIL_MECHANICS
+     TECH_HZ_NITROGEN_FIXATION += TECH_HZ_PERENNIAL_IRRIGATION
+     TECH_HZ_GREEN_REVOLUTION += TECH_HZ_RIVER_BASIN_PLANNING
+     TECH_HZ_PRECISION_AGRICULTURE += TECH_HZ_LAND_CONSOLIDATION
+     TECH_HZ_RARE_EARTH_PROCESSING += TECH_HZ_URBAN_MINING
+     TECH_HZ_TYPEWRITER += TECH_HZ_DOCUMENT_COPYING
+     TECH_HZ_HYPERTEXT += TECH_HZ_DIGITAL_TYPOGRAPHY
+     TECH_HZ_RADIOMETRIC_DATING += TECH_HZ_MASS_SPECTROMETRY
+     TECH_HZ_GENERATION_SHIPS += TECH_HZ_SYNTHETIC_TORPOR
+     TECH_HZ_PACKAGE_TOURS += TECH_HZ_CARRIAGE_PASSES
+     TECH_HZ_TRAFFIC_CONTROL += TECH_HZ_BLOCK_SIGNALLING
+     TECH_HZ_HIGH_SPEED_RAIL += TECH_HZ_AUTOMATIC_TRAIN_CONTROL
+     TECH_HZ_E_GOVERNMENT += TECH_HZ_LAND_INFORMATION_SYSTEMS
+     TECH_HZ_SOLAR_GEOENGINEERING += TECH_HZ_ALBEDO_MODIFICATION
+     TECH_HZ_PLANETARY_CLIMATE_ENGINEERING += TECH_HZ_OCEAN_ALKALINITY_ENHANCEMENT
+     TECH_HZ_WATER_CLOSETS += TECH_HZ_LEAD_ROOFING
+     TECH_HZ_SUBURBIA += TECH_HZ_SLATE_QUARRYING
+     TECH_HZ_STELLAR_HUSBANDRY += TECH_HZ_DEEP_TIME_ENGINEERING
+     TECH_HZ_EARTH_RESTORATION += TECH_HZ_LANDFILL_MINING
+     TECH_HZ_ANCESTRAL_RECONSTRUCTION += TECH_HZ_OFF_WORLD_HERITAGE
+     TECH_HZ_REPLICATOR_SAFEGUARDS += TECH_HZ_AUTOMATED_MATHEMATICS
+     TECH_HZ_EXISTENTIAL_SECURITY += TECH_HZ_ROLLING_STEWARDSHIP
+     TECH_HZ_RANCHING += TECH_HZ_MERINO_BREEDING
+     TECH_HZ_NATIONAL_SYMBOLS += TECH_HZ_TUNED_CARILLONS
+     TECH_HZ_CITIZENS_ASSEMBLIES += TECH_HZ_ELECTION_OBSERVATION
+     TECH_HZ_FRONTIER_SETTLEMENT += TECH_HZ_DIKES_AND_SLUICES
+     TECH_HZ_ENCLOSED_DOCKS += TECH_HZ_RIVER_HYDRAULICS
+     TECH_HZ_GERONTOLOGY += TECH_HZ_PALLIATIVE_CARE
+     TECH_HZ_BOULEVARD_PLANNING += TECH_HZ_CADASTRAL_SURVEY
+     TECH_HZ_HABITAT_AQUACULTURE += TECH_HZ_MICROBIAL_ELECTROSYNTHESIS
+     TECH_HZ_DNA_SEQUENCING += TECH_HZ_CHROMATOGRAPHY
+hidden (disabled) techs that share a cell with a visible tech: 1 in the live tree, 94 after the weave (they keep their iGridX; a hidden tech takes no cell)
+largest iGridX of any tech: 160 in the live tree, 188 after the weave (enabled tree: 137 -> 188)
+replacement through an existing tech: in TECH_PLAGUE_MEDICINE, TECH_THEOLOGY is replaced by TECH_HZ_INFIRMARIES, which needs TECH_THEOLOGY through existing techs
+AND icons implied by another prerequisite of the same tech: 2 in the live tree; after the weave 0 existing icons become implied as a side effect (they stay); the new techs carry 319 AND icons, 0 of them implied
+AND icons of the INSTALLED tree that the round-12 rows make implied (side effects; they stay): 74 (and 47 icons that were implied already as installed)
+     TECH_PAVED_ROADS: icon TECH_CITY_PLANNING now implied by TECH_MACHINERY
+     TECH_WATERWHEELS: icon TECH_CANAL_SYSTEMS now implied by TECH_MACHINERY
+     TECH_GUILDS: icon TECH_HZ_FAMINE_RELIEF now implied by TECH_ARCHITECTURE
+     TECH_HERALDRY: icon TECH_HZ_COURT_CEREMONIAL now implied by TECH_YEOMANRY
+     TECH_INVENTION: icon TECH_HZ_COLLEGIA now implied by TECH_HZ_DISTILLATION
+     TECH_CARTOGRAPHY: icon TECH_HZ_ARTIFICIAL_HARBORS now implied by TECH_PAPER
+     TECH_PRINTING_PRESS: icon TECH_HZ_LEXICOGRAPHY now implied by TECH_RENAISSANCE_LIFESTYLE
+     TECH_ASTROLABE: icon TECH_OPTICS now implied by TECH_HZ_INSTRUMENT_WORKSHOPS
+     TECH_ASTROLABE: icon TECH_HZ_TRANSLATION_MOVEMENT now implied by TECH_HZ_INSTRUMENT_WORKSHOPS
+     TECH_METALLURGY: icon TECH_HZ_BLAST_FURNACE now implied by TECH_GUNPOWDER
+     TECH_ASTRONOMY: icon TECH_HZ_NAKED_EYE_OBSERVATORIES now implied by TECH_ASTROLABE
+     TECH_CORPORATION: icon TECH_HZ_FRONTIER_SETTLEMENT now implied by TECH_HZ_WINDMILL_DRAINAGE
+     TECH_PATENT_RIGHTS: icon TECH_HZ_PLANNED_TOWNS now implied by TECH_CORPORATION
+     TECH_PATENT_RIGHTS: icon TECH_HZ_INGENIOUS_DEVICES now implied by TECH_CORPORATION
+     TECH_STOCK_BROKERING: icon TECH_HZ_TRADE_FAIRS now implied by TECH_CORPORATION
+     TECH_CHEMISTRY: icon TECH_HZ_GEM_CUTTING now implied by TECH_SCIENTIFIC_METHOD
+     TECH_ECONOMICS: icon TECH_HZ_PRICE_THEORY now implied by TECH_LIBERALISM
+     TECH_MEDICINE: icon TECH_HZ_DENTISTRY now implied by TECH_MODERN_SANITATION
+     TECH_ANTIBIOTICS: icon TECH_HZ_OBSTETRICS now implied by TECH_MEDICINE
+     TECH_CIVIL_ENGINEERING: icon TECH_HZ_DIVING_BELL now implied by TECH_ELECTRICITY
+     TECH_IMPRESSIONISM: icon TECH_HZ_PLEASURE_GARDENS now implied by TECH_REALISM
+     TECH_PSYCHOLOGY: icon TECH_ARCHEOLOGY now implied by TECH_HZ_ETHNOGRAPHY
+     TECH_PSYCHOLOGY: icon TECH_HZ_PUBLIC_MUSEUMS now implied by TECH_HZ_ETHNOGRAPHY
+     TECH_ARTILLERY: icon TECH_HZ_CANNON_FOUNDING now implied by TECH_HZ_SHIP_CANALS
+     TECH_ANIMATION: icon TECH_HZ_PUPPETRY now implied by TECH_MOTION_PICTURES
+     TECH_PROPAGANDA: icon TECH_HZ_PSYCHOANALYSIS now implied by TECH_HZ_HOT_METAL_TYPESETTING
+     TECH_COAST_GUARD: icon TECH_HZ_LIGHTHOUSE_OPTICS now implied by TECH_NAVAL_FLIGHT
+     TECH_AGRICHEMICALS: icon TECH_AGRICULTURAL_ENGINEERING now implied by TECH_PLASTICS
+     TECH_FRANCHISES: icon TECH_HZ_DEPARTMENT_STORES now implied by TECH_APPLIED_ECONOMICS
+     TECH_CONGLOMERATES: icon TECH_HZ_SUBMARINE_CABLES now implied by TECH_HZ_RIVER_BASIN_PLANNING
+     TECH_POSTMODERNISM: icon TECH_HZ_CONSTRUCTED_LANGUAGES now implied by TECH_GLOBALIZATION
+     TECH_MODERN_HEALTH_CARE: icon TECH_HZ_FREE_PORTS now implied by TECH_CONGLOMERATES
+     TECH_NUCLEAR_POWER: icon TECH_HZ_STATISTICAL_MECHANICS now implied by TECH_MICROWAVES
+     TECH_GASTRONOMY: icon TECH_HZ_GAS_LIQUEFACTION now implied by TECH_TOURISM
+     TECH_DEEP_SEA_EXPLORATION: icon TECH_SONAR now implied by TECH_HZ_ECHO_SOUNDING
+     TECH_COUNTERCULTURE: icon TECH_HZ_COMPARATIVE_RELIGION now implied by TECH_LEGALIZED_GAMBLING
+     TECH_NEW_URBANISM: icon TECH_HZ_SUBURBIA now implied by TECH_RECYCLING
+     TECH_ASTRO_ENVIRONMENTAL_SYSTEMS: icon TECH_HZ_PRESSURE_PHYSIOLOGY now implied by TECH_ASTRONAUTICS
+     TECH_ASTRO_ENVIRONMENTAL_SYSTEMS: icon TECH_HZ_HELMET_DIVING now implied by TECH_ASTRONAUTICS
+     TECH_FIRE_SUPPRESSION: icon TECH_HZ_GARDEN_CITIES now implied by TECH_ASTRONAUTICS
+     TECH_CLIMATE_MODELS: icon TECH_HZ_POLAR_EXPLORATION now implied by TECH_LONG_RANGE_FORECASTING
+     TECH_ROBOTICS: icon TECH_HZ_FEEDBACK_CONTROL now implied by TECH_HZ_AUTOMATIC_TRAIN_CONTROL
+     TECH_INFORMATION_LIFESTYLE: icon TECH_MODERN_HEALTH_CARE now implied by TECH_COMPOSITES
+     TECH_NANOTECHNOLOGY: icon TECH_HZ_ELECTRON_MICROSCOPY now implied by TECH_HZ_SCANNING_PROBE_MICROSCOPY
+     TECH_MOLECULAR_MEDICINE: icon TECH_HZ_MEGA_EVENTS now implied by TECH_HZ_MEDICAL_IMAGING
+     TECH_DIGITIZATION: icon TECH_HZ_WORLD_HERITAGE now implied by TECH_HZ_OPEN_KNOWLEDGE
+     TECH_GENOMIC_ENCYCLOPEDIA: icon TECH_HZ_DIGITAL_IMAGING now implied by TECH_BIOINFORMATICS
+     TECH_MEDIA_PSYCHOLOGY: icon TECH_HZ_COGNITIVE_SCIENCE now implied by TECH_DIGITIZATION
+     TECH_DIRECT_MERCHANDISING: icon TECH_HZ_MAIL_ORDER now implied by TECH_HZ_STREAMING_MEDIA
+     TECH_DIRECT_MERCHANDISING: icon TECH_HZ_OVERVIEW_IMAGERY now implied by TECH_HZ_STREAMING_MEDIA
+     TECH_MICROWAVE_WEAPONRY: icon TECH_HZ_NATIONAL_ACCOUNTS now implied by TECH_CONTROLLED_PLASMA
+     TECH_LUNAR_BASES: icon TECH_HZ_OFFSHORE_ENGINEERING now implied by TECH_COMMERCIAL_SPACEFLIGHT
+     TECH_MARINE_ARCHITECTURE: icon TECH_HZ_OFFSHORE_ENGINEERING now implied by TECH_HZ_REEF_RESTORATION
+     TECH_DISASTER_ROBOTS: icon TECH_HZ_NEW_TOWNS now implied by TECH_MILITARY_ROBOTICS
+     TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS: icon TECH_HZ_COASTAL_ENGINEERING now implied by TECH_NANOTECH_LIFESTYLE
+     TECH_BIOMETRIC_WARFARE: icon TECH_HZ_SATURATION_DIVING now implied by TECH_NANOTECH_LIFESTYLE
+     TECH_BIOMETRIC_WARFARE: icon TECH_HZ_UNDERWATER_HABITATS now implied by TECH_NANOTECH_LIFESTYLE
+     TECH_PROTOTYPED_PATHOGENS: icon TECH_HZ_DIAMOND_SYNTHESIS now implied by TECH_HZ_GERONTOLOGY
+     TECH_AUTOMATED_TRAFFIC: icon TECH_HZ_CONSUMER_PROTECTION now implied by TECH_NANOTECH_LIFESTYLE
+     TECH_NANOELECTRONICS: icon TECH_HZ_PHOTOLITHOGRAPHY now implied by TECH_PLASTIC_ELECTRONICS
+     TECH_UNIVERSAL_TRANSLATOR: icon TECH_HZ_MACHINE_TRANSLATION now implied by TECH_ANDROIDS
+     TECH_NOVO_PALEONTOLOGY: icon TECH_HZ_GENE_BANKS now implied by TECH_NEURON_ENGINEERING
+     TECH_EXTRATERRESTRIAL_AGRICULTURE: icon TECH_HZ_CLOSED_ECOSYSTEMS now implied by TECH_HZ_SOIL_GENESIS
+     TECH_ANTIMATTER_PRODUCTION: icon TECH_NUCLEAR_PULSE_PROPULSION now implied by TECH_HZ_WASTE_TRANSMUTATION
+     TECH_COLONY_ARCOLOGY: icon TECH_HZ_HABITAT_BIOSECURITY now implied by TECH_GALACTIC_LIFESTYLE
+     TECH_ASTROECOLOGY: icon TECH_HZ_ECOPOIESIS now implied by TECH_GALACTIC_LIFESTYLE
+     TECH_CLOSED_ECONOMIES: icon TECH_HZ_ORBITAL_REFLECTORS now implied by TECH_PLANETARY_TERRAFORMING
+     TECH_ADAPTIVE_ARCHITECTURE: icon TECH_HZ_INTERSTELLAR_PRECURSORS now implied by TECH_PLANET_CRACKING
+     TECH_STAR_LIFTING: icon TECH_HZ_GOSSAMER_STRUCTURES now implied by TECH_ADAPTIVE_ARCHITECTURE
+     TECH_HZ_SATELLITE_NAVIGATION: icon TECH_HZ_ATOMIC_TIMEKEEPING now implied by TECH_HZ_SATELLITE_ALTIMETRY
+     TECH_HZ_DOUBLE_ENTRY_BOOKKEEPING: icon TECH_BANKING now implied by TECH_HZ_WOOL_STAPLE
+     TECH_HZ_TECHNICAL_CERAMICS: icon TECH_ELECTRONICS now implied by TECH_HZ_BIOETHICS
+     TECH_HZ_DNA_SEQUENCING: icon TECH_MOLECULAR_BIOLOGY now implied by TECH_HZ_CHROMATOGRAPHY
+     TECH_HZ_MICROELECTROMECHANICAL_SYSTEMS: icon TECH_HZ_PHOTOLITHOGRAPHY now implied by TECH_COILGUN
+mandatory for TECH_KARDASHEV_ASCENSION: 776 of 824 enabled techs before, 1422 of 1476 after; new techs on the mandatory path: 646 of 652
+back-fill: 267 of the 652 new techs have no new tech among their prerequisites (all open at once in a game that owns every old tech); longest chain of new techs: 13; per era: PREHISTORIC 7, ANCIENT 28, CLASSICAL 24, MEDIEVAL 27, RENAISSANCE 37, INDUSTRIAL 24, ATOMIC 30, INFORMATION 27, NANOTECH 27, TRANSHUMAN 23, STELLAR 13
+baseline: TECH_ATOMIC_LIFESTYLE has 5 AND prerequisites in the live tree
+arrow lengths before: [(1, 732), (2, 90), (3, 8), (4, 1)]
+arrow lengths after : [(1, 1336), (2, 107), (3, 30), (4, 5), (6, 2), (7, 1), (9, 1), (11, 1)]
+existing arrow lengthened by inserted columns: TECH_MEDIEVAL_LIFESTYLE <- TECH_PAVED_ROADS spans 4 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_RENAISSANCE_LIFESTYLE <- TECH_ANATOMY spans 6 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_INDUSTRIAL_LIFESTYLE <- TECH_REPRESENTATIVE_DEMOCRACY spans 6 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_ATOMIC_LIFESTYLE <- TECH_RADIO spans 9 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_EXTREME_SPORTS <- TECH_COUNTERCULTURE spans 4 columns (was 3)
+existing arrow lengthened by inserted columns: TECH_INFORMATION_LIFESTYLE <- TECH_COMPOSITES spans 11 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_PERSONALIZED_HEALTH <- TECH_BIOMATHEMATICS spans 4 columns (was 3)
+long arrow: TECH_BRAIN_MACHINE_INTERFACE <- TECH_AUGMENTED_REALITY spans 4 columns (was 4)
+columns with enabled techs: 137 before, 188 after (51 inserted)
+NOTE: 51 inserted columns is outside the 10-20 the brief calls moderate
+arrows passing through an occupied cell: 7 before, 7 after
+  arrows into / out of new techs that cross a cell: 0
+  existing arrows that cross a NEW tech's cell: 0
+  existing arrows that newly cross an existing cell (because of the shift): 0
+  crossings of the live tree that the weave removes: 0
+overlapping vertical runs of arrows with different ends ("tangles"): 0 before, 0 after, 0 of them new
+--- violations: 0 ---

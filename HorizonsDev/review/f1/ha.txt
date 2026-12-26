@@ -1,0 +1,303 @@
+===== HA BUILDING_HZ_PATHFINDERS_LODGE Pathfinder's Lodge
+   PrereqTech=TECH_EXPLORATION
+   PrereqOrBuildings: BuildingType=BUILDING_STORAGE_PIT BuildingType=BUILDING_GRANARY BuildingType=BUILDING_BARTER_POST BuildingType=BUILDING_TRADING_POST
+   ObsoleteTech=TECH_CARTOGRAPHY
+   iCost=139
+   UnitCombatFreeExperiences/UnitCombatFreeExperience: UnitCombatType=UNITCOMBAT_RECON iExperience=2
+   UnitCombatFreeExperiences/UnitCombatFreeExperience: UnitCombatType=UNITCOMBAT_HUNTER iExperience=1
+   iPower=2
+  STRAT: Recon and hunter units trained here start with extra experience. Build one in the city that supplies your scouts and hunters.
+===== HA BUILDING_HZ_WAR_GALLEY_SLIP War Galley Slip
+   ConstructSound=AS2D_BUILD_HARBOR
+   PrereqTech=TECH_NAVAL_WARFARE
+   bWater=1
+   PrereqOrBuildings: BuildingType=BUILDING_CANOE_BUILDER BuildingType=BUILDING_BOATYARD BuildingType=BUILDING_SHIPWRIGHT BuildingType=BUILDING_SHIPYARD
+   ObsoleteTech=TECH_NAVAL_CANNON
+   iCost=139
+   UnitCombatFreeExperiences/UnitCombatFreeExperience: UnitCombatType=UNITCOMBAT_WOODEN_SHIPS iExperience=2
+   UnitProductionModifiers/UnitProductionModifier: UnitType=UNIT_WARGALLEY iProductionModifier=10
+   UnitProductionModifiers/UnitProductionModifier: UnitType=UNIT_TRIREME iProductionModifier=10
+   iPower=3
+  STRAT: Wooden warships built in this coastal city start with extra experience, and war galleys and triremes are built a little faster. Useful in the one or two ports where you build your early fleet.
+===== HA BUILDING_HZ_SPECIMEN_HOUSE Naturalist's Specimen House
+   PrereqTech=TECH_TAXONOMY
+   PrereqOrBuildings: BuildingType=BUILDING_STORAGE_PIT BuildingType=BUILDING_GRANARY BuildingType=BUILDING_BARTER_POST BuildingType=BUILDING_TRADING_POST
+   ObsoleteTech=TECH_BIOLOGY
+   iCost=125
+   CommerceChanges: -1 1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_EDUCATION iAmountPerTurn=2
+  STRAT: A cheap early source of research and education at a small cost in gold. Worth building in any city that can spare the upkeep.
+===== HA BUILDING_HZ_TOWER_OF_JERICHO Tower of Jericho
+   ConstructSound=AS2D_BUILD_WALLS
+   PrereqTech=TECH_SEDENTARY_LIFESTYLE
+   PrereqOrBuildings: BuildingType=BUILDING_PALISADE BuildingType=BUILDING_EARTH_WALL BuildingType=BUILDING_WALLS BuildingType=BUILDING_HIGH_WALLS
+   ObsoleteTech=TECH_ENGINEERING
+   iCost=666
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_STONE iProductonModifier=100
+   CommerceChanges: 0 0 3
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange=1
+   iDefense=40
+   iLineOfSight=1
+   iPower=4
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: A strong early boost to the defence of one city, with a wider view over the surrounding land and a trickle of Great Engineer points. Build it in an exposed town that already has a wall; it stops working once Engineering is known.
+===== HA BUILDING_HZ_NEWGRANGE Newgrange
+   ConstructSound=AS2D_BUILD_STONEHENGE
+   PrereqTech=TECH_CEREMONY
+   iPrereqPopulation=3
+   PrereqOrBuildings: BuildingType=BUILDING_TUMULUS BuildingType=BUILDING_ANCIENT_CUSTOMS
+   ObsoleteTech=TECH_THEOLOGY
+   iCost=918
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_STONE iProductonModifier=100
+   CommerceChanges: 0 0 5
+   CommerceChangeDoubleTimes: 0 0 1000
+   SpecialistCounts/SpecialistCount: SpecialistType=SPECIALIST_PRIEST iSpecialistCount=1
+   FreeSpecialistCounts/FreeSpecialistCount: SpecialistType=SPECIALIST_PRIEST iFreeSpecialistCount=1
+   GreatPeopleUnitType=UNIT_PROPHET
+   iGreatPeopleRateChange=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=5
+  STRAT: Gives a free Priest, room for another, Great Prophet points and steady culture. A good early wonder for a city with a burial mound that you want to turn into a religious and cultural centre; its benefits end with Theology.
+===== HA BUILDING_HZ_SKARA_BRAE Skara Brae
+   PrereqTech=TECH_FURNITURE_MAKING
+   iPrereqPopulation=3
+   Bonus=BONUS_STONE
+   PrereqOrBuildings: BuildingType=BUILDING_FURNITURE_MAKER BuildingType=BUILDING_LUXURY_FURNITURE_WORKSHOP
+   ObsoleteTech=TECH_ARCHITECTURE
+   iCost=1056
+   iHealth=2
+   iHappiness=1
+   CommerceChanges: 0 0 4
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_DISEASE iAmountPerTurn=-5
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=4
+  STRAT: Makes its city markedly healthier and a little happier, and steadily reduces disease. Build it where sickness rather than food stops the city from growing; it needs a supply of Stone and is obsolete with Architecture.
+===== HA BUILDING_HZ_STEP_PYRAMID Step Pyramid of Djoser
+   ConstructSound=AS2D_BUILD_PYRAMID
+   PrereqTech=TECH_MUMMIFICATION
+   iPrereqPopulation=3
+   PrereqBonuses: Bonus=BONUS_STONE Bonus=BONUS_MARBLE Bonus=BONUS_BRICKS
+   iCost=834
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_STONE iProductonModifier=100
+   CommerceChanges: 0 0 4
+   CommerceChangeDoubleTimes: 0 0 1000
+   SpecialistCounts/SpecialistCount: SpecialistType=SPECIALIST_ENGINEER iSpecialistCount=1
+   FreeSpecialistCounts/FreeSpecialistCount: SpecialistType=SPECIALIST_ENGINEER iFreeSpecialistCount=1
+   GreatPeopleUnitType=UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=4
+  STRAT: A free Engineer, an extra Engineer slot and Great Engineer points make this the wonder for a city that will go on to build other wonders. It is built much faster with Stone.
+===== HA BUILDING_HZ_EXPEDITION_TO_PUNT Expedition to Punt
+   ConstructSound=AS2D_BUILD_HARBOR
+   PrereqTech=TECH_EXPLORATION
+   iPrereqPopulation=3
+   bWater=1
+   iMinAreaSize=10
+   PrereqOrBuildings: BuildingType=BUILDING_BOATYARD BuildingType=BUILDING_SHIPWRIGHT BuildingType=BUILDING_SHIPYARD
+   ObsoleteTech=TECH_ASTRONOMY
+   iCost=834
+   CommerceChanges: 0 0 3
+   CommerceChangeDoubleTimes: 0 0 1000
+   ExtraFreeBonuses/ExtraFreeBonus: FreeBonus=BONUS_IVORY iNumFreeBonuses=1
+   GreatPeopleUnitType=UNIT_MERCHANT
+   iGreatPeopleRateChange=2
+   iTradeRoutes=1
+   iTradeRouteModifier=25
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: Adds a trade route to a coastal city, makes all of that city's trade routes more profitable and brings home a supply of Ivory. Build it in your best trading port; it becomes obsolete with Astronomy.
+===== HA BUILDING_HZ_SHIPSHEDS_OF_ZEA Shipsheds of Zea
+   ConstructSound=AS2D_BUILD_HARBOR
+   PrereqTech=TECH_NAVAL_WARFARE
+   iPrereqPopulation=3
+   bWater=1
+   iMinAreaSize=10
+   PrereqOrBuildings: BuildingType=BUILDING_HZ_WAR_GALLEY_SLIP BuildingType=BUILDING_BOATYARD BuildingType=BUILDING_SHIPWRIGHT BuildingType=BUILDING_SHIPYARD
+   ObsoleteTech=TECH_NAVAL_CANNON
+   iCost=834
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_STONE iProductonModifier=100
+   CommerceChanges: 0 0 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_ADMIRAL
+   iGreatPeopleRateChange=1
+   DomainFreeExperiences/DomainFreeExperience: DomainType=DOMAIN_SEA iExperience=2
+   DomainProductionModifiers/DomainProductionModifier: DomainType=DOMAIN_SEA iProductionModifier=10
+   HealUnitCombatTypes/HealUnitCombatType: UnitCombatType=UNITCOMBAT_HEALS_AS_NAVAL iHeal=5
+   iPower=6
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=2
+  STRAT: Ships built in this port start with extra experience, are built a little faster and repair more quickly while they lie here. The wonder for the coastal city that will be your main naval base until Naval Cannon makes it obsolete.
+===== HA BUILDING_HZ_GARDEN_OF_THUTMOSE Botanical Garden of Thutmose
+   ConstructSound=AS2D_BUILD_ARBORETUM
+   PrereqTech=TECH_TAXONOMY
+   PrereqOrBuildings: BuildingType=BUILDING_HZ_SPECIMEN_HOUSE BuildingType=BUILDING_WILD_HERBS_GATHERER BuildingType=BUILDING_HEALERS_HUT BuildingType=BUILDING_HERBALIST
+   ObsoleteTech=TECH_BOTANY
+   iCost=750
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_STONE iProductonModifier=100
+   iHealth=1
+   CommerceChanges: 0 2 3
+   CommerceChangeDoubleTimes: 0 0 1000
+   SpecialistCounts/SpecialistCount: SpecialistType=SPECIALIST_SCIENTIST iSpecialistCount=1
+   SpecialistCounts/SpecialistCount: SpecialistType=SPECIALIST_DOCTOR iSpecialistCount=1
+   GreatPeopleUnitType=UNIT_SCIENTIST
+   iGreatPeopleRateChange=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_EDUCATION iAmountPerTurn=5
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: Early research, education and a little health in one city, with room for a Scientist and a Doctor. Build it in the city you intend to make your centre of learning; Botany makes it obsolete.
+===== HA BUILDING_HZ_EPIC_OF_GILGAMESH Epic of Gilgamesh
+   ConstructSound=AS2D_BUILD_LIBRARY
+   PrereqTech=TECH_ORATORY
+   iPrereqPopulation=3
+   PrereqOrBuildings: BuildingType=BUILDING_TABLET_MAKER BuildingType=BUILDING_ANTIQUE_SHOP
+   iCost=1008
+   CommerceChanges: 0 0 6
+   CommerceChangeDoubleTimes: 0 0 1000
+   CommerceModifiers: 0 0 10
+   SpecialistCounts/SpecialistCount: SpecialistType=SPECIALIST_ARTIST iSpecialistCount=2
+   GreatPeopleUnitType=UNIT_ARTIST
+   iGreatPeopleRateChange=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_EDUCATION iAmountPerTurn=5
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=4
+  STRAT: A pure culture wonder: a large flow of culture that is further multiplied in this city, room for Artists and Great Artist points. Use it to push back a rival's borders or to found a cultural capital.
+===== HA BUILDING_HZ_TYRIAN_PURPLE Tyrian Purple Dye Works
+   ConstructSound=AS2D_BUILD_MARKETPLACE
+   PrereqTech=TECH_TEXTILE_LOOM
+   iPrereqPopulation=3
+   bWater=1
+   iMinAreaSize=10
+   PrereqBonuses: Bonus=BONUS_MUREX Bonus=BONUS_DYE
+   ObsoleteTech=TECH_CHEMISTRY
+   iCost=918
+   iHealth=-1
+   CommerceChanges: 5 0 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   BonusCommercePercentChanges/BonusCommercePercentChange/BonusType=BONUS_MUREX
+   BonusCommercePercentChanges/BonusCommercePercentChange/CommercePercents: 200
+   ExtraFreeBonuses/ExtraFreeBonus: FreeBonus=BONUS_DYE iNumFreeBonuses=2
+   SpecialistCounts/SpecialistCount: SpecialistType=SPECIALIST_MERCHANT iSpecialistCount=2
+   GreatPeopleUnitType=UNIT_MERCHANT
+   iGreatPeopleRateChange=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_WATER_POLLUTION iAmountPerTurn=3
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=2
+  STRAT: A rich source of gold for a coastal city, richer still if you have Murex, with room for Merchants and spare Dye to trade away; the stench costs the city a little health. Chemistry makes it obsolete.
+===== HA BUILDING_HZ_APIARY_OF_TEL_REHOV Apiary of Tel Rehov
+   ConstructSound=AS2D_BUILD_GRANARY
+   PrereqTech=TECH_APICULTURE
+   PrereqInCityBuildings: BuildingType=BUILDING_APIARY
+   iCost=792
+   iHealth=1
+   YieldChanges: 2
+   CommerceChanges: 0 0 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   ExtraFreeBonuses/ExtraFreeBonus: FreeBonus=BONUS_HONEY iNumFreeBonuses=2
+   ExtraFreeBonuses/ExtraFreeBonus: FreeBonus=BONUS_WAX iNumFreeBonuses=1
+   GlobalBuildingExtraCommerces/BuildingExtraCommerce/BuildingType=BUILDING_APIARY
+   GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges: 1
+   GreatPeopleUnitType=UNIT_MERCHANT
+   iGreatPeopleRateChange=1
+   bTeamShare=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=2
+  STRAT: Extra food and health for its city, spare Honey and Wax to trade, and a little more gold from every Apiary you own. Best in an empire that builds Apiaries widely.
+===== HA BUILDING_HZ_ROYAL_GAME_OF_UR Royal Game of Ur
+   PrereqTech=TECH_BOARD_GAMES
+   iPrereqPopulation=3
+   PrereqOrBuildings: BuildingType=BUILDING_TOY_CARVER BuildingType=BUILDING_TOY_MAKER BuildingType=BUILDING_GAMBLING_DEN BuildingType=BUILDING_GAMBLING_HALL
+   iCost=876
+   iHappiness=1
+   iAreaHappiness=1
+   CommerceChanges: 0 0 3
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_ARTIST
+   iGreatPeopleRateChange=1
+   bTeamShare=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: Makes this city happier and adds a little contentment to every city you own on the same continent. Worth building as soon as unhappiness begins to limit the size of your cities.
+===== HA BUILDING_HZ_NEBRA_SKY_DISC Nebra Sky Disc
+   ConstructSound=AS2D_BUILD_OBSERVATORY
+   PrereqTech=TECH_ASTROLOGY
+   iPrereqPopulation=3
+   Bonus=BONUS_BRONZE_WARES
+   PrereqOrBuildings: BuildingType=BUILDING_STARGAZERS_HUT BuildingType=BUILDING_ASTROLOGY_SCHOOL
+   ObsoleteTech=TECH_ASTRONOMY
+   iCost=1152
+   CommerceChanges: 0 2 4
+   CommerceChangeDoubleTimes: 0 0 1000
+   GlobalBuildingExtraCommerces/BuildingExtraCommerce/BuildingType=BUILDING_STARGAZERS_HUT
+   GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges: 0 1
+   GlobalBuildingExtraCommerces/BuildingExtraCommerce/BuildingType=BUILDING_ASTROLOGY_SCHOOL
+   GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges: 0 1
+   GreatPeopleUnitType=UNIT_SCIENTIST
+   iGreatPeopleRateChange=2
+   bTeamShare=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_EDUCATION iAmountPerTurn=5
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=4
+  STRAT: Adds research in its own city and in every Stargazer's Hut and Astrology School you own, and produces Great Scientist points. Most valuable to an empire of many cities that each keep a watcher of the skies; Astronomy makes it obsolete.
+===== HA BUILDING_HZ_STABLES_OF_KIKKULI Stables of Kikkuli
+   ConstructSound=AS2D_BUILD_STABLE
+   PrereqTech=TECH_VETERINARY_MEDICINE
+   iPrereqPopulation=3
+   Bonus=BONUS_HORSE
+   PrereqOrBuildings: BuildingType=BUILDING_STABLE BuildingType=BUILDING_KNIGHTS_STABLE
+   ObsoleteTech=TECH_CAVALRY_TACTICS
+   iCost=1104
+   CommerceChanges: 0 0 2
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_GENERAL
+   iGreatPeopleRateChange=1
+   UnitCombatFreeExperiences/UnitCombatFreeExperience: UnitCombatType=UNITCOMBAT_MOUNTED iExperience=3
+   UnitCombatProdModifiers/UnitCombatProdModifier: UnitCombatProd=UNITCOMBAT_MOUNTED iUnitCombatProdModifier=20
+   iPower=6
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=2
+  STRAT: Mounted units trained in this city start with extra experience and are built faster. Put it in the city with Horses and a stable where you will raise your chariots and cavalry; it is obsolete with Cavalry Tactics.
+===== HA BUILDING_HZ_BABYLONIAN_KITCHEN Babylonian Kitchen Tablets
+   PrereqTech=TECH_CUISINE
+   iPrereqPopulation=3
+   PrereqOrBuildings: BuildingType=BUILDING_BUTCHERY BuildingType=BUILDING_BAKERY BuildingType=BUILDING_TAVERN
+   iCost=1104
+   CommerceChanges: 0 0 3
+   CommerceChangeDoubleTimes: 0 0 1000
+   BonusHealthChanges/BonusHealthChange: BonusType=BONUS_SHEEP iHealthChange=1
+   BonusHealthChanges/BonusHealthChange: BonusType=BONUS_POULTRY iHealthChange=1
+   iGlobalHealth=1
+   GreatPeopleUnitType=UNIT_DOCTOR
+   iGreatPeopleRateChange=1
+   bTeamShare=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: Improves health in every one of your cities and gives further health here from Sheep and Poultry. Build it when unhealthiness is holding back growth across the empire rather than in a single city.
+===== HA BUILDING_HZ_LJUBLJANA_WHEEL Ljubljana Marshes Wheel
+   PrereqTech=TECH_THE_WHEEL
+   PrereqInCityBuildings: BuildingType=BUILDING_WHEELWRIGHT
+   ObsoleteTech=TECH_MACHINERY
+   iCost=792
+   CommerceChanges: 0 0 3
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange=1
+   FreeBuilding=BUILDING_WHEELWRIGHT
+   bTeamShare=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: Places a free Wheelwright in every one of your cities, giving each one that has timber a little production and gold. The more cities you have the more it is worth, so build it early in a wide empire; it is obsolete with Machinery.
+===== HA BUILDING_HZ_DHOLAVIRA Reservoirs of Dholavira
+   ConstructSound=AS2D_BUILD_AQUEDUCT
+   PrereqTech=TECH_IRRIGATION
+   iPrereqPopulation=3
+   PrereqBonuses: Bonus=BONUS_STONE Bonus=BONUS_BRICKS
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_DESERT bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_DUNES bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_SCRUB bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_SALT_FLATS bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_BADLAND bPrereqTerrain=1
+   ObsoleteTech=TECH_STEAM_POWER
+   iCost=960
+   BonusProductionModifiers/BonusProductionModifier: BonusType=BONUS_STONE iProductonModifier=100
+   iHealth=2
+   CommerceChanges: 0 0 3
+   CommerceChangeDoubleTimes: 0 0 1000
+   GreatPeopleUnitType=UNIT_GREAT_ENGINEER
+   iGreatPeopleRateChange=2
+   iFoodKept=15
+   bProvidesFreshWater=1
+   Properties/Property: PropertyType=PROPERTY_FLAMMABILITY iPropertyValue=-10
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: Gives a dry city fresh water, better health, a reserve of food that is kept when the city grows and some protection against fire. It can only be built where there is desert or other arid land nearby, and Steam Power makes it obsolete.

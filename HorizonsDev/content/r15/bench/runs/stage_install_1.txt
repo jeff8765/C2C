@@ -1,0 +1,15 @@
+﻿  tech unit: weave output C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\weave\out - SWAPPED for the installed round-14 unit
+  tech unit preflight ok (scratch copy): check, apply, apply again, revert; 661 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 580 of them; core file 1106602 -> 1138231 bytes; every prerequisite resolves; revert = original bytes
+  painted pictures of the staged round-8 / round-9 batches: 232 packed as the art build packs them (stand-ins only where none is painted yet)
+  placeholder texts of the weave: 0 keys installed
+  Python/Contrib/HzVoyages.py copied
+  Python/Contrib/HzVoyagesData.py copied
+  Python/Contrib/HzVoyagesScreen.py copied
+  core patch tools\apply_core_patch_lv.py: apply
+    mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+    Assets/Python/EntryPoints/CvRandomEventInterface.py: patched (existing backup kept)
+    Assets/Config/init.xml: patched (existing backup kept)
+  tech unit: core patch (apply_core_patch_techs.py apply)
+    core tech file patched (1138231 bytes, sha256 6c4e992b203f; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+test install: 82 files (57 pictures: 57 painted, 0 stand-ins copied from existing pictures; generated art defines: 15 buildings, 0 resources, 5 splashes - 20 of them with their painted picture); 3 mod files changed (copies kept)
+  tech unit: installed: 944 core technologies + 661 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)

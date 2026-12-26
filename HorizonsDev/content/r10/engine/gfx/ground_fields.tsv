@@ -1,0 +1,19 @@
+# Improvements whose model is a picture of the whole tile (art overhaul, 2026-12-23). Read by
+#   make_layer_lsystem.py   writes one entry per improvement into the plot layout file: the model without its ground picture
+#                           (<folder>_top.nif) and, as a second piece, the ground picture (<folder>_field.nif, bForceGround)
+#   art3d/fields.py         makes these two files from the model; art3d/install_v2.py runs it at every install
+# After a change here: art3d/install_v2.py install <folder>, then tools/plot_layout.py update.
+# Why: the engine draws rivers and roads before improvements; only such a ground piece lies under them.
+# Columns: improvement type (without IMPROVEMENT_), model folder under Art/Terrain/Horizons (= name of the model), scale in the layout file
+# (0.9 = the size at which the game draws an improvement that has no entry; the models are built 10/9 larger for it)
+type	model	scale
+HZ_CATTLE_RANCH	hz_impr_steppe_farmstead	0.9
+HZ_STEPPE_FARMSTEAD	hz_impr_steppe_farmstead	0.9
+HZ_OPEN_SKY_FIELDS	hz_impr_open_sky_fields	0.9
+HZ_POLDER	hz_impr_open_sky_fields	0.9
+HZ_OPEN_AIR_TOWNSHIP	hz_impr_open_air_township	0.9
+HZ_BOREAL_WOODLAND	hz_impr_boreal_woodland	0.9
+HZ_FROST_HARDY_ORCHARD	hz_impr_frost_hardy_orchard	0.9
+HZ_PIONEER_CRUST	hz_impr_pioneer_crust	0.9
+HZ_TUNDRA_MEADOW	hz_impr_tundra_meadow	0.9
+HZ_REGOLITH_GARDENS	hz_impr_regolith_gardens	0.9

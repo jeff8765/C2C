@@ -1,0 +1,1295 @@
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvGameObject.cpp /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvGameObject.cpp
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvGameObject.cpp	2026-11-16 18:45:47.712927300 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvGameObject.cpp	2026-12-14 18:39:52.378103000 -0800
+@@ -570,6 +570,40 @@
+ 	else foreach(eType, func);
+ }
+ 
++// Horizons r21 E1 (2026-12): the solver's propagator targets.  enumerateRelatedCond(PLOT or CITY, SAME_PLOT / NEAR)
++// reaches, per plot, CvGameObjectPlot::foreachOn: PLOT -> func(this); CITY -> foreach -> func(city) if the plot has a
++// city; func = callFuncIf (pExpr->evaluate, then addToVector) or addToVector.  These do exactly that, minus the
++// heap-allocated bst::function copies.  Only for eType GAMEOBJECT_PLOT / GAMEOBJECT_CITY (the caller checks).
++void CvGameObjectPlot::hzEnumerateOnCond(std::vector<const CvGameObject*>& kEnum, GameObjectTypes eType, const BoolExpr* pExpr) const
++{
++	const CvGameObject* pTarget = NULL;
++	if (eType == GAMEOBJECT_PLOT)
++	{
++		pTarget = this;
++	}
++	else if (eType == GAMEOBJECT_CITY)
++	{
++		const CvCity* pCity = m_pPlot->getPlotCity();
++		if (pCity)
++		{
++			pTarget = pCity->getGameObject();
++		}
++	}
++	if (pTarget != NULL && (pExpr == NULL || pExpr->evaluate(pTarget)))
++	{
++		kEnum.push_back(pTarget);
++	}
++}
++
++// Horizons r21 E1: the rect walk of foreachNear (same iterator, same order), each plot as in foreachOn
++void CvGameObjectPlot::hzEnumerateNearCond(std::vector<const CvGameObject*>& kEnum, GameObjectTypes eType, const BoolExpr* pExpr, int iDistance) const
++{
++	foreach_(const CvPlot* pPlot, m_pPlot->rect(iDistance, iDistance))
++	{
++		pPlot->getGameObject()->hzEnumerateOnCond(kEnum, eType, pExpr);
++	}
++}
++
+ void CvGameObjectPlot::foreachNear(GameObjectTypes eType, bst::function<void(const CvGameObject*)> func, int iDistance) const
+ {
+ 	foreach_(const CvPlot* pPlot, m_pPlot->rect(iDistance, iDistance))
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvGameObject.h /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvGameObject.h
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvGameObject.h	2026-11-16 17:08:51.055022800 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvGameObject.h	2026-12-14 18:39:52.380613700 -0800
+@@ -235,6 +235,10 @@
+ 	virtual void foreachNear(GameObjectTypes eType, bst::function<void (const CvGameObject*)> func, int iDistance) const;
+ 	virtual void foreachRelated(GameObjectTypes eType, RelationTypes eRelation, bst::function<void (const CvGameObject*)> func, int iData = 0) const;
+ 
++	// Horizons r21 E1: foreachOn / foreachNear into a vector, with an optional condition, for PLOT and CITY targets
++	// only, without bst::function temporaries (same objects, same order as enumerateRelatedCond)
++	void hzEnumerateOnCond(std::vector<const CvGameObject*>& kEnum, GameObjectTypes eType, const BoolExpr* pExpr) const;
++	void hzEnumerateNearCond(std::vector<const CvGameObject*>& kEnum, GameObjectTypes eType, const BoolExpr* pExpr, int iDistance) const;
+ 	virtual void foreachManipulator(ManipCallbackFn func) const;
+ 
+ 	virtual bool isTag(TagTypes eTag) const;
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvGlobals.cpp /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvGlobals.cpp
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvGlobals.cpp	2026-12-01 21:44:32.581715800 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvGlobals.cpp	2026-12-14 18:39:52.382626900 -0800
+@@ -743,8 +743,12 @@
+ 	return *(m_paModLoadControls[iIndex]);
+ }
+ 
++// Horizons r21 A1: CvPlayerAI.cpp keeps a per-bonus index of unit / building infos; it must not outlive the infos.
++void hzPerf21InvalidateBonusIndex();
++
+ void cvInternalGlobals::updateReplacements()
+ {
++	hzPerf21InvalidateBonusIndex(); // Horizons r21 A1
+ //ReplacementStep
+ 	m_WorldInfoReplacements.updateReplacements(m_paWorldInfo);
+ 	m_UnitInfoReplacements.updateReplacements(m_paUnitInfo);
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPlayer.cpp /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPlayer.cpp
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPlayer.cpp	2026-12-01 21:44:32.590257900 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPlayer.cpp	2026-12-14 18:39:52.386613400 -0800
+@@ -76,7 +76,11 @@
+ 
+ 		if (!m_init)
+ 		{
+-			init();
++			if (!(GC.getHZ_PERF21_OFF() & 32)) // Horizons r21 B2
++			{
++				initClosure();
++			}
++			else init();
+ 		}
+ 		return m_validUpgrades.find(UpgradePair(eFromUnit, eToUnit)) != m_validUpgrades.end();
+ 	}
+@@ -107,6 +111,59 @@
+ 		m_init = true;
+ 	}
+ 
++	// Horizons r21 B2 (2026-12, engine/perf21/notes_B.md): init() enumerates every upgrade PATH from every unit type
++	// (a depth-first walk with no visited set that scans the whole direct-upgrade list at every step), exponential in
++	// the depth of the upgrade tree; with 2,418 unit types it cost about 0.2 s per player at the first upgrade check
++	// after every load.  This builds the same set - (base, t) for every unit type t reached from base over one or more
++	// direct upgrades - with one walk per base that expands each unit type at most once.  Only find() reads the set.
++	void initClosure()
++	{
++		PROFILE_FUNC();
++
++		const int iNumUnits = GC.getNumUnitInfos();
++		std::vector< std::vector<UnitTypes> > aDirect(iNumUnits);
++
++		for (int iUnit = 0; iUnit < iNumUnits; iUnit++)
++		{
++			const CvUnitInfo& unitInfo = GC.getUnitInfo(static_cast<UnitTypes>(iUnit));
++			for (int i = 0; i < unitInfo.getNumUnitUpgrades(); i++)
++			{
++				aDirect[iUnit].push_back(static_cast<UnitTypes>(unitInfo.getUnitUpgrade(i)));
++			}
++		}
++		std::vector<int> aiExpandedFor(iNumUnits, -1); // the last base unit for which the type was put on the stack
++		std::vector<int> aiStack;
++
++		for (int iBase = 0; iBase < iNumUnits; iBase++)
++		{
++			aiStack.clear();
++			aiStack.push_back(iBase);
++
++			while (!aiStack.empty())
++			{
++				const int iType = aiStack.back();
++				aiStack.pop_back();
++
++				const std::vector<UnitTypes>& aNext = aDirect[iType];
++
++				for (int j = 0; j < (int)aNext.size(); j++)
++				{
++					const int iTo = aNext[j];
++
++					m_validUpgrades.insert(UpgradePair(static_cast<UnitTypes>(iBase), aNext[j]));
++
++					// a target outside the unit list has no upgrades of its own (init() found none for it either)
++					if (iTo >= 0 && iTo < iNumUnits && aiExpandedFor[iTo] != iBase)
++					{
++						aiExpandedFor[iTo] = iBase;
++						aiStack.push_back(iTo);
++					}
++				}
++			}
++		}
++		m_init = true;
++	}
++
+ 	template < class DirectUpgradeCont_, class ValidUpgradeCont_ >
+ 	void populateUpgradeChain(UnitTypes eBaseType, UnitTypes eType, const DirectUpgradeCont_& directUpgrades, ValidUpgradeCont_& validUpgrades)
+ 	{
+@@ -21261,7 +21318,37 @@
+ 			}
+ 		}
+ 
+-		if (bPickPlot)
++		if (bPickPlot && !(GC.getHZ_PERF21_OFF() & 256))
++		{
++			// Horizons r21 B4 (2026-12, engine/perf21/notes_B.md): the first two tests of CvPlot::canTrigger (own plot,
++			// plot type) made here, so most plots are passed over without the call (179 of the 203 triggers that scan
++			// the whole map are own-plot triggers).  canTrigger has no side effect: the same plots in the same order
++			// reach apPlots, so the "Event pick plot" draw below is unchanged.
++			const PlayerTypes eHzMe = getID();
++			const bool bHzOwnPlot = kTrigger.isOwnPlot();
++			const int iHzPlotType = kTrigger.getPlotType();
++			const CvMap& kHzMap = GC.getMap();
++			const int iHzNumPlots = kHzMap.numPlots();
++
++			for (int iPlot = 0; iPlot < iHzNumPlots; ++iPlot)
++			{
++				CvPlot* pLoopPlot = kHzMap.plotByIndex(iPlot);
++
++				if (bHzOwnPlot && pLoopPlot->getOwner() != eHzMe)
++				{
++					continue;
++				}
++				if (iHzPlotType != NO_PLOT && pLoopPlot->getPlotType() != iHzPlotType)
++				{
++					continue;
++				}
++				if (pLoopPlot->canTrigger(eEventTrigger, eHzMe))
++				{
++					apPlots.push_back(pLoopPlot);
++				}
++			}
++		}
++		else if (bPickPlot)
+ 		{
+ 			for (int iPlot = 0; iPlot < GC.getMap().numPlots(); ++iPlot)
+ 			{
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPlayerAI.cpp /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPlayerAI.cpp
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPlayerAI.cpp	2026-12-01 21:44:32.603287500 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPlayerAI.cpp	2026-12-14 18:39:52.390612900 -0800
+@@ -1172,6 +1172,87 @@
+ 	}
+ }
+ 
++// Horizons r21 B1 (2026-12, engine/perf21/notes_B.md): CvPlayer::canFound memoised for the length of one found-value
++// pass.  calculateCitySites -> AI_updateFoundValues / AI_recalculateFoundValues -> AI_foundValue ->
++// AI_countDeadlockedBonuses asked canFound of the same plots again and again (every plot within a city radius of every
++// resource around every candidate site), each answer a rect scan for nearby cities.  Inside a pass nothing canFound
++// reads changes (the pass writes only found values and area best found values, and has no random numbers), so the
++// first answer per plot is kept until the outermost pass of that player ends; then the memo is dead.  A pass of
++// another player opened inside one (possible through CvArea::getBestFoundValue) runs without the memo.
++namespace
++{
++	int s_iHzFoundMemoDepth = 0;
++	PlayerTypes s_eHzFoundMemoPlayer = NO_PLAYER;
++	const CvMap* s_pHzFoundMemoMap = NULL;
++	std::vector<signed char> s_aiHzFoundMemo; // per plot index: -1 = not asked yet, 0 / 1 = canFound's answer
++
++	class HzFoundMemoScope
++	{
++	public:
++		explicit HzFoundMemoScope(const PlayerTypes ePlayer) : m_bCounted(false)
++		{
++			if (GC.getHZ_PERF21_OFF() & 2)
++			{
++				return;
++			}
++			if (s_iHzFoundMemoDepth == 0)
++			{
++				s_eHzFoundMemoPlayer = ePlayer;
++				s_pHzFoundMemoMap = &GC.getMap();
++				s_aiHzFoundMemo.assign((size_t)GC.getMap().numPlots(), (signed char)-1);
++			}
++			else if (s_eHzFoundMemoPlayer != ePlayer)
++			{
++				return;
++			}
++			s_iHzFoundMemoDepth++;
++			m_bCounted = true;
++		}
++
++		~HzFoundMemoScope()
++		{
++			if (m_bCounted)
++			{
++				s_iHzFoundMemoDepth--;
++				if (s_iHzFoundMemoDepth == 0)
++				{
++					s_eHzFoundMemoPlayer = NO_PLAYER;
++					s_pHzFoundMemoMap = NULL;
++				}
++			}
++		}
++
++	private:
++		bool m_bCounted;
++	};
++
++	// = kPlayer.canFound(iX, iY, false); from the memo while a pass of kPlayer is open on the current map
++	bool hzCanFoundMemo(const CvPlayer& kPlayer, const int iX, const int iY)
++	{
++		if (s_iHzFoundMemoDepth > 0 && s_eHzFoundMemoPlayer == kPlayer.getID() && s_pHzFoundMemoMap == &GC.getMap())
++		{
++			const CvPlot* pPlot = GC.getMap().plot(iX, iY);
++
++			if (pPlot != NULL)
++			{
++				const int iIndex = GC.getMap().plotNum(pPlot->getX(), pPlot->getY());
++
++				if (iIndex >= 0 && iIndex < (int)s_aiHzFoundMemo.size())
++				{
++					signed char& cMemo = s_aiHzFoundMemo[iIndex];
++
++					if (cMemo < 0)
++					{
++						cMemo = kPlayer.canFound(iX, iY, false) ? 1 : 0;
++					}
++					return cMemo != 0;
++				}
++			}
++		}
++		return kPlayer.canFound(iX, iY, false);
++	}
++}
++
+ void CvPlayerAI::AI_updateFoundValues(bool bClear, const CvArea* area) const
+ {
+ 	PROFILE_FUNC();
+@@ -1194,6 +1275,8 @@
+ 		algo::for_each(GC.getMap().areas(), CvArea::fn::setBestFoundValue(getID(), -1));
+ 		return;
+ 	}
++	HzFoundMemoScope hzFoundMemo(getID()); // Horizons r21 B1: canFound memoised while this pass runs
++
+ 	std::vector<CvArea*> aUncalculatedAreas;
+ 
+ 	for (int iI = 0; iI < GC.getMap().numPlots(); iI++)
+@@ -2217,7 +2300,7 @@
+ int CvPlayerAI::AI_foundValue(int iX, int iY, int iMinRivalRange, bool bStartingLoc) const
+ {
+ 	PROFILE_EXTRA_FUNC();
+-	if (!canFound(iX, iY))
++	if (!hzCanFoundMemo(*this, iX, iY)) // Horizons r21 B1 (= canFound(iX, iY) outside a found-value pass)
+ 	{
+ 		return 0;
+ 	}
+@@ -6990,12 +7073,71 @@
+ // END: Show Hidden Attitude Mod
+ 
+ 
++// Horizons r21 B3 (2026-12, engine/perf21/notes_B.md): AI_getCloseBordersAttitude asks this once per other player each
++// time its cache is dropped (AI_doTurnPre, every turn of this player), and each call walked the whole map.  One walk
++// now counts the plots of every owner that lie in one of our city radii; the counts are reused while nothing they
++// read can have changed: same map, same game turn, and no change of any plot's owner or player city radius counts
++// since (g_iHzPlotEpoch21, item B0 in CvPlot.cpp, bumped after every such change and on every plot reset / read).
++extern int g_iHzPlotEpoch21;
++namespace
++{
++	struct HzStolenRadiusCounts
++	{
++		bool bValid;
++		int iEpoch;
++		int iTurn;
++		int iNumPlots;
++		const CvMap* pMap;
++		int aiCount[MAX_PLAYERS]; // per owner: its plots inside a city radius of the counting player
++	};
++	HzStolenRadiusCounts s_aHzStolenRadius[MAX_PLAYERS]; // per counting player; static storage starts all zero = invalid
++
++	int hzStolenCityRadiusPlots(const PlayerTypes eMe, const PlayerTypes ePlayer)
++	{
++		HzStolenRadiusCounts& kCounts = s_aHzStolenRadius[eMe];
++		const CvMap& kMap = GC.getMap();
++		const int iNumPlots = kMap.numPlots();
++		const int iTurn = GC.getGame().getGameTurn();
++
++		if (!kCounts.bValid || kCounts.iEpoch != g_iHzPlotEpoch21 || kCounts.iTurn != iTurn
++		|| kCounts.iNumPlots != iNumPlots || kCounts.pMap != &kMap)
++		{
++			for (int iP = 0; iP < MAX_PLAYERS; iP++)
++			{
++				kCounts.aiCount[iP] = 0;
++			}
++			for (int iI = 0; iI < iNumPlots; iI++)
++			{
++				const CvPlot* pLoopPlot = kMap.plotByIndex(iI);
++				const PlayerTypes eOwner = pLoopPlot->getOwner();
++
++				if (eOwner >= 0 && eOwner < MAX_PLAYERS && pLoopPlot->isPlayerCityRadius(eMe))
++				{
++					kCounts.aiCount[eOwner]++;
++				}
++			}
++			kCounts.bValid = true;
++			kCounts.iEpoch = g_iHzPlotEpoch21;
++			kCounts.iTurn = iTurn;
++			kCounts.iNumPlots = iNumPlots;
++			kCounts.pMap = &kMap;
++		}
++		return kCounts.aiCount[ePlayer];
++	}
++}
++
++
+ int CvPlayerAI::AI_calculateStolenCityRadiusPlots(PlayerTypes ePlayer) const
+ {
+ 	PROFILE_FUNC();
+ 
+ 	FAssert(ePlayer != getID());
+ 
++	if (!(GC.getHZ_PERF21_OFF() & 64) && ePlayer >= 0 && ePlayer < MAX_PLAYERS) // Horizons r21 B3
++	{
++		return hzStolenCityRadiusPlots(getID(), ePlayer);
++	}
++
+ 	int iCount = 0;
+ 
+ 	for (int iI = 0; iI < GC.getMap().numPlots(); iI++)
+@@ -9000,6 +9142,96 @@
+ 	return AI_corporationBonusVal(eBonus) + AI_baseBonusVal(eBonus, bForTrade) / 5;
+ }
+ 
++// Horizons r21 A1 (2026-12): AI_baseBonusVal walked every unit type and every building type for every bonus, though
++// a type that does not mention the bonus contributes exactly 0 (and the walk has no side effect).  These lists hold,
++// per bonus, the types that mention it - found with the very getters the two loops read - in ascending order, so the
++// loops visit the same contributing types in the same order.  Built on first use per bonus; dropped by
++// cvInternalGlobals::updateReplacements (every new game and every load), so they never outlive the infos.
++namespace
++{
++	std::vector< std::vector<int> > s_aHzPerf21BonusUnits;
++	std::vector< std::vector<int> > s_aHzPerf21BonusBuildings;
++	std::vector<char> s_abHzPerf21BonusIndexed;
++
++	void hzPerf21IndexBonus(const BonusTypes eBonus)
++	{
++		const int iNumBonuses = GC.getNumBonusInfos();
++
++		if ((int)s_abHzPerf21BonusIndexed.size() != iNumBonuses)
++		{
++			s_aHzPerf21BonusUnits.clear();
++			s_aHzPerf21BonusUnits.resize(iNumBonuses);
++			s_aHzPerf21BonusBuildings.clear();
++			s_aHzPerf21BonusBuildings.resize(iNumBonuses);
++			s_abHzPerf21BonusIndexed.assign(iNumBonuses, 0);
++		}
++		std::vector<int>& aUnits = s_aHzPerf21BonusUnits[eBonus];
++		aUnits.clear();
++
++		for (int iI = 0; iI < GC.getNumUnitInfos(); iI++)
++		{
++			const CvUnitInfo& kUnit = GC.getUnitInfo((UnitTypes)iI);
++
++			if (kUnit.getPrereqAndBonus() == eBonus
++			|| kUnit.getBonusProductionModifier(eBonus) != 0
++			|| algo::any_of_equal(kUnit.getPrereqOrBonuses(), eBonus))
++			{
++				aUnits.push_back(iI);
++			}
++		}
++		std::vector<int>& aBuildings = s_aHzPerf21BonusBuildings[eBonus];
++		aBuildings.clear();
++
++		for (int iI = 0; iI < GC.getNumBuildingInfos(); iI++)
++		{
++			const CvBuildingInfo& kBuilding = GC.getBuildingInfo((BuildingTypes)iI);
++
++			bool bMentions =
++			(
++				kBuilding.getPrereqAndBonus() == eBonus
++				|| kBuilding.getPowerBonus() == eBonus
++				|| kBuilding.getBonusProductionModifier(eBonus) != 0
++				|| kBuilding.getBonusDefenseChanges(eBonus) != 0
++				|| kBuilding.getBonusHappinessChanges().getValue(eBonus) != 0
++				|| kBuilding.getBonusHealthChanges().getValue(eBonus) != 0
++				|| algo::any_of_equal(kBuilding.getPrereqOrBonuses(), eBonus)
++			);
++			for (int iJ = 0; !bMentions && iJ < NUM_YIELD_TYPES; iJ++)
++			{
++				bMentions = kBuilding.getBonusYieldModifier(eBonus, iJ) != 0 || kBuilding.getBonusYieldChanges(eBonus, iJ) != 0;
++			}
++			for (int iJ = 0; !bMentions && iJ < NUM_COMMERCE_TYPES; iJ++)
++			{
++				bMentions = kBuilding.getBonusCommercePercentChanges(eBonus, iJ) != 0 || kBuilding.getBonusCommerceModifier(eBonus, iJ) != 0;
++			}
++			if (bMentions)
++			{
++				aBuildings.push_back(iI);
++			}
++		}
++		s_abHzPerf21BonusIndexed[eBonus] = 1;
++	}
++
++	// NULL = the item is switched off (HZ_PERF21_OFF & 1): the caller walks every type as before.
++	const std::vector<int>* hzPerf21BonusList(const BonusTypes eBonus, const bool bBuildings)
++	{
++		if ((GC.getHZ_PERF21_OFF() & 1) || eBonus < 0 || eBonus >= GC.getNumBonusInfos())
++		{
++			return NULL;
++		}
++		if ((int)s_abHzPerf21BonusIndexed.size() != GC.getNumBonusInfos() || !s_abHzPerf21BonusIndexed[eBonus])
++		{
++			hzPerf21IndexBonus(eBonus);
++		}
++		return bBuildings ? &s_aHzPerf21BonusBuildings[eBonus] : &s_aHzPerf21BonusUnits[eBonus];
++	}
++}
++
++void hzPerf21InvalidateBonusIndex()
++{
++	s_abHzPerf21BonusIndexed.clear();
++}
++
+ //Value sans corporation
+ int CvPlayerAI::AI_baseBonusVal(BonusTypes eBonus, bool bForTrade) const
+ {
+@@ -9041,8 +9273,13 @@
+ 
+ 				{
+ 					PROFILE("CvPlayerAI::AI_baseBonusVal::recalculate Unit Value");
+-					for (int iI = 0; iI < GC.getNumUnitInfos(); iI++)
++					// Horizons r21 A1: only the unit types that mention eBonus (the others add 0); NULL = switched off.
++					const std::vector<int>* pHzUnitList = hzPerf21BonusList(eBonus, false);
++					const int iHzNumUnits = pHzUnitList ? (int)pHzUnitList->size() : GC.getNumUnitInfos();
++
++					for (int iHzUnit = 0; iHzUnit < iHzNumUnits; iHzUnit++)
+ 					{
++						const int iI = pHzUnitList ? (*pHzUnitList)[iHzUnit] : iHzUnit;
+ 						const CvUnitInfo& kLoopUnit = GC.getUnitInfo((UnitTypes)iI);
+ 
+ 						//	Don't consider units more than one era ahead of us
+@@ -9165,8 +9402,13 @@
+ 
+ 			{
+ 				PROFILE("CvPlayerAI::AI_baseBonusVal::recalculate Building Value");
+-				for (int iI = 0; iI < GC.getNumBuildingInfos(); iI++)
++				// Horizons r21 A1: only the building types that mention eBonus (the others add 0); NULL = switched off.
++				const std::vector<int>* pHzBuildingList = hzPerf21BonusList(eBonus, true);
++				const int iHzNumBuildings = pHzBuildingList ? (int)pHzBuildingList->size() : GC.getNumBuildingInfos();
++
++				for (int iHzBuilding = 0; iHzBuilding < iHzNumBuildings; iHzBuilding++)
+ 				{
++					const int iI = pHzBuildingList ? (*pHzBuildingList)[iHzBuilding] : iHzBuilding;
+ 					const BuildingTypes eBuildingX = static_cast<BuildingTypes>(iI);
+ 
+ 					if (!GET_TEAM(getTeam()).isObsoleteBuilding(eBuildingX))
+@@ -23436,7 +23678,7 @@
+ 						if (plotY)
+ 						{
+ 							//canFound usually returns very quickly
+-							if (canFound(plotY->getX(), plotY->getY(), false))
++							if (hzCanFoundMemo(*this, plotY->getX(), plotY->getY())) // Horizons r21 B1 (= canFound(.., false))
+ 							{
+ 								bNeverFound = false;
+ 								if (stepDistance(plot0->getX(), plot0->getY(), plotY->getX(), plotY->getY()) > iMinRange)
+@@ -25019,6 +25261,7 @@
+ 	if (!isCalulatingCitySites)
+ 	{
+ 		isCalulatingCitySites = true;
++		HzFoundMemoScope hzFoundMemo(getID()); // Horizons r21 B1: canFound memoised while the city sites are found
+ 
+ 		AI_updateFoundValues(false, NULL);
+ 
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPlot.cpp /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPlot.cpp
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPlot.cpp	2026-12-08 20:09:21.183554300 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPlot.cpp	2026-12-14 18:39:52.393612100 -0800
+@@ -46,6 +46,12 @@
+ 	int iHealth;
+ } unitDefenderInfo;
+ 
++// Horizons r21 B0 (2026-12, engine/perf21/notes_B.md): bumped after every change of a plot's owner (setOwner), plot
++// type (setPlotType, hzGrowInit) or player city radius counts (changePlayerCityRadiusCount), and on every plot
++// uninit / reset / read.  File-static caches in CvPlayerAI.cpp (B3) and CvTeamAI.cpp (B5) keep a value only while it
++// is unchanged.  Not saved, not read by any game rule.
++int g_iHzPlotEpoch21 = 0;
++
+ static int	g_plotTypeZobristHashes[NUM_PLOT_TYPES];
+ static bool g_plotTypeZobristHashesSet = false;
+ static int	g_riverDirectionZobristHashes[NUM_CARDINALDIRECTION_TYPES];
+@@ -216,6 +222,7 @@
+ 	SAFE_DELETE_ARRAY(m_aiFoundValue);
+ 
+ 	SAFE_DELETE_ARRAY(m_aiPlayerCityRadiusCount);
++	++g_iHzPlotEpoch21; // Horizons r21 B0
+ 	SAFE_DELETE_ARRAY(m_aiPlotGroup);
+ 
+ 	SAFE_DELETE_ARRAY(m_aiVisibilityCount);
+@@ -298,6 +305,7 @@
+ 
+ 	m_eOwner = NO_PLAYER;
+ 	m_ePlotType = PLOT_OCEAN;
++	++g_iHzPlotEpoch21; // Horizons r21 B0
+ 	m_eTerrainType = NO_TERRAIN;
+ 	m_eFeatureType = NO_FEATURE;
+ 	m_eBonusType = NO_BONUS;
+@@ -7273,6 +7281,7 @@
+ 			}
+ 
+ 			m_eOwner = eNewValue;
++			++g_iHzPlotEpoch21; // Horizons r21 B0
+ 
+ 			setWorkingCityOverride(NULL);
+ 			updateWorkingCity();
+@@ -7457,6 +7466,7 @@
+ 	updateSeeFromSight(false, true);
+ 
+ 	m_ePlotType = eNewValue;
++	++g_iHzPlotEpoch21; // Horizons r21 B0
+ 
+ 	updateSeeFromSight(true, true);
+ 
+@@ -10124,6 +10134,7 @@
+ {
+ 	init(iX, iY);
+ 	m_ePlotType = kTemplate.m_ePlotType;
++	++g_iHzPlotEpoch21; // Horizons r21 B0
+ 	m_eTerrainType = kTemplate.m_eTerrainType;
+ 	if (getPlotType() != NO_PLOT)
+ 	{
+@@ -10829,6 +10840,7 @@
+ 		}
+ 
+ 		m_aiPlayerCityRadiusCount[eIndex] += iChange;
++		++g_iHzPlotEpoch21; // Horizons r21 B0
+ 		FASSERT_NOT_NEGATIVE(getPlayerCityRadiusCount(eIndex));
+ 	}
+ }
+@@ -13386,6 +13398,7 @@
+ 		m_aiPlayerCityRadiusCount = new char[cCount];
+ 		WRAPPER_READ_ARRAY(wrapper, "CvPlot", cCount, m_aiPlayerCityRadiusCount);
+ 	}
++	++g_iHzPlotEpoch21; // Horizons r21 B0
+ 
+ 	SAFE_DELETE_ARRAY(m_aiPlotGroup);
+ 	cCount = 0;
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPropertyPropagator.cpp /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPropertyPropagator.cpp
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPropertyPropagator.cpp	2026-11-16 17:08:50.915768000 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPropertyPropagator.cpp	2026-12-14 18:39:52.396617200 -0800
+@@ -119,6 +119,38 @@
+ 	// TODO: Should still filter out the source object from the vector
+ }
+ 
++// Horizons r21 E1 (2026-12): getTargetObjects for a PLOT or CITY source and PLOT or CITY targets on (SAME_PLOT) or
++// around (NEAR) its plot - every propagator of CIV4PropertyInfos.xml.  The old path for these (both source types):
++// push the source, then foreachRelated (City / Plot override -> base for NEAR and SAME_PLOT) -> NEAR: foreachNear ->
++// getPlot()->foreachNear = rect walk, foreachOn per plot; SAME_PLOT: foreachOn on getPlot().  For a plot source
++// getPlot() is the plot itself.  Same objects, same order, same condition evaluations; anything else: the old code.
++void CvPropertyPropagator::hzGetTargetObjects(const CvGameObject* pObject, std::vector<const CvGameObject*>& apGameObjects) const
++{
++	if ((m_eTargetObjectType == GAMEOBJECT_PLOT || m_eTargetObjectType == GAMEOBJECT_CITY)
++	&& (m_eTargetRelation == RELATION_NEAR || m_eTargetRelation == RELATION_SAME_PLOT))
++	{
++		const GameObjectTypes eSourceType = pObject->getGameObjectType();
++		if (eSourceType == GAMEOBJECT_PLOT || eSourceType == GAMEOBJECT_CITY)
++		{
++			apGameObjects.push_back(pObject);
++			const CvGameObjectPlot* pPlot = pObject->getPlot();
++			if (pPlot != NULL)
++			{
++				if (m_eTargetRelation == RELATION_NEAR)
++				{
++					pPlot->hzEnumerateNearCond(apGameObjects, m_eTargetObjectType, m_pExprTargetCondition, m_iTargetRelationData);
++				}
++				else
++				{
++					pPlot->hzEnumerateOnCond(apGameObjects, m_eTargetObjectType, m_pExprTargetCondition);
++				}
++			}
++			return;
++		}
++	}
++	getTargetObjects(pObject, apGameObjects);
++}
++
+ bool CvPropertyPropagator::read(CvXMLLoadUtility *pXML)
+ {
+ 	CvString szTextVal;
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPropertyPropagator.h /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPropertyPropagator.h
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPropertyPropagator.h	2026-11-16 17:08:51.498183400 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPropertyPropagator.h	2026-12-14 18:39:52.398626700 -0800
+@@ -32,6 +32,8 @@
+ 
+ 	bool isActive(const CvGameObject* pObject) const;
+ 	void getTargetObjects(const CvGameObject* pObject, std::vector<const CvGameObject*>& apGameObjects) const;
++	// Horizons r21 E1: getTargetObjects without bst::function temporaries for the common cases (same result)
++	void hzGetTargetObjects(const CvGameObject* pObject, std::vector<const CvGameObject*>& apGameObjects) const;
+ 
+ 	virtual PropertyPropagatorTypes getType() const = 0;
+ 
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPropertySolver.cpp /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPropertySolver.cpp
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPropertySolver.cpp	2026-12-01 21:44:32.612831400 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPropertySolver.cpp	2026-12-14 18:39:52.399616900 -0800
+@@ -123,6 +123,26 @@
+ 	}
+ }
+ 
++// Horizons r21 E2 (2026-12): reused storage of the solver.  The correct buffer is refilled completely before every
++// use, the empty target list is never written - neither can be read stale (a load of another game included).
++namespace
++{
++	std::vector<int> g_hzE2CorrectBuffer;
++	const std::vector<const CvGameObject*> g_hzE2NoTargets;
++}
++
++// Horizons r21 E2: the body of the 3-argument constructor, on a context constructed with no targets
++void PropertyPropagatorContext::hzSetTargets(const std::vector<const CvGameObject*>& apTargets)
++{
++	const PropertyTypes eProperty = m_pPropagator->getProperty();
++	m_apTargetObjects = apTargets;
++	m_aiCurrentAmount.reserve(m_apTargetObjects.size());
++	foreach_(const CvGameObject* object, m_apTargetObjects)
++	{
++		m_aiCurrentAmount.push_back(object->getPropertiesConst()->getValueByProperty(eProperty));
++	}
++}
++
+ void PropertyPropagatorContext::hzDoCorrect(CvPropertySolver* pSolver, std::vector<int>& aiFront, int iCap)
+ {
+ 	PROFILE_EXTRA_FUNC();
+@@ -133,6 +153,19 @@
+ 	{
+ 		aiFront.push_back(pSolver->getPredictValue(m_apTargetObjects[i], eProperty));
+ 	}
++	if (!(GC.getHZ_PERF21_OFF() & 128))
++	{
++		// Horizons r21 E2: cache2 is never written (both readers copy it), so the old aiCorrect below was size()
++		// zeros in a fresh heap block; the same zeros in a buffer that keeps its storage
++		std::vector<int>& aiHzCorrect = g_hzE2CorrectBuffer;
++		aiHzCorrect.assign(m_aiCurrentAmount.size(), 0);
++		m_pPropagator->getCorrect(m_aiCurrentAmount, aiFront, aiHzCorrect);
++		for (int i = 0; i < (int)aiHzCorrect.size(); i++)
++		{
++			pSolver->addChange(m_apTargetObjects[i], eProperty, aiHzCorrect[i]);
++		}
++		return;
++	}
+ 	std::vector<int> aiCorrect = pSolver->getCache2();
+ 	aiCorrect.resize(m_aiCurrentAmount.size());
+ 	m_pPropagator->getCorrect(m_aiCurrentAmount, aiFront, aiCorrect);
+@@ -293,11 +326,28 @@
+ 	{
+ 		// Horizons r15 P3: gather the targets first; a context whose only target is its source changes
+ 		// nothing - remember only where it stood (for the prediction front of the correct pass)
+-		g_hzPropagatorTargets.clear();
+-		pPropagator->getTargetObjects(pObject, g_hzPropagatorTargets);
++		if (!(GC.getHZ_PERF21_OFF() & 128))
++		{
++			// Horizons r21 E2: VC7.1's clear() frees the storage; erase keeps it
++			g_hzPropagatorTargets.erase(g_hzPropagatorTargets.begin(), g_hzPropagatorTargets.end());
++		}
++		else g_hzPropagatorTargets.clear();
++		if (!(GC.getHZ_PERF21_OFF() & 16))
++		{
++			// Horizons r21 E1: same targets in the same order, without the bst::function temporaries
++			pPropagator->hzGetTargetObjects(pObject, g_hzPropagatorTargets);
++		}
++		else pPropagator->getTargetObjects(pObject, g_hzPropagatorTargets);
+ 		if (g_hzPropagatorTargets.size() > 1)
+ 		{
+-			m_aPropagatorContexts.push_back(PropertyPropagatorContext(pPropagator, pObject, g_hzPropagatorTargets));
++			if (!(GC.getHZ_PERF21_OFF() & 128))
++			{
++				// Horizons r21 E2: an empty context copies no vectors; filled in place it holds what the
++				// 3-argument constructor would have put there
++				m_aPropagatorContexts.push_back(PropertyPropagatorContext(pPropagator, pObject, g_hzE2NoTargets));
++				m_aPropagatorContexts.back().hzSetTargets(g_hzPropagatorTargets);
++			}
++			else m_aPropagatorContexts.push_back(PropertyPropagatorContext(pPropagator, pObject, g_hzPropagatorTargets));
+ 			if ((int)g_hzPropagatorTargets.size() > g_iHzPropagatorCap)
+ 			{
+ 				g_iHzPropagatorCap = (int)g_hzPropagatorTargets.size();
+@@ -531,21 +581,34 @@
+ 	m_mapProperties.computePredictValues();
+ 	correctPropagators();
+ 	m_mapProperties.applyChanges();
+-	m_aPropagatorContexts.clear();
++	if (!(GC.getHZ_PERF21_OFF() & 128))
++	{
++		// Horizons r21 E2: VC7.1's clear() frees the storage, and the vector regrew (copying every context) each turn
++		m_aPropagatorContexts.erase(m_aPropagatorContexts.begin(), m_aPropagatorContexts.end());
++	}
++	else m_aPropagatorContexts.clear();
+ 
+ 	// Interactions next
+ 	predictInteractions();
+ 	m_mapProperties.computePredictValues();
+ 	correctInteractions();
+ 	m_mapProperties.applyChanges();
+-	m_aInteractionContexts.clear();
++	if (!(GC.getHZ_PERF21_OFF() & 128))
++	{
++		m_aInteractionContexts.erase(m_aInteractionContexts.begin(), m_aInteractionContexts.end()); // Horizons r21 E2
++	}
++	else m_aInteractionContexts.clear();
+ 
+ 	// Sources last
+ 	predictSources();
+ 	m_mapProperties.computePredictValues();
+ 	correctSources();
+ 	m_mapProperties.applyChanges();
+-	m_aSourceContexts.clear();
++	if (!(GC.getHZ_PERF21_OFF() & 128))
++	{
++		m_aSourceContexts.erase(m_aSourceContexts.begin(), m_aSourceContexts.end()); // Horizons r21 E2
++	}
++	else m_aSourceContexts.clear();
+ }
+ 
+ 
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPropertySolver.h /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPropertySolver.h
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvPropertySolver.h	2026-12-01 21:44:32.616350700 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvPropertySolver.h	2026-12-14 18:39:52.401626900 -0800
+@@ -85,6 +85,8 @@
+ 	// Horizons r15 P3: a context from targets already gathered; the correct pass on an explicit prediction front
+ 	PropertyPropagatorContext(CvPropertyPropagator* pPropagator, const CvGameObject* pObject, const std::vector<const CvGameObject*>& apTargets);
+ 	void hzDoCorrect(CvPropertySolver* pSolver, std::vector<int>& aiFront, int iCap);
++	// Horizons r21 E2: fill a context made from no targets in place (= the 3-argument constructor with apTargets)
++	void hzSetTargets(const std::vector<const CvGameObject*>& apTargets);
+ 	CvPropertyPropagator* getPropagator() const;
+ 	const CvGameObject* getObject() const;
+ 	std::vector<const CvGameObject*>* getTargetObjects();
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvTeamAI.cpp /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvTeamAI.cpp
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvTeamAI.cpp	2026-12-01 21:44:32.638098500 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvTeamAI.cpp	2026-12-14 18:39:52.402617500 -0800
+@@ -548,11 +548,90 @@
+ 	return AREAAI_NEUTRAL;
+ }
+ 
++// Horizons r21 B5 (2026-12, engine/perf21/notes_B.md): AI_isLandTarget (close-borders attitude, war planning, vassal
++// and peace checks) asks this for one team after another, and each call walked the whole map.  One walk now counts,
++// for every other team, its land plots next to a land plot of ours - the same test per plot as below; the counts are
++// reused while nothing they read can have changed: same map and game turn, every player still in the same team, and
++// no change of any plot's owner or plot type since (g_iHzPlotEpoch21, item B0 in CvPlot.cpp).
++extern int g_iHzPlotEpoch21;
++namespace
++{
++	struct HzAdjacentLandCounts
++	{
++		bool bValid;
++		int iEpoch;
++		int iTurn;
++		int iNumPlots;
++		const CvMap* pMap;
++		int aiPlayerTeam[MAX_PLAYERS]; // every player's team when counted (CvPlot::getTeam goes through it)
++		int aiCount[MAX_TEAMS]; // per other team: its land plots adjacent to a land plot of the counting team
++	};
++	HzAdjacentLandCounts s_aHzAdjacentLand[MAX_TEAMS]; // per counting team; static storage starts all zero = invalid
++
++	int hzAdjacentLandPlots(const TeamTypes eMe, const TeamTypes eTeam)
++	{
++		HzAdjacentLandCounts& kCounts = s_aHzAdjacentLand[eMe];
++		const CvMap& kMap = GC.getMap();
++		const int iNumPlots = kMap.numPlots();
++		const int iTurn = GC.getGame().getGameTurn();
++
++		bool bFresh = kCounts.bValid && kCounts.iEpoch == g_iHzPlotEpoch21 && kCounts.iTurn == iTurn
++			&& kCounts.iNumPlots == iNumPlots && kCounts.pMap == &kMap;
++
++		for (int iP = 0; bFresh && iP < MAX_PLAYERS; iP++)
++		{
++			if (kCounts.aiPlayerTeam[iP] != (int)GET_PLAYER((PlayerTypes)iP).getTeam())
++			{
++				bFresh = false;
++			}
++		}
++		if (!bFresh)
++		{
++			for (int iT = 0; iT < MAX_TEAMS; iT++)
++			{
++				kCounts.aiCount[iT] = 0;
++			}
++			for (int iI = 0; iI < iNumPlots; iI++)
++			{
++				const CvPlot* pLoopPlot = kMap.plotByIndex(iI);
++
++				// unowned plots have team NO_TEAM, which this table never answers for
++				if (pLoopPlot->getOwner() == NO_PLAYER || pLoopPlot->isWater())
++				{
++					continue;
++				}
++				const TeamTypes eTeamX = pLoopPlot->getTeam();
++
++				if (eTeamX >= 0 && eTeamX < MAX_TEAMS && eTeamX != eMe && pLoopPlot->isAdjacentTeam(eMe, true))
++				{
++					kCounts.aiCount[eTeamX]++;
++				}
++			}
++			for (int iP = 0; iP < MAX_PLAYERS; iP++)
++			{
++				kCounts.aiPlayerTeam[iP] = (int)GET_PLAYER((PlayerTypes)iP).getTeam();
++			}
++			kCounts.bValid = true;
++			kCounts.iEpoch = g_iHzPlotEpoch21;
++			kCounts.iTurn = iTurn;
++			kCounts.iNumPlots = iNumPlots;
++			kCounts.pMap = &kMap;
++		}
++		return kCounts.aiCount[eTeam];
++	}
++}
++
++
+ int CvTeamAI::AI_calculateAdjacentLandPlots(const TeamTypes eTeam) const
+ {
+ 	PROFILE_FUNC();
+ 	FAssertMsg(eTeam != getID(), "shouldn't call this function on ourselves");
+ 
++	if (!(GC.getHZ_PERF21_OFF() & 512) && eTeam >= 0 && eTeam < MAX_TEAMS && eTeam != getID()) // Horizons r21 B5
++	{
++		return hzAdjacentLandPlots(getID(), eTeam);
++	}
++
+ 	const CvMap& map = GC.getMap();
+ 	int iCount = 0;
+ 
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvUnitAI.cpp /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvUnitAI.cpp
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/CvUnitAI.cpp	2026-12-05 16:35:23.100353600 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/CvUnitAI.cpp	2026-12-14 18:39:52.406617700 -0800
+@@ -1547,7 +1547,41 @@
+ 	}
+ 
+ 
+-	for (int iPass = 0; iPass < 2; iPass++)
++	// Horizons r21 D2 (2026-12, performance): both passes below take a plot only while fewer units than iMaxWorkers
++	// hold a build mission on it (AI_plotTargetMissionAIs), and whatever the path search says, iMaxWorkers is 1 or
++	// AI_calculatePlotWorkersNeeded (>= 1), plus 10 only when pUnit stands in a city.  If every plot that could be a
++	// candidate of either pass (a best build of value > 0, worked by this city, not pIgnorePlot - the passes filter
++	// further, never less) is held by at least that many units, neither pass can take anything: they and their path
++	// searches are skipped (the works-slot fallback after them still applies).  Same answer.  Pass 2 skips such a plot
++	// before its path search, below.  HZ_PERF21_OFF & 2048: bHzAnyOpen stays true, the passes run as before.
++	const bool bHzPerf21D2 = !(GC.getHZ_PERF21_OFF() & 2048);
++	const int iHzInCityWorkers = (pUnit != NULL && pUnit->plot()->isCity()) ? 10 : 0;
++	bool bHzAnyOpen = true;
++
++	if (bHzPerf21D2)
++	{
++		bHzAnyOpen = false;
++
++		for (int iI = 0; iI < pCity->getNumCityPlots() && !bHzAnyOpen; iI++)
++		{
++			const BuildTypes eHzBuild = pCity->AI_getBestBuild(iI);
++
++			if (eHzBuild == NO_BUILD || pCity->AI_getBestBuildValue(iI) <= 0)
++			{
++				continue;
++			}
++			const CvPlot* pHzPlot = plotCity(pCity->getX(), pCity->getY(), iI);
++
++			if (pHzPlot == NULL || pHzPlot->getWorkingCity() != pCity || pHzPlot == pIgnorePlot)
++			{
++				continue;
++			}
++			const int iHzHeld = kOwner.AI_plotTargetMissionAIs(pHzPlot, MISSIONAI_BUILD, getGroup());
++			bHzAnyOpen = iHzHeld == 0 || iHzHeld < AI_calculatePlotWorkersNeeded(pHzPlot, eHzBuild) + iHzInCityWorkers;
++		}
++	}
++
++	for (int iPass = 0; bHzAnyOpen && iPass < 2; iPass++) // Horizons r21 D2
+ 	{
+ 		for (int iI = 0; iI < pCity->getNumCityPlots(); iI++)
+ 		{
+@@ -1583,6 +1617,16 @@
+ 						continue;
+ 					}
+ 					// Second pass
++					// Horizons r21 D2: held by so many units that no path result lets this plot through (see above)
++					if (bHzPerf21D2)
++					{
++						const int iHzHeld = kOwner.AI_plotTargetMissionAIs(pLoopPlot, MISSIONAI_BUILD, getGroup());
++
++						if (iHzHeld > 0 && iHzHeld >= AI_calculatePlotWorkersNeeded(pLoopPlot, eBuild) + iHzInCityWorkers)
++						{
++							continue;
++						}
++					}
+ 					int iPathTurns;
+ 					if (!pBestPlot->isVisibleEnemyUnit(this) && generatePath(pBestPlot, 0, true, &iPathTurns))
+ 					{
+@@ -16221,6 +16265,184 @@
+ }
+ 
+ 
++// ---------------------------------------------------------------------------------------------------------------------
++// Horizons r21 C1 (perf21, notes_C.md): AI_safety of an animal searched a path to every plot of its reachable set, most
++// of them farther than the path search's turn limit lets the unit go, where the search fails only after flooding all it
++// can reach.  A cheap flood with the least cost any step can have proves those plots out of reach; for them
++// AI_safetyEval would have returned at its generatePath without any other effect, so AI_safety skips them.
++// The arrays below are filled by every hzR21C1Flood call and read only right after it (no game state, nothing to clear).
++// ---------------------------------------------------------------------------------------------------------------------
++namespace
++{
++	int s_iHzC1X = 0;               // the window: (2 * s_iHzC1Range + 1)^2 cells around (s_iHzC1X, s_iHzC1Y)
++	int s_iHzC1Y = 0;
++	int s_iHzC1Range = 0;
++	std::vector<int> s_aiHzC1Turn;  // best turn a path can have on the cell; MAX_INT = out of reach
++	std::vector<int> s_aiHzC1Left;  // most moves a path can have left on the cell in that turn
++	std::vector<int> s_aiHzC1Floor; // least cost of a step into the cell; -1 = not yet known, 0 = off the map
++	std::vector<int> s_aiHzC1Queue;
++
++	// Horizons r21 C1: the least that the move of pUnit INTO pPlot can cost (CvPlot::movementCost - keep in step with
++	// it): a plot with a route as little as 1; every other move at least MOVE_DENOMINATOR (flat movement, a domain
++	// change, a terrain cost of 1 or more) or 90 where the unit has a double move for the plot's feature, hills or terrain.
++	int hzR21C1MoveFloor(const CvUnit* pUnit, const CvPlot* pPlot, int iDenominator)
++	{
++		const TerrainTypes eTerrain = pPlot->getTerrainType();
++
++		if (pPlot->isRoute() || eTerrain == NO_TERRAIN)
++		{
++			return 1;
++		}
++		const FeatureTypes eFeature = pPlot->getFeatureType();
++
++		if (eFeature != NO_FEATURE && pUnit->isFeatureDoubleMove(eFeature)
++		|| pPlot->isHills() && pUnit->isHillsDoubleMove()
++		|| pUnit->isTerrainDoubleMove(eTerrain))
++		{
++			return std::min(90, iDenominator);
++		}
++		return iDenominator;
++	}
++
++	// Horizons r21 C1: fills the window around pGroup for a path search with iMaxTurns.  The path generator's turns
++	// (CvPathGenerator::generatePath): the start node is turn 0 with the group's moves left; a step from a node with moves
++	// left stays in its turn and leaves max(0, left - cost); a step from a node with none is in the next turn and leaves
++	// max(0, full moves - cost); a node of a turn above iMaxTurns is neither expanded nor accepted as a path's end.  The
++	// flood makes every step at its floor cost (the least over the group's units), starts with at least a full turn of
++	// moves and the largest full moves of any unit, and tests no validity - so every state a real path can have on a plot
++	// is matched or beaten by the flood's, and a plot the flood does not reach is no path's end.
++	// Returns false (no proof: search every plot as before) when the window could wrap onto itself, a unit has less than
++	// one full move, or a path could step on from the window's edge (it might come back cheaper than the flood knows).
++	bool hzR21C1Flood(const CvSelectionGroup* pGroup, int iX, int iY, int iMaxTurns, int iWindow)
++	{
++		const CvMap& kMap = GC.getMap();
++		const int iWidth = 2 * iWindow + 1;
++		const int iDenominator = GC.getMOVE_DENOMINATOR();
++
++		if (iWindow < 1 || iMaxTurns < 0 || iDenominator < 1
++		|| kMap.isWrapX() && kMap.getGridWidth() <= iWidth + 1
++		|| kMap.isWrapY() && kMap.getGridHeight() <= iWidth + 1)
++		{
++			return false;
++		}
++		int iFullMoves = 0;
++		int iLeastFullMoves = MAX_INT;
++		int iNumUnits = 0;
++
++		foreach_(const CvUnit* pLoopUnit, pGroup->units())
++		{
++			iFullMoves = std::max(iFullMoves, pLoopUnit->maxMoves());
++			iLeastFullMoves = std::min(iLeastFullMoves, pLoopUnit->maxMoves());
++			iNumUnits++;
++		}
++		if (iNumUnits == 0 || iLeastFullMoves < iDenominator)
++		{
++			return false;
++		}
++		// a path the generator kept from earlier in this turn was costed from the moves the group had then
++		const int iStartMoves = std::max(pGroup->movesLeft(), iFullMoves);
++		const int iCells = iWidth * iWidth;
++
++		s_iHzC1X = iX;
++		s_iHzC1Y = iY;
++		s_iHzC1Range = iWindow;
++		s_aiHzC1Turn.assign(iCells, MAX_INT);
++		s_aiHzC1Left.assign(iCells, 0);
++		s_aiHzC1Floor.assign(iCells, -1);
++		s_aiHzC1Queue.clear();
++
++		const int iStart = iWindow * iWidth + iWindow;
++		s_aiHzC1Turn[iStart] = 0;
++		s_aiHzC1Left[iStart] = iStartMoves;
++		s_aiHzC1Queue.push_back(iStart);
++
++		for (unsigned int iHead = 0; iHead < s_aiHzC1Queue.size(); iHead++)
++		{
++			const int iCell = s_aiHzC1Queue[iHead];
++			const int iTurn = s_aiHzC1Turn[iCell];
++			const int iLeft = s_aiHzC1Left[iCell];
++			const int iCellDX = iCell % iWidth - iWindow;
++			const int iCellDY = iCell / iWidth - iWindow;
++
++			for (int iDY = -1; iDY <= 1; iDY++)
++			{
++				for (int iDX = -1; iDX <= 1; iDX++)
++				{
++					const int iNextDX = iCellDX + iDX;
++					const int iNextDY = iCellDY + iDY;
++
++					if (iDX == 0 && iDY == 0
++					|| iNextDX < -iWindow || iNextDX > iWindow || iNextDY < -iWindow || iNextDY > iWindow)
++					{
++						continue;
++					}
++					const int iNext = (iNextDY + iWindow) * iWidth + iNextDX + iWindow;
++
++					if (s_aiHzC1Floor[iNext] < 0)
++					{
++						const CvPlot* pNext = plotXY(iX, iY, iNextDX, iNextDY);
++						int iNewFloor = 0;
++
++						if (pNext != NULL)
++						{
++							iNewFloor = MAX_INT;
++							foreach_(const CvUnit* pLoopUnit, pGroup->units())
++							{
++								iNewFloor = std::min(iNewFloor, hzR21C1MoveFloor(pLoopUnit, pNext, iDenominator));
++							}
++						}
++						s_aiHzC1Floor[iNext] = iNewFloor;
++					}
++					const int iFloor = s_aiHzC1Floor[iNext];
++
++					if (iFloor == 0)
++					{
++						continue; // off the map
++					}
++					const int iNextTurn = (iLeft > 0) ? iTurn : iTurn + 1;
++					const int iNextLeft = std::max(0, ((iLeft > 0) ? iLeft : iFullMoves) - iFloor);
++
++					if (iNextTurn <= iMaxTurns
++					&& (iNextTurn < s_aiHzC1Turn[iNext] || iNextTurn == s_aiHzC1Turn[iNext] && iNextLeft > s_aiHzC1Left[iNext]))
++					{
++						s_aiHzC1Turn[iNext] = iNextTurn;
++						s_aiHzC1Left[iNext] = iNextLeft;
++						s_aiHzC1Queue.push_back(iNext);
++					}
++				}
++			}
++		}
++		// a path that can still step on from a cell on the window's edge might leave the window: no proof
++		for (int iCell = 0; iCell < iCells; iCell++)
++		{
++			const int iCellDX = iCell % iWidth - iWindow;
++			const int iCellDY = iCell / iWidth - iWindow;
++
++			if ((iCellDX == -iWindow || iCellDX == iWindow || iCellDY == -iWindow || iCellDY == iWindow)
++			&& s_aiHzC1Turn[iCell] != MAX_INT
++			&& (s_aiHzC1Turn[iCell] < iMaxTurns || s_aiHzC1Left[iCell] > 0))
++			{
++				return false;
++			}
++		}
++		return true;
++	}
++
++	// Horizons r21 C1: false only for a plot the last successful hzR21C1Flood proved out of reach
++	bool hzR21C1MayReach(const CvPlot* pPlot)
++	{
++		const int iWindow = s_iHzC1Range;
++		const int iDX = dxWrap(pPlot->getX() - s_iHzC1X);
++		const int iDY = dyWrap(pPlot->getY() - s_iHzC1Y);
++
++		if (iDX < -iWindow || iDX > iWindow || iDY < -iWindow || iDY > iWindow)
++		{
++			return true;
++		}
++		return s_aiHzC1Turn[(iDY + iWindow) * (2 * iWindow + 1) + iDX + iWindow] != MAX_INT;
++	}
++}
++
+ void CvUnitAI::AI_safetyEval(const CvPlot* plotX, const int iPass, const int iRange, const bool bAnimalDanger, int& iBestValue, const CvPlot** pBestPlot)
+ {
+ 	if (plotX->isVisibleEnemyUnit(this))
+@@ -16317,6 +16539,10 @@
+ 	const CvPlot* pBestPlot = NULL;
+ 	int iBestValue = 0;
+ 	int iPass = 0;
++	// Horizons r21 C1 (perf21, notes_C.md): an animal skips the plots a floor-cost flood proves out of reach of a path of
++	// at most iRange turns - their search in AI_safetyEval could only fail, with no other effect
++	const bool bHzC1 = !(GC.getHZ_PERF21_OFF() & 4) && isAnimal()
++		&& hzR21C1Flood(getGroup(), getX(), getY(), iRange, iSearchRange);
+ 	for (; iPass < 2 && !pBestPlot; ++iPass)
+ 	{
+ 		if (!GC.getGame().isMPOption(MPOPTION_SIMULTANEOUS_TURNS))
+@@ -16326,6 +16552,10 @@
+ 			for (CvReachablePlotSet::const_iterator itr = plotSet.begin(); itr != plotSet.end(); ++itr)
+ 			{
+ 				const CvPlot* plotX = itr.plot();
++				if (bHzC1 && !hzR21C1MayReach(plotX)) // Horizons r21 C1
++				{
++					continue;
++				}
+ 				AI_safetyEval(plotX, iPass, iRange, bAnimalDanger, iBestValue, &pBestPlot);
+ 			}
+ 		}
+@@ -16337,6 +16567,10 @@
+ 				{
+ 					continue;
+ 				}
++				if (bHzC1 && !hzR21C1MayReach(plotX)) // Horizons r21 C1
++				{
++					continue;
++				}
+ 				AI_safetyEval(plotX, iPass, iRange, bAnimalDanger, iBestValue, &pBestPlot);
+ 			}
+ 		}
+@@ -21346,6 +21580,27 @@
+ 	return false;
+ }
+ 
++// Horizons r21 D1 (2026-12, performance): a city AI_nextCityToImprove may send the worker to - its value before the
++// path (iValue), its position in the walk over the owner's cities (iIndex: the tie-break of the original walk).
++namespace
++{
++	struct HzPerf21CityCandidate
++	{
++		int iValue;
++		int iIndex;
++		const CvCity* pCity;
++	};
++
++	bool hzPerf21CityCandidateBefore(const HzPerf21CityCandidate& a, const HzPerf21CityCandidate& b)
++	{
++		if (a.iValue != b.iValue)
++		{
++			return a.iValue > b.iValue;
++		}
++		return a.iIndex < b.iIndex;
++	}
++}
++
+ // Returns true if a mission was pushed...
+ bool CvUnitAI::AI_nextCityToImprove(CvCity* pCity)
+ {
+@@ -21358,6 +21613,99 @@
+ 	const CvPlot* pBestPlot = NULL;
+ 	bool bHzBestSlot = false; // Horizons r15 A5
+ 
++	// Horizons r21 D1 (2026-12, performance): the walk below ran AI_bestCityBuild (one to three path searches) for every
++	// city with a worker need and compared the city's value with the best one only afterwards.  That value (workers
++	// needed / have, x 1000, x 2 for the capital) does not depend on AI_bestCityBuild, and the path can only divide it
++	// (iValue / (iPathTurns + 1) <= iValue).  So the cities are taken best value first, and the walk stops at the first
++	// city whose undivided value cannot beat the best divided value found so far (nor tie-win against it: in the walk
++	// below the earlier city wins a tie, here the lower walk index does).  Same plot, build and works-slot flag as the
++	// walk below; AI_bestCityBuild and the second path search run only for cities that can still win.
++	// HZ_PERF21_OFF & 8: the walk below, unchanged.
++	if (!(GC.getHZ_PERF21_OFF() & 8))
++	{
++		std::vector<HzPerf21CityCandidate> aHzCandidates;
++		aHzCandidates.reserve(GET_PLAYER(getOwner()).getNumCities());
++		int iHzIndex = 0;
++
++		foreach_(const CvCity* pLoopCity, GET_PLAYER(getOwner()).cities())
++		{
++			iHzIndex++;
++
++			if (pLoopCity != pCity)
++			{
++				const int iWorkersNeeded = pLoopCity->AI_getWorkersNeeded();
++				const int iWorkersHave = pLoopCity->getNumWorkers();
++
++				int iValue = 100 * std::max(0, iWorkersNeeded - iWorkersHave) + 10 * iWorkersNeeded;
++
++				iValue *= (iWorkersNeeded + 1);
++				iValue /= (iWorkersHave + 1);
++
++				if (iValue > 0)
++				{
++					iValue *= 1000;
++
++					if (pLoopCity->isCapital())
++					{
++						iValue *= 2;
++					}
++					// (a value that overflowed to <= 0 never wins below either: it needs iValue > iBestValue >= 0)
++					if (iValue > 0)
++					{
++						HzPerf21CityCandidate kCandidate;
++						kCandidate.iValue = iValue;
++						kCandidate.iIndex = iHzIndex;
++						kCandidate.pCity = pLoopCity;
++						aHzCandidates.push_back(kCandidate);
++					}
++				}
++			}
++		}
++		std::sort(aHzCandidates.begin(), aHzCandidates.end(), hzPerf21CityCandidateBefore);
++
++		int iHzBestIndex = MAX_INT;
++
++		for (int iHzI = 0; iHzI < (int)aHzCandidates.size(); iHzI++)
++		{
++			const HzPerf21CityCandidate& kCandidate = aHzCandidates[iHzI];
++
++			// sorted (value down, index up): neither this city nor any later one can beat or tie-win against the best
++			if (kCandidate.iValue < iBestValue || (kCandidate.iValue == iBestValue && kCandidate.iIndex > iHzBestIndex))
++			{
++				break;
++			}
++			CvPlot* pPlot;
++			BuildTypes eBuild;
++			if (AI_bestCityBuild(kCandidate.pCity, &pPlot, &eBuild, NULL, this))
++			{
++				FAssert(pPlot != NULL);
++				FAssert(eBuild != NO_BUILD);
++				const bool bHzSlot = s_pHzSlotPlot != NULL && s_pHzSlotPlot == pPlot; // Horizons r15 A5
++
++				if (AI_plotValid(pPlot))
++				{
++					PROFILE("CvUnitAI::AI_nextCityToImprove.Pathing");
++					int iPathTurns;
++					if (generatePath(pPlot, iBasePathFlags, true, &iPathTurns))
++					{
++						const int iValue = kCandidate.iValue / (iPathTurns + 1);
++
++						if (iValue > iBestValue || (iValue == iBestValue && iValue > 0 && kCandidate.iIndex < iHzBestIndex))
++						{
++							iBestValue = iValue;
++							eBestBuild = eBuild;
++							pBestPlot = pPlot;
++							bHzBestSlot = bHzSlot; // Horizons r15 A5
++							iHzBestIndex = kCandidate.iIndex;
++							FAssert(!atPlot(pBestPlot) || NULL == pCity || pCity->AI_getWorkersNeeded() == 0 || pCity->getNumWorkers() > pCity->AI_getWorkersNeeded() + 1);
++						}
++					}
++				}
++			}
++		}
++	}
++	else // Horizons r21 D1: switched off - the original walk
++	{
+ 	foreach_(const CvCity * pLoopCity, GET_PLAYER(getOwner()).cities())
+ 	{
+ 		if (pLoopCity != pCity)
+@@ -21415,6 +21763,8 @@
+ 		}
+ 	}
+ 
++	} // Horizons r21 D1: end of the switched-off walk
++
+ 	if (pBestPlot != NULL)
+ 	{
+ 		FASSERT_BOUNDS(0, GC.getNumBuildInfos(), eBestBuild);
+diff -ru --strip-trailing-cr -x '*.log' /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/GlobalDefines.h /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/GlobalDefines.h
+--- /c/Users/jeffr/HorizonsStore/engine/c2cbuild20d/Sources/GlobalDefines.h	2026-11-16 17:08:51.252762800 -0800
++++ /c/Users/jeffr/HorizonsStore/engine/c2cbuild21/Sources/GlobalDefines.h	2026-12-14 18:39:52.409123000 -0800
+@@ -93,6 +93,7 @@
+ 	DO(int, IDW_INFLUENCE_RADIUS) \
+ 	DO(int, IDW_EMERGENCY_DRAFT_MIN_POPULATION) \
+ 	DO(int, MAX_TRADE_ROUTES) \
++	DO(int, HZ_PERF21_OFF) /* Horizons r21 A0: bit mask, 0 = all round-21 performance items on */ \
+ 	DO(int, MAXED_BUILDING_GOLD_PERCENT) \
+ 	DO(int, MAXED_PROJECT_GOLD_PERCENT) \
+ 	DO(int, MAXED_UNIT_GOLD_PERCENT) \

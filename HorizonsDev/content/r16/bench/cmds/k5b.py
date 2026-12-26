@@ -1,0 +1,8 @@
+clean()
+do(clean)
+V("k5b")
+do(clean)
+do(tabTimed, "tab5b_1920")
+wait(3)
+shot("tabk5b_1920", False)
+do(tabClose)

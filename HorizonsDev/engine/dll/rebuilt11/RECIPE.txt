@@ -1,0 +1,5 @@
+rebuilt11 recipe (2026-11-19): rebuilt10 + march memory for barbarian-type units
+base: the rebuilt10 state (engine/dll/rebuilt10/RECIPE.txt)
+then: python engine/apply_patches11march.py --src=<copy>/Sources   (sha1 3aafe2f3646882a368a061b2376a193d3e6bd969; copy in scripts/)
+build: bash content/r10/engine/dll/rebuilt8-rc3/build8.sh 11march (FinalRelease, incremental in scratchpad c2cbuild8core, 50 min)
+result: see sha1.txt

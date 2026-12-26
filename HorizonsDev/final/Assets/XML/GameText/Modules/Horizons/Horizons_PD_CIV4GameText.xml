@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../../../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_OVERVIEW</Tag>
+		<English>Sol 01 - The Road to the Dyson Swarm</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_OVERVIEW_PEDIA</Tag>
+		<English>In this version of Caveman2Cosmos the technology tree ends inside the Solar System: it stops in the Stellar era, and its last technology opens the [LINK=CONCEPT_HZ_SOL_VICTORY]Dyson Swarm victory[\LINK].[PARAGRAPH:2][BOLD]The eras after Information[\BOLD][NEWLINE][ICON_BULLET][COLOR_HIGHLIGHT_TEXT]Nanotech[COLOR_REVERT] - the first colonies. [LINK=TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS]Advanced Environmental Systems[\LINK] opens cislunar space, [LINK=TECH_LUNAR_COLONIZATION]Lunar Colonization[\LINK] the Moon, and [LINK=TECH_PLANETARY_COLONIZATION]Planetary Colonization[\LINK] Mars and Venus.[NEWLINE][ICON_BULLET][COLOR_HIGHLIGHT_TEXT]Transhuman[COLOR_REVERT] - [LINK=TECH_DEEP_SPACE_COLONIES]Deep Space Colonies[\LINK] opens Mercury, the asteroid belt and the giant planets, [LINK=TECH_ABYSS_COLONIZATION]Abyss Colonization[\LINK] opens Titan, and the first orbital megastructures are raised.[NEWLINE][ICON_BULLET][COLOR_HIGHLIGHT_TEXT]Stellar[COLOR_REVERT] - space cities grow enormous, the swarm closes around the Sun and the game is decided.[PARAGRAPH:2][BOLD]How it ends[\BOLD][NEWLINE]Research [LINK=TECH_KARDASHEV_ASCENSION]Kardashev Ascension[\LINK], the last and by far the most expensive technology, then complete the [LINK=BUILDING_DYSON_SWARM_COORDINATOR]Dyson Swarm Coordinator[\LINK] in the deep-space city that holds the [LINK=BUILDING_SOLAR_DYSON_SPHERE]Solar Dyson Sphere[\LINK]. Getting there takes colonies on several worlds, a ladder of megastructures and an enormous amount of research. The older victories are still in the game - the Space Race can be won a whole era earlier - so decide at setup which ones you allow.[PARAGRAPH:2][BOLD]What you need[\BOLD][NEWLINE]A map that contains space. On the [LINK=CONCEPT_HZ_SOL_MAP]Sol map[\LINK] every civilization starts on Earth and the rest of the map is the Solar System.[PARAGRAPH:2][BOLD]The rest of this guide[\BOLD][NEWLINE][LINK=CONCEPT_HZ_SOL_VICTORY]Sol 02[\LINK] the victory step by step. [LINK=CONCEPT_HZ_SOL_CITIES]Sol 03[\LINK] space cities and colony cores. [LINK=CONCEPT_HZ_SOL_FOOD]Sol 04[\LINK] food. [LINK=CONCEPT_HZ_SOL_INDUSTRY]Sol 05[\LINK] industry. [LINK=CONCEPT_HZ_SOL_CISLUNAR_LUNA]Sol 06[\LINK] cislunar space and Luna. [LINK=CONCEPT_HZ_SOL_MARS_VENUS]Sol 07[\LINK] Mars and Venus. [LINK=CONCEPT_HZ_SOL_BELT_JUPITER]Sol 08[\LINK] Mercury, the Belt and Jupiter. [LINK=CONCEPT_HZ_SOL_TITAN_OUTER]Sol 09[\LINK] Titan and the outer system. [LINK=CONCEPT_HZ_SOL_RESEARCH]Sol 10[\LINK] research and the swarm. [LINK=CONCEPT_HZ_SOL_WONDERS_CIVICS]Sol 11[\LINK] wonders and civics. [LINK=CONCEPT_HZ_SOL_MAP]Sol 12[\LINK] the map.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_VICTORY</Tag>
+		<English>Sol 02 - The Dyson Swarm Victory</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_VICTORY_PEDIA</Tag>
+		<English>Completing the [LINK=BUILDING_DYSON_SWARM_COORDINATOR]Dyson Swarm Coordinator[\LINK] wins the game, if the game was set up for it. The Dyson Swarm victory must be enabled, or the Coordinator cannot be built at all. Mastery must be off, because it overrides every other victory. And Space Race, still in the game and winnable an era earlier, is best switched off.[PARAGRAPH:2][BOLD]The megastructure ladder[\BOLD][NEWLINE][ICON_BULLET][LINK=BUILDING_CISLUNAR_ECONOMY]Cislunar Economy[\LINK] - a National Wonder built on Earth. It needs several cislunar and lunar colonies and a list of Earth and lunar buildings, so read its entry early. It gives all your cities the effect that every O'Neill Cylinder requires.[NEWLINE][ICON_BULLET][LINK=BUILDING_DEEP_SPACE_ONEILL_CYLINDER]Deep Space O'Neill Cylinder[\LINK] ([LINK=TECH_ORBITAL_MEGASTRUCTURES]Orbital Megastructures[\LINK]), [LINK=BUILDING_DEEP_SPACE_BISHOP_RING]Deep Space Bishop Ring[\LINK] ([LINK=TECH_COLONY_ARCOLOGY]Colony Arcology[\LINK]) and [LINK=BUILDING_DEEP_SPACE_MCKENDREE_CYLINDER]Deep Space McKendree Cylinder[\LINK] ([LINK=TECH_PLANET_ENGINEERING]Planet Engineering[\LINK]) - built in deep-space cities. The Ring and the McKendree each need the one before in the same city and manufactured resources, mostly from other deep-space buildings.[NEWLINE][ICON_BULLET][LINK=BUILDING_SOLAR_DYSON_SPHERE]Solar Dyson Sphere[\LINK] ([LINK=TECH_ASTROENGINEERING]Astroengineering[\LINK]) - World Wonder. Needs a Bishop Ring in its city and three McKendree Cylinders in your empire.[NEWLINE][ICON_BULLET][LINK=BUILDING_SOLAR_MATRIOSHKA_BRAIN]Solar Matrioshka Brain[\LINK] ([LINK=TECH_STELLAR_COMPUTING]Stellar Computing[\LINK]) - World Wonder. Needs a McKendree Cylinder in its city, and only the owner of the Dyson Sphere can build it.[PARAGRAPH:2][BOLD]The Coordinator[\BOLD][NEWLINE][ICON_BULLET]Technology: [LINK=TECH_KARDASHEV_ASCENSION]Kardashev Ascension[\LINK].[NEWLINE][ICON_BULLET]City: the one that holds the Solar Dyson Sphere, with a population of at least 100.[NEWLINE][ICON_BULLET]Empire: the Solar Matrioshka Brain and five McKendree Cylinders, whatever the size of the map. One cylinder per city, so that means five developed deep-space cities.[NEWLINE][ICON_BULLET]Base cost 160,000 [ICON_PRODUCTION] before speed and difficulty modifiers. Gold cannot realistically rush it.[PARAGRAPH:2][BOLD]Wonder slots[\BOLD][NEWLINE]The Sphere, the Brain and the Coordinator are all World Wonders, and a city can hold only as many as its culture level allows: one at first, two from Fledgling, four at Refined (unless the game option Disable - Wonder Limits is on). The Sphere city must keep a slot free for the Coordinator.[PARAGRAPH:2]Sphere and Brain are unique in the world: whoever holds the Sphere city holds the only road to this victory - and it can be conquered.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_CITIES</Tag>
+		<English>Sol 03 - Space Cities and Colony Cores</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_CITIES_PEDIA</Tag>
+		<English>[BOLD]A different kind of city[\BOLD][NEWLINE]Space terrain yields no food and no production. A space city lives on its buildings and on the improvements that space workers build around it. Its building list is different too: almost every Earth building may exist only on Earth plots, and each kind of space plot - Cislunar, Lunar, Martian, Venusian, Jovian, Titanic and Solar System - has a list of its own. Mercury, asteroids, the giant planets, their moons other than Titan, and Kuiper belt objects are Jovian and Solar System plots at once, so a city founded on one builds from both lists. A city in open space is a Solar System city only.[PARAGRAPH:2][BOLD]Founding[\BOLD][NEWLINE][ICON_BULLET][LINK=UNIT_CISLUNARSETTLER]Cislunar Settler[\LINK]: trained in an Earth city with a [LINK=BUILDING_SPACE_STATION]Space Station[\LINK] or in a cislunar city with a [LINK=BUILDING_CISLUNAR_FACTORY]Cislunar Factory[\LINK].[NEWLINE][ICON_BULLET][LINK=UNIT_LUNARSETTLER]Lunar Settler[\LINK] and [LINK=UNIT_PLANETARYSETTLER]Planetary Settler[\LINK] (Mars and Venus): the same buildings, plus Rocket Fuel.[NEWLINE][ICON_BULLET][LINK=UNIT_ONEILLSETTLER]Deep Space Settler[\LINK]: founds on any plot that can hold a city. Needs a [LINK=BUILDING_CISLUNAR_SPACEPORT]Cislunar Spaceport[\LINK] or a [LINK=BUILDING_DEEP_SPACE_DOCKING_BAY]Deep Space Docking Bay[\LINK].[NEWLINE][ICON_BULLET][LINK=UNIT_MARSSETTLER]Martian Settler[\LINK] and [LINK=UNIT_VENUS_SETTLER]Venus Settler[\LINK]: trained on those planets, for further cities there.[NEWLINE]The Cislunar, Lunar, Planetary and Deep Space Settlers found their city with a special mission button, Land, which appears on a valid plot; the Martian and Venus Settlers use the ordinary command.[PARAGRAPH:2][BOLD]Colony cores[\BOLD][NEWLINE]Every space city automatically receives the free Space Colony building of its body, provided you know the technology that opens it: [LINK=BUILDING_SPACE_COLONY_CISLUNAR]Cislunar[\LINK], [LINK=BUILDING_SPACE_COLONY_LUNAR_BASE]Lunar Base[\LINK], [LINK=BUILDING_SPACE_COLONY_MARTIAN]Martian[\LINK], [LINK=BUILDING_SPACE_COLONY_VENUS]Venus[\LINK], [LINK=BUILDING_SPACE_COLONY_TITAN_BASE]Titan Base[\LINK] or [LINK=BUILDING_SPACE_COLONY_DEEP_SPACE]Deep Space[\LINK]. Most cores start the city with a block of [ICON_PRODUCTION] and some [ICON_RESEARCH], and all of them grow with your technologies: about a dozen techs add [ICON_FOOD], [ICON_HAPPY] and [ICON_HEALTHY], with by far the largest steps in the Stellar era (see [LINK=CONCEPT_HZ_SOL_FOOD]Sol 04[\LINK]). Many other space buildings require the core. Most cores carry gold upkeep - the Lunar Base far more than the others - and the Martian core starts with a heavy health penalty, so a young colony is a burden before it is an asset.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_FOOD</Tag>
+		<English>Sol 04 - Feeding a Space City</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_FOOD_PEDIA</Tag>
+		<English>The plots around a space city yield no food until they are improved, and no improvement feeds more than a few citizens of a large city. Almost all the food of a space city comes from buildings - above all from its [LINK=CONCEPT_HZ_SOL_CITIES]colony core[\LINK].[PARAGRAPH:2][BOLD]The core's food ladder[\BOLD][NEWLINE]Every core gains [ICON_FOOD] at certain technologies, and all six end up at about 15,800:[NEWLINE][ICON_BULLET]Nanotech - [LINK=TECH_VERTICAL_FARMING]Vertical Farming[\LINK] and [LINK=TECH_ACCELERATED_GERMINATION]Accelerated Germination[\LINK], 600 together (cislunar, lunar, Martian and Venus cores only).[NEWLINE][ICON_BULLET]Transhuman - roughly 2,200 to 2,800 from four or five techs, among them [LINK=TECH_ARTIFICIAL_PHOTOSYNTHESIS]Artificial Photosynthesis[\LINK] and [LINK=TECH_EXTRATERRESTRIAL_AGRICULTURE]Extraterrestrial Agriculture[\LINK].[NEWLINE][ICON_BULLET]Stellar - [LINK=TECH_COLONY_ARCOLOGY]Colony Arcology[\LINK] 375, [LINK=TECH_ECOSYNTHESIS]Ecosynthesis[\LINK] 625, [LINK=TECH_STAR_LIFTING]Star Lifting[\LINK] 1,500, [LINK=TECH_STELLAR_ENGINE]Stellar Engine[\LINK] 3,000 and [LINK=TECH_KARDASHEV_ASCENSION]Kardashev Ascension[\LINK] 7,500.[NEWLINE]More than four fifths of the ladder arrives in the Stellar era, which is why space populations explode there. The same techs raise the core's [ICON_HAPPY] and [ICON_HEALTHY], so the new citizens can be kept content and well.[PARAGRAPH:2][BOLD]Why it takes so much[\BOLD][NEWLINE]Citizens do not eat a fixed amount: every additional citizen raises what each one consumes. Twice the population needs between three and four times the food.[PARAGRAPH:2][BOLD]Other sources[\BOLD][NEWLINE][ICON_BULLET]Food buildings, most of them with tech steps of their own: [LINK=BUILDING_CISLUNAR_ENHANCED_ALGAE_FARM]Cislunar Enhanced Algae Farm[\LINK], [LINK=BUILDING_LUNAR_GREENHOUSE_COMPLEX]Lunar Greenhouse Complex[\LINK], [LINK=BUILDING_VENUS_AGRODOME]Venus Agrodome[\LINK], [LINK=BUILDING_TITAN_BIOFACTORY]Titan Biofactory[\LINK], [LINK=BUILDING_DEEP_SPACE_FARM]Deep Space Farm[\LINK] and, anywhere off Earth, [LINK=BUILDING_FB6_STACKED_HYDROPONIC_TIERS]Stacked Hydroponic Tiers[\LINK].[NEWLINE][ICON_BULLET]Tile improvements that grow with technology: [LINK=IMPROVEMENT_COLONY_HYDROPONICS]Colony Hydroponics[\LINK] (Moon and Mars), [LINK=IMPROVEMENT_MARTIAN_FARM]Martian Farm[\LINK], [LINK=IMPROVEMENT_VENUS_AERIAL_FARM]Venus Aerial Farm[\LINK] and [LINK=IMPROVEMENT_PARATERRAFORMED_ASTEROID]Paraterraformed Asteroid[\LINK].[NEWLINE]A percentage food bonus multiplies only the food from worked tiles and trade routes, not the flat food of buildings, so in space it matters far less than it does on Earth.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_INDUSTRY</Tag>
+		<English>Sol 05 - Industry Off-Earth</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_INDUSTRY_PEDIA</Tag>
+		<English>[BOLD]Production cannot be bought[\BOLD][NEWLINE]Almost every space building, and every space settler, carries a hurry price dozens of times the normal one - up to a hundred times. In practice gold cannot rush them: a colony develops at the speed of its own [ICON_PRODUCTION].[PARAGRAPH:2][BOLD]Where production comes from[\BOLD][NEWLINE]Mostly from buildings, which give flat amounts: the colony core, factories, power plants and megastructures. Worked tiles add more once they are improved. Remember how the game adds them up: percentage bonuses multiply only what a city draws from its worked tiles and trade routes, and the flat yields of buildings are added afterwards, unmultiplied.[PARAGRAPH:2][BOLD]Tile improvements[\BOLD][NEWLINE][ICON_BULLET]Moon and Mars: [LINK=IMPROVEMENT_COLONY_MANUFACTORY]Colony Manufactory[\LINK], [LINK=IMPROVEMENT_COLONY_SOLAR_ARRAY]Colony Solar Array[\LINK], [LINK=IMPROVEMENT_LUNAR_MINE]Lunar Mine[\LINK] and [LINK=IMPROVEMENT_MARTIAN_MINE]Martian Mine[\LINK].[NEWLINE][ICON_BULLET]Cislunar space: [LINK=IMPROVEMENT_SPACE_SOLAR_ARRAY]Space Solar Array[\LINK]. Open deep space: [LINK=IMPROVEMENT_SOLAR_CONCENTRATOR]Solar Concentrator[\LINK], later [LINK=IMPROVEMENT_ARCOLOGY_MOON]Arcology Moon[\LINK].[NEWLINE][ICON_BULLET]Mercury: [LINK=IMPROVEMENT_MERCURY_SOLAR_ARRAY]Mercury Solar Array[\LINK]. Gas giants: [LINK=IMPROVEMENT_JOVIAN_SCOOP]Jovian Scoop[\LINK]. The Sun itself: [LINK=IMPROVEMENT_SUN_SCOOP]Sun Scoop[\LINK].[NEWLINE]They are built by space workers - the [LINK=UNIT_CONSTRUCTION_SHIP]Construction Ship[\LINK], [LINK=UNIT_LUNAR_WORKER]Lunar Worker[\LINK] and [LINK=UNIT_MARTIAN_WORKER]Martian Worker[\LINK] on the Moon and Mars, the [LINK=UNIT_MAGSAIL_WORKER]Magsail Worker[\LINK] and the [LINK=UNIT_NANOWORKER]Nanoworker[\LINK] in open space and on the other bodies - and all of them gain yields with later technologies.[PARAGRAPH:2][BOLD]Heavy-industry chains[\BOLD][NEWLINE]Cislunar space, Mars, Venus, Titan and deep space each have a chain of three buildings worth 100, 200 and 300 percent [ICON_PRODUCTION]; the last needs a powered city. On Mars, for example: [LINK=BUILDING_FB7_MARTIAN_ELECTROWINNING]Areian Electrowinning Smelter[\LINK], [LINK=BUILDING_FB7_MARTIAN_FABRICATION_COMPLEX]Martian Fabrication Complex[\LINK], [LINK=BUILDING_FB7_MARTIAN_CRUSTAL_MEGAWORKS]Crustal Extraction Megaworks[\LINK]. Luna relies instead on its [LINK=BUILDING_LUNAR_ROCK_QUARRY]Lunar Rock Quarry[\LINK] and [LINK=BUILDING_LUNAR_CONCRETE_MILL]Lunar Concrete Mill[\LINK]. Because these are percentages, they reward cities that work many improved production tiles.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_CISLUNAR_LUNA</Tag>
+		<English>Sol 06 - Cislunar Space and Luna</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_CISLUNAR_LUNA_PEDIA</Tag>
+		<English>[BOLD]Cislunar space[\BOLD][NEWLINE]The ring of space around Earth is the first place you can settle ([LINK=TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS]Advanced Environmental Systems[\LINK]) and the gateway to everything beyond: [LINK=UNIT_CONSTRUCTION_SHIP]Construction Ships[\LINK] and the first [LINK=UNIT_ONEILLSETTLER]Deep Space Settlers[\LINK] are trained here. Settlers and worker ships trained on Earth fly out by themselves: they cross the sea and the thin ring of orbit, which stops ordinary units.[NEWLINE][ICON_BULLET]Science: [LINK=BUILDING_CISLUNAR_LABS]Cislunar Labs[\LINK], [LINK=BUILDING_CISLUNAR_TELESCOPE]Cislunar Telescope[\LINK], [LINK=BUILDING_CISLUNAR_BIG_BANG_OBSERVATORY]Cislunar Big Bang Observatory[\LINK] and [LINK=BUILDING_CISLUNAR_PARTICLE_ACCELERATOR]Cislunar Particle Accelerator[\LINK] give several thousand [ICON_RESEARCH] between them.[NEWLINE][ICON_BULLET]Industry: [LINK=BUILDING_CISLUNAR_FACTORY]Cislunar Factory[\LINK], [LINK=BUILDING_CISLUNAR_SOLAR_ARRAY]Cislunar Solar Array[\LINK] (power, and the array a [LINK=BUILDING_SWARM_COLLECTOR]Swarm Collector Station[\LINK] asks for), then the chain [LINK=BUILDING_FB7_CISLUNAR_MELT_FOUNDRY]Containerless Melt Foundry[\LINK], [LINK=BUILDING_FB7_CISLUNAR_HULL_YARDS]Electron-Beam Hull Yards[\LINK], [LINK=BUILDING_FB7_CISLUNAR_ALLOY_MEGAWORKS]Freefall Alloy Megaworks[\LINK].[NEWLINE][ICON_BULLET]Trade: [LINK=BUILDING_CISLUNAR_SPACEPORT]Cislunar Spaceport[\LINK], [LINK=BUILDING_FB4_CISLUNAR_TRAFFIC_AUTHORITY]Cislunar Traffic Authority[\LINK], [LINK=BUILDING_FB4_CISLUNAR_MAGSAIL_TUGS]Magsail Tug Flotilla[\LINK].[NEWLINE][ICON_BULLET]Megastructure: [LINK=BUILDING_CISLUNAR_ONEILL_CYLINDER]Cislunar O'Neill Cylinder[\LINK], which also widens the city's workable radius.[NEWLINE][ICON_BULLET]Wonders: [LINK=BUILDING_FB10_SKYHOOK_TERMINUS]The Grand Skyhook Terminus[\LINK], [LINK=BUILDING_FB10_CLARKE_ORBITAL_RING]The Clarke Ring[\LINK], [LINK=BUILDING_L5_COLONY]L5 Colony[\LINK]; National Wonders [LINK=BUILDING_FB10_HALO_ORBIT_OBSERVATORY]The Halo Orbit Observatory[\LINK] and [LINK=BUILDING_FB10_VAN_ALLEN_SANCTUARY]The Van Allen Sanctuary[\LINK].[PARAGRAPH:2][BOLD]Luna[\BOLD][NEWLINE]Settled with [LINK=TECH_LUNAR_COLONIZATION]Lunar Colonization[\LINK]. The Lunar Base core supplies Moon Rocks and a scientist slot, but its upkeep is very heavy: count the cost of every lunar city.[NEWLINE][ICON_BULLET]Production: [LINK=BUILDING_LUNAR_ROCK_QUARRY]Lunar Rock Quarry[\LINK] and [LINK=BUILDING_LUNAR_CONCRETE_MILL]Lunar Concrete Mill[\LINK] are cheap and add 200 and 300 percent [ICON_PRODUCTION], though they cut military production by as much. Later: [LINK=BUILDING_FB7_LUNAR_CRATER_MEGAFOUNDRY]Crater Wall Megafoundry[\LINK] and [LINK=BUILDING_FB7_LUNAR_CASTING_HALLS]Low-Gravity Casting Halls[\LINK].[NEWLINE][ICON_BULLET]Food: [LINK=BUILDING_LUNAR_HYDROPONICS_FARM]Lunar Hydroponics Farm[\LINK], then [LINK=BUILDING_LUNAR_GREENHOUSE_COMPLEX]Lunar Greenhouse Complex[\LINK]; on the tiles, [LINK=IMPROVEMENT_COLONY_HYDROPONICS]Colony Hydroponics[\LINK].[NEWLINE][ICON_BULLET]Wonders: [LINK=BUILDING_LUNAR_SOLAR_ARRAY]Lunar Solar Array[\LINK] (the only lunar building that lets a city host a Swarm Collector Station), [LINK=BUILDING_LUNA_RING]Luna Ring[\LINK], [LINK=BUILDING_TERRAFORMED_LUNA]Terraformed Luna[\LINK]; National Wonder [LINK=BUILDING_FB6_LUNAR_MASS_DRIVER_GRID]Lunar Mass Driver Grid[\LINK], worth a trade route in every city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_MARS_VENUS</Tag>
+		<English>Sol 07 - Mars and Venus</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_MARS_VENUS_PEDIA</Tag>
+		<English>Both planets are settled by the [LINK=UNIT_PLANETARYSETTLER]Planetary Settler[\LINK] ([LINK=TECH_PLANETARY_COLONIZATION]Planetary Colonization[\LINK]). Once a colony has a [LINK=BUILDING_MARTIAN_FACTORY]Martian Factory[\LINK] or [LINK=BUILDING_VENUS_CARBONWORKS]Venus Carbonworks[\LINK] it can train settlers and workers of its own.[PARAGRAPH:2][BOLD]Mars[\BOLD][NEWLINE]The Martian core starts with a heavy health penalty, so health buildings come first. Cities can be founded on barren, plains, rocky and permafrost terrain, not on ice, desert or dunes.[NEWLINE][ICON_BULLET]Water, soil, food: [LINK=BUILDING_FB4_CHRYSE_AQUIFER_BORE]Chryse Aquifer Bore[\LINK], [LINK=BUILDING_FB4_MARTIAN_AEROPONIC_TERRACE]Martian Aeroponic Terrace[\LINK], [LINK=BUILDING_FB4_PERCHLORATE_REMEDIATION_WORKS]Perchlorate Remediation Works[\LINK], [LINK=BUILDING_FB4_MARTIAN_MICROBIOME_VATS]Martian Soil Microbiome Vats[\LINK]; on the tiles, [LINK=IMPROVEMENT_MARTIAN_FARM]Martian Farm[\LINK].[NEWLINE][ICON_BULLET]City ladder: [LINK=BUILDING_MARTIAN_CITY]Martian City[\LINK], [LINK=BUILDING_MARTIAN_METROPOLIS]Martian Metropolis[\LINK], [LINK=BUILDING_MARTIAN_MEGACITY]Martian Megacity[\LINK], [LINK=BUILDING_MARTIAN_ARCOLOGY]Martian Arcology[\LINK] - each adds [ICON_RESEARCH] and [ICON_CULTURE] and opens the next tier of buildings.[NEWLINE][ICON_BULLET]Industry: the smelter, fabrication and megaworks chain described in [LINK=CONCEPT_HZ_SOL_INDUSTRY]Sol 05[\LINK].[NEWLINE][ICON_BULLET]Wonders: [LINK=BUILDING_PHOBOS_INDUSTRIAL_COMPLEX]Phobos Industrial Complex[\LINK], [LINK=BUILDING_RING_OF_MARS]Ring of Mars[\LINK], [LINK=BUILDING_TERRAFORMED_MARS]Terraformed Mars[\LINK]; National Wonder [LINK=BUILDING_FB6_MARTIAN_ECOPOIESIS_BUREAU]Martian Ecopoiesis Bureau[\LINK], worth health in every city.[PARAGRAPH:2][BOLD]Venus[\BOLD][NEWLINE]Venusian colonies begin in the clouds; surface cities and factories come later.[NEWLINE][ICON_BULLET][LINK=BUILDING_VENUS_CARBONWORKS]Venus Carbonworks[\LINK] makes Nanotubes - one of the resources a Bishop Ring of the [LINK=CONCEPT_HZ_SOL_VICTORY]victory ladder[\LINK] needs.[NEWLINE][ICON_BULLET]Power and industry: [LINK=BUILDING_VENUS_VERTICAL_WIND_FARM]Venus Vertical Wind Farm[\LINK], [LINK=BUILDING_FB4_SUPERROTATION_WIND_FARM]Superrotation Wind Farm[\LINK], [LINK=BUILDING_VENUS_FUSION_PLANT]Venus Fusion Plant[\LINK]; the chain [LINK=BUILDING_FB7_VENUS_SOLAR_CRACKING]Solar-Thermal Cracking Plant[\LINK], [LINK=BUILDING_FB7_VENUS_ACID_REACTOR_HALLS]Acid-Immune Reactor Halls[\LINK], [LINK=BUILDING_FB7_VENUS_DEEP_ATMOSPHERE_REFINERY]Deep Atmosphere Refinery Complex[\LINK].[NEWLINE][ICON_BULLET]Food and science: [LINK=BUILDING_VENUS_AGRODOME]Venus Agrodome[\LINK], [LINK=IMPROVEMENT_VENUS_AERIAL_FARM]Venus Aerial Farm[\LINK] tiles, [LINK=BUILDING_VENUS_SURFACE_PROBE]Venus Surface Probe[\LINK].[NEWLINE][ICON_BULLET]Wonders: [LINK=BUILDING_TERRAFORMED_VENUS]Terraformed Venus[\LINK], [LINK=BUILDING_ARTIFICIAL_VENUS_ROTATION]Artificial Venus Rotation[\LINK]; National Wonder [LINK=BUILDING_FB6_VENUSIAN_AEROSTAT_CAPITOL]Venusian Aerostat Capitol[\LINK], worth happiness in every city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_BELT_JUPITER</Tag>
+		<English>Sol 08 - Mercury, the Belt and Jupiter</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_BELT_JUPITER_PEDIA</Tag>
+		<English>Everything beyond the cislunar ring except Mars, Venus and Titan is deep space. One settler and one core serve all of it: the [LINK=UNIT_ONEILLSETTLER]Deep Space Settler[\LINK] and [LINK=BUILDING_SPACE_COLONY_DEEP_SPACE]Space Colony - Deep Space[\LINK] ([LINK=TECH_DEEP_SPACE_COLONIES]Deep Space Colonies[\LINK]).[PARAGRAPH:2][BOLD]Where to found[\BOLD][NEWLINE]Deep-space buildings come in two kinds. Solar System buildings can be raised by any deep-space city, though many ask for a particular terrain - Mercury, an asteroid, Jupiter, a moon - on a plot the city owns within its work area. Jovian buildings can only be raised by a city founded on a body (see [LINK=CONCEPT_HZ_SOL_CITIES]Sol 03[\LINK]), and most of them ask for a terrain as well.[NEWLINE][ICON_BULLET][BOLD]Mercury[\BOLD]: [LINK=IMPROVEMENT_MERCURY_SOLAR_ARRAY]Mercury Solar Array[\LINK] tiles, [LINK=BUILDING_FB4_MERCURY_PHOTOVOLTAIC_BARRENS]Mercurian Photovoltaic Barrens[\LINK], [LINK=BUILDING_MERCURY_COLONY]Mercury Colony[\LINK]; World Wonder [LINK=BUILDING_MERCURY_ANTIMATTER_FACTORY]Mercury Antimatter Factory[\LINK].[NEWLINE][ICON_BULLET][BOLD]The Belt[\BOLD]: [LINK=BUILDING_FB4_RUBBLE_PILE_SWARM_MINERS]Rubble Pile Swarm Miners[\LINK], [LINK=BUILDING_ASTEROID_EPITAXY_FACTORY]Asteroid Epitaxy Factory[\LINK] and the [LINK=IMPROVEMENT_PARATERRAFORMED_ASTEROID]Paraterraformed Asteroid[\LINK] improvement; National Wonder [LINK=BUILDING_FB6_BELT_LOGISTICS_DIRECTORATE]Belt Logistics Directorate[\LINK].[NEWLINE][ICON_BULLET][BOLD]Jupiter[\BOLD]: [LINK=IMPROVEMENT_JOVIAN_SCOOP]Jovian Scoop[\LINK] and [LINK=IMPROVEMENT_JOVIAN_FLOATING_CITY]Jovian Floating City[\LINK] on the planet, [LINK=IMPROVEMENT_JOVIAN_LUNAR_BASE]Jovian Lunar Base[\LINK] on the moons. Jovian buildings: [LINK=BUILDING_FB5_AEROSTAT_ANCHORAGE]Aerostat Anchorage[\LINK], [LINK=BUILDING_FB5_HELIUM_THREE_SCOOP]Helium-3 Scoop Fleet[\LINK], [LINK=BUILDING_FB5_GREAT_RED_SPOT_OBSERVATORY]Great Red Spot Observatory[\LINK], [LINK=BUILDING_FB5_IO_SULFUR_WORKS]Io Sulfur Works[\LINK], [LINK=BUILDING_FB5_EUROPA_OCEAN_DRILL]Europan Ocean Drill Station[\LINK] and the National Wonder [LINK=BUILDING_FB6_JOVIAN_VOLATILES_CONSORTIUM]Jovian Volatiles Consortium[\LINK]. Solar System World Wonders: [LINK=BUILDING_JOVIAN_MAGNETOSPHERE_POWER_PLANT]Jovian Magnetosphere Power Plant[\LINK] and [LINK=BUILDING_JOVIAN_CORE_PROBE]Jovian Core Probe[\LINK].[PARAGRAPH:2][BOLD]Industry[\BOLD][NEWLINE]A deep-space city takes one of two chains, never both: [LINK=BUILDING_FB7_JOVIAN_HELIUM_SEPARATION]Helium-3 Separation Plant[\LINK] and its successors if it stands on a body, or [LINK=BUILDING_FB7_DEEP_FABRICATOR_SWARM]Autonomous Fabricator Swarm[\LINK] and its successors if it owns open space within its work area.[PARAGRAPH:2][BOLD]Megastructures[\BOLD][NEWLINE]Only deep-space cities can raise the Deep Space O'Neill Cylinder, Bishop Ring and McKendree Cylinder that lead to the [LINK=CONCEPT_HZ_SOL_VICTORY]Dyson Swarm[\LINK]. Plan for at least five such cities.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_TITAN_OUTER</Tag>
+		<English>Sol 09 - Titan and the Outer System</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_TITAN_OUTER_PEDIA</Tag>
+		<English>[BOLD]Titan[\BOLD][NEWLINE]Titan is the one outer world with a plot kind and a colony core of its own. A [LINK=UNIT_ONEILLSETTLER]Deep Space Settler[\LINK] can enter it only after [LINK=TECH_ABYSS_COLONIZATION]Abyss Colonization[\LINK]; the city then receives [LINK=BUILDING_SPACE_COLONY_TITAN_BASE]Space Colony - Titan Base[\LINK], which also powers it.[NEWLINE][ICON_BULLET]Buildings: [LINK=BUILDING_TITAN_BIOFACTORY]Titan Biofactory[\LINK], [LINK=BUILDING_TITAN_AIRPORT]Titan Airport[\LINK] and [LINK=BUILDING_TITAN_ARCOLOGY]Titan Arcology[\LINK], [LINK=BUILDING_FB5_CRYOGENIC_CHEMISTRY_INSTITUTE]Cryogenic Chemistry Institute[\LINK], [LINK=BUILDING_FB5_TITAN_CRYOVOLCANIC_TAP]Cryovolcanic Heat Tap[\LINK]; the chain [LINK=BUILDING_FB7_TITAN_FEEDSTOCK_REFINERY]Hydrocarbon Feedstock Refinery[\LINK], [LINK=BUILDING_FB7_TITAN_POLYMER_COMBINE]Programmable Polymer Combine[\LINK], [LINK=BUILDING_FB7_TITAN_CARBON_MEGAWORKS]Closed-Carbon Megaworks[\LINK].[NEWLINE][ICON_BULLET]Shore: [LINK=BUILDING_FB5_KRAKEN_MARE_PORT]Kraken Mare Port[\LINK] (two trade routes) and, after it, [LINK=BUILDING_FB5_TITAN_SHORELINE_PROMENADE]Shoreline Promenade[\LINK] need one of Titan's small methane seas within the city's work area.[NEWLINE][ICON_BULLET]Wonders: [LINK=BUILDING_TERRAFORMED_TITAN]Terraformed Titan[\LINK], [LINK=BUILDING_COMPUTRONIUM_TITAN]Computronium Titan[\LINK]; National Wonder [LINK=BUILDING_FB6_TITAN_CRYOCHEMICAL_CONSERVATORY]Titan Cryochemical Conservatory[\LINK].[NEWLINE][ICON_BULLET]Limits: a Titan city is not a Solar System city. It cannot build the megastructure ladder, and it cannot host a [LINK=BUILDING_SWARM_COLLECTOR]Swarm Collector Station[\LINK] because no solar array building exists for Titan.[PARAGRAPH:2][BOLD]Saturn[\BOLD][NEWLINE]Saturn is a gas giant like Jupiter: [LINK=IMPROVEMENT_JOVIAN_SCOOP]Jovian Scoops[\LINK] and [LINK=IMPROVEMENT_JOVIAN_FLOATING_CITY]Jovian Floating Cities[\LINK] work on it, the Jovian buildings of [LINK=CONCEPT_HZ_SOL_BELT_JUPITER]Sol 08[\LINK] that ask for a gas giant apply, and [LINK=BUILDING_SATURN_CLOUD_CITY]Saturn Cloud City[\LINK] leads to the World Wonder [LINK=BUILDING_TERRAFORMED_SATURN]Terraformed Saturn[\LINK].[PARAGRAPH:2][BOLD]The Kuiper fringe[\BOLD][NEWLINE]Transneptunian space is closed to Deep Space Settlers until [LINK=TECH_SOLAR_ORDNANCE]Solar Ordnance[\LINK]. Kuiper belt objects reward the trip: [LINK=BUILDING_FB5_KUIPER_ICE_TERMINAL]Kuiper Ice Terminal[\LINK] and [LINK=BUILDING_KUIPER_BELT_OUTPOST]Kuiper Belt Outpost[\LINK] supply Rocket Fuel, and [LINK=BUILDING_FB5_LONG_BASELINE_ARRAY]Long-Baseline Array[\LINK] (built on a [LINK=BUILDING_FB5_SUNWARD_RELAY_MAST]Sunward Relay Mast[\LINK]) is a strong research building of the outer dark. A city there may hold only one of four prizes: the National Wonder [LINK=BUILDING_PLUTO_RESEARCH_BASE]Pluto Research Base[\LINK] or the World Wonders [LINK=BUILDING_ERIS_COLONY]Eris Colony[\LINK], [LINK=BUILDING_HAUMEA_COLONY]Haumea Colony[\LINK] and [LINK=BUILDING_MAKEMAKE_COLONY]Makemake Colony[\LINK].[PARAGRAPH:2][BOLD]Uranus and Neptune[\BOLD][NEWLINE]The two ice giants count as gas giants like Jupiter and Saturn, and have the moons Umbriel and Triton. Their own buildings, such as [LINK=BUILDING_URANUS_HELIUM_3_MINE]Uranus Helium 3 Mine[\LINK], [LINK=BUILDING_NEPTUNE_WIND_TURBINE]Neptune Wind Turbine[\LINK] and [LINK=BUILDING_TRITON_COLONY]Triton Colony[\LINK], need those terrains within the city's work area.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_RESEARCH</Tag>
+		<English>Sol 10 - Research and the Swarm Economy</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_RESEARCH_PEDIA</Tag>
+		<English>The last technology, [LINK=TECH_KARDASHEV_ASCENSION]Kardashev Ascension[\LINK], has a base cost of 6,000,000 [ICON_RESEARCH] - more than thirty times the technologies just before it - and it cannot be traded. No Earth-bound economy pays that in reasonable time. The swarm does.[PARAGRAPH:2][BOLD]Research in space[\BOLD][NEWLINE]Space science buildings give large flat amounts of [ICON_RESEARCH]: laboratories, telescopes and probes worth hundreds to more than a thousand each. Unlike food and production, [ICON_RESEARCH] from buildings is multiplied by the city's research bonuses, so put the two in the same cities.[PARAGRAPH:2][BOLD]The swarm[\BOLD][NEWLINE][ICON_BULLET][LINK=BUILDING_SWARM_COLLECTOR]Swarm Collector Station[\LINK] ([LINK=TECH_ASTROENGINEERING]Astroengineering[\LINK]): 2,000 [ICON_RESEARCH] and power. Needs a solar array building in the city - a Cislunar, Martian or Venus Solar Array, a Venus Orbital Solar Array or any Deep Space Solar Array.[NEWLINE][ICON_BULLET][LINK=BUILDING_SWARM_RELAY]Swarm Computation Relay[\LINK] ([LINK=TECH_STELLAR_COMPUTING]Stellar Computing[\LINK]): 3,000 [ICON_RESEARCH] and 50 percent more research in the city. Needs the Collector.[NEWLINE][ICON_BULLET][LINK=BUILDING_SOLAR_DYSON_SPHERE]Solar Dyson Sphere[\LINK]: 25,000 [ICON_RESEARCH], 1,000 [ICON_GOLD], and 100 [ICON_PRODUCTION] in every one of your cities.[NEWLINE][ICON_BULLET][LINK=BUILDING_SOLAR_MATRIOSHKA_BRAIN]Solar Matrioshka Brain[\LINK]: 50,000 [ICON_RESEARCH] and a free technology.[PARAGRAPH:2][BOLD]Who can join[\BOLD][NEWLINE]Every cislunar, Martian and Venusian city can host a Collector and a Relay, and so can a deep-space city that owns open space, a planet or an asteroid within its work area - in practice nearly all of them. On Luna the only qualifying array is the [LINK=BUILDING_LUNAR_SOLAR_ARRAY]Lunar Solar Array[\LINK], a World Wonder, so a single lunar city in the world can. Titan cities cannot.[PARAGRAPH:2][BOLD]Advice[\BOLD][NEWLINE]Raise a Collector and a Relay in every eligible city as soon as the techs arrive. Stack research multipliers in the Dyson Sphere city - the Relay itself, [LINK=BUILDING_FB6_EMULATED_FACULTY_HALL]Emulated Faculty Hall[\LINK], [LINK=BUILDING_FB6_ORBITAL_LYCEUM]Orbital Lyceum[\LINK], [LINK=BUILDING_FB6_HABITAT_QUANTUM_ANNEX]Habitat Quantum Annex[\LINK] - and add the Matrioshka Brain there if its [LINK=CONCEPT_HZ_SOL_VICTORY]wonder slots[\LINK] allow. That city must also reach 100 population and find 160,000 [ICON_PRODUCTION] for the Coordinator, so make it your best.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_WONDERS_CIVICS</Tag>
+		<English>Sol 11 - Wonders and Civics of the Stellar Era</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_WONDERS_CIVICS_PEDIA</Tag>
+		<English>[BOLD]Wonders worth planning for[\BOLD][NEWLINE][ICON_BULLET][LINK=BUILDING_FB10_CLARKE_ORBITAL_RING]The Clarke Ring[\LINK] (cislunar): two trade routes in every city, happiness everywhere and cheaper maintenance across the empire.[NEWLINE][ICON_BULLET][LINK=BUILDING_FB10_LAGRANGE_CONCORD]The Lagrange Concord[\LINK] (cislunar or deep space): happiness in every city, lower maintenance and less war weariness.[NEWLINE][ICON_BULLET][LINK=BUILDING_FB10_INTERPLANETARY_CLEARING_HOUSE]The Interplanetary Clearing House[\LINK] and [LINK=BUILDING_FB10_FREE_FALL_OLYMPIAD]The Free-Fall Olympiad[\LINK] (any off-Earth city): trade routes and maintenance relief; happiness and faster great people.[NEWLINE][ICON_BULLET][LINK=BUILDING_FB10_KESSLER_RECLAMATION]The Kessler Reclamation[\LINK] (cislunar or deep space): health in every city.[NEWLINE][ICON_BULLET][LINK=BUILDING_JOVIAN_MAGNETOSPHERE_POWER_PLANT]Jovian Magnetosphere Power Plant[\LINK] (needs a Bishop Ring, and Jupiter within the city's work area): 500 [ICON_PRODUCTION] in one building.[NEWLINE][ICON_BULLET][LINK=BUILDING_GRAND_UNIFIED_ACCELERATOR]Grand Unified Accelerator[\LINK] (needs a McKendree Cylinder): 1,000 [ICON_RESEARCH].[NEWLINE][ICON_BULLET]One National Wonder for each kind of colony, built in a city of that kind: [LINK=BUILDING_FB6_CISLUNAR_SHIPWRIGHT_ASSEMBLY]Cislunar Shipwright Assembly[\LINK], [LINK=BUILDING_FB6_LUNAR_MASS_DRIVER_GRID]Lunar Mass Driver Grid[\LINK], [LINK=BUILDING_FB6_MARTIAN_ECOPOIESIS_BUREAU]Martian Ecopoiesis Bureau[\LINK], [LINK=BUILDING_FB6_VENUSIAN_AEROSTAT_CAPITOL]Venusian Aerostat Capitol[\LINK], [LINK=BUILDING_FB6_BELT_LOGISTICS_DIRECTORATE]Belt Logistics Directorate[\LINK], [LINK=BUILDING_FB6_JOVIAN_VOLATILES_CONSORTIUM]Jovian Volatiles Consortium[\LINK] and [LINK=BUILDING_FB6_TITAN_CRYOCHEMICAL_CONSERVATORY]Titan Cryochemical Conservatory[\LINK].[NEWLINE]World and National Wonders each use one of their city's wonder slots, which grow with its culture level (see [LINK=CONCEPT_HZ_SOL_VICTORY]Sol 02[\LINK]).[PARAGRAPH:2][BOLD]Civics of the Stellar era[\BOLD][NEWLINE]Stellar technologies add late choices to every civic category. The ones that shape a space empire:[NEWLINE][ICON_BULLET]Government - [LINK=CIVIC_GALACTIC_FEDERATION]Sol Federation[\LINK] (happiness, trade routes, research and culture) against [LINK=CIVIC_UNIVERSAL_EMPIRE]Sol Imperium[\LINK] (production, espionage and low war weariness, at the price of unhappiness).[NEWLINE][ICON_BULLET]Economy - [LINK=CIVIC_AUTARKY]Habitat Autarky[\LINK] (cheaper maintenance and health, but no foreign trade) against [LINK=CIVIC_PANDIMENSIONAL]Swarm Economics[\LINK] (more trade routes and higher yields).[NEWLINE][ICON_BULLET]Workforce - [LINK=CIVIC_EMULATED_LABOR]Emulated Labor[\LINK]: free Android Worker specialists and faster workers.[NEWLINE][ICON_BULLET]Agriculture - [LINK=CIVIC_ECOSYNTHETIC]Ecosynthetic Farming[\LINK]: food and health.[NEWLINE][ICON_BULLET]Power - [LINK=CIVIC_ASCENDANCY]Ascendancy[\LINK], unlocked by Kardashev Ascension itself.[NEWLINE][ICON_BULLET]Also: [LINK=CIVIC_CLOSED_LOOP]Closed Loop[\LINK] (Garbage), [LINK=CIVIC_TOTAL_ARCHIVE]Total Archive[\LINK] (Education), [LINK=CIVIC_ADAPTED_LINEAGES]Adapted Lineages[\LINK] (Society) and [LINK=CIVIC_AUTONOMOUS_SWARMS]Autonomous Swarms[\LINK] (Military).[NEWLINE]All of them carry high or extreme upkeep, so compare before you switch.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_MAP</Tag>
+		<English>Sol 12 - The Sol Map</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_SOL_MAP_PEDIA</Tag>
+		<English>[BOLD]Starting a game[\BOLD][NEWLINE]Choose Single Player, then Custom Game, and pick the Sol script (file C2C_Sol) in the map list. No other map script generates space. In the victory list keep Dyson Swarm enabled. Switch off Mastery, which overrides every other victory, and Space Race, which can end the game an era early. Time, if left on, ends the game on a fixed last turn. Scientific cannot be won: its [LINK=BUILDING_ASCENSION_GATE]Ascension Gate[\LINK] needs buildings that can no longer be built.[PARAGRAPH:2][BOLD]What it generates[\BOLD][NEWLINE]A square map without wrap.[NEWLINE][ICON_BULLET]Earth: a round world of fractal continents in the centre, closed by an ocean rim. Every civilization starts here. Climate and sea level are Earth's alone.[NEWLINE][ICON_BULLET]Around Earth: a thin ring of orbit, which stops ordinary units, then cislunar space, with the cratered Moon to the north-east.[NEWLINE][ICON_BULLET]The inner system: the Sun and Mercury to the west, Venus to the south, Mars to the east; near-Earth asteroids just outside cislunar space; and the asteroid belt at the outer edge, with a few rocks large enough to found a city on.[NEWLINE][ICON_BULLET]The outer system, one giant planet in each corner: Jupiter to the north-west with Io, Europa, Ganymede and Callisto; Saturn to the south-east with its ring, Titan and Enceladus; Uranus to the south-west with its ring and Umbriel; Neptune to the north-east with Triton. Beyond them lie Kuiper belt objects, sednoids and the Oort cloud.[PARAGRAPH:2][BOLD]Options[\BOLD][NEWLINE]One custom option, 'Earth size (space gets the rest)': Standard Earth, Large Earth or Small Earth. A Standard Earth has about 0.6 of the plots of an ordinary map of the same size, and space comes on top: a Standard Sol map has about 2.5 times an ordinary one's plots.[PARAGRAPH:2][BOLD]Good to know[\BOLD][NEWLINE][ICON_BULLET]Every world is on every map, in the same place. What varies is Earth itself, the terrain pattern of the Moon, Venus and Mars, the scatter of asteroids, craters, sednoids and Kuiper belt objects, and the resources.[NEWLINE][ICON_BULLET]The space features that buildings and improvements need - asteroids, craters, planetary rings, small moons, sednoids, the Oort cloud - are all placed.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_1</Tag>
+		<English>Every space city automatically receives a free Space Colony building for its body; that colony core is the city's main source of food.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_2</Tag>
+		<English>Space terrain yields no food and no production: a space city lives on its buildings and on improved tiles.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_3</Tag>
+		<English>Almost every space building costs dozens of times the normal price to hurry with gold - up to a hundred times - so space cities have to build with production.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_4</Tag>
+		<English>The Dyson Swarm Coordinator can only be built when the Dyson Swarm victory is enabled, and it does not end the game if the Mastery victory is enabled too.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_5</Tag>
+		<English>The Dyson Swarm Coordinator must be built in the city that holds the Solar Dyson Sphere, and that city needs a population of at least 100.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_6</Tag>
+		<English>The Dyson Swarm Coordinator also needs a Solar Matrioshka Brain and five Deep Space McKendree Cylinders in your empire, which means at least five developed deep-space cities.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_7</Tag>
+		<English>Cities on Jupiter, Saturn and their moons (except Titan) are Jovian and Solar System cities at once, so they can also build deep-space buildings.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_8</Tag>
+		<English>The megastructure ladder starts on Earth: a Deep Space O'Neill Cylinder needs the effect of the Cislunar Economy national wonder.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_9</Tag>
+		<English>More than four fifths of a colony core's food arrives with five Stellar-era technologies, from Colony Arcology to Kardashev Ascension.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_10</Tag>
+		<English>Kardashev Ascension, the last technology, costs more than thirty times as much research as the technologies before it and cannot be traded.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_11</Tag>
+		<English>A Swarm Collector Station needs a solar array building in its city, such as a Cislunar Solar Array or a Deep Space Solar Array.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_12</Tag>
+		<English>A Swarm Computation Relay needs a Swarm Collector Station in its city and raises that city's research by 50 percent.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_13</Tag>
+		<English>The Solar Dyson Sphere adds 100 production to every one of your cities, on Earth and in space.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_14</Tag>
+		<English>The Solar Matrioshka Brain grants a free technology, and only the owner of the Solar Dyson Sphere can build it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_15</Tag>
+		<English>Titan cities cannot host a Swarm Collector Station: no solar array building exists for Titan.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_16</Tag>
+		<English>Space settlers and worker ships fly out from Earth by themselves: they can cross the sea and the ring of orbit, which is impassable to ordinary units.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_17</Tag>
+		<English>Cislunar Settlers are trained in an Earth city with a Space Station or in a cislunar city with a Cislunar Factory.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_18</Tag>
+		<English>A Deep Space Settler needs a Cislunar Spaceport or a Deep Space Docking Bay in the city that trains it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_19</Tag>
+		<English>A Deep Space Settler cannot enter Titan before Abyss Colonization, or transneptunian space before Solar Ordnance.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_20</Tag>
+		<English>Percentage bonuses to food and production multiply only what a city gets from worked tiles and trade routes; flat yields from buildings are added on top.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_21</Tag>
+		<English>Cislunar space, Mars, Venus, Titan and deep space each have a three-step heavy-industry chain worth 100, 200 and 300 percent production; the third step needs a powered city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_22</Tag>
+		<English>A deep-space city can follow the Helium-3 Separation Plant chain or the Autonomous Fabricator Swarm chain, but never both.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_23</Tag>
+		<English>The Lunar Base colony core carries far heavier gold upkeep than any other core; count the cost before founding many lunar cities.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_24</Tag>
+		<English>A Sun Scoop can only be built on the Sun itself; Magsail Workers and Nanoworkers can do it once you know Star Lifting.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_25</Tag>
+		<English>A city can hold only as many World Wonders as its culture level allows, so keep a slot free for the Dyson Swarm Coordinator in the city that holds the Solar Dyson Sphere.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_26</Tag>
+		<English>Venus Carbonworks makes Nanotubes, one of the resources a Deep Space Bishop Ring requires.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_27</Tag>
+		<English>The Clarke Ring, a cislunar World Wonder, adds two trade routes in every city and lowers maintenance across your empire.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_28</Tag>
+		<English>The Space Race victory can still be won an era before the Dyson Swarm, so switch it off at setup if you want to play for the swarm.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_29</Tag>
+		<English>On the Sol map every civilization starts on Earth, and the giant planets sit in the four corners: Jupiter north-west, Saturn south-east, Uranus south-west and Neptune north-east.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_HINT_30</Tag>
+		<English>Each citizen of a big city eats more than each citizen of a small one: twice the population needs between three and four times the food.</English>
+	</TEXT>
+</Civ4GameText>

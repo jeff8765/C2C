@@ -1,0 +1,82 @@
+=== MODEL ===
+enabled module leaf dirs (load order): Alt_Timelines\Lara_Croft, Alt_Timelines\Megafauna, Cultures, Pepper2000, FutureBuildings, Thunderbrd\Traits, NotSoGood
+building files loaded: 10 core + 18 module
+total loaded building Types: 5468
+  merge events: 97 sparse patches, 109 bForceOverwrite wipes
+  class (all loaded): {'WW': 1045, 'NW': 277, 'REG': 4146}
+  live: 5094   dead: 374  (dead by PrereqTech: 371, by other gate only: 3)
+  dead by other gate only: BUILDING_INTERSTELLAR_GRAVITON_DETECTOR [TechTypes disabled: TECH_FORGE_WORLDS]; BUILDING_INTERSTELLAR_SPHEREWORLD [TechTypes disabled: TECH_ASTROIMPERIALISM]; BUILDING_INTERSTELLAR_TRACTOR_BEAM [TechTypes disabled: TECH_ADVANCED_SEEDSHIPS]
+  live class: {'WW': 994, 'NW': 267, 'REG': 3833}
+  live WW subclass: {'plain': 497, 'CULTURE': 404, 'GROUP': 59, 'CORP_HQ': 23, 'PUNK': 11}
+  live NW subclass: {'plain': 231, 'SPECIAL': 3, 'GUILD': 21, 'ACHIEVEMENT': 12}
+  live buildable: 4396 ; live not buildable (no iCost): 698
+  live earth-buildable (map): 4355 ; of which buildable: 3668
+  live without PrereqTech: 544 (WW 26, NW 19, REG 499)
+  live but stranded (needs a dead building): 71
+  buildings lacking <MapCategoryTypes>: BUILDING_REMAINS_MAMMOTH, BUILDING_SAPIENTROID_CIVIC_BUREAU, BUILDING_MEMETIC_CONSERVATORY, BUILDING_CONSCIOUSNESS_BACKUP_VAULT, BUILDING_POST_SCARCITY_COMMONS, BUILDING_SOL_ADMINISTRATION_UPLINK, BUILDING_TOTAL_HISTORY_ARCHIVE, BUILDING_PHASE_VAULT
+  iMax values other than 1: global={} player={} team={}
+  English name missing: 0
+  unique English names: 5468 ; names shared by >1 Type: 0 (covering 0 Types)
+techs: 944 total, 824 enabled, 120 disabled (incl. TECH_DUMMY)
+unloaded (disabled-module) building entries: 174 in 15 files; of those Types also loaded: 103
+gametext: 41088 tags from 98 files; conflicting duplicates: 5
+lxml recover=True needed for: none
+
+=== PER-ERA TABLE ===
+Era           techs |    WW WWgreat WWearth WWcult  WWgrp |    NW NWearth |    REG REGearth REGspace |  zeroT  noWond
+(no tech)         - |    26      18      17      3      5 |    19       3 |    499      195        0 |      -       -
+Prehistoric      98 |    83      34      34     49     18 |    15      13 |    413      346        0 |     13      56
+Ancient          94 |   187      41      41    145      3 |    20      11 |    444      391        0 |     17      45
+Classical        59 |   132      68      68     64     15 |    15      12 |    195      166        0 |     13      25
+Medieval         54 |   121      52      52     69      9 |    21      21 |    122      101        0 |      5      19
+Renaissance      59 |   104      47      47     57      7 |    14      13 |    154      133        0 |      4      19
+Industrial       67 |    65      38      38     12      0 |    23      21 |    279      236        0 |      8      28
+Atomic          102 |    96      84      84      4      2 |    27      26 |    343      310        0 |     10      42
+Information      79 |    46      46      46      0      0 |    23      23 |    236      212        0 |      4      48
+Nanotech         85 |    26      26      22      0      0 |    19      11 |    413      212      189 |      3      54
+Transhuman       76 |    46      45      20      1      0 |    35      28 |    381      140      228 |      3      33
+Stellar          51 |    62      62      17      0      0 |    36      21 |    354      133      206 |      2      12
+TOTAL           824 |   994     561     486    404     59 |   267     203 |   3833     2575      623 |     82     381
+
+no-real-Earth-wonder techs per era (b1+b2): Prehistoric=68, Ancient=68, Classical=33, Medieval=21, Renaissance=28, Industrial=33, Atomic=44, Information=48, Nanotech=58, Transhuman=49, Stellar=31
+zero-earth-building techs: 82 total, of which truly empty (no indirect unlock either): 44
+  truly empty per era: Prehistoric=8, Ancient=6, Classical=4, Medieval=2, Renaissance=3, Industrial=5, Atomic=7, Information=3, Nanotech=3, Transhuman=2, Stellar=1
+
+=== BUILDABLE EARTH WONDERS BY EFFECTIVE ERA ===
+Era           techs |  WWgreat WWgroup WWculture |    NW |   WWgreat/tech
+(no gate)         - |        0       0         0 |     1 |              -
+Prehistoric      98 |       23      13        49 |    13 |           0.23
+Ancient          94 |       38      10       145 |     6 |           0.40
+Classical        59 |       57      12        64 |    17 |           0.97
+Medieval         54 |       43      15        69 |    22 |           0.80
+Renaissance      59 |       40       7        57 |    13 |           0.68
+Industrial       67 |       38       0        12 |    22 |           0.57
+Atomic          102 |       82       2         4 |    26 |           0.80
+Information      79 |       46       0         0 |    23 |           0.58
+Nanotech         85 |       22       0         0 |    11 |           0.26
+Transhuman       76 |       20       0         2 |    28 |           0.26
+Stellar          51 |       18       0         2 |    21 |           0.35
+
+=== NON-EARTH BUILDABLE BY MAP SCOPE ===
+Era           | SOL_SPACE WW/NW/REG    | SOL+BEYOND WW/NW/REG   | BEYOND_SOL WW/NW/REG  
+(no tech)     | 0 / 0 / 0              | 0 / 0 / 0              | 1 / 0 / 0             
+Nanotech      | 4 / 8 / 189            | 0 / 0 / 0              | 0 / 0 / 0             
+Transhuman    | 25 / 7 / 228           | 0 / 0 / 0              | 0 / 0 / 0             
+Stellar       | 35 / 13 / 114          | 0 / 0 / 7              | 10 / 2 / 85           
+live by scope (all classes, buildable or not): {'EARTH': 4340, 'ANY(no MapCategoryTypes)': 8, 'EARTH+SPACE': 7, 'SOL_SPACE': 634, 'BEYOND_SOL': 98, 'SOL+BEYOND': 7}
+stranded (live by tech but needs an unavailable building) by scope: {'EARTH': 6, 'BEYOND_SOL': 64, 'SOL_SPACE': 1}
+stranded Earth-buildable: BUILDING_BIZARRO_WORLD (WW, needs in-city BUILDING_MULTIVERSE_CITY); BUILDING_STARGATE (REG, needs in-city BUILDING_GALACTIC_PORT); BUILDING_ASCENSION_GATE (WW, needs 1x BUILDING_INTERSTELLAR_UNOBTAINIUM_SOURCE); BUILDING_DEEP_THOUGHT (WW, needs in-city BUILDING_EFFECT_GALACTIC_ECONOMY); BUILDING_SOLAR_NOVA_SURVIVAL_PLAN (NW, needs 3x BUILDING_SPACE_COLONY_INTERSTELLAR_MOTHERSHIP); BUILDING_UNIVERSAL_ECONOMY (NW, needs 1x BUILDING_INTERGALACTIC_WORMHOLE_COMMUNICATION_NETWORK)
+
+movie art defines in XML/Art/CIV4ArtDefines_Movie.xml: 867 ; distinct MovieDefineTags used by live buildings: 768 ; used but not defined there: 0 []
+MovieDefineTags shared by >1 live building: 1 (e.g. ART_DEF_MOVIE_SOLAR_DYSON_SPHERE x2)
+movie define path extensions: {'.bik': 335, '.dds': 532}
+
+=== MovieDefineTag (question D) ===
+  live WW (all)                                              n= 994  with MovieDefineTag= 554  without= 440
+  live WW buildable Earth great (non-culture/non-group)      n= 427  with MovieDefineTag= 425  without=   2
+  live WW in GreatWonders_CIV4BuildingInfos.xml              n= 392  with MovieDefineTag= 384  without=   8
+  live WW culture                                            n= 404  with MovieDefineTag=   4  without= 400
+  live WW group                                              n=  59  with MovieDefineTag=  59  without=   0
+  live WW from P2K                                           n= 103  with MovieDefineTag= 102  without=   1
+  live WW from FutureBuildings                               n=   9  with MovieDefineTag=   0  without=   9
+  live NW (all)                                              n= 267  with MovieDefineTag= 184  without=  83

@@ -1,0 +1,166 @@
+3c3
+< #	PURPOSE: Sol-system map for the Dyson-swarm endgame redesign (revision 3).
+---
+> #	PURPOSE: Sol-system map for the Dyson-swarm endgame redesign (revision 4).
+18a19,24
+> #	         Revision 4 (Horizons round 13, Deep Time): map option "World age". Ice Age (the default) lays the
+> #	         glacial maximum over the finished Holocene Earth at the end of afterGeneration (iceAgePass, rules in
+> #	         Python\Contrib\HzDeepTimeRules.py) and keeps every changed plot's Holocene value in its plot script
+> #	         data ("HzDT1:"), so that Contrib\HzDeepTime.py can thaw the world in stages. Holocene, a missing
+> #	         TERRAIN_HZ_SHELF or a missing rules module: the revision 3 map, unchanged.
+> #
+27c33
+< 	return 1
+---
+> 	return 2
+32a39,41
+> 	[iOption] = argsList
+> 	if iOption == 1:
+> 		return unicode("World age")
+35a45,47
+> 	[iOption] = argsList
+> 	if iOption == 1:
+> 		return 2
+40c52,55
+< 	names = {0: "Standard Earth", 1: "Large Earth", 2: "Small Earth"}
+---
+> 	if iOption == 1:
+> 		names = {0: "Ice Age (the world thaws as history advances)", 1: "Holocene (today's Earth)"}
+> 	else:
+> 		names = {0: "Standard Earth", 1: "Large Earth", 2: "Small Earth"}
+748a764,765
+> 	global g_dtShelf
+> 	g_dtShelf = {}		# revision 4: a new map has no shelf until its own glacial pass
+1114a1132,1133
+> MAX_SHELF_NEIGHBOURS = 3	# revision 4: an Ice Age capital is never on the shelf nor beside more shelf than this
+> 
+1119a1139,1150
+> 	if len(g_dtShelf) > 0:
+> 		# the shelf drowns as the world thaws (Ice Age maps only; g_dtShelf is empty on a Holocene map)
+> 		iW = map.getGridWidth()
+> 		if (y * iW + x) in g_dtShelf:
+> 			return False
+> 		iShelf = 0
+> 		for dx in (-1, 0, 1):
+> 			for dy in (-1, 0, 1):
+> 				if (dx != 0 or dy != 0) and ((y + dy) * iW + x + dx) in g_dtShelf:
+> 					iShelf += 1
+> 		if iShelf > MAX_SHELF_NEIGHBOURS:
+> 			return False
+1233a1265,1378
+> 
+> # ------------------------------------------------------------------ revision 4: the Ice Age (Horizons round 13)
+> 
+> g_dtShelf = {}		# plot index -> 1 for every dry shelf plot the glacial pass made (empty on a Holocene map)
+> g_dtSummary = None	# (changed plots, stored strings) of the last pass, for the proofs
+> 
+> def iceAgeWanted():
+> 	"Option 'World age' = Ice Age (0). A game set up before revision 4 reports -1 here: Holocene."
+> 	map = CyMap()
+> 	if map.getNumCustomMapOptions() < 2:
+> 		return False
+> 	return int(map.getCustomMapOption(1)) == 0
+> 
+> def iceAgePass():
+> 	# The glacial maximum (round 13, decisions 6 / 7 / 10, state T0) laid over the finished Holocene Earth.
+> 	# Every plot the state changes keeps its Holocene value in its plot script data (HzDT1:...), written before
+> 	# the change; plot 0 (a corner of space) keeps the header HzDT1H:... that Contrib\HzDeepTime.py needs to
+> 	# rebuild every later state from those strings alone. Rules: Contrib\HzDeepTimeRules.py (also used in game).
+> 	# Nothing happens - the revision 3 map stands - unless all of these hold: option Ice Age, TERRAIN_HZ_SHELF in
+> 	# the game (batch DT installed), the rules module importable and its result computed without an error.
+> 	global g_dtShelf, g_dtSummary
+> 	g_dtShelf = {}
+> 	g_dtSummary = None
+> 	if not iceAgeWanted():
+> 		return 0
+> 	gc = CyGlobalContext()
+> 	map = gc.getMap()
+> 	lTerrain = []
+> 	for t in range(gc.getNumTerrainInfos()):
+> 		lTerrain.append(gc.getTerrainInfo(t).getType())
+> 	if not "TERRAIN_HZ_SHELF" in lTerrain:
+> 		return 0
+> 	try:
+> 		import HzDeepTimeRules
+> 		R = HzDeepTimeRules
+> 		NiTextOut("Ice Age (Python Sol) ...")
+> 		geo = getGeometry()
+> 		iW = map.getGridWidth()
+> 		n = iW * map.getGridHeight()
+> 		lFeature = []
+> 		for f in range(gc.getNumFeatureInfos()):
+> 			lFeature.append(gc.getFeatureInfo(f).getType())
+> 		featOk = {}
+> 		for f in range(len(lFeature)):
+> 			info = gc.getFeatureInfo(f)
+> 			d = {}
+> 			for t in range(len(lTerrain)):
+> 				if info.isTerrain(t):
+> 					d[t] = 1
+> 			featOk[f] = d
+> 		pt = []
+> 		ter = []
+> 		feat = []
+> 		for i in range(n):
+> 			pPlot = map.sPlotByIndex(i)
+> 			pt.append(int(pPlot.getPlotType()))
+> 			ter.append(int(pPlot.getTerrainType()))
+> 			feat.append(int(pPlot.getFeatureType()))
+> 		zone = [0] * n
+> 		river = [0] * n
+> 		for i in geo.rimPlots:
+> 			zone[i] = 1
+> 		for i in geo.earthPlots:
+> 			zone[i] = 2
+> 			if map.sPlotByIndex(i).isRiverSide():
+> 				river[i] = 1
+> 		grid = {"W": iW, "H": map.getGridHeight(), "wrapX": 0, "wrapY": 0, "pt": pt, "ter": ter, "feat": feat,
+> 			"zone": zone, "river": river}
+> 		iOceanMin = gc.getWorldInfo(map.getWorldSize()).getOceanMinAreaSize()
+> 		(sId, iCold, iSea, iGreen, iColumn) = R.STATES[0]
+> 		ctx = R.prepare(grid, lTerrain, lFeature, featOk, None, iOceanMin)
+> 		S = R.state(ctx, iCold, iSea, iGreen)
+> 		lChanges = R.diff(ctx, {}, S)
+> 		sHeader = R.packHeader(ctx)
+> 		lRows = R.polarRows(ctx, iCold)
+> 	except:
+> 		return 0
+> 	if zone[0] != 0 or len(lChanges) == 0:
+> 		return 0
+> 	ePlot = {0: PlotTypes.PLOT_PEAK, 1: PlotTypes.PLOT_HILLS, 2: PlotTypes.PLOT_LAND, 3: PlotTypes.PLOT_OCEAN}
+> 	# 1. the Holocene value of every plot that changes, before anything changes
+> 	lStored = list(S.keys())
+> 	lStored.sort()
+> 	for i in lStored:
+> 		pPlot = map.sPlotByIndex(i)
+> 		pPlot.setScriptData(R.packPlot(pt[i], ter[i], feat[i], pPlot.getFeatureVariety(), pPlot.getBonusType(-1),
+> 			pPlot.getImprovementType(), R.shelfKey(ctx, i)))
+> 	map.sPlotByIndex(0).setScriptData(sHeader)
+> 	# 2. the changes in the rules' order: terrain and features, then plot types, then water terrains
+> 	for (iPhase, iKey, i, iPt, iTer, iFeat, sKind) in lChanges:
+> 		pPlot = map.sPlotByIndex(i)
+> 		if iPt != pt[i]:
+> 			pPlot.setFeatureType(-1, 0)
+> 			pPlot.setBonusType(-1)
+> 			pPlot.setImprovementType(-1)
+> 			pPlot.setPlotType(ePlot[iPt], False, False)
+> 			pPlot.setTerrainType(iTer, False, False)
+> 			if iFeat >= 0:
+> 				pPlot.setFeatureType(iFeat, 0)
+> 			if iPt != 3 and R.shelfKey(ctx, i) > 0:
+> 				g_dtShelf[i] = 1
+> 			continue
+> 		if iFeat != feat[i] and feat[i] >= 0:
+> 			pPlot.setFeatureType(-1, 0)
+> 		if iTer != ter[i]:
+> 			pPlot.setTerrainType(iTer, False, False)
+> 		if iFeat != feat[i] and iFeat >= 0:
+> 			pPlot.setFeatureType(iFeat, 0)
+> 	for y in lRows:
+> 		map.setClimateZone(y, ClimateZoneTypes.CLIMATE_ZONE_POLAR)
+> 	map.recalculateAreas()
+> 	g_dtSummary = (len(lChanges), len(lStored))
+> 	return len(lChanges)
+> 
+1249a1395
+> 	iceAgePass()		# revision 4: only with the option Ice Age and batch DT installed

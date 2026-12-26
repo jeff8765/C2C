@@ -1,0 +1,113 @@
+== URANIAN_METHANOTROPH_VATS REG C2C_ERA_NANOTECH x109 cost=5255
+         iHealth                                                            2  n=51 med=2 p90=3 max=10 (MARTIAN_CITY)
+         YieldChanges/iYield[0]                                            18  n=36 med=5 p90=12 max=36 (LUNAR_GREENHOUSE_COMPLEX)
+== RECONNECTION_OBSERVATORY REG C2C_ERA_TRANSHUMAN x112 cost=6555
+         CommerceChanges/iCommerce[1]                                      30  n=57 med=80 p90=400 max=1600 (CISLUNAR_PARTICLE_ACCELERATOR)
+         CommerceModifiers/iCommerce[1]                                    15  n=5 med=20 p90=20 max=20 (FB8_COMPUTE_ANNEX)
+         SpecialistCounts/SpecialistCount/iSpecialistCount                  2  n=11 med=1 p90=2 max=3 (FB6_EMULATED_FACULTY_HALL)
+== TROPOPAUSE_SUPERCONDUCTOR_LOOP REG C2C_ERA_TRANSHUMAN x118 cost=7455
+         iMaintenanceModifier                                             -20  n=19 med=10 p90=20 max=25 (FB9_TRUSS_SPAR_SWARM)
+         CommerceChanges/iCommerce[0]                                      15  n=107 med=30 p90=250 max=2000 (LUNAR_HE3_EXTRACTION_FACILITY)
+         CommerceChanges/iCommerce[1]                                      20  n=57 med=80 p90=400 max=1600 (CISLUNAR_PARTICLE_ACCELERATOR)
+== RING_SHEPHERD_STATION REG C2C_ERA_TRANSHUMAN x119 cost=7155
+         iHealth                                                            2  n=74 med=2 p90=4 max=10 (MARTIAN_METROPOLIS)
+         YieldChanges/iYield[1]                                            25  n=90 med=30 p90=100 max=250 (NEPTUNE_WIND_TURBINE)
+         CommerceChanges/iCommerce[0]                                      15  n=107 med=30 p90=250 max=2000 (LUNAR_HE3_EXTRACTION_FACILITY)
+== URANIAN_DEUTERIUM_TOWER REG C2C_ERA_GALACTIC x126 cost=12955
+         iTradeRoutes                                                       1  n=9 med=3 p90=3 max=3 (FB4_CISLUNAR_FREIGHT_GATE)
+         CommerceChanges/iCommerce[0]                                      40  n=70 med=60 p90=400 max=1200 (VENUS_HOTEL)
+         CommerceModifiers/iCommerce[0]                                    15  n=1 med=25 p90=25 max=25 (FB4_MERCURY_ASSEMBLER_FIELDS)
+== OBERON_CRATER_DEPOT REG C2C_ERA_NANOTECH x109 cost=4955
+         iMaintenanceModifier                                             -10  n=9 med=15 p90=20 max=20 (FB9_AUTONOMOUS_STATION_CREW)
+         iTradeRoutes                                                       1  n=20 med=1 p90=2 max=5 (LUNAR_SPACE_PORT)
+         YieldChanges/iYield[1]                                            12  n=66 med=20 p90=50 max=100 (ASTEROID_EPITAXY_FACTORY)
+         CommerceChanges/iCommerce[0]                                      20  n=123 med=25 p90=200 max=1000 (LUNAR_HOTEL)
+== UMBRIEL_CARBON_WORKS REG C2C_ERA_TRANSHUMAN x115 cost=6955
+         YieldChanges/iYield[1]                                            30  n=90 med=30 p90=100 max=250 (NEPTUNE_WIND_TURBINE)
+         YieldModifiers/iYield[1]                                          10  n=14 med=40 p90=200 max=200 (FB7_DEEP_REPLICATOR_GRID)
+         CommerceChanges/iCommerce[0]                                      15  n=107 med=30 p90=250 max=2000 (LUNAR_HE3_EXTRACTION_FACILITY)
+         ExtraFreeBonuses/ExtraFreeBonus/iNumFreeBonuses                    1  n=19 med=1 p90=1 max=1 (FB5_KUIPER_ICE_TERMINAL)
+== MESSINA_CHASMATA_REDOUBT REG C2C_ERA_TRANSHUMAN x117 cost=7255
+         iNukeModifier                                                    -25  n=1 med=50 p90=50 max=50 (CISLUNAR_NUCLEAR_DAMPER)
+         iDefense                                                          35  n=11 med=40 p90=45 max=50 (DEEP_SPACE_SHIELDING)
+         iBombardDefense                                                   30  n=7 med=30 p90=35 max=35 (FB12_BEAM_DIRECTOR_ARRAY)
+== ARIEL_CHASMA_CANOPY REG C2C_ERA_GALACTIC x124 cost=12255
+         iHealth                                                            3  n=24 med=3 p90=4 max=20 (DEEP_SPACE_ASCENDED_PLANET)
+         iHappiness                                                         3  n=24 med=2 p90=4 max=20 (DEEP_SPACE_ASCENDED_PLANET)
+         YieldChanges/iYield[0]                                            15  n=34 med=5 p90=20 max=25 (FB12_PARATERRAFORMED_SHELL)
+         CommerceChanges/iCommerce[2]                                      15  n=18 med=25 p90=50 max=75 (VENUS_HOTEL)
+== MIRANDA_CORONA_INSTITUTE REG C2C_ERA_GALACTIC x124 cost=12455
+         iGreatPeopleRateChange                                             2  n=3 med=3 p90=3 max=3 (FB12_SINGULARITY_CONTAINMENT_VAULT)
+         CommerceChanges/iCommerce[1]                                      50  n=33 med=100 p90=400 max=3000 (SWARM_RELAY)
+         CommerceModifiers/iCommerce[1]                                    15  n=5 med=25 p90=25 max=50 (SWARM_RELAY)
+         SpecialistCounts/SpecialistCount/iSpecialistCount                  2  n=5 med=1 p90=2 max=2 (FB12_SINGULARITY_CONTAINMENT_VAULT)
+== WINTER_SOLETTA NW C2C_ERA_TRANSHUMAN x115 cost=22755
+         bNeverCapture                                                      1  n=7 med=1 p90=1 max=1 (FB10_VAN_ALLEN_SANCTUARY)
+         iGlobalHealth                                                      1  n=1 med=2 p90=2 max=2 (FB10_VAN_ALLEN_SANCTUARY)
+         iHealth                                                            3  n=1 med=5 p90=5 max=5 (FB10_VAN_ALLEN_SANCTUARY)
+         iHappiness                                                         3  n=1 med=2 p90=2 max=2 (FB10_VAN_ALLEN_SANCTUARY)
+         YieldChanges/iYield[0]                                            20  n=2 med=10 p90=5 max=10 (LIFE_AMMONIA_BASED)
+         CommerceChanges/iCommerce[2]                                      20  n=1 med=25 p90=25 max=25 (FB10_VAN_ALLEN_SANCTUARY)
+== GLOBE_OF_MIRANDA WW C2C_ERA_GALACTIC x127 cost=35255
+  NOPREC iGreatPeopleRateChange                                             4  NOPREC same era; other eras: TRA:4(FB10_SOLAR_POLAR_SENTINELS)
+  NOPREC iGlobalHappiness                                                   2  NOPREC same era; other eras: NAN:1(FB10_SKYHOOK_TERMINUS), TRA:3(FB10_CLARKE_ORBITAL_RING), TRA:1(FB10_SHIPWRIGHTS_CROWN), TRA:2(FB10_KESSLER_RECLAMATION), TRA:3(FB10_FREE_FALL_OLYMPIAD), TRA:3(FB10_LAGRANGE_CONCORD)
+         CommerceChanges/iCommerce[2]                                      60  n=7 med=100 p90=100 max=100 (TERRAFORMED_PLUTO)
+  NOPREC CommerceModifiers/iCommerce[2]                                    20  NOPREC same era; other eras: 
+  NOPREC SpecialistCounts/SpecialistCount/iSpecialistCount                  2  NOPREC same era; other eras: TRA:2(FB10_FREE_FALL_OLYMPIAD), TRA:2(FB10_SOLAR_POLAR_SENTINELS)
+  NOPREC PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}      15  NOPREC same era; other eras: TRA:15(FB10_FREE_FALL_OLYMPIAD)
+== SHEARWATER_GLIDER_ROOST REG C2C_ERA_NANOTECH x108 cost=4755
+         iMaintenanceModifier                                             -10  n=9 med=15 p90=20 max=20 (FB9_AUTONOMOUS_STATION_CREW)
+         iTradeRoutes                                                       1  n=20 med=1 p90=2 max=5 (LUNAR_SPACE_PORT)
+         CommerceChanges/iCommerce[0]                                      15  n=123 med=25 p90=200 max=1000 (LUNAR_HOTEL)
+== NEPTUNIAN_DIAMOND_WORKS REG C2C_ERA_NANOTECH x109 cost=5455
+         YieldChanges/iYield[1]                                            20  n=66 med=20 p90=50 max=100 (ASTEROID_EPITAXY_FACTORY)
+         CommerceChanges/iCommerce[0]                                      25  n=123 med=25 p90=200 max=1000 (LUNAR_HOTEL)
+         ExtraFreeBonuses/ExtraFreeBonus/iNumFreeBonuses                    1  n=40 med=1 p90=1 max=1 (FB5_COMETARY_VOLATILE_REFINERY)
+== KUIPER_CHANDLERY REG C2C_ERA_TRANSHUMAN x112 cost=6355
+         iTradeRouteModifier                                               15  n=2 med=20 p90=15 max=20 (FB8_MAGNETIC_BERTH)
+         CommerceChanges/iCommerce[0]                                      30  n=107 med=30 p90=250 max=2000 (LUNAR_HE3_EXTRACTION_FACILITY)
+         CommerceModifiers/iCommerce[0]                                    10  n=2 med=15 p90=10 max=15 (FB5_JOVIAN_VOLATILES_EXCHANGE)
+== DARK_VORTEX_SONDE_FLEET REG C2C_ERA_TRANSHUMAN x113 cost=6755
+         CommerceChanges/iCommerce[1]                                      60  n=57 med=80 p90=400 max=1600 (CISLUNAR_PARTICLE_ACCELERATOR)
+         SpecialistCounts/SpecialistCount/iSpecialistCount                  1  n=11 med=1 p90=2 max=3 (FB6_EMULATED_FACULTY_HALL)
+== ADAMS_ARC_CONSERVANCY REG C2C_ERA_GALACTIC x131 cost=13455
+         iHappiness                                                         3  n=24 med=2 p90=4 max=20 (DEEP_SPACE_ASCENDED_PLANET)
+         CommerceChanges/iCommerce[2]                                      35  n=18 med=25 p90=50 max=75 (VENUS_HOTEL)
+         SpecialistCounts/SpecialistCount/iSpecialistCount                  1  n=5 med=1 p90=2 max=2 (FB12_SINGULARITY_CONTAINMENT_VAULT)
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}      15  n=2 med=20 p90=1 max=20 (FB12_INTERIOR_GEOSCULPTURE)
+== TRITON_CRYOSTASIS_VAULTS REG C2C_ERA_TRANSHUMAN x113 cost=6455
+         iHealth                                                            4  n=74 med=2 p90=4 max=10 (MARTIAN_METROPOLIS)
+         SpecialistCounts/SpecialistCount/iSpecialistCount                  2  n=11 med=1 p90=2 max=3 (FB6_EMULATED_FACULTY_HALL)
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_DISEASE}     -20  n=8 med=10 p90=20 max=35 (FB12_HIGH_ORBIT_QUARANTINE)
+== PHAROS_CRATER_BEACON REG C2C_ERA_TRANSHUMAN x117 cost=7055
+         iTradeRoutes                                                       1  n=11 med=1 p90=2 max=2 (FB5_KUIPER_ICE_TERMINAL)
+         iTradeRouteModifier                                               20  n=2 med=20 p90=15 max=20 (FB8_MAGNETIC_BERTH)
+         iLineOfSight                                                       1  n=5 med=2 p90=2 max=2 (FB12_SENSORIUM_UPLINK)
+         CommerceChanges/iCommerce[0]                                      20  n=107 med=30 p90=250 max=2000 (LUNAR_HE3_EXTRACTION_FACILITY)
+== NEREID_PICKET_STATION REG C2C_ERA_TRANSHUMAN x119 cost=7355
+         iDefense                                                          25  n=11 med=40 p90=45 max=50 (DEEP_SPACE_SHIELDING)
+         iBombardDefense                                                   20  n=7 med=30 p90=35 max=35 (FB12_BEAM_DIRECTOR_ARRAY)
+  NOPREC iEspionageDefense                                                 10  NOPREC same era; other eras: NAN:8(FB6_AIRLOCK_BIOMETRIC_CORDON), NAN:10(FB6_HULL_INTEGRITY_WATCH)
+         iLineOfSight                                                       2  n=5 med=2 p90=2 max=2 (FB12_SENSORIUM_UPLINK)
+         CommerceChanges/iCommerce[3]                                      15  n=11 med=15 p90=50 max=50 (DEEP_SPACE_RECONNAISSANCE)
+== CANTALOUPE_TERRAIN_FARMS REG C2C_ERA_TRANSHUMAN x122 cost=7655
+         iHealth                                                            2  n=74 med=2 p90=4 max=10 (MARTIAN_METROPOLIS)
+         YieldChanges/iYield[0]                                            25  n=72 med=10 p90=20 max=30 (DEEP_SPACE_FARM)
+== TRITON_PLUME_TERRACES REG C2C_ERA_GALACTIC x128 cost=12855
+         iHappiness                                                         4  n=24 med=2 p90=4 max=20 (DEEP_SPACE_ASCENDED_PLANET)
+         CommerceChanges/iCommerce[0]                                      15  n=70 med=60 p90=400 max=1200 (VENUS_HOTEL)
+         CommerceChanges/iCommerce[2]                                      30  n=18 med=25 p90=50 max=75 (VENUS_HOTEL)
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}      12  n=2 med=20 p90=1 max=20 (FB12_INTERIOR_GEOSCULPTURE)
+== LE_VERRIER_INSTITUTE NW C2C_ERA_TRANSHUMAN x114 cost=22255
+         bNeverCapture                                                      1  n=7 med=1 p90=1 max=1 (FB10_VAN_ALLEN_SANCTUARY)
+  NOPREC iGreatPeopleRateChange                                             3  NOPREC same era; other eras: NAN:3(FB10_HALO_ORBIT_OBSERVATORY), GAL:3(FB6_TITAN_CRYOCHEMICAL_CONSERVATORY)
+         CommerceChanges/iCommerce[1]                                      50  n=3 med=400 p90=400 max=1000 (PLUTO_RESEARCH_BASE)
+  NOPREC CommerceModifiers/iCommerce[1]                                    15  NOPREC same era; other eras: NAN:15(FB10_HALO_ORBIT_OBSERVATORY), GAL:15(FB6_TITAN_CRYOCHEMICAL_CONSERVATORY)
+  NOPREC SpecialistCounts/SpecialistCount/iSpecialistCount                  2  NOPREC same era; other eras: NAN:2(FB10_HALO_ORBIT_OBSERVATORY), GAL:2(FB6_TITAN_CRYOCHEMICAL_CONSERVATORY)
+== KUIPER_GATE WW C2C_ERA_GALACTIC x130 cost=37255
+  NOPREC iGlobalHealth                                                      2  NOPREC same era; other eras: TRA:3(FB10_KESSLER_RECLAMATION)
+  NOPREC iTradeRoutes                                                       2  NOPREC same era; other eras: NAN:2(FB10_SKYHOOK_TERMINUS), TRA:2(FB10_CLARKE_ORBITAL_RING), TRA:1(FB10_INTERPLANETARY_CLEARING_HOUSE)
+  NOPREC iGlobalTradeRoutes                                                 1  NOPREC same era; other eras: NAN:2(FB10_SKYHOOK_TERMINUS), TRA:2(FB10_CLARKE_ORBITAL_RING), TRA:2(FB10_INTERPLANETARY_CLEARING_HOUSE)
+  NOPREC iTradeRouteModifier                                               25  NOPREC same era; other eras: TRA:25(FB10_CLARKE_ORBITAL_RING)
+         CommerceChanges/iCommerce[0]                                      50  n=8 med=150 p90=1000 max=2000 (ELYSIUM)
+         CommerceChanges/iCommerce[2]                                      30  n=7 med=100 p90=100 max=100 (TERRAFORMED_PLUTO)

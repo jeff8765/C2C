@@ -1,0 +1,19 @@
+﻿loaded: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\Assets\CvGameCoreDLL.dll
+exports found: ctor=True getHeightFromPercent=True getHeight=True
+default-constructed CvFractal (CyFractal() in Python), sentinel 0x5A5A5A5A = never written by the constructor:
+  + 0  vptr         =   159754076  (0x0985A75C)
+  + 4  m_iXs        =          -1  (0xFFFFFFFF)
+  + 8  m_iYs        =          -1  (0xFFFFFFFF)
+  +12  m_iFlags     =           0  (0x00000000)
+  +16  m_iFracX     =          -1  (0xFFFFFFFF)
+  +20  m_iFracY     =          -1  (0xFFFFFFFF)
+  +24  m_iFracXExp  =          -1  (0xFFFFFFFF)
+  +28  m_iFracYExp  =          -1  (0xFFFFFFFF)
+  +32  m_iXInc      =  1515870810  (0x5A5A5A5A)
+  +36  m_iYInc      =  1515870810  (0x5A5A5A5A)
+  +40  m_aaiFrac    =           0  (0x00000000)
+  +44  (past end)   =  1515870810  (0x5A5A5A5A)
+getHeightFromPercent(78) on the uninitialised fractal -> 254
+getHeight(0, 0)          on the uninitialised fractal -> ACCESS VIOLATION (Attempted to read or write protected memory. This is often an indication that other memory is corrupt.)
+getHeight(10, 10)        on the uninitialised fractal -> ACCESS VIOLATION (Attempted to read or write protected memory. This is often an indication that other memory is corrupt.)
+probe finished

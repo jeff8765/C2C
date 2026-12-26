@@ -1,0 +1,22 @@
+rebuilt16-rc3 recipe (2026-12-05, engineer r13-rivals): rebuilt15b + the rivals patch R1-R4, rc3 version (ENGINE_BUILD_R16.md section 10)
+changes against rc2 (the review content/r13/review/review_ENGINE16.md):
+  M1  R3 lending rule counts only units the city keeps (garrison / city AI type, not walking out on a contract, not with a settler,
+      not promised) and takes the city's garrison units already walking out on a contract off its defence test; R2 uses the same
+      staying rule
+  S1  a refused unit is assessed again on the next turn (CvContractBroker::cleanup); refusal lines once per unit, settler and reason
+  S2  an escorted R2 settler never leaves a city in danger
+  S3  an unescorted R2 settler skips sites with danger and walks with MOVE_WITH_CAUTION (the core's generateSafePathforVulnerable
+      flag), or waits
+  R4  new: a settler whose escort request stayed open a whole matching round gets its escort from its city's next build (the city
+      AI's own AI_bestUnitAI(UNITAI_CITY_DEFENSE) pick, contracted to the settler), once per settler (broker memory)
+  also: review note 3 (no human unit into a leftover R3 request), note 7 (R3 request measured defensive + offensive)
+gate unchanged: AI seat, not NPC, 1-3 cities, era <= Classical (deliberate)
+base: C:/Users/jeffr/HorizonsStore/engine/c2cbuild15/Sources (read-only rebuilt15b source, DLL sha1 6e189f3f0a7f)
+then: python apply_patches16rivals.py --src=<copy>/Sources   (copies in scripts/, with r16patch.py and build16.sh)
+proof: fresh copy of c2cbuild15/Sources + the script = c2cbuild16/Sources: 857 files, 0 differing (3 files changed: CvCityAI.cpp,
+       CvUnitAI.cpp, CvContractBroker.cpp; +594 / -2 lines)
+build: bash build16.sh 16rc3 in C:/Users/jeffr/HorizonsStore/engine/c2cbuild16, 16:35:35-17:02:47 (incremental: Unity3.obj = CvCityAI +
+       CvContractBroker, Unity15.obj = CvUnitAI), exit=0, no compiler warning, LNK4089 as rebuilt15b
+interface: engine/pecompare.py vs rebuilt15b -> exports 1302 = 1302, "compatible at the interface level"
+save format: unchanged; no header, XML tag or Python API change
+result: sha1.txt (DLL differs from rc1 f77dcc507c44 and rc2 b270c1f0f49e). NOT installed (in use: rebuilt15b).

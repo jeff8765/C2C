@@ -1,0 +1,727 @@
+  will replace: Python\Contrib\HzDeepTime.py
+  will replace: Python\Contrib\HzHistory.py
+  will replace: Python\Contrib\HzVoyages.py
+  will replace: Python\Contrib\HzVoyagesScreen.py
+      1  Modules\FutureBuildings\FutureBuildings10_CIV4BuildingInfos.xml
+      1  Modules\FutureBuildings\FutureBuildings3_CIV4BuildingInfos.xml
+      1  Modules\FutureBuildings\FutureBuildings6_CIV4BuildingInfos.xml
+      1  Modules\Horizons\HeritageInfos.xml
+      1  Modules\Horizons\Horizons_AA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_AA_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_AA_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_AB_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_AG_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_AG_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_AN_CIV4ArtDefines_Feature.xml
+      1  Modules\Horizons\Horizons_AN_CIV4FeatureInfos.xml
+      1  Modules\Horizons\Horizons_AO_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_AO_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_AO_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_AP_CIV4ArtDefines_Civilization.xml
+      1  Modules\Horizons\Horizons_AP_CIV4ArtDefines_Leaderhead.xml
+      1  Modules\Horizons\Horizons_AP_CIV4CivilizationInfos.xml
+      1  Modules\Horizons\Horizons_AP_CIV4ColorVals.xml
+      1  Modules\Horizons\Horizons_AP_CIV4LeaderHeadInfos.xml
+      1  Modules\Horizons\Horizons_AP_CIV4PlayerColorInfos.xml
+      1  Modules\Horizons\Horizons_AQ_CIV4ArtDefines_Civilization.xml
+      1  Modules\Horizons\Horizons_AQ_CIV4ArtDefines_Leaderhead.xml
+      1  Modules\Horizons\Horizons_AQ_CIV4CivilizationInfos.xml
+      1  Modules\Horizons\Horizons_AQ_CIV4ColorVals.xml
+      1  Modules\Horizons\Horizons_AQ_CIV4LeaderHeadInfos.xml
+      1  Modules\Horizons\Horizons_AQ_CIV4PlayerColorInfos.xml
+      1  Modules\Horizons\Horizons_AS_CIV4ArtDefines_Feature.xml
+      1  Modules\Horizons\Horizons_AS_CIV4FeatureInfos.xml
+      1  Modules\Horizons\Horizons_AV_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_AV_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_AW_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_AW_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_AX_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_AX_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_AX_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_AX_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_AX_CIV4MissionInfos.xml
+      1  Modules\Horizons\Horizons_AX_CIV4OutcomeInfos.xml
+      1  Modules\Horizons\Horizons_AX_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_AY_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_AY_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_BA_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_BA_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_BC_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_BE_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_BG_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_BH_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_BI_CIV4BonusInfos.xml
+      1  Modules\Horizons\Horizons_BI_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_BK_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_BK_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_BL_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_BM_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_BQ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_BR_CIV4ArtDefines_Bonus.xml
+      1  Modules\Horizons\Horizons_BR_CIV4ArtDefines_Improvement.xml
+      1  Modules\Horizons\Horizons_BR_CIV4BonusInfos.xml
+      1  Modules\Horizons\Horizons_BR_CIV4BuildInfos.xml
+      1  Modules\Horizons\Horizons_BR_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_BR_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\Horizons_BS_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_BX_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_BY_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_BZ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CB_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CC_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CD_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CF_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CG_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CH_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CIV4ArtDefines_Bonus.xml
+      1  Modules\Horizons\Horizons_CIV4ArtDefines_Building.xml
+      1  Modules\Horizons\Horizons_CIV4ArtDefines_Movie.xml
+      1  Modules\Horizons\Horizons_CI_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CL_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CM_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CN_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CO_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CP_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CR_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CS_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CT_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CU_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CV_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CW_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_CZ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_DA_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_DA_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_DA_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_DA_CIV4VictoryInfo.xml
+      1  Modules\Horizons\Horizons_DC_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_DC_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_DC_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_DC_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_DC_CIV4ProjectInfo.xml
+      1  Modules\Horizons\Horizons_DC_CIV4VoteInfo.xml
+      1  Modules\Horizons\Horizons_DC_CIV4VoteSourceInfos.xml
+      1  Modules\Horizons\Horizons_DF_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_DF_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_DF_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_DG_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_DG_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_DG_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_DG_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_DG_CIV4ProjectInfo.xml
+      1  Modules\Horizons\Horizons_DK_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_DK_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_DK_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_DK_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_DK_CIV4ProjectInfo.xml
+      1  Modules\Horizons\Horizons_DS_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_DS_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_DS_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_DS_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_DS_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_DS_CIV4ProjectInfo.xml
+      1  Modules\Horizons\Horizons_DS_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_DT_CIV4ArtDefines_Building.xml
+      1  Modules\Horizons\Horizons_DT_CIV4ArtDefines_Terrain.xml
+      1  Modules\Horizons\Horizons_DT_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_DT_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_DT_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_DT_CIV4TerrainInfos.xml
+      1  Modules\Horizons\Horizons_DV_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_DV_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_DV_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_DV_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_DV_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_DV_CIV4OutcomeInfos.xml
+      1  Modules\Horizons\Horizons_DV_CIV4ProjectInfo.xml
+      1  Modules\Horizons\Horizons_DV_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_DX_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_DX_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_EA_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_EA_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_EB_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_EB_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_EC_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_EC_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_EE_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_EE_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_EL_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_EL_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_EV_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_EV_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_FA_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_FA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_FA_CIV4ReligionInfo.xml
+      1  Modules\Horizons\Horizons_FA_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_FB_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_FB_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_FB_CIV4ReligionInfo.xml
+      1  Modules\Horizons\Horizons_FB_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_FC_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_FC_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_FC_CIV4CorporationInfo.xml
+      1  Modules\Horizons\Horizons_FC_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_FD_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_FD_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_FD_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_FW_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_GK_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_GK_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_GL_CIV4ArtDefines_Improvement.xml
+      1  Modules\Horizons\Horizons_GL_CIV4BuildInfos.xml
+      1  Modules\Horizons\Horizons_GL_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\Horizons_GO_CIV4ArtDefines_Improvement.xml
+      1  Modules\Horizons\Horizons_GO_CIV4BuildInfos.xml
+      1  Modules\Horizons\Horizons_GO_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\Horizons_GS_CIV4ArtDefines_Improvement.xml
+      1  Modules\Horizons\Horizons_GS_CIV4BuildInfos.xml
+      1  Modules\Horizons\Horizons_GS_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\Horizons_GW_CIV4ArtDefines_Improvement.xml
+      1  Modules\Horizons\Horizons_GW_CIV4BuildInfos.xml
+      1  Modules\Horizons\Horizons_GW_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\Horizons_GX_ArtOverrides_CIV4ArtDefines_Improvement.xml
+      1  Modules\Horizons\Horizons_HA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_HC_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_HI_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_HL_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_HN_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_HP_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_HR_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_HT_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_IA_CIV4CivicInfos.xml
+      1  Modules\Horizons\Horizons_IA_CIV4CivicOptionInfos.xml
+      1  Modules\Horizons\Horizons_IB_CIV4CivicInfos.xml
+      1  Modules\Horizons\Horizons_IB_CIV4CivicOptionInfos.xml
+      1  Modules\Horizons\Horizons_IC_CIV4CivicInfos.xml
+      1  Modules\Horizons\Horizons_IC_CIV4CivicOptionInfos.xml
+      1  Modules\Horizons\Horizons_ID_CIV4CivicInfos.xml
+      1  Modules\Horizons\Horizons_IE_CIV4CivicInfos.xml
+      1  Modules\Horizons\Horizons_IG_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JA_CIV4ProjectInfo.xml
+      1  Modules\Horizons\Horizons_JB_CIV4ProjectInfo.xml
+      1  Modules\Horizons\Horizons_JC_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_JC_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JC_CIV4CorporationInfo.xml
+      1  Modules\Horizons\Horizons_JC_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_JD_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JE_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JF_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JG_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JH_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JI_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JK_CIV4ArtDefines_Interface.xml
+      1  Modules\Horizons\Horizons_JL_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JM_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JN_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JO_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JP_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JQ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JR_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JS_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JT_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JU_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JV_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_JY_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_KA_CIV4ArtDefines_Improvement.xml
+      1  Modules\Horizons\Horizons_KA_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_KA_CIV4BuildInfos.xml
+      1  Modules\Horizons\Horizons_KA_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\Horizons_KA_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_KA_GlobalDefines.xml
+      1  Modules\Horizons\Horizons_KB_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_KE_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_KE_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_KS_CIV4ArtDefines_Feature.xml
+      1  Modules\Horizons\Horizons_KS_CIV4BuildInfos.xml
+      1  Modules\Horizons\Horizons_KS_CIV4FeatureInfos.xml
+      1  Modules\Horizons\Horizons_KS_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\Horizons_KS_CIV4ProjectInfo.xml
+      1  Modules\Horizons\Horizons_KX_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_KX_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_KY_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_KY_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_KZ_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_KZ_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_LA_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_LA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_LA_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_LB_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_LD_CIV4ArtDefines_Civilization.xml
+      1  Modules\Horizons\Horizons_LD_CIV4ArtDefines_Leaderhead.xml
+      1  Modules\Horizons\Horizons_LD_CIV4CivilizationInfos.xml
+      1  Modules\Horizons\Horizons_LD_CIV4ColorVals.xml
+      1  Modules\Horizons\Horizons_LD_CIV4LeaderHeadInfos.xml
+      1  Modules\Horizons\Horizons_LD_CIV4PlayerColorInfos.xml
+      1  Modules\Horizons\Horizons_LE_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_LF_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_LG_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_LG_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_LH_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_LK_CIV4ArtDefines_Building.xml
+      1  Modules\Horizons\Horizons_LK_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_LM_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_LO_CIV4ArtDefines_Interface.xml
+      1  Modules\Horizons\Horizons_LP_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_LP_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_LQ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_LS_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_LS_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_LV_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_LV_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_LW_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_LW_CIV4ProjectInfo.xml
+      1  Modules\Horizons\Horizons_MA_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_MA_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_MB_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_MB_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_MC_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_MC_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_MD_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_MD_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_MS_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_MS_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_MU_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_MU_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_NA_CIV4PromotionInfos.xml
+      1  Modules\Horizons\Horizons_NB_CIV4PromotionInfos.xml
+      1  Modules\Horizons\Horizons_NB_CIV4PromotionLineInfos.xml
+      1  Modules\Horizons\Horizons_NF_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_NH_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_NK_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_NL_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_NM_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_NP_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_NR_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_NS_CIV4PromotionInfos.xml
+      1  Modules\Horizons\Horizons_NS_CIV4PromotionLineInfos.xml
+      1  Modules\Horizons\Horizons_NS_CIV4UnitCombatInfos.xml
+      1  Modules\Horizons\Horizons_NT_CIV4PromotionInfos.xml
+      1  Modules\Horizons\Horizons_NT_CIV4PromotionLineInfos.xml
+      1  Modules\Horizons\Horizons_NV_CIV4PromotionInfos.xml
+      1  Modules\Horizons\Horizons_NV_CIV4PromotionLineInfos.xml
+      1  Modules\Horizons\Horizons_NX_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_OE_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_OE_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_OG_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_OG_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_OH_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_OP_CIV4BonusInfos.xml
+      1  Modules\Horizons\Horizons_OP_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_OT_CIV4ArtDefines_Improvement.xml
+      1  Modules\Horizons\Horizons_OT_CIV4BuildInfos.xml
+      1  Modules\Horizons\Horizons_OT_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_OT_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\Horizons_OU_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_OU_CIV4MissionInfos.xml
+      1  Modules\Horizons\Horizons_OU_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_OW_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_PA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_PB_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_PC_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_PD_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_PD_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_PF_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_PG_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_PH_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_PJ_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_PJ_CIV4ProjectInfo.xml
+      1  Modules\Horizons\Horizons_QA_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_QA_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_QC_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_QF_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_QG_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_QG_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_QH_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_QH_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_QP_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_QP_CIV4AutomateInfos.xml
+      1  Modules\Horizons\Horizons_QP_CIV4MissionInfos.xml
+      1  Modules\Horizons\Horizons_QP_CIV4OutcomeInfos.xml
+      1  Modules\Horizons\Horizons_QP_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_QZ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_QZ_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_QZ_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_RA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RB_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RB_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RB_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RC_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RC_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RC_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RD_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RD_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RD_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RE_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RF_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RG_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RG_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RG_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RH_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RH_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RH_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RJ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RK_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RL_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RL_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RL_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RM_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RM_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RM_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RN_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RN_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RN_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RO_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RO_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RO_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RP_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RP_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RP_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RQ_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RQ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RQ_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RR_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RR_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RR_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RS_CIV4BonusInfos.xml
+      1  Modules\Horizons\Horizons_RS_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RT_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RU_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RU_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RU_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RV_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RW_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RW_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RW_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RX_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RY_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RY_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RY_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_RZ_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_RZ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_RZ_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_SA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_SA_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_SA_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_SB_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_SB_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_SB_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_SG_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_SG_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_SR_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_SR_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_SR_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_TA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TB_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TC_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TD_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TE_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TF_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TG_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TH_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TI_CIV4CivicInfos.xml
+      1  Modules\Horizons\Horizons_TI_CIV4CivicOptionInfos.xml
+      1  Modules\Horizons\Horizons_TJ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TK_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TL_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TM_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TN_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TO_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TP_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TQ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TR_CIV4ArtDefines_Bonus.xml
+      1  Modules\Horizons\Horizons_TR_CIV4BonusInfos.xml
+      1  Modules\Horizons\Horizons_TR_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TR_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\Horizons_TS_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TU_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TV_CIV4CivicInfos.xml
+      1  Modules\Horizons\Horizons_TV_CIV4CivicOptionInfos.xml
+      1  Modules\Horizons\Horizons_TW_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_TX_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_TX_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_TX_CIV4TechInfos.xml
+      1  Modules\Horizons\Horizons_TY_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_TY_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_UA_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_UA_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_UB_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_UB_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_UC_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_UC_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_UD_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_UD_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_UE_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_UE_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_UM_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_UM_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_UN_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_UN_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_UR_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_UR_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_VA_CIV4CivicInfos.xml
+      1  Modules\Horizons\Horizons_VB_CIV4CivicInfos.xml
+      1  Modules\Horizons\Horizons_VP_CIV4CivicInfos.xml
+      1  Modules\Horizons\Horizons_VP_CIV4CivicOptionInfos.xml
+      1  Modules\Horizons\Horizons_WA_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_WA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_WA_CIV4SpawnInfos.xml
+      1  Modules\Horizons\Horizons_WA_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_WC_CIV4ArtDefines_Bonus.xml
+      1  Modules\Horizons\Horizons_WC_CIV4ArtDefines_Unit.xml
+      1  Modules\Horizons\Horizons_WC_CIV4BonusInfos.xml
+      1  Modules\Horizons\Horizons_WC_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_WC_CIV4UnitCombatInfos.xml
+      1  Modules\Horizons\Horizons_WC_CIV4UnitInfos.xml
+      1  Modules\Horizons\Horizons_WI_CIV4ArtDefines_Improvement.xml
+      1  Modules\Horizons\Horizons_WI_CIV4BuildInfos.xml
+      1  Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\Horizons_WI_CIV4RouteInfos.xml
+      1  Modules\Horizons\Horizons_WI_CIV4RouteModelInfos.xml
+      1  Modules\Horizons\Horizons_WM_CIV4ArtDefines_Bonus.xml
+      1  Modules\Horizons\Horizons_WM_CIV4BonusInfos.xml
+      1  Modules\Horizons\Horizons_WM_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_WN_CIV4ArtDefines_Improvement.xml
+      1  Modules\Horizons\Horizons_WN_CIV4BuildInfos.xml
+      1  Modules\Horizons\Horizons_WN_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\Horizons_WT_CIV4ArtDefines_Improvement.xml
+      1  Modules\Horizons\Horizons_WT_CIV4BuildInfos.xml
+      1  Modules\Horizons\Horizons_WT_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_WT_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\Horizons_XA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_XX_CIV4Hints.xml
+      1  Modules\Horizons\Horizons_XX_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_XY_CIV4NewConceptInfos.xml
+      1  Modules\Horizons\Horizons_YA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_YA_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_YA_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_YE_CIV4EspionageMissionInfo.xml
+      1  Modules\Horizons\Horizons_YP_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_YP_CIV4PropertyInfos.xml
+      1  Modules\Horizons\Horizons_YS_CIV4SpecialistInfos.xml
+      1  Modules\Horizons\Horizons_ZA_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_ZA_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_ZB_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_ZB_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_ZC_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_ZC_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_ZD_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_ZD_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_ZE_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_ZE_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_ZF_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_ZF_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_ZG_CIV4EventInfos.xml
+      1  Modules\Horizons\Horizons_ZG_CIV4EventTriggerInfos.xml
+      1  Modules\Horizons\Horizons_ZI_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_ZJ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_ZK_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_ZL_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_ZM_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_ZN_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_ZP_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_ZQ_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_ZR_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_ZS_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_ZT_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_ZU_CIV4BuildingInfos.xml
+      1  Modules\Horizons\Horizons_ZV_CIV4CivicInfos.xml
+      1  Modules\Horizons\Horizons_ZW_CIV4CivicInfos.xml
+      1  Modules\Horizons\Horizons_ZX_CIV4CivicInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_AG_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_BR_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_DA_CIV4BuildingInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_DT_CIV4SpawnInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_FA_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_FB_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_FC_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_GL_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_GO_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_GS_CIV4BuildInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_GS_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_GS_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_GW_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_GX_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_GX_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_GX_Edges_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_JC_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_KA_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_KA_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_KS_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_KY_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_LG_CIV4BuildingInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_MA_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_MB_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_MC_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_MD_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_MS_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_NS_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_OG_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_OT_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_PJ_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_QG_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_RL_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_RN_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_SG_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_TX_CIV4BonusInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_TX_CIV4BuildingInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_TX_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_TY_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_UB_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_UC_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_UD_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_UE_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_UR_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_WI_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_WM_CIV4ImprovementInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_WN_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_WT_CIV4UnitInfos.xml
+      1  Modules\Horizons\zDepend_Horizons_XR_CIV4BuildingInfos.xml
+      1  Python\Contrib\HzAtlas.py
+      1  Python\Contrib\HzCrescendo.py
+      1  Python\Contrib\HzCrescendoData.py
+      1  Python\Contrib\HzDeepTime.py
+      1  Python\Contrib\HzDeepTimeData.py
+      1  Python\Contrib\HzDeepTimeRules.py
+      1  Python\Contrib\HzFirmament.py
+      1  Python\Contrib\HzGrandeur.py
+      1  Python\Contrib\HzGrandeurData.py
+      1  Python\Contrib\HzHistory.py
+      1  Python\Contrib\HzHistoryData.py
+      1  Python\Contrib\HzHistoryText.py
+      1  Python\Contrib\HzTapestry.py
+      1  Python\Contrib\HzVoyages.py
+      1  Python\Contrib\HzVoyagesData.py
+      1  Python\Contrib\HzVoyagesScreen.py
+      1  Python\Contrib\HzWorldwright.py
+      1  Python\Contrib\HzWorldwrightData.py
+    275  XML\GameText\Modules
+    613  art\Event_Images\Horizons
+   4571  art\Interface\Buttons
+      1  art\Interface\Screens
+     40  art\Interface\TeamColor
+     58  art\LeaderHeads\Horizons
+   1191  art\Movies\Horizons
+    341  art\Terrain\Horizons
+     46  art\Units\Horizons
+      1  res\Fonts\GameFont.tga
+      1  res\Fonts\GameFont_75.tga
+files: 7730  {'same': 7726, 'CHANGE': 4}  (same = size and time stamp of final's copy; check --deep compares every byte, as the end of an install does)
+stale files install would prune from the pack's own folders (not in final): 0
+map script: same (live: mapfix/v4; final/: mapfix/v4); kept before round 13: mapfix/v3
+round 13 act I: final/ DT DM FD DX; installed DT DM FD DX
+round 13 act II: final/ YA; installed YA
+round 13 act III: final/ -; installed -
+core patches (applied by install after the files):
+  LD (apply_core_patch_ld.py check): ok
+    Assets/Python/EntryPoints/CvCultureLinkInterface.py required applied
+    Assets/Python/Contrib/DynamicCivNames.py optional applied
+  AY (apply_core_patch_ay.py check): ok
+    quota 1/4: the plan (earthPlan)                      applied
+    quota 2/4: visiting order                            applied
+    quota 3/4: skip once the quota is placed             applied
+    quota 4/4: count a placed Earth wonder               applied
+    volcano guard: no new volcano on any natural wonder  applied
+    wrappers: the Great Survey and the story pacer       applied
+  TX (apply_core_patch_tx.py check): ok
+    wrappers: Old Books, story pacer, Prospectors (9 functions)    applied
+    civics screen: categories in tech-tree order (display copy)    applied
+    foreign advisor, Info tab: a title for every civic category    applied
+    dynamic civ names: a stored civic list that is shorter         applied
+  DA (apply_core_patch_da.py check): ok
+    wrappers (14 functions)                                        applied
+    patch_victory_screen_DA.md, insertion 1 (before "# Score Total applied
+    patch_hztapestry_DA.md, insertion 1 (before "def _graph():")   applied
+    patch_hztapestry_DA.md, insertion 2 (after "new[i] = (info.get applied
+    patch_hztapestry_DA.md, insertion 3 (after "iEra = _storyEra(i applied
+  BA (apply_core_patch_ba.py check): ok
+    wrappers (4 functions)                                         applied
+    patch_hztapestry_BA.md, insertion 1 (before "def _doProspect(a applied
+    patch_hztapestry_BA.md, insertion 2 (after "wanted[iBonus] = i applied
+  GX (apply_core_patch_gx.py check): ok
+  GX (apply_core_patch_r10.py check): ok
+    option  Assets/XML/GameInfo/CIV4GameOptionInfos.xml: GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS applied (last entry)
+    lsystem Assets/XML/Buildings/CIV4PlotLSystem.xml: applied (generated 1060044 bytes, 45 Types drawn, from original e18e3b563e17)
+    python  strata_py_patch.py: 5 of 5 edits applied
+  GU (apply_core_patch_gu.py check): ok
+    TXT_KEY_PLAYER_OPTION_WORKERS_LEAVE_OLD_IMPS_HELP: applied
+    TXT_KEY_IMPROVEMENT_MODERNWINDMILL: applied
+    TXT_KEY_BUILD_MODERN_WINDMILL: applied
+  LG (apply_core_patch_lg.py check): ok
+    wrappers (8 functions)                                         applied
+    patch_screens_LG.md, insertion 1 (after "dx = iSize0 + 8")     applied
+    patch_screens_LG.md, insertion 2 (after "dx = iSize + 12")     applied
+    patch_hztapestry_LG.md, insertion 1 (before "def _newMapBonuse applied
+    patch_hztapestry_LG.md, insertion 2 (before "_newBonusCache =  applied
+  KA (apply_core_patch_r12.py check): ok
+    element types                            applied
+    BuildInfo elements                       applied
+  KA (apply_core_patch_r12defs.py check): ok
+  KP (apply_core_patch_kp.py check): ok
+    wrappers (2 functions, after crescendo/firmament/grandeur)         applied
+    init.xml line (after WoodlandCycle and any other horizons block)   applied
+  JK (apply_core_patch_jk.py check): ok
+    patch_mainui_JK.md, insertion 1 (after "btn = "DebugBtn0"")        applied
+    patch_mainui_JK.md, insertion 2 (before "def showParallelMapsScree applied
+    patch_mainui_JK.md, insertion 3 (after "elif NAME == "DebugBtn":") applied
+    patch_mainui_JK.md, insertion 4 (after "elif NAME == "DebugBtn":") applied
+    patch_init_JK.md, insertion 1 (after "<events module="WoodlandCycl applied
+  DT (apply_core_patch_dt.py check): ok
+    wrappers (6 functions, after crescendo/firmament/grandeur/worldwri applied
+    init.xml line (after WoodlandCycle and any other horizons block)   pending
+    older DT block present                                             upgrade (taken out, the current one put in)
+    World tab, insertion 1 (before "class HistoryScreen:")             applied
+    World tab, insertion 2 (after "x -= 12 * len(label) + 40")         applied
+    World tab, insertion 3 (before "if self.tab == 1:")                applied
+    World tab, insertion 4 (before "if name == "HzHistTabBook":")      applied
+    World tab, insertion 5 (before "allf.sort(key=_factKey)")          applied
+    World tab, insertion 6 (before "out.sort()")                       applied
+  LV (apply_core_patch_lv.py check): ok
+    wrappers (3 functions, after crescendo/firmament/grandeur/worldwri applied
+    init.xml line (after WoodlandCycle and any other horizons block)   applied
+  core_patch.py check AP AQ: ok
+    Assets/Python/EntryPoints/CvCultureLinkInterface.py  (LF)  unchanged
+    AP CIVILIZATION_HZ_VIETNAM            in block
+    AP CIVILIZATION_HZ_MAJAPAHIT          in block
+    AP CIVILIZATION_HZ_CHOLA              in block
+    AP CIVILIZATION_HZ_NUBIA              in block
+    AP CIVILIZATION_HZ_SWAHILI            in block
+    AP CIVILIZATION_HZ_KONGO              in block
+    AP CIVILIZATION_HZ_PHOENICIA          in block
+    AP CIVILIZATION_HZ_ARMENIA            in block
+    AQ CIVILIZATION_HZ_GEORGIA            in block
+    AQ CIVILIZATION_HZ_HUNGARY            in block
+    AQ CIVILIZATION_HZ_VENICE             in block
+    AQ CIVILIZATION_HZ_HUNS               in block
+    AQ CIVILIZATION_HZ_MAPUCHE            in block
+    AQ CIVILIZATION_HZ_SHAWNEE            in block
+    AQ CIVILIZATION_HZ_HAITI              in block
+    AQ CIVILIZATION_HZ_GRAN_COLOMBIA      in block
+    Assets/Python/Contrib/DynamicCivNames.py  (LF)  unchanged
+    AP LEADER_HZ_TRUNG_TRAC               in block
+    AP LEADER_HZ_AMANIRENAS               in block
+    AQ LEADER_HZ_TAMAR                    in block
+tech unit (module tech file + patch of the core tech file):
+  installed: 944 core technologies + 661 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+round 9: final/ carries 15 batches (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); installed 15 (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); round-8 state archive: 6 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\r8_state
+round 10: final/ carries 8 batches (GX GW GS GL GO GE GU GK); installed 8 (GX GW GS GL GO GE GU GK); round-9 state archive: 71 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\r9_state
+  engine unit: in use rebuilt18 (sha1 436ee9b6258d); record before round 10 rebuilt7g, round 10 uses rebuilt18 (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\r10_engine.json)
+  final/strata: plot-art file 1060044 bytes, 45 Types drawn, made from the original e18e3b563e17 (Assets/XML/Buildings/CIV4PlotLSystem.xml.pre-horizons.bak)
+  art-define overrides (decision 40): Horizons_GX_ArtOverrides_CIV4ArtDefines_Improvement.xml, 5 entries
+round 11: final/ carries 58 batches (RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC EA EB EC WM WN LG KZ); installed 58 (RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC EA EB EC WM WN LG KZ); round-10 state archive: 23 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\r10_state
+  technology plan: final; archived round-8 unit (tools/tech_units/r8): ok; fingerprint of the round-10 game (tools/fingerprint_before_install_r11.json): present
+round 12 Act I: final/ carries KA KB KT KS KE KP KX; installed KA KB KT KS KE KP KX
+round 12 Act II: final/ carries VK VL; installed VK VL
+round 12 Act III: final/ carries JK; installed JK
+  round-11 state archive: 28 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\backups\r11_state; archived round-11 unit (tools/tech_units/r11): ok; fingerprint of the round-11 game (tools/fingerprint_before_install_r12.json): present; Act I engine record: before rebuilt14, Act I uses rebuilt18
+  generation installed: r15; final/ carries: r15 (round-7 archive ok)
+  tech unit preflight ok (scratch copy): check, apply, apply again, revert; 661 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 580 of them; core file 1106602 -> 1138231 bytes; every prerequisite resolves; revert = original bytes
+  installed core file = what final/ gives; installed module tech file = final's
+great-person names (installed): 750 unique names; each with its name text and its _PEDIA text
+game fonts (resource glyph cells):
+  GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak); = the assembled texture
+  GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak); = the assembled texture
+victories (installed):
+  VICTORY_HZ_VOYAGE: 5 threshold buildings
+  VICTORY_HZ_GARDEN: 5 threshold buildings
+  VICTORY_HZ_CONCORD: 5 threshold buildings
+  VICTORY_HZ_CHRONICLE: 4 threshold buildings

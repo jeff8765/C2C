@@ -1,0 +1,77 @@
+﻿buildings_all.tsv                  rows= 5094 cols=35 malformed=0
+wonders.tsv                        rows= 1261 cols=35 malformed=0
+buildings_dead.tsv                 rows=  374 cols=36 malformed=0
+tech_coverage.tsv                  rows=  824 cols=26 malformed=0
+unloaded_module_buildings.tsv      rows=  174 cols= 6 malformed=0
+wonder_tag_usage.tsv               rows=  189 cols=13 malformed=0
+national_wonder_tag_usage.tsv      rows=  150 cols=13 malformed=0
+all_building_names.txt             lines=5468
+all_building_types.txt             lines=5468
+all_gametext_tags.txt              lines=41088
+gaps.txt                           lines=684
+cost_stats.txt                     lines=177
+house_cost_rule.txt                lines=165
+summary.txt                        lines=82
+answers_AD.txt                     lines=883
+
+TECH_DUMMY as PrereqTech: live=0 dead=0
+auto-build AND buildable (iCost>0): 0
+class x buildable x earth (live):
+    ('NW', '0', '1') 34
+    ('NW', '1', '0') 30
+    ('NW', '1', '1') 203
+    ('REG', '0', '0') 11
+    ('REG', '0', '1') 624
+    ('REG', '1', '0') 623
+    ('REG', '1', '1') 2575
+    ('WW', '0', '1') 29
+    ('WW', '1', '0') 75
+    ('WW', '1', '1') 890
+
+wonders.tsv: first 5 / last 3
+   BUILDING_RELIC_ANGKOR_WAT                WW            tech=                               era=             x=     eff=/ cost=
+   BUILDING_RELIC_CHEOMSEONGDAE             WW            tech=                               era=             x=     eff=/ cost=
+   BUILDING_RELIC_CHICHEN_ITZA              WW            tech=                               era=             x=     eff=/ cost=
+   BUILDING_RELIC_EDINBURGH_CASTLE          WW            tech=                               era=             x=     eff=/ cost=
+   BUILDING_C_AD_AFRICAN                    NW            tech=                               era=             x=     eff=/ cost=
+   BUILDING_CULTURE_STARPUNK                WW   CULTURE  tech=                               era=             x=     eff=GALACTIC/137 cost=110130
+   BUILDING_DYSON_SWARM_COORDINATOR         WW            tech=TECH_KARDASHEV_ASCENSION       era=GALACTIC     x=137  eff=GALACTIC/137 cost=160000
+   BUILDING_NEO_PYRAMID                     WW   PUNK     tech=                               era=             x=     eff=GALACTIC/137 cost=110130
+wonders by class: Counter({'WW': 994, 'NW': 267})
+
+EnabledCivilizationTypes users:
+  119 (('CIVILIZATION_NPC_NEANDERTHAL',), 'REG', 'cost', 'Regular_CIV4BuildingInfos.xml')
+    5 (('CIVILIZATION_NPC_NEANDERTHAL',), 'REG', 'nocost', 'SpecialBuildings_CIV4BuildingInfos.xml')
+    5 (('CIVILIZATION_NPC_NEANDERTHAL',), 'REG', 'cost', 'zAnimals_CIV4BuildingInfos.xml')
+    4 (('CIVILIZATION_NPC_NEANDERTHAL',), 'REG', 'nocost', 'Megafauna_CIV4BuildingInfos.xml')
+    2 (('CIVILIZATION_NPC_NEANDERTHAL',), 'NW', 'nocost', 'zAnimals_CIV4BuildingInfos.xml')
+    2 (('CIVILIZATION_NPC_NEANDERTHAL',), 'REG', 'nocost', 'zCultures_CIV4BuildingInfos.xml')
+    1 (('CIVILIZATION_NPC_NEANDERTHAL',), 'REG', 'cost', 'zCultures_CIV4BuildingInfos.xml')
+   e.g. ('CIVILIZATION_NPC_NEANDERTHAL',) ['BUILDING_ABATIS', 'BUILDING_ALPHA_FEMALE', 'BUILDING_ALPHA_MALE', 'BUILDING_ANIMAL_SNARE_TRAPS']
+
+PrereqGameOption users: [('BUILDING_BEE_BOMBS', 'GAMEOPTION_COMBAT_HEART_OF_WAR')]
+VictoryPrereq users: [('BUILDING_APOSTOLIC_PALACE', 'VICTORY_DIPLOMATIC'), ('BUILDING_SPACE_ELEVATOR', 'VICTORY_SPACE_RACE'), ('BUILDING_UNITED_NATIONS', 'VICTORY_DIPLOMATIC'), ('BUILDING_UN_MISSION', 'VICTORY_DIPLOMATIC'), ('BUILDING_ASCENSION_GATE', 'VICTORY_SCIENTIFIC'), ('BUILDING_DYSON_SWARM_COORDINATOR', 'VICTORY_DYSON_SWARM')]
+iExtraPlayerInstances: [('BUILDING_PALACE', '1')]
+bNoLimit=1 count by class: Counter({'WW': 410, 'NW': 9})
+
+near-duplicate names (ignoring case/punctuation/leading 'The'): 0
+Description keys shared by >1 Type: 0
+
+unloaded module buildings by file:
+    ('Alt_Timelines\\Atompunk', 'no') 11
+    ('Alt_Timelines\\Biopunk', 'no') 13
+    ('Alt_Timelines\\Clockpunk', 'no') 6
+    ('Alt_Timelines\\Cyberpunk', 'no') 6
+    ('Alt_Timelines\\Dieselpunk', 'no') 8
+    ('Alt_Timelines\\Dieselpunk', 'yes') 1
+    ('Alt_Timelines\\Nanopunk', 'no') 7
+    ('Alt_Timelines\\Steampunk', 'no') 9
+    ('Alt_Timelines\\Steampunk', 'yes') 1
+    ('Bad_Karma\\Building_Meltdown', 'no') 2
+    ('Bad_Karma\\Building_Meltdown', 'yes') 3
+    ('zWIP\\Antiquities (broken)', 'no') 8
+    ('zWIP\\ExtraDiplomacy', 'yes') 1
+    ('zWIP\\Mine_Warfare', 'no') 1
+    ('zWIP\\NewCityFreeNIMBY', 'yes') 13
+    ('zWIP\\NewCityFreeYIMBY', 'yes') 65
+    ('zWIP\\RebalanceMonasteryScience', 'yes') 19

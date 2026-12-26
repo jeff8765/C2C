@@ -1,0 +1,172 @@
+--- base/Assets/XML/Terrain/CIV4ImprovementInfos.xml
++++ pkg/Assets/XML/Terrain/CIV4ImprovementInfos.xml
+@@ -2439,4 +2439,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_ARCHEOLOGICAL_SITE_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_ARCHEOLOGICAL_SITE</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<YieldChanges>
+ 				<iYield>0</iYield>
+@@ -2949,4 +2950,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_FOSSIL_DIG_SITE_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_FOSSIL_DIG_SITE</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_PALEONTOLOGY</PrereqTech>
+ 			<YieldChanges>
+@@ -8535,4 +8537,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_HYDRO_DAM_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_HYDRO_DAM</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<YieldChanges>
+ 				<iYieldChange>0</iYieldChange>
+@@ -8573,4 +8576,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_WATERMILL_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_WATERMILL</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<YieldChanges>
+ 				<iYieldChange>3</iYieldChange>
+@@ -8617,4 +8621,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_WINDMILL_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_MODERN_WINDMILL</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<YieldChanges>
+ 				<iYieldChange>0</iYieldChange>
+@@ -8710,4 +8715,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_WINDMILL_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_WINDMILL</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<YieldChanges>
+ 				<iYieldChange>3</iYieldChange>
+@@ -8753,4 +8759,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_RADIO_TOWER_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_RADIO_TOWER</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_RADIO</PrereqTech>
+ 			<YieldChanges>
+@@ -8782,4 +8789,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_SOLAR_PANEL_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_SOLAR_PANELS</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<YieldChanges>
+ 				<iYieldChange>0</iYieldChange>
+@@ -8977,4 +8985,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_GROUNDWATER_WELL_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_GROUNDWATER_WELL</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_MODERN_SEISMOLOGY</PrereqTech>
+ 			<bCarriesIrrigation>1</bCarriesIrrigation>
+@@ -9620,4 +9629,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_OBSERVATION_POST_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_RADAR_TOWER</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_RADAR</PrereqTech>
+ 			<ImprovementPillage>IMPROVEMENT_STEEL_WATCHTOWER</ImprovementPillage>
+@@ -9710,4 +9720,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_OBSERVATION_POST_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_STEEL_WATCHTOWER</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_STEEL</PrereqTech>
+ 			<iAdvancedStartCost>400</iAdvancedStartCost>
+@@ -9802,4 +9813,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_OBSERVATION_POST_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_STONE_WATCHTOWER</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_MASONRY</PrereqTech>
+ 			<iAdvancedStartCost>40</iAdvancedStartCost>
+@@ -9895,4 +9907,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_OBSERVATION_POST_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_WOODEN_WATCHTOWER</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_CARPENTRY</PrereqTech>
+ 			<iAdvancedStartCost>10</iAdvancedStartCost>
+@@ -11670,4 +11683,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_LIGHTHOUSE_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_LIGHTHOUSE</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_ENGINEERING</PrereqTech>
+ 			<bWaterImprovement>1</bWaterImprovement>
+@@ -11685,4 +11699,5 @@
+ 			<bOutsideBorders>1</bOutsideBorders>
+ 			<bPlacesFeature>1</bPlacesFeature>
++			<ImprovementPillage>IMPROVEMENT_BEACON_CORAL</ImprovementPillage>
+ 			<bGraphicalOnly>1</bGraphicalOnly>
+ 		</ImprovementInfo>
+@@ -11692,4 +11707,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_LIGHTHOUSE_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_LIGHTHOUSE</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_ENGINEERING</PrereqTech>
+ 			<bWaterImprovement>1</bWaterImprovement>
+@@ -11707,4 +11723,5 @@
+ 			<bOutsideBorders>1</bOutsideBorders>
+ 			<bPlacesFeature>1</bPlacesFeature>
++			<ImprovementPillage>IMPROVEMENT_BEACON_REEF</ImprovementPillage>
+ 			<bGraphicalOnly>1</bGraphicalOnly>
+ 		</ImprovementInfo>
+@@ -11714,4 +11731,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_LIGHTHOUSE_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_LIGHTHOUSE</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_ENGINEERING</PrereqTech>
+ 			<bWaterImprovement>1</bWaterImprovement>
+@@ -11729,4 +11747,5 @@
+ 			<bOutsideBorders>1</bOutsideBorders>
+ 			<bPlacesFeature>1</bPlacesFeature>
++			<ImprovementPillage>IMPROVEMENT_BEACON_GREAT_BARRIER_REEF</ImprovementPillage>
+ 			<bGraphicalOnly>1</bGraphicalOnly>
+ 		</ImprovementInfo>
+@@ -11737,4 +11756,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_LIGHTHOUSE_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_BEACON</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_SAILING</PrereqTech>
+ 			<bWaterImprovement>1</bWaterImprovement>
+@@ -11755,4 +11775,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_LIGHTHOUSE_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_BEACON</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_SAILING</PrereqTech>
+ 			<bWaterImprovement>1</bWaterImprovement>
+@@ -11773,4 +11794,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_LIGHTHOUSE_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_BEACON</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_SAILING</PrereqTech>
+ 			<bWaterImprovement>1</bWaterImprovement>
+@@ -11834,4 +11856,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_TIDAL_HARNESS_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_TIDAL_HARNESS</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<YieldChanges>
+ 				<iYieldChange>-2</iYieldChange>
+@@ -11883,4 +11906,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_WINDMILL_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_SEA_MILL</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<YieldChanges>
+ 				<iYieldChange>0</iYieldChange>
+@@ -12292,4 +12316,5 @@
+ 			<Help>TXT_KEY_IMPROVEMENT_AQUATIC_ANTI_AIR_DEFENSE_HELP</Help>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_AQUATIC_ANTI_AIR_DEFENSE</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_ORBITAL_FLIGHT</PrereqTech>
+ 			<bWaterImprovement>1</bWaterImprovement>
+@@ -12390,4 +12415,5 @@
+ 			<Civilopedia>TXT_KEY_IMPROVEMENT_AQUATIC_FORCEFIELD_PEDIA</Civilopedia>
+ 			<ArtDefineTag>ART_DEF_IMPROVEMENT_AQUATIC_FORCEFIELD</ArtDefineTag>
++			<bSecondaryLayer>1</bSecondaryLayer>
+ 			<PrereqTech>TECH_SHIELDING</PrereqTech>
+ 			<bActsAsCity>1</bActsAsCity>
+@@ -12631,4 +12657,13 @@
+ 			<bGraphicalOnly>1</bGraphicalOnly>
+ 		</ImprovementInfo>
++		<!-- Render-only identity selected by CvPlot; never a buildable improvement. -->
++		<ImprovementInfo>
++			<Type>IMPROVEMENT_FISHING_BOATS_ABOVE_REEF</Type>
++			<Description>TXT_KEY_IMPROVEMENT_FISHING_BOATS</Description>
++			<ArtDefineTag>ART_DEF_IMPROVEMENT_FISHING_BOATS_ABOVE_REEF</ArtDefineTag>
++			<bWaterImprovement>1</bWaterImprovement>
++			<iAdvancedStartCost>-1</iAdvancedStartCost>
++			<bGraphicalOnly>1</bGraphicalOnly>
++		</ImprovementInfo>
+ 	</ImprovementInfos>
+ </Civ4ImprovementInfos>

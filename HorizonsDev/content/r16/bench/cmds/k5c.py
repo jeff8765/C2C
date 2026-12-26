@@ -1,0 +1,6 @@
+clean()
+do(clean)
+V('k5c')
+look(ST['c'][0], ST['c'][1], 1.0)
+wait(3)
+shot('mapk5c', False)

@@ -1,0 +1,102 @@
+=== B5 assemble: exit 1, 83.0 s
+  |          note: already applied in staging\OP\Modules\Horizons\Horizons_OP_CIV4BuildingInfos.xml
+  | merge    BUILDING_LUNAR_WATER_EXTRACTION_FACILITY -> TECH_HZ_IN_SITU_RESOURCES      SAFE-SAME
+  | merge    BUILDING_FB4_LUNAR_OXYGEN_WORKS    -> TECH_HZ_IN_SITU_RESOURCES      SAFE-EARLIER
+  | own      BUILDING_HZ_POLAR_ICE_MINE         -> TECH_HZ_IN_SITU_RESOURCES      SAFE-SAME [staging\RS\Modules\Horizons\Horizons_RS_CIV4BuildingInfos.xml]
+  |          note: already applied in staging\RS\Modules\Horizons\Horizons_RS_CIV4BuildingInfos.xml
+  | merge    BUILDING_FB4_REGOLITH_SINTER_WORKS -> TECH_HZ_IN_SITU_RESOURCES      SAFE-LATER (nothing stranded)
+  | own      BUILDING_HZ_REGOLITH_KILNS         -> TECH_HZ_IN_SITU_RESOURCES      SAFE-SAME [staging\RS\Modules\Horizons\Horizons_RS_CIV4BuildingInfos.xml]
+  |          note: already applied in staging\RS\Modules\Horizons\Horizons_RS_CIV4BuildingInfos.xml
+  | merge    BUILDING_MARTIAN_WATER_EXTRACTION  -> TECH_HZ_IN_SITU_RESOURCES      SAFE-EARLIER
+  | merge    BUILDING_LUNAR_HE3_EXTRACTION_FACILITY -> TECH_HZ_HELIUM3_MINING         SAFE-EARLIER
+  | merge    BUILDING_FB5_HELIUM_THREE_SCOOP    -> TECH_HZ_HELIUM3_MINING         SAFE-LATER (nothing stranded)
+  | merge    BUILDING_FB7_JOVIAN_HELIUM_SEPARATION -> TECH_HZ_HELIUM3_MINING         SAFE-EARLIER
+  | merge    BUILDING_URANUS_HELIUM_3_MINE      -> TECH_HZ_HELIUM3_MINING         SAFE-EARLIER
+  | merge    BUILDING_SKYHOOK                   -> TECH_HZ_SPACE_TETHERS          SAFE-LATER (nothing stranded)
+  | merge    BUILDING_FB10_SKYHOOK_TERMINUS     -> TECH_HZ_SPACE_TETHERS          SAFE-SAME
+  | merge    BUILDING_MARTIAN_SKYHOOK           -> TECH_HZ_SPACE_TETHERS          SAFE-EARLIER
+  | merge    BUILDING_FB4_LUNAR_ANCHOR_TETHER   -> TECH_HZ_SPACE_TETHERS          SAFE-EARLIER
+  | merge    BUILDING_KUIPER_BELT_TETHER        -> TECH_HZ_SPACE_TETHERS          SAFE-EARLIER
+  | merge    BUILDING_FB5_MAGNETOSPHERE_TETHER  -> TECH_HZ_SPACE_TETHERS          SAFE-EARLIER
+  | merge    BUILDING_LUNAR_CENTRIFUGAL_HABITAT -> TECH_HZ_SPIN_GRAVITY           SAFE-EARLIER
+  | own      BUILDING_HZ_NOORDUNGS_WHEEL        -> TECH_HZ_SPIN_GRAVITY           SAFE-SAME [staging\OW\Modules\Horizons\Horizons_OW_CIV4BuildingInfos.xml]
+  |          note: already applied in staging\OW\Modules\Horizons\Horizons_OW_CIV4BuildingInfos.xml
+  | own      BUILDING_HZ_CORIOLIS_CLINIC        -> TECH_HZ_SPIN_GRAVITY           SAFE-SAME [staging\OW\Modules\Horizons\Horizons_OW_CIV4BuildingInfos.xml]
+  |          note: already applied in staging\OW\Modules\Horizons\Horizons_OW_CIV4BuildingInfos.xml
+  | merge    BUILDING_OORT_CLOUD_COMET_DISASSEMBLY -> TECH_HZ_COMET_HARVESTING       SAFE-EARLIER
+  | merge    UNIT_CAPTURED_COMET                -> TECH_HZ_COMET_HARVESTING       SAFE-EARLIER; restates FormationType
+  | merge    BUILDING_FB5_EUROPA_OCEAN_DRILL    -> TECH_HZ_OCEAN_WORLDS           SAFE-EARLIER
+  | merge    BUILDING_FB12_CLOSED_BIOSPHERE_DECK -> TECH_HZ_CLOSED_ECOSYSTEMS      SAFE-LATER (nothing stranded)
+  | merge    BUILDING_FB8_BIOSPHERE_TORUS       -> TECH_HZ_CLOSED_ECOSYSTEMS      SAFE-EARLIER
+  | merge    BUILDING_DEEP_SPACE_ECOSYSTEM      -> TECH_HZ_CLOSED_ECOSYSTEMS      SAFE-LATER (nothing stranded)
+  | own      BUILDING_HZ_SAILBEAM_ARRAY         -> TECH_HZ_BEAMED_PROPULSION      SAFE-SAME [staging\AO\Modules\Horizons\Horizons_AO_CIV4BuildingInfos.xml]
+  |          note: already applied in staging\AO\Modules\Horizons\Horizons_AO_CIV4BuildingInfos.xml
+  | own      BUILDING_HZ_LIGHTSAIL_COURIER_PORT -> TECH_HZ_BEAMED_PROPULSION      SAFE-SAME [staging\RS\Modules\Horizons\Horizons_RS_CIV4BuildingInfos.xml]
+  |          note: already applied in staging\RS\Modules\Horizons\Horizons_RS_CIV4BuildingInfos.xml
+  | merge    BUILDING_LOFSTROM_LOOP             -> TECH_HZ_LAUNCH_LOOPS           SAFE-LATER (nothing stranded)
+  | merge    BUILDING_ORBITAL_RING              -> TECH_HZ_LAUNCH_LOOPS           SAFE-EARLIER
+  | merge    BUILDING_NEPTUNE_ORBITAL_RING      -> TECH_HZ_LAUNCH_LOOPS           SAFE-EARLIER
+  | merge    BUILDING_MERCURY_SUNSHADE          -> TECH_HZ_PLANETARY_SUNSHADES    SAFE-LATER (nothing stranded)
+  | own      BUILDING_HZ_WORLDSHIP_YARD         -> TECH_HZ_GENERATION_SHIPS       SAFE-SAME [staging\AX\Modules\Horizons\Horizons_AX_CIV4BuildingInfos.xml]
+  |          note: already applied in staging\AX\Modules\Horizons\Horizons_AX_CIV4BuildingInfos.xml
+  | own      UNIT_HZ_WORLDSHIP_ALPHA_CENTAURI   -> TECH_HZ_GENERATION_SHIPS       SAFE-SAME [staging\AX\Modules\Horizons\Horizons_AX_CIV4UnitInfos.xml]
+  |          note: already applied in staging\AX\Modules\Horizons\Horizons_AX_CIV4UnitInfos.xml
+  | own      UNIT_HZ_WORLDSHIP_BARNARDS_STAR    -> TECH_HZ_GENERATION_SHIPS       SAFE-SAME [staging\AX\Modules\Horizons\Horizons_AX_CIV4UnitInfos.xml]
+  |          note: already applied in staging\AX\Modules\Horizons\Horizons_AX_CIV4UnitInfos.xml
+  | merge    BUILDING_KUIPER_BELT_ENZMANN_STARSHIP -> TECH_HZ_GENERATION_SHIPS       SAFE-EARLIER
+  | own      BUILDING_HZ_SOLAR_GRAVITATIONAL_LENS -> TECH_HZ_GRAVITATIONAL_LENSING  SAFE-SAME [staging\AO\Modules\Horizons\Horizons_AO_CIV4BuildingInfos.xml]
+  |          note: already applied in staging\AO\Modules\Horizons\Horizons_AO_CIV4BuildingInfos.xml
+  | 121 rows: 95 merge (82 buildings, 3 units, 10 bonus rows), 26 in the pack's own XML, 0 refused; 1 of the applied rows are RISKY
+  | TOGETHER (the 121 rows at once): nothing waits a column or more longer than today; 2 things wait less than one column longer; 49 things become usable earlier than today
+  |     within one column  UNIT_FOOD_CARAVAN "Food Caravan"  unit (live, its own technology: column 25) - usable from column 25.5 instead of 25: it waits for BUILDING_CARAVAN_POST (PrereqAndBuildings) (waits 0.5 more)
+  |     within one column  UNIT_TRADE_CARAVAN "Supply Caravan"  unit (live, its own technology: column 25) - usable from column 25.5 instead of 25: it waits for BUILDING_CARAVAN_POST (PrereqAndBuildings) (waits 0.5 more)
+  | wrote    staging\TX\Modules\Horizons\zDepend_Horizons_TX_CIV4BuildingInfos.xml (82 entries)
+  | apply: 1 file change; ledger staging\TX\_work\rehome_applied.tsv
+  | 
+  | === round 8 accepted re-homes (tools/rehome_apply_r8.py accept: the rows accepted = yes)
+  | rehome_all_r8.tsv not found: run python tools\rehome_check_r8.py --all first
+  | 
+  | === staging put back to the state before the assembly (end of the assembly): 1 paths (restored TX\Modules\Horizons\zDepend_Horizons_TX_CIV4BuildingInfos.xml)
+  |     list: backups\assemble_staging_restore.log - the assembly's generated and re-homed files live only in final/
+  | FAILED: round 8 accepted re-homes (tools/rehome_apply_r8.py accept: the rows accepted = yes) (exit 1) - batch DA
+=== B6 integrate check: exit 1, 6.0 s
+  |   TX (apply_core_patch_tx.py): staged, but final/ does not carry batch TX - not applied by install
+  |   DA (apply_core_patch_da.py): staged, but final/ does not carry batch DA - not applied by install
+  |   BA (apply_core_patch_ba.py): staged, but final/ does not carry batch BA - not applied by install
+  |   GX (apply_core_patch_gx.py): staged, but final/ does not carry batch GX - not applied by install
+  |   GX (apply_core_patch_r10.py): staged, but final/ does not carry batch GX - not applied by install
+  |   GU (apply_core_patch_gu.py): staged, but final/ does not carry batch GU - not applied by install
+  |   LG (apply_core_patch_lg.py): staged, but final/ does not carry batch LG - not applied by install
+  |   KA (apply_core_patch_r12.py): staged, but final/ does not carry batch KA - not applied by install
+  |   KA (apply_core_patch_r12defs.py): staged, but final/ does not carry batch KA - not applied by install
+  |   KP (apply_core_patch_kp.py): staged, but final/ does not carry batch KP - not applied by install
+  |   JK (apply_core_patch_jk.py): staged, but final/ does not carry batch JK - not applied by install
+  |   DT (apply_core_patch_dt.py): staged, but final/ does not carry batch DT - not applied by install
+  |   LV (apply_core_patch_lv.py): staged, but final/ does not carry batch LV - not applied by install
+  |   core_patch.py check (no batch with a table in final/): ok
+  | tech unit (module tech file + patch of the core tech file):
+  |   installed: 944 core technologies + 652 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+  | round 9: final/ carries 0 batches (-); installed 15 (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); round-8 state archive: 6 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the S
+  | round 10: final/ carries 0 batches (-); installed 8 (GX GW GS GL GO GE GU GK); round-9 state archive: 71 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Swor
+  |   engine unit: in use rebuilt16 (sha1 dfdc436ff5e3); record before round 10 rebuilt7g, round 10 uses rebuilt16 (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\
+  |   !!! round 10 is installed only in part (installed: GX GW GS GL GO GE GU GK; final/ carries: none) - an install or a removal was interrupted: run "python tools/integrate.py install --dll rebuilt16" again to complete it,
+  |   !!! round 10: GX apply_core_patch_r10.py: not (all) applied - lsystem PROBLEM no generated plot-art file in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mo
+  | round 11: final/ carries 0 batches (-); installed 58 (RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC EA EB EC WM W
+  |   technology plan: final; archived round-8 unit (tools/tech_units/r8): ok; fingerprint of the round-10 game (tools/fingerprint_before_install_r11.json): present
+  |   note: installed round-11 batches differ from final/ (installed: RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC E
+  | round 12 Act I: final/ carries -; installed KA KB KT KS KE KP KX
+  | round 12 Act II: final/ carries -; installed VK VL
+  | round 12 Act III: final/ carries -; installed JK
+  |   round-11 state archive: 27 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\backups
+  |   note: installed round-12 batches that final/ does not carry: KA KB KT KS KE KP KX VK VL JK - install refuses; remove them first
+  |   generation installed: r14; final/ carries: none (round-7 archive ok)
+  |   final/ carries no module tech file: install would take the core patch off and remove the module tech file
+  | great-person names (installed): 750 unique names; each with its name text and its _PEDIA text
+  | game fonts (resource glyph cells):
+  |   GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak)
+  |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak)
+  | victories (installed):
+  |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+  |   VICTORY_HZ_GARDEN: 5 threshold buildings
+  |   VICTORY_HZ_CONCORD: 5 threshold buildings
+  |   VICTORY_HZ_CHRONICLE: 4 threshold buildings

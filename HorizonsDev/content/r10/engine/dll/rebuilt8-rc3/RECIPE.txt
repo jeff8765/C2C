@@ -1,0 +1,16 @@
+rebuilt8-rc3 recipe (agent r10-eng-core1, 2026-11-17)
+base: HZ\engine\c2c\Sources, git a08cb8cc67b509a897408a6435780fb7ddaaf4e1 (tag v44.BETA.8419) + rounds 1-7 as in the canonical tree
+scripts, in this order, each run as: python <script> --src=<copy>\Sources
+  9641eea0cf9702945dc098d29432001282759adf  engine/apply_patches7g.py
+  01358b3d2090d85e63fa203c567b9d2b527d17b0  content/r10/engine/apply_patches8det.py   (NEW: determinism fix D1, ENGINE_PARITY_FIX.md)
+  5700239e31afacbc00b2187df923b7c0f26d1478  content/r10/engine/apply_patches8core1.py (unchanged since e1)
+  4fdcbf02e45eaa1940f01cb60bbbc29d57eae4bf  content/r10/engine/apply_patches8core2.py (rc2 change + rc3 hover to-do)
+  559cb8867cebf8ac4adf49b0eaf8e45656b50606  content/r10/engine/apply_patches8ai.py
+  251dc7b06f1a29c167876d1c1aecc99009bee4ec  content/r10/engine/apply_patches8gfx.py
+(engine/apply_patches7.py is already in the canonical tree: 8abe998bc8c99dc8b5ed6c937cbf8c7f65874b8a)
+parity reference: rebuilt7h (= the first two scripts only, dll\rebuilt7h\)
+build: dll\rebuilt8-rc3\build8.sh 8rc3 (FinalRelease, FBuild -j6, deploy not run), incremental in scratchpad\c2cbuild8core
+copies of the six scripts exactly as used: dll\rebuilt8-rc3\scripts\
+result:
+  b1a184b308ac5106fc21de363a68e5aced99de04 *CvGameCoreDLL.dll
+  5a9a4dab072b510ff08f5eb1199b54bf898d2279 *CvGameCoreDLL.pdb

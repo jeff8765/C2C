@@ -1,0 +1,150 @@
+<?xml version="1.0"?>
+<!-- Horizons module, batch WM: art defines of the 14 new map resources (validated by the game against Caveman2Cosmos.xsd:
+     Type, fScale, fInterfaceScale, NIF, KFM, [SHADERNIF], Button, FontButtonIndex - nothing else). Models: the named
+     LIVE donor define's model, copied tag for tag (no new 3D model in this batch); button = own painted icon; glyph =
+     own cell in font symbol row 14 (FontButtonIndex -68 .. -55, the empty cells; R11-FONT). Written by _work\gen_wm.py. -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<BonusArtInfos>
+		<!-- Cedar: model of ART_DEF_BONUS_PRIME_TIMBER (a stand of tall timber trees, the live prime-timber model) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_CEDAR</Type>
+			<fScale>0.58</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Resources/Timber/olives.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_cedar.dds</Button>
+			<FontButtonIndex>-68</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Bitumen: model of ART_DEF_BONUS_OIL (the live oil model is a dark seep pool on the ground - exactly what a bitumen seep looks like) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_BITUMEN</Type>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Resources/Oil/Oil.nif</NIF>
+			<KFM>Art/Terrain/Resources/Oil/Oil.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_bitumen.dds</Button>
+			<FontButtonIndex>-67</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Cardamom: model of ART_DEF_BONUS_SPICES (low leafy spice shrubs, the live spices model (cardamom is a shade herb of the same look)) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_CARDAMOM</Type>
+			<fScale>0.5</fScale>
+			<fInterfaceScale>1.6</fInterfaceScale>
+			<NIF>Art/Terrain/Resources/Spices/Spices.nif</NIF>
+			<KFM>Art/Terrain/Resources/Spices/Spices.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_cardamom.dds</Button>
+			<FontButtonIndex>-66</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Shea: model of ART_DEF_BONUS_PISTACHIO (a single spreading nut tree, the live pistachio model) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_SHEA</Type>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.5</fInterfaceScale>
+			<NIF>Art/Terrain/Resources/pistachio/pistachio.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_shea.dds</Button>
+			<FontButtonIndex>-65</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Alfalfa: model of ART_DEF_BONUS_FLAX (a low green field crop that sways when worked, the live flax model) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_ALFALFA</Type>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>0.8</fInterfaceScale>
+			<NIF>Art/Terrain/Resources/flax/Wheat.nif</NIF>
+			<KFM>Art/Terrain/Resources/flax/Wheat.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_alfalfa.dds</Button>
+			<FontButtonIndex>-64</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Cowrie Shells: model of ART_DEF_BONUS_MUREX (a scatter of sea shells with a wave decal, the live murex model) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_COWRIE</Type>
+			<fScale>1.2</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Resources/murex/murex.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_cowrie.dds</Button>
+			<FontButtonIndex>-63</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Herring: model of ART_DEF_BONUS_FISH (a moving shoal of silver fish, the live fish model (animated)) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_HERRING</Type>
+			<fScale>1.2</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Resources/Fish/Fish.nif</NIF>
+			<KFM>Art/Terrain/Resources/Fish/Fish.kfm</KFM>
+			<SHADERNIF>Art/Terrain/Resources/Fish/Fish_FX.nif</SHADERNIF>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_herring.dds</Button>
+			<FontButtonIndex>-62</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Tamarind: model of ART_DEF_BONUS_FIG (a broad leafy fruit tree, the live fig model) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_TAMARIND</Type>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Resources/Figs/Fig.nif</NIF>
+			<KFM>Art/Terrain/Resources/Banana/Banana.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_tamarind.dds</Button>
+			<FontButtonIndex>-61</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Lignum Vitae: model of ART_DEF_BONUS_HZ_CORK_OAK (a gnarled, low hardwood tree, round 7's cork-oak model (installed with batch TR)) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_LIGNUM_VITAE</Type>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_bn_cork_oak/hz_bn_cork_oak.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_lignum_vitae.dds</Button>
+			<FontButtonIndex>-60</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Trepang: model of ART_DEF_BONUS_CLAM (small creatures on the floor of a shallow sea, the live clam model) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_TREPANG</Type>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Resources/Clam/Clam.nif</NIF>
+			<KFM>Art/Terrain/Resources/Clam/Clam.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_trepang.dds</Button>
+			<FontButtonIndex>-59</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Eider Ducks: model of ART_DEF_BONUS_POULTRY (a cluster of nesting birds on the ground, the live poultry model) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_EIDER</Type>
+			<fScale>0.07</fScale>
+			<fInterfaceScale>1</fInterfaceScale>
+			<NIF>Art/Terrain/Resources/Poultry/Breeding Grounds.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_eider.dds</Button>
+			<FontButtonIndex>-58</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Sisal: model of ART_DEF_BONUS_PRICKLY_PEAR (a fleshy, spiky dry-country plant, the live prickly-pear model (the nearest to an agave rosette)) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_SISAL</Type>
+			<fScale>1.1</fScale>
+			<fInterfaceScale>1.1</fInterfaceScale>
+			<NIF>Art/Terrain/resources/PricklyPear/baradye.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_sisal.dds</Button>
+			<FontButtonIndex>-57</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Carnauba Palm: model of ART_DEF_BONUS_COCONUT (a tall palm, the live coconut model) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_CARNAUBA</Type>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.5</fInterfaceScale>
+			<NIF>Art/Terrain/Resources/Coconut/coconut.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_carnauba.dds</Button>
+			<FontButtonIndex>-56</FontButtonIndex>
+		</BonusArtInfo>
+		<!-- Monazite Sands: model of ART_DEF_BONUS_TITANIUM_ORE (dark mineral workings; titanium ore (ilmenite) is dug from the same beach sands as monazite) -->
+		<BonusArtInfo>
+			<Type>ART_DEF_BONUS_HZ_MONAZITE</Type>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.1</fInterfaceScale>
+			<NIF>Art/Terrain/resources/Titanium/Aluminum.nif</NIF>
+			<KFM>Art/Terrain/resources/Titanium/Aluminum.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_bonus_monazite.dds</Button>
+			<FontButtonIndex>-55</FontButtonIndex>
+		</BonusArtInfo>
+	</BonusArtInfos>
+</Civ4ArtDefines>

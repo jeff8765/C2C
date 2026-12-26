@@ -1,0 +1,76 @@
+﻿TECH_SALT_PROCESSING  Salt Processing  era=ANCIENT x=25 y=15 enabled=True has=False
+   AND: 
+   OR : Masonry[ANCI 24/13]
+   ->  Soap Making[ANCI 27/1](AND), Hydraulic Mining[ANCI 31/7](AND), Caravan Trade[ANCI 26/5](AND)
+   unlocks: bonus:Borax; building:Culture (Malinese); building:Mine (Borax); building:Salt Evaporation Pond; building:Salt Evaporation Works; building:Salt Flat Quarry; building:Salt Quarry; promotion:Desert Worker II
+TECH_FOOD_PRESERVATION  Food Preservation  era=INDUSTRIAL x=72 y=11 enabled=True has=False
+   AND: Chemistry[RENA 64/11]
+   OR : Steam Power[INDU 71/9]
+   ->  Agricultural Engineering[INDU 75/5](AND), Refrigeration[INDU 77/7](AND), Germ Theory[INDU 73/11](OR)
+   unlocks: bonus:Canned Food; building:Cannery; building:Caviar House; unit:Polar Party
+?? TECH_COLD_CHAIN
+TECH_ECOLOGY  Ecology  era=ATOMIC x=95 y=5 enabled=True has=False
+   AND: Wildlife Conservation[INDU 73/3], Green Revolution[ATOM 93/7]
+   OR : Tourism[ATOM 94/3]
+   ->  Hydroponics[ATOM 96/1](AND), Recycling[ATOM 98/5](OR), Climate Models[ATOM 99/19](AND)
+   unlocks: build:Build [LINK=IMPROVEMENT_GROW_FOREST]Grow Forest[\LINK]; build:Build [LINK=IMPROVEMENT_MODERN_WINDMILL]Modern Windmill[\LINK]; build:Build [LINK=IMPROVEMENT_SEA_MILL]Sea Mill[\LINK]; build:Build [LINK=IMPROVEMENT_TIDAL_HARNESS]Tidal Harness[\LINK]; build:Build [LINK=IMPROVEMENT_TREEFARM]Treefarm[\LINK]; build:Create [LINK=FEATURE_BAMBOO]Bamboo[\LINK] Forest; build:Create [LINK=FEATURE_JUNGLE]Jungle[\LINK]; build:Create [LINK=FEATURE_SAVANNA]Savanna[\LINK]; build:Remove [LINK=FEATURE_FALLOUT]Fallout[\LINK]; building:Breeding Program (Antelope); building:Breeding Program (Beaver); building:Breeding Program (Beluga); building:Breeding Program (Bison); building:Breeding Program (Boar); building:Breeding Program (Caribou); building:Breeding Program (Chinchilla); building:Breeding Program (Deer); building:Breeding Program (Elephant Seal); building:Breeding Program (Elephant); building:Breeding Program (Emu); building:Breeding Program (Fox); building:Breeding Program (Giraffe); building:Breeding Program (Hippo); building:Breeding Program (Kangaroo); building:Breeding Program (Mammoth); building:Breeding Program (Mink); building:Breeding Program (Moose); building:Breeding Program (Mouflon); building:Breeding Program (Muskox); building:Breeding Program (Narwhal); building:Breeding Program (Ostrich); building:Breeding Program (Rabbit); building:Breeding Program (Raccoon); building:Breeding Program (Rhea); building:Breeding Program (Rhino); building:Breeding Program (Sea Otter); building:Breeding Program (Seal); building:Breeding Program (Walrus); building:Breeding Program (Zebra); building:Compost Dump; building:Crime (Animal Abuse); building:Crime (Environmental Dumping); building:Green Belts; building:Montreal Biodome; building:Ordinance - Automobile Emission Reduction Act; building:Ordinance - Clean Air Act; building:Ordinance - Clean Water Act; building:Ordinance Effect - Automobile Emission Reduction Act; building:Ordinance Effect - Clean Air Act; building:Ordinance Effect - Clean Water Act; building:Rain Garden; building:World Wide Fund for Nature; civic:Green; civic:Organic Farming; improvement:Create [LINK=FEATURE_BAMBOO]Bamboo[\LINK] Forest; improvement:Create [LINK=FEATURE_JUNGLE]Jungle[\LINK]; improvement:Create [LINK=FEATURE_SAVANNA]Savanna[\LINK]; improvement:Grow Forest; improvement:Modern Windmill; improvement:Sea Mill; improvement:Tidal Harness; improvement:Treefarm; project:Montreal Protocol; unit:Ecologist; unit:Wildlife Capture Team
+TECH_WILDLIFE_CONSERVATION  Wildlife Conservation  era=INDUSTRIAL x=73 y=3 enabled=True has=False
+   AND: Geology[RENA 65/11], Landscape Painting[MEDI 53/1], Landscape Gardens[RENA 61/17], Silviculture[RENA 62/19]
+   OR : Oceanography[INDU 72/3]
+   ->  Ecology[ATOM 95/5](AND)
+   unlocks: build:Build [LINK=IMPROVEMENT_FOREST_PRESERVE]Forest Preserve[\LINK]; building:Achievement (Environmental); building:Camp Grounds; building:Coastal Preserve; building:Effect - Achievement (Environmental); building:Hiking Trails; building:National Park; building:Poacher's Camp; building:Ranger Station; building:State Park; building:Yellowstone; improvement:Forest Preserve; promotion:Fieldcraft III; unit:Forest Guardians; unit:Park Ranger; unit:Serengeti Ranger
+TECH_HZ_CONSERVATION_BIOLOGY  Conservation Biology  era=INFORMATION x=107 y=19 enabled=True has=False
+   AND: Gene Manipulation[INFO 106/5]
+   OR : Aquaculture[INFO 106/19]
+   ->  Ecological Engineering[INFO 110/1](AND), Rewilding[INFO 108/19](OR)
+   unlocks: building:Red List of Threatened Species; building:Seed Bank; building:Wildlife Corridor; building:World Conservation Trust; project:Census of Marine Life; promotion:Fieldcraft IV
+TECH_MARINE_ARCHITECTURE  Marine Architecture  era=INFORMATION x=119 y=7 enabled=True has=False
+   AND: Microgenerators[INFO 117/13]
+   OR : Megacities[INFO 117/7]
+   ->  Nanotech Lifestyle[NANO 123/9](AND), Ocean-Floor Mining[INFO 120/7](OR)
+   unlocks: build:Build [LINK=IMPROVEMENT_SUBMERGED_TOWN]Submerged Town[\LINK]; building:Energy Island; building:Khazar Islands; building:Ocean City; building:Ocean Spiral; building:Ocean Thermal Power Plant; building:Seastead; building:Underwater Hotel; improvement:Submerged Town; unit:Submerged Town Platform
+TECH_HZ_CLOSED_ECOSYSTEMS  Closed Ecosystems  era=TRANSHUMAN x=144 y=15 enabled=True has=False
+   AND: 
+   OR : Gaia Ecology[TRAN 143/11]
+   ->  Extraterrestrial Agriculture[TRAN 149/13](AND), Ecopoiesis[TRAN 145/15](OR), Habitat Biosecurity[TRAN 145/17](OR)
+   unlocks: building:Closed Biosphere Deck; building:Closed Biosphere Torus; building:Deep Space Ecosystem; building:Soil Bed Scrubbers; building:Vernadsky Biosphere; civic:Bioregenerative Farming
+TECH_EXTRATERRESTRIAL_AGRICULTURE  Extraterrestrial Agriculture  era=TRANSHUMAN x=149 y=13 enabled=True has=False
+   AND: Apocalyptic Pathogens[TRAN 143/9], Weather Control[TRAN 146/13], Closed Ecosystems[TRAN 144/15]
+   OR : Molecular Scanning[TRAN 147/9]
+   ->  Galactic Lifestyle[GALA 150/9](AND)
+   unlocks: bonus:Martian Crops; bonus:Orbital Harvest; build:Build [LINK=IMPROVEMENT_MARTIAN_FARM]Martian Farm[\LINK]; building:Cantaloupe Terrain Farms; building:Colony Provision Depot; building:Deep Space Farm; building:Martian Farm; building:Orbital Farm Receiving Depot; building:Orbital Harvest Downport; building:Orbital Hydroponic Rings; building:Perpetual Harvest Decks; building:Venus Agrodome; improvement:Martian Farm; project:SS Life Support
+TECH_SPICE_TRADE  Spice Trade  era=CLASSICAL x=38 y=5 enabled=True has=False
+   AND: Caravan Trade[ANCI 26/5], Diplomacy[CLAS 37/17]
+   OR : Calendar[CLAS 37/9]
+   ->  Monsoon Sailing[CLAS 39/5](OR)
+   unlocks: bonus:Chocolate; bonus:Perfume; bonus:Roasted Coffee; bonus:Seasoning; building:Betel Vine House; building:Coffee Shop; building:Culture (Aksumite); building:Culture (Cham); building:Culture (Nigerian); building:Farm - Crop (Black Pepper); building:Farm - Crop (Chili); building:Farm - Crop (Chives); building:Farm - Crop (Cloves); building:Farm - Crop (Ginger Root); building:Farm - Crop (Licorice); building:Farm - Crop (Peppermint); building:Farm - Crop (Rhubarb); building:Farm - Crop (Sesame); building:Farm - Crop (Turnip); building:Farm - Crop (Wasabi); building:Grove (Acacia); building:Grove (Cinnamomum); building:Grove (Maple); building:Grove (Sassafras); building:Plantation (Allspices); building:Plantation (Cinnamon); building:Plantation (Cocoa); building:Plantation (Coffee); building:Plantation (Frankincense); building:Plantation (Nutmeg); building:Plantation (Saffron); building:Plantation (Sugarcane); building:Plantation (Tea); building:Plantation (Vanilla); building:Roasting House; building:Tea House
+TECH_NAVAL_TACTICS  Naval Tactics  era=RENAISSANCE x=62 y=3 enabled=True has=False
+   AND: Naval Cannon[RENA 59/7], Navigation[RENA 59/13]
+   OR : Flintlock[RENA 61/5]
+   ->  Sextant[RENA 66/17](AND)
+   unlocks: building:Naval Academy; building:Turtle Ship Yards; unit:Chilean Corvette; unit:Ship of the Line
+TECH_NAVIGATION  Navigation  era=RENAISSANCE x=59 y=13 enabled=True has=False
+   AND: Map Projection[RENA 58/13]
+   OR : Astronomy[RENA 58/15]
+   ->  Heliocentrism[RENA 61/11](OR), Mercantilism[RENA 61/13](OR), Naval Tactics[RENA 62/3](AND)
+   unlocks: building:Culture (Australian); building:Culture (Bugis); building:Culture (Hongkonger); building:Culture (New Zealander); building:Culture (Tagalog); building:Magellan's Voyage; promotion:Navigation III; promotion:Wayfinding III; unit:Frigate
+TECH_COLONIALISM  Colonialism  era=RENAISSANCE x=59 y=15 enabled=True has=False
+   AND: Leadership[RENA 58/3], Sugar Refining[MEDI 54/13], Full-Rigged Ships[RENA 57/13], Bastion Fortification[RENA 58/1]
+   OR : Astronomy[RENA 58/15]
+   ->  Mercantilism[RENA 61/13](AND), Coffeehouses[RENA 60/15](OR), Physic Gardens[RENA 60/17](OR), Silver Amalgamation[RENA 60/19](OR)
+   unlocks: building:Culture (Brazilian); building:Culture (Chechen); building:Culture (Chilean); building:Culture (Haitian); building:Culture (Jamaican); building:Yerba Mill; civic:Penal Colonies; unit:Colonist; unit:Cunhambebe; unit:Mule Train
+TECH_HZ_CARBON_CAPTURE  Carbon Capture  era=NANOTECH x=131 y=5 enabled=True has=False
+   AND: 
+   OR : Accelerated Germination[NANO 130/5]
+   ->  Environmental Economics[NANO 132/5](OR), Solar Geoengineering[NANO 132/7](OR)
+   unlocks: building:Direct Air Capture Plant; building:Gigaton Air Capture; building:Mineral Carbonation Works
+TECH_VERTICAL_FARMING  Vertical Farming  era=NANOTECH x=129 y=13 enabled=True has=False
+   AND: Augmented Consumables[NANO 126/9]
+   OR : Automated Urbanization[NANO 128/13]
+   ->  Accelerated Germination[NANO 130/5](AND), Civilizational Refuges[NANO 130/15](OR)
+   unlocks: build:Build [LINK=IMPROVEMENT_VERTICAL_FARM]Vertical Farm[\LINK]; building:Farmscraper I; building:Farmscraper II; building:Farmscraper III; building:Ice-Fed Hydroponics Reservoir; building:Martian Aeroponic Terrace; building:Stacked Hydroponic Tiers; building:Tsiolkovsky's Greenhouse; improvement:Vertical Farm
+TECH_ASTROECOLOGY  Astroecology  era=GALACTIC x=151 y=15 enabled=True has=False
+   AND: Subterranean Exploration[TRAN 146/15], Assisted Migration[TRAN 146/11], Ecopoiesis[TRAN 145/15]
+   OR : Galactic Lifestyle[GALA 150/9]
+   ->  Planetary Terraforming[GALA 152/13](OR), Earth Restoration[GALA 152/15](OR)
+   unlocks: build:Build [LINK=IMPROVEMENT_HZ_ICE_BOREHOLE]Ice-Shell Borehole[\LINK]; building:Antarctic World Park; building:Lunar Sea; building:Martian Biotic Sea; building:Martian CO2 Sublimation; building:Orbital Biosphere Reserve; building:Venus Calcium Carbonate Structures; building:Venus CO2 Removal; building:Wilderness Cylinder; improvement:Ice-Shell Borehole; unit:Ice Hauler

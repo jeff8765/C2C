@@ -1,0 +1,542 @@
+=== COSTS (house table at the PrereqTech cost_col; x1 / NW x2 / WW x6)
+  TC REG BUILDING_HZ_PULSAR_TIMING_STATION HZ_PULSAR_NAVIGATION(c111,x123): cost 6155, table 5055 (earth=False, hurry 10000)
+  TM REG BUILDING_HZ_RADIATION_REPAIR_WARD HZ_NANOMEDICINE(c106,x118): cost 5255, table 4145 (earth=False, hurry 10000)
+  TJ REG BUILDING_HZ_ORBITAL_ARBITRATION_COURT HZ_SPACE_LAW(c94,x105): cost 4555, table 2505 (earth=False, hurry 10000)
+  TP WW BUILDING_HZ_PICCADILLY_LIGHTS HZ_ADVERTISING(c64,x69): cost 4620, table 4080 (earth=True, hurry 100)
+  TG WW BUILDING_HZ_JINGDEZHEN_KILNS HZ_GLAZING(c25,x26): cost 1566, table 918 (earth=True, hurry 100)
+  TW REG BUILDING_HZ_BUNDLE_RELAY_STATION HZ_INTERPLANETARY_INTERNET(c105,x116): cost 5055, table 3975 (earth=False, hurry 10000)
+  TE REG BUILDING_HZ_POWERSAT_ASSEMBLY_YARD HZ_ORBITAL_SOLAR_POWER(c104,x115): cost 4755, table 3805 (earth=False, hurry 10000)
+
+=== OBSOLETE TECH vs building tech (x_new = woven grid column)
+
+=== BUILDING REQUIREMENTS (PrereqInCity / PrereqOr / PrereqAmount / ReplacementBuildings)
+  TL WW BUILDING_HZ_PARACAS_MANTLES incity BUILDING_HZ_DYEHOUSE [r7:TL]: goes obsolete at RAPID_PROTOTYPING(c93,x104) (before this building, which has none)
+  TL REG BUILDING_HZ_CLOTHIERS_HOUSE or BUILDING_SHOPPING_DISTRICT [live]: available only at column 74 (this one 45)
+  TL WW BUILDING_HZ_YPRES_CLOTH_HALL incity BUILDING_HZ_CLOTHIERS_HOUSE [r7:TL]: goes obsolete at ASSEMBLY_LINE(c65,x70) (before this building, which has none)
+  TL REG BUILDING_HZ_JACQUARD_WEAVING_SHED or BUILDING_FACTORY_CLOTH [live]: available only at column 65 (this one 63)
+  TL REG BUILDING_HZ_JACQUARD_WEAVING_SHED or BUILDING_TEXTILE_MANUFACTURING_DISTRICT [live]: available only at column 93 (this one 63)
+  TL NW BUILDING_HZ_TEXTILE_INSTITUTE amount BUILDING_HZ_DYEHOUSE [r7:TL]: goes obsolete at RAPID_PROTOTYPING(c93,x104) (before this building, which has none)
+  TH REG BUILDING_HZ_CHOCOLATE_HOUSE or BUILDING_SHOPPING_DISTRICT [live]: available only at column 74 (this one 53)
+  TH WW BUILDING_HZ_CAFE_PROCOPE or BUILDING_CAFE [live]: available only at column 76 (this one 53)
+  TH WW BUILDING_HZ_CAFE_PROCOPE or BUILDING_HYPERMARKET [live]: available only at column 103 (this one 53)
+  TH NW BUILDING_HZ_LES_HALLES amount BUILDING_HZ_CREAMERY [r7:TH]: goes obsolete at MIND_UPLOADING(c114,x126) (before this building, which has none)
+  TH NW BUILDING_HZ_LES_HALLES amount BUILDING_HZ_OIL_MILL [r7:TH]: goes obsolete at MIND_UPLOADING(c114,x126) (before this building, which has none)
+  TN REG BUILDING_HZ_COMPUTING_OFFICE or BUILDING_MATHEMATICS_DEPARTMENT [live]: available only at column 62 (this one 55)
+  TN WW BUILDING_HZ_LIBER_ABACI incity BUILDING_HZ_ABACUS_SCHOOL [r7:TN]: goes obsolete at COMPULSORY_EDUCATION(c70,x76) (before this building, which has none)
+  TN WW BUILDING_HZ_NAPIERS_BONES incity BUILDING_HZ_MATHEMATICAL_INSTRUMENT_MAKER [r7:TN]: goes obsolete at MICROPROCESSOR(c83,x91) (before this building, which has none)
+  TN WW BUILDING_HZ_DIFFERENCE_ENGINE incity BUILDING_HZ_CALCULATING_MACHINE_WORKS [r7:TN]: goes obsolete at MICROPROCESSOR(c83,x91) (before this building, which has none)
+  TN NW BUILDING_HZ_MATHEMATICAL_LABORATORY amount BUILDING_HZ_CALCULATING_MACHINE_WORKS [r7:TN]: goes obsolete at MICROPROCESSOR(c83,x91) (before this building, which has none)
+  TC WW BUILDING_HZ_TAPUTAPUATEA incity BUILDING_HZ_WAYFINDERS_LODGE [r7:TC]: goes obsolete at HZ_SATELLITE_NAVIGATION(c87,x95) (before this building, which has none)
+  TC REG BUILDING_HZ_MANSIO or BUILDING_PAVED_ROADS [live]: available only at column 40 (this one 36)
+  TC REG BUILDING_HZ_MANSIO or BUILDING_ASPHALT_ROADS [live]: available only at column 69 (this one 36)
+  TC WW BUILDING_HZ_TABULA_PEUTINGERIANA incity BUILDING_HZ_MANSIO [r7:TC]: goes obsolete at TELEGRAPH(c65,x70) (before this building, which has none)
+  TC REG BUILDING_HZ_PILGRIM_HOSPICE or BUILDING_ASPHALT_ROADS [live]: available only at column 69 (this one 44)
+  TC REG BUILDING_HZ_PILGRIM_BADGE_WORKSHOP or BUILDING_SHOPPING_DISTRICT [live]: available only at column 74 (this one 44)
+  TC REG BUILDING_HZ_CHART_HOUSE or BUILDING_MODERN_CARTOGRAPHER [live]: available only at column 81 (this one 52)
+  TC REG BUILDING_HZ_TRIGONOMETRICAL_SURVEY_OFFICE or BUILDING_CONSTRUCTION_FIRM [live]: available only at column 68 (this one 59)
+  TK REG BUILDING_HZ_HARBOR_TIME_BALL or BUILDING_HARBOR [live]: OBSOLETE (TECH_COMPASS) before this building's tech
+  TK REG BUILDING_HZ_HARBOR_TIME_BALL or BUILDING_INTERNATIONAL_PORT [live]: available only at column 76 (this one 58)
+  TK REG BUILDING_HZ_HARBOR_TIME_BALL or BUILDING_OCEAN_ADMINISTRATION [live]: available only at column 115 (this one 58)
+  TK REG BUILDING_HZ_RADIO_TIME_STATION or BUILDING_COMMUNICATION_TOWER [live]: available only at column 88 (this one 79)
+  TK REG BUILDING_HZ_RADIO_TIME_STATION or BUILDING_NETWORK_NODE [live]: available only at column 117 (this one 79)
+  TQ REG BUILDING_HZ_SPICE_EMPORIUM or BUILDING_COMMERCIAL_PORT [live]: available only at column 49 (this one 36)
+  TQ REG BUILDING_HZ_SPICE_EMPORIUM or BUILDING_INTERNATIONAL_PORT [live]: available only at column 76 (this one 36)
+  TQ REG BUILDING_HZ_SPICE_EMPORIUM or BUILDING_OCEAN_ADMINISTRATION [live]: available only at column 115 (this one 36)
+  TQ REG BUILDING_HZ_ROPEWALK or BUILDING_DRYDOCK [live]: available only at column 66 (this one 51)
+  TQ REG BUILDING_HZ_ROPEWALK or BUILDING_NAVAL_YARD [live]: available only at column 77 (this one 51)
+  TQ REG BUILDING_HZ_FISHERIES_LABORATORY or BUILDING_HARBOR [live]: OBSOLETE (TECH_COMPASS) before this building's tech
+  TQ REG BUILDING_HZ_FISHERIES_LABORATORY or BUILDING_INTERNATIONAL_PORT [live]: available only at column 76 (this one 63)
+  TQ REG BUILDING_HZ_FISHERIES_LABORATORY or BUILDING_OCEAN_ADMINISTRATION [live]: available only at column 115 (this one 63)
+  TQ REG BUILDING_HZ_TIDE_GAUGE_STATION or BUILDING_HARBOR [live]: OBSOLETE (TECH_COMPASS) before this building's tech
+  TQ REG BUILDING_HZ_TIDE_GAUGE_STATION or BUILDING_INTERNATIONAL_PORT [live]: available only at column 76 (this one 63)
+  TQ REG BUILDING_HZ_TIDE_GAUGE_STATION or BUILDING_OCEAN_ADMINISTRATION [live]: available only at column 115 (this one 63)
+  TQ REG BUILDING_HZ_CONTAINER_TERMINAL or BUILDING_OCEAN_ADMINISTRATION [live]: available only at column 115 (this one 76)
+  TQ WW BUILDING_HZ_RIBEIRA_DAS_NAUS or BUILDING_DRYDOCK [live]: available only at column 66 (this one 51)
+  TQ WW BUILDING_HZ_RIBEIRA_DAS_NAUS or BUILDING_NAVAL_YARD [live]: available only at column 77 (this one 51)
+  TQ NW BUILDING_HZ_TRINITY_HOUSE amount BUILDING_HZ_ROPEWALK [r7:TQ]: goes obsolete at POLYMERIZATION(c66,x71) (before this building, which has none)
+  TM WW BUILDING_HZ_EDWIN_SMITH_PAPYRUS incity BUILDING_HZ_IATREION [r7:TM]: goes obsolete at HZ_ANESTHESIA(c65,x70) (before this building, which has none)
+  TM WW BUILDING_HZ_MANSURI_BIMARISTAN incity BUILDING_HZ_INFIRMARY [r7:TM]: goes obsolete at MODERN_HEALTH_CARE(c79,x86) (before this building, which has none)
+  TM REG BUILDING_HZ_VACCINATION_STATION or BUILDING_HOSPITAL [live]: available only at column 67 (this one 62)
+  TM REG BUILDING_HZ_VACCINATION_STATION or BUILDING_MEDICAL_CLINIC [live]: available only at column 79 (this one 62)
+  TM REG BUILDING_HZ_VACCINATION_STATION or BUILDING_HEALTHCARE_MEGACOMPLEX [live]: available only at column 122 (this one 62)
+  TM REG BUILDING_HZ_ISOLATION_HOSPITAL or BUILDING_HOSPITAL [live]: available only at column 67 (this one 64)
+  TM REG BUILDING_HZ_ISOLATION_HOSPITAL or BUILDING_MEDICAL_CLINIC [live]: available only at column 79 (this one 64)
+  TM REG BUILDING_HZ_ISOLATION_HOSPITAL or BUILDING_HEALTHCARE_MEGACOMPLEX [live]: available only at column 122 (this one 64)
+  TM NW BUILDING_HZ_ROYAL_COLLEGE_OF_SURGEONS amount BUILDING_HZ_INFIRMARY [r7:TM]: goes obsolete at MODERN_HEALTH_CARE(c79,x86) (before this building, which has none)
+  TM REG BUILDING_HZ_RADIOLOGY_CLINIC or BUILDING_HEALTHCARE_MEGACOMPLEX [live]: available only at column 122 (this one 68)
+  TM REG BUILDING_HZ_TRANSPLANT_CENTER or BUILDING_HEALTHCARE_MEGACOMPLEX [live]: available only at column 122 (this one 80)
+  TM REG BUILDING_HZ_DIAGNOSTIC_IMAGING_CENTER or BUILDING_HEALTHCARE_MEGACOMPLEX [live]: available only at column 122 (this one 89)
+  TM REG BUILDING_HZ_BRAIN_MAPPING_CENTER or BUILDING_HEALTHCARE_MEGACOMPLEX [live]: available only at column 122 (this one 101)
+  TM REG BUILDING_HZ_NANOTHERAPY_CLINIC or BUILDING_HEALTHCARE_MEGACOMPLEX [live]: available only at column 122 (this one 106)
+  TS REG BUILDING_HZ_BALLET_SCHOOL or BUILDING_OPERA_HOUSE [live]: available only at column 67 (this one 52)
+  TS REG BUILDING_HZ_SWING_BALLROOM or BUILDING_NIGHT_CLUB [live]: available only at column 75 (this one 72)
+  TS REG BUILDING_HZ_RECORD_PRESSING_PLANT or BUILDING_MANUFACTURING_DISTRICT [live]: available only at column 93 (this one 76)
+  TS REG BUILDING_HZ_DISCOTHEQUE or BUILDING_GALACTIC_CANTINA [live]: available only at column 132 (this one 84)
+  TS WW BUILDING_HZ_PRESERVATION_HALL or BUILDING_JAZZ_CLUB [live]: available only at column 75 (this one 72)
+  TS WW BUILDING_HZ_SUN_STUDIO or BUILDING_RECORDING_STUDIO [live]: available only at column 77 (this one 76)
+  TP REG BUILDING_HZ_MONEY_CHANGER or BUILDING_SUPERMARKET [live]: available only at column 74 (this one 47)
+  TP REG BUILDING_HZ_MONEY_CHANGER or BUILDING_HYPERMARKET [live]: available only at column 103 (this one 47)
+  TP REG BUILDING_HZ_COUNTING_HOUSE or BUILDING_SHOPPING_DISTRICT [live]: available only at column 74 (this one 51)
+  TP REG BUILDING_HZ_COUNTING_HOUSE or BUILDING_MODERN_OFFICES [live]: available only at column 68 (this one 51)
+  TP REG BUILDING_HZ_TRADE_MARK_REGISTRY or BUILDING_MODERN_OFFICES [live]: available only at column 68 (this one 64)
+  TP REG BUILDING_HZ_DISPLAY_WINDOWS or BUILDING_SUPERMARKET [live]: available only at column 74 (this one 64)
+  TP REG BUILDING_HZ_DISPLAY_WINDOWS or BUILDING_HYPERMARKET [live]: available only at column 103 (this one 64)
+  TA REG BUILDING_HZ_PLASTERERS_WORKSHOP incity BUILDING_HZ_LIME_KILN [r7:TA]: goes obsolete at MODERN_SEISMOLOGY(c81,x88) (before this building, which has none)
+  TA WW BUILDING_HZ_CLOACA_MAXIMA incity BUILDING_HZ_COVERED_DRAINS [r7:TA]: goes obsolete at MODERN_SANITATION(c66,x71) (before this building, which has none)
+  TA NW BUILDING_HZ_ECOLE_DES_PONTS amount BUILDING_HZ_LIME_KILN [r7:TA]: goes obsolete at MODERN_SEISMOLOGY(c81,x88) (before this building, which has none)
+  TA NW BUILDING_HZ_ECOLE_DES_PONTS amount BUILDING_HZ_VAULT_BUILDERS_YARD [r7:TA]: goes obsolete at STEEL(c66,x71) (before this building, which has none)
+  TF REG BUILDING_HZ_QOLLQA_STOREHOUSES or BUILDING_MODERN_GRANARY [live]: available only at column 66 (this one 27)
+  TF REG BUILDING_HZ_PEDIGREE_STOCK_FARM or BUILDING_INDUSTRIAL_FARMS [live]: available only at column 68 (this one 59)
+  TF REG BUILDING_HZ_PEDIGREE_STOCK_FARM or BUILDING_MEAT_INDUSTRY_CONGLOMERATE [live]: available only at column 97 (this one 59)
+  TF WW BUILDING_HZ_INTERNATIONAL_RICE_RESEARCH_INSTITUTE incity BUILDING_HZ_HIGH_YIELD_SEED_FARM [r7:TF]: goes obsolete at GAIA_ECOLOGY(c116,x128) (before this building, which has none); is REPLACEABLE by BUILDING_FARMSCRAPER_I (sole PrereqInCity: replacing locks this out unless listed as Or)
+  TG WW BUILDING_HZ_JINGDEZHEN_KILNS or BUILDING_PORCELAIN_WORKSHOP [live]: available only at column 38 (this one 25)
+  TG WW BUILDING_HZ_JINGDEZHEN_KILNS or BUILDING_FACTORY_PORCELAIN_WARES [live]: available only at column 65 (this one 25)
+  TG WW BUILDING_HZ_JINGDEZHEN_KILNS or BUILDING_MANUFACTURING_DISTRICT [live]: available only at column 93 (this one 25)
+  TG REG BUILDING_HZ_WATER_BLOWN_FURNACE or BUILDING_FOUNDRY [live]: available only at column 52 (this one 43)
+  TG REG BUILDING_HZ_WATER_BLOWN_FURNACE or BUILDING_METALS_MEGACOMPLEX [live]: available only at column 115 (this one 43)
+  TW REG BUILDING_HZ_SEALED_STOREHOUSE or BUILDING_MODERN_GRANARY [live]: available only at column 66 (this one 25)
+  TW REG BUILDING_HZ_PARCHMENT_MAKER or BUILDING_SHOPPING_DISTRICT [live]: available only at column 74 (this one 36)
+  TW REG BUILDING_HZ_BINDERY or BUILDING_PAPER_MAKER [live]: available only at column 46 (this one 36)
+  TW REG BUILDING_HZ_BINDERY or BUILDING_FACTORY_PAPER [live]: available only at column 65 (this one 36)
+  TW REG BUILDING_HZ_BINDERY or BUILDING_ELECTRONIC_PAPER_MAKER [live]: available only at column 103 (this one 36)
+  TW WW BUILDING_HZ_TRIPITAKA_KOREANA incity BUILDING_HZ_BLOCK_PRINTING_HOUSE [r7:TW]: goes obsolete at INDUSTRIALISM(c72,x78) (before this building, which has none)
+  TW WW BUILDING_HZ_EANNA_ARCHIVE or BUILDING_SEAL_MAKER [live]: available only at column 33 (this one 25)
+  TW WW BUILDING_HZ_CHAPPE_TELEGRAPH_LINE incity BUILDING_HZ_SEMAPHORE_TOWER [r7:TW]: goes obsolete at RADIO(c70,x76) (before this building, which has none)
+  TW WW BUILDING_HZ_CHAPPE_TELEGRAPH_LINE amount BUILDING_HZ_SEMAPHORE_TOWER [r7:TW]: goes obsolete at RADIO(c70,x76) (before this building, which has none)
+  TW REG BUILDING_HZ_TYPING_POOL or BUILDING_MODERN_OFFICES [live]: available only at column 68 (this one 66)
+  TW NW BUILDING_HZ_STATIONERS_HALL amount BUILDING_HZ_BLOCK_PRINTING_HOUSE [r7:TW]: goes obsolete at INDUSTRIALISM(c72,x78) (before this building, which has none)
+  TW NW BUILDING_HZ_STATIONERS_HALL amount BUILDING_HZ_TYPING_POOL [r7:TW]: goes obsolete at PERSONAL_COMPUTERS(c81,x88) (before this building, which has none)
+  TW REG BUILDING_HZ_PACKET_EXCHANGE or BUILDING_COMPUTER_NETWORK [live]: available only at column 82 (this one 81)
+  TU REG BUILDING_HZ_NORMAL_SCHOOL or BUILDING_ELEMENTARY_SCHOOL [live]: available only at column 70 (this one 64)
+  TU WW BUILDING_HZ_NALANDA_MAHAVIHARA incity BUILDING_HZ_MONASTERY_SCHOOL [r7:TU]: goes obsolete at COMPULSORY_EDUCATION(c70,x76) (before this building, which has none)
+  TB REG BUILDING_HZ_ACCLIMATIZATION_GARDEN or BUILDING_AGROFOREST [live]: available only at column 107 (this one 59)
+  TB WW BUILDING_HZ_VOYAGE_OF_THE_BEAGLE or BUILDING_DRYDOCK [live]: available only at column 66 (this one 59)
+  TB WW BUILDING_HZ_VOYAGE_OF_THE_BEAGLE or BUILDING_NAVAL_YARD [live]: available only at column 77 (this one 59)
+  TE WW BUILDING_HZ_ADAMS_POWER_PLANT incity BUILDING_HYDRO_PLANT [live]: goes obsolete at FEMTOTECHNOLOGY(c138,x138) (before this building, which has none); is REPLACEABLE by BUILDING_RENEWABLE_MEGACOMPLEX (sole PrereqInCity: replacing locks this out unless listed as Or)
+  TE WW BUILDING_HZ_DINORWIG_POWER_STATION or BUILDING_RENEWABLE_MEGACOMPLEX [live]: available only at column 126 (this one 92)
+  TE REG BUILDING_HZ_POWERSAT_ASSEMBLY_YARD or BUILDING_DEEP_SPACE_SOLAR_ARRAY_INNER_SOLAR_SYSTEM [live]: available only at column 111 (this one 104)
+  TE REG BUILDING_HZ_POWERSAT_ASSEMBLY_YARD or BUILDING_DEEP_SPACE_SOLAR_ARRAY_OUTER_SOLAR_SYSTEM [live]: available only at column 111 (this one 104)
+  TE REG BUILDING_HZ_POWERSAT_ASSEMBLY_YARD or BUILDING_DEEP_SPACE_SOLAR_ARRAY_TRANSNEPTUNIAN [live]: available only at column 121 (this one 104)
+  TO NW BUILDING_HZ_LUNAR_AND_PLANETARY_INSTITUTE amount BUILDING_HZ_DILUTION_CRYOSTAT_HALL [r7:TO]: map categories differ: ['CISLUNAR', 'SOLAR_SYSTEM'] vs ['EARTH']
+  TO NW BUILDING_HZ_LUNAR_AND_PLANETARY_INSTITUTE amount BUILDING_HZ_DESPUN_DOCKING_HUB [r7:TO]: map categories differ: ['CISLUNAR', 'SOLAR_SYSTEM'] vs ['EARTH']
+  TD NW BUILDING_HZ_BRITISH_INTERPLANETARY_SOCIETY amount BUILDING_HZ_SOIL_BED_SCRUBBERS [r7:TD]: map categories differ: ['CISLUNAR', 'LUNAR', 'MARTIAN', 'VENUSIAN', 'JOVIAN', 'TITANIC', 'SOLAR_SYSTEM'] vs ['EARTH']
+  TD NW BUILDING_HZ_BRITISH_INTERPLANETARY_SOCIETY amount BUILDING_HZ_BEAMRIDER_TERMINAL [r7:TD]: map categories differ: ['CISLUNAR', 'SOLAR_SYSTEM'] vs ['EARTH']
+  TD NW BUILDING_HZ_BRITISH_INTERPLANETARY_SOCIETY amount BUILDING_HZ_GENERATION_SCHOOL [r7:TD]: map categories differ: ['CISLUNAR', 'SOLAR_SYSTEM'] vs ['EARTH']
+
+=== BONUS AVAILABILITY (gate = TechCityTrade; source = map reveal if placed, else earliest producing building)
+  TH REG BUILDING_HZ_SUGAR_REFINERY c49 effect bonuses usable late: BonusCommercePercentChanges ICE_CREAM (c68: trade REFRIGERATION c68, source ICE_CREAM_PARLOR c68)
+  TM REG BUILDING_HZ_TRANSPLANT_CENTER c80 effect bonuses usable late: BonusHealthChanges REPLACEMENT_ORGANS (c97: trade REPLACEMENT_ORGANS c97, source FACTORY_REPLACEMENT_ORGANS c97)
+  TG REG BUILDING_HZ_ALUMINA_REFINERY c65 Bonus: earliest usable at c72 -> BAUXITE_ORE: trade INDUSTRIALISM c72, source map c72
+  TR REG BUILDING_HZ_SANDALWOOD_CARVERS c26 RawVicinityBonus: earliest usable at c36 -> HZ_SANDALWOOD: trade HZ_MONSOON_SAILING c36, source map c2
+
+=== WHAT EACH THREAD TECHNOLOGY UNLOCKS (staged buildings + staged XML of every staging batch + re-home proposals)
+  (ok, one building) TL TECH_HZ_SPINNING: ['BUILDING_HZ_SPINNERS_WORKSHOP']
+  (ok, one building) TL TECH_HZ_SMART_FABRICS: ['BUILDING_HZ_SMART_TEXTILE_LAB']
+  (ok, one building) TN TECH_HZ_ABACUS: ['BUILDING_HZ_COUNTING_BOARD']
+  (ok, one building) TN TECH_HZ_PUBLIC_KEY_CRYPTOGRAPHY: ['BUILDING_HZ_CERTIFICATE_AUTHORITY']
+  (ok, one building) TC TECH_HZ_PULSAR_NAVIGATION: ['BUILDING_HZ_PULSAR_TIMING_STATION']
+  (ok, one building) TJ TECH_HZ_DIGITAL_RIGHTS: ['BUILDING_HZ_DATA_PROTECTION_OFFICE']
+  (ok, one building) TJ TECH_HZ_SYNTHETIC_PERSONHOOD: ['BUILDING_HZ_PERSONHOOD_TRIBUNAL']
+  (ok, one building) TF TECH_HZ_HORSE_COLLAR: ['BUILDING_HZ_FARRIER']
+  (ok, one building) TU TECH_HZ_REFORMATION: ['BUILDING_HZ_PARISH_SCHOOL']
+  (ok, one building) TB TECH_HZ_RADIOMETRIC_DATING: ['BUILDING_HZ_RADIOCARBON_LABORATORY']
+
+=== PrereqAmountBuildings (Duel = n*100/220, Huge = n*180/100; NWs as prereq are not scaled)
+  TL NW BUILDING_HZ_TEXTILE_INSTITUTE c65 noscale=False:
+      HZ_DYEHOUSE x3 (duel 1, huge 5; c25; obs RAPID_PROTOTYPING; gates: Bonus DYE, OrBonus CLOTH,WOOL,SILK_FIBERS)
+      HZ_JACQUARD_WEAVING_SHED x2 (duel 1, huge 3; c63; obs -; gates: OrBonus WOOL,FLAX_FIBERS,HEMP_FIBERS,COTTON_FIBERS,SILK_FIBERS)
+  TH NW BUILDING_HZ_LES_HALLES c49 noscale=False:
+      HZ_CREAMERY x2 (duel 1, huge 3; c22; obs MIND_UPLOADING; gates: Bonus MILK, OrBonus POTTERY)
+      HZ_OIL_MILL x2 (duel 1, huge 3; c24; obs MIND_UPLOADING; gates: OrBonus NUTS,ALMONDS,COCONUT,FLAX)
+      HZ_SUGAR_REFINERY x1 (duel 1, huge 1; c49; obs -; gates: Bonus SUGAR, OrBonus POTTERY)
+  TN NW BUILDING_HZ_MATHEMATICAL_LABORATORY c76 noscale=False:
+      HZ_COMPUTING_OFFICE x2 (duel 1, huge 3; c55; obs -; gates: -)
+      HZ_CALCULATING_MACHINE_WORKS x2 (duel 1, huge 3; c70; obs MICROPROCESSOR; gates: OrBonus PARTS)
+  TC WW BUILDING_HZ_STRUVE_GEODETIC_ARC c59 noscale=False:
+      HZ_TRIGONOMETRICAL_SURVEY_OFFICE x3 (duel 1, huge 5; c59; obs -; gates: Bonus GLASSWARE, OrBonus BRASS_WARES,STEEL_WARES)
+  TC NW BUILDING_HZ_ROYAL_GEOGRAPHICAL_SOCIETY c59 noscale=False:
+      HZ_GEOGRAPHERS_SCHOOL x3 (duel 1, huge 5; c36; obs -; gates: OrBonus TABLETS,SCROLLS,PAPER,BOOKS)
+      HZ_TRIGONOMETRICAL_SURVEY_OFFICE x1 (duel 1, huge 1; c59; obs -; gates: Bonus GLASSWARE, OrBonus BRASS_WARES,STEEL_WARES)
+  TK NW BUILDING_HZ_CLOCKMAKERS_COMPANY c58 noscale=False:
+      HZ_CLOCKMAKERS_WORKSHOP x3 (duel 1, huge 5; c55; obs -; gates: Bonus BRASS_WARES)
+      HZ_WATER_MASTERS_CLOCK x2 (duel 1, huge 3; c31; obs -; gates: -)
+  TQ NW BUILDING_HZ_TRINITY_HOUSE c51 noscale=False:
+      HZ_SAIL_LOFT x3 (duel 1, huge 5; c42; obs -; gates: Bonus CLOTH, coast)
+      HZ_ROPEWALK x2 (duel 1, huge 3; c51; obs POLYMERIZATION; gates: OrBonus HEMP_FIBERS,COTTON_FIBERS, coast)
+  TM NW BUILDING_HZ_ROYAL_COLLEGE_OF_SURGEONS c65 noscale=False:
+      HZ_OPERATING_THEATRE x2 (duel 1, huge 3; c65; obs -; gates: Bonus CHEMICALS)
+      HZ_INFIRMARY x3 (duel 1, huge 5; c45; obs MODERN_HEALTH_CARE; gates: Bonus FURNITURE)
+  TS NW BUILDING_HZ_MUSIKVEREIN c68 noscale=False:
+      HZ_CHOIR_SCHOOL x3 (duel 1, huge 5; c46; obs -; gates: -)
+      HZ_COURT_THEATRE x2 (duel 1, huge 3; c52; obs -; gates: Bonus FURNITURE)
+  TJ NW BUILDING_HZ_INNS_OF_COURT c55 noscale=False:
+      HZ_ASSIZE_COURT x3 (duel 1, huge 5; c44; obs -; gates: -)
+      HZ_CORONERS_OFFICE x2 (duel 1, huge 3; c44; obs -; gates: -)
+  TP NW BUILDING_HZ_ROYAL_EXCHANGE c51 noscale=False:
+      HZ_COUNTING_HOUSE x3 (duel 1, huge 5; c51; obs -; gates: OrBonus PAPER)
+      HZ_MONEY_CHANGER x3 (duel 1, huge 5; c47; obs -; gates: -)
+  TP WW BUILDING_HZ_BANK_OF_ENGLAND c55 noscale=False:
+      BANK x3 (duel 1, huge 5; c48; obs -; gates: -)
+  TA NW BUILDING_HZ_ECOLE_DES_PONTS c55 noscale=False:
+      HZ_LIME_KILN x2 (duel 1, huge 3; c25; obs MODERN_SEISMOLOGY; gates: Bonus STONE, OrBonus WOOD,PRIME_TIMBER,CHARCOAL)
+      HZ_VAULT_BUILDERS_YARD x2 (duel 1, huge 3; c27; obs STEEL; gates: OrBonus STONE,BRICKS)
+      HZ_PLASTERERS_WORKSHOP x1 (duel 1, huge 1; c25; obs -; gates: -)
+  TF NW BUILDING_HZ_ROYAL_AGRICULTURAL_COLLEGE c65 noscale=False:
+      HZ_PEDIGREE_STOCK_FARM x2 (duel 1, huge 3; c59; obs -; gates: -)
+      HZ_FARRIER x2 (duel 1, huge 3; c43; obs -; gates: Bonus HORSE, OrBonus IRON_WARES,STEEL_WARES)
+  TG NW BUILDING_HZ_FREIBERG_MINING_ACADEMY c59 noscale=False:
+      HZ_WATER_BLOWN_FURNACE x2 (duel 1, huge 3; c43; obs -; gates: Bonus IRON_ORE, OrBonus CHARCOAL,COAL, river)
+      HZ_COKE_OVENS x1 (duel 1, huge 1; c59; obs -; gates: Bonus COAL)
+  TW WW BUILDING_HZ_CHAPPE_TELEGRAPH_LINE c60 noscale=False NO NEVER-OBSOLETE PREREQ:
+      HZ_SEMAPHORE_TOWER x3 (duel 1, huge 5; c60; obs RADIO; gates: -)
+  TW NW BUILDING_HZ_STATIONERS_HALL c66 noscale=False:
+      HZ_BINDERY x3 (duel 1, huge 5; c36; obs -; gates: -)
+      HZ_BLOCK_PRINTING_HOUSE x2 (duel 1, huge 3; c47; obs INDUSTRIALISM; gates: Bonus PAPER, OrBonus WOOD,PRIME_TIMBER,BAMBOO)
+      HZ_TYPING_POOL x2 (duel 1, huge 3; c66; obs PERSONAL_COMPUTERS; gates: Bonus TYPEWRITERS)
+  TU NW BUILDING_HZ_INSTITUT_DE_FRANCE c57 noscale=False:
+      HZ_PHILOSOPHICAL_SOCIETY x3 (duel 1, huge 5; c55; obs -; gates: -)
+      HZ_SUBSCRIPTION_LIBRARY x2 (duel 1, huge 3; c57; obs -; gates: Bonus BOOKS)
+  TB NW BUILDING_HZ_LINNEAN_SOCIETY c59 noscale=False:
+      HZ_ROOT_CUTTERS_GARDEN x3 (duel 1, huge 5; c38; obs -; gates: -)
+      HZ_HERBARIUM x2 (duel 1, huge 3; c53; obs -; gates: Bonus PAPER)
+  TE NW BUILDING_HZ_INSTITUTION_OF_ELECTRICAL_ENGINEERS c68 noscale=False:
+      HZ_DYNAMO_WORKS x2 (duel 1, huge 3; c64; obs -; gates: Bonus IRON_WARES, OrBonus COPPER_WARES,COPPER_INGOTS)
+      HZ_ELECTRICAL_LABORATORY x1 (duel 1, huge 1; c64; obs -; gates: -)
+      HZ_SUBSTATION x2 (duel 1, huge 3; c68; obs -; gates: -)
+  TO NW BUILDING_HZ_LUNAR_AND_PLANETARY_INSTITUTE c105 noscale=True:
+      HZ_DILUTION_CRYOSTAT_HALL x2 (duel 2, huge 2; c104; obs -; gates: -)
+      HZ_DESPUN_DOCKING_HUB x2 (duel 2, huge 2; c105; obs -; gates: -)
+  TD NW BUILDING_HZ_BRITISH_INTERPLANETARY_SOCIETY c127 noscale=True:
+      HZ_SOIL_BED_SCRUBBERS x3 (duel 3, huge 3; c117; obs -; gates: -)
+      HZ_BEAMRIDER_TERMINAL x2 (duel 2, huge 2; c118; obs -; gates: -)
+      HZ_GENERATION_SCHOOL x2 (duel 2, huge 2; c127; obs -; gates: -)
+
+=== USUAL BALANCE BREAKERS (all)
+  -- FreeBuilding (2)
+     TM WW BUILDING_HZ_EDWIN_SMITH_PAPYRUS c27: FreeBuilding=HZ_IATREION
+     TD WW BUILDING_HZ_UNIVERSAL_CONSTRUCTOR c121: FreeBuilding=HZ_SEED_FACTORY
+  -- FreeAreaBuilding (1)
+     TE WW BUILDING_HZ_ADAMS_POWER_PLANT c68: FreeAreaBuilding=HZ_SUBSTATION
+  -- ExtraFreeBonuses (21)
+     TL WW BUILDING_HZ_GREENFORD_DYE_WORKS c65: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=DYE iNumFreeBonuses=2}}
+     TL REG BUILDING_HZ_POLYESTER_PLANT c79: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=CLOTH iNumFreeBonuses=1}}
+     TH REG BUILDING_HZ_PRECISION_FERMENTATION_PLANT c92: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=MILK iNumFreeBonuses=1}}
+     TH WW BUILDING_HZ_KOLOSSI_SUGAR_WORKS c49: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=SUGAR iNumFreeBonuses=2}}
+     TN REG BUILDING_HZ_CALCULATING_MACHINE_WORKS c70: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=CALCULATORS iNumFreeBonuses=1}}
+     TG WW BUILDING_HZ_JINGDEZHEN_KILNS c25: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=PORCELAIN iNumFreeBonuses=3}}
+     TG WW BUILDING_HZ_BAYAN_OBO c87: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=RARE_EARTH_MINERALS iNumFreeBonuses=4}}
+     TG REG BUILDING_HZ_CATOM_FOUNDRY c114: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=CLAYTRONIC_ATOMS iNumFreeBonuses=1}}
+     TE REG BUILDING_HZ_ELECTROPLATING_WORKS c63: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=SILVER_WARES iNumFreeBonuses=1}}
+     TE REG BUILDING_HZ_BATTERY_CELL_PLANT c87: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=ELECTROLYTIC_CELLS iNumFreeBonuses=1}}
+     TE REG BUILDING_HZ_BATTERY_RECYCLING_PLANT c87: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=LITHIUM iNumFreeBonuses=1}}
+     TO REG BUILDING_HZ_SABATIER_PROPELLANT_PLANT c101: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=ROCKET_FUEL iNumFreeBonuses=1}}
+     TO REG BUILDING_HZ_ASTEROID_BAKEOUT_KILNS c101: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=HZ_WATER_ICE iNumFreeBonuses=1}}
+     TO WW BUILDING_HZ_TRANQUILLITY_HELIUM_WORKS c104: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=HELIUM_3 iNumFreeBonuses=2}}
+     TO REG BUILDING_HZ_COMETARY_NITROGEN_STILL c117: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=FERTILIZERS iNumFreeBonuses=1}}
+     TO WW BUILDING_HZ_WHIPPLE_ICE_HARBOR c117: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=HZ_WATER_ICE iNumFreeBonuses=2} ExtraFreeBonus={FreeBonus=ORGANIC_VOLATILES iNumFreeBonuses=1}}
+     TD WW BUILDING_HZ_STATITE_POWER_CONSTELLATION c125: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=HZ_BEAMED_POWER iNumFreeBonuses=3}}
+     TR REG BUILDING_HZ_ATTAR_DISTILLERY c45: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=PERFUME iNumFreeBonuses=1}}
+     TR WW BUILDING_HZ_SAR_I_SANG_LAPIS_MINES c25: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=HZ_LAPIS_LAZULI iNumFreeBonuses=2}}
+     TR REG BUILDING_HZ_GUANO_DEPOT c65: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=FERTILIZERS iNumFreeBonuses=1}}
+     TR WW BUILDING_HZ_CHINCHA_GUANO_WORKS c65: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=FERTILIZERS iNumFreeBonuses=2}}
+  -- FreeSpecialistCounts (12)
+     TL WW BUILDING_HZ_CROIX_ROUSSE c63: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=ARTIST iFreeSpecialistCount=2}}
+     TN WW BUILDING_HZ_DIFFERENCE_ENGINE c70: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=ENGINEER iFreeSpecialistCount=1}}
+     TM WW BUILDING_HZ_PASTEUR_INSTITUTE c64: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=1}}
+     TM WW BUILDING_HZ_RADIUM_INSTITUTE c68: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=2}}
+     TM WW BUILDING_HZ_GROOTE_SCHUUR_HOSPITAL c80: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=DOCTOR iFreeSpecialistCount=2}}
+     TS WW BUILDING_HZ_PRESERVATION_HALL c72: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=ARTIST iFreeSpecialistCount=2}}
+     TS WW BUILDING_HZ_SUN_STUDIO c76: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=CELEBRITY iFreeSpecialistCount=2}}
+     TF WW BUILDING_HZ_ROTHAMSTED_EXPERIMENTAL_STATION c65: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=2}}
+     TW WW BUILDING_HZ_ST_CATHERINES_LIBRARY c36: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=1} FreeSpecialistCount={SpecialistType=PRIEST iFreeSpecialistCount=1}}
+     TU WW BUILDING_HZ_JIXIA_ACADEMY c36: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=1}}
+     TU WW BUILDING_HZ_NALANDA_MAHAVIHARA c45: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=2}}
+     TB WW BUILDING_HZ_VOYAGE_OF_THE_BEAGLE c59: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=1}}
+  -- iFreeSpecialist (1)
+     TJ REG BUILDING_HZ_PERSONHOOD_TRIBUNAL c106: iFreeSpecialist=2
+  -- FreePromoTypes (1)
+     TC REG BUILDING_HZ_CHART_HOUSE c52: FreePromoTypes={FreePromoType={PromotionType=NAVIGATION1}}
+  -- DomainFreeExperiences (7)
+     TC REG BUILDING_HZ_WAYFINDERS_LODGE c23: DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=2}}
+     TC WW BUILDING_HZ_CASA_DE_CONTRATACION c52: DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=3}}
+     TK REG BUILDING_HZ_HARBOR_TIME_BALL c58: DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=2}}
+     TQ REG BUILDING_HZ_CANOE_HOUSE c14: DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=1}}
+     TQ WW BUILDING_HZ_RIBEIRA_DAS_NAUS c51: DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=2}}
+     TQ NW BUILDING_HZ_TRINITY_HOUSE c51: DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=2}}
+     TJ REG BUILDING_HZ_PRIZE_COURT c55: DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=2}}
+  -- UnitCombatFreeExperiences (2)
+     TC NW BUILDING_HZ_ROYAL_GEOGRAPHICAL_SOCIETY c59: UnitCombatFreeExperiences={UnitCombatFreeExperience={UnitCombatType=RECON iExperience=3}}
+     TF REG BUILDING_HZ_FARRIER c43: UnitCombatFreeExperiences={UnitCombatFreeExperience={UnitCombatType=MOUNTED iExperience=2}}
+  -- iTradeRoutes (19)
+     TL WW BUILDING_HZ_YPRES_CLOTH_HALL c45: iTradeRoutes=2
+     TH WW BUILDING_HZ_MONTE_TESTACCIO c24: iTradeRoutes=2
+     TC WW BUILDING_HZ_TABULA_PEUTINGERIANA c36: iTradeRoutes=1
+     TQ REG BUILDING_HZ_CONTAINER_TERMINAL c76: iTradeRoutes=1
+     TQ REG BUILDING_HZ_INLAND_DRY_PORT c76: iTradeRoutes=1
+     TQ WW BUILDING_HZ_BERENIKE c36: iTradeRoutes=1
+     TQ WW BUILDING_HZ_PORT_OF_ROTTERDAM c76: iTradeRoutes=2
+     TP WW BUILDING_HZ_SULTAN_HAN c25: iTradeRoutes=1
+     TA REG BUILDING_HZ_CANAL_BASIN c55: iTradeRoutes=1
+     TA WW BUILDING_HZ_CANAL_DU_MIDI c55: iTradeRoutes=2
+     TG WW BUILDING_HZ_IRON_BRIDGE c59: iTradeRoutes=1
+     TW REG BUILDING_HZ_PACKET_EXCHANGE c81: iTradeRoutes=1
+     TU WW BUILDING_HZ_NALANDA_MAHAVIHARA c45: iTradeRoutes=1
+     TO WW BUILDING_HZ_TRANQUILLITY_HELIUM_WORKS c104: iTradeRoutes=1
+     TO REG BUILDING_HZ_DESPUN_DOCKING_HUB c105: iTradeRoutes=1
+     TD REG BUILDING_HZ_BEAMRIDER_TERMINAL c118: iTradeRoutes=1
+     TD REG BUILDING_HZ_SPACE_FOUNTAIN c124: iTradeRoutes=2
+     TD REG BUILDING_HZ_POLESITTER_RELAY c125: iTradeRoutes=1
+     TR WW BUILDING_HZ_SAR_I_SANG_LAPIS_MINES c25: iTradeRoutes=1
+  -- iCoastalTradeRoutes (1)
+     TQ NW BUILDING_HZ_TRINITY_HOUSE c51: iCoastalTradeRoutes=1
+  -- iMaintenanceModifier (7)
+     TN REG BUILDING_HZ_ACTUARYS_OFFICE c55: iMaintenanceModifier=-5
+     TC REG BUILDING_HZ_TRIGONOMETRICAL_SURVEY_OFFICE c59: iMaintenanceModifier=-8
+     TJ REG BUILDING_HZ_ORBITAL_ARBITRATION_COURT c94: iMaintenanceModifier=-5
+     TP REG BUILDING_HZ_COUNTING_HOUSE c51: iMaintenanceModifier=-5
+     TW REG BUILDING_HZ_TYPING_POOL c66: iMaintenanceModifier=-5
+     TU REG BUILDING_HZ_TABLET_ARCHIVE c30: iMaintenanceModifier=-5
+     TD REG BUILDING_HZ_POLESITTER_RELAY c125: iMaintenanceModifier=-15
+  -- iGlobalMaintenanceModifier (1)
+     TP WW BUILDING_HZ_PALAZZO_SAN_GIORGIO c51: iGlobalMaintenanceModifier=-10
+  -- iGreatPeopleRateModifier (3)
+     TS WW BUILDING_HZ_SUN_STUDIO c76: iGreatPeopleRateModifier=25
+     TU WW BUILDING_HZ_JIXIA_ACADEMY c36: iGreatPeopleRateModifier=15
+     TD REG BUILDING_HZ_GENERATION_SCHOOL c127: iGreatPeopleRateModifier=20
+
+=== EMPIRE-WIDE OR AREA EFFECTS ON ORDINARY BUILDINGS
+
+=== PER-CITIZEN TAGS
+  TO REG BUILDING_HZ_SPIN_NURSERY c105 maps CISLUNAR,SOLAR_SYSTEM: iHealthPercentPerPopulation=3
+  TO REG BUILDING_HZ_COMETARY_NITROGEN_STILL c117 maps CISLUNAR,SOLAR_SYSTEM: YieldPerPopChanges=[40,0,0]
+  TD WW BUILDING_HZ_ENCELADUS_ABYSSAL_OBSERVATORY c111 maps SOLAR_SYSTEM: CommercePerPopChanges=[0,50,0,0]
+  TD WW BUILDING_HZ_VERNADSKY_BIOSPHERE c117 maps CISLUNAR,SOLAR_SYSTEM: YieldPerPopChanges=[150,0,0]
+  TD REG BUILDING_HZ_STATITE_DAYLIGHT_ARRAY c125 maps SOLAR_SYSTEM: YieldPerPopChanges=[50,0,0]
+  TD WW BUILDING_HZ_STATITE_POWER_CONSTELLATION c125 maps SOLAR_SYSTEM: YieldPerPopChanges=[0,150,0]
+
+=== NEVER-OBSOLETE PERCENT MODIFIERS ON ORDINARY BUILDINGS
+  TN BUILDING_HZ_ACTUARYS_OFFICE RENAISSANCE c55: iMaintenanceModifier=-5
+  TC BUILDING_HZ_GEOGRAPHERS_SCHOOL CLASSICAL c36: iForeignTradeRouteModifier=10
+  TC BUILDING_HZ_TRIGONOMETRICAL_SURVEY_OFFICE RENAISSANCE c59: iMaintenanceModifier=-8
+  TC BUILDING_HZ_SATELLITE_REFERENCE_STATION INFORMATION c87: YieldModifiers=[0,10]; iTradeRouteModifier=10
+  TC BUILDING_HZ_PULSAR_TIMING_STATION TRANSHUMAN c111: iTradeRouteModifier=25
+  TK BUILDING_HZ_HARBOR_TIME_BALL RENAISSANCE c58: iTradeRouteModifier=10
+  TK BUILDING_HZ_FACTORY_TIME_CLOCK INDUSTRIAL c68: YieldModifiers=[0,5]
+  TK BUILDING_HZ_TIME_SERVICE_OFFICE INDUSTRIAL c68: CommerceModifiers=[1]
+  TK BUILDING_HZ_RADIO_TIME_STATION ATOMIC c79: YieldModifiers=[0,5]; CommerceModifiers=[0,1]
+  TQ BUILDING_HZ_SPICE_EMPORIUM CLASSICAL c36: iTradeRouteModifier=5; iForeignTradeRouteModifier=15
+  TQ BUILDING_HZ_TIDE_GAUGE_STATION INDUSTRIAL c63: iTradeRouteModifier=10; iForeignTradeRouteModifier=5
+  TQ BUILDING_HZ_CONTAINER_TERMINAL ATOMIC c76: iTradeRouteModifier=10; iForeignTradeRouteModifier=15
+  TQ BUILDING_HZ_INLAND_DRY_PORT ATOMIC c76: YieldModifiers=[0,5]; iTradeRouteModifier=10
+  TJ BUILDING_HZ_TREATY_ARCHIVE ANCIENT c31: iForeignTradeRouteModifier=5
+  TJ BUILDING_HZ_CITIZEN_REGISTRY CLASSICAL c38: CommerceModifiers=[1]; iMilitaryProductionModifier=10
+  TJ BUILDING_HZ_CONSULAR_OFFICE RENAISSANCE c55: iForeignTradeRouteModifier=15
+  TJ BUILDING_HZ_ORBITAL_ARBITRATION_COURT INFORMATION c94: iMaintenanceModifier=-5
+  TP BUILDING_HZ_MONEY_CHANGER MEDIEVAL c47: iForeignTradeRouteModifier=10
+  TP BUILDING_HZ_HAWALA_OFFICE MEDIEVAL c47: iTradeRouteModifier=5
+  TP BUILDING_HZ_COUNTING_HOUSE RENAISSANCE c51: iMaintenanceModifier=-5
+  TP BUILDING_HZ_CLEARING_HOUSE RENAISSANCE c55: CommerceModifiers=[1]
+  TP BUILDING_HZ_DISPLAY_WINDOWS INDUSTRIAL c64: CommerceModifiers=[1]
+  TP BUILDING_HZ_PROVENANCE_LEDGER INFORMATION c90: iTradeRouteModifier=10
+  TA BUILDING_HZ_CANAL_BASIN RENAISSANCE c55: iTradeRouteModifier=10
+  TA BUILDING_HZ_GRAIN_ELEVATOR INDUSTRIAL c66: iTradeRouteModifier=5
+  TF BUILDING_HZ_SOIL_ANALYSIS_LABORATORY INDUSTRIAL c65: YieldModifiers=[10]
+  TF BUILDING_HZ_AMMONIA_SYNTHESIS_PLANT ATOMIC c73: iMilitaryProductionModifier=10
+  TF BUILDING_HZ_AGRONOMIC_DATA_CENTER INFORMATION c92: YieldModifiers=[10]
+  TG BUILDING_HZ_WATER_BLOWN_FURNACE MEDIEVAL c43: YieldModifiers=[0,5]
+  TG BUILDING_HZ_COKE_OVENS RENAISSANCE c59: YieldModifiers=[0,5]; BonusYieldModifiers={BonusYieldModifier={BonusType=IRON_INGOTS YieldModifiers=[0,5]}}
+  TU BUILDING_HZ_RESEARCH_SEMINAR INDUSTRIAL c62: CommerceModifiers=[0,1]
+  TE BUILDING_HZ_DYNAMO_WORKS INDUSTRIAL c64: YieldModifiers=[0,5]
+  TE BUILDING_HZ_SUBSTATION INDUSTRIAL c68: PowerYieldModifiers=[0,5]
+  TO BUILDING_HZ_TETHER_ROPEWALK NANOTECH c106: BonusYieldModifiers={BonusYieldModifier={BonusType=NANOTUBES YieldModifiers=[0,10,0]} BonusYieldModifier={BonusType=SUPERSTRONG_ALLOYS YieldModifiers=[0,10,0]}}
+  TD BUILDING_HZ_BEAMRIDER_TERMINAL TRANSHUMAN c118: BonusYieldModifiers={BonusYieldModifier={BonusType=HZ_LIGHTSAIL_FILM YieldModifiers=[0,10,0]}}
+  TD BUILDING_HZ_SEED_FACTORY TRANSHUMAN c121: YieldModifiers=[0,10,0]
+  TD BUILDING_HZ_SPACE_FOUNTAIN GALACTIC c124: iTradeRouteModifier=20
+  TD BUILDING_HZ_POLESITTER_RELAY GALACTIC c125: iMaintenanceModifier=-15
+  TD BUILDING_HZ_GENERATION_SCHOOL GALACTIC c127: iGreatPeopleRateModifier=20
+  TD BUILDING_HZ_MICROLENSING_OBSERVATORY GALACTIC c129: CommerceModifiers=[0,20,0,0]
+  TR BUILDING_HZ_YERBA_MILL RENAISSANCE c53: YieldModifiers=[0,5]
+  TR BUILDING_HZ_ULTRAMARINE_GRINDER RENAISSANCE c51: CommerceModifiers=[0,0,2]
+  TR BUILDING_HZ_OPAL_CUTTERS CLASSICAL c33: CommerceModifiers=[2]
+  TR BUILDING_HZ_MICA_SPLITTING_WORKS INDUSTRIAL c67: YieldModifiers=[0,5]
+
+=== WORLD WONDERS: crude value score vs the best NEW ordinary building of the same thread and the best live ordinary within 2 columns
+  TL     ANCI PARACAS_MANTLES                            c25  score   10.4 | best own ordinary    3.5 SPINNERS_WORKSHOP | live ordinary median 4.5 p90 11.0  below live ordinary p90
+  TL     MEDI YPRES_CLOTH_HALL                           c45  score   16.6 | best own ordinary    6.0 FULLING_MILL | live ordinary median 4.9 p90 11.5  
+  TL     INDU CROIX_ROUSSE                               c63  score   19.6 | best own ordinary    9.6 DYESTUFFS_LABORATORY | live ordinary median 7.5 p90 21.5  below live ordinary p90
+  TL     INDU GREENFORD_DYE_WORKS                        c65  score   25.0 | best own ordinary    9.6 DYESTUFFS_LABORATORY | live ordinary median 6.4 p90 18.5  
+  TH     ANCI MONTE_TESTACCIO                            c24  score   21.6 | best own ordinary    8.5 CREAMERY | live ordinary median 3.6 p90 8.0  
+  TH     MEDI KOLOSSI_SUGAR_WORKS                        c49  score   15.6 | best own ordinary    7.0 CHOCOLATE_HOUSE | live ordinary median 4.5 p90 11.0  
+  TH     RENA CAFE_PROCOPE                               c53  score   13.8 | best own ordinary    7.0 CHOCOLATE_HOUSE | live ordinary median 5.4 p90 15.9  below live ordinary p90
+  TH     ATOM RUNGIS_MARKET                              c72  score   43.0 | best own ordinary   12.0 FROZEN_FOOD_PLANT | live ordinary median 8.5 p90 25.6  
+  TN     MEDI LIBER_ABACI                                c42  score   21.6 | best own ordinary    4.7 ABACUS_SCHOOL | live ordinary median 5.5 p90 12.5  
+  TN     RENA NAPIERS_BONES                              c55  score   19.0 | best own ordinary   10.3 COMPUTING_OFFICE | live ordinary median 8.0 p90 18.6  
+  TN     RENA PASCALINE                                  c55  score   17.4 | best own ordinary   10.3 COMPUTING_OFFICE | live ordinary median 8.0 p90 18.6  below live ordinary p90
+  TN     INDU DIFFERENCE_ENGINE                          c70  score   25.4 | best own ordinary   14.0 CALCULATING_MACHINE_WORKS | live ordinary median 9.0 p90 25.1  
+  TC     ANCI TAPUTAPUATEA                               c23  score   13.8 | best own ordinary    1.4 WAYFINDERS_LODGE | live ordinary median 3.5 p90 9.0  
+  TC     CLAS TABULA_PEUTINGERIANA                       c36  score    9.4 | best own ordinary    3.0 MANSIO | live ordinary median 6.0 p90 10.5  below live ordinary p90
+  TC     RENA CASA_DE_CONTRATACION                       c52  score   14.0 | best own ordinary    3.4 CHART_HOUSE | live ordinary median 5.5 p90 14.0  
+  TC     RENA STRUVE_GEODETIC_ARC                        c59  score   16.0 | best own ordinary    2.6 TRIGONOMETRICAL_SURVEY_OFFICE | live ordinary median 5.0 p90 35.9  below live ordinary p90
+  TK     RENA STRASBOURG_ASTRONOMICAL_CLOCK              c55  score   12.0 | best own ordinary    5.1 CLOCKMAKERS_WORKSHOP | live ordinary median 8.0 p90 18.6  below live ordinary p90
+  TK     ANCI CTESIBIUS_WATER_CLOCK                      c31  score    9.1 | best own ordinary    3.5 WATER_MASTERS_CLOCK | live ordinary median 3.5 p90 8.0  
+  TK     INDU ROYAL_OBSERVATORY_GREENWICH                c68  score   20.8 | best own ordinary    3.6 TIME_SERVICE_OFFICE | live ordinary median 6.5 p90 27.5  below live ordinary p90
+  TK     ATOM TEDDINGTON_CAESIUM_CLOCK                   c79  score   20.4 | best own ordinary    8.5 RADIO_TIME_STATION | live ordinary median 13.0 p90 32.5  below live ordinary p90
+  TQ     CLAS BERENIKE                                   c36  score   15.6 | best own ordinary    2.5 SPICE_EMPORIUM | live ordinary median 6.0 p90 10.5  
+  TQ     RENA RIBEIRA_DAS_NAUS                           c51  score    6.0 | best own ordinary    5.0 ROPEWALK | live ordinary median 4.5 p90 11.5  below live ordinary p90
+  TQ     INDU OCEANOGRAPHIC_MUSEUM_MONACO                c63  score   24.2 | best own ordinary    3.1 FISHERIES_LABORATORY | live ordinary median 7.5 p90 21.5  
+  TQ     ATOM PORT_OF_ROTTERDAM                          c76  score   34.0 | best own ordinary   12.0 CONTAINER_TERMINAL | live ordinary median 4.9 p90 26.0  
+  TM     ANCI EDWIN_SMITH_PAPYRUS                        c27  score    7.2 | best own ordinary    2.5 IATREION | live ordinary median 5.0 p90 12.0  below live ordinary p90
+  TM     MEDI MANSURI_BIMARISTAN                         c45  score   49.8 | best own ordinary    8.5 INFIRMARY | live ordinary median 4.9 p90 11.5  
+  TM     INDU PASTEUR_INSTITUTE                          c64  score   38.6 | best own ordinary    7.0 VACCINATION_STATION | live ordinary median 7.0 p90 23.6  
+  TM     INDU ETHER_DOME                                 c65  score   12.8 | best own ordinary    7.0 VACCINATION_STATION | live ordinary median 6.4 p90 18.5  below live ordinary p90
+  TM     INDU RADIUM_INSTITUTE                           c68  score   15.6 | best own ordinary    5.5 RADIOLOGY_CLINIC | live ordinary median 6.5 p90 27.5  below live ordinary p90
+  TM     ATOM GROOTE_SCHUUR_HOSPITAL                     c80  score   27.7 | best own ordinary    1.5 TRANSPLANT_CENTER | live ordinary median 10.0 p90 24.8  
+  TS     MEDI MAGNUS_LIBER_ORGANI                        c46  score   11.8 | best own ordinary    4.3 CHOIR_SCHOOL | live ordinary median 5.0 p90 11.5  
+  TS     RENA TEATRO_SAN_CASSIANO                        c52  score   14.6 | best own ordinary    8.4 COURT_THEATRE | live ordinary median 5.5 p90 14.0  
+  TS     ATOM PRESERVATION_HALL                          c72  score   21.0 | best own ordinary   11.5 SWING_BALLROOM | live ordinary median 8.5 p90 25.6  below live ordinary p90
+  TS     ATOM SUN_STUDIO                                 c76  score   18.1 | best own ordinary   11.5 SWING_BALLROOM | live ordinary median 4.9 p90 26.0  below live ordinary p90
+  TS     ATOM COLOGNE_ELECTRONIC_STUDIO                  c84  score   29.2 | best own ordinary   14.1 DISCOTHEQUE | live ordinary median 5.2 p90 23.8  
+  TJ     ANCI TREATY_OF_KADESH                           c31  score    6.6 | best own ordinary    3.0 TREATY_ARCHIVE | live ordinary median 3.5 p90 8.0  below live ordinary p90
+  TJ     CLAS TWELVE_TABLES                              c38  score   11.6 | best own ordinary    2.2 CITIZEN_REGISTRY | live ordinary median 6.0 p90 10.5  
+  TJ     MEDI WESTMINSTER_HALL                           c44  score   12.8 | best own ordinary    4.5 CORONERS_OFFICE | live ordinary median 4.5 p90 11.5  
+  TJ     RENA MUNSTER_HALL_OF_PEACE                      c55  score   13.3 | best own ordinary    3.0 PRIZE_COURT | live ordinary median 8.0 p90 18.6  below live ordinary p90
+  TJ     INDU PEACE_PALACE                               c68  score   11.7 | best own ordinary    2.5 JUDGE_ADVOCATES_OFFICE | live ordinary median 6.5 p90 27.5  below live ordinary p90
+  TP     ANCI SULTAN_HAN                                 c25  score    7.6 | best own ordinary    1.4 CARAVANSERAI | live ordinary median 4.5 p90 11.0  below live ordinary p90
+  TP     MEDI MEDICI_BANK                                c47  score    7.6 | best own ordinary    3.0 HAWALA_OFFICE | live ordinary median 5.0 p90 12.5  below live ordinary p90
+  TP     RENA PALAZZO_SAN_GIORGIO                        c51  score    6.6 | best own ordinary    5.8 CLEARING_HOUSE | live ordinary median 4.5 p90 11.5  below live ordinary p90
+  TP     RENA BANK_OF_ENGLAND                            c55  score   18.6 | best own ordinary    5.8 CLEARING_HOUSE | live ordinary median 8.0 p90 18.6  
+  TP     INDU PICCADILLY_LIGHTS                          c64  score   17.6 | best own ordinary    5.6 DISPLAY_WINDOWS | live ordinary median 7.0 p90 23.6  below live ordinary p90
+  TA     ANCI CLOACA_MAXIMA                              c27  score   15.1 | best own ordinary    4.9 PLASTERERS_WORKSHOP | live ordinary median 5.0 p90 12.0  
+  TA     CLAS QANAT_OF_GONABAD                           c36  score   11.6 | best own ordinary    6.7 STEPWELL | live ordinary median 6.0 p90 10.5  
+  TA     RENA CANAL_DU_MIDI                              c55  score   27.3 | best own ordinary   10.0 CANAL_BASIN | live ordinary median 8.0 p90 18.6  
+  TA     INDU HOME_INSURANCE_BUILDING                    c66  score   16.0 | best own ordinary    3.0 GRAIN_ELEVATOR | live ordinary median 6.5 p90 25.0  below live ordinary p90
+  TA     ATOM TORRE_LATINOAMERICANA                      c81  score   30.6 | best own ordinary    2.8 SHAKE_TABLE_LABORATORY | live ordinary median 11.5 p90 25.0  
+  TF     ANCI IFUGAO_RICE_TERRACES                       c27  score    5.1 | best own ordinary    0.0 QOLLQA_STOREHOUSES | live ordinary median 5.0 p90 12.0  below live ordinary p90
+  TF     RENA HOLKHAM_HALL                               c59  score   17.8 | best own ordinary    6.4 AGRICULTURAL_SHOW_GROUND | live ordinary median 5.0 p90 35.9  below live ordinary p90
+  TF     INDU ROTHAMSTED_EXPERIMENTAL_STATION            c65  score   17.6 | best own ordinary    9.0 SOIL_ANALYSIS_LABORATORY | live ordinary median 6.4 p90 18.5  below live ordinary p90
+  TF     ATOM INTERNATIONAL_RICE_RESEARCH_INSTITUTE      c78  score   36.0 | best own ordinary   10.0 TUBE_WELL_STATION | live ordinary median 11.0 p90 24.8  
+  TG     ANCI JINGDEZHEN_KILNS                           c25  score   16.8 | best own ordinary    6.0 FAIENCE_WORKSHOP | live ordinary median 4.5 p90 11.0  
+  TG     MEDI IRON_LION_OF_CANGZHOU                      c43  score   13.8 | best own ordinary    3.0 FINERY_FORGE | live ordinary median 4.5 p90 11.0  
+  TG     RENA IRON_BRIDGE                                c59  score   10.2 | best own ordinary   -2.8 COKE_OVENS | live ordinary median 5.0 p90 35.9  below live ordinary p90
+  TG     INFO BAYAN_OBO                                  c87  score   36.0 | best own ordinary   10.0 RARE_EARTH_SEPARATION_PLANT | live ordinary median 9.0 p90 35.8  
+  TW     CLAS ST_CATHERINES_LIBRARY                      c36  score   15.6 | best own ordinary    3.8 BINDERY | live ordinary median 6.0 p90 10.5  
+  TW     MEDI TRIPITAKA_KOREANA                          c47  score   17.0 | best own ordinary    5.0 BLOCK_PRINTING_HOUSE | live ordinary median 5.0 p90 12.5  
+  TW     ANCI EANNA_ARCHIVE                              c25  score   16.6 | best own ordinary    2.6 SEALED_STOREHOUSE | live ordinary median 4.5 p90 11.0  
+  TW     RENA CHAPPE_TELEGRAPH_LINE                      c60  score    6.6 | best own ordinary    3.0 SEMAPHORE_TOWER | live ordinary median 5.0 p90 35.9  below live ordinary p90
+  TW     ATOM ARPANET                                    c81  score   62.0 | best own ordinary    9.0 PACKET_EXCHANGE | live ordinary median 11.5 p90 25.0  
+  TU     ANCI EDUBBA_OF_NIPPUR                           c30  score   16.4 | best own ordinary    4.8 TABLET_ARCHIVE | live ordinary median 3.7 p90 7.0  
+  TU     CLAS JIXIA_ACADEMY                              c36  score   18.6 | best own ordinary    9.7 STOA | live ordinary median 6.0 p90 10.5  
+  TU     MEDI NALANDA_MAHAVIHARA                         c45  score   30.0 | best own ordinary    6.5 MONASTERY_SCHOOL | live ordinary median 4.9 p90 11.5  
+  TU     INDU HUMBOLDT_UNIVERSITY                        c62  score   27.6 | best own ordinary   11.0 TEACHING_LABORATORY | live ordinary median 7.0 p90 21.5  
+  TU     ATOM BERKELEY_RADIATION_LABORATORY              c75  score   28.9 | best own ordinary   15.0 SCIENCE_PARK | live ordinary median 4.0 p90 27.1  
+  TU     INFO OPEN_ENCYCLOPEDIA                          c90  score   39.5 | best own ordinary   17.0 PREPRINT_SERVER | live ordinary median 10.0 p90 32.5  
+  TB     CLAS ARISTOTLES_LAGOON                          c38  score   10.0 | best own ordinary    4.9 ROOT_CUTTERS_GARDEN | live ordinary median 6.0 p90 10.5  below live ordinary p90
+  TB     RENA BOTANICAL_GARDEN_OF_PADUA                  c53  score   20.1 | best own ordinary    8.5 HERBARIUM | live ordinary median 5.4 p90 15.9  
+  TB     RENA VOYAGE_OF_THE_BEAGLE                       c59  score   19.1 | best own ordinary    2.5 ACCLIMATIZATION_GARDEN | live ordinary median 5.0 p90 35.9  below live ordinary p90
+  TB     ATOM LAMONT_GEOLOGICAL_OBSERVATORY              c81  score   37.4 | best own ordinary    7.5 SEISMOGRAPH_STATION | live ordinary median 11.5 p90 25.0  
+  TB     INFO RED_LIST                                   c87  score   29.5 | best own ordinary    5.6 WILDLIFE_CORRIDOR | live ordinary median 9.0 p90 35.8  below live ordinary p90
+  TE     RENA DUDLEY_CASTLE_ENGINE                       c58  score   17.9 | best own ordinary    2.5 ENGINE_HOUSE | live ordinary median 5.0 p90 49.5  below live ordinary p90
+  TE     INDU ROYAL_INSTITUTION                          c63  score   19.4 | best own ordinary   11.8 DYNAMO_WORKS | live ordinary median 7.5 p90 21.5  below live ordinary p90
+  TE     INDU ADAMS_POWER_PLANT                          c68  score   28.6 | best own ordinary   11.8 DYNAMO_WORKS | live ordinary median 6.5 p90 27.5  
+  TE     INFO DINORWIG_POWER_STATION                     c92  score   85.0 | best own ordinary   12.5 BATTERY_STORAGE_FARM | live ordinary median 16.0 p90 56.5  
+  TO     NANO SELENOPOLIS                                c101 score  186.5 | best own ordinary   44.5 SABATIER_PROPELLANT_PLANT | live ordinary median 32.5 p90 390.6  below live ordinary p90
+  TO     NANO TRANQUILLITY_HELIUM_WORKS                  c104 score   72.0 | best own ordinary   52.5 TETHER_MOMENTUM_BANK | live ordinary median 36.6 p90 300.0  below live ordinary p90
+  TO     TRAN WHIPPLE_ICE_HARBOR                         c117 score  246.0 | best own ordinary   17.0 COMETARY_NITROGEN_STILL | live ordinary median 70.0 p90 622.5  below live ordinary p90
+  TD     TRAN ENCELADUS_ABYSSAL_OBSERVATORY              c111 score   94.5 | best own ordinary   41.0 CRYOBOT_HANGAR | live ordinary median 56.0 p90 337.5  below live ordinary p90
+  TD     TRAN VERNADSKY_BIOSPHERE                        c117 score  191.5 | best own ordinary  108.0 SEED_FACTORY | live ordinary median 70.0 p90 622.5  below live ordinary p90
+  TD     TRAN UNIVERSAL_CONSTRUCTOR                      c121 score  184.5 | best own ordinary  167.5 STATITE_DAYLIGHT_ARRAY | live ordinary median 75.0 p90 327.0  below live ordinary p90
+  TD     GALA STATITE_POWER_CONSTELLATION                c125 score  103.5 | best own ordinary  167.5 STATITE_DAYLIGHT_ARRAY | live ordinary median 139.0 p90 665.0  WEAKER THAN OWN ORDINARY
+  TD     GALA VENUS_SUNSHADE                             c126 score  266.0 | best own ordinary  167.5 STATITE_DAYLIGHT_ARRAY | live ordinary median 108.0 p90 665.0  below live ordinary p90
+  TR     ANCI SAR_I_SANG_LAPIS_MINES                     c25  score   10.4 | best own ordinary    3.0 SANDALWOOD_CARVERS | live ordinary median 4.5 p90 11.0  below live ordinary p90
+  TR     INDU CHINCHA_GUANO_WORKS                        c65  score   19.0 | best own ordinary    7.0 CELLULOID_WORKS | live ordinary median 6.4 p90 18.5  
+
+=== WORLD WONDERS vs LIVE WORLD WONDERS within 3 columns (same crude score; Earth vs space kept apart)
+  TP     MEDICI_BANK                                c47  score    7.6  percentile among 36 live WW:   2%  (live median 15.3, p75 20.7)
+  TF     IFUGAO_RICE_TERRACES                       c27  score    5.1  percentile among 38 live WW:  10%  (live median 12.9, p75 17.0)
+  TQ     RIBEIRA_DAS_NAUS                           c51  score    6.0  percentile among 43 live WW:  11%  (live median 13.2, p75 19.2)
+  TP     PALAZZO_SAN_GIORGIO                        c51  score    6.6  percentile among 43 live WW:  11%  (live median 13.2, p75 19.2)
+  TM     EDWIN_SMITH_PAPYRUS                        c27  score    7.2  percentile among 38 live WW:  13%  (live median 12.9, p75 17.0)
+  TB     ARISTOTLES_LAGOON                          c38  score   10.0  percentile among 47 live WW:  17%  (live median 15.0, p75 18.6)
+  TP     SULTAN_HAN                                 c25  score    7.6  percentile among 35 live WW:  17%  (live median 12.5, p75 17.0)
+  TG     IRON_BRIDGE                                c59  score   10.2  percentile among 32 live WW:  21%  (live median 14.5, p75 24.6)
+  TW     CHAPPE_TELEGRAPH_LINE                      c60  score    6.6  percentile among 32 live WW:  21%  (live median 13.0, p75 23.0)
+  TS     MAGNUS_LIBER_ORGANI                        c46  score   11.8  percentile among 46 live WW:  26%  (live median 13.6, p75 20.1)
+  TC     TABULA_PEUTINGERIANA                       c36  score    9.4  percentile among 61 live WW:  27%  (live median 13.6, p75 17.8)
+  TJ     TWELVE_TABLES                              c38  score   11.6  percentile among 47 live WW:  29%  (live median 15.0, p75 18.6)
+  TJ     TREATY_OF_KADESH                           c31  score    6.6  percentile among 40 live WW:  30%  (live median 9.6, p75 15.3)
+  TD     STATITE_POWER_CONSTELLATION                c125 score  103.5  percentile among 30 live WW:  30%  (live median 182.5, p75 265.0)
+  TJ     PEACE_PALACE                               c68  score   11.7  percentile among 45 live WW:  33%  (live median 16.6, p75 31.6)
+  TL     PARACAS_MANTLES                            c25  score   10.4  percentile among 35 live WW:  34%  (live median 12.5, p75 17.0)
+  TR     SAR_I_SANG_LAPIS_MINES                     c25  score   10.4  percentile among 35 live WW:  34%  (live median 12.5, p75 17.0)
+  TK     STRASBOURG_ASTRONOMICAL_CLOCK              c55  score   12.0  percentile among 40 live WW:  37%  (live median 14.5, p75 25.6)
+  TD     ENCELADUS_ABYSSAL_OBSERVATORY              c111 score   94.5  percentile among 10 live WW:  40%  (live median 116.0, p75 148.0)
+  TL     CROIX_ROUSSE                               c63  score   19.6  percentile among 22 live WW:  40%  (live median 23.0, p75 31.6)
+  TE     ROYAL_INSTITUTION                          c63  score   19.4  percentile among 22 live WW:  40%  (live median 23.0, p75 31.6)
+  TA     QANAT_OF_GONABAD                           c36  score   11.6  percentile among 61 live WW:  42%  (live median 13.6, p75 17.8)
+  TO     TRANQUILLITY_HELIUM_WORKS                  c104 score   72.0  percentile among  7 live WW:  42%  (live median 84.0, p75 131.0)
+  TP     PICCADILLY_LIGHTS                          c64  score   17.6  percentile among 25 live WW:  44%  (live median 22.4, p75 31.6)
+  TM     ETHER_DOME                                 c65  score   12.8  percentile among 43 live WW:  44%  (live median 16.2, p75 32.2)
+  TK     TEDDINGTON_CAESIUM_CLOCK                   c79  score   20.4  percentile among 61 live WW:  44%  (live median 24.0, p75 45.3)
+  TM     RADIUM_INSTITUTE                           c68  score   15.6  percentile among 45 live WW:  44%  (live median 16.6, p75 31.6)
+  TA     HOME_INSURANCE_BUILDING                    c66  score   16.0  percentile among 44 live WW:  45%  (live median 19.8, p75 36.5)
+  TJ     WESTMINSTER_HALL                           c44  score   12.8  percentile among 41 live WW:  46%  (live median 12.9, p75 20.1)
+  TK     CTESIBIUS_WATER_CLOCK                      c31  score    9.1  percentile among 40 live WW:  47%  (live median 9.6, p75 15.3)
+  TS     SUN_STUDIO                                 c76  score   18.1  percentile among 61 live WW:  47%  (live median 19.6, p75 36.1)
+  TH     CAFE_PROCOPE                               c53  score   13.8  percentile among 37 live WW:  48%  (live median 15.0, p75 26.0)
+  TJ     MUNSTER_HALL_OF_PEACE                      c55  score   13.3  percentile among 40 live WW:  50%  (live median 14.5, p75 25.6)
+  TF     ROTHAMSTED_EXPERIMENTAL_STATION            c65  score   17.6  percentile among 43 live WW:  51%  (live median 16.2, p75 32.2)
+  TR     CHINCHA_GUANO_WORKS                        c65  score   19.0  percentile among 43 live WW:  51%  (live median 16.2, p75 32.2)
+  TM     GROOTE_SCHUUR_HOSPITAL                     c80  score   27.7  percentile among 58 live WW:  51%  (live median 26.0, p75 42.2)
+  TS     PRESERVATION_HALL                          c72  score   21.0  percentile among 41 live WW:  53%  (live median 17.6, p75 28.0)
+  TH     KOLOSSI_SUGAR_WORKS                        c49  score   15.6  percentile among 38 live WW:  55%  (live median 13.6, p75 20.7)
+  TC     CASA_DE_CONTRATACION                       c52  score   14.0  percentile among 36 live WW:  55%  (live median 13.0, p75 22.0)
+  TS     TEATRO_SAN_CASSIANO                        c52  score   14.6  percentile among 36 live WW:  55%  (live median 13.0, p75 22.0)
+  TS     COLOGNE_ELECTRONIC_STUDIO                  c84  score   29.2  percentile among 30 live WW:  56%  (live median 24.0, p75 37.0)
+  TA     TORRE_LATINOAMERICANA                      c81  score   30.6  percentile among 44 live WW:  56%  (live median 28.6, p75 41.0)
+  TG     IRON_LION_OF_CANGZHOU                      c43  score   13.8  percentile among 42 live WW:  57%  (live median 12.9, p75 20.1)
+  TD     VERNADSKY_BIOSPHERE                        c117 score  191.5  percentile among 14 live WW:  57%  (live median 129.0, p75 805.0)
+  TC     STRUVE_GEODETIC_ARC                        c59  score   16.0  percentile among 32 live WW:  59%  (live median 14.5, p75 24.6)
+  TB     RED_LIST                                   c87  score   29.5  percentile among 35 live WW:  60%  (live median 19.0, p75 33.0)
+  TQ     BERENIKE                                   c36  score   15.6  percentile among 61 live WW:  60%  (live median 13.6, p75 17.8)
+  TW     ST_CATHERINES_LIBRARY                      c36  score   15.6  percentile among 61 live WW:  60%  (live median 13.6, p75 17.8)
+  TW     TRIPITAKA_KOREANA                          c47  score   17.0  percentile among 36 live WW:  61%  (live median 15.3, p75 20.7)
+  TL     YPRES_CLOTH_HALL                           c45  score   16.6  percentile among 52 live WW:  61%  (live median 13.2, p75 20.2)
+  TK     ROYAL_OBSERVATORY_GREENWICH                c68  score   20.8  percentile among 45 live WW:  62%  (live median 16.6, p75 31.6)
+  TQ     OCEANOGRAPHIC_MUSEUM_MONACO                c63  score   24.2  percentile among 22 live WW:  63%  (live median 23.0, p75 31.6)
+  TO     WHIPPLE_ICE_HARBOR                         c117 score  246.0  percentile among 14 live WW:  64%  (live median 129.0, p75 805.0)
+  TE     DUDLEY_CASTLE_ENGINE                       c58  score   17.9  percentile among 31 live WW:  64%  (live median 14.5, p75 25.6)
+  TN     PASCALINE                                  c55  score   17.4  percentile among 40 live WW:  65%  (live median 14.5, p75 25.6)
+  TU     BERKELEY_RADIATION_LABORATORY              c75  score   28.9  percentile among 58 live WW:  65%  (live median 21.6, p75 37.0)
+  TF     HOLKHAM_HALL                               c59  score   17.8  percentile among 32 live WW:  65%  (live median 14.5, p75 24.6)
+  TA     CLOACA_MAXIMA                              c27  score   15.1  percentile among 38 live WW:  65%  (live median 12.9, p75 17.0)
+  TL     GREENFORD_DYE_WORKS                        c65  score   25.0  percentile among 43 live WW:  67%  (live median 16.2, p75 32.2)
+  TB     BOTANICAL_GARDEN_OF_PADUA                  c53  score   20.1  percentile among 37 live WW:  67%  (live median 15.0, p75 26.0)
+  TF     INTERNATIONAL_RICE_RESEARCH_INSTITUTE      c78  score   36.0  percentile among 63 live WW:  68%  (live median 24.0, p75 45.3)
+  TN     DIFFERENCE_ENGINE                          c70  score   25.4  percentile among 55 live WW:  69%  (live median 16.1, p75 28.0)
+  TN     NAPIERS_BONES                              c55  score   19.0  percentile among 40 live WW:  70%  (live median 14.5, p75 25.6)
+  TP     BANK_OF_ENGLAND                            c55  score   18.6  percentile among 40 live WW:  70%  (live median 14.5, p75 25.6)
+  TB     VOYAGE_OF_THE_BEAGLE                       c59  score   19.1  percentile among 32 live WW:  71%  (live median 14.5, p75 24.6)
+  TB     LAMONT_GEOLOGICAL_OBSERVATORY              c81  score   37.4  percentile among 44 live WW:  72%  (live median 28.6, p75 41.0)
+  TE     ADAMS_POWER_PLANT                          c68  score   28.6  percentile among 45 live WW:  73%  (live median 16.6, p75 31.6)
+  TQ     PORT_OF_ROTTERDAM                          c76  score   34.0  percentile among 61 live WW:  73%  (live median 19.6, p75 36.1)
+  TU     EDUBBA_OF_NIPPUR                           c30  score   16.4  percentile among 42 live WW:  73%  (live median 10.2, p75 16.8)
+  TG     JINGDEZHEN_KILNS                           c25  score   16.8  percentile among 35 live WW:  74%  (live median 12.5, p75 17.0)
+  TW     EANNA_ARCHIVE                              c25  score   16.6  percentile among 35 live WW:  74%  (live median 12.5, p75 17.0)
+  TD     UNIVERSAL_CONSTRUCTOR                      c121 score  184.5  percentile among 21 live WW:  76%  (live median 121.0, p75 165.0)
+  TU     JIXIA_ACADEMY                              c36  score   18.6  percentile among 61 live WW:  77%  (live median 13.6, p75 17.8)
+  TU     OPEN_ENCYCLOPEDIA                          c90  score   39.5  percentile among 38 live WW:  78%  (live median 29.0, p75 35.5)
+  TU     HUMBOLDT_UNIVERSITY                        c62  score   27.6  percentile among 26 live WW:  80%  (live median 15.0, p75 23.6)
+  TC     TAPUTAPUATEA                               c23  score   13.8  percentile among 27 live WW:  81%  (live median 10.7, p75 13.1)
+  TA     CANAL_DU_MIDI                              c55  score   27.3  percentile among 40 live WW:  82%  (live median 14.5, p75 25.6)
+  TN     LIBER_ABACI                                c42  score   21.6  percentile among 41 live WW:  82%  (live median 12.8, p75 17.7)
+  TD     VENUS_SUNSHADE                             c126 score  266.0  percentile among 24 live WW:  83%  (live median 207.5, p75 265.0)
+  TG     BAYAN_OBO                                  c87  score   36.0  percentile among 35 live WW:  85%  (live median 19.0, p75 33.0)
+  TU     NALANDA_MAHAVIHARA                         c45  score   30.0  percentile among 52 live WW:  86%  (live median 13.2, p75 20.2)
+  TH     RUNGIS_MARKET                              c72  score   43.0  percentile among 41 live WW:  87%  (live median 17.6, p75 28.0)
+  TM     PASTEUR_INSTITUTE                          c64  score   38.6  percentile among 25 live WW:  88%  (live median 22.4, p75 31.6)
+  TH     MONTE_TESTACCIO                            c24  score   21.6  percentile among 33 live WW:  90%  (live median 11.6, p75 15.8)
+  TE     DINORWIG_POWER_STATION                     c92  score   85.0  percentile among 30 live WW:  93%  (live median 23.5, p75 30.0)
+  TM     MANSURI_BIMARISTAN                         c45  score   49.8  percentile among 52 live WW:  94%  (live median 13.2, p75 20.2)
+  TW     ARPANET                                    c81  score   62.0  percentile among 44 live WW:  95%  (live median 28.6, p75 41.0)
+  TO     SELENOPOLIS                                c101 score  186.5  percentile among  3 live WW: 100%  (live median 38.0, p75 110.0)
+  median percentile of the new WW: 59%

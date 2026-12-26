@@ -1,0 +1,52 @@
+PASS A1 an idle city gets a building
+PASS A2 first step toward the Delta Assembler is the Epsilon Assembler
+PASS A3 Delta Assembler committed as the target
+PASS A4 on-screen message shows the whole path
+PASS A5 the Delta Assembler gets built
+PASS A6 every prerequisite is built before it, Nanotech (no tech) never
+PASS A7 target cleared once built
+PASS A8 no tech-blocked or resource-blocked building is ever queued
+PASS A9 the engine accepted every order (no forced or refused push)
+PASS B1 the Delta Assembler is never a target without its second tech
+PASS B2 the city still builds (growth first: the Granary leads)
+PASS C1 a city with a queued order is not touched
+PASS C2 an automated city is left alone between re-check turns
+PASS C3 on a re-check turn the governor takes it back, its building in FRONT of the engine's order
+PASS C4 the manual city is still not touched on a re-check turn
+PASS D1 nothing to build -> handed to the engine's automation
+PASS D2 a handed-back city returns to the governor when a building scores again
+PASS R1 an idle city is left idle (the game opens its build list)
+PASS R2 an automated city is not touched, no message is sent
+PASS R3 the pick is the first step toward the Delta Assembler, with two other first steps after it
+PASS R4 recommending does not queue anything
+PASS R5 three rows are drawn, counters advance
+PASS R6 the first row is a build button for the pick (name the interface's input handler understands)
+PASS R7 the row says what, how long and where it leads
+PASS R8 following the first row every time builds the whole path to the Delta Assembler
+PASS R9 asking again in the same idle moment (cached or not) gives the same rows
+PASS R10 the plan is forgotten once the target stands
+PASS R11 the governor itself never pushed an order
+PASS R12 a queued step is not offered again and the plan stays
+PASS R13 a clicked row is removed
+PASS R14 building something else drops the plan
+PASS R15 and the next recommendation starts fresh (same best pick again here)
+PASS R16 nothing to recommend: no rows, city stays manual
+PASS R17 a v2 plan (no step stored) is replaced by a fresh one
+PASS V1 small city, techs known: the Stone Tool Maker (5 hammers) is the pick, ahead of +1 food
+PASS V2 its row shows the hammers it really gives
+PASS V3 value = 5 hammers x 3 (city at 5 hammers) + 1 gold
+PASS V4 a +25% production building counts on the city's own hammers (5 x 25% = 1.25, x 3)
+PASS V5 without the techs it is 1 hammer and food leads again
+PASS V6 in a city with plenty of hammers each hammer counts once
+PASS X1 nothing closes while the order has not arrived
+PASS X2 once the city has production the city is deselected (panel gone), exactly once
+PASS X3 an order for a city that already builds something closes nothing
+PASS X4 with Shift held the panel stays
+PASS X5 in the city screen only the build panel closes
+PASS X6 a city screen opened as the pop-up is left altogether
+PASS X7 a refused order is forgotten
+PASS X8 a changed selection cancels the pending close
+PASS X9 EXIT_ON_CHOICE = False switches it off
+PASS L1 the log is written
+PASS L2 no error in the log
+RESULT: 0 checks failed of 51

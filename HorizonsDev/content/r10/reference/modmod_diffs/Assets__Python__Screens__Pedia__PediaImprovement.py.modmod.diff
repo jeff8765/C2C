@@ -1,0 +1,9 @@
+--- base/Assets/Python/Screens/Pedia/PediaImprovement.py
++++ pkg/Assets/Python/Screens/Pedia/PediaImprovement.py
+@@ -381,4 +381,6 @@
+ 		# Effects and History
+ 		szEffects = CyGameTextMgr().getImprovementHelp(iTheImprove, False)
++		if CvTheImproveInfo.isSecondaryLayer():
++			szEffects += "\n" + TRNSLTR.getText("TXT_KEY_PEDIA_COMPLEMENTARY_IMPROVEMENT", ())
+ 		i = szEffects.find("\n") + 1
+ 		if not i:

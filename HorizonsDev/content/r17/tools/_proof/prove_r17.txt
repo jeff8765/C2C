@@ -1,0 +1,52 @@
+== make probe (rc 0)
+clean probe C:\Users\jeffr\Downloads\Caveman2Cosmos\HorizonsDev\content\r17\staging\_probe\ZZ (3 buildings); faulted copy C:\Users\jeffr\Downloads\Caveman2Cosmos\HorizonsDev\content\r17\tools\_proof\stage\_probe\ZZ (21 buildings); proof plan C:\Users\jeffr\Downloads\Caveman2Cosmos\HorizonsDev\content\r17\tools\_proof\plan_zz.tsv
+== validate clean probe (rc 0): ERRORS: 0  WARNINGS: 0
+== cost check clean probe (rc 0)
+ok    BUILDING_HZ_ZZ_CANDLE_HALL                   WW  TECH_CANDLE_MAKING           col 28   cost_col 27   iCost 1008   house 1008   | value 16.4 >= 12.5 (World Wonder: 12.45 x 1008 / 1000)
+ok    BUILDING_HZ_ZZ_KNAPPING_FLOOR                REG TECH_TRAILS                  col 3    cost_col 3    iCost 20     house 20    
+ok    BUILDING_HZ_ZZ_THINKERS_SEAT                 NW  TECH_PHILOSOPHY              col 41   cost_col 37   iCost 504    house 504   
+3 building(s), 0 project(s) in C:\Users\jeffr\Downloads\Caveman2Cosmos\HorizonsDev\content\r17\staging\_probe\ZZ; 0 PRICE / WEAK line(s)
+== value clean probe (rc 0)
+== ZZ: 3 building(s)
+Type                                           cls era  col  iCost   v/turn  per1000  peers p25/med/p75/p95 (WW 1.6x)  pct prod flags
+BUILDING_HZ_ZZ_KNAPPING_FLOOR                  REG PRE    3     20     1.32    66.00  20.7/49.5/92.7/214.0             63 yes  ok
+BUILDING_HZ_ZZ_CANDLE_HALL                     WW  ANC   28   1008    16.45    16.32  9.3/14.7/23.7/62.1 (23.5)        52 yes  ok
+BUILDING_HZ_ZZ_THINKERS_SEAT                   NW  CLA   41    504    10.90    21.63  11.4/21.0/24.4/66.6              60 no   ok
+   ZZ: REG 1, NW 1, WW 1 (wonders 2 of 3); production 1 of 1 ordinary = 1.00
+VALUE: 3 buildings, 0 flagged, production share 1.00
+== validate faulted copy (rc 1): ERRORS: 36  WARNINGS: 3
+  F1 KIND zDepend merge            caught: ERROR [BUILDING_BAKERY] R17-KIND a zDepend_ merge file: round 17 restates no live entry (new Types only, decision 2)
+  F1 KIND unit                     caught: ERROR [UNIT_HZ_ZZ_PROBE] R17-KIND a units in batch ZZ (group "probe"): round 17 stages BuildingInfo, BuildingArtInfo and GameText only
+  F1 KIND Python file              caught: ERROR R17-KIND a Python file outside _work: round 17 has no Python - generators belong in _work
+  F2 HOME off plan                 caught: ERROR [BUILDING_HZ_ZZ_OFFPLAN] R17-HOME <PrereqTech>TECH_AGRICULTURE is no plan technology of batch ZZ (not in thin_techs_r17.tsv)
+  F3 HOME later TechTypes          caught: ERROR [BUILDING_HZ_ZZ_LATE_TT] R17-HOME <TechTypes>TECH_BREAD_MAKING is at live column 21, not earlier than the PrereqTech TECH_LANGUAGE (column 1): t
+  F4 HOME bGlobal                  caught: ERROR [BUILDING_HZ_ZZ_GLOBAL_TT] R17-HOME <TechTypes> names TECH_CONFUCIANISM, a bGlobal technology: only one team in the world can ever have it
+  F5 GENERAL religion              caught: ERROR [BUILDING_HZ_ZZ_FAITH] R17-GENERAL <PrereqReligion>RELIGION_BUDDHISM: no religion / corporation / civic gate (decision 4.6)
+  F6 GENERAL culture unit          caught: ERROR [BUILDING_HZ_ZZ_CULTURE_ZETA] R17-GENERAL a culture-unit building (_CULTURE_ in the Type): not general (decision 1)
+  F7 GENERAL bonus not tradeable   caught: ERROR [BUILDING_HZ_ZZ_OIL_GATE] R17-GENERAL <Bonus>BONUS_OIL: tradeable only from TECH_REFINING (column 85), after the building's column 28 (decision 
+  F8 GENERAL map category          caught: ERROR [BUILDING_HZ_ZZ_NO_MAP] R17-GENERAL <MapCategoryTypes> (none = every map, space too): an Earth batch names MAPCATEGORY_EARTH alone (decision 4.6
+  F9 LIFE                          caught: ERROR [BUILDING_HZ_ZZ_SHORT_LIFE] R17-LIFE <ObsoleteTech>TECH_SCRAPING at live column 6: only 5 column(s) after the building's column 1 (decision 4.7:
+  F10 ASCII                        caught: ERROR R17-ASCII 2 non-ASCII bytes, the first in line 29
+  F11 EVERY                        caught: ERROR [BUILDING_HZ_ZZ_EVERY] R17-EVERY <GlobalBuildingExtraCommerces>: a "+N from every X" bonus doubles on a recalculation - use CommerceChanges / Gl
+  F12 price                        caught: ERROR [BUILDING_HZ_ZZ_PRICE] iCost 170 breaks the mod cost table: TECH_CANDLE_MAKING has cost column 27 -> base 168 x1 = 168
+  F12 colon                        caught: ERROR [BUILDING_HZ_ZZ_PRICE] R13-COLON <Description>TXT_KEY_BUILDING_HZ_ZZ_PRICE reads "Zeta: Price": the game shows only "Zeta" (use a dash)
+  F13 PREFIX art tag               caught: ERROR [BUILDING_HZ_ZZ_ARTTAG] R17-PREFIX <ArtDefineTag>ART_DEF_BUILDING_HZ_ZZ_OTHER: must be ART_DEF_BUILDING_HZ_ZZ_ARTTAG
+  F14 PREFIX Type                  caught: ERROR [BUILDING_ZZ_NOPREFIX] R17-PREFIX a new round-17 building Type without BUILDING_HZ_
+  F15 HOME disabled                caught: ERROR [BUILDING_HZ_ZZ_DISABLED_TT] R17-HOME <TechTypes>TECH_INTERSTELLAR_TRAVEL is a DISABLED technology: nobody can research it - dead content
+  F16 NEED cap                     caught: ERROR [ZZ] R17-NEED batch ZZ holds 21 buildings: the plan needs 3, at most 3 (need + 15 %, decision 4.1)
+  F16 NEED row over                caught: WARN  [TECH_CANDLE_MAKING] R17-NEED plan row TECH_CANDLE_MAKING: 15 buildings staged for need 1 (one more is allowed only for a true World Wonder, dec
+  F16 MIX                          caught: WARN  [ZZ] R17-MIX 4 of 21 items are wonders: at least a quarter (decision 4.3)
+== value faulted copy (rc 1): VALUE: 21 buildings, 18 flagged, production share 0.19
+  V1 OVERPOWERED                   caught: BUILDING_HZ_ZZ_HUGE                            REG ANC   28    168    44.00   261.90  9.4/20.0/32.5/79.0              100 yes  OVERPOWERED,ABOVE-P75
+  V1 ABOVE-P75                     caught: BUILDING_HZ_ZZ_HUGE                            REG ANC   28    168    44.00   261.90  9.4/20.0/32.5/79.0              100 yes  OVERPOWERED,ABOVE-P75
+  V2 ABOVE-1.6                     caught: BUILDING_HZ_ZZ_BIG_WONDER                      WW  ANC   28   1008    66.00    65.48  9.3/14.7/23.7/62.1 (23.5)        98 yes  OVERPOWERED,ABOVE-1.6
+  V3 NEAR-DUPLICATE                caught: BUILDING_HZ_ZZ_TWIN_SEAT                       NW  CLA   41    504    10.90    21.63  11.4/21.0/24.4/66.6              60 no   NEAR-DUPLICATE   [near-
+  V4 DOMINATED                     caught: BUILDING_HZ_ZZ_PLAIN                           REG ANC   28    168     1.10     6.55  9.4/20.0/32.5/79.0               20 yes  FOR-SHOW,BELOW-MEDIAN,D
+  V5 NET-NEGATIVE                  caught: BUILDING_HZ_ZZ_SMOKE                           REG ANC   28    168    -3.50   -20.83  9.4/20.0/32.5/79.0                4 no   NET-NEGATIVE,FOR-SHOW,B
+  V6 FOR-SHOW                      caught: BUILDING_HZ_ZZ_PRICE                           REG ANC   28    170     0.00     0.00  9.4/20.0/32.5/79.0                8 no   FOR-SHOW,BELOW-MEDIAN
+  V6 BELOW-MEDIAN                  caught: BUILDING_HZ_ZZ_PRICE                           REG ANC   28    170     0.00     0.00  9.4/20.0/32.5/79.0                8 no   FOR-SHOW,BELOW-MEDIAN
+  V7 SHORT-LIVED                   caught: BUILDING_HZ_ZZ_SHORT_LIFE                      REG PRE    1     10     0.00     0.00  20.7/49.5/92.7/214.0              6 no   FOR-SHOW,SHORT-LIVED(5)
+== names: claim ok, clash for another batch ok, live name clash ok, release ok, no ZZ claim left ok, no FP claim made ok
+== value_r17 --proof ZL: ZL proof: 39 buildings scored; value per turn equal (within 0.01) for 39; value per 1,000 and percentile equal for 39; audit flags equal for 39
+== probe folders and proof plan deleted: True
+PROOF: PASS

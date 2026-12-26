@@ -1,0 +1,924 @@
+TL REG SPINNERS_WORKSHOP "Spinners' Workshop" HZ_SPINNING c21 cost 125
+   E: YieldChanges=[0,1]; CommerceChanges=[1]; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=WOOL CommercePercents=[100]} BonusCommercePercentChange={BonusType=FLAX CommercePercents=[100]} BonusCommercePercentChange={BonusType=HEMP CommercePercents=[100]} BonusCommercePercentChange={BonusType=COTTON CommercePercents=[100]}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_SPINNING; PrereqBonuses=[WOOL,FLAX,HEMP,COTTON,HEMP_FIBERS,COTTON_FIBERS]; ObsoleteTech=RAPID_PROTOTYPING
+TL REG DYEHOUSE "Dyehouse" HZ_DYEING c25 cost 153
+   E: iHealth=-1; CommerceChanges=[2,0,1]; BonusHappinessChanges={BonusHappinessChange={BonusType=CLOTHING iHappinessChange=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_DYEING; Bonus=DYE; PrereqBonuses=[CLOTH,WOOL,SILK_FIBERS]; ObsoleteTech=RAPID_PROTOTYPING
+TL WW PARACAS_MANTLES "Paracas Mantles" HZ_DYEING c25 cost 918
+   E: CommerceChanges=[0,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_DYEHOUSE CommerceChanges=[0,0,1]}}; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_DYEING; iPrereqPopulation=4; PrereqInCityBuildings=[HZ_DYEHOUSE]
+TL REG CLOTHIERS_HOUSE "Clothier's House" HZ_SPINNING_WHEEL c45 cost 332
+   E: CommerceChanges=[3]; SpecialistCounts={SpecialistCount={SpecialistType=MERCHANT iSpecialistCount=1}}; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=WOOL CommercePercents=[100]} BonusCommercePercentChange={BonusType=CLOTH CommercePercents=[100]}}
+   R: maps=[EARTH]; PrereqTech=HZ_SPINNING_WHEEL; PrereqBonuses=[WOOL,CLOTH]; PrereqOrBuildings=[TRADING_POST,SHOPPING_DISTRICT]; ObsoleteTech=ASSEMBLY_LINE
+TL REG FULLING_MILL "Fulling Mill" HZ_SPINNING_WHEEL c45 cost 332
+   E: YieldChanges=[0,2]; CommerceChanges=[1]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_SPINNING_WHEEL; bRiver=1; PrereqBonuses=[WOOL,CLOTH]; ObsoleteTech=ASSEMBLY_LINE
+TL WW YPRES_CLOTH_HALL "Ypres Cloth Hall" HZ_SPINNING_WHEEL c45 cost 1992
+   E: iTradeRoutes=2; CommerceChanges=[4,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_SPINNING_WHEEL; iPrereqPopulation=8; PrereqInCityBuildings=[HZ_CLOTHIERS_HOUSE]
+TL REG JACQUARD_WEAVING_SHED "Jacquard Weaving Shed" HZ_JACQUARD_LOOM c63 cost 655
+   E: CommerceChanges=[3,0,2]; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=SILK_FIBERS CommercePercents=[200]}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_JACQUARD_LOOM; PrereqBonuses=[WOOL,FLAX_FIBERS,HEMP_FIBERS,COTTON_FIBERS,SILK_FIBERS]; PrereqOrBuildings=[WEAVER,FACTORY_CLOTH,TEXTILE_MANUFACTURING_DISTRICT]
+TL REG PATTERN_CARD_STUDIO "Pattern Card Studio" HZ_JACQUARD_LOOM c63 cost 655
+   E: CommerceChanges=[0,3,1]; SpecialistCounts={SpecialistCount={SpecialistType=ARTIST iSpecialistCount=1}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=5}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_JACQUARD_LOOM; Bonus=PAPER; PrereqInCityBuildings=[HZ_JACQUARD_WEAVING_SHED]
+TL WW CROIX_ROUSSE "Croix-Rousse Silk Quarter" HZ_JACQUARD_LOOM c63 cost 3930
+   E: CommerceChanges=[6,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=ARTIST iFreeSpecialistCount=2}}; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=SILK_FIBERS CommercePercents=[500]}}; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_JACQUARD_LOOM; iPrereqPopulation=10; PrereqBonuses=[SILK_FIBERS,SILK]; PrereqInCityBuildings=[HZ_JACQUARD_WEAVING_SHED]
+TL REG DYESTUFFS_LABORATORY "Dyestuffs Laboratory" HZ_SYNTHETIC_DYES c65 cost 710
+   E: iHealth=-1; CommerceChanges=[2,6]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; TechCommerceChanges={TechCommerceChange={TechType=ANTIBIOTICS CommercePercents=[0,300]}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=10}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=3} PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_SYNTHETIC_DYES; Bonus=CHEMICALS; PrereqBonuses=[COAL,PETROLEUM_PRODUCTS]
+TL WW GREENFORD_DYE_WORKS "Greenford Dye Works" HZ_SYNTHETIC_DYES c65 cost 4260
+   E: CommerceChanges=[5,5,2]; CommerceChangeDoubleTimes=[0,0,1000]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=DYE iNumFreeBonuses=2}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_DYESTUFFS_LABORATORY CommerceChanges=[0,2]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_SYNTHETIC_DYES; iPrereqPopulation=8; Bonus=CHEMICALS; PrereqInCityBuildings=[HZ_DYESTUFFS_LABORATORY]
+TL NW TEXTILE_INSTITUTE "The Textile Institute" HZ_SYNTHETIC_DYES c65 cost 1420
+   E: CommerceChanges=[0,3]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_SPINNERS_WORKSHOP CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=HZ_DYEHOUSE CommerceChanges=[1,0,1]} BuildingExtraCommerce={BuildingType=HZ_JACQUARD_WEAVING_SHED CommerceChanges=[2,0,1]}}; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_SYNTHETIC_DYES; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_DYEHOUSE iNumBuildingNeeded=3} PrereqBuilding={BuildingType=HZ_JACQUARD_WEAVING_SHED iNumBuildingNeeded=2}}
+TL REG POLYESTER_PLANT "Polyester Plant" HZ_SYNTHETIC_FIBERS c79 cost 1280
+   E: iHealth=-1; CommerceChanges=[3]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=CLOTH iNumFreeBonuses=1}}; BonusHappinessChanges={BonusHappinessChange={BonusType=CLOTHING iHappinessChange=1}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=5}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_SYNTHETIC_FIBERS; bPrereqPower=1; Bonus=PETROLEUM_PRODUCTS; PrereqBonuses=[CHEMICALS]; PrereqInCityBuildings=[FACTORY]
+TL REG SMART_TEXTILE_LAB "Smart Textile Laboratory" HZ_SMART_FABRICS c90 cost 2105
+   E: iHealth=1; CommerceChanges=[3,6]; SpecialistCounts={SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_SMART_FABRICS; bPrereqPower=1; Bonus=MICROCHIPS; PrereqBonuses=[CLOTH,NYLON,KEVLAR]
+TH REG CREAMERY "Creamery" HZ_DAIRYING c22 cost 132
+   E: ReplacementBuildings=[FOOD_MANUFACTURING_DISTRICT]; ObsoletesToBuilding=FOOD_MANUFACTURING_DISTRICT; iHealth=1; YieldChanges=[2]; CommerceChanges=[1]
+   R: maps=[EARTH]; PrereqTech=HZ_DAIRYING; Bonus=MILK; PrereqBonuses=[POTTERY]; ObsoleteTech=MIND_UPLOADING
+TH REG OIL_MILL "Oil Mill" HZ_OIL_PRESSING c24 cost 146
+   E: ReplacementBuildings=[FOOD_MANUFACTURING_DISTRICT]; ObsoletesToBuilding=FOOD_MANUFACTURING_DISTRICT; iHealth=1; YieldChanges=[1]; CommerceChanges=[1]; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_OIL_PRESSING; PrereqBonuses=[NUTS,ALMONDS,COCONUT,FLAX]; ObsoleteTech=MIND_UPLOADING
+TH REG STILLROOM "Stillroom" HZ_DISTILLATION c45 cost 332
+   E: iHealth=1; iHappiness=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-3}}
+   R: maps=[EARTH]; PrereqTech=HZ_DISTILLATION; Bonus=GLASSWARE; PrereqBonuses=[FLOWERS,HONEY,SPICES,SUGAR]
+TH REG SUGAR_REFINERY "Sugar Refinery" HZ_SUGAR_REFINING c49 cost 380
+   E: iHappiness=1; CommerceChanges=[2]; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=CANDY CommercePercents=[100]} BonusCommercePercentChange={BonusType=MARZIPAN CommercePercents=[100]} BonusCommercePercentChange={BonusType=CHOCOLATE CommercePercents=[100]} BonusCommercePercentChange={BonusType=ICE_CREAM CommercePercents=[100]}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_SUGAR_REFINING; Bonus=SUGAR; PrereqBonuses=[POTTERY]
+TH REG RUM_DISTILLERY "Rum Distillery" HZ_SUGAR_REFINING c49 cost 380
+   E: ReplacementBuildings=[FOOD_MANUFACTURING_DISTRICT,ORDINANCE_ALCOHOL_PROHIBITION]; ObsoletesToBuilding=FOOD_MANUFACTURING_DISTRICT; iHealth=-1; iHappiness=1; CommerceChanges=[3]; SpecialistCounts={SpecialistCount={SpecialistType=MERCHANT iSpecialistCount=1}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=5}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_SUGAR_REFINING; Bonus=SUGAR; PrereqBonuses=[BARRELS]; PrereqInCityBuildings=[HZ_SUGAR_REFINERY]; ObsoleteTech=MIND_UPLOADING
+TH REG CHOCOLATE_HOUSE "Chocolate House" HZ_COFFEEHOUSES c53 cost 440
+   E: ReplacementBuildings=[HYPERMARKET]; ObsoletesToBuilding=HYPERMARKET; iHappiness=1; CommerceChanges=[2,0,1,1]
+   R: maps=[EARTH]; PrereqTech=HZ_COFFEEHOUSES; Bonus=CHOCOLATE; PrereqBonuses=[SUGAR]; PrereqOrBuildings=[TRADING_POST,SHOPPING_DISTRICT]; ObsoleteTech=SMART_DUST
+TH REG COLD_STORE "Cold Store" HZ_COLD_CHAIN c72 cost 950
+   E: iHealth=2; iFoodKept=10; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-4}}
+   R: maps=[EARTH]; PrereqTech=HZ_COLD_CHAIN; bPrereqPower=1; Bonus=REFRIGERATORS
+TH REG FROZEN_FOOD_PLANT "Frozen Food Plant" HZ_COLD_CHAIN c72 cost 950
+   E: ReplacementBuildings=[FOOD_MANUFACTURING_DISTRICT]; ObsoletesToBuilding=FOOD_MANUFACTURING_DISTRICT; YieldChanges=[4]; CommerceChanges=[2]; BonusYieldChanges={BonusYieldChange={BonusType=FISH YieldChanges=[1]} BonusYieldChange={BonusType=SHRIMP YieldChanges=[1]} BonusYieldChange={BonusType=CRAB YieldChanges=[1]} BonusYieldChange={BonusType=LOBSTER YieldChanges=[1]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_COLD_CHAIN; bPrereqPower=1; PrereqInCityBuildings=[FACTORY,HZ_COLD_STORE]; ObsoleteTech=MIND_UPLOADING
+TH REG PRECISION_FERMENTATION_PLANT "Precision Fermentation Plant" HZ_CELLULAR_AGRICULTURE c92 cost 2305
+   E: iHealth=2; YieldChanges=[3]; CommerceChanges=[3]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=MILK iNumFreeBonuses=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_CELLULAR_AGRICULTURE; bPrereqPower=1; PrereqBonuses=[SUGAR,CORN,GRAINS]
+TH WW MONTE_TESTACCIO "Monte Testaccio" HZ_OIL_PRESSING c24 cost 876
+   E: CommerceChanges=[3,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; iTradeRoutes=2; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=OLIVE_PRESS CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=HZ_OIL_MILL CommerceChanges=[1]}}; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_OIL_PRESSING; ConstructCondition={Greater={AttributeType=POPULATION Constant=3}}; Bonus=OLIVE_OIL; PrereqBonuses=[POTTERY]
+TH WW KOLOSSI_SUGAR_WORKS "Kolossi Sugar Works" HZ_SUGAR_REFINING c49 cost 2280
+   E: CommerceChanges=[4,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=SUGAR iNumFreeBonuses=2}}; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_SUGAR_REFINING; ConstructCondition={Greater={AttributeType=POPULATION Constant=5}}; Bonus=SUGAR; PrereqInCityBuildings=[HZ_SUGAR_REFINERY]
+TH WW CAFE_PROCOPE "Cafe Procope" HZ_COFFEEHOUSES c53 cost 2640
+   E: CommerceChanges=[0,4,4]; CommerceChangeDoubleTimes=[0,0,1000]; BuildingHappinessChanges={BuildingHappinessChange={BuildingType=COFFEE_SHOP iHappinessChange=1} BuildingHappinessChange={BuildingType=HZ_CHOCOLATE_HOUSE iHappinessChange=1} BuildingHappinessChange={BuildingType=CAFE iHappinessChange=1}}; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_COFFEEHOUSES; ConstructCondition={Greater={AttributeType=POPULATION Constant=6}}; PrereqOrBuildings=[COFFEE_SHOP,CAFE,HYPERMARKET]
+TH WW RUNGIS_MARKET "Rungis Market" HZ_COLD_CHAIN c72 cost 5700
+   E: CommerceChanges=[10,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; SpecialistCounts={SpecialistCount={SpecialistType=MERCHANT iSpecialistCount=2}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_COLD_STORE CommerceChanges=[3]} BuildingExtraCommerce={BuildingType=HZ_FROZEN_FOOD_PLANT CommerceChanges=[3]} BuildingExtraCommerce={BuildingType=SUPERMARKET CommerceChanges=[2]}}; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-5}}
+   R: maps=[EARTH]; PrereqTech=HZ_COLD_CHAIN; ConstructCondition={Greater={AttributeType=POPULATION Constant=9}}; PrereqInCityBuildings=[HZ_COLD_STORE]
+TH NW LES_HALLES "Les Halles" HZ_SUGAR_REFINING c49 cost 760
+   E: YieldChanges=[3]; CommerceChanges=[4,0,2]; SpecialistCounts={SpecialistCount={SpecialistType=MERCHANT iSpecialistCount=2}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_CREAMERY CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=HZ_OIL_MILL CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=HZ_STILLROOM CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=HZ_SUGAR_REFINERY CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=HZ_CHOCOLATE_HOUSE CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=HZ_COLD_STORE CommerceChanges=[2]} BuildingExtraCommerce={BuildingType=HZ_FROZEN_FOOD_PLANT CommerceChanges=[2]} BuildingExtraCommerce={BuildingType=HZ_PRECISION_FERMENTATION_PLANT CommerceChanges=[2]}}; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2
+   R: maps=[EARTH]; PrereqTech=HZ_SUGAR_REFINING; ConstructCondition={Greater={AttributeType=POPULATION Constant=5}}; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_CREAMERY iNumBuildingNeeded=2} PrereqBuilding={BuildingType=HZ_OIL_MILL iNumBuildingNeeded=2} PrereqBuilding={BuildingType=HZ_SUGAR_REFINERY iNumBuildingNeeded=1}}
+TN REG COUNTING_BOARD "Counting Board" HZ_ABACUS c26 cost 160
+   E: CommerceChanges=[2,1]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-3}}
+   R: maps=[EARTH]; PrereqTech=HZ_ABACUS; PrereqOrBuildings=[TRADING_POST,MARKET,BAZAAR]; ObsoleteTech=HZ_MECHANICAL_COMPUTATION
+TN REG ABACUS_SCHOOL "Abacus School" HZ_POSITIONAL_NOTATION c42 cost 300
+   E: CommerceChanges=[1,2]; SpecialistCounts={SpecialistCount={SpecialistType=MERCHANT iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=6}}
+   R: maps=[EARTH]; PrereqTech=HZ_POSITIONAL_NOTATION; PrereqBonuses=[TABLETS,SCROLLS,PAPER,BOOKS]; PrereqOrBuildings=[TRADING_POST,MARKET,BAZAAR]; ObsoleteTech=COMPULSORY_EDUCATION
+TN REG MATHEMATICAL_INSTRUMENT_MAKER "Mathematical Instrument Maker" HZ_LOGARITHMS c55 cost 475
+   E: YieldChanges=[0,2]; CommerceChanges=[0,1]; SpecialistCounts={SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_LOGARITHMS; PrereqBonuses=[BRASS_WARES,BRONZE_WARES]; ObsoleteTech=MICROPROCESSOR
+TN REG COMPUTING_OFFICE "Computing Office" HZ_LOGARITHMS c55 cost 475
+   E: CommerceChanges=[-1,3]; TechCommerceChanges={TechCommerceChange={TechType=CALCULUS CommercePercents=[0,200]} TechCommerceChange={TechType=HZ_MECHANICAL_COMPUTATION CommercePercents=[0,200]} TechCommerceChange={TechType=EARLY_COMPUTING CommercePercents=[0,300]}}; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_LOGARITHMS; PrereqOrBuildings=[MATHEMATICS_ACADEMY,MATHEMATICS_DEPARTMENT,OBSERVATORY]
+TN REG LOTTERY_OFFICE "Lottery Office" HZ_PROBABILITY c55 cost 475
+   E: CommerceChanges=[6]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_PROBABILITY
+TN REG ACTUARYS_OFFICE "Actuary's Office" HZ_PROBABILITY c55 cost 475
+   E: CommerceChanges=[2]; iMaintenanceModifier=-5
+   R: maps=[EARTH]; PrereqTech=HZ_PROBABILITY; PrereqOrBuildings=[INSURANCE_OFFICE,BANK]
+TN REG CALCULATING_MACHINE_WORKS "Calculating Machine Works" HZ_MECHANICAL_COMPUTATION c70 cost 870
+   E: YieldChanges=[0,2]; CommerceChanges=[4,3]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=CALCULATORS iNumFreeBonuses=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_MECHANICAL_COMPUTATION; PrereqBonuses=[PARTS]; ObsoleteTech=MICROPROCESSOR
+TN REG SIGNAL_LABORATORY "Signal Laboratory" HZ_INFORMATION_THEORY c76 cost 1130
+   E: CommerceChanges=[-3,6,0,2]; TechCommerceChanges={TechCommerceChange={TechType=HZ_PUBLIC_KEY_CRYPTOGRAPHY CommercePercents=[0,0,0,300]}}; SpecialistCounts={SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_INFORMATION_THEORY; bPrereqPower=1; PrereqInCityBuildings=[TELEPHONE_NETWORK]
+TN REG CERTIFICATE_AUTHORITY "Certificate Authority" HZ_PUBLIC_KEY_CRYPTOGRAPHY c83 cost 1540
+   E: CommerceChanges=[6,0,0,3]; iEspionageDefense=10; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-10}}
+   R: maps=[EARTH]; PrereqTech=HZ_PUBLIC_KEY_CRYPTOGRAPHY; bPrereqPower=1; Bonus=COMPUTERS; PrereqInCityBuildings=[COMPUTER_NETWORK]
+TN WW LIBER_ABACI "Liber Abaci" HZ_POSITIONAL_NOTATION c42 cost 1800
+   E: CommerceChanges=[2,3,3]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_ABACUS_SCHOOL CommerceChanges=[1,1]} BuildingExtraCommerce={BuildingType=HZ_COUNTING_BOARD CommerceChanges=[1]}}; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3} PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_POSITIONAL_NOTATION; iPrereqPopulation=5; PrereqInCityBuildings=[HZ_ABACUS_SCHOOL]
+TN WW NAPIERS_BONES "Napier's Bones" HZ_LOGARITHMS c55 cost 2850
+   E: CommerceChanges=[0,6,2]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=OBSERVATORY CommerceChanges=[0,1]} BuildingExtraCommerce={BuildingType=HZ_MATHEMATICAL_INSTRUMENT_MAKER CommerceChanges=[0,1]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2} PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=8}}
+   R: maps=[EARTH]; PrereqTech=HZ_LOGARITHMS; iPrereqPopulation=7; PrereqInCityBuildings=[HZ_MATHEMATICAL_INSTRUMENT_MAKER]
+TN WW PASCALINE "Pascaline" HZ_PROBABILITY c55 cost 2850
+   E: CommerceChanges=[4,2,2]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=TAX_OFFICE CommerceChanges=[2]}}; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_PROBABILITY; iPrereqPopulation=7; PrereqBonuses=[BRASS_WARES,BRONZE_WARES]
+TN WW DIFFERENCE_ENGINE "Difference Engine" HZ_MECHANICAL_COMPUTATION c70 cost 5220
+   E: CommerceChanges=[0,8,3]; CommerceChangeDoubleTimes=[0,0,1000]; CommerceModifiers=[0,10]; FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=ENGINEER iFreeSpecialistCount=1}}; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4} PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=8}}
+   R: maps=[EARTH]; PrereqTech=HZ_MECHANICAL_COMPUTATION; iPrereqPopulation=7; PrereqInCityBuildings=[HZ_CALCULATING_MACHINE_WORKS]
+TN NW MATHEMATICAL_LABORATORY "Mathematical Laboratory" HZ_INFORMATION_THEORY c76 cost 2260
+   E: CommerceChanges=[0,6]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=2}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_COMPUTING_OFFICE CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_CALCULATING_MACHINE_WORKS CommerceChanges=[1,1]} BuildingExtraCommerce={BuildingType=HZ_SIGNAL_LABORATORY CommerceChanges=[0,2]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_INFORMATION_THEORY; iPrereqPopulation=7; PrereqInCityBuildings=[HZ_COMPUTING_OFFICE]; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_COMPUTING_OFFICE iNumBuildingNeeded=2} PrereqBuilding={BuildingType=HZ_CALCULATING_MACHINE_WORKS iNumBuildingNeeded=2}}
+TC REG WAYFINDERS_LODGE "Wayfinders' Lodge" HZ_WAYFINDING c23 cost 139
+   E: CommerceChanges=[0,0,1]; DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=2}}; iTradeRouteModifier=5; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_WAYFINDING; bWater=1; ObsoleteTech=HZ_SATELLITE_NAVIGATION
+TC WW TAPUTAPUATEA "Taputapuatea" HZ_WAYFINDING c23 cost 834
+   E: CommerceChanges=[0,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_WAYFINDERS_LODGE CommerceChanges=[1,0,1]}}; GreatPeopleUnitType=GREAT_ADMIRAL; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_WAYFINDING; bWater=1; iPrereqPopulation=3; PrereqInCityBuildings=[HZ_WAYFINDERS_LODGE]
+TC REG GEOGRAPHERS_SCHOOL "Geographers' School" HZ_GEOGRAPHY c36 cost 243
+   E: CommerceChanges=[0,2]; iForeignTradeRouteModifier=10; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_GEOGRAPHY; PrereqOrBuildings=[SCHOOL_OF_SCRIBES,LIBRARY]; PrereqBonuses=[TABLETS,SCROLLS,PAPER,BOOKS]
+TC REG MANSIO "Mansio" HZ_GEOGRAPHY c36 cost 243
+   E: CommerceChanges=[1,0,0,2]; iTradeRouteModifier=5
+   R: maps=[EARTH]; PrereqTech=HZ_GEOGRAPHY; TechTypes={PrereqTech=ROAD_BUILDING}; PrereqOrBuildings=[ROADS,PAVED_ROADS,ASPHALT_ROADS]; ObsoleteTech=TELEGRAPH
+TC WW TABULA_PEUTINGERIANA "Tabula Peutingeriana" HZ_GEOGRAPHY c36 cost 1458
+   E: CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; iTradeRoutes=1; iTradeRouteModifier=20; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_GEOGRAPHY; TechTypes={PrereqTech=ROAD_BUILDING}; iPrereqPopulation=3; PrereqInCityBuildings=[HZ_MANSIO]
+TC REG PILGRIM_HOSPICE "Pilgrim Hospice" HZ_PILGRIMAGE c44 cost 320
+   E: iHappiness=1; CommerceChanges=[1,0,1]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4} PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-2}}
+   R: maps=[EARTH]; PrereqTech=HZ_PILGRIMAGE; PrereqOrBuildings=[ROADS,PAVED_ROADS,ASPHALT_ROADS]
+TC REG PILGRIM_BADGE_WORKSHOP "Pilgrim Badge Workshop" HZ_PILGRIMAGE c44 cost 320
+   E: CommerceChanges=[2,0,1]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_PILGRIMAGE; PrereqBonuses=[LEAD_WARES,TIN_WARES]; PrereqOrBuildings=[TRADING_POST,SHOPPING_DISTRICT]; ObsoleteTech=HZ_REFORMATION
+TC REG CHART_HOUSE "Chart House" HZ_MAP_PROJECTION c52 cost 425
+   E: CommerceChanges=[2,1]; FreePromoTypes={FreePromoType={PromotionType=NAVIGATION1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_MAP_PROJECTION; bWater=1; Bonus=PAPER; PrereqOrBuildings=[HARBORMASTERS_OFFICE,CARTOGRAPHERS_SHOP,MODERN_CARTOGRAPHER]
+TC WW CASA_DE_CONTRATACION "Casa de Contratacion" HZ_MAP_PROJECTION c52 cost 2550
+   E: CommerceChanges=[6,2,2]; CommerceChangeDoubleTimes=[0,0,1000]; DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=3}}; iForeignTradeRouteModifier=20; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_MAP_PROJECTION; bWater=1; iMinAreaSize=10; iPrereqPopulation=5; PrereqInCityBuildings=[HZ_CHART_HOUSE]
+TC REG TRIGONOMETRICAL_SURVEY_OFFICE "Trigonometrical Survey Office" HZ_GEODESY c59 cost 555
+   E: CommerceChanges=[0,2]; iMaintenanceModifier=-8; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_GEODESY; Bonus=GLASSWARE; PrereqBonuses=[BRASS_WARES,STEEL_WARES]; PrereqOrBuildings=[SURVEYORS_OFFICE,CONSTRUCTION_FIRM]
+TC WW STRUVE_GEODETIC_ARC "Struve Geodetic Arc" HZ_GEODESY c59 cost 3330
+   E: CommerceChanges=[0,4,3]; CommerceChangeDoubleTimes=[0,0,1000]; CommerceModifiers=[0,10]; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_GEODESY; iPrereqPopulation=5; PrereqInCityBuildings=[HZ_TRIGONOMETRICAL_SURVEY_OFFICE]; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_TRIGONOMETRICAL_SURVEY_OFFICE iNumBuildingNeeded=3}}
+TC NW ROYAL_GEOGRAPHICAL_SOCIETY "Royal Geographical Society" HZ_GEODESY c59 cost 1110
+   E: CommerceChanges=[0,3,2]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_GEOGRAPHERS_SCHOOL CommerceChanges=[0,1,1]} BuildingExtraCommerce={BuildingType=HZ_TRIGONOMETRICAL_SURVEY_OFFICE CommerceChanges=[1,1]} BuildingExtraCommerce={BuildingType=HZ_CHART_HOUSE CommerceChanges=[1,1]}}; UnitCombatFreeExperiences={UnitCombatFreeExperience={UnitCombatType=RECON iExperience=3}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=8}}
+   R: maps=[EARTH]; PrereqTech=HZ_GEODESY; iPrereqPopulation=5; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_GEOGRAPHERS_SCHOOL iNumBuildingNeeded=3} PrereqBuilding={BuildingType=HZ_TRIGONOMETRICAL_SURVEY_OFFICE iNumBuildingNeeded=1}}
+TC REG SATELLITE_REFERENCE_STATION "Satellite Reference Station" HZ_SATELLITE_NAVIGATION c87 cost 1845
+   E: YieldModifiers=[0,10]; CommerceChanges=[3]; iTradeRouteModifier=10
+   R: maps=[EARTH]; PrereqTech=HZ_SATELLITE_NAVIGATION; bPrereqPower=1; Bonus=COMPUTERS
+TC REG PULSAR_TIMING_STATION "Pulsar Timing Station" HZ_PULSAR_NAVIGATION c111 cost 6155
+   E: CommerceChanges=[10,25]; iTradeRouteModifier=25
+   R: maps=[CISLUNAR,SOLAR_SYSTEM]; PrereqTech=HZ_PULSAR_NAVIGATION
+TK REG WATER_MASTERS_CLOCK "Water Master's Clock" HZ_WATER_CLOCKS c31 cost 200
+   E: YieldChanges=[1]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-5}}
+   R: maps=[EARTH]; PrereqTech=HZ_WATER_CLOCKS; bFreshWater=1
+TK REG CLOCKMAKERS_WORKSHOP "Clockmaker's Workshop" HZ_PENDULUM_CLOCK c55 cost 475
+   E: CommerceChanges=[2,2]; SpecialistCounts={SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_PENDULUM_CLOCK; Bonus=BRASS_WARES
+TK WW STRASBOURG_ASTRONOMICAL_CLOCK "Strasbourg Astronomical Clock" HZ_PENDULUM_CLOCK c55 cost 2850
+   E: CommerceChanges=[0,4,4]; CommerceChangeDoubleTimes=[0,0,1000]; BuildingHappinessChanges={BuildingHappinessChange={BuildingType=TOWNCLOCK iHappinessChange=1}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_PENDULUM_CLOCK; iPrereqPopulation=6; PrereqInCityBuildings=[HZ_CLOCKMAKERS_WORKSHOP]
+TK REG HARBOR_TIME_BALL "Harbor Time Ball" HZ_MARINE_CHRONOMETER c58 cost 535
+   E: iTradeRouteModifier=10; DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_MARINE_CHRONOMETER; bWater=1; PrereqOrBuildings=[HARBOR,PORT,COMMERCIAL_PORT,INTERNATIONAL_PORT,OCEAN_ADMINISTRATION]
+TK NW CLOCKMAKERS_COMPANY "Worshipful Company of Clockmakers" HZ_MARINE_CHRONOMETER c58 cost 1070
+   E: CommerceChanges=[0,0,3]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_CLOCKMAKERS_WORKSHOP CommerceChanges=[1,1]} BuildingExtraCommerce={BuildingType=HZ_WATER_MASTERS_CLOCK CommerceChanges=[1]}}; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_MARINE_CHRONOMETER; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_CLOCKMAKERS_WORKSHOP iNumBuildingNeeded=3} PrereqBuilding={BuildingType=HZ_WATER_MASTERS_CLOCK iNumBuildingNeeded=2}}
+TK WW CTESIBIUS_WATER_CLOCK "Water Clock of Ctesibius" HZ_WATER_CLOCKS c31 cost 1200
+   E: CommerceChanges=[0,3,2]; CommerceChangeDoubleTimes=[0,0,1000]; SpecialistCounts={SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=1}}; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_WATER_CLOCKS; iPrereqPopulation=4; PrereqInCityBuildings=[HZ_WATER_MASTERS_CLOCK]
+TK REG FACTORY_TIME_CLOCK "Factory Time Clock" HZ_STANDARD_TIME c68 cost 800
+   E: YieldModifiers=[0,15]; iHappiness=-1
+   R: maps=[EARTH]; PrereqTech=HZ_STANDARD_TIME; PrereqInCityBuildings=[FACTORY]
+TK REG TIME_SERVICE_OFFICE "Time Service Office" HZ_STANDARD_TIME c68 cost 800
+   E: CommerceChanges=[3]; CommerceModifiers=[5]
+   R: maps=[EARTH]; PrereqTech=HZ_STANDARD_TIME; PrereqOrBuildings=[TELEGRAPH_STATION,TELEPHONE_NETWORK]
+TK WW ROYAL_OBSERVATORY_GREENWICH "Royal Observatory, Greenwich" HZ_STANDARD_TIME c68 cost 4800
+   E: CommerceChanges=[0,6,3]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=RAILROAD_STATION CommerceChanges=[2]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4} PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_STANDARD_TIME; iPrereqPopulation=8; PrereqOrBuildings=[OBSERVATORY,HZ_HARBOR_TIME_BALL]
+TK REG RADIO_TIME_STATION "Radio Time Signal Station" HZ_ATOMIC_TIMEKEEPING c79 cost 1280
+   E: YieldModifiers=[0,5]; CommerceModifiers=[0,5]
+   R: maps=[EARTH]; PrereqTech=HZ_ATOMIC_TIMEKEEPING; PrereqOrBuildings=[BROADCAST_TOWER,COMMUNICATION_TOWER,NETWORK_NODE]
+TK WW TEDDINGTON_CAESIUM_CLOCK "Teddington Caesium Clock" HZ_ATOMIC_TIMEKEEPING c79 cost 7680
+   E: CommerceModifiers=[0,10]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=ATOMIC_CLOCK CommerceChanges=[0,2]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2} PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_ATOMIC_TIMEKEEPING; iPrereqPopulation=10; PrereqOrBuildings=[ATOMIC_CLOCK,HZ_RADIO_TIME_STATION]
+TQ REG CANOE_HOUSE "Canoe House" HZ_OUTRIGGER_CANOES c14 cost 80
+   E: CommerceChanges=[1]; DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=1}}; DomainProductionModifiers={DomainProductionModifier={DomainType=SEA iProductionModifier=10}}; UnitProductionModifiers={UnitProductionModifier={UnitType=OUTRIGGER iProductionModifier=25}}
+   R: maps=[EARTH]; PrereqTech=HZ_OUTRIGGER_CANOES; bWater=1; PrereqBonuses=[WOOD,BAMBOO,PRIME_TIMBER]; ObsoleteTech=STEAM_POWER
+TQ REG SPICE_EMPORIUM "Spice Emporium" HZ_MONSOON_SAILING c36 cost 243
+   E: CommerceChanges=[2]; iTradeRouteModifier=5; iForeignTradeRouteModifier=15; SpecialistCounts={SpecialistCount={SpecialistType=MERCHANT iSpecialistCount=1}}; BonusHappinessChanges={BonusHappinessChange={BonusType=SPICES iHappinessChange=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_MONSOON_SAILING; bWater=1; PrereqOrBuildings=[HARBOR,PORT,COMMERCIAL_PORT,INTERNATIONAL_PORT,OCEAN_ADMINISTRATION]
+TQ REG SAIL_LOFT "Sail Loft" HZ_LATEEN_SAIL c42 cost 300
+   E: YieldChanges=[0,1]; CommerceChanges=[1]; DomainProductionModifiers={DomainProductionModifier={DomainType=SEA iProductionModifier=15}}
+   R: maps=[EARTH]; PrereqTech=HZ_LATEEN_SAIL; bWater=1; Bonus=CLOTH; PrereqInCityBuildings=[HARBORMASTERS_OFFICE]
+TQ REG ROPEWALK "Ropewalk" HZ_FULL_RIGGED_SHIPS c51 cost 410
+   E: YieldChanges=[0,2]; DomainProductionModifiers={DomainProductionModifier={DomainType=SEA iProductionModifier=10}}; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=ROPE iNumFreeBonuses=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=FLAMMABILITY iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_FULL_RIGGED_SHIPS; bWater=1; PrereqBonuses=[HEMP_FIBERS,COTTON_FIBERS]; PrereqOrBuildings=[SHIPYARD,DRYDOCK,NAVAL_YARD]; ObsoleteTech=POLYMERIZATION
+TQ REG FISHERIES_LABORATORY "Fisheries Laboratory" HZ_OCEANOGRAPHY c63 cost 655
+   E: CommerceChanges=[0,2]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; BonusYieldChanges={BonusYieldChange={BonusType=FISH YieldChanges=[1]} BonusYieldChange={BonusType=CRAB YieldChanges=[1]} BonusYieldChange={BonusType=CLAM YieldChanges=[1]} BonusYieldChange={BonusType=SHRIMP YieldChanges=[1]} BonusYieldChange={BonusType=LOBSTER YieldChanges=[1]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_OCEANOGRAPHY; bWater=1; PrereqOrBuildings=[HARBOR,PORT,COMMERCIAL_PORT,INTERNATIONAL_PORT,OCEAN_ADMINISTRATION]
+TQ REG TIDE_GAUGE_STATION "Tide Gauge Station" HZ_OCEANOGRAPHY c63 cost 655
+   E: CommerceChanges=[0,1]; iTradeRouteModifier=10; iForeignTradeRouteModifier=5; HealUnitCombatTypes={HealUnitCombatType={UnitCombatType=HEALS_AS_NAVAL iHeal=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_OCEANOGRAPHY; bWater=1; PrereqOrBuildings=[HARBOR,PORT,COMMERCIAL_PORT,INTERNATIONAL_PORT,OCEAN_ADMINISTRATION]
+TQ REG CONTAINER_TERMINAL "Container Terminal" HZ_CONTAINERIZATION c76 cost 1130
+   E: YieldChanges=[0,2]; CommerceChanges=[4]; iTradeRoutes=1; iTradeRouteModifier=10; iForeignTradeRouteModifier=15; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_CONTAINERIZATION; bWater=1; Bonus=STEEL_WARES; PrereqOrBuildings=[COMMERCIAL_PORT,INTERNATIONAL_PORT,OCEAN_ADMINISTRATION]
+TQ REG INLAND_DRY_PORT "Inland Dry Port" HZ_CONTAINERIZATION c76 cost 1130
+   E: YieldModifiers=[0,5]; CommerceChanges=[2]; iTradeRoutes=1; iTradeRouteModifier=10
+   R: maps=[EARTH]; PrereqTech=HZ_CONTAINERIZATION; Bonus=STEEL_WARES
+TQ WW BERENIKE "Berenike" HZ_MONSOON_SAILING c36 cost 1458
+   E: CommerceChanges=[3,0,3]; iTradeRoutes=1; iForeignTradeRouteModifier=25; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_SPICE_EMPORIUM CommerceChanges=[1]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_MONSOON_SAILING; bWater=1; iMinAreaSize=10; PrereqInCityBuildings=[HZ_SPICE_EMPORIUM]; ObsoleteTech=HZ_FULL_RIGGED_SHIPS
+TQ WW RIBEIRA_DAS_NAUS "Ribeira das Naus" HZ_FULL_RIGGED_SHIPS c51 cost 2460
+   E: CommerceChanges=[0,0,3]; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=2}}; DomainProductionModifiers={DomainProductionModifier={DomainType=SEA iProductionModifier=25}}; UnitProductionModifiers={UnitProductionModifier={UnitType=CARRACK_MERCHANT iProductionModifier=50} UnitProductionModifier={UnitType=GALLEON iProductionModifier=50}}
+   R: maps=[EARTH]; PrereqTech=HZ_FULL_RIGGED_SHIPS; bWater=1; iMinAreaSize=10; PrereqInCityBuildings=[HZ_ROPEWALK]; PrereqOrBuildings=[SHIPYARD,DRYDOCK,NAVAL_YARD]; ObsoleteTech=SCREW_PROPELLER
+TQ WW OCEANOGRAPHIC_MUSEUM_MONACO "Oceanographic Museum of Monaco" HZ_OCEANOGRAPHY c63 cost 3930
+   E: CommerceChanges=[0,8,4]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=2}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_FISHERIES_LABORATORY CommerceChanges=[0,2]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=6} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_OCEANOGRAPHY; bWater=1; PrereqInCityBuildings=[HZ_FISHERIES_LABORATORY]
+TQ WW PORT_OF_ROTTERDAM "Port of Rotterdam" HZ_CONTAINERIZATION c76 cost 6780
+   E: CommerceChanges=[10]; iTradeRoutes=2; iTradeRouteModifier=25; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_CONTAINER_TERMINAL CommerceChanges=[3]} BuildingExtraCommerce={BuildingType=HZ_INLAND_DRY_PORT CommerceChanges=[2]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_CONTAINERIZATION; bWater=1; iMinAreaSize=10; PrereqInCityBuildings=[HZ_CONTAINER_TERMINAL]
+TQ NW TRINITY_HOUSE "Trinity House" HZ_FULL_RIGGED_SHIPS c51 cost 820
+   E: CommerceChanges=[3,0,3]; iCoastalTradeRoutes=1; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=1; DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=2}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_SAIL_LOFT CommerceChanges=[2]} BuildingExtraCommerce={BuildingType=HZ_ROPEWALK CommerceChanges=[2]} BuildingExtraCommerce={BuildingType=HZ_CANOE_HOUSE CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=LIGHTHOUSE CommerceChanges=[1,0,1]}}
+   R: maps=[EARTH]; PrereqTech=HZ_FULL_RIGGED_SHIPS; bWater=1; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_SAIL_LOFT iNumBuildingNeeded=3} PrereqBuilding={BuildingType=HZ_ROPEWALK iNumBuildingNeeded=2}}
+TM REG IATREION "Iatreion" HZ_SURGERY c27 cost 168
+   E: iHealth=1; CommerceChanges=[-1]; BonusHealthChanges={BonusHealthChange={BonusType=BRONZE_WARES iHealthChange=1}}; HealUnitCombatTypes={HealUnitCombatType={UnitCombatType=HEALS_AS_PEOPLE iHeal=5}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-5}}
+   R: maps=[EARTH]; PrereqTech=HZ_SURGERY; ObsoleteTech=HZ_ANESTHESIA
+TM WW EDWIN_SMITH_PAPYRUS "Edwin Smith Papyrus" HZ_SURGERY c27 cost 1008
+   E: CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; FreeBuilding=HZ_IATREION; GreatPeopleUnitType=DOCTOR; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=3} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_SURGERY; iPrereqPopulation=3; PrereqInCityBuildings=[HZ_IATREION]
+TM REG INFIRMARY "Infirmary" HZ_INFIRMARIES c45 cost 332
+   E: iHealth=2; CommerceChanges=[-1]; SpecialistCounts={SpecialistCount={SpecialistType=DOCTOR iSpecialistCount=1}}; HealUnitCombatTypes={HealUnitCombatType={UnitCombatType=HEALS_AS_PEOPLE iHeal=5}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-20}}
+   R: maps=[EARTH]; PrereqTech=HZ_INFIRMARIES; Bonus=FURNITURE; ObsoleteTech=MODERN_HEALTH_CARE
+TM REG LAZAR_HOUSE "Lazar House" HZ_INFIRMARIES c45 cost 332
+   E: iHealth=1; CommerceChanges=[-2]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-30}}
+   R: maps=[EARTH]; PrereqTech=HZ_INFIRMARIES; ObsoleteTech=ANTIBIOTICS
+TM WW MANSURI_BIMARISTAN "Mansuri Bimaristan" HZ_INFIRMARIES c45 cost 1992
+   E: iGlobalHealth=1; SpecialistCounts={SpecialistCount={SpecialistType=DOCTOR iSpecialistCount=2}}; CommerceChanges=[0,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=DOCTOR; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-50} PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_INFIRMARIES; iPrereqPopulation=7; PrereqInCityBuildings=[HZ_INFIRMARY]
+TM REG VACCINATION_STATION "Vaccination Station" HZ_VACCINATION c62 cost 630
+   E: iHealth=2; CommerceChanges=[-2]; BonusHealthChanges={BonusHealthChange={BonusType=COW iHealthChange=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-30}}
+   R: maps=[EARTH]; PrereqTech=HZ_VACCINATION; PrereqOrBuildings=[HZ_INFIRMARY,DOCTORS_OFFICE,SURGEONS_OFFICE,HOSPITAL,MEDICAL_CLINIC,HEALTHCARE_MEGACOMPLEX]
+TM REG BOARD_OF_HEALTH "Board of Health" HZ_VACCINATION c62 cost 630
+   E: iHealth=1; CommerceChanges=[-3]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-20} PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=-10}}
+   R: maps=[EARTH]; PrereqTech=HZ_VACCINATION; PrereqInCityBuildings=[SEWER_SYSTEM]
+TM REG ISOLATION_HOSPITAL "Isolation Hospital" HZ_GERM_THEORY c64 cost 680
+   E: iHealth=1; CommerceChanges=[-3]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-40}}
+   R: maps=[EARTH]; PrereqTech=HZ_GERM_THEORY; PrereqOrBuildings=[HZ_INFIRMARY,DOCTORS_OFFICE,SURGEONS_OFFICE,HOSPITAL,MEDICAL_CLINIC,HEALTHCARE_MEGACOMPLEX]; ObsoleteTech=MODERN_HEALTH_CARE
+TM WW PASTEUR_INSTITUTE "Pasteur Institute" HZ_GERM_THEORY c64 cost 4080
+   E: CommerceChanges=[0,8]; FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=1}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=VACCINE_LAB CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_VACCINATION_STATION CommerceChanges=[0,1]} BuildingExtraCommerce={BuildingType=HZ_ISOLATION_HOSPITAL CommerceChanges=[0,1]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-50} PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_GERM_THEORY; iPrereqPopulation=7; PrereqInCityBuildings=[MICROBIOLOGY_LAB]
+TM REG OPERATING_THEATRE "Operating Theatre" HZ_ANESTHESIA c65 cost 710
+   E: iHealth=2; CommerceChanges=[-2]; SpecialistCounts={SpecialistCount={SpecialistType=DOCTOR iSpecialistCount=1}}; HealUnitCombatTypes={HealUnitCombatType={UnitCombatType=HEALS_AS_PEOPLE iHeal=8} HealUnitCombatType={UnitCombatType=HEALS_AS_ANIMALS iHeal=3}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-10}}
+   R: maps=[EARTH]; PrereqTech=HZ_ANESTHESIA; Bonus=CHEMICALS
+TM WW ETHER_DOME "Ether Dome" HZ_ANESTHESIA c65 cost 4260
+   E: BuildingHappinessChanges={BuildingHappinessChange={BuildingType=HZ_OPERATING_THEATRE iHappinessChange=1}}; HealUnitCombatTypes={HealUnitCombatType={UnitCombatType=HEALS_AS_PEOPLE iHeal=15}}; CommerceChanges=[0,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=DOCTOR; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_ANESTHESIA; iPrereqPopulation=7; PrereqInCityBuildings=[HZ_OPERATING_THEATRE]
+TM NW ROYAL_COLLEGE_OF_SURGEONS "Royal College of Surgeons" HZ_ANESTHESIA c65 cost 1420
+   E: GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_OPERATING_THEATRE CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_INFIRMARY CommerceChanges=[0,1]} BuildingExtraCommerce={BuildingType=HZ_RADIOLOGY_CLINIC CommerceChanges=[0,1]}}; CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=DOCTOR; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_ANESTHESIA; PrereqInCityBuildings=[HZ_OPERATING_THEATRE]; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_OPERATING_THEATRE iNumBuildingNeeded=2} PrereqBuilding={BuildingType=HZ_INFIRMARY iNumBuildingNeeded=3}}
+TM REG RADIOLOGY_CLINIC "Radiology Clinic" HZ_XRAYS c68 cost 800
+   E: iHealth=2; CommerceChanges=[-5,3]; SpecialistCounts={SpecialistCount={SpecialistType=DOCTOR iSpecialistCount=1}}; HealUnitCombatTypes={HealUnitCombatType={UnitCombatType=HEALS_AS_PEOPLE iHeal=4}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-10}}
+   R: maps=[EARTH]; PrereqTech=HZ_XRAYS; bPrereqPower=1; Bonus=GLASSWARE; PrereqOrBuildings=[HOSPITAL,HEALTHCARE_MEGACOMPLEX]
+TM WW RADIUM_INSTITUTE "Radium Institute" HZ_XRAYS c68 cost 4800
+   E: CommerceChanges=[-10,12]; FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=2}}; SpecialistCounts={SpecialistCount={SpecialistType=DOCTOR iSpecialistCount=2}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=15} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_XRAYS; iPrereqPopulation=7; bPrereqPower=1; PrereqInCityBuildings=[HZ_RADIOLOGY_CLINIC,UNIVERSITY]
+TM REG TRANSPLANT_CENTER "Transplant Center" HZ_ORGAN_TRANSPLANTATION c80 cost 1345
+   E: iHealth=3; CommerceChanges=[-10,3]; SpecialistCounts={SpecialistCount={SpecialistType=DOCTOR iSpecialistCount=2}}; BonusHealthChanges={BonusHealthChange={BonusType=REPLACEMENT_ORGANS iHealthChange=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_ORGAN_TRANSPLANTATION; bPrereqPower=1; PrereqOrBuildings=[HOSPITAL,HEALTHCARE_MEGACOMPLEX]
+TM WW GROOTE_SCHUUR_HOSPITAL "Groote Schuur Hospital" HZ_ORGAN_TRANSPLANTATION c80 cost 8070
+   E: iHealth=4; FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=DOCTOR iFreeSpecialistCount=2}}; CommerceChanges=[0,0,6]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=DOCTOR; iGreatPeopleRateChange=3; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=6}}
+   R: maps=[EARTH]; PrereqTech=HZ_ORGAN_TRANSPLANTATION; iPrereqPopulation=7; bPrereqPower=1; PrereqInCityBuildings=[HZ_TRANSPLANT_CENTER]
+TM REG DIAGNOSTIC_IMAGING_CENTER "Diagnostic Imaging Center" HZ_MEDICAL_IMAGING c89 cost 2005
+   E: iHealth=2; CommerceChanges=[-10,5]; SpecialistCounts={SpecialistCount={SpecialistType=DOCTOR iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-15}}
+   R: maps=[EARTH]; PrereqTech=HZ_MEDICAL_IMAGING; bPrereqPower=1; Bonus=COMPUTERS; PrereqOrBuildings=[HOSPITAL,HEALTHCARE_MEGACOMPLEX]
+TM REG BRAIN_MAPPING_CENTER "Brain Mapping Center" HZ_CONNECTOMICS c101 cost 3385
+   E: iHealth=1; CommerceChanges=[-15,10]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=8}}
+   R: maps=[EARTH]; PrereqTech=HZ_CONNECTOMICS; bPrereqPower=1; Bonus=COMPUTERS; PrereqOrBuildings=[NEUROSCIENCE_CENTER,HEALTHCARE_MEGACOMPLEX]
+TM REG NANOTHERAPY_CLINIC "Nanotherapy Clinic" HZ_NANOMEDICINE c106 cost 4145
+   E: iHealth=3; CommerceChanges=[-10]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-25}}
+   R: maps=[EARTH]; PrereqTech=HZ_NANOMEDICINE; bPrereqPower=1; PrereqBonuses=[NANOBOTS,SMART_MEDICINE]; PrereqOrBuildings=[MEDICAL_CLINIC,HEALTHCARE_MEGACOMPLEX]
+TM REG RADIATION_REPAIR_WARD "Radiation Repair Ward" HZ_NANOMEDICINE c106 cost 5255
+   E: iHealth=3; SpecialistCounts={SpecialistCount={SpecialistType=DOCTOR iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-15}}
+   R: maps=[CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,TITANIC,SOLAR_SYSTEM]; PrereqTech=HZ_NANOMEDICINE
+TS REG CHOIR_SCHOOL "Choir School" HZ_POLYPHONY c46 cost 344
+   E: CommerceChanges=[0,1,2]; SpecialistCounts={SpecialistCount={SpecialistType=ARTIST iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_POLYPHONY
+TS REG COURT_THEATRE "Court Theatre" HZ_OPERA c52 cost 425
+   E: iHappiness=1; CommerceChanges=[0,0,3]; SpecialistCounts={SpecialistCount={SpecialistType=ARTIST iSpecialistCount=1}}; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_OPERA; Bonus=FURNITURE; PrereqInCityBuildings=[THEATRE]
+TS REG BALLET_SCHOOL "Ballet School" HZ_OPERA c52 cost 425
+   E: iHappiness=1; CommerceChanges=[0,0,2]; SpecialistCounts={SpecialistCount={SpecialistType=ARTIST iSpecialistCount=2}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_OPERA; PrereqOrBuildings=[HZ_COURT_THEATRE,OPERA_HOUSE]
+TS REG SOUND_ARCHIVE "Sound Archive" HZ_SOUND_RECORDING c68 cost 800
+   E: CommerceChanges=[0,2,3]; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=PHONOGRAPHS CommercePercents=[0,100,100]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=6}}
+   R: maps=[EARTH]; PrereqTech=HZ_SOUND_RECORDING
+TS REG SWING_BALLROOM "Swing Ballroom" HZ_JAZZ c72 cost 950
+   E: iHappiness=2; CommerceChanges=[2,0,3]; BonusHappinessChanges={BonusHappinessChange={BonusType=BRASS_INSTRUMENTS iHappinessChange=1} BonusHappinessChange={BonusType=WOODWIND_INSTRUMENTS iHappinessChange=1}}; SpecialistCounts={SpecialistCount={SpecialistType=ARTIST iSpecialistCount=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_JAZZ; PrereqOrBuildings=[DANCE_HALL,NIGHT_CLUB]
+TS REG RECORD_PRESSING_PLANT "Record Pressing Plant" HZ_ROCK_AND_ROLL c76 cost 1130
+   E: CommerceChanges=[4,0,2]; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=HIT_SINGLES CommercePercents=[200,0,200]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_ROCK_AND_ROLL; bPrereqPower=1; Bonus=PLASTIC; PrereqOrBuildings=[FACTORY,MANUFACTURING_DISTRICT]
+TS REG DISCOTHEQUE "Discotheque" HZ_ELECTRONIC_MUSIC c84 cost 1605
+   E: iHappiness=2; CommerceChanges=[4,0,3]; BonusHappinessChanges={BonusHappinessChange={BonusType=HIT_SINGLES iHappinessChange=1}}; SpecialistCounts={SpecialistCount={SpecialistType=ARTIST iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_ELECTRONIC_MUSIC; bPrereqPower=1; PrereqOrBuildings=[NIGHT_CLUB,CASINO,DIVE_BAR,GALACTIC_CANTINA]
+TS REG SYNTHESIZER_WORKSHOP "Synthesizer Workshop" HZ_ELECTRONIC_MUSIC c84 cost 1605
+   E: YieldChanges=[0,2]; CommerceChanges=[0,2,3]; SpecialistCounts={SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=1} SpecialistCount={SpecialistType=ARTIST iSpecialistCount=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_ELECTRONIC_MUSIC; bPrereqPower=1; Bonus=MICROCHIPS
+TS REG CONTENT_DELIVERY_HUB "Content Delivery Hub" HZ_STREAMING_MEDIA c92 cost 2305
+   E: iHappiness=1; CommerceChanges=[5,0,4]; BonusHappinessChanges={BonusHappinessChange={BonusType=HIT_SINGLES iHappinessChange=1} BonusHappinessChange={BonusType=HIT_MOVIES iHappinessChange=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_STREAMING_MEDIA; bPrereqPower=1; PrereqOrBuildings=[COMPUTER_NETWORK,CLOUD_SERVER]
+TS WW MAGNUS_LIBER_ORGANI "Magnus Liber Organi" HZ_POLYPHONY c46 cost 2064
+   E: CommerceChanges=[0,0,6]; CommerceChangeDoubleTimes=[0,0,1000]; BuildingHappinessChanges={BuildingHappinessChange={BuildingType=HZ_CHOIR_SCHOOL iHappinessChange=1}}; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_POLYPHONY; iPrereqPopulation=5; PrereqInCityBuildings=[HZ_CHOIR_SCHOOL]
+TS WW TEATRO_SAN_CASSIANO "Teatro San Cassiano" HZ_OPERA c52 cost 2550
+   E: CommerceChanges=[4,0,5]; CommerceChangeDoubleTimes=[0,0,1000]; SpecialistCounts={SpecialistCount={SpecialistType=ARTIST iSpecialistCount=2}}; LocalSpecialistCommerceChanges={LocalSpecialistCommerceChange={SpecialistType=ARTIST CommerceChanges=[2]}}; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=8}}
+   R: maps=[EARTH]; PrereqTech=HZ_OPERA; iPrereqPopulation=5; PrereqInCityBuildings=[THEATRE]
+TS WW PRESERVATION_HALL "Preservation Hall" HZ_JAZZ c72 cost 5700
+   E: CommerceChanges=[0,0,8]; CommerceChangeDoubleTimes=[0,0,1000]; FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=ARTIST iFreeSpecialistCount=2}}; BonusHappinessChanges={BonusHappinessChange={BonusType=BRASS_INSTRUMENTS iHappinessChange=1}}; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_JAZZ; iPrereqPopulation=7; PrereqOrBuildings=[HZ_SWING_BALLROOM,JAZZ_CLUB]
+TS WW SUN_STUDIO "Sun Studio" HZ_ROCK_AND_ROLL c76 cost 6780
+   E: CommerceChanges=[0,0,6]; CommerceChangeDoubleTimes=[0,0,1000]; iGreatPeopleRateModifier=25; FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=CELEBRITY iFreeSpecialistCount=2}}; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=3; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=8}}
+   R: maps=[EARTH]; PrereqTech=HZ_ROCK_AND_ROLL; iPrereqPopulation=7; PrereqOrBuildings=[HZ_RECORD_PRESSING_PLANT,RECORDING_STUDIO]
+TS WW COLOGNE_ELECTRONIC_STUDIO "Cologne Studio for Electronic Music" HZ_ELECTRONIC_MUSIC c84 cost 9630
+   E: CommerceChanges=[0,0,6]; CommerceChangeDoubleTimes=[0,0,1000]; CommerceModifiers=[0,10,10]; SpecialistCounts={SpecialistCount={SpecialistType=ARTIST iSpecialistCount=1} SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=6}}
+   R: maps=[EARTH]; PrereqTech=HZ_ELECTRONIC_MUSIC; iPrereqPopulation=7; bPrereqPower=1; PrereqInCityBuildings=[HZ_SYNTHESIZER_WORKSHOP]
+TS NW MUSIKVEREIN "Musikverein" HZ_SOUND_RECORDING c68 cost 1600
+   E: CommerceChanges=[0,0,8]; SpecialistCounts={SpecialistCount={SpecialistType=ARTIST iSpecialistCount=3}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_CHOIR_SCHOOL CommerceChanges=[0,0,1]} BuildingExtraCommerce={BuildingType=HZ_COURT_THEATRE CommerceChanges=[0,0,1]} BuildingExtraCommerce={BuildingType=HZ_BALLET_SCHOOL CommerceChanges=[0,0,1]} BuildingExtraCommerce={BuildingType=HZ_SOUND_ARCHIVE CommerceChanges=[0,0,1]} BuildingExtraCommerce={BuildingType=HZ_SWING_BALLROOM CommerceChanges=[0,0,1]} BuildingExtraCommerce={BuildingType=HZ_DISCOTHEQUE CommerceChanges=[0,0,1]}}; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=8} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=6}}
+   R: maps=[EARTH]; PrereqTech=HZ_SOUND_RECORDING; iPrereqPopulation=7; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_CHOIR_SCHOOL iNumBuildingNeeded=3} PrereqBuilding={BuildingType=HZ_COURT_THEATRE iNumBuildingNeeded=2}}
+TJ REG TREATY_ARCHIVE "Treaty Archive" HZ_TREATIES c31 cost 200
+   E: CommerceChanges=[0,0,1,2]; iForeignTradeRouteModifier=5
+   R: maps=[EARTH]; PrereqTech=HZ_TREATIES; PrereqBonuses=[TABLETS,SCROLLS]
+TJ WW TREATY_OF_KADESH "Treaty of Kadesh" HZ_TREATIES c31 cost 1200
+   E: CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; iGlobalWarWearinessModifier=-15; GreatPeopleUnitType=GREAT_STATESMAN; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_TREATIES; iPrereqPopulation=3; Bonus=SILVER_WARES; PrereqInCityBuildings=[HZ_TREATY_ARCHIVE]; ObsoleteTech=HZ_LAW_OF_NATIONS
+TJ REG CITIZEN_REGISTRY "Citizen Registry" HZ_CITIZENSHIP c38 cost 261
+   E: CommerceModifiers=[5]; iMilitaryProductionModifier=10
+   R: maps=[EARTH]; PrereqTech=HZ_CITIZENSHIP; PrereqBonuses=[TABLETS,SCROLLS]
+TJ WW TWELVE_TABLES "The Twelve Tables" HZ_CITIZENSHIP c38 cost 1566
+   E: CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=GREAT_STATESMAN; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10} PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-15} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_CITIZENSHIP; iPrereqPopulation=4; Bonus=BRONZE_WARES; PrereqInCityBuildings=[COURTHOUSE]
+TJ REG ASSIZE_COURT "Assize Court" HZ_COMMON_LAW c44 cost 320
+   E: CommerceChanges=[0,0,0,1]; SpecialistCounts={SpecialistCount={SpecialistType=LAWYER iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-15}}
+   R: maps=[EARTH]; PrereqTech=HZ_COMMON_LAW; PrereqInCityBuildings=[COURTHOUSE]
+TJ REG CORONERS_OFFICE "Coroner's Office" HZ_COMMON_LAW c44 cost 320
+   E: CommerceChanges=[2]; SpecialistCounts={SpecialistCount={SpecialistType=INVESTIGATOR iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-10}}
+   R: maps=[EARTH]; PrereqTech=HZ_COMMON_LAW
+TJ WW WESTMINSTER_HALL "Westminster Hall" HZ_COMMON_LAW c44 cost 1920
+   E: CommerceChanges=[0,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; SpecialistCounts={SpecialistCount={SpecialistType=LAWYER iSpecialistCount=2}}; BuildingHappinessChanges={BuildingHappinessChange={BuildingType=COURTHOUSE iHappinessChange=1}}; GreatPeopleUnitType=GREAT_STATESMAN; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-20} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_COMMON_LAW; iPrereqPopulation=5; PrereqInCityBuildings=[HZ_ASSIZE_COURT]
+TJ REG CONSULAR_OFFICE "Consular Office" HZ_LAW_OF_NATIONS c55 cost 475
+   E: CommerceChanges=[0,0,0,1]; iTradeRoutes=1; iForeignTradeRouteModifier=10
+   R: maps=[EARTH]; PrereqTech=HZ_LAW_OF_NATIONS
+TJ REG PRIZE_COURT "Prize Court" HZ_LAW_OF_NATIONS c55 cost 475
+   E: CommerceChanges=[3]; DomainFreeExperiences={DomainFreeExperience={DomainType=SEA iExperience=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_LAW_OF_NATIONS; bWater=1
+TJ WW MUNSTER_HALL_OF_PEACE "Munster Hall of Peace" HZ_LAW_OF_NATIONS c55 cost 2850
+   E: CommerceChanges=[0,0,5,3]; CommerceChangeDoubleTimes=[0,0,1000]; iAnarchyModifier=-25; GreatPeopleUnitType=GREAT_STATESMAN; iGreatPeopleRateChange=3; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_LAW_OF_NATIONS; iPrereqPopulation=6; PrereqInCityBuildings=[HZ_CONSULAR_OFFICE]
+TJ NW INNS_OF_COURT "The Inns of Court" HZ_LAW_OF_NATIONS c55 cost 950
+   E: CommerceChanges=[0,0,4]; SpecialistCounts={SpecialistCount={SpecialistType=LAWYER iSpecialistCount=3}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_ASSIZE_COURT CommerceChanges=[2,1]} BuildingExtraCommerce={BuildingType=HZ_CORONERS_OFFICE CommerceChanges=[2,0,0,1]} BuildingExtraCommerce={BuildingType=HZ_LEGAL_AID_OFFICE CommerceChanges=[0,2,1]}}; GreatPeopleUnitType=GREAT_STATESMAN; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_LAW_OF_NATIONS; iPrereqPopulation=5; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_ASSIZE_COURT iNumBuildingNeeded=3} PrereqBuilding={BuildingType=HZ_CORONERS_OFFICE iNumBuildingNeeded=2}}
+TJ REG JUDGE_ADVOCATES_OFFICE "Judge Advocate's Office" HZ_HUMANITARIAN_LAW c68 cost 800
+   E: iWarWearinessModifier=-20; SpecialistCounts={SpecialistCount={SpecialistType=LAWYER iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-10}}
+   R: maps=[EARTH]; PrereqTech=HZ_HUMANITARIAN_LAW; PrereqInCityBuildings=[COURTHOUSE]
+TJ WW PEACE_PALACE "The Peace Palace" HZ_HUMANITARIAN_LAW c68 cost 4800
+   E: CommerceChanges=[0,0,6]; CommerceChangeDoubleTimes=[0,0,1000]; iEnemyWarWearinessModifier=25; GreatPeopleUnitType=GREAT_STATESMAN; iGreatPeopleRateChange=3; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=6}}
+   R: maps=[EARTH]; PrereqTech=HZ_HUMANITARIAN_LAW; iPrereqPopulation=8; PrereqInCityBuildings=[HZ_JUDGE_ADVOCATES_OFFICE]
+TJ REG LEGAL_AID_OFFICE "Legal Aid Office" HZ_HUMAN_RIGHTS c78 cost 1230
+   E: iHappiness=1; SpecialistCounts={SpecialistCount={SpecialistType=LAWYER iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-20}}
+   R: maps=[EARTH]; PrereqTech=HZ_HUMAN_RIGHTS; PrereqInCityBuildings=[COURTHOUSE]
+TJ REG DATA_PROTECTION_OFFICE "Data Protection Office" HZ_DIGITAL_RIGHTS c92 cost 2305
+   E: iHappiness=1; iEspionageDefense=10
+   R: maps=[EARTH]; PrereqTech=HZ_DIGITAL_RIGHTS; Bonus=COMPUTERS; bPrereqPower=1
+TJ REG LAUNCH_LICENSING_OFFICE "Launch Licensing Office" HZ_SPACE_LAW c94 cost 2505
+   E: CommerceChanges=[4]; UnitCombatProdModifiers={UnitCombatProdModifier={UnitCombatProd=EARLY_SPACESHIP iUnitCombatProdModifier=15}}
+   R: maps=[EARTH]; PrereqTech=HZ_SPACE_LAW; bPrereqPower=1
+TJ REG ORBITAL_ARBITRATION_COURT "Orbital Arbitration Court" HZ_SPACE_LAW c94 cost 4555
+   E: iHappiness=1; CommerceChanges=[5]; iMaintenanceModifier=-5; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-20}}
+   R: maps=[CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,TITANIC,SOLAR_SYSTEM]; PrereqTech=HZ_SPACE_LAW
+TJ REG PERSONHOOD_TRIBUNAL "Personhood Tribunal" HZ_SYNTHETIC_PERSONHOOD c106 cost 4145
+   E: iFreeSpecialist=2; iHappiness=1
+   R: maps=[EARTH]; PrereqTech=HZ_SYNTHETIC_PERSONHOOD; bPrereqPower=1
+TP REG CARAVANSERAI "Caravanserai" HZ_CARAVAN_TRADE c25 cost 153
+   E: CommerceChanges=[1]; iTradeRouteModifier=10; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-2}}
+   R: maps=[EARTH]; PrereqTech=HZ_CARAVAN_TRADE; PrereqBonuses=[CAMEL,DONKEY,HORSE,LLAMA]; ObsoleteTech=RAILROAD
+TP WW SULTAN_HAN "Sultan Han" HZ_CARAVAN_TRADE c25 cost 918
+   E: CommerceChanges=[0,0,2]; CommerceChangeDoubleTimes=[0,0,1000]; iTradeRoutes=1; iTradeRouteModifier=25; SpecialistCounts={SpecialistCount={SpecialistType=MERCHANT iSpecialistCount=1}}; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_CARAVAN_TRADE; iPrereqPopulation=3; PrereqInCityBuildings=[HZ_CARAVANSERAI]; ObsoleteTech=RAILROAD
+TP REG MONEY_CHANGER "Money Changer" HZ_BILLS_OF_EXCHANGE c47 cost 356
+   E: CommerceChanges=[2]; iForeignTradeRouteModifier=10; SpecialistCounts={SpecialistCount={SpecialistType=MERCHANT iSpecialistCount=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_BILLS_OF_EXCHANGE; PrereqOrBuildings=[MARKET,SUPERMARKET,HYPERMARKET]
+TP REG HAWALA_OFFICE "Hawala Office" HZ_BILLS_OF_EXCHANGE c47 cost 356
+   E: CommerceChanges=[3]; iTradeRouteModifier=5
+   R: maps=[EARTH]; PrereqTech=HZ_BILLS_OF_EXCHANGE; PrereqOrBuildings=[HZ_CARAVANSERAI,HZ_MONEY_CHANGER]
+TP WW MEDICI_BANK "Medici Bank" HZ_BILLS_OF_EXCHANGE c47 cost 2136
+   E: CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; iForeignTradeRouteModifier=50; SpecialistCounts={SpecialistCount={SpecialistType=MERCHANT iSpecialistCount=2}}; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_BILLS_OF_EXCHANGE; iPrereqPopulation=5; PrereqInCityBuildings=[HZ_MONEY_CHANGER]
+TP REG COUNTING_HOUSE "Counting House" HZ_DOUBLE_ENTRY_BOOKKEEPING c51 cost 410
+   E: CommerceChanges=[2]; iMaintenanceModifier=-5; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-3}}
+   R: maps=[EARTH]; PrereqTech=HZ_DOUBLE_ENTRY_BOOKKEEPING; PrereqBonuses=[PAPER]; PrereqOrBuildings=[TRADING_POST,SHOPPING_DISTRICT,MODERN_OFFICES]
+TP WW PALAZZO_SAN_GIORGIO "Palazzo San Giorgio" HZ_DOUBLE_ENTRY_BOOKKEEPING c51 cost 2460
+   E: CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; iGlobalMaintenanceModifier=-5; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_DOUBLE_ENTRY_BOOKKEEPING; iPrereqPopulation=5; bWater=1; PrereqInCityBuildings=[HZ_COUNTING_HOUSE]
+TP NW ROYAL_EXCHANGE "The Royal Exchange" HZ_DOUBLE_ENTRY_BOOKKEEPING c51 cost 820
+   E: CommerceChanges=[3]; SpecialistCounts={SpecialistCount={SpecialistType=MERCHANT iSpecialistCount=2}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_CARAVANSERAI CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=HZ_MONEY_CHANGER CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=HZ_HAWALA_OFFICE CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=HZ_COUNTING_HOUSE CommerceChanges=[2]} BuildingExtraCommerce={BuildingType=HZ_CLEARING_HOUSE CommerceChanges=[2]} BuildingExtraCommerce={BuildingType=HZ_TRADE_MARK_REGISTRY CommerceChanges=[2]} BuildingExtraCommerce={BuildingType=HZ_PROVENANCE_LEDGER CommerceChanges=[2]}}; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2
+   R: maps=[EARTH]; PrereqTech=HZ_DOUBLE_ENTRY_BOOKKEEPING; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_COUNTING_HOUSE iNumBuildingNeeded=3} PrereqBuilding={BuildingType=HZ_MONEY_CHANGER iNumBuildingNeeded=3}}; PrereqInCityBuildings=[HZ_COUNTING_HOUSE]
+TP REG CLEARING_HOUSE "Clearing House" HZ_CENTRAL_BANKING c55 cost 475
+   E: CommerceChanges=[5]; CommerceModifiers=[1]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-2}}
+   R: maps=[EARTH]; PrereqTech=HZ_CENTRAL_BANKING; PrereqInCityBuildings=[BANK]
+TP WW BANK_OF_ENGLAND "Bank of England" HZ_CENTRAL_BANKING c55 cost 2850
+   E: CommerceChanges=[0,0,2]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=BANK CommerceChanges=[2]} BuildingExtraCommerce={BuildingType=HZ_CLEARING_HOUSE CommerceChanges=[2]}}; SpecialistCounts={SpecialistCount={SpecialistType=MERCHANT iSpecialistCount=2}}; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_CENTRAL_BANKING; iPrereqPopulation=7; PrereqAmountBuildings={PrereqBuilding={BuildingType=BANK iNumBuildingNeeded=3}}; PrereqInCityBuildings=[BANK]
+TP REG TRADE_MARK_REGISTRY "Trade Mark Registry" HZ_ADVERTISING c64 cost 680
+   E: BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=ALCOHOL CommercePercents=[100]} BonusCommercePercentChange={BonusType=CLOTHING CommercePercents=[100]} BonusCommercePercentChange={BonusType=PERFUME CommercePercents=[100]} BonusCommercePercentChange={BonusType=SOAP CommercePercents=[100]} BonusCommercePercentChange={BonusType=TOBACCO CommercePercents=[100]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-4}}
+   R: maps=[EARTH]; PrereqTech=HZ_ADVERTISING; PrereqOrBuildings=[OFFICIUM,MODERN_OFFICES]
+TP REG DISPLAY_WINDOWS "Display Windows" HZ_ADVERTISING c64 cost 680
+   E: iHappiness=1; CommerceModifiers=[2]
+   R: maps=[EARTH]; PrereqTech=HZ_ADVERTISING; Bonus=GLASSWARE; PrereqOrBuildings=[MARKET,SUPERMARKET,HYPERMARKET]
+TP WW PICCADILLY_LIGHTS "Piccadilly Lights" HZ_ADVERTISING c64 cost 4620
+   E: CommerceChanges=[0,0,6]; CommerceChangeDoubleTimes=[0,0,1000]; iHappiness=2; SpecialistCounts={SpecialistCount={SpecialistType=ARTIST iSpecialistCount=1} SpecialistCount={SpecialistType=MERCHANT iSpecialistCount=1}}; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=8}}
+   R: maps=[EARTH]; PrereqTech=HZ_ADVERTISING; TechTypes={PrereqTech=ELECTRICITY}; iPrereqPopulation=10; PrereqInCityBuildings=[HZ_DISPLAY_WINDOWS]
+TP REG PROVENANCE_LEDGER "Provenance Ledger" HZ_DISTRIBUTED_LEDGERS c90 cost 2105
+   E: CommerceChanges=[5]; iTradeRouteModifier=10; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-5}}
+   R: maps=[EARTH]; PrereqTech=HZ_DISTRIBUTED_LEDGERS; bPrereqPower=1; Bonus=COMPUTERS
+TA REG COVERED_DRAINS "Covered Drains" HZ_BRICKMAKING c21 cost 125
+   E: iHealth=1; CommerceChanges=[-1]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-3} PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=-2}}
+   R: maps=[EARTH]; PrereqTech=HZ_BRICKMAKING; PrereqBonuses=[CLAY,FINE_CLAY]; ObsoleteTech=MODERN_SANITATION
+TA REG LIME_KILN "Lime Kiln" HZ_LIME_MORTAR c25 cost 153
+   E: YieldChanges=[0,2]; CommerceChanges=[1]; iHealth=-1; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=5}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_LIME_MORTAR; Bonus=STONE; PrereqBonuses=[WOOD,PRIME_TIMBER,CHARCOAL]; ObsoleteTech=MODERN_SEISMOLOGY
+TA REG PLASTERERS_WORKSHOP "Plasterers' Workshop" HZ_LIME_MORTAR c25 cost 153
+   E: CommerceChanges=[0,0,2]; iHealth=1; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=-5}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-2}}
+   R: maps=[EARTH]; PrereqTech=HZ_LIME_MORTAR; PrereqInCityBuildings=[HZ_LIME_KILN]
+TA REG VAULT_BUILDERS_YARD "Vault Builders' Yard" HZ_THE_ARCH c27 cost 168
+   E: YieldChanges=[0,1]; BuildingProductionModifiers={BuildingProductionModifier={BuildingType=AQUEDUCT iProductionModifier=25} BuildingProductionModifier={BuildingType=BRICK_BRIDGE iProductionModifier=25} BuildingProductionModifier={BuildingType=STONE_BRIDGE iProductionModifier=25} BuildingProductionModifier={BuildingType=SEWER_SYSTEM iProductionModifier=25} BuildingProductionModifier={BuildingType=CISTERN iProductionModifier=25} BuildingProductionModifier={BuildingType=BATH_HOUSE iProductionModifier=25} BuildingProductionModifier={BuildingType=CITY_GATEHOUSE iProductionModifier=25} BuildingProductionModifier={BuildingType=COLOSSEUM iProductionModifier=25}}
+   R: maps=[EARTH]; PrereqTech=HZ_THE_ARCH; PrereqBonuses=[STONE,BRICKS]; ObsoleteTech=STEEL
+TA REG QANAT_CHANNEL "Qanat Channel" HZ_QANATS c36 cost 243
+   E: iHealth=1; CommerceChanges=[-1]; bProvidesFreshWater=1; TerrainYieldChanges={TerrainYieldChange={TerrainType=DESERT YieldChanges=[1]} TerrainYieldChange={TerrainType=SCRUB YieldChanges=[1]} TerrainYieldChange={TerrainType=BADLAND YieldChanges=[1]}}
+   R: maps=[EARTH]; PrereqTech=HZ_QANATS; PrereqOrTerrain={PrereqTerrain={TerrainType=DESERT bPrereqTerrain=1} PrereqTerrain={TerrainType=DUNES bPrereqTerrain=1} PrereqTerrain={TerrainType=SCRUB bPrereqTerrain=1} PrereqTerrain={TerrainType=SALT_FLATS bPrereqTerrain=1} PrereqTerrain={TerrainType=BADLAND bPrereqTerrain=1}}
+TA REG STEPWELL "Stepwell" HZ_QANATS c36 cost 243
+   E: iHealth=1; iHappiness=1; CommerceChanges=[0,0,1]; bProvidesFreshWater=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_QANATS; PrereqBonuses=[STONE,BRICKS]
+TA REG CANAL_BASIN "Canal Basin" HZ_CANAL_LOCKS c55 cost 475
+   E: YieldChanges=[0,2]; CommerceChanges=[2]; iTradeRoutes=1; iTradeRouteModifier=10; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_CANAL_LOCKS; bRiver=1
+TA REG GRAIN_ELEVATOR "Grain Elevator" HZ_ELEVATORS c66 cost 740
+   E: iFoodKept=10; CommerceChanges=[3]; iTradeRouteModifier=5
+   R: maps=[EARTH]; PrereqTech=HZ_ELEVATORS; PrereqBonuses=[WHEAT,CORN,RICE,BARLEY]; PrereqOrBuildings=[GRANARY,MODERN_GRANARY]
+TA REG SHAKE_TABLE_LABORATORY "Shake Table Laboratory" HZ_EARTHQUAKE_ENGINEERING c81 cost 1410
+   E: CommerceChanges=[-5,6]; SpecialistCounts={SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=1} SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=-10}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_EARTHQUAKE_ENGINEERING; PrereqInCityBuildings=[UNIVERSITY]; bPrereqPower=1
+TA WW CLOACA_MAXIMA "Cloaca Maxima" HZ_THE_ARCH c27 cost 1008
+   E: iHealth=3; iAreaHealth=1; CommerceChanges=[0,0,2]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-10} PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=-5} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_THE_ARCH; iPrereqPopulation=5; bRiver=1; PrereqInCityBuildings=[HZ_COVERED_DRAINS]
+TA WW QANAT_OF_GONABAD "Qanat of Gonabad" HZ_QANATS c36 cost 1458
+   E: iHealth=2; iFoodKept=10; TerrainYieldChanges={TerrainYieldChange={TerrainType=DESERT YieldChanges=[0,0,1]} TerrainYieldChange={TerrainType=SCRUB YieldChanges=[0,0,1]} TerrainYieldChange={TerrainType=DUNES YieldChanges=[1]} TerrainYieldChange={TerrainType=SALT_FLATS YieldChanges=[1]}}; CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_QANATS; iPrereqPopulation=4; PrereqInCityBuildings=[HZ_QANAT_CHANNEL]
+TA WW CANAL_DU_MIDI "Canal du Midi" HZ_CANAL_LOCKS c55 cost 2850
+   E: iTradeRoutes=2; YieldChanges=[0,3]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_CANAL_BASIN CommerceChanges=[2]}}; CommerceChanges=[0,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_CANAL_LOCKS; iPrereqPopulation=7; PrereqInCityBuildings=[HZ_CANAL_BASIN]
+TA WW HOME_INSURANCE_BUILDING "Home Insurance Building" HZ_ELEVATORS c66 cost 4440
+   E: CommerceChanges=[6]; GlobalBuildingProductionModifiers={BuildingProductionModifier={BuildingType=SKYSCRAPER iProductionModifier=50}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=SKYSCRAPER CommerceChanges=[2]}}; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_ELEVATORS; iPrereqPopulation=10; PrereqBonuses=[IRON_WARES,STEEL_WARES]
+TA WW TORRE_LATINOAMERICANA "Torre Latinoamericana" HZ_EARTHQUAKE_ENGINEERING c81 cost 8460
+   E: CommerceChanges=[8,0,6]; CommerceChangeDoubleTimes=[0,0,1000]; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=-25}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_SHAKE_TABLE_LABORATORY CommerceChanges=[0,4]}}; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=8}}
+   R: maps=[EARTH]; PrereqTech=HZ_EARTHQUAKE_ENGINEERING; iPrereqPopulation=15; PrereqInCityBuildings=[SKYSCRAPER]; bPrereqPower=1
+TA NW ECOLE_DES_PONTS "Ecole des Ponts et Chaussees" HZ_CANAL_LOCKS c55 cost 950
+   E: CommerceChanges=[0,4,2]; iWorkerSpeedModifier=10; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_LIME_KILN CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=HZ_VAULT_BUILDERS_YARD CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_PLASTERERS_WORKSHOP CommerceChanges=[0,0,1]} BuildingExtraCommerce={BuildingType=HZ_CANAL_BASIN CommerceChanges=[2]}}; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_CANAL_LOCKS; iPrereqPopulation=6; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_LIME_KILN iNumBuildingNeeded=2} PrereqBuilding={BuildingType=HZ_VAULT_BUILDERS_YARD iNumBuildingNeeded=2} PrereqBuilding={BuildingType=HZ_PLASTERERS_WORKSHOP iNumBuildingNeeded=1}}
+TF REG QOLLQA_STOREHOUSES "Qollqa Storehouses" HZ_TERRACE_FARMING c27 cost 168
+   E: iFoodKept=10; BonusHealthChanges={BonusHealthChange={BonusType=POTATOES iHealthChange=1} BonusHealthChange={BonusType=CORN iHealthChange=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_TERRACE_FARMING; PrereqOrTerrain={PrereqTerrain={TerrainType=HILL bPrereqTerrain=1}}; PrereqOrBuildings=[GRANARY,MODERN_GRANARY]; ObsoleteTech=REFRIGERATION
+TF REG FARRIER "Farrier" HZ_HORSE_COLLAR c43 cost 310
+   E: YieldChanges=[2,1]; UnitCombatFreeExperiences={UnitCombatFreeExperience={UnitCombatType=MOUNTED iExperience=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_HORSE_COLLAR; Bonus=HORSE; PrereqBonuses=[IRON_WARES,STEEL_WARES]
+TF REG PEDIGREE_STOCK_FARM "Pedigree Stock Farm" HZ_SELECTIVE_BREEDING c59 cost 555
+   E: BonusYieldChanges={BonusYieldChange={BonusType=COW YieldChanges=[1]} BonusYieldChange={BonusType=SHEEP YieldChanges=[1]} BonusYieldChange={BonusType=PIG YieldChanges=[1]}}; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=WOOL CommercePercents=[100]} BonusCommercePercentChange={BonusType=MILK CommercePercents=[100]}}
+   R: maps=[EARTH]; PrereqTech=HZ_SELECTIVE_BREEDING; PrereqOrBuildings=[FARM_ANIMAL_COW,FARM_ANIMAL_SHEEP,FARM_ANIMAL_PIG,INDUSTRIAL_FARMS,MEAT_INDUSTRY_CONGLOMERATE]
+TF REG AGRICULTURAL_SHOW_GROUND "Agricultural Show Ground" HZ_SELECTIVE_BREEDING c59 cost 555
+   E: iHappiness=1; CommerceChanges=[1,0,2]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_SELECTIVE_BREEDING; PrereqInCityBuildings=[HZ_PEDIGREE_STOCK_FARM]
+TF REG SOIL_ANALYSIS_LABORATORY "Soil Analysis Laboratory" HZ_MINERAL_FERTILIZERS c65 cost 710
+   E: YieldModifiers=[10]; CommerceChanges=[0,1]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_MINERAL_FERTILIZERS; Bonus=FERTILIZERS
+TF REG AMMONIA_SYNTHESIS_PLANT "Ammonia Synthesis Plant" HZ_NITROGEN_FIXATION c73 cost 990
+   E: iHealth=-1; CommerceChanges=[4]; iMilitaryProductionModifier=10; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=FERTILIZERS iNumFreeBonuses=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=5} PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_NITROGEN_FIXATION; bPrereqPower=1; PrereqInCityBuildings=[FACTORY]; PrereqBonuses=[HYDROGEN,NATURAL_GAS,COAL]
+TF REG TUBE_WELL_STATION "Tube Well Station" HZ_GREEN_REVOLUTION c78 cost 1230
+   E: bProvidesFreshWater=1; YieldChanges=[3]; iHealth=1
+   R: maps=[EARTH]; PrereqTech=HZ_GREEN_REVOLUTION; bPrereqPower=1
+TF REG HIGH_YIELD_SEED_FARM "High-Yield Seed Farm" HZ_GREEN_REVOLUTION c78 cost 1230
+   E: ReplacementBuildings=[FARMSCRAPER_I]; ObsoletesToBuilding=FARMSCRAPER_I; BonusYieldModifiers={BonusYieldModifier={BonusType=WHEAT YieldModifiers=[5]} BonusYieldModifier={BonusType=RICE YieldModifiers=[5]} BonusYieldModifier={BonusType=CORN YieldModifiers=[5]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_GREEN_REVOLUTION; Bonus=FERTILIZERS; ObsoleteTech=GAIA_ECOLOGY
+TF REG AGRONOMIC_DATA_CENTER "Agronomic Data Center" HZ_PRECISION_AGRICULTURE c92 cost 2305
+   E: YieldModifiers=[10]; CommerceChanges=[0,2]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=-5}}
+   R: maps=[EARTH]; PrereqTech=HZ_PRECISION_AGRICULTURE; Bonus=COMPUTERS; bPrereqPower=1
+TF WW IFUGAO_RICE_TERRACES "Ifugao Rice Terraces" HZ_TERRACE_FARMING c27 cost 1008
+   E: PlotYieldChanges={PlotYieldChange={PlotType=PLOT_HILLS Yields=[1]}}; CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_TERRACE_FARMING; iPrereqPopulation=3; PrereqOrTerrain={PrereqTerrain={TerrainType=HILL bPrereqTerrain=1}}
+TF WW HOLKHAM_HALL "Holkham Hall" HZ_SELECTIVE_BREEDING c59 cost 3330
+   E: GlobalBuildingProductionModifiers={BuildingProductionModifier={BuildingType=HZ_PEDIGREE_STOCK_FARM iProductionModifier=50} BuildingProductionModifier={BuildingType=HZ_AGRICULTURAL_SHOW_GROUND iProductionModifier=50}}; CommerceChanges=[0,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_SELECTIVE_BREEDING; iPrereqPopulation=5; PrereqInCityBuildings=[HZ_PEDIGREE_STOCK_FARM]
+TF WW ROTHAMSTED_EXPERIMENTAL_STATION "Rothamsted Experimental Station" HZ_MINERAL_FERTILIZERS c65 cost 4260
+   E: FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=2}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=FERTILIZER_PLANT CommerceChanges=[0,2]}}; CommerceChanges=[0,0,2]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_MINERAL_FERTILIZERS; iPrereqPopulation=5; PrereqInCityBuildings=[HZ_SOIL_ANALYSIS_LABORATORY]
+TF WW INTERNATIONAL_RICE_RESEARCH_INSTITUTE "International Rice Research Institute" HZ_GREEN_REVOLUTION c78 cost 7380
+   E: iGlobalPopulationChange=1; GlobalBuildingProductionModifiers={BuildingProductionModifier={BuildingType=HZ_HIGH_YIELD_SEED_FARM iProductionModifier=50} BuildingProductionModifier={BuildingType=HZ_TUBE_WELL_STATION iProductionModifier=25}}; CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2
+   R: maps=[EARTH]; PrereqTech=HZ_GREEN_REVOLUTION; iPrereqPopulation=7; PrereqBonuses=[RICE,WHEAT,CORN]; PrereqInCityBuildings=[HZ_HIGH_YIELD_SEED_FARM]
+TF NW ROYAL_AGRICULTURAL_COLLEGE "Royal Agricultural College" HZ_MINERAL_FERTILIZERS c65 cost 1420
+   E: GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_PEDIGREE_STOCK_FARM CommerceChanges=[1,1]} BuildingExtraCommerce={BuildingType=HZ_FARRIER CommerceChanges=[1]} BuildingExtraCommerce={BuildingType=HZ_SOIL_ANALYSIS_LABORATORY CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_HIGH_YIELD_SEED_FARM CommerceChanges=[0,1]} BuildingExtraCommerce={BuildingType=HZ_AGRONOMIC_DATA_CENTER CommerceChanges=[0,2]}}; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=2}}; CommerceChanges=[0,0,2]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_MINERAL_FERTILIZERS; iPrereqPopulation=5; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_PEDIGREE_STOCK_FARM iNumBuildingNeeded=2} PrereqBuilding={BuildingType=HZ_FARRIER iNumBuildingNeeded=2}}
+TG REG COPPICE_WOOD "Coppice Wood" HZ_CHARCOAL_BURNING c23 cost 139
+   E: iHealth=1; YieldChanges=[0,1]; BonusYieldModifiers={BonusYieldModifier={BonusType=CHARCOAL YieldModifiers=[0,5]}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_CHARCOAL_BURNING; PrereqBonuses=[WOOD,PRIME_TIMBER]; ObsoleteTech=HZ_COKE_SMELTING
+TG REG FAIENCE_WORKSHOP "Faience Workshop" HZ_GLAZING c25 cost 153
+   E: iHappiness=1; CommerceChanges=[1,0,2]; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=2}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_GLAZING; Bonus=SAND
+TG WW JINGDEZHEN_KILNS "Imperial Kilns of Jingdezhen" HZ_GLAZING c25 cost 1566
+   E: ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=PORCELAIN iNumFreeBonuses=3}}; CommerceChanges=[3,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4} PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_GLAZING; TechTypes={PrereqTech=AESTHETICS}; iPrereqPopulation=3; Bonus=FINE_CLAY; PrereqOrBuildings=[PORCELAIN_WORKSHOP,FACTORY_PORCELAIN_WARES,MANUFACTURING_DISTRICT]
+TG REG WATER_BLOWN_FURNACE "Water-Blown Furnace" HZ_BLAST_FURNACE c43 cost 310
+   E: iHealth=-1; YieldChanges=[0,1]; YieldModifiers=[0,5]; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=10}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_BLAST_FURNACE; bRiver=1; Bonus=IRON_ORE; PrereqBonuses=[CHARCOAL,COAL]; PrereqOrBuildings=[FORGE,FOUNDRY,METALS_MEGACOMPLEX]
+TG REG FINERY_FORGE "Finery Forge" HZ_BLAST_FURNACE c43 cost 310
+   E: iHealth=-1; YieldChanges=[0,1]; CommerceChanges=[3]; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=10}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_BLAST_FURNACE; Bonus=IRON_INGOTS; PrereqInCityBuildings=[HZ_WATER_BLOWN_FURNACE]; ObsoleteTech=STEEL
+TG WW IRON_LION_OF_CANGZHOU "Iron Lion of Cangzhou" HZ_BLAST_FURNACE c43 cost 1860
+   E: BonusProductionModifiers={BonusProductionModifier={BonusType=IRON_INGOTS iProductonModifier=50}}; CommerceChanges=[0,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_WATER_BLOWN_FURNACE CommerceChanges=[2]}}; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_BLAST_FURNACE; iPrereqPopulation=3; PrereqInCityBuildings=[HZ_WATER_BLOWN_FURNACE]
+TG REG COKE_OVENS "Coke Ovens" HZ_COKE_SMELTING c59 cost 555
+   E: iHealth=-2; YieldModifiers=[0,5]; BonusYieldModifiers={BonusYieldModifier={BonusType=IRON_INGOTS YieldModifiers=[0,5]}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=15}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_COKE_SMELTING; Bonus=COAL
+TG WW IRON_BRIDGE "The Iron Bridge" HZ_COKE_SMELTING c59 cost 3330
+   E: iTradeRoutes=1; BonusYieldModifiers={BonusYieldModifier={BonusType=IRON_INGOTS YieldModifiers=[0,10]}}; CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=6}}
+   R: maps=[EARTH]; PrereqTech=HZ_COKE_SMELTING; iPrereqPopulation=5; bRiver=1; Bonus=IRON_INGOTS; PrereqInCityBuildings=[HZ_COKE_OVENS]
+TG NW FREIBERG_MINING_ACADEMY "Freiberg Mining Academy" HZ_COKE_SMELTING c59 cost 1110
+   E: CommerceChanges=[0,4]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_WATER_BLOWN_FURNACE CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_FINERY_FORGE CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_COKE_OVENS CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_ELECTROLYTIC_REFINERY CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_ALUMINA_REFINERY CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_RARE_EARTH_SEPARATION_PLANT CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_CATOM_FOUNDRY CommerceChanges=[0,2]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_COKE_SMELTING; iPrereqPopulation=5; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_WATER_BLOWN_FURNACE iNumBuildingNeeded=2} PrereqBuilding={BuildingType=HZ_COKE_OVENS iNumBuildingNeeded=1}}
+TG REG RUBBER_GOODS_WORKS "Rubber Goods Works" HZ_VULCANIZATION c65 cost 710
+   E: iHealth=-1; YieldChanges=[0,2]; CommerceChanges=[4]; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=15}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_VULCANIZATION; TechTypes={PrereqTech=REFINING}; Bonus=VULCANIZED_RUBBER
+TG REG ELECTROLYTIC_REFINERY "Electrolytic Refinery" HZ_ALUMINUM_SMELTING c65 cost 710
+   E: YieldChanges=[0,1]; CommerceChanges=[3]; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=SILVER_INGOTS CommercePercents=[100]} BonusCommercePercentChange={BonusType=GOLD_INGOTS CommercePercents=[100]}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=5}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=2} PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_ALUMINUM_SMELTING; Bonus=COPPER_INGOTS
+TG REG ALUMINA_REFINERY "Alumina Refinery" HZ_ALUMINUM_SMELTING c65 cost 950
+   E: iHealth=-1; YieldChanges=[0,3]; CommerceChanges=[2]; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=5}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_ALUMINUM_SMELTING; TechTypes={PrereqTech=INDUSTRIALISM}; Bonus=BAUXITE_ORE
+TG REG RARE_EARTH_SEPARATION_PLANT "Rare Earth Separation Plant" HZ_RARE_EARTH_PROCESSING c87 cost 1845
+   E: iHealth=-1; YieldChanges=[0,3]; CommerceChanges=[2,3]; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=10}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=10} PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_RARE_EARTH_PROCESSING; Bonus=RARE_EARTH_MINERALS; bPrereqPower=1
+TG WW BAYAN_OBO "Bayan Obo Mines" HZ_RARE_EARTH_PROCESSING c87 cost 11070
+   E: iHealth=-2; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=RARE_EARTH_MINERALS iNumFreeBonuses=4}}; YieldChanges=[0,6]; CommerceChanges=[10,5]; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=25} PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_RARE_EARTH_PROCESSING; iPrereqPopulation=10; PrereqInCityBuildings=[HZ_RARE_EARTH_SEPARATION_PLANT]
+TG REG CATOM_FOUNDRY "Catom Foundry" HZ_PROGRAMMABLE_MATTER c114 cost 5655
+   E: YieldChanges=[0,30]; CommerceChanges=[5,5]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=CLAYTRONIC_ATOMS iNumFreeBonuses=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_PROGRAMMABLE_MATTER; bPrereqPower=1
+TW REG SIGNAL_DRUMS "Signal Drums" HZ_SIGNALING c11 cost 62
+   E: iDefense=5; CommerceChanges=[0,0,1,1]
+   R: maps=[EARTH]; PrereqTech=HZ_SIGNALING; Bonus=PERCUSSION_INSTRUMENTS; ObsoleteTech=TELEGRAPH
+TW REG SEALED_STOREHOUSE "Sealed Storehouse" HZ_TOKENS_AND_SEALS c25 cost 153
+   E: CommerceChanges=[2]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=CRIME iAmountPerTurn=-3}}
+   R: maps=[EARTH]; PrereqTech=HZ_TOKENS_AND_SEALS; PrereqBonuses=[CLAY,FINE_CLAY]; PrereqOrBuildings=[STORAGE_PIT,GRANARY,MODERN_GRANARY]; ObsoleteTech=HZ_DOUBLE_ENTRY_BOOKKEEPING
+TW REG PARCHMENT_MAKER "Parchment Maker" HZ_THE_CODEX c36 cost 243
+   E: CommerceChanges=[1,1,1]; iHealth=-1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_THE_CODEX; Bonus=HIDE; PrereqOrBuildings=[BARTER_POST,TRADING_POST,SHOPPING_DISTRICT]; ObsoleteTech=PRINTING_PRESS
+TW REG BINDERY "Bindery" HZ_THE_CODEX c36 cost 243
+   E: CommerceChanges=[0,2,1]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_THE_CODEX; PrereqOrBuildings=[HZ_PARCHMENT_MAKER,PAPER_MAKER,FACTORY_PAPER,ELECTRONIC_PAPER_MAKER]
+TW WW ST_CATHERINES_LIBRARY "Saint Catherine's Library" HZ_THE_CODEX c36 cost 1458
+   E: CommerceChanges=[0,0,4]; CommerceChangeDoubleTimes=[0,0,1000]; FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=1} FreeSpecialistCount={SpecialistType=PRIEST iFreeSpecialistCount=1}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_THE_CODEX; iPrereqPopulation=3; PrereqInCityBuildings=[HZ_BINDERY]
+TW REG BLOCK_PRINTING_HOUSE "Block Printing House" HZ_WOODBLOCK_PRINTING c47 cost 356
+   E: CommerceChanges=[0,1,3]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_WOODBLOCK_PRINTING; Bonus=PAPER; PrereqBonuses=[WOOD,PRIME_TIMBER,BAMBOO]; ObsoleteTech=INDUSTRIALISM
+TW WW TRIPITAKA_KOREANA "Tripitaka Koreana" HZ_WOODBLOCK_PRINTING c47 cost 2136
+   E: CommerceChanges=[0,0,6]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalCommerceModifiers=[0,0,3]; GreatPeopleUnitType=PROPHET; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_WOODBLOCK_PRINTING; iPrereqPopulation=5; PrereqInCityBuildings=[HZ_BLOCK_PRINTING_HOUSE]
+TW WW EANNA_ARCHIVE "Eanna Archive" HZ_TOKENS_AND_SEALS c25 cost 918
+   E: CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_SEALED_STOREHOUSE CommerceChanges=[1,1]} BuildingExtraCommerce={BuildingType=SEAL_MAKER CommerceChanges=[1]}}; GreatPeopleUnitType=MERCHANT; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_TOKENS_AND_SEALS; iPrereqPopulation=3; PrereqOrBuildings=[HZ_SEALED_STOREHOUSE,SEAL_MAKER]; ObsoleteTech=HZ_DOUBLE_ENTRY_BOOKKEEPING
+TW REG SEMAPHORE_TOWER "Semaphore Tower" HZ_SEMAPHORE_LINES c60 cost 580
+   E: CommerceChanges=[0,0,0,3]; iEspionageDefense=5
+   R: maps=[EARTH]; PrereqTech=HZ_SEMAPHORE_LINES; ObsoleteTech=RADIO
+TW WW CHAPPE_TELEGRAPH_LINE "Chappe Telegraph Line" HZ_SEMAPHORE_LINES c60 cost 3480
+   E: CommerceChanges=[0,0,3]; CommerceChangeDoubleTimes=[0,0,1000]; iGlobalWarWearinessModifier=-25; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_SEMAPHORE_LINES; iPrereqPopulation=5; PrereqInCityBuildings=[HZ_SEMAPHORE_TOWER]; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_SEMAPHORE_TOWER iNumBuildingNeeded=3}}
+TW REG TYPING_POOL "Typing Pool" HZ_TYPEWRITER c66 cost 740
+   E: CommerceChanges=[2]; iMaintenanceModifier=-5
+   R: maps=[EARTH]; PrereqTech=HZ_TYPEWRITER; Bonus=TYPEWRITERS; PrereqOrBuildings=[OFFICIUM,MODERN_OFFICES]; ObsoleteTech=PERSONAL_COMPUTERS
+TW NW STATIONERS_HALL "Stationers' Hall" HZ_TYPEWRITER c66 cost 1480
+   E: CommerceChanges=[0,0,4]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_BINDERY CommerceChanges=[0,1,1]} BuildingExtraCommerce={BuildingType=HZ_BLOCK_PRINTING_HOUSE CommerceChanges=[0,0,2]} BuildingExtraCommerce={BuildingType=HZ_TYPING_POOL CommerceChanges=[2]} BuildingExtraCommerce={BuildingType=PRINTERS_WORKSHOP CommerceChanges=[0,0,1]}}; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_TYPEWRITER; iPrereqPopulation=5; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_BINDERY iNumBuildingNeeded=3} PrereqBuilding={BuildingType=HZ_BLOCK_PRINTING_HOUSE iNumBuildingNeeded=2} PrereqBuilding={BuildingType=HZ_TYPING_POOL iNumBuildingNeeded=2}}
+TW REG PACKET_EXCHANGE "Packet Exchange" HZ_PACKET_SWITCHING c81 cost 1410
+   E: CommerceChanges=[0,5]; iTradeRoutes=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_PACKET_SWITCHING; bPrereqPower=1; Bonus=COMPUTERS; PrereqOrBuildings=[TELEPHONE_NETWORK,COMPUTER_NETWORK]
+TW WW ARPANET "ARPANET" HZ_PACKET_SWITCHING c81 cost 8460
+   E: CommerceChanges=[0,10,2]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalCommerceModifiers=[0,5]; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_PACKET_SWITCHING; iPrereqPopulation=7; bPrereqPower=1; Bonus=COMPUTERS; PrereqInCityBuildings=[HZ_PACKET_EXCHANGE]
+TW REG WEB_PUBLISHING_HOUSE "Web Publishing House" HZ_HYPERTEXT c87 cost 1845
+   E: CommerceChanges=[2,0,6]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_HYPERTEXT; bPrereqPower=1; Bonus=COMPUTERS; PrereqOrBuildings=[COMPUTER_NETWORK,HZ_PACKET_EXCHANGE]
+TW REG DEEP_SPACE_GROUND_STATION "Deep Space Ground Station" HZ_INTERPLANETARY_INTERNET c105 cost 3975
+   E: CommerceChanges=[0,12]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_INTERPLANETARY_INTERNET; bPrereqPower=1
+TW REG BUNDLE_RELAY_STATION "Bundle Relay Station" HZ_INTERPLANETARY_INTERNET c105 cost 5055
+   E: CommerceChanges=[0,12]; iHappiness=1
+   R: maps=[CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,TITANIC,SOLAR_SYSTEM]; PrereqTech=HZ_INTERPLANETARY_INTERNET
+TU REG TABLET_ARCHIVE "Tablet Archive" HZ_SCRIBAL_SCHOOLS c30 cost 192
+   E: iMaintenanceModifier=-5; CommerceChanges=[1,2,1]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_SCRIBAL_SCHOOLS; PrereqBonuses=[TABLETS,SCROLLS]; ObsoleteTech=EDUCATION
+TU REG STOA "Stoa" HZ_ACADEMIES c36 cost 243
+   E: iHappiness=1; CommerceChanges=[0,2,2]; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=6}}
+   R: maps=[EARTH]; PrereqTech=HZ_ACADEMIES; ObsoleteTech=COMPULSORY_EDUCATION
+TU REG MONASTERY_SCHOOL "Monastery School" HZ_MONASTICISM c45 cost 332
+   E: CommerceChanges=[0,3,1]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_MONASTICISM; PrereqBonuses=[SCROLLS,TABLETS,PAPER,BOOKS]; ObsoleteTech=COMPULSORY_EDUCATION
+TU REG PARISH_SCHOOL "Parish School" HZ_REFORMATION c53 cost 440
+   E: ReplacementBuildings=[ELEMENTARY_SCHOOL]; CommerceChanges=[0,2,1]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=15}}
+   R: maps=[EARTH]; PrereqTech=HZ_REFORMATION; Bonus=BOOKS
+TU REG PHILOSOPHICAL_SOCIETY "Philosophical Society" HZ_SCIENTIFIC_SOCIETIES c55 cost 475
+   E: CommerceChanges=[0,4,1]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_SCIENTIFIC_SOCIETIES; PrereqInCityBuildings=[LIBRARY]
+TU REG SUBSCRIPTION_LIBRARY "Subscription Library" HZ_ENCYCLOPEDISM c57 cost 515
+   E: iHappiness=1; CommerceChanges=[0,3,2]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=8}}
+   R: maps=[EARTH]; PrereqTech=HZ_ENCYCLOPEDISM; Bonus=BOOKS; PrereqInCityBuildings=[LIBRARY]
+TU REG TEACHING_LABORATORY "Teaching Laboratory" HZ_RESEARCH_UNIVERSITIES c62 cost 630
+   E: CommerceChanges=[0,6]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=15}}
+   R: maps=[EARTH]; PrereqTech=HZ_RESEARCH_UNIVERSITIES; Bonus=GLASSWARE; PrereqBonuses=[CHEMICALS]; PrereqInCityBuildings=[UNIVERSITY]
+TU REG RESEARCH_SEMINAR "Research Seminar" HZ_RESEARCH_UNIVERSITIES c62 cost 630
+   E: CommerceModifiers=[0,5]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_RESEARCH_UNIVERSITIES; PrereqInCityBuildings=[UNIVERSITY]
+TU REG KINDERGARTEN "Kindergarten" HZ_PEDAGOGY c64 cost 680
+   E: iHappiness=1; iHealth=1; CommerceChanges=[0,1,2]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=12}}
+   R: maps=[EARTH]; PrereqTech=HZ_PEDAGOGY
+TU REG NORMAL_SCHOOL "Normal School" HZ_PEDAGOGY c64 cost 680
+   E: CommerceChanges=[0,3]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=20}}
+   R: maps=[EARTH]; PrereqTech=HZ_PEDAGOGY; PrereqOrBuildings=[HZ_PARISH_SCHOOL,ELEMENTARY_SCHOOL]
+TU REG SCIENCE_PARK "Science Park" HZ_BIG_SCIENCE c75 cost 1080
+   E: CommerceChanges=[4,8]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1} SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_BIG_SCIENCE; bPrereqPower=1; PrereqInCityBuildings=[UNIVERSITY]
+TU REG HACKERSPACE "Hackerspace" HZ_OPEN_KNOWLEDGE c90 cost 2105
+   E: YieldChanges=[0,3]; CommerceChanges=[0,6]; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_OPEN_KNOWLEDGE; bPrereqPower=1; Bonus=COMPUTERS
+TU WW EDUBBA_OF_NIPPUR "Edubba of Nippur" HZ_SCRIBAL_SCHOOLS c30 cost 1152
+   E: CommerceChanges=[0,0,2]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=SCHOOL_OF_SCRIBES CommerceChanges=[0,1,1]} BuildingExtraCommerce={BuildingType=HZ_TABLET_ARCHIVE CommerceChanges=[0,1]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_SCRIBAL_SCHOOLS; iPrereqPopulation=3; Bonus=TABLETS; ObsoleteTech=EDUCATION
+TU WW JIXIA_ACADEMY "Jixia Academy" HZ_ACADEMIES c36 cost 1458
+   E: CommerceChanges=[0,6,3]; CommerceChangeDoubleTimes=[0,0,1000]; FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=1}}; iGreatPeopleRateModifier=15; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=15} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_ACADEMIES; iPrereqPopulation=5; PrereqOrBuildings=[LIBRARY,HZ_STOA]; ObsoleteTech=JOURNALISM
+TU WW NALANDA_MAHAVIHARA "Nalanda Mahavihara" HZ_MONASTICISM c45 cost 1992
+   E: CommerceChanges=[0,8,4]; CommerceChangeDoubleTimes=[0,0,1000]; FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=2}}; iTradeRoutes=1; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=25} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_MONASTICISM; iPrereqPopulation=6; PrereqInCityBuildings=[HZ_MONASTERY_SCHOOL]
+TU NW INSTITUT_DE_FRANCE "Institut de France" HZ_ENCYCLOPEDISM c57 cost 1030
+   E: CommerceChanges=[0,4,3]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_PHILOSOPHICAL_SOCIETY CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_SUBSCRIPTION_LIBRARY CommerceChanges=[0,1,1]} BuildingExtraCommerce={BuildingType=HZ_PARISH_SCHOOL CommerceChanges=[0,1]} BuildingExtraCommerce={BuildingType=HZ_TEACHING_LABORATORY CommerceChanges=[0,1]} BuildingExtraCommerce={BuildingType=HZ_RESEARCH_SEMINAR CommerceChanges=[0,1]} BuildingExtraCommerce={BuildingType=HZ_NORMAL_SCHOOL CommerceChanges=[0,1]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=15} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_ENCYCLOPEDISM; PrereqInCityBuildings=[HZ_PHILOSOPHICAL_SOCIETY]; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_PHILOSOPHICAL_SOCIETY iNumBuildingNeeded=3} PrereqBuilding={BuildingType=HZ_SUBSCRIPTION_LIBRARY iNumBuildingNeeded=2}}
+TU WW HUMBOLDT_UNIVERSITY "Humboldt University" HZ_RESEARCH_UNIVERSITIES c62 cost 3780
+   E: CommerceChanges=[0,10,3]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=UNIVERSITY CommerceChanges=[0,2]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=25} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_RESEARCH_UNIVERSITIES; iPrereqPopulation=8; PrereqInCityBuildings=[UNIVERSITY,HZ_RESEARCH_SEMINAR]
+TU WW BERKELEY_RADIATION_LABORATORY "Berkeley Radiation Laboratory" HZ_BIG_SCIENCE c75 cost 6480
+   E: CommerceModifiers=[0,20]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=2} SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=2}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=3; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=20} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_BIG_SCIENCE; iPrereqPopulation=10; bPrereqPower=1; PrereqInCityBuildings=[HZ_SCIENCE_PARK]
+TU WW OPEN_ENCYCLOPEDIA "The Open Encyclopedia" HZ_OPEN_KNOWLEDGE c90 cost 12630
+   E: CommerceChanges=[0,15,5]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=LIBRARY CommerceChanges=[0,2,1]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=3; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=30}}
+   R: maps=[EARTH]; PrereqTech=HZ_OPEN_KNOWLEDGE; bPrereqPower=1; PrereqInCityBuildings=[HZ_HACKERSPACE]
+TB REG ROOT_CUTTERS_GARDEN "Root-Cutter's Garden" HZ_NATURAL_HISTORY c38 cost 261
+   E: CommerceChanges=[0,1]; iHealth=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-5} PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_NATURAL_HISTORY
+TB WW ARISTOTLES_LAGOON "Aristotle's Lagoon" HZ_NATURAL_HISTORY c38 cost 1566
+   E: CommerceChanges=[0,3,2]; CommerceChangeDoubleTimes=[0,0,1000]; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=FISH CommercePercents=[0,100]} BonusCommercePercentChange={BonusType=CLAM CommercePercents=[0,100]} BonusCommercePercentChange={BonusType=CRAB CommercePercents=[0,100]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=8} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_NATURAL_HISTORY; ConstructCondition={Greater={AttributeType=POPULATION Constant=3}}; bWater=1
+TB REG HERBARIUM "Herbarium" HZ_PHYSIC_GARDENS c53 cost 440
+   E: CommerceChanges=[-1,3]; TechCommerceChanges={TechCommerceChange={TechType=HZ_SCIENTIFIC_EXPEDITIONS CommercePercents=[0,200]} TechCommerceChange={TechType=HZ_CONSERVATION_BIOLOGY CommercePercents=[0,300]}}; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_PHYSIC_GARDENS; Bonus=PAPER; PrereqOrBuildings=[HZ_ROOT_CUTTERS_GARDEN,UNIVERSITY]
+TB WW BOTANICAL_GARDEN_OF_PADUA "Botanical Garden of Padua" HZ_PHYSIC_GARDENS c53 cost 2640
+   E: CommerceChanges=[0,3,3]; CommerceChangeDoubleTimes=[0,0,1000]; iHealth=3; GreatPeopleUnitType=DOCTOR; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-15} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_PHYSIC_GARDENS; ConstructCondition={Greater={AttributeType=POPULATION Constant=4}}; PrereqInCityBuildings=[UNIVERSITY]
+TB REG ACCLIMATIZATION_GARDEN "Acclimatization Garden" HZ_SCIENTIFIC_EXPEDITIONS c59 cost 555
+   E: YieldChanges=[1]; BonusHealthChanges={BonusHealthChange={BonusType=TEA iHealthChange=1} BonusHealthChange={BonusType=SPICES iHealthChange=1} BonusHealthChange={BonusType=SUGAR iHealthChange=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_SCIENTIFIC_EXPEDITIONS; PrereqOrBuildings=[HZ_HERBARIUM,ARBORETUM,AGROFOREST]; ObsoleteTech=HZ_CONSERVATION_BIOLOGY
+TB WW VOYAGE_OF_THE_BEAGLE "Voyage of the Beagle" HZ_SCIENTIFIC_EXPEDITIONS c59 cost 3330
+   E: CommerceChanges=[0,6,3]; CommerceChangeDoubleTimes=[0,0,1000]; FreeSpecialistCounts={FreeSpecialistCount={SpecialistType=SCIENTIST iFreeSpecialistCount=1}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=3; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_SCIENTIFIC_EXPEDITIONS; ConstructCondition={Greater={AttributeType=POPULATION Constant=5}}; bWater=1; iMinAreaSize=10; PrereqOrBuildings=[SHIPYARD,DRYDOCK,NAVAL_YARD]
+TB NW LINNEAN_SOCIETY "Linnean Society" HZ_SCIENTIFIC_EXPEDITIONS c59 cost 1110
+   E: CommerceChanges=[0,4,2]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_ROOT_CUTTERS_GARDEN CommerceChanges=[0,1]} BuildingExtraCommerce={BuildingType=HZ_HERBARIUM CommerceChanges=[0,2,1]}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: maps=[EARTH]; PrereqTech=HZ_SCIENTIFIC_EXPEDITIONS; ConstructCondition={Greater={AttributeType=POPULATION Constant=5}}; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_ROOT_CUTTERS_GARDEN iNumBuildingNeeded=1} PrereqBuilding={BuildingType=HZ_HERBARIUM iNumBuildingNeeded=1}}
+TB REG RADIOCARBON_LABORATORY "Radiocarbon Laboratory" HZ_RADIOMETRIC_DATING c81 cost 1410
+   E: CommerceChanges=[-10,6]; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=FOSSILS CommercePercents=[0,200]}}; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=6}}
+   R: maps=[EARTH]; PrereqTech=HZ_RADIOMETRIC_DATING; PrereqInCityBuildings=[LABORATORY]
+TB REG SEISMOGRAPH_STATION "Seismograph Station" HZ_PLATE_TECTONICS c81 cost 1410
+   E: CommerceChanges=[-5,5]; iHappiness=1; TechCommerceChanges={TechCommerceChange={TechType=VOLCANOLOGY CommercePercents=[0,300]}}; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_PLATE_TECTONICS; PrereqInCityBuildings=[GEOLOGY_LAB]
+TB WW LAMONT_GEOLOGICAL_OBSERVATORY "Lamont Geological Observatory" HZ_PLATE_TECTONICS c81 cost 8460
+   E: CommerceChanges=[0,10,3]; CommerceChangeDoubleTimes=[0,0,1000]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_SEISMOGRAPH_STATION CommerceChanges=[0,3]} BuildingExtraCommerce={BuildingType=HZ_RADIOCARBON_LABORATORY CommerceChanges=[0,3]}}; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=2}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=12}}
+   R: maps=[EARTH]; PrereqTech=HZ_PLATE_TECTONICS; ConstructCondition={Greater={AttributeType=POPULATION Constant=9}}; PrereqInCityBuildings=[HZ_SEISMOGRAPH_STATION]
+TB REG SEED_BANK "Seed Bank" HZ_CONSERVATION_BIOLOGY c87 cost 1845
+   E: CommerceChanges=[-2]; YieldChanges=[1]; iHealth=2
+   R: maps=[EARTH]; PrereqTech=HZ_CONSERVATION_BIOLOGY; Bonus=REFRIGERATORS
+TB REG WILDLIFE_CORRIDOR "Wildlife Corridor" HZ_CONSERVATION_BIOLOGY c87 cost 1845
+   E: CommerceChanges=[0,0,2]; iHappiness=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=-5} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_CONSERVATION_BIOLOGY; PrereqOrBuildings=[RANGER_STATION,STATE_PARK]
+TB WW RED_LIST "Red List of Threatened Species" HZ_CONSERVATION_BIOLOGY c87 cost 11070
+   E: CommerceChanges=[0,0,5]; CommerceChangeDoubleTimes=[0,0,1000]; iHappiness=1; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_SEED_BANK CommerceChanges=[0,3]} BuildingExtraCommerce={BuildingType=HZ_WILDLIFE_CORRIDOR CommerceChanges=[0,0,3]}}; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2
+   R: maps=[EARTH]; PrereqTech=HZ_CONSERVATION_BIOLOGY; ConstructCondition={Greater={AttributeType=POPULATION Constant=11}}; PrereqInCityBuildings=[HZ_WILDLIFE_CORRIDOR]
+TB REG DIRECT_AIR_CAPTURE_PLANT "Direct Air Capture Plant" HZ_CARBON_CAPTURE c106 cost 4145
+   E: CommerceChanges=[-4]; iHealth=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=-40}}
+   R: maps=[EARTH]; PrereqTech=HZ_CARBON_CAPTURE; bPrereqPower=1; Bonus=CHEMICALS
+TB REG MINERAL_CARBONATION_WORKS "Mineral Carbonation Works" HZ_CARBON_CAPTURE c106 cost 4145
+   E: YieldChanges=[0,3]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=-20}}
+   R: maps=[EARTH]; PrereqTech=HZ_CARBON_CAPTURE; bPrereqPower=1; PrereqInCityBuildings=[HZ_DIRECT_AIR_CAPTURE_PLANT]
+TB REG ANCIENT_DNA_LABORATORY "Ancient DNA Laboratory" HZ_DE_EXTINCTION c105 cost 3975
+   E: CommerceChanges=[-10,12]; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=FOSSILS CommercePercents=[0,300]}}; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=6}}
+   R: maps=[EARTH]; PrereqTech=HZ_DE_EXTINCTION; bPrereqPower=1; PrereqInCityBuildings=[CLONING_LABORATORY]
+TE REG ENGINE_HOUSE "Engine House" HZ_ATMOSPHERIC_ENGINE c58 cost 535
+   E: iHealth=-1; YieldChanges=[0,2]; BonusYieldChanges={BonusYieldChange={BonusType=COAL YieldChanges=[0,1]} BonusYieldChange={BonusType=IRON_ORE YieldChanges=[0,1]} BonusYieldChange={BonusType=COPPER_ORE YieldChanges=[0,1]} BonusYieldChange={BonusType=TIN_ORE YieldChanges=[0,1]} BonusYieldChange={BonusType=LEAD_ORE YieldChanges=[0,1]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_ATMOSPHERIC_ENGINE; Bonus=COAL; PrereqInCityBuildings=[MINING_CAMP]
+TE WW DUDLEY_CASTLE_ENGINE "Dudley Castle Engine" HZ_ATMOSPHERIC_ENGINE c58 cost 3210
+   E: YieldChanges=[0,4]; YieldModifiers=[0,10]; GlobalBuildingProductionModifiers={BuildingProductionModifier={BuildingType=HZ_ENGINE_HOUSE iProductionModifier=50}}; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_ATMOSPHERIC_ENGINE; Bonus=COAL; PrereqInCityBuildings=[HZ_ENGINE_HOUSE]
+TE REG ELECTROPLATING_WORKS "Electroplating Works" HZ_VOLTAIC_PILE c63 cost 655
+   E: YieldChanges=[0,1]; CommerceChanges=[3]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=SILVER_WARES iNumFreeBonuses=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_VOLTAIC_PILE; Bonus=COPPER_WARES; PrereqBonuses=[SILVER_INGOTS]
+TE WW ROYAL_INSTITUTION "Royal Institution" HZ_VOLTAIC_PILE c63 cost 3930
+   E: CommerceChanges=[0,0,3]; CommerceModifiers=[0,15]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=2}}; GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=15} PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_VOLTAIC_PILE; iPrereqPopulation=6; PrereqInCityBuildings=[UNIVERSITY]
+TE REG DYNAMO_WORKS "Dynamo Works" HZ_ELECTROMAGNETISM c64 cost 680
+   E: YieldChanges=[0,3]; YieldModifiers=[0,10]; TechYieldChanges={TechYieldChange={PrereqTech=ELECTRICITY TechYield=[0,200]}}; SpecialistCounts={SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=1}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=5}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_ELECTROMAGNETISM; Bonus=IRON_WARES; PrereqBonuses=[COPPER_WARES,COPPER_INGOTS]
+TE REG ELECTRICAL_LABORATORY "Electrical Laboratory" HZ_ELECTROMAGNETISM c64 cost 680
+   E: CommerceChanges=[-5,4]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=5}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_ELECTROMAGNETISM; PrereqInCityBuildings=[UNIVERSITY]
+TE REG SUBSTATION "Substation" HZ_ALTERNATING_CURRENT c68 cost 800
+   E: PowerYieldModifiers=[0,10,5]; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_ALTERNATING_CURRENT; PrereqInCityBuildings=[POWER_LINES]
+TE WW ADAMS_POWER_PLANT "Adams Power Plant" HZ_ALTERNATING_CURRENT c68 cost 4800
+   E: YieldChanges=[0,10]; bPower=1; FreeAreaBuilding=HZ_SUBSTATION; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_ALTERNATING_CURRENT; bRiver=1; PrereqInCityBuildings=[HYDRO_PLANT,HZ_SUBSTATION]
+TE NW INSTITUTION_OF_ELECTRICAL_ENGINEERS "Institution of Electrical Engineers" HZ_ALTERNATING_CURRENT c68 cost 1600
+   E: CommerceChanges=[0,5]; SpecialistCounts={SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=2}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_DYNAMO_WORKS CommerceChanges=[2]} BuildingExtraCommerce={BuildingType=HZ_ELECTRICAL_LABORATORY CommerceChanges=[0,2]} BuildingExtraCommerce={BuildingType=HZ_SUBSTATION CommerceChanges=[1,1]} BuildingExtraCommerce={BuildingType=HZ_BATTERY_STORAGE_FARM CommerceChanges=[2]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=5}}
+   R: maps=[EARTH]; PrereqTech=HZ_ALTERNATING_CURRENT; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_DYNAMO_WORKS iNumBuildingNeeded=2} PrereqBuilding={BuildingType=HZ_ELECTRICAL_LABORATORY iNumBuildingNeeded=1} PrereqBuilding={BuildingType=HZ_SUBSTATION iNumBuildingNeeded=2}}
+TE REG BATTERY_CELL_PLANT "Battery Cell Plant" HZ_LITHIUM_ION_BATTERIES c87 cost 1845
+   E: iHealth=-1; YieldChanges=[0,3]; CommerceChanges=[3]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=ELECTROLYTIC_CELLS iNumFreeBonuses=1}}; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=10}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=3}}
+   R: maps=[EARTH]; PrereqTech=HZ_LITHIUM_ION_BATTERIES; bPrereqPower=1; Bonus=LITHIUM; PrereqInCityBuildings=[FACTORY]
+TE REG BATTERY_RECYCLING_PLANT "Battery Recycling Plant" HZ_LITHIUM_ION_BATTERIES c87 cost 1845
+   E: YieldChanges=[0,2]; CommerceChanges=[2]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=LITHIUM iNumFreeBonuses=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=-4}}
+   R: maps=[EARTH]; PrereqTech=HZ_LITHIUM_ION_BATTERIES; Bonus=ELECTROLYTIC_CELLS; PrereqInCityBuildings=[FACTORY]
+TE REG BATTERY_STORAGE_FARM "Battery Storage Farm" HZ_GRID_STORAGE c92 cost 2305
+   E: YieldChanges=[0,5]; Properties={Property={PropertyType=FLAMMABILITY iPropertyValue=10}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=-6}}
+   R: maps=[EARTH]; PrereqTech=HZ_GRID_STORAGE; Bonus=ELECTROLYTIC_CELLS; PrereqInCityBuildings=[POWER_LINES]; PrereqOrBuildings=[SOLAR_PHOTOVOLTAIC_POWER_PLANT,SOLAR_MIRROR_ARRAY_POWER_PLANT,WIND_FARM]
+TE WW DINORWIG_POWER_STATION "Dinorwig Power Station" HZ_GRID_STORAGE c92 cost 13830
+   E: bPower=1; GlobalYieldModifiers=[0,5]; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=4}}
+   R: maps=[EARTH]; PrereqTech=HZ_GRID_STORAGE; PrereqInCityBuildings=[HZ_BATTERY_STORAGE_FARM]; PrereqOrBuildings=[HYDRO_PLANT,RENEWABLE_MEGACOMPLEX]
+TE REG POWERSAT_ASSEMBLY_YARD "Powersat Assembly Yard" HZ_ORBITAL_SOLAR_POWER c104 cost 4755
+   E: YieldChanges=[0,10]; BuildingProductionModifiers={BuildingProductionModifier={BuildingType=HZ_PHASED_ARRAY_TRANSMITTER iProductionModifier=50}}
+   R: maps=[CISLUNAR,SOLAR_SYSTEM]; PrereqTech=HZ_ORBITAL_SOLAR_POWER; PrereqOrBuildings=[CISLUNAR_SOLAR_ARRAY,DEEP_SPACE_SOLAR_ARRAY_INNER_SOLAR_SYSTEM,DEEP_SPACE_SOLAR_ARRAY_OUTER_SOLAR_SYSTEM,DEEP_SPACE_SOLAR_ARRAY_TRANSNEPTUNIAN]
+TO REG SABATIER_PROPELLANT_PLANT "Sabatier Propellant Plant" HZ_IN_SITU_RESOURCES c101 cost 3385
+   E: iHealth=1; YieldChanges=[0,10,0]; CommerceChanges=[15,0,0,0]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=ROCKET_FUEL iNumFreeBonuses=1}}
+   R: PrereqTech=HZ_IN_SITU_RESOURCES; maps=[MARTIAN]
+TO REG ASTEROID_BAKEOUT_KILNS "Asteroid Bakeout Kilns" HZ_IN_SITU_RESOURCES c101 cost 3385
+   E: iHealth=1; YieldChanges=[8,8,0]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=HZ_WATER_ICE iNumFreeBonuses=1}}
+   R: PrereqTech=HZ_IN_SITU_RESOURCES; maps=[CISLUNAR,SOLAR_SYSTEM]; PrereqOrFeature={PrereqFeature={FeatureType=ASTEROIDS bPrereqFeature=1}}
+TO WW SELENOPOLIS "Selenopolis" HZ_IN_SITU_RESOURCES c101 cost 20310
+   E: GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; iHappiness=2; YieldChanges=[15,40,0]; CommerceChanges=[0,0,25,0]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=SPACE_COLONY_LUNAR_BASE CommerceChanges=[5,0,0,0]}}
+   R: PrereqTech=HZ_IN_SITU_RESOURCES; maps=[LUNAR]; PrereqInCityBuildings=[SPACE_COLONY_LUNAR_BASE]; ConstructCondition={Greater={AttributeType=POPULATION Constant=7}}
+TO REG DILUTION_CRYOSTAT_HALL "Dilution Cryostat Hall" HZ_HELIUM3_MINING c104 cost 3805
+   E: CommerceChanges=[0,15,0,0]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=1}}; BonusCommercePercentChanges={BonusCommercePercentChange={BonusType=HELIUM_3 CommercePercents=[0,15,0,0]}}
+   R: PrereqTech=HZ_HELIUM3_MINING; maps=[CISLUNAR,SOLAR_SYSTEM]
+TO WW TRANQUILLITY_HELIUM_WORKS "Tranquillity Helium Works" HZ_HELIUM3_MINING c104 cost 22830
+   E: iTradeRoutes=1; CommerceChanges=[50,0,15,0]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=HELIUM_3 iNumFreeBonuses=2}}
+   R: PrereqTech=HZ_HELIUM3_MINING; maps=[LUNAR]; PrereqOrTerrain={PrereqTerrain={TerrainType=LUNAR_MARE bPrereqTerrain=1}}; PrereqInCityBuildings=[SPACE_COLONY_LUNAR_BASE]
+TO REG DESPUN_DOCKING_HUB "Despun Docking Hub" HZ_SPIN_GRAVITY c105 cost 3975
+   E: iTradeRoutes=1; YieldChanges=[0,5,0]; CommerceChanges=[20,0,0,0]
+   R: PrereqTech=HZ_SPIN_GRAVITY; maps=[CISLUNAR,SOLAR_SYSTEM]
+TO REG SPIN_NURSERY "Spin Nursery" HZ_SPIN_GRAVITY c105 cost 3975
+   E: iHealth=2; iHealthPercentPerPopulation=3; iHappiness=1
+   R: PrereqTech=HZ_SPIN_GRAVITY; maps=[CISLUNAR,SOLAR_SYSTEM]
+TO NW LUNAR_AND_PLANETARY_INSTITUTE "Lunar and Planetary Institute" HZ_SPIN_GRAVITY c105 cost 7950
+   E: GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=2; CommerceChanges=[0,25,10,0]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=2}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_DILUTION_CRYOSTAT_HALL CommerceChanges=[0,5,0,0]} BuildingExtraCommerce={BuildingType=HZ_ASTEROID_BAKEOUT_KILNS CommerceChanges=[0,3,0,0]} BuildingExtraCommerce={BuildingType=HZ_DESPUN_DOCKING_HUB CommerceChanges=[4,0,0,0]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: PrereqTech=HZ_SPIN_GRAVITY; maps=[EARTH]; bForceNoPrereqScaling=1; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_DILUTION_CRYOSTAT_HALL iNumBuildingNeeded=2} PrereqBuilding={BuildingType=HZ_DESPUN_DOCKING_HUB iNumBuildingNeeded=2}}
+TO REG TETHER_MOMENTUM_BANK "Tether Momentum Bank" HZ_SPACE_TETHERS c106 cost 4145
+   E: YieldChanges=[0,15,0]; CommerceChanges=[15,0,0,0]
+   R: PrereqTech=HZ_SPACE_TETHERS; maps=[CISLUNAR]
+TO REG TETHER_ROPEWALK "Tether Ropewalk" HZ_SPACE_TETHERS c106 cost 4145
+   E: YieldChanges=[0,10,0]; BonusYieldModifiers={BonusYieldModifier={BonusType=NANOTUBES YieldModifiers=[0,10,0]} BonusYieldModifier={BonusType=SUPERSTRONG_ALLOYS YieldModifiers=[0,10,0]}}
+   R: PrereqTech=HZ_SPACE_TETHERS; maps=[CISLUNAR,SOLAR_SYSTEM]
+TO REG COMETARY_NITROGEN_STILL "Cometary Nitrogen Still" HZ_COMET_HARVESTING c117 cost 6405
+   E: iHealth=2; YieldPerPopChanges=[40,0,0]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=FERTILIZERS iNumFreeBonuses=1}}
+   R: PrereqTech=HZ_COMET_HARVESTING; maps=[CISLUNAR,SOLAR_SYSTEM]
+TO WW WHIPPLE_ICE_HARBOR "Whipple Ice Harbor" HZ_COMET_HARVESTING c117 cost 38430
+   E: iGlobalHealth=2; YieldChanges=[60,0,0]; CommerceChanges=[0,0,30,0]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=HZ_WATER_ICE iNumFreeBonuses=2} ExtraFreeBonus={FreeBonus=ORGANIC_VOLATILES iNumFreeBonuses=1}}
+   R: PrereqTech=HZ_COMET_HARVESTING; maps=[SOLAR_SYSTEM]; PrereqOrTerrain={PrereqTerrain={TerrainType=OUTER_SOLAR_SYSTEM bPrereqTerrain=1} PrereqTerrain={TerrainType=TRANSNEPTUNIAN_SPACE bPrereqTerrain=1} PrereqTerrain={TerrainType=KUIPER_BELT_OBJECT bPrereqTerrain=1}}; PrereqInCityBuildings=[SPACE_COLONY_DEEP_SPACE]
+TD REG CRYOBOT_HANGAR "Cryobot Hangar" HZ_OCEAN_WORLDS c111 cost 5055
+   E: CommerceChanges=[0,40,0,0]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=2}}
+   R: PrereqTech=HZ_OCEAN_WORLDS; maps=[JOVIAN,TITANIC,SOLAR_SYSTEM]; PrereqOrTerrain={PrereqTerrain={TerrainType=EUROPA bPrereqTerrain=1} PrereqTerrain={TerrainType=ENCELADUS bPrereqTerrain=1} PrereqTerrain={TerrainType=GANYMEDE bPrereqTerrain=1} PrereqTerrain={TerrainType=CALLISTO bPrereqTerrain=1} PrereqTerrain={TerrainType=TITAN bPrereqTerrain=1} PrereqTerrain={TerrainType=TRITON bPrereqTerrain=1}}
+TD WW ENCELADUS_ABYSSAL_OBSERVATORY "Enceladus Abyssal Observatory" HZ_OCEAN_WORLDS c111 cost 30330
+   E: GreatPeopleUnitType=SCIENTIST; iGreatPeopleRateChange=3; CommerceChanges=[0,0,30,0]; CommercePerPopChanges=[0,50,0,0]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_CRYOBOT_HANGAR CommerceChanges=[0,10,0,0]} BuildingExtraCommerce={BuildingType=FB5_EUROPA_OCEAN_DRILL CommerceChanges=[0,10,0,0]}}
+   R: PrereqTech=HZ_OCEAN_WORLDS; maps=[SOLAR_SYSTEM]; PrereqOrTerrain={PrereqTerrain={TerrainType=ENCELADUS bPrereqTerrain=1}}; PrereqInCityBuildings=[SPACE_COLONY_DEEP_SPACE,HZ_CRYOBOT_HANGAR]
+TD REG SOIL_BED_SCRUBBERS "Soil Bed Scrubbers" HZ_CLOSED_ECOSYSTEMS c117 cost 6405
+   E: iHealth=3; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=-40}}
+   R: PrereqTech=HZ_CLOSED_ECOSYSTEMS; maps=[CISLUNAR,LUNAR,MARTIAN,VENUSIAN,JOVIAN,TITANIC,SOLAR_SYSTEM]
+TD WW VERNADSKY_BIOSPHERE "Vernadsky Biosphere" HZ_CLOSED_ECOSYSTEMS c117 cost 38430
+   E: iGlobalHealth=2; CommerceChanges=[0,0,40,0]; YieldPerPopChanges=[150,0,0]; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_SOIL_BED_SCRUBBERS CommerceChanges=[0,6,0,0]} BuildingExtraCommerce={BuildingType=FB12_CLOSED_BIOSPHERE_DECK CommerceChanges=[0,6,0,0]} BuildingExtraCommerce={BuildingType=FB8_BIOSPHERE_TORUS CommerceChanges=[0,6,0,0]}}
+   R: PrereqTech=HZ_CLOSED_ECOSYSTEMS; maps=[CISLUNAR,SOLAR_SYSTEM]; PrereqInCityBuildings=[HZ_SOIL_BED_SCRUBBERS]; ConstructCondition={Greater={AttributeType=POPULATION Constant=59}}
+TD REG BEAMRIDER_TERMINAL "Beamrider Terminal" HZ_BEAMED_PROPULSION c118 cost 6655
+   E: iTradeRoutes=1; YieldChanges=[0,25,0]; CommerceChanges=[20,0,0,0]; BonusYieldModifiers={BonusYieldModifier={BonusType=HZ_LIGHTSAIL_FILM YieldModifiers=[0,10,0]}}
+   R: PrereqTech=HZ_BEAMED_PROPULSION; maps=[CISLUNAR,SOLAR_SYSTEM]
+TD REG SEED_FACTORY "Seed Factory" HZ_SELF_REPLICATING_MACHINES c121 cost 7505
+   E: YieldChanges=[0,30,0]; YieldModifiers=[0,10,0]; SpecialistCounts={SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=1}}
+   R: PrereqTech=HZ_SELF_REPLICATING_MACHINES; maps=[LUNAR,MARTIAN,VENUSIAN,TITANIC,JOVIAN]
+TD WW UNIVERSAL_CONSTRUCTOR "The Universal Constructor" HZ_SELF_REPLICATING_MACHINES c121 cost 45030
+   E: FreeBuilding=HZ_SEED_FACTORY; GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=3; YieldChanges=[0,60,0]; CommerceChanges=[0,0,30,0]
+   R: PrereqTech=HZ_SELF_REPLICATING_MACHINES; maps=[LUNAR]; PrereqInCityBuildings=[SPACE_COLONY_LUNAR_BASE,HZ_SEED_FACTORY]
+TD REG SPACE_FOUNTAIN "Space Fountain" HZ_LAUNCH_LOOPS c124 cost 8405
+   E: iTradeRoutes=2; iTradeRouteModifier=20; CommerceChanges=[40,0,0,0]
+   R: PrereqTech=HZ_LAUNCH_LOOPS; maps=[MARTIAN,VENUSIAN,TITANIC]
+TD REG STATITE_DAYLIGHT_ARRAY "Statite Daylight Array" HZ_STATITES c125 cost 8755
+   E: iHealth=2; YieldChanges=[60,0,0]; YieldPerPopChanges=[50,0,0]
+   R: PrereqTech=HZ_STATITES; maps=[SOLAR_SYSTEM]; PrereqOrTerrain={PrereqTerrain={TerrainType=OUTER_SOLAR_SYSTEM bPrereqTerrain=1} PrereqTerrain={TerrainType=TRANSNEPTUNIAN_SPACE bPrereqTerrain=1} PrereqTerrain={TerrainType=KUIPER_BELT_OBJECT bPrereqTerrain=1}}
+TD REG POLESITTER_RELAY "Polesitter Relay" HZ_STATITES c125 cost 8755
+   E: iMaintenanceModifier=-15; iTradeRoutes=1; CommerceChanges=[20,0,15,0]
+   R: PrereqTech=HZ_STATITES; maps=[LUNAR,MARTIAN,VENUSIAN,TITANIC]
+TD WW STATITE_POWER_CONSTELLATION "Statite Power Constellation" HZ_STATITES c125 cost 52530
+   E: CommerceChanges=[0,0,30,0]; YieldPerPopChanges=[0,150,0]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=HZ_BEAMED_POWER iNumFreeBonuses=3}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_PHASED_ARRAY_TRANSMITTER CommerceChanges=[10,0,0,0]}}
+   R: PrereqTech=HZ_STATITES; maps=[SOLAR_SYSTEM]; PrereqOrTerrain={PrereqTerrain={TerrainType=SUN bPrereqTerrain=1} PrereqTerrain={TerrainType=MERCURY bPrereqTerrain=1} PrereqTerrain={TerrainType=INNER_SOLAR_SYSTEM bPrereqTerrain=1}}; PrereqInCityBuildings=[SPACE_COLONY_DEEP_SPACE]
+TD REG SUNLIGHT_BUREAU "Sunlight Bureau" HZ_PLANETARY_SUNSHADES c126 cost 9105
+   E: iHappiness=2; iHealth=1; YieldChanges=[50,0,0]
+   R: PrereqTech=HZ_PLANETARY_SUNSHADES; maps=[LUNAR,MARTIAN,VENUSIAN,TITANIC]
+TD WW VENUS_SUNSHADE "Venus Sunshade" HZ_PLANETARY_SUNSHADES c126 cost 54630
+   E: iHealth=4; iHappiness=2; YieldChanges=[60,0,0]; CommerceChanges=[0,0,40,0]; GlobalBuildingProductionModifiers={BuildingProductionModifier={BuildingType=TERRAFORMED_VENUS iProductionModifier=25} BuildingProductionModifier={BuildingType=VENUS_CO2_REMOVAL iProductionModifier=25}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=SPACE_COLONY_VENUS CommerceChanges=[10,10,0,0]}}
+   R: PrereqTech=HZ_PLANETARY_SUNSHADES; maps=[VENUSIAN]; PrereqInCityBuildings=[SPACE_COLONY_VENUS]
+TD REG WORLDSHIP_PROVISIONING_YARD "Worldship Provisioning Yard" HZ_GENERATION_SHIPS c127 cost 9455
+   E: SpecialistCounts={SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=2}}; UnitProductionModifiers={UnitProductionModifier={UnitType=HZ_WORLDSHIP_ALPHA_CENTAURI iProductionModifier=30} UnitProductionModifier={UnitType=HZ_WORLDSHIP_BARNARDS_STAR iProductionModifier=30} UnitProductionModifier={UnitType=HZ_WORLDSHIP_EPSILON_ERIDANI iProductionModifier=30} UnitProductionModifier={UnitType=HZ_WORLDSHIP_ROSS_128 iProductionModifier=30} UnitProductionModifier={UnitType=HZ_WORLDSHIP_TAU_CETI iProductionModifier=30} UnitProductionModifier={UnitType=HZ_WORLDSHIP_TEEGARDENS_STAR iProductionModifier=30}}
+   R: PrereqTech=HZ_GENERATION_SHIPS; maps=[CISLUNAR,SOLAR_SYSTEM]; PrereqInCityBuildings=[HZ_WORLDSHIP_YARD]
+TD REG GENERATION_SCHOOL "Generation School" HZ_GENERATION_SHIPS c127 cost 9455
+   E: iGreatPeopleRateModifier=20; CommerceChanges=[0,20,0,0]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=2} SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=2} SpecialistCount={SpecialistType=DOCTOR iSpecialistCount=1} SpecialistCount={SpecialistType=ARTIST iSpecialistCount=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=15}}
+   R: PrereqTech=HZ_GENERATION_SHIPS; maps=[CISLUNAR,SOLAR_SYSTEM]
+TD NW BRITISH_INTERPLANETARY_SOCIETY "British Interplanetary Society" HZ_GENERATION_SHIPS c127 cost 18910
+   E: GreatPeopleUnitType=GREAT_ENGINEER; iGreatPeopleRateChange=2; CommerceChanges=[0,30,15,0]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=2} SpecialistCount={SpecialistType=ENGINEER iSpecialistCount=1}}; GlobalBuildingExtraCommerces={BuildingExtraCommerce={BuildingType=HZ_SOIL_BED_SCRUBBERS CommerceChanges=[0,3,0,0]} BuildingExtraCommerce={BuildingType=HZ_BEAMRIDER_TERMINAL CommerceChanges=[5,0,0,0]} BuildingExtraCommerce={BuildingType=HZ_GENERATION_SCHOOL CommerceChanges=[0,5,0,0]} BuildingExtraCommerce={BuildingType=HZ_CRYOBOT_HANGAR CommerceChanges=[0,5,0,0]} BuildingExtraCommerce={BuildingType=HZ_MICROLENSING_OBSERVATORY CommerceChanges=[0,5,0,0]}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=EDUCATION iAmountPerTurn=10}}
+   R: PrereqTech=HZ_GENERATION_SHIPS; maps=[EARTH]; bForceNoPrereqScaling=1; PrereqAmountBuildings={PrereqBuilding={BuildingType=HZ_SOIL_BED_SCRUBBERS iNumBuildingNeeded=3} PrereqBuilding={BuildingType=HZ_BEAMRIDER_TERMINAL iNumBuildingNeeded=2} PrereqBuilding={BuildingType=HZ_GENERATION_SCHOOL iNumBuildingNeeded=2}}
+TD REG MICROLENSING_OBSERVATORY "Microlensing Observatory" HZ_GRAVITATIONAL_LENSING c129 cost 10155
+   E: CommerceChanges=[0,40,0,0]; CommerceModifiers=[0,20,0,0]; SpecialistCounts={SpecialistCount={SpecialistType=SCIENTIST iSpecialistCount=2}}
+   R: PrereqTech=HZ_GRAVITATIONAL_LENSING; maps=[CISLUNAR,SOLAR_SYSTEM]
+TR REG RED_GINSENG_STEAMERY "Red Ginseng Steamery" ANCIENT_MEDICINE c36 cost 243
+   E: CommerceChanges=[2]; iHealth=1
+   R: maps=[EARTH]; PrereqTech=ANCIENT_MEDICINE; RawVicinityBonus=HZ_GINSENG
+TR REG SANDALWOOD_CARVERS "Sandalwood Carvers" SCULPTURE c26 cost 160
+   E: CommerceChanges=[1,0,2]
+   R: maps=[EARTH]; PrereqTech=SCULPTURE; RawVicinityBonus=HZ_SANDALWOOD
+TR REG ATTAR_DISTILLERY "Attar Distillery" HZ_DISTILLATION c45 cost 332
+   E: iHappiness=1; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=PERFUME iNumFreeBonuses=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_DISTILLATION; RawVicinityBonus=HZ_SANDALWOOD
+TR REG QUININE_WORKS "Quinine Works" CHEMISTRY c56 cost 495
+   E: iHealth=1; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-15}}
+   R: maps=[EARTH]; PrereqTech=CHEMISTRY; RawVicinityBonus=HZ_CINCHONA
+TR REG CINCHONA_PLANTATION "Cinchona Plantation" HZ_SCIENTIFIC_EXPEDITIONS c59 cost 555
+   E: YieldChanges=[1]; CommerceChanges=[3]
+   R: maps=[EARTH]; PrereqTech=HZ_SCIENTIFIC_EXPEDITIONS; RawVicinityBonus=HZ_CINCHONA
+TR REG CAMPHOR_STILL "Camphor Still" HZ_DISTILLATION c45 cost 332
+   E: CommerceChanges=[3]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=DISEASE iAmountPerTurn=-5}}
+   R: maps=[EARTH]; PrereqTech=HZ_DISTILLATION; RawVicinityBonus=HZ_CAMPHOR
+TR REG CELLULOID_WORKS "Celluloid Works" ORGANIC_CHEMISTRY c64 cost 680
+   E: YieldChanges=[0,2]; CommerceChanges=[0,0,2]; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=AIR_POLLUTION iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=ORGANIC_CHEMISTRY; RawVicinityBonus=HZ_CAMPHOR
+TR REG CORK_WORKSHOP "Cork Workshop" GLASS_BLOWING c31 cost 200
+   E: CommerceChanges=[1]; BonusHappinessChanges={BonusHappinessChange={BonusType=ALCOHOL iHappinessChange=1}}
+   R: maps=[EARTH]; PrereqTech=GLASS_BLOWING; RawVicinityBonus=HZ_CORK_OAK
+TR REG YERBA_MILL "Yerba Mill" COLONIALISM c53 cost 440
+   E: YieldModifiers=[0,5]; iHappiness=1
+   R: maps=[EARTH]; PrereqTech=COLONIALISM; RawVicinityBonus=HZ_YERBA_MATE
+TR REG BETEL_VINE_HOUSE "Betel Vine House" SPICE_TRADE c36 cost 243
+   E: CommerceChanges=[2,0,1]
+   R: maps=[EARTH]; PrereqTech=SPICE_TRADE; RawVicinityBonus=HZ_BETEL
+TR REG ULTRAMARINE_GRINDER "Ultramarine Grinder" OIL_PAINTING c51 cost 410
+   E: CommerceModifiers=[0,0,10]
+   R: maps=[EARTH]; PrereqTech=OIL_PAINTING; RawVicinityBonus=HZ_LAPIS_LAZULI
+TR WW SAR_I_SANG_LAPIS_MINES "Lapis Mines of Sar-i Sang" HZ_CARAVAN_TRADE c25 cost 918
+   E: CommerceChanges=[3]; iTradeRoutes=1; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=HZ_LAPIS_LAZULI iNumFreeBonuses=2}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=TOURISM iAmountPerTurn=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_CARAVAN_TRADE; RawVicinityBonus=HZ_LAPIS_LAZULI
+TR REG OPAL_CUTTERS "Opal Cutters" CURRENCY c33 cost 216
+   E: CommerceChanges=[1]; CommerceModifiers=[10]
+   R: maps=[EARTH]; PrereqTech=CURRENCY; RawVicinityBonus=HZ_OPALS
+TR REG NITRARY "Nitrary" GUNPOWDER c51 cost 410
+   E: iMilitaryProductionModifier=10; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=1}}
+   R: maps=[EARTH]; PrereqTech=GUNPOWDER; RawVicinityBonus=HZ_NITRE; ObsoleteTech=HZ_NITROGEN_FIXATION
+TR REG GUANO_DEPOT "Guano Depot" HZ_MINERAL_FERTILIZERS c65 cost 710
+   E: YieldChanges=[1]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=FERTILIZERS iNumFreeBonuses=1}}; PropertyManipulators={PropertySource={PropertySourceType=CONSTANT PropertyType=WATER_POLLUTION iAmountPerTurn=1}}
+   R: maps=[EARTH]; PrereqTech=HZ_MINERAL_FERTILIZERS; RawVicinityBonus=HZ_GUANO
+TR WW CHINCHA_GUANO_WORKS "Chincha Islands Guano Works" HZ_MINERAL_FERTILIZERS c65 cost 4260
+   E: CommerceModifiers=[25]; ExtraFreeBonuses={ExtraFreeBonus={FreeBonus=FERTILIZERS iNumFreeBonuses=2}}
+   R: maps=[EARTH]; PrereqTech=HZ_MINERAL_FERTILIZERS; RawVicinityBonus=HZ_GUANO
+TR REG MALACHITE_LAPIDARY_WORKS "Malachite Lapidary Works" ROMANTICISM c62 cost 630
+   E: CommerceChanges=[2,0,3]
+   R: maps=[EARTH]; PrereqTech=ROMANTICISM; RawVicinityBonus=HZ_MALACHITE
+TR REG ALABASTER_WORKSHOP "Alabaster Workshop" SCULPTURE c26 cost 160
+   E: CommerceChanges=[0,0,1]; GreatPeopleUnitType=ARTIST; iGreatPeopleRateChange=1
+   R: maps=[EARTH]; PrereqTech=SCULPTURE; RawVicinityBonus=HZ_ALABASTER
+TR REG MICA_SPLITTING_WORKS "Mica Splitting Works" ELECTRICITY c67 cost 770
+   E: CommerceChanges=[2]; YieldModifiers=[0,5]
+   R: maps=[EARTH]; PrereqTech=ELECTRICITY; RawVicinityBonus=HZ_MICA
+TR REG OYSTER_BEDS "Oyster Beds" SEAFARING c30 cost 192
+   E: YieldChanges=[2]; CommerceChanges=[1]
+   R: maps=[EARTH]; PrereqTech=SEAFARING; RawVicinityBonus=HZ_OYSTERS
+TR REG CORAL_CARVERS "Coral Carvers" HZ_MONSOON_SAILING c36 cost 243
+   E: CommerceChanges=[3,0,1]
+   R: maps=[EARTH]; PrereqTech=HZ_MONSOON_SAILING; RawVicinityBonus=HZ_RED_CORAL
+TR REG CAVIAR_HOUSE "Caviar House" FOOD_PRESERVATION c63 cost 655
+   E: CommerceChanges=[3]; iHappiness=1
+   R: maps=[EARTH]; PrereqTech=FOOD_PRESERVATION; RawVicinityBonus=HZ_STURGEON

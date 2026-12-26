@@ -1,0 +1,44 @@
+﻿==============================================================================================================
+FEATURES defined in P2K_CIV4FeatureInfos.xml
+==============================================================================================================
+child tags used: ['ArtDefineTag', 'Civilopedia', 'Description', 'TerrainBooleans', 'Type', 'WorldSoundscapeAudioScript', 'bNoAdjacent', 'bNoCity', 'bNoCoast', 'bNoImprovement', 'bNoRiver', 'bNukeImmune', 'bRequiresFlatlands', 'bVisibleAlways', 'iAppearance', 'iDefense', 'iMovement', 'iPopDestroys', 'iSeeThrough', 'iTurnDamage']
+feature references in C2C_Sol.py source: NONE
+
+feature                            iApp   bNoCity bNoImpr  yields    valid terrains (TerrainBooleans)
+FEATURE_OORT_CLOUD                 -      0       0        -         TRANSTELLAR_SPACE,TRANSNEPTUNIAN_SPACE
+FEATURE_SEDNOID                    -      0       0        -         TRANSNEPTUNIAN_SPACE
+FEATURE_BLUE_DWARF                 -      0       0        -         ORION_ARM,MILKY_WAY
+FEATURE_BLUE_SUPERGIANT            -      1       0        -         ORION_ARM,MILKY_WAY
+FEATURE_BROWN_DWARF                -      0       0        -         TRANSTELLAR_SPACE
+FEATURE_CARBON_PLANET              -      0       0        -         TRANSTELLAR_SPACE
+FEATURE_CHTHONIAN_PLANET           -      0       0        -         TRANSTELLAR_SPACE
+FEATURE_DESERT_PLANET              -      0       0        -         TRANSTELLAR_SPACE
+FEATURE_DWARF_GALAXY               -      0       0        -         LOCAL_GROUP,VIRGO_SUPERCLUSTER
+FEATURE_GALAXY                     -      0       0        -         LOCAL_GROUP,VIRGO_SUPERCLUSTER
+FEATURE_HOT_JUPITER                -      0       0        -         TRANSTELLAR_SPACE
+FEATURE_MINI_NEPTUNE               -      0       0        -         TRANSTELLAR_SPACE
+FEATURE_PLANETARY_RING             -      0       0        -         OUTER_SOLAR_SYSTEM
+FEATURE_QUASAR                     -      1       0        -         OBSERVABLE_UNIVERSE
+FEATURE_ROGUE_PLANET               -      0       0        -         TRANSTELLAR_SPACE
+FEATURE_SMALL_MOON                 -      0       0        -         OUTER_SOLAR_SYSTEM
+FEATURE_SUPER_EARTH                -      0       0        -         TRANSTELLAR_SPACE
+FEATURE_WHITE_DWARF                -      0       0        -         TRANSTELLAR_SPACE,ORION_ARM,MILKY_WAY
+FEATURE_OCEAN_PLANET               -      0       0        -         TRANSTELLAR_SPACE
+FEATURE_SUPERMASSIVE_BLACK_HOLE    -      1       0        -         GALACTIC_CORE
+FEATURE_CRATER_MEDIUM              300    0       1        -         LUNAR_REGOLITH,LUNAR_MARE,LUNAR_HIGHLAND,LUNAR_DOME,LUNAR_RILLE
+FEATURE_CRATER_LARGE               250    0       1        -         LUNAR_REGOLITH,LUNAR_MARE,LUNAR_HIGHLAND,LUNAR_DOME,LUNAR_RILLE
+FEATURE_CRATER_SMALL               250    0       1        -         LUNAR_REGOLITH,LUNAR_MARE,LUNAR_HIGHLAND,LUNAR_DOME,LUNAR_RILLE
+FEATURE_ASTEROIDS                  -      0       0        -         INNER_SOLAR_SYSTEM,OUTER_SOLAR_SYSTEM,TRANSNEPTUNIAN_SPACE
+FEATURE_BLACK_HOLE                 500    1       1        -         ORION_ARM,MILKY_WAY
+
+Features whose TerrainBooleans include a terrain that C2C_Sol.py places:
+   FEATURE_OORT_CLOUD               on TRANSNEPTUNIAN_SPACE
+   FEATURE_SEDNOID                  on TRANSNEPTUNIAN_SPACE
+   FEATURE_PLANETARY_RING           on OUTER_SOLAR_SYSTEM
+   FEATURE_SMALL_MOON               on OUTER_SOLAR_SYSTEM
+   FEATURE_CRATER_MEDIUM            on LUNAR_REGOLITH,LUNAR_MARE,LUNAR_HIGHLAND,LUNAR_DOME,LUNAR_RILLE
+   FEATURE_CRATER_LARGE             on LUNAR_REGOLITH,LUNAR_MARE,LUNAR_HIGHLAND,LUNAR_DOME,LUNAR_RILLE
+   FEATURE_CRATER_SMALL             on LUNAR_REGOLITH,LUNAR_MARE,LUNAR_HIGHLAND,LUNAR_DOME,LUNAR_RILLE
+   FEATURE_ASTEROIDS                on INNER_SOLAR_SYSTEM,OUTER_SOLAR_SYSTEM,TRANSNEPTUNIAN_SPACE
+
+Features in OTHER files listing any space terrain:

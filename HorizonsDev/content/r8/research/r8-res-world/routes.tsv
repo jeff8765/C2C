@@ -1,0 +1,22 @@
+Type	file	PrereqTech	era	iValue	iMovement	iFlatMovement	bonus	prereqOr	mapcats	bSeaTunnel	yields	tags
+ROUTE_TRAIL	XML\Misc\CIV4RouteInfos.xml			1	100	100	NONE			0		BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_PATH	XML\Misc\CIV4RouteInfos.xml			2	80	80	NONE			0		BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_ROAD	XML\Misc\CIV4RouteInfos.xml			3	60	60	NONE			0		BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_PAVED_ROAD	XML\Misc\CIV4RouteInfos.xml			4	40	40	BONUS_STONE			0		BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_RAILROAD	XML\Misc\CIV4RouteInfos.xml			5	40	16	BONUS_STEEL_WARES	BONUS_COAL,BONUS_OIL,BONUS_PETROLEUM_PRODUCTS		0		BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_ELECTRIC_RAILROAD	XML\Misc\CIV4RouteInfos.xml			7	36	12	BONUS_STEEL_WARES	BONUS_COPPER_WARES		0		BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_HIGHWAY	XML\Misc\CIV4RouteInfos.xml			6	22	22	BONUS_PETROLEUM_PRODUCTS			0		BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_MAGLEV	XML\Misc\CIV4RouteInfos.xml			8	22	11	BONUS_COPPER_WARES	BONUS_PLASTIC		0	0/0/1	BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_VACTRAIN	XML\Misc\CIV4RouteInfos.xml			9	20	8	BONUS_TITANIUM_WARES			0	0/1/1	BonusType,Button,Description,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_GRAVITY_TRAIN	XML\Misc\CIV4RouteInfos.xml			10	15	5	BONUS_LIQUID_METAL			0	0/1/1	BonusType,Button,Description,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_JUMPLANE	XML\Misc\CIV4RouteInfos.xml			11	15	3	NONE			0	1/1/1	BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_TUNNEL	XML\Misc\CIV4RouteInfos.xml			1	55	22	BONUS_STEEL_WARES			1	0/0/1	BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,bSeaTunnel,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_LUNAR_PATH	Modules\Pepper2000\P2K_CIV4RouteInfos.xml			1	100	100	NONE			0		BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_ORBITAL_TRAJECTORY	Modules\Pepper2000\P2K_CIV4RouteInfos.xml			1	100	100	NONE			0	1/1/1	BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_PLANETARY_MAGLEV	Modules\Pepper2000\P2K_CIV4RouteInfos.xml			2	50	50	BONUS_PLASTIC			0	1/1/1	BonusType,Button,Description,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_SOLAR_TRAJECTORY	Modules\Pepper2000\P2K_CIV4RouteInfos.xml			2	50	50	NONE			0	1/1/1	BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_WORMHOLE	Modules\Pepper2000\P2K_CIV4RouteInfos.xml			3	25	25	NONE			0	1/1/1	BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_MEGAWORMHOLE	Modules\Pepper2000\P2K_CIV4RouteInfos.xml			4	15	15	NONE			0	1/1/1	BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_COMPACT_WORMHOLE	Modules\Pepper2000\P2K_CIV4RouteInfos.xml			4	15	15	NONE			0	1/1/1	BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_HYPERLANE	Modules\Pepper2000\P2K_CIV4RouteInfos.xml			5	10	10	NONE			0	1/1/1	BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue
+ROUTE_ASPATIAL_ROUTE	Modules\Pepper2000\P2K_CIV4RouteInfos.xml			6	5	5	NONE			0	1/1/2	BonusType,Button,Description,PrereqOrBonuses,TechMovementChanges,Type,Yields,iAdvancedStartCost,iFlatMovement,iMovement,iValue

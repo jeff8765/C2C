@@ -1,0 +1,30 @@
+PASS  R1 a part without 'tech' (accepted by the validator): the rivals' step still works, no error
+PASS  R2 an entry for a star this game does not have, a record without 'gone' / 'tm' / 'due': kept, never shown, no error
+PASS  R3 two teams hold a hall of the same star (WorldBuilder): ONE ledger entry (the first finder's), one own message, the other team gets the world line only
+PASS  R4 a reused slot whose new civilization never pulses: the orphan step retires the old part ('gone', orphan), its landfall is world news to those who met it, the new civilization's team gets no Word of Landfall from it, its tab does not call it 'own'
+PASS  R5 word of landfall while the owner has no city: the message comes, the burst is paid, no marker anywhere, no error
+PASS  R6 ... a new capital later: the keep step gives the stage's marker there
+PASS  R7 an AI vassal of a human is a team of its own (the module asks nothing about vassals): it launches under the reserve rule - 2 ships, 4 stars stay for the human
+PASS  R8 a human and an AI on one team: the AI never launches; the team's Word of Landfall (asked for either player) is true from the human ship's word (27)
+PASS  R9 two human teams each needing 4, 5 stars free: the AI takes ONE (4 left: each team alone could still reach four, together they cannot) - DECISIONS 4.1 read literally (max, not sum); coordinator to confirm
+PASS  R10 speed percent 10 and 1000: T, D, stage offsets, feast, AI lag and gap keep their minimums; at 10 percent a ship's four words come on turns 5, 7, 9, 11
+PASS  R11 a team that came to own The Fleet Is Away while round 15 was removed keeps round 8's timer (it joins 'old' at the first pulse after the gap); a team that reaches it while installed does not
+PASS  R12 the module loaded twice and its class built twice: ONE Book source in HzHistory's registry (the newest), the hook holds the newest rule
+PASS  R13 HzCrescendo and HzHistory absent: the class builds, the ledger runs (landfall on 22), NOTHING is logged
+PASS  R14 every marker of the star already standing in two cities when the landfall word comes: afterwards only S1, only in the capital
+PASS  R15 the star's markers missing from the game: the word still comes (button: the hall), no building call, no error
+PASS  R16 turn 0: activation t0 0, launch turn 0; an owner gone on turn 1 is an orphan ('o' truthy); no error
+PASS  R17 the feast call fails on a turn two ships make landfall: both stages handled, both bursts paid (2 x 10,000), the failure logged once
+PASS  R18 a failed research payment keeps the research owed
+PASS  R19 a rival launch whose culture call fails: the ledger entry is written, the ship is still consumed, the failure logged once, nothing escapes the pulse
+PASS  R20 an owner destroyed and revived as the same civilization: its orphan ship still reaches landfall (world news), no marker for it
+PASS  R21 world news for a part without a team id: replay line only, no isHasMet(-1)
+PASS  R24 an AI never takes a star whose ship a human team is building (no launch in 60 turns); once the human drops it, the AI may (launch on its next cadence turn)
+PASS  R22 cost, 40 slots / 18 civilizations / all twelve ships in ledgers: worst turn 621 engine calls, mean 610
+PASS  R23 cost, the heaviest rivals' case (4 stars free, the reserve blocks 17 AIs with every technology, gold and citizens): worst turn 1127 engine calls, mean 965
+interpreter: Python 2.4.1
+RESULT: 24 checks, 0 failed
+
+--- stderr of the module (first 40 lines) ---
+HzVoyages: stage marker / feast failed (RuntimeError: fake failure in changeHappinessTimer) - safe default used; further failures of it are not logged
+HzVoyages: rivals: the launch's effects failed (RuntimeError: fake failure in changeCulture) - safe default used; further failures of it are not logged

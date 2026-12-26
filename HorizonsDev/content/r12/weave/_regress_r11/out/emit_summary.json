@@ -1,0 +1,397 @@
+{
+ "generated": "2026-12-01 19:02",
+ "cost_factor": 1.0,
+ "n_techs": 518,
+ "plan_sha256": "f22b5919dda71796aaf3c85e3d9b2ac66b8db6b18a109b407f0f5659d0a489ff",
+ "core_source": "Assets\\XML\\Technologies\\CIV4TechInfos.xml.pre-horizons.bak",
+ "core_source_sha256": "0096880770744476648752d4abbb0894ae5b68b78ebfdee05877bdf1a14a98b3",
+ "n_existing_moved": 681,
+ "n_existing_lists_changed": 363,
+ "staging": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Sword\\Beyond the Sword\\Mods\\Caveman2Cosmos\\HorizonsDev\\staging",
+ "author_tables": {
+  "TL": "TL\\techs_TL.tsv",
+  "TH": "TH\\techs_TH.tsv",
+  "TN": "TN\\techs_TN.tsv",
+  "TC": "TC\\techs_TC.tsv",
+  "TK": "TK\\techs_TK.tsv",
+  "TQ": "TQ\\techs_TQ.tsv",
+  "TM": "TM\\techs_TM.tsv",
+  "TS": "TS\\techs_TS.tsv",
+  "TJ": "TJ\\techs_TJ.tsv",
+  "TP": "TP\\techs_TP.tsv",
+  "TA": "TA\\techs_TA.tsv",
+  "TF": "TF\\techs_TF.tsv",
+  "TG": "TG\\techs_TG.tsv",
+  "TW": "TW\\techs_TW.tsv",
+  "TU": "TU\\techs_TU.tsv",
+  "TB": "TB\\techs_TB.tsv",
+  "TE": "TE\\techs_TE.tsv",
+  "TO": "TO\\techs_TO.tsv",
+  "TD": "TD\\techs_TD.tsv",
+  "CA": "CA\\techs_CA.tsv",
+  "CB": "CB\\techs_CB.tsv",
+  "CS": "CS\\techs_CS.tsv",
+  "CT": "CT\\techs_CT.tsv",
+  "CI": "CI\\techs_CI.tsv",
+  "CL": "CL\\techs_CL.tsv",
+  "CF": "CF\\techs_CF.tsv",
+  "CM": "CM\\techs_CM.tsv",
+  "CW": "CW\\techs_CW.tsv",
+  "CV": "CV\\techs_CV.tsv",
+  "CD": "CD\\techs_CD.tsv",
+  "CH": "CH\\techs_CH.tsv",
+  "CR": "CR\\techs_CR.tsv",
+  "CU": "CU\\techs_CU.tsv",
+  "CP": "CP\\techs_CP.tsv",
+  "CZ": "CZ\\techs_CZ.tsv",
+  "CG": "CG\\techs_CG.tsv",
+  "CC": "CC\\techs_CC.tsv",
+  "CO": "CO\\techs_CO.tsv",
+  "CN": "CN\\techs_CN.tsv",
+  "DS": "DS\\techs_DS.tsv",
+  "DV": "DV\\techs_DV.tsv",
+  "DG": "DG\\techs_DG.tsv",
+  "DC": "DC\\techs_DC.tsv",
+  "DK": "DK\\techs_DK.tsv",
+  "DF": "DF\\techs_DF.tsv",
+  "FA": "FA\\techs_FA.tsv",
+  "FB": "FB\\techs_FB.tsv",
+  "RW": "RW\\techs_RW.tsv",
+  "RP": "RP\\techs_RP.tsv",
+  "RH": "RH\\techs_RH.tsv",
+  "RC": "RC\\techs_RC.tsv",
+  "RF": "RF\\techs_RF.tsv",
+  "RM": "RM\\techs_RM.tsv",
+  "RG": "RG\\techs_RG.tsv",
+  "RB": "RB\\techs_RB.tsv",
+  "RU": "RU\\techs_RU.tsv",
+  "RJ": "RJ\\techs_RJ.tsv",
+  "RK": "RK\\techs_RK.tsv",
+  "RO": "RO\\techs_RO.tsv",
+  "RD": "RD\\techs_RD.tsv",
+  "RA": "RA\\techs_RA.tsv",
+  "RT": "RT\\techs_RT.tsv",
+  "RE": "RE\\techs_RE.tsv",
+  "RL": "RL\\techs_RL.tsv",
+  "RY": "RY\\techs_RY.tsv",
+  "RN": "RN\\techs_RN.tsv",
+  "RZ": "RZ\\techs_RZ.tsv",
+  "RX": "RX\\techs_RX.tsv",
+  "RR": "RR\\techs_RR.tsv",
+  "RV": "RV\\techs_RV.tsv",
+  "RQ": "RQ\\techs_RQ.tsv",
+  "LB": "LB\\techs_LB.tsv",
+  "LF": "LF\\techs_LF.tsv",
+  "LQ": "LQ\\techs_LQ.tsv",
+  "LE": "LE\\techs_LE.tsv",
+  "LM": "LM\\techs_LM.tsv",
+  "LA": "LA\\techs_LA.tsv"
+ },
+ "techs_on_default_author_data": {},
+ "n_on_defaults": 0,
+ "rejected": [],
+ "warnings": [
+  "techs_RW.tsv line 2 (TECH_HZ_MILITARY_TREATISES): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)",
+  "techs_RW.tsv line 3 (TECH_HZ_FREE_COMPANIES): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)",
+  "techs_RW.tsv line 4 (TECH_HZ_PIKE_SQUARES): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)",
+  "techs_RW.tsv line 5 (TECH_HZ_MILITARY_DRILL): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)",
+  "techs_RW.tsv line 6 (TECH_HZ_GENERAL_STAFF): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)",
+  "techs_RW.tsv line 7 (TECH_HZ_NETWORK_CENTRIC_WARFARE): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)",
+  "techs_RW.tsv line 8 (TECH_HZ_SPACEPOWER_DOCTRINE): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)",
+  "techs_RP.tsv line 2 (TECH_HZ_FIRE_LANCES): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)",
+  "techs_RP.tsv line 3 (TECH_HZ_CANNON_FOUNDING): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)",
+  "techs_RP.tsv line 4 (TECH_HZ_GUNNERY): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)",
+  "techs_RP.tsv line 5 (TECH_HZ_WAR_ROCKETS): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)",
+  "techs_RP.tsv line 6 (TECH_HZ_PERCUSSION_IGNITION): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)",
+  "techs_RP.tsv line 7 (TECH_HZ_SOLID_PROPELLANTS): FLAVOR_MILITARY above 3 (an AI planning a war will not trade the tech away)"
+ ],
+ "effects_written": {
+  "TECH_HZ_SPINNING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_SYNTHETIC_FIBERS": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_SUGAR_REFINING": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_COLD_CHAIN": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_ABACUS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_POSITIONAL_NOTATION": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_WAYFINDING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_SATELLITE_NAVIGATION": [
+   "iWorkerSpeedModifier:10"
+  ],
+  "TECH_HZ_MARINE_CHRONOMETER": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_OUTRIGGER_CANOES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_CONTAINERIZATION": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_VACCINATION": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_GERM_THEORY": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_TREATIES": [
+   "iGlobalForeignTradeModifier:5"
+  ],
+  "TECH_HZ_LAW_OF_NATIONS": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_HUMAN_RIGHTS": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_CARAVAN_TRADE": [
+   "iTradeRoutes:1"
+  ],
+  "TECH_HZ_BILLS_OF_EXCHANGE": [
+   "iGlobalForeignTradeModifier:5"
+  ],
+  "TECH_HZ_BRICKMAKING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_CANAL_LOCKS": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_HORSE_COLLAR": [
+   "iWorkerSpeedModifier:10"
+  ],
+  "TECH_HZ_GREEN_REVOLUTION": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_CHARCOAL_BURNING": [
+   "iFeatureProductionModifier:10"
+  ],
+  "TECH_HZ_SIGNALING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_TOKENS_AND_SEALS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_SCRIBAL_SCHOOLS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_ACADEMIES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_PHYSIC_GARDENS": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_LAUNCH_LOOPS": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_PLANETARY_SUNSHADES": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_BALL_GAMES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_FIGURINES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_RITUAL_MASKS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_EPIC_POETRY": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_TRANSLATION_MOVEMENT": [
+   "iGlobalForeignTradeModifier:5"
+  ],
+  "TECH_HZ_PUBLIC_BATHS": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_MERCHANT_INNS": [
+   "iGlobalForeignTradeModifier:5"
+  ],
+  "TECH_HZ_CATOPTRICS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_PERFUMERY": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_FIRE_SETTING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_OPEN_PIT_MINING": [
+   "iWorkerSpeedModifier:10"
+  ],
+  "TECH_HZ_SLEDGES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_TURNPIKE_ROADS": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_AIRLINES": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_CYCLER_ORBITS": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_INTERNATIONAL_ORGANIZATIONS": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_FAMINE_RELIEF": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_TOLERATION": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_HONEY_HUNTING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_DRAUGHT_ANIMALS": [
+   "iWorkerSpeedModifier:5"
+  ],
+  "TECH_HZ_PARADISE_GARDENS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_PUBLIC_PARKS": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_WIND_ROSE": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_ATMOSPHERIC_CHEMISTRY": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_WATER_CLOSETS": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_AIR_CONDITIONING": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_MEMORY_ARTS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_EARTH_RESTORATION": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_PERPETUAL_PEACE": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_LIVING_HERITAGE": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_GUNNERY": [
+   "iPower:10"
+  ],
+  "TECH_HZ_CAMEL_SADDLES": [
+   "iTradeRoutes:1"
+  ],
+  "TECH_HZ_VETERINARY_SCHOOLS": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_MIXED_CONSTITUTION": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_MASS_PETITIONS": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_FRONTIER_SETTLEMENT": [
+   "iFeatureProductionModifier:10"
+  ],
+  "TECH_HZ_TRADE_FAIRS": [
+   "iTradeMissionModifier:25"
+  ],
+  "TECH_HZ_CONSUMER_PROTECTION": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_MERCHANT_COURIERS": [
+   "iTradeMissionModifier:25"
+  ],
+  "TECH_HZ_POSTAL_REFORM": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_GOLDSMITHING": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_MIDWIFERY": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_CHILD_PROTECTION": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_ALMSGIVING": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_MUTUAL_AID": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_CATACOMB_BURIAL": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_GARDEN_CEMETERIES": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_NEW_YEAR_FESTIVALS": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_WORLD_EXHIBITIONS": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_LEXICOGRAPHY": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_CONSTRUCTED_LANGUAGES": [
+   "iGlobalForeignTradeModifier:5"
+  ],
+  "TECH_HZ_BOULEVARD_PLANNING": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_GARDEN_CITIES": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_FISH_SALTING": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_FISH_HATCHERIES": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_STAR_CATALOGUES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_AUTOMATA": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_PRESSURE_PHYSIOLOGY": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_STREET_LIGHTING": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_LIGHTHOUSE_OPTICS": [
+   "iGlobalForeignTradeModifier:5"
+  ],
+  "TECH_HZ_ICE_TRADE": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_GYMNASIA": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_PHYSICAL_CULTURE": [
+   "iHealth:1"
+  ]
+ },
+ "placeholder_keys": 0,
+ "staged_tech_text_keys": 2166,
+ "files": {
+  "Horizons_TX_CIV4TechInfos.xml": "f7ef3cc8b7ab4902f67a599715b925768d7b80286c637f2624d3b43161ab7d98",
+  "core_patch_techs.json": "7862df227f1940949c8ab743b715820d5f08e1b1971f1d5beb4be98d4dc09cf0",
+  "apply_core_patch_techs.py": "4e1a919feac8a85629e39fc14845dbc22962edfc4c18391df24e7c4072225b31",
+  "Horizons_TX_placeholder_CIV4GameText.xml": "c04d9567700bcca770d5f6d8d29e19bfba9a0baa8192c6c87d32ac6afcb6aba0"
+ }
+}

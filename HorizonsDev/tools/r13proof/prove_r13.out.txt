@@ -1,0 +1,173 @@
+PASS  mapfix/v4 exists and differs from v3
+    staged round-13 batches: DT DM FD DX YA
+PASS  DT DM FD DX YA are staged
+PASS  the sandbox is the game before round 13
+    |   KFM rule (decision 40): 45 ArtRefs of the plot-art file, each with a KFM exactly when its art define has one (art-define overrides applied)
+    |   LG: final/Assets/Python/Contrib/HzTapestry.py: LG's two insertions applied (after DA's and BA's)
+    |   DT: final/Assets/Python/Contrib/HzHistory.py: 6 World-tab insertions applied (as the install leaves it)
+    |   great-person names: 750 unique names, each with its name text and its _PEDIA text
+    | gathered 1142 files into C:\Users\jeffr\HorizonsStore\r13_proof_dx2\final_12\Assets
+PASS  gather --r13-acts=I,II exit 0
+    pack --skyline=VK,VL (as assemble.py)
+    | SKYLINE: 18 wonder models written into the building art defines (batches VK,VL)
+    | MOVIE DEFINE: hz_sol_assembly: ART_DEF_MOVIE_HZ_SOL_ASSEMBLY is taken by sol_assembly - this splash is ART_DEF_MOVIE_HZ_SOL_ASSEMBLY_DC (the batch's MovieDefineTag must say so)
+    | packed: 3879 icons, 1060 splashes, 549 event pictures, 29 leader pictures, 20 flags, 112 alias pictures
+    | DXT pictures: 0 compressed, 1684 taken from the cache art\prod\.packcache
+    | religion buttons: 6 greyed _D twins
+PASS  build_art pack (I,II) exit 0
+      files: 6769  {'same': 6639, 'CHANGE': 9, 'new': 121}  (same = size and time stamp of final's copy; check --deep compares every byte, as the end of an 
+      map script: CHANGE (live: mapfix/v3; final/: mapfix/v4)
+      round 13 act I: final/ DT DM FD DX; installed -
+      round 13 act II: final/ YA; installed -
+      round 13 act III: final/ -; installed -
+PASS  check with Acts I + II in final/: exit 0
+    earlier rounds' files this final changes (they stay): Horizons_PH_CIV4BuildingInfos.xml, Horizons_WA_CIV4SpawnInfos.xml, Horizons_WN_CIV4BuildInfos.xml, Horizons_WN_CIV4ImprovementInfos.xml, Horizons_KX_CIV4GameText.xml, Horizons_KZ_CIV4GameText.xml
+    | Assets/Python/Contrib/DynamicCivNames.py  (LF)  unchanged
+    |     AP LEADER_HZ_TRUNG_TRAC               in block
+    |     AP LEADER_HZ_AMANIRENAS               in block
+    |     AQ LEADER_HZ_TAMAR                    in block
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6769 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install DT DM FD DX YA exit 0
+PASS  map v4, rules module, DT blocks, FD, DX and YA files in
+PASS  installed round-13 batches = DM DT DX FD YA
+PASS  the guide pages are in the game (DX text: both Concepts pages, 8 hints)
+PASS  DT's painted buttons installed (hz_mark_ice_age, hz_terrain_shelf)
+PASS  the shared building art define does NOT define DT's 13 markers again
+PASS  check --deep: exit 0, no "!!!"
+    | verified: all 6769 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  a second install: installed 0 files
+    |   removed Assets\XML\GameText\Modules\Horizons\Horizons_YA_CIV4GameText.xml
+    |   Horizons_CIV4ArtDefines_Building.xml: 12 entries of the removed batches taken out
+    |   Horizons_CIV4ArtDefines_Movie.xml: 10 entries of the removed batches taken out
+    |   removed 52 pictures and models that only the removed batches used
+    | removed 4 files of batches YA, 22 art-define entries, 52 pictures (start a new game afterwards)
+    | NOTE: saves made while round 13 was installed hold round-13 Types (the shelf terrain, markers, buildings, events) and CANNOT be loaded after this removal. A game started on a glacial map needs DT. Saves from before the round-13 install and new games are fine.
+PASS  remove YA alone: exit 0; YA gone; Act I whole (map v4, rules, blocks, FD, the guide DX)
+    | map script: PrivateMaps\C2C_Sol.py back (mapfix/v3, sha1 f0e068244afe) VERIFIED byte-identical to before round 13
+    | removed 0 files of batches DM (start a new game afterwards)
+PASS  remove DM alone: map v3 byte for byte, rules module + DT stay
+    | remove REFUSED: round-13 batches that stay need what would go: DX (needs DT), FD (needs DT). Remove them together (order NC YA FD DX DM DT). Nothing was changed.
+PASS  remove DT while FD stays: REFUSED, nothing changed
+    | Assets/Python/Contrib/HzHistory.py: DT blocks removed
+    |   removed Assets\Python\Contrib\HzDeepTime.py
+    |   removed Assets\Python\Contrib\HzDeepTimeData.py
+    |   removed Assets\Python\Contrib\HzDeepTimeRules.py
+    | removed 15 files of batches FD DX DT, 20 art-define entries, 47 pictures (start a new game afterwards)
+    | NOTE: saves made while round 13 was installed hold round-13 Types (the shelf terrain, markers, buildings, events) and CANNOT be loaded after this removal. A game started on a glacial map needs DT. Saves from before the round-13 install and new games are fine.
+PASS  remove FD DX DT: exit 0; no rules module, no block, no guide
+        ~ Assets/Modules/Horizons/Horizons_PH_CIV4BuildingInfos.xml [44550, 1796280308] -> [44492, 1796195070]
+        ~ Assets/Modules/Horizons/Horizons_WA_CIV4SpawnInfos.xml [13805, 1794761706] -> [13856, 1796497973]
+        ~ Assets/Modules/Horizons/Horizons_WN_CIV4BuildInfos.xml [5208, 1796280307] -> [5155, 1796195070]
+        ~ Assets/Modules/Horizons/Horizons_WN_CIV4ImprovementInfos.xml [14045, 1796280305] -> [13992, 1796195070]
+        ~ Assets/XML/GameText/Modules/Horizons/Horizons_KX_CIV4GameText.xml [44414, 1796282008] -> [44389, 1796186145]
+        ~ Assets/XML/GameText/Modules/Horizons/Horizons_KZ_CIV4GameText.xml [71906, 1796282005] -> [71910, 1796195072]
+        ? Assets/Config/init.xml (same size, time 1796287078 -> 1796528902, not hashed on both sides)
+    fingerprint: added 0, removed 0, changed 6, unchanged 6954, touched (same bytes, other time) 6, time differs without a hash 1
+PASS  fingerprint = start except the earlier rounds' files
+PASS  the shared art defines (building, movie) byte for byte the start's
+    |   core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6769 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install all again exit 0
+    |   removed Assets\Python\Contrib\HzDeepTime.py
+    |   removed Assets\Python\Contrib\HzDeepTimeData.py
+    |   removed Assets\Python\Contrib\HzDeepTimeRules.py
+    | map script: PrivateMaps\C2C_Sol.py back (mapfix/v3, sha1 f0e068244afe) VERIFIED byte-identical to before round 13
+    | removed 19 files of batches DT DM FD DX YA, 42 art-define entries, 99 pictures (start a new game afterwards)
+    | NOTE: saves made while round 13 was installed hold round-13 Types (the shelf terrain, markers, buildings, events) and CANNOT be loaded after this removal. A game started on a glacial map needs DT. Saves from before the round-13 install and new games are fine.
+PASS  remove DT DM FD DX YA at once: exit 0; map v3; no block
+        ~ Assets/Modules/Horizons/Horizons_PH_CIV4BuildingInfos.xml [44550, 1796280308] -> [44492, 1796195070]
+        ~ Assets/Modules/Horizons/Horizons_WA_CIV4SpawnInfos.xml [13805, 1794761706] -> [13856, 1796497973]
+        ~ Assets/Modules/Horizons/Horizons_WN_CIV4BuildInfos.xml [5208, 1796280307] -> [5155, 1796195070]
+        ~ Assets/Modules/Horizons/Horizons_WN_CIV4ImprovementInfos.xml [14045, 1796280305] -> [13992, 1796195070]
+        ~ Assets/XML/GameText/Modules/Horizons/Horizons_KX_CIV4GameText.xml [44414, 1796282008] -> [44389, 1796186145]
+        ~ Assets/XML/GameText/Modules/Horizons/Horizons_KZ_CIV4GameText.xml [71906, 1796282005] -> [71910, 1796195072]
+        ? Assets/Config/init.xml (same size, time 1796287078 -> 1796528963, not hashed on both sides)
+    fingerprint: added 0, removed 0, changed 6, unchanged 6954, touched (same bytes, other time) 6, time differs without a hash 1
+PASS  fingerprint = start except the earlier rounds' files (B)
+PASS  the shared art defines the start's (B)
+    |   KFM rule (decision 40): 45 ArtRefs of the plot-art file, each with a KFM exactly when its art define has one (art-define overrides applied)
+    |   LG: final/Assets/Python/Contrib/HzTapestry.py: LG's two insertions applied (after DA's and BA's)
+    |   DT: final/Assets/Python/Contrib/HzHistory.py: 6 World-tab insertions applied (as the install leaves it)
+    |   great-person names: 750 unique names, each with its name text and its _PEDIA text
+    | gathered 1138 files into C:\Users\jeffr\HorizonsStore\r13_proof_dx2\final_2\Assets
+PASS  gather --r13-acts=II exit 0
+    pack --skyline=VK,VL (as assemble.py)
+    | SKYLINE: 18 wonder models written into the building art defines (batches VK,VL)
+    | MOVIE DEFINE: hz_sol_assembly: ART_DEF_MOVIE_HZ_SOL_ASSEMBLY is taken by sol_assembly - this splash is ART_DEF_MOVIE_HZ_SOL_ASSEMBLY_DC (the batch's MovieDefineTag must say so)
+    | packed: 3869 icons, 1050 splashes, 525 event pictures, 29 leader pictures, 20 flags, 112 alias pictures
+    | DXT pictures: 0 compressed, 1650 taken from the cache art\prod\.packcache
+    | religion buttons: 6 greyed _D twins
+PASS  build_art pack (II) exit 0
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 6721 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install Act II alone (DT DX YA) exit 0; map stays v3; rules module in
+PASS  installed round-13 batches = DT DX YA (the guide goes with Act II too; DM not counted)
+    |   removed Assets\Python\Contrib\HzDeepTimeData.py
+    |   removed Assets\Python\Contrib\HzDeepTimeRules.py
+    | removed 15 files of batches YA DX DT, 22 art-define entries, 55 pictures (start a new game afterwards)
+    | NOTE: saves made while round 13 was installed hold round-13 Types (the shelf terrain, markers, buildings, events) and CANNOT be loaded after this removal. A game started on a glacial map needs DT. Saves from before the round-13 install and new games are fine.
+PASS  remove YA DX DT: exit 0
+        ~ Assets/Modules/Horizons/Horizons_PH_CIV4BuildingInfos.xml [44550, 1796280308] -> [44492, 1796195070]
+        ~ Assets/Modules/Horizons/Horizons_WA_CIV4SpawnInfos.xml [13805, 1794761706] -> [13856, 1796497973]
+        ~ Assets/Modules/Horizons/Horizons_WN_CIV4BuildInfos.xml [5208, 1796280307] -> [5155, 1796195070]
+        ~ Assets/Modules/Horizons/Horizons_WN_CIV4ImprovementInfos.xml [14045, 1796280305] -> [13992, 1796195070]
+        ~ Assets/XML/GameText/Modules/Horizons/Horizons_KX_CIV4GameText.xml [44414, 1796282008] -> [44389, 1796186145]
+        ~ Assets/XML/GameText/Modules/Horizons/Horizons_KZ_CIV4GameText.xml [71906, 1796282005] -> [71910, 1796195072]
+        ? Assets/Config/init.xml (same size, time 1796287078 -> 1796529300, not hashed on both sides)
+    fingerprint: added 0, removed 0, changed 6, unchanged 6954, touched (same bytes, other time) 6, time differs without a hash 1
+PASS  fingerprint = start except the earlier rounds' files (B2)
+        ? Assets/Config/init.xml (same size, time 1796287078 -> 1796529300, not hashed on both sides)
+    fingerprint: added 0, removed 0, changed 0, unchanged 6960, touched (same bytes, other time) 6, time differs without a hash 1
+PASS  the sandbox is the start again
+    |   map script: PrivateMaps\C2C_Sol.py (mapfix/v3) replaced by ..\..\..\..\..\..\..\..\..\Users\jeffr\HorizonsStore\r13_proof_dx2\mapfix\v4\C2C_Sol.py (kept copy, put back by "remove")
+    |   painted pictures of the staged round-8 / round-9 batches: 99 packed as the art build packs them (stand-ins only where none is painted yet)
+    |   Python/Contrib/HzDeepTime.py copied
+    |   Python/Contrib/HzDeepTimeData.py copied
+    |   Python/Contrib/HzDeepTimeRules.py copied
+    |   core patch tools\apply_core_patch_dt.py: apply
+    |     mod root: C:\Users\jeffr\HorizonsStore\r13_proof_dx2\sbx
+    |     Assets/Python/EntryPoints/CvRandomEventInterface.py: patched (existing backup kept)
+    |     Assets/Config/init.xml: patched (existing backup kept)
+    |     Assets/Python/Contrib/HzHistory.py: patched (pack file, no backup)
+    | test install: 123 files (99 pictures: 99 painted, 0 stand-ins copied from existing pictures; generated art defines: 22 buildings, 0 resources, 20 splashes - 42 of them with their painted picture); 3 mod files changed (copies kept)
+PASS  test_stage install DT DM FD DX YA exit 0
+PASS  stage: map v4, rules module, blocks, FD, DX and YA files
+    | state: complete
+    | files created: 123 (still present: 123)
+    | changed: Assets\Config\init.xml (as installed)
+    | changed: Assets\Python\Contrib\HzHistory.py (as installed)
+    | changed: Assets\Python\EntryPoints\CvRandomEventInterface.py (as installed)
+    | map script: PrivateMaps\C2C_Sol.py now mapfix/v4; before the stage mapfix/v3
+PASS  test_stage status exit 0, names the map
+    |         backup kept (it differs from the reverted file: other patches of the pack)
+    |     Assets/Config/init.xml: DT blocks removed
+    |         backup kept (it differs from the reverted file: other patches of the pack)
+    |     Assets/Python/Contrib/HzHistory.py: DT blocks removed
+    |   Assets\Config\init.xml: byte-identical to before the test install
+    |   Assets\Python\Contrib\HzHistory.py: byte-identical to before the test install
+    |   Assets\Python\EntryPoints\CvRandomEventInterface.py: byte-identical to before the test install
+    | test install removed: 123 files, 0 empty art folders, 3 changed mod files checked
+PASS  test_stage remove exit 0
+    fingerprint: added 0, removed 0, changed 0, unchanged 6967
+PASS  fingerprint 0 / 0 / 0 after the stage
+    |   map script: PrivateMaps\C2C_Sol.py (mapfix/v3) replaced by ..\..\..\..\..\..\..\..\..\Users\jeffr\HorizonsStore\r13_proof_dx2\mapfix\v4\C2C_Sol.py (kept copy, put back by "remove")
+    |   (proof: killed at "map")
+PASS  stage install killed after the map step (exit != 0)
+    |         backup kept (it differs from the reverted file: other patches of the pack)
+    |     Assets/Config/init.xml: nothing to revert
+    |         backup kept (it differs from the reverted file: other patches of the pack)
+    |     Assets/Python/Contrib/HzHistory.py: nothing to revert
+    |   296 of 296 watched mod files are byte-identical to before the test install
+    | test install removed: 123 files, 0 empty art folders, 296 changed mod files checked
+PASS  test_stage remove after the kill exit 0
+    fingerprint: added 0, removed 0, changed 0, unchanged 6967
+PASS  fingerprint 0 / 0 / 0 after the killed stage
+
+ALL PASS (39 checks)

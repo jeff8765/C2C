@@ -1,0 +1,54 @@
+# T10 values from r14_T10g: BBAI.log 46017 lines
+
+== Washington D.C. (player 0): 760 candidates (161 r14), production 1452; value calls by flags: 00000004:433
+   pushes: building Electroplating Works; building Assembly Plant; building 3D Printing Mill; building Nano Research Department
+
+== New York (player 0): 860 candidates (182 r14), production 655; value calls by flags: 00000004:484
+   pushes: building Electroplating Works; building Assembly Plant; building Engineering School
+
+== Chicago (player 0): 846 candidates (180 r14), production 804; value calls by flags: 00000004:472
+   pushes: building Electroplating Works; building Assembly Plant; building International Port
+
+== San Francisco (player 0): 752 candidates (161 r14), production 720; value calls by flags: 00000004:422
+   pushes: building Electroplating Works; building Assembly Plant; building Engineering School; building Mathematics Department
+
+== Seattle (player 0): 759 candidates (160 r14), production 760; value calls by flags: 00000004:427
+   pushes: building Electroplating Works; building Assembly Plant; building Engineering School; building Canoe Builder
+
+== Bangkok (player 11): 648 candidates (153 r14), production 459; value calls by flags: 00000004:358
+   pushes: building Mathematics Department; building Engineering School
+
+== Keleia (player 8): 645 candidates (153 r14), production 510; value calls by flags: 00000004:359
+   pushes: building Mathematics Department; building Engineering School
+
+== Thebes (player 13): 729 candidates (173 r14), production 571; value calls by flags: 00000004:401
+   pushes: building Engineering School; building Mathematics Department; building Lighthouse
+
+## distributions over all measured cities (ordinary buildings / world wonders), per group and era
+group kind era   n   value median   cost median   value per 1000 hammers median (mean)   share value<=0
+
+## round 14 by batch kind (ordinary only)
+
+## (b) value per unit of each effect (least squares of base value on effect amounts, ordinary buildings, per city)
+
+## effect use: share of buildings with the effect, per group (ordinary, eras 2-7 in this table)
+  yld_food  
+  yld_prod  
+  yld_comm  
+  com_gold  
+  com_res   
+  com_cult  
+  com_esp   
+  com_mod   
+  yld_mod   
+  happy     
+  health    
+  gbec      
+  prop_n    
+  spec      
+  gp_rate   
+  trade     
+  trade_mod 
+  maint_mod 
+  free_spec 
+  defense   

@@ -1,0 +1,14 @@
+kind	type	name	tech	and_techs	cost	cost_col	cats	summary
+REG	BUILDING_HZ_GOLDSMITHS_WORKSHOP	Goldsmiths' Workshop	TECH_HZ_GOLDSMITHING		200	31	MAPCATEGORY_EARTH	+2 gold, +1 culture, +1 happy with Gold Wares and with Silver Wares, crime 2
+WW	BUILDING_HZ_GOLD_REFINERY_OF_SARDIS	Gold Refinery of Sardis	TECH_HZ_GOLDSMITHING		1200	31	MAPCATEGORY_EARTH	+1 happy, +6 gold, +3 culture, one Gold Ingots and one Silver Ingots, Great Merchant points, tourism 3; needs pop 4 and a Goldsmiths' Workshop
+REG	BUILDING_HZ_ENAMELLERS_WORKSHOP	Enamellers' Workshop	TECH_HZ_ENAMELLING		380	49	MAPCATEGORY_EARTH	+1 gold, +3 culture, +1 happy with Copper Wares and with Gold Wares, Great Artist points
+WW	BUILDING_HZ_PALA_D_ORO	Pala d'Oro	TECH_HZ_ENAMELLING		2280	49	MAPCATEGORY_EARTH	+2 happy, +3 gold, +8 culture (doubles), Great Artist points, tourism 5; needs pop 6 and an Enamellers' Workshop
+REG	BUILDING_HZ_LAPIDARY_MILL	Lapidary Mill	TECH_HZ_GEM_CUTTING		380	49	MAPCATEGORY_EARTH	+3 gold, +1 culture, +1 happy and +1 gold with each of Diamonds, Rubies and Sapphires
+WW	BUILDING_HZ_PEACOCK_THRONE	Peacock Throne	TECH_HZ_GEM_CUTTING		2280	49	MAPCATEGORY_EARTH	+3 happy, +6 gold, +5 culture, +15 percent Great People rate, Great Statesman points, tourism 5; needs pop 8 and a Lapidary Mill
+REG	BUILDING_HZ_PIETRE_DURE_WORKSHOP	Pietre Dure Workshop	TECH_HZ_ROYAL_MANUFACTORIES		580	60	MAPCATEGORY_EARTH	+1 production, +2 gold, +3 culture, +1 happy with Lapis Lazuli and with Malachite
+WW	BUILDING_HZ_GOBELINS_MANUFACTORY	Gobelins Manufactory	TECH_HZ_ROYAL_MANUFACTORIES		3480	60	MAPCATEGORY_EARTH	+4 production, +4 gold, +8 culture (doubles), +25 percent Great People rate, Great Artist points, tourism 5; needs pop 8 and a Pietre Dure Workshop
+NW	BUILDING_HZ_CAPSTONE_JEWEL	Green Vault	TECH_HZ_ROYAL_MANUFACTORIES		1160	60	MAPCATEGORY_EARTH	capstone: every Goldsmiths' Workshop and every Lapidary Mill +1 culture; tourism 1, Tradition of the Jewel for units trained here; needs 2 Goldsmiths' Workshops and 2 Lapidary Mills
+REG	BUILDING_HZ_SYNTHETIC_RUBY_WORKS	Synthetic Ruby Works	TECH_HZ_SYNTHETIC_GEMS		870	70	MAPCATEGORY_EARTH	+2 production, +3 gold, +2 research, one Gemstone
+REG	BUILDING_HZ_DIAMOND_PRESS_WORKS	Diamond Press Works	TECH_HZ_DIAMOND_SYNTHESIS		1685	85	MAPCATEGORY_EARTH	+3 production, +5 percent production, +2 gold, +1 research
+REG	BUILDING_HZ_ORBITAL_CRYSTAL_FURNACE	Orbital Crystal Furnace	TECH_HZ_MICROGRAVITY_CRYSTAL_GROWTH		4315	107	MAPCATEGORY_CISLUNAR,MAPCATEGORY_SOLAR_SYSTEM	space: +4 production, +6 gold, +10 research
+REG	BUILDING_HZ_MICROGRAVITY_GEM_WORKS	Microgravity Gem Works	TECH_HZ_MICROGRAVITY_CRYSTAL_GROWTH		4315	107	MAPCATEGORY_CISLUNAR,MAPCATEGORY_SOLAR_SYSTEM	space: +2 happy, +10 gold, +4 culture; needs an Orbital Crystal Furnace

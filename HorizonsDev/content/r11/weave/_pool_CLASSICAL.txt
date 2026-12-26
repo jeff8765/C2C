@@ -1,0 +1,121 @@
+era CLASSICAL columns 35-47, round-11 columns [46, 47]
+free clean cells: 40:1 41:3 43:17 44:1,11,17 45:1,7,11,13,15 46:1,3,5,7,11,13,15,17,19 47:1,3,5,7,11,13,15,17,19
+-- sources (x y name type) within 8 of x=46
+   38  1 Mounted Archery                    TECH_MOUNTED_ARCHERY
+   38  3 Stirrup                            TECH_STIRRUP
+   38  5 Combat Sports                      TECH_COMBAT_SPORTS
+   38  9 Calendar                           TECH_CALENDAR
+   38 11 City Planning                      TECH_CITY_PLANNING
+   38 13 Construction                       TECH_CONSTRUCTION
+   38 15 Law Enforcement                    TECH_LAW_ENFORCEMENT
+   38 17 Diplomacy                          TECH_DIPLOMACY
+   38 19 Democracy                          TECH_DEMOCRACY
+   39  1 Wind Rose                          TECH_HZ_WIND_ROSE (r8)
+   39  5 Spice Trade                        TECH_SPICE_TRADE
+   39  7 Geography                          TECH_HZ_GEOGRAPHY (r7)
+   39  9 Calligraphy                        TECH_CALLIGRAPHY
+   39 11 Qanats                             TECH_HZ_QANATS (r7)
+   39 13 Ancient Ballistics                 TECH_ANCIENT_BALLISTICS
+   39 15 Concrete                           TECH_CONCRETE
+   39 17 Ancient Medicine                   TECH_ANCIENT_MEDICINE
+   39 19 Meritocracy                        TECH_MERITOCRACY
+   40  3 Historiography                     TECH_HZ_HISTORIOGRAPHY (r8)
+   40  5 Monsoon Sailing                    TECH_HZ_MONSOON_SAILING (r7)
+   40  7 The Codex                          TECH_HZ_THE_CODEX (r7)
+   40 17 Academies                          TECH_HZ_ACADEMIES (r7)
+   41  5 Drug Trade                         TECH_DRUG_TRADE
+   41 11 Canal Systems                      TECH_CANAL_SYSTEMS
+   41 13 Siege Warfare                      TECH_SIEGE_WARFARE
+   41 17 Philosophy                         TECH_PHILOSOPHY
+   42  1 Paradise Gardens                   TECH_HZ_PARADISE_GARDENS (r8)
+   42  3 Provincial Administration          TECH_HZ_PROVINCIAL_ADMINISTRATION (r8)
+   42  5 Spycraft                           TECH_HZ_SPYCRAFT (r8)
+   42  7 Aesthetics                         TECH_AESTHETICS
+   42  9 Insurance                          TECH_INSURANCE
+   42 17 Natural History                    TECH_HZ_NATURAL_HISTORY (r7)
+   42 19 Citizenship                        TECH_HZ_CITIZENSHIP (r7)
+   43  5 Drama                              TECH_DRAMA
+   43  7 Floristry                          TECH_FLORISTRY
+   43  9 Mosaic Working                     TECH_MOSAIC_WORKING
+   43 11 Sanitation                         TECH_SANITATION
+   43 13 Machinery                          TECH_MACHINERY
+   43 19 Weather Lore                       TECH_WEATHER_LORE
+   44  3 Musical Notation                   TECH_MUSICAL_NOTATION
+   44  5 Poetry                             TECH_POETRY
+   44  7 Window Glass                       TECH_HZ_WINDOW_GLASS (r8)
+   44  9 Paved Roads                        TECH_PAVED_ROADS
+   44 13 Waterwheels                        TECH_WATERWHEELS
+   44 15 Famine Relief                      TECH_HZ_FAMINE_RELIEF (r8)
+   44 19 Geocentrism                        TECH_GEOCENTRISM
+   45  3 Puppetry                           TECH_HZ_PUPPETRY (r8)
+   45  5 Memory Arts                        TECH_HZ_MEMORY_ARTS (r8)
+   45 19 Catoptrics                         TECH_HZ_CATOPTRICS (r8)
+-- dependents (x name type ands) in 48-65
+   49 Theology                           TECH_THEOLOGY                        ands 1
+   49 Engineering                        TECH_ENGINEERING                     ands 1
+   49 Civil Service                      TECH_CIVIL_SERVICE                   ands 3
+   49 Fire Brigades                      TECH_FIRE_BRIGADES                   ands 1
+   49 Smithing                           TECH_SMITHING                        ands 0
+   49 Vassalage                          TECH_VASSALAGE                       ands 0
+   50 Fundamentalism                     TECH_FUNDAMENTALISM                  ands 0
+   50 Papacy                             TECH_PAPACY                          ands 1
+   50 Surveying                          TECH_SURVEYING                       ands 0
+   50 Executions                         TECH_EXECUTIONS                      ands 0
+   50 Rudder                             TECH_RUDDER                          ands 0
+   50 Feudalism                          TECH_FEUDALISM                       ands 0
+   51 Alchemy                            TECH_ALCHEMY                         ands 2
+   51 Architecture                       TECH_ARCHITECTURE                    ands 0
+   51 Windmills                          TECH_WINDMILLS                       ands 0
+   51 Crop Rotation                      TECH_CROP_ROTATION                   ands 3
+   51 Yeomanry                           TECH_YEOMANRY                        ands 1
+   52 Rat Catching                       TECH_RAT_CATCHING                    ands 1
+   52 Stained Glass                      TECH_STAINED_GLASS                   ands 2
+   52 Optics                             TECH_OPTICS                          ands 1
+   52 Guilds                             TECH_GUILDS                          ands 3
+   52 Agricultural Tools                 TECH_AGRICULTURAL_TOOLS              ands 2
+   52 Usury                              TECH_USURY                           ands 1
+   52 Heraldry                           TECH_HERALDRY                        ands 0
+   54 Plague Medicine                    TECH_PLAGUE_MEDICINE                 ands 2
+   54 Invention                          TECH_INVENTION                       ands 3
+   54 Commercial Whaling                 TECH_COMMERCIAL_WHALING              ands 2
+   54 Paper                              TECH_PAPER                           ands 2
+   54 Martial Arts                       TECH_MARTIAL_ARTS                    ands 1
+   54 Armor Crafting                     TECH_ARMOR_CRAFTING                  ands 1
+   55 Clockworks                         TECH_CLOCKWORKS                      ands 0
+   55 Armored Cavalry                    TECH_ARMORED_CAVALRY                 ands 3
+   55 Torture                            TECH_TORTURE                         ands 2
+   55 Perspective                        TECH_PERSPECTIVE                     ands 1
+   55 Cartography                        TECH_CARTOGRAPHY                     ands 0
+   55 Charters                           TECH_CHARTERS                        ands 1
+   55 Crucible Steel                     TECH_CRUCIBLE_STEEL                  ands 3
+   56 Chivalry                           TECH_CHIVALRY                        ands 3
+   56 Mountaineering                     TECH_MOUNTAINEERING                  ands 0
+   56 Warrants and Decrees               TECH_WARRANTS_AND_DECREES            ands 2
+   56 Education                          TECH_EDUCATION                       ands 3
+   56 Parliaments                        TECH_PARLIAMENTS                     ands 1
+   56 Banking                            TECH_BANKING                         ands 3
+   56 Coal Mining                        TECH_COAL_MINING                     ands 1
+   57 Tournaments                        TECH_TOURNAMENTS                     ands 1
+   57 Compass                            TECH_COMPASS                         ands 2
+   57 Acoustics                          TECH_ACOUSTICS                       ands 1
+   57 Anatomy                            TECH_ANATOMY                         ands 1
+   57 Algebra                            TECH_ALGEBRA                         ands 2
+   62 Printing Press                     TECH_PRINTING_PRESS                  ands 0
+   62 Gunpowder                          TECH_GUNPOWDER                       ands 2
+   62 Humanism                           TECH_HUMANISM                        ands 0
+   62 Astrolabe                          TECH_ASTROLABE                       ands 2
+   62 Oil Painting                       TECH_OIL_PAINTING                    ands 0
+   63 Leadership                         TECH_LEADERSHIP                      ands 0
+   63 Matchlock                          TECH_MATCHLOCK                       ands 0
+   63 Metallurgy                         TECH_METALLURGY                      ands 2
+   63 Political Philosophy               TECH_POLITICAL_PHILOSOPHY            ands 4
+   63 Astronomy                          TECH_ASTRONOMY                       ands 1
+   63 Free Artistry                      TECH_FREE_ARTISTRY                   ands 3
+   64 Battlefield Medicine               TECH_BATTLEFIELD_MEDICINE            ands 1
+   64 Dueling                            TECH_DUELING                         ands 1
+   64 Naval Cannon                       TECH_NAVAL_CANNON                    ands 0
+   64 Divine Right                       TECH_DIVINE_RIGHT                    ands 2
+   64 Jurisprudence                      TECH_JURISPRUDENCE                   ands 0
+   64 Navigation                         TECH_NAVIGATION                      ands 1
+   64 Colonialism                        TECH_COLONIALISM                     ands 4
+   64 Weather Forecasting                TECH_WEATHER_FORECASTING             ands 3

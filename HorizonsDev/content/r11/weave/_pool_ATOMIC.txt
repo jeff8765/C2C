@@ -1,0 +1,129 @@
+era ATOMIC columns 98-121, round-11 columns [118, 119, 120, 121]
+free clean cells: 111:13 115:1,5,7 116:5,11,19 117:1,3,5,11,15,19 118:1,3,5,7,11,13,15,17,19 119:1,3,5,7,11,13,15,17,19 120:1,3,5,7,11,13,15,17,19 121:1,3,5,7,11,13,15,17,19
+-- sources (x y name type) within 8 of x=118
+  110 13 Earthquake Engineering             TECH_HZ_EARTHQUAKE_ENGINEERING (r7)
+  110 15 Plate Tectonics                    TECH_HZ_PLATE_TECTONICS (r7)
+  110 17 Packet Switching                   TECH_HZ_PACKET_SWITCHING (r7)
+  111  1 Minority Rights                    TECH_MINORITY_RIGHTS
+  111  5 Recycling                          TECH_RECYCLING
+  111  9 Modern Warfare                     TECH_MODERN_WARFARE
+  111 11 Astronautics                       TECH_ASTRONAUTICS
+  111 15 Volcanology                        TECH_VOLCANOLOGY
+  111 17 Computer Networks                  TECH_COMPUTER_NETWORKS
+  111 19 Long-Range Forecasting             TECH_LONG_RANGE_FORECASTING
+  112  1 Theme Parks                        TECH_HZ_THEME_PARKS (r8)
+  112  5 New Urbanism                       TECH_NEW_URBANISM
+  112 11 Astro Environmental Systems        TECH_ASTRO_ENVIRONMENTAL_SYSTEMS
+  112 13 Fire Suppression                   TECH_FIRE_SUPPRESSION
+  112 15 Public-Key Cryptography            TECH_HZ_PUBLIC_KEY_CRYPTOGRAPHY (r7)
+  112 17 Microprocessor                     TECH_MICROPROCESSOR
+  112 19 Climate Models                     TECH_CLIMATE_MODELS
+  113  1 Traffic Control                    TECH_HZ_TRAFFIC_CONTROL (r8)
+  113  3 Extreme Sports                     TECH_EXTREME_SPORTS
+  113  5 Civil Defense                      TECH_HZ_CIVIL_DEFENSE (r8)
+  113  7 Genetics                           TECH_GENETICS
+  113  9 Guided Weapons                     TECH_GUIDED_WEAPONS
+  113 13 Lunar Exploration                  TECH_LUNAR_EXPLORATION
+  113 15 Electronic Music                   TECH_HZ_ELECTRONIC_MUSIC (r7)
+  113 19 3D Modelling                       TECH_3D_MODELLING
+  114  1 High-Speed Rail                    TECH_HZ_HIGH_SPEED_RAIL (r8)
+  114  3 Urban Culture                      TECH_URBAN_CULTURE
+  114  5 Integrated Air Defense             TECH_HZ_INTEGRATED_AIR_DEFENSE (r8)
+  114  7 Bioethics                          TECH_HZ_BIOETHICS (r8)
+  114  9 Composites                         TECH_COMPOSITES
+  114 11 Space Stations                     TECH_SPACE_STATIONS
+  114 13 Astrobiology                       TECH_ASTROBIOLOGY
+  114 15 Astrogeology                       TECH_ASTROGEOLOGY
+  114 17 Robotics                           TECH_ROBOTICS
+  114 19 Electronic Games                   TECH_HZ_ELECTRONIC_GAMES (r8)
+  115  3 Airlines                           TECH_HZ_AIRLINES (r8)
+  115 11 Electron Microscopy                TECH_HZ_ELECTRON_MICROSCOPY (r8)
+  115 13 Ethology                           TECH_HZ_ETHOLOGY (r8)
+  115 15 Atmospheric Chemistry              TECH_HZ_ATMOSPHERIC_CHEMISTRY (r8)
+  115 17 Artificial Intelligence            TECH_HZ_ARTIFICIAL_INTELLIGENCE (r8)
+  115 19 Immersive Cinema                   TECH_HZ_IMMERSIVE_CINEMA (r8)
+  116  1 World Heritage                     TECH_HZ_WORLD_HERITAGE (r8)
+  116  3 Air Traffic Control                TECH_HZ_AIR_TRAFFIC_CONTROL (r8)
+  116 15 Upper-Air Soundings                TECH_HZ_UPPER_AIR_SOUNDINGS (r8)
+  117  7 Photolithography                   TECH_HZ_PHOTOLITHOGRAPHY (r8)
+  117 13 Gene Banks                         TECH_HZ_GENE_BANKS (r8)
+  117 17 Cognitive Science                  TECH_HZ_COGNITIVE_SCIENCE (r8)
+-- dependents (x name type ands) in 122-139
+  123 Stealth                            TECH_STEALTH                         ands 1
+  123 Forensics                          TECH_FORENSICS                       ands 0
+  123 Gene Manipulation                  TECH_GENE_MANIPULATION               ands 2
+  123 Planetary Exploration              TECH_PLANETARY_EXPLORATION           ands 2
+  123 Fiber Optics                       TECH_FIBER_OPTICS                    ands 1
+  123 Fuel Cells                         TECH_FUEL_CELLS                      ands 0
+  123 Superconductors                    TECH_SUPERCONDUCTORS                 ands 0
+  123 Chaos Theory                       TECH_CHAOS_THEORY                    ands 2
+  123 Aquaculture                        TECH_AQUACULTURE                     ands 1
+  125 Unmanned Air Vehicles              TECH_UNMANNED_AIR_VEHICLES           ands 2
+  125 Nanotechnology                     TECH_NANOTECHNOLOGY                  ands 1
+  125 Cloning                            TECH_CLONING                         ands 0
+  125 Ion Propulsion                     TECH_ION_PROPULSION                  ands 1
+  125 Exoplanet Discovery                TECH_EXOPLANET_DISCOVERY             ands 0
+  125 Communication Networks             TECH_COMMUNICATION_NETWORKS          ands 1
+  125 Renewable Energy                   TECH_RENEWABLE_ENERGY                ands 0
+  125 Magnetic Levitation                TECH_MAGNETIC_LEVITATION             ands 1
+  126 Unmanned Naval Vehicles            TECH_UNMANNED_NAVAL_VEHICLES         ands 0
+  126 Biomaterials                       TECH_BIOMATERIALS                    ands 1
+  126 Solar Propulsion                   TECH_SOLAR_PROPULSION                ands 1
+  126 Knowledge Management               TECH_KNOWLEDGE_MANAGEMENT            ands 1
+  126 Cloud Computing                    TECH_CLOUD_COMPUTING                 ands 0
+  126 Cyberwarfare                       TECH_CYBERWARFARE                    ands 2
+  126 Superstring Theory                 TECH_SUPERSTRING_THEORY              ands 1
+  127 Ecological Engineering             TECH_ECOLOGICAL_ENGINEERING          ands 4
+  127 Genetic Biochemistry               TECH_GENETIC_BIOCHEMISTRY            ands 1
+  127 War Simulations                    TECH_WAR_SIMULATIONS                 ands 0
+  127 Derivatives                        TECH_DERIVATIVES                     ands 0
+  127 Virtual Reality                    TECH_VIRTUAL_REALITY                 ands 2
+  127 Online Community                   TECH_ONLINE_COMMUNITY                ands 2
+  127 Flash Memory                       TECH_FLASH_MEMORY                    ands 0
+  129 Bioinformatics                     TECH_BIOINFORMATICS                  ands 1
+  129 Molecular Medicine                 TECH_MOLECULAR_MEDICINE              ands 1
+  129 Space Tourism                      TECH_SPACE_TOURISM                   ands 2
+  129 3D Printing                        TECH_3D_PRINTING                     ands 1
+  129 Neural Networks                    TECH_NEURAL_NETWORKS                 ands 3
+  129 Digitization                       TECH_DIGITIZATION                    ands 2
+  129 Imaginary Physics                  TECH_IMAGINARY_PHYSICS               ands 1
+  130 Genomic Encyclopedia               TECH_GENOMIC_ENCYCLOPEDIA            ands 3
+  130 Biomathematics                     TECH_BIOMATHEMATICS                  ands 0
+  130 Machine Learning                   TECH_MACHINE_LEARNING                ands 1
+  130 Media Psychology                   TECH_MEDIA_PSYCHOLOGY                ands 3
+  130 Wearable Computers                 TECH_WEARABLE_COMPUTERS              ands 2
+  130 Quantum Teleportation              TECH_QUANTUM_TELEPORTATION           ands 0
+  130 Controlled Plasma                  TECH_CONTROLLED_PLASMA               ands 2
+  132 Commercial Spaceflight             TECH_COMMERCIAL_SPACEFLIGHT          ands 3
+  132 Rapid Prototyping                  TECH_RAPID_PROTOTYPING               ands 2
+  132 Direct Merchandising               TECH_DIRECT_MERCHANDISING            ands 2
+  132 Organic Photonics                  TECH_ORGANIC_PHOTONICS               ands 1
+  132 Virtual Society                    TECH_VIRTUAL_SOCIETY                 ands 1
+  132 Microwave Weaponry                 TECH_MICROWAVE_WEAPONRY              ands 1
+  133 Lunar Bases                        TECH_LUNAR_BASES                     ands 2
+  133 Industrial Ecology                 TECH_INDUSTRIAL_ECOLOGY              ands 2
+  133 Metamaterials                      TECH_METAMATERIALS                   ands 1
+  133 Autonomous Vehicles                TECH_AUTONOMOUS_VEHICLES             ands 1
+  133 Computational Sociology            TECH_COMPUTATIONAL_SOCIOLOGY         ands 1
+  133 Biomechanical Harvesting           TECH_BIOMECHANICAL_HARVESTING        ands 3
+  133 Augmented Reality                  TECH_AUGMENTED_REALITY               ands 4
+  134 Personalized Health                TECH_PERSONALIZED_HEALTH             ands 3
+  134 Asteroid Belt Probes               TECH_ASTEROID_BELT_PROBES            ands 1
+  134 Megacities                         TECH_MEGACITIES                      ands 1
+  134 Affective Algorithms               TECH_AFFECTIVE_ALGORITHMS            ands 2
+  134 Microgenerators                    TECH_MICROGENERATORS                 ands 2
+  134 Railgun                            TECH_RAILGUN                         ands 2
+  135 Asteroid Mining                    TECH_ASTEROID_MINING                 ands 1
+  135 Micromechanics                     TECH_MICROMECHANICS                  ands 0
+  135 Powered Exoskeleton                TECH_POWERED_EXOSKELETON             ands 1
+  136 Bacterium Engineering              TECH_BACTERIUM_ENGINEERING           ands 0
+  136 Replacement Organs                 TECH_REPLACEMENT_ORGANS              ands 1
+  136 Marine Architecture                TECH_MARINE_ARCHITECTURE             ands 1
+  136 Weaponized Lasers                  TECH_WEAPONIZED_LASERS               ands 2
+  136 Military Robotics                  TECH_MILITARY_ROBOTICS               ands 2
+  136 Coilgun                            TECH_COILGUN                         ands 1
+  137 Genesis Biology                    TECH_GENESIS_BIOLOGY                 ands 1
+  137 Jovian Exploration                 TECH_JOVIAN_EXPLORATION              ands 1
+  137 Graphene Alloys                    TECH_GRAPHENE_ALLOYS                 ands 1
+  137 Disaster Robots                    TECH_DISASTER_ROBOTS                 ands 2
+  137 Brain-Machine Interface            TECH_BRAIN_MACHINE_INTERFACE         ands 2

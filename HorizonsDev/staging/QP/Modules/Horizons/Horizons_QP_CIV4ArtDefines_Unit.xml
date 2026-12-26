@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, batch QP: unit art defines. Each is an exact copy of a live define with a new Type and Button; the further mesh groups of each troupe point at live defines directly. Only the buttons are new art. -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- copy of ART_DEF_UNIT_TENGRI_MISSIONARY (Assets/XML/Art/CIV4ArtDefines_Unit.xml) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_BONE_FLUTE_BAND</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_bone_flute_band.dds</Button>
+			<fScale>0.46</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<bActAsLand>0</bActAsLand>
+			<bActAsAir>0</bActAsAir>
+			<NIF>Art/units/Missionary/Tengri/nordic_shaman.nif</NIF>
+			<KFM>Art/units/Missionary/Tengri/nordic_shaman.kfm</KFM>
+			<SHADERNIF>Art/units/Missionary/Tengri/nordic_shaman.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bActAsRanged>0</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_SIBERIAN_MISSIONARY</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop/>
+				<AudioRunTypeEnd/>
+			</AudioRunSounds>
+		</UnitArtInfo>
+		<!-- copy of ART_DEF_UNIT_STORY_TELLER (Assets/XML/Art/CIV4ArtDefines_Unit.xml) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_EPIC_SINGERS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_epic_singers.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Story_Teller/Great_Spy_Ancient_FX.nif</NIF>
+			<KFM>Art/Units/Great_Spy_Ancient/Great_Spy_Ancient.kfm</KFM>
+			<SHADERNIF>Art/Units/Story_Teller/Great_Spy_Ancient_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.8</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- copy of ART_DEF_UNIT_WORKER_WAGON (Assets/XML/Art/CIV4ArtDefines_Unit.xml) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_THESPIAN_WAGON</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_thespian_wagon.dds</Button>
+			<fScale>0.30</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/units/wagon/wagon_fx.nif</NIF>
+			<KFM>Art/Units/Chariot/Chariot.kfm</KFM>
+			<SHADERNIF>Art/units/wagon/wagon_fx.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/ChariotShadow.nif</ShadowNIF>
+				<ShadowAttachNode>Chariot_Chariot</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<TrailDefinition>
+				<Texture>Art/Shared/wheeltread.dds</Texture>
+				<fWidth>0.9</fWidth>
+				<fLength>180.0</fLength>
+				<fTaper>0.0</fTaper>
+				<fFadeStartTime>0.2</fFadeStartTime>
+				<fFadeFalloff>0.35</fFadeFalloff>
+			</TrailDefinition>
+			<fBattleDistance>0.20</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>360.0</fAngleInterpRate>
+			<fExchangeAngle>-30.0</fExchangeAngle>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_WHEELS</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_WHEELS</AudioRunTypeEnd>
+			</AudioRunSounds>
+		</UnitArtInfo>
+		<!-- copy of ART_DEF_UNIT_BARD_MEAST (Assets/XML/Art/CIV4ArtDefines_Unit.xml) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_TROUBADOURS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_troubadours.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.1</fInterfaceScale>
+			<NIF>Art/Units/Middle_Eastern_Sparth/bard/spy.nif</NIF>
+			<KFM>Art/Units/Middle_Eastern_Sparth/bard/spy.kfm</KFM>
+			<SHADERNIF>Art/Units/Middle_Eastern_Sparth/bard/spy.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.8</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- copy of ART_DEF_UNIT_ENTERTAINER (Assets/XML/Art/CIV4ArtDefines_Unit.xml) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_COMMEDIA_TROUPE</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_commedia_troupe.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/GreatPeople/Artist/GreatArtist.nif</NIF>
+			<KFM>Art/Units/GreatPeople/Artist/GreatArtist.kfm</KFM>
+			<SHADERNIF>Art/Units/GreatPeople/Artist/GreatArtist_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- copy of ART_DEF_UNIT_PIONEER_CHILD (Assets/XML/Art/CIV4ArtDefines_Unit.xml) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_CIRCUS_CARAVAN</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_circus_caravan.dds</Button>
+			<fScale>0.30</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/units/pioneer_wagon/wagon_train.nif</NIF>
+			<KFM>Art/units/pioneer_wagon/wagon_train.kfm</KFM>
+			<SHADERNIF>Art/units/pioneer_wagon/wagon_train.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/ChariotShadow.nif</ShadowNIF>
+				<ShadowAttachNode>Chariot_Chariot</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bCombatExempt>1</bCombatExempt>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- copy of ART_DEF_UNIT_CELEBRITY (Assets/XML/Art/CIV4ArtDefines_Unit.xml) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_TOURING_BAND</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_touring_band.dds</Button>
+			<fScale>0.46</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/GreatPeople/ModernArtist/ModernArtist.nif</NIF>
+			<KFM>Art/Units/GreatPeople/ModernArtist/ModernArtist.kfm</KFM>
+			<SHADERNIF>Art/Units/GreatPeople/ModernArtist/ModernArtist_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- copy of ART_DEF_UNIT_WORKER_ANDROID (Assets/XML/Art/CIV4ArtDefines_Unit.xml) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_HOLOGRAM_REVUE</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_hologram_revue.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/scifi/worker_android/ModernWorker_FX.nif</NIF>
+			<KFM>Art/Units/modernworker/ModernWorker.kfm</KFM>
+			<SHADERNIF>Art/Units/scifi/worker_android/ModernWorker_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- copy of ART_DEF_UNIT_SPACECRAFT_SETTLER (Assets/XML/Art/CIV4ArtDefines_Unit.xml) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_ZERO_G_ACROBATS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_zero_g_acrobats.dds</Button>
+			<fScale>0.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<bActAsAir>1</bActAsAir>
+			<NIF>Art/Units/spacecraft_settler/shuttle.nif</NIF>
+			<KFM>Art/Units/Gunship/GunShip.kfm</KFM>
+			<SHADERNIF>Art/Units/spacecraft_settler/shuttle.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/StealthBomberShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.7</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fBankRate>0.35</fBankRate>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<PatrolSound>AS3D_UN_JET_PATROL</PatrolSound>
+			<SelectionSound>AS3D_UN_JET_COMMAND_PATROL</SelectionSound>
+			<ActionSound>AS3D_UN_JET_COMMAND_PATROL</ActionSound>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

@@ -1,0 +1,50 @@
+# memwatch11 r17_T1a start 2026-12-19 22:25:12
+22:25:26 +14.0 game pid 24432 (handle True)
+22:25:26 +14.0 ws 32 private 20 virtual 174 largest-free 2046 free 3921
+22:25:28 +16.0 ws 33 private 21 virtual 175 largest-free 2046 free 3920
+22:25:30 +18.0 ws 34 private 22 virtual 177 largest-free 2046 free 3918
+22:25:32 +20.0 ws 35 private 23 virtual 181 largest-free 2046 free 3914
+22:25:34 +22.0 ws 35 private 24 virtual 181 largest-free 2046 free 3914
+22:25:36 +24.0 ws 36 private 24 virtual 181 largest-free 2046 free 3914
+22:25:38 +26.0 ws 37 private 25 virtual 181 largest-free 2046 free 3914
+22:25:40 +28.0 ws 37 private 25 virtual 190 largest-free 2046 free 3905
+22:25:42 +30.0 ws 45 private 34 virtual 519 largest-free 2046 free 3576
+22:25:44 +32.1 ws 57 private 41 virtual 1450 largest-free 1790 free 2645
+22:25:46 +34.1 ws 94 private 54 virtual 1507 largest-free 1790 free 2588
+22:25:48 +36.1 ws 282 private 254 virtual 1711 largest-free 1790 free 2384
+22:25:50 +38.1 ws 259 private 222 virtual 1769 largest-free 1790 free 2325
+22:25:52 +40.1 ws 482 private 455 virtual 1907 largest-free 1790 free 2188
+22:25:54 +42.1 ws 508 private 480 virtual 1958 largest-free 1790 free 2137
+22:25:56 +44.1 ws 501 private 468 virtual 1918 largest-free 1790 free 2177
+22:25:58 +46.1 ws 608 private 580 virtual 2041 largest-free 1790 free 2054
+22:26:00 +48.2 ws 617 private 648 virtual 2183 largest-free 1703 free 1912
+22:26:02 +50.2 ws 612 private 629 virtual 2137 largest-free 1705 free 1958
+22:26:04 +52.2 ws 638 private 706 virtual 2403 largest-free 1540 free 1692
+22:26:06 +54.2 ws 677 private 741 virtual 2438 largest-free 1540 free 1657
+22:26:08 +56.3 ws 688 private 748 virtual 2446 largest-free 1540 free 1649
+22:26:10 +58.3 ws 690 private 749 virtual 2450 largest-free 1540 free 1645
+22:26:12 +60.3 LOG INIT 2026-12-19 22:26:11
+22:26:12 +60.3 ws 846 private 907 virtual 2601 largest-free 1413 free 1494
+22:26:14 +62.4 ws 849 private 909 virtual 2601 largest-free 1413 free 1494
+22:26:16 +64.4 ws 849 private 909 virtual 2601 largest-free 1413 free 1494
+22:26:18 +66.4 ws 849 private 909 virtual 2601 largest-free 1413 free 1494
+22:26:20 +68.5 ws 849 private 909 virtual 2601 largest-free 1413 free 1494
+22:26:22 +70.5 ws 849 private 909 virtual 2601 largest-free 1413 free 1494
+22:26:24 +72.5 ws 849 private 909 virtual 2601 largest-free 1413 free 1494
+22:26:26 +74.6 ws 849 private 909 virtual 2601 largest-free 1413 free 1494
+22:26:28 +76.6 ws 849 private 909 virtual 2601 largest-free 1413 free 1494
+22:26:30 +78.6 ws 852 private 912 virtual 2600 largest-free 1413 free 1495
+22:26:32 +80.7 ws 855 private 916 virtual 2600 largest-free 1413 free 1495
+22:26:34 +82.7 LOG START NEW turn=0 map=C2C_Sol 132x112 plots=14784 world=WORLDSIZE_SMALL speed=GAMESPEED_NORMAL era=C2C_ERA_PREHISTORIC players=12 cities=0 units=12 buildings=8449 unitTypes=2418
+22:26:34 +82.7 LOG SCENARIO loaded C:\Users\jeffr\Downloads\Caveman2Cosmos\HorizonsDev\content\r17\bench\scenarios\r17_T12.py
+22:26:34 +82.7 LOG DONE R17C done (baseline)
+22:26:34 +82.7 LOG SCENARIO onStart done in 0.05 s
+22:26:34 +82.7 ws 1069 private 1064 virtual 2764 largest-free 1294 free 1331
+22:26:36 +84.8 ws 1074 private 1069 virtual 2764 largest-free 1294 free 1331
+22:26:38 +86.8 game process ended
+SUMMARY run r17_T1a
+SUMMARY markers (s after watcher start): game process 14, INIT 60, START NEW 83, DONE 83
+SUMMARY watcher start -> INIT (main menu: XML + Python loaded): 60 s
+SUMMARY INIT -> START NEW: 22 s; LOADFILE request -> START LOAD (save load): -; START LOAD -> LOADED: -
+SUMMARY memory at the last sample (+85 s): working set 1074 MB, private 1069 MB, VIRTUAL 2764 MB, largest free 1294 MB, free 1331 MB
+SUMMARY peak virtual 2764 MB (+83 s); smallest largest-free block 1294 MB (+83 s); 36 samples

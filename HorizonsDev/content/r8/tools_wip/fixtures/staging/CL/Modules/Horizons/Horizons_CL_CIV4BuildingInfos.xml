@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4BuildingInfos>
+  <BuildingInfos>
+    <BuildingInfo>
+      <Type>BUILDING_HZ_FIX_LENS_SHOP</Type>
+      <MapCategoryTypes>
+        <MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+      </MapCategoryTypes>
+      <Description>TXT_KEY_BUILDING_HZ_FIX_LENS_SHOP</Description>
+      <Civilopedia>TXT_KEY_BUILDING_HZ_FIX_LENS_SHOP_PEDIA</Civilopedia>
+      <ArtDefineTag>ART_DEF_BUILDING_HZ_FIX_LENS_SHOP</ArtDefineTag>
+      <PrereqTech>TECH_HZ_CATOPTRICS</PrereqTech>
+      <iCost>234</iCost>
+    </BuildingInfo>
+    <BuildingInfo>
+      <Type>BUILDING_HZ_CAPSTONE_LENS</Type>
+      <FreePromoTypes>
+        <FreePromoType>
+          <PromotionType>PROMOTION_HZ_TRADITION_LENS</PromotionType>
+        </FreePromoType>
+      </FreePromoTypes>
+      <MapCategoryTypes>
+        <MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+      </MapCategoryTypes>
+      <Description>TXT_KEY_BUILDING_HZ_CAPSTONE_LENS</Description>
+      <Civilopedia>TXT_KEY_BUILDING_HZ_CAPSTONE_LENS_PEDIA</Civilopedia>
+      <ArtDefineTag>ART_DEF_BUILDING_HZ_CAPSTONE_LENS</ArtDefineTag>
+      <PrereqTech>TECH_HZ_SPECTROSCOPY</PrereqTech>
+      <iMaxPlayerInstances>1</iMaxPlayerInstances>
+      <PrereqAmountBuildings>
+        <PrereqBuilding>
+          <BuildingType>BUILDING_HZ_FIX_LENS_SHOP</BuildingType>
+          <iNumBuildingNeeded>2</iNumBuildingNeeded>
+        </PrereqBuilding>
+      </PrereqAmountBuildings>
+      <bNeverCapture>1</bNeverCapture>
+      <iCost>1740</iCost>
+    </BuildingInfo>
+  </BuildingInfos>
+</Civ4BuildingInfos>

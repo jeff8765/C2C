@@ -1,0 +1,9 @@
+type	kind	old_tech	new_tech	why
+BUILDING_OPERA_HOUSE	building	TECH_REALISM	TECH_HZ_OPERA	an opera house IS the subject of Opera (Venice 1637); rehome_check: column 67 -> 52, EARLIER by 15, nothing stranded; iCost 770 was set for column 67 - SAFE-EARLIER
+BUILDING_JAZZ_CLUB	building	TECH_ELECTRONICS	TECH_HZ_JAZZ	the jazz club is the working place of Jazz; rehome_check: column 75 -> 72, EARLIER by 3, nothing stranded - SAFE-EARLIER
+BUILDING_RECORDING_STUDIO	building	TECH_MASS_MEDIA	TECH_HZ_SOUND_RECORDING	a recording studio is the workplace of Sound Recording; rehome_check: column 77 -> 68.5, EARLIER by 8.5, nothing stranded; it still waits for its Broadcast Tower (column 70) and Modern Offices - SAFE-EARLIER
+BUILDING_RECORD_STORE	building	TECH_ELECTRONICS	TECH_HZ_SOUND_RECORDING	a shop that sells recordings exists because of Sound Recording; rehome_check: column 75 -> 68.5, EARLIER by 6.5, nothing stranded - SAFE-EARLIER
+BUILDING_FACTORY_PHONOGRAPHS	building	TECH_ASSEMBLY_LINE	TECH_HZ_SOUND_RECORDING	the phonograph is the machine of Sound Recording; rehome_check: column 65 -> 68.5, LATER by 3.5, nothing stranded (Phonographs from 68.5 instead of 65) - SAFE-LATER
+BUILDING_ROCK_N_ROLL	building	TECH_ELECTRONICS	TECH_HZ_ROCK_AND_ROLL	the live Rock N Roll wonder (source of Hit Singles) IS the subject of Rock and Roll; rehome_check: column 75 -> 76.5, LATER by 1.5, nothing stranded - SAFE-LATER
+BUILDING_INTERNET_RADIO_STATION	building	TECH_CLOUD_COMPUTING	TECH_HZ_STREAMING_MEDIA	internet radio is streamed audio; rehome_check: column 89 -> 92.5, LATER by 3.5, nothing stranded - SAFE-LATER
+UNIT_HZ_TOURING_BAND	unit	TECH_ELECTRONICS	TECH_HZ_ROCK_AND_ROLL	the round-4 Touring Band (batch QP) is the rock band on the road; rehome_check: column 75 -> 76.5, LATER by 1.5, nothing stranded (upgrade from Circus Caravan unaffected) - SAFE-LATER

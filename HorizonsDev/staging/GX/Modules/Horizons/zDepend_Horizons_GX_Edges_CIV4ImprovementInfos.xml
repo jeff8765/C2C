@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<!-- Horizons module, batch GX (round 10 "Strata", DLL rebuilt8): the 3 live improvements that gain a family edge (plan section 8). NEEDS rebuilt8 AND batch GW
+     (IMPROVEMENT_HZ_OFFSHORE_WIND_FARM).
+     Written by HorizonsDev\staging\GX\_work\gen_gx.py from content\r10\LAYERS_R10.tsv (version 2). Sparse MERGE
+     entries of live improvements: Type, the live PropertyManipulators restated verbatim where the improvement has
+     them (an improvement merge drops them otherwise), the added iUpgradeTime / ImprovementPillage /
+     ImprovementUpgrade (schema order), then bSecondaryLayer / LandUseMarks / RefusedLandUseMarks
+     at the END (schema lines: _work\apply_core_patch_gx.py). Every other tag comes back from the live entry. -->
+<Civ4ImprovementInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4TerrainSchema.xml">
+	<ImprovementInfos>
+		<!-- IMPROVEMENT_SEA_MILL (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_SEA_MILL</Type>
+			<iUpgradeTime>20</iUpgradeTime>
+			<ImprovementUpgrade>IMPROVEMENT_HZ_OFFSHORE_WIND_FARM</ImprovementUpgrade>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WIND_SEA</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_TIDAL_HARNESS (complementary; live entries: core) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_TIDAL_HARNESS</Type>
+			<ImprovementPillage>IMPROVEMENT_HZ_TIDE_MILL</ImprovementPillage>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATERWORKS</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+		<!-- IMPROVEMENT_HZ_TIDE_MILL (complementary; live entries: Modules\Horizons\Horizons_WI_CIV4ImprovementInfos.xml) -->
+		<ImprovementInfo>
+			<Type>IMPROVEMENT_HZ_TIDE_MILL</Type>
+			<iUpgradeTime>20</iUpgradeTime>
+			<ImprovementUpgrade>IMPROVEMENT_TIDAL_HARNESS</ImprovementUpgrade>
+			<bSecondaryLayer>1</bSecondaryLayer>
+			<LandUseMarks>
+				<LandUseMark>LANDUSE_WATERWORKS</LandUseMark>
+			</LandUseMarks>
+		</ImprovementInfo>
+	</ImprovementInfos>
+</Civ4ImprovementInfos>

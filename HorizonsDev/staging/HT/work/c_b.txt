@@ -1,0 +1,292 @@
+
+# HQ_MOONBEAN_COFFEE [WW x70 MASS_TRANSIT cost None live=True EARTH] SpecialBuildings
+  iMaxGlobalInstances=1 ; SpecialBuildingType=SPECIALCORPORATION_HQ ; Advisor=ECONOMY ; PrereqTech=T_MASS_TRANSIT ; iPrereqPopulation=7 ; PrereqOrBuildings=(MODERN_OFFICES OFFICIUM SKYSCRAPER) ; CommerceChanges=(0 0 2) ; 
+  CommerceChangeDoubleTimes=(0 0 1000) ; GreatPeopleUnitType=UNIT_MERCHANT ; iGreatPeopleRateChange=1 ; FoundsCorporation=CORPORATION_MOONBEAN ; GlobalCorporationCommerce=CORPORATION_MOONBEAN ; iAsset=8 ; 
+  iConquestProb=100 ; bNukeImmune=1 ; 
+
+# MOONBEAN_COFFEESHOP [REG x70 MASS_TRANSIT cost 870 live=True EARTH] Regular
+  SpecialBuildingType=SPECIALCORPORATION ; Advisor=ECONOMY ; PrereqTech=T_MASS_TRANSIT ; PrereqCorporation=CORPORATION_MOONBEAN ; PrereqOrBuildings=(SHOPPING_DISTRICT TRADING_POST) ; CommerceChanges=(0 0 2) ; 
+  BonusYieldModifiers=((B_COFFEE (1)) (B_HIT_SINGLES (1)) (B_TEA (1)) (B_TOBACCO (1)) (B_SUGAR (1))) ; BonusCommercePercentChanges=((B_COFFEE (100)) (B_HIT_SINGLES (100)) (B_TEA (100)) (B_TOBACCO (100)) (B_SUGAR (100))) ; 
+  iAsset=8 ; Flavors=((F_GOLD 10)) ; iConquestProb=100 ; bNukeImmune=1 ; costmods=1/1/1/1 ; 
+
+# NATIONAL_AEROSPACE_AGENCY [NW x80 ADVANCED_ROCKETRY cost 2690 live=True EARTH] NationalWonders
+  iMaxPlayerInstances=1 ; PrereqTech=T_ADVANCED_ROCKETRY ; iPrereqPopulation=7 ; Bonus=B_ROCKET_FUEL ; PrereqOrBuildings=(MILITARY_AIRBASE AEROSPACE_COMPLEX) ; FreeBuilding=EFFECT_LAUNCH_SITE ; iHurryCostModifier=100 ; 
+  BonusProductionModifiers=((B_ALUMINUM_WARES 100)) ; Advisor=MILITARY ; CommerceChanges=(-2) ; iAirlift=1 ; DomainFreeExperiences=((D_AIR 5)) ; DomainProductionModifiers=((D_AIR 10)) ; 
+  HealUnitCombatTypes=((UC_HEALS_AS_SPACECRAFT 4)) ; GreatPeopleUnitType=UNIT_SCIENTIST ; iGreatPeopleRateChange=1 ; iAsset=8 ; iPower=8 ; Flavors=((F_MILITARY 10)) ; bNeverCapture=1 ; costmods=3/0/2/2 ; 
+
+# MILITARY_SATELLITES [REG x81 SATELLITES cost 1410 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_SATELLITES ; PrereqOrBuildings=(EFFECT_LAUNCH_SITE MILITARY_SPACEPORT) ; CommerceChanges=(-1 0 0 1) ; iExperience=1 ; bOrbital=1 ; iAsset=6 ; iPower=1 ; 
+  Flavors=((F_MILITARY 10) (F_ESPIONAGE 10)) ; costmods=2/2/2/2 ; 
+
+# MOON_ROCK_LAB [NW x84 LUNAR_EXPLORATION cost 3210 live=True EARTH] P2K
+  iMaxPlayerInstances=1 ; bNeverCapture=1 ; Advisor=SCIENCE ; PrereqTech=T_LUNAR_EXPLORATION ; CommerceChanges=(-10 40) ; ExtraFreeBonuses=((B_MOON_ROCKS 1)) ; 
+
+# SPACE_STATION [REG x85 SPACE_STATIONS cost 1685 live=True EARTH] Regular
+  Advisor=SCIENCE ; PrereqTech=T_SPACE_STATIONS ; bOrbitalInfrastructure=1 ; bOrbital=1 ; YieldChanges=(0 0 8) ; TechYieldChanges=((T_SPACE_TOURISM (0 0 800)) (T_ASTEROID_MINING (0 0 800))) ; 
+  PrereqInCityBuildings=(EFFECT_LAUNCH_SITE) ; costmods=1/1/1/1 ; 
+
+# COMMUNICATIONS_SATELLITE [REG x88 COMMUNICATION_NETWORKS cost 1925 live=True EARTH] Regular
+  Advisor=GROWTH ; PrereqTech=T_COMMUNICATION_NETWORKS ; PrereqOrBuildings=(EFFECT_LAUNCH_SITE COMMERCIAL_SPACEPORT) ; CommerceChanges=(1) ; bOrbital=1 ; iAsset=6 ; Flavors=((F_GROWTH 10)) ; costmods=3/1/2/2 ; 
+
+# LUNAR_XPRIZE [WW x93 COMMERCIAL_SPACEFLIGHT cost 14430 live=True EARTH] P2K
+  iMaxGlobalInstances=1 ; iConquestProb=100 ; Advisor=SCIENCE ; PrereqTech=T_COMMERCIAL_SPACEFLIGHT ; CommerceChanges=(10) ; GlobalBuildingExtraCommerces=((SPACE_COLONY_LUNAR_BASE (3)) (LUNAR_OUTPOST (0 20))) ; 
+
+# LUNAR_OUTPOST [NW x94 LUNAR_BASES cost 5010 live=True EARTH] P2K
+  iMaxPlayerInstances=1 ; bNeverCapture=1 ; Advisor=SCIENCE ; PrereqTech=T_LUNAR_BASES ; CommerceChanges=(-100 25 0 50) ; 
+
+# LUNAR_ORBITAL_PLATFORM_GATEWAY [WW x95 ASTEROID_BELT_PROBES cost 15750 live=True EARTH] P2K
+  iMaxGlobalInstances=1 ; iConquestProb=100 ; Advisor=SCIENCE ; PrereqTech=T_ASTEROID_BELT_PROBES ; CommerceChanges=(-100 50) ; 
+
+# CISLUNAR_AEROGEL_SHIELDING [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; iHurryCostModifier=10000 ; YieldChanges=(5) ; iHealth=1 ; PrereqOrBuildings=(CISLUNAR_DOCKING_BAY CISLUNAR_RESUPPLY) ; 
+
+# CISLUNAR_ASTEROID_MINE [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; iHurryCostModifier=10000 ; PrereqOrFeature=((FE_ASTEROIDS 1)) ; CommerceChanges=(400) ; YieldChanges=(1 10) ; 
+
+# CISLUNAR_DOCKING_BAY [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; iHurryCostModifier=10000 ; YieldChanges=(5 50 3) ; TechYieldChanges=((T_MASS_DRIVER (0 0 900))) ; 
+  TechCommerceChanges=((T_KUIPER_BELT_EXPLORATION (0 1000))) ; 
+
+# CISLUNAR_DRYDOCK [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; Advisor=GROWTH ; 
+  UnitCombatFreeExperiences=((UC_WORMHOLE_SPACESHIP 2) (UC_ANTIMATTER_SPACESHIP 2) (UC_SOLAR_SAIL_SPACESHIP 2) (UC_NUCLEAR_SPACESHIP 2) (UC_EARLY_SPACESHIP 2) (UC_ORBITAL_AIRCRAFT 2)) ; 
+
+# CISLUNAR_FACTORY [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; Advisor=GROWTH ; CommerceChanges=(200) ; YieldChanges=(5 100) ; TechYieldChanges=((T_ANIMAMATERIALS (0 1000))) ; 
+  TechCommerceChanges=((T_SUPERCHARGED_CRYSTALLOGRAPHY (1000))) ; 
+
+# CISLUNAR_INFLATABLE_HABITAT [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; iHurryCostModifier=10000 ; YieldChanges=(4 50) ; 
+
+# CISLUNAR_LABS [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; Advisor=GROWTH ; CommerceChanges=(-10 400) ; PropertyManipulators=(( P_EDUCATION 3)) ; 
+
+# CISLUNAR_MATERIALS_LAB [REG x100 LIQUID_METALS cost 528 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_LIQUID_METALS ; iHurryCostModifier=10000 ; CommerceChanges=(-5 200) ; YieldChanges=(0 5) ; 
+  TechYieldChanges=((T_SUPERSTRONG_ALLOYS (0 900)) (T_SUPERCHARGED_CRYSTALLOGRAPHY (0 900)) (T_NANOROBOTICS (0 900))) ; 
+
+# CISLUNAR_MEDICAL_LAB [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; Advisor=GROWTH ; CommerceChanges=(-15 40) ; iHealth=5 ; 
+
+# CISLUNAR_MICROSATELLITE_CONSTELLATION [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; Advisor=GROWTH ; CommerceChanges=(-25 0 5 5) ; PrereqInCityBuildings=(CISLUNAR_FACTORY) ; 
+
+# CISLUNAR_SANITATION_SYSTEM [REG x100 PROTOTYPED_PATHOGENS cost 528 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_PROTOTYPED_PATHOGENS ; TechTypes=(T_ADVANCED_ENVIRONMENTAL_SYSTEMS) ; iHurryCostModifier=10000 ; iHealth=1 ; TechYieldChanges=((T_DYSTOPIA_PATHOGENS (900))) ; 
+  PrereqInCityBuildings=(CISLUNAR_SOLAR_MONITOR) ; PropertyManipulators=(( P_DISEASE -10)) ; 
+
+# CISLUNAR_SOLAR_ARRAY [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; iHurryCostModifier=10000 ; YieldChanges=(0 75) ; bPower=1 ; 
+  TechYieldChanges=((T_SOLAR_ORDNANCE (0 10000)) (T_STELLAR_ENGINE (0 20000)) (T_KARDASHEV_ASCENSION (0 30000))) ; 
+
+# CISLUNAR_SOLAR_MONITOR [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; iHurryCostModifier=10000 ; CommerceChanges=(0 200) ; iHealth=3 ; Properties=((P_FLAMMABILITY -10)) ; 
+
+# CISLUNAR_SPORTS_ARENA [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; Advisor=GROWTH ; CommerceChanges=(600) ; iHappiness=4 ; iHealth=1 ; 
+
+# CISLUNAR_TELESCOPE [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost 528 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; iHurryCostModifier=10000 ; CommerceChanges=(-5 600) ; 
+
+# FB4_CISLUNAR_TRAFFIC_AUTHORITY [REG x100 AUTOMATED_TRAFFIC cost 3255 live=True CISLUNAR] FutureBuildings4
+  Advisor=ECONOMY ; PrereqTech=T_AUTOMATED_TRAFFIC ; iHurryCostModifier=10000 ; iConquestProb=66 ; iMaintenanceModifier=-15 ; iTradeRoutes=1 ; iAsset=6 ; CommerceChanges=(20) ; 
+  PrereqInCityBuildings=(SPACE_COLONY_CISLUNAR) ; Flavors=((F_GOLD 8)) ; 
+
+# FB7_CISLUNAR_MELT_FOUNDRY [REG x100 LIQUID_METALS cost 5255 live=True CISLUNAR] FutureBuildings7
+  Advisor=ECONOMY ; PrereqTech=T_LIQUID_METALS ; iHurryCostModifier=10000 ; iConquestProb=66 ; iAsset=12 ; YieldChanges=(0 20 0) ; YieldModifiers=(0 100 0) ; CommerceChanges=(10 0 0) ; Flavors=((F_PRODUCTION 8)) ; 
+
+# FB9_CISLUNAR_TIMING_NET [REG x100 UBIQUITOUS_COMPUTING cost 4355 live=True CISLUNAR] FutureBuildings9
+  Advisor=SCIENCE ; PrereqTech=T_UBIQUITOUS_COMPUTING ; iHurryCostModifier=10000 ; iConquestProb=66 ; iAsset=10 ; CommerceChanges=(10 25 0 0) ; Flavors=((F_SCIENCE 7)) ; 
+
+# SPACE_COLONY_CISLUNAR [REG x100 ADVANCED_ENVIRONMENTAL_SYSTEMS cost None live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_ADVANCED_ENVIRONMENTAL_SYSTEMS ; CommerceChanges=(-20 120) ; YieldChanges=(5 150) ; iHealth=-5 ; 
+  TechYieldChanges=((T_AUGMENTED_CONSUMABLES (900)) (T_VERTICAL_FARMING (25000)) (T_ACCELERATED_GERMINATION (35000)) (T_DEEP_SPACE_COLONIES (12500)) (T_ARTIFICIAL_PHOTOSYNTHESIS (70000)) (T_ORBITAL_MEGASTRUCTURES (25000)) (T_EXTRATERRESTRIAL_AGRICULTURE (110000)) (T_COLONY_ARCOLOGY (37500)) (T_ECOSYNTHESIS (62500)) (T_STELLAR_ENGINE (300000)) (T_STAR_LIFTING (150000)) (T_KARDASHEV_ASCENSION (750000))) ; 
+  PropertyManipulators=(( P_DISEASE 10)) ; iRevIdxLocal=-5 ; bAutoBuild=1 ; 
+  TechHappinessChanges=((T_VERTICAL_FARMING 15) (T_ACCELERATED_GERMINATION 15) (T_ORGANIC_CITIES 30) (T_COLONY_ARCOLOGY 30) (T_ECOSYNTHESIS 30) (T_STELLAR_ENGINE 45) (T_STAR_LIFTING 30) (T_KARDASHEV_ASCENSION 120)) ; 
+  TechHealthChanges=((T_VERTICAL_FARMING 15) (T_ACCELERATED_GERMINATION 15) (T_ORGANIC_CITIES 30) (T_COLONY_ARCOLOGY 30) (T_ECOSYNTHESIS 45) (T_STELLAR_ENGINE 60) (T_STAR_LIFTING 35) (T_KARDASHEV_ASCENSION 130)) ; 
+
+# CISLUNAR_RESUPPLY [REG x101 MASS_DRIVER cost 612 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; iHurryCostModifier=10000 ; PrereqTech=T_MASS_DRIVER ; TechTypes=(T_ADVANCED_ENVIRONMENTAL_SYSTEMS) ; CommerceChanges=(-5) ; YieldChanges=(0 20 5) ; 
+  TechYieldChanges=((T_PHOTON_THERMODYNAMICS (0 0 900))) ; PrereqAmountBuildings=((MAGLEV_LAUNCHER 1)) ; PrereqInCityBuildings=(SPACE_COLONY_CISLUNAR) ; PropertyManipulators=(( P_DISEASE -3)) ; bPrereqPower=1 ; 
+
+# CISLUNAR_SATELLITE_FACTORY [REG x101 MESH_NETWORKS cost 612 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_MESH_NETWORKS ; iHurryCostModifier=10000 ; CommerceChanges=(200) ; YieldChanges=(0 10) ; 
+
+# FB11_LUNAR_TRANSFER_TERMINAL [REG x101 LUNAR_COLONIZATION cost 3755 live=True CISLUNAR] FutureBuildings11
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; iHurryCostModifier=10000 ; iConquestProb=66 ; iTradeRoutes=2 ; iAsset=14 ; CommerceChanges=(25 0 0 0) ; Flavors=((F_GOLD 8)) ; 
+
+# FB4_LUNAR_MASS_DRIVER_RANGE [REG x101 MASS_DRIVER cost 5055 live=True LUNAR] FutureBuildings4
+  Advisor=ECONOMY ; PrereqTech=T_MASS_DRIVER ; bPrereqPower=1 ; iHurryCostModifier=10000 ; iConquestProb=66 ; iTradeRoutes=1 ; iAsset=8 ; YieldChanges=(0 10) ; CommerceChanges=(30) ; 
+  PrereqInCityBuildings=(FB4_REGOLITH_SINTER_WORKS) ; Flavors=((F_PRODUCTION 8) (F_GOLD 6)) ; 
+
+# LUNAR_ALGAE_FARM [REG x101 LUNAR_COLONIZATION cost 225 live=True LUNAR] P2K
+  Advisor=GROWTH ; PrereqTech=T_LUNAR_COLONIZATION ; Bonus=B_GLASSWARE ; ConstructCondition=(((GOM_BONUS B_CEMENT) (GOM_BONUS B_FERTILIZERS))) ; ExtraFreeBonuses=((B_ALGAE 1)) ; iHurryCostModifier=10000 ; 
+  iConquestProb=70 ; iHealth=1 ; YieldChanges=(3) ; CommerceChanges=(-5) ; PrereqInCityBuildings=(LUNAR_HYDROPONICS_FARM) ; Flavors=((F_GROWTH 10)) ; bPrereqPower=1 ; 
+  TechYieldChanges=((T_EXTRATERRESTRIAL_AGRICULTURE (900)) (T_ECOSYNTHESIS (1500))) ; 
+
+# LUNAR_ALUMINIUM_PROCESSING_FACILITY [REG x101 LUNAR_COLONIZATION cost 225 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; Bonus=B_CEMENT ; VicinityBonus=B_BAUXITE_ORE ; ExtraFreeBonuses=((B_ALUMINUM_WARES 1)) ; iHurryCostModifier=10000 ; iConquestProb=70 ; YieldChanges=(0 2) ; 
+  CommerceChanges=(-200) ; TechCommerceChanges=((T_LUNAR_TRADE (20000))) ; PrereqInCityBuildings=(LUNAR_ROCK_QUARRY) ; Flavors=((F_GOLD 10)) ; bPrereqPower=1 ; Properties=((P_FLAMMABILITY 5)) ; 
+
+# LUNAR_BIOMASS_POWERPLANT [REG x101 LUNAR_COLONIZATION cost 450 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; Bonus=B_CEMENT ; bPower=1 ; iHurryCostModifier=10000 ; iConquestProb=70 ; YieldChanges=(0 5) ; CommerceChanges=(-10) ; PrereqInCityBuildings=(LUNAR_HYDROPONICS_FARM) ; 
+
+# LUNAR_CHEMICAL_STORAGE [REG x101 LUNAR_COLONIZATION cost 200 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; ExtraFreeBonuses=((B_CHEMICALS 1)) ; iConquestProb=70 ; CommerceChanges=(-2) ; PrereqInCityBuildings=(SPACE_COLONY_LUNAR_BASE) ; bForceNoPrereqScaling=1 ; 
+  PrereqAmountBuildings=((COMMERCIAL_SPACEPORT 1)) ; bPrereqPower=1 ; 
+
+# LUNAR_CONCRETE_MILL [REG x101 LUNAR_COLONIZATION cost 100 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; ExtraFreeBonuses=((B_CEMENT 1)) ; iHurryCostModifier=10000 ; iConquestProb=70 ; iMilitaryProductionModifier=-300 ; YieldChanges=(0 2) ; YieldModifiers=(0 300) ; 
+  CommerceChanges=(-50) ; SpecialistCounts=((SP_ENGINEER 1)) ; PrereqInCityBuildings=(LUNAR_ROCK_QUARRY LUNAR_WATER_EXTRACTION_FACILITY) ; Flavors=((F_PRODUCTION 10)) ; 
+
+# LUNAR_EMBARKATION_TERMINAL [REG x101 LUNAR_COLONIZATION cost 3555 live=True EARTH] FutureBuildings2
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; bPrereqPower=1 ; iTradeRoutes=1 ; CommerceChanges=(10) ; iAsset=6 ; iConquestProb=66 ; iHurryCostModifier=100 ; costmods=1/1/1/1 ; 
+
+# LUNAR_FERTILIZER_STORAGE [REG x101 LUNAR_COLONIZATION cost 200 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; ExtraFreeBonuses=((B_FERTILIZERS 1)) ; iConquestProb=70 ; iHealth=-1 ; PrereqInCityBuildings=(SPACE_COLONY_LUNAR_BASE) ; bForceNoPrereqScaling=1 ; 
+  PrereqAmountBuildings=((COMMERCIAL_SPACEPORT 1)) ; bPrereqPower=1 ; 
+
+# LUNAR_GLASS_FACTORY [REG x101 LUNAR_COLONIZATION cost 160 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; ExtraFreeBonuses=((B_GLASSWARE 1)) ; iHurryCostModifier=10000 ; iConquestProb=70 ; YieldChanges=(0 2) ; CommerceChanges=(-5) ; 
+  PrereqInCityBuildings=(LUNAR_ROCK_QUARRY) ; 
+
+# LUNAR_HYDROPONICS_FARM [REG x101 LUNAR_COLONIZATION cost 160 live=True LUNAR] P2K
+  Advisor=GROWTH ; PrereqTech=T_LUNAR_COLONIZATION ; Bonus=B_GLASSWARE ; iHurryCostModifier=10000 ; iConquestProb=70 ; YieldChanges=(5) ; CommerceChanges=(-10) ; PrereqInCityBuildings=(LUNAR_WATER_EXTRACTION_FACILITY) ; 
+  Flavors=((F_GROWTH 10)) ; TechYieldChanges=((T_EXTRATERRESTRIAL_AGRICULTURE (1500)) (T_ECOSYNTHESIS (2100))) ; 
+
+# LUNAR_IRON_PROCESSING_FACILITY [REG x101 LUNAR_COLONIZATION cost 225 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; Bonus=B_CEMENT ; PrereqBonuses=(B_ALGAE) ; VicinityBonus=B_IRON_ORE ; ExtraFreeBonuses=((B_STEEL_WARES 1)) ; iHurryCostModifier=10000 ; iConquestProb=70 ; 
+  YieldChanges=(0 2) ; CommerceChanges=(-200) ; TechCommerceChanges=((T_LUNAR_TRADE (10000))) ; PrereqInCityBuildings=(LUNAR_ROCK_QUARRY) ; Flavors=((F_GOLD 10)) ; bPrereqPower=1 ; Properties=((P_FLAMMABILITY 5)) ; 
+
+# LUNAR_LAUNCH_SITE [REG x101 LUNAR_COLONIZATION cost 800 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; Bonus=B_CEMENT ; iHurryCostModifier=10000 ; iConquestProb=70 ; CommerceChanges=(-100) ; TechCommerceChanges=((T_LUNAR_TRADE (10000))) ; 
+  PrereqInCityBuildings=(LUNAR_ROCK_QUARRY) ; Flavors=((F_GOLD 10)) ; bPrereqPower=1 ; 
+
+# LUNAR_MAGNESIUM_EXTRACTION_FACILITY [REG x101 LUNAR_COLONIZATION cost 225 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; Bonus=B_CEMENT ; ExtraFreeBonuses=((B_MAGNESIUM_ORE 1)) ; iHurryCostModifier=10000 ; iConquestProb=70 ; YieldChanges=(0 2) ; CommerceChanges=(-20) ; 
+  TechCommerceChanges=((T_LUNAR_TRADE (5000))) ; PrereqInCityBuildings=(LUNAR_ROCK_QUARRY) ; Flavors=((F_GOLD 10)) ; bPrereqPower=1 ; Properties=((P_FLAMMABILITY 5)) ; 
+
+# LUNAR_MANGANESE_EXTRACTION_FACILITY [REG x101 LUNAR_COLONIZATION cost 225 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; Bonus=B_CEMENT ; ExtraFreeBonuses=((B_MANGANESE 1)) ; iHurryCostModifier=10000 ; iConquestProb=70 ; YieldChanges=(0 2) ; CommerceChanges=(-20) ; 
+  TechCommerceChanges=((T_LUNAR_TRADE (5000))) ; PrereqInCityBuildings=(LUNAR_ROCK_QUARRY) ; Flavors=((F_GOLD 10)) ; bPrereqPower=1 ; Properties=((P_FLAMMABILITY 5)) ; 
+
+# LUNAR_ORGANIC_MATERIAL_STORAGE [REG x101 LUNAR_COLONIZATION cost 200 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; iConquestProb=70 ; PrereqInCityBuildings=(SPACE_COLONY_LUNAR_BASE) ; bForceNoPrereqScaling=1 ; PrereqAmountBuildings=((COMMERCIAL_SPACEPORT 1)) ; bPrereqPower=1 ; 
+
+# LUNAR_ROCK_QUARRY [REG x101 LUNAR_COLONIZATION cost 15 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; iHurryCostModifier=10000 ; iConquestProb=70 ; iMilitaryProductionModifier=-200 ; YieldChanges=(0 5) ; YieldModifiers=(0 200) ; CommerceChanges=(-50) ; 
+  PrereqInCityBuildings=(SPACE_COLONY_LUNAR_BASE) ; Flavors=((F_PRODUCTION 10)) ; 
+
+# LUNAR_SOLAR_PANELS [REG x101 LUNAR_COLONIZATION cost 200 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; bPower=1 ; iConquestProb=70 ; YieldChanges=(0 2) ; CommerceChanges=(-2) ; PrereqInCityBuildings=(SPACE_COLONY_LUNAR_BASE) ; bForceNoPrereqScaling=1 ; 
+  PrereqAmountBuildings=((COMMERCIAL_SPACEPORT 1)) ; bPrereqPower=1 ; 
+
+# LUNAR_TITANIUM_PROCESSING_FACILITY [REG x101 LUNAR_COLONIZATION cost 225 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; Bonus=B_CEMENT ; VicinityBonus=B_TITANIUM_ORE ; ExtraFreeBonuses=((B_TITANIUM_WARES 1)) ; iHurryCostModifier=10000 ; iConquestProb=70 ; YieldChanges=(0 2) ; 
+  CommerceChanges=(-200) ; TechCommerceChanges=((T_LUNAR_TRADE (20000))) ; PrereqInCityBuildings=(LUNAR_ROCK_QUARRY) ; Flavors=((F_GOLD 10)) ; bPrereqPower=1 ; Properties=((P_FLAMMABILITY 5)) ; 
+
+# LUNAR_WATER_EXTRACTION_FACILITY [REG x101 LUNAR_COLONIZATION cost 100 live=True LUNAR] P2K
+  Advisor=GROWTH ; PrereqTech=T_LUNAR_COLONIZATION ; iHurryCostModifier=10000 ; iConquestProb=100 ; iHealth=1 ; YieldChanges=(1) ; CommerceChanges=(-5) ; PrereqInCityBuildings=(SPACE_COLONY_LUNAR_BASE) ; 
+  Properties=((P_FLAMMABILITY -10)) ; bProvidesFreshWater=1 ; TechYieldChanges=((T_EXTRATERRESTRIAL_AGRICULTURE (900))) ; 
+
+# SPACE_COLONY_LUNAR_BASE [REG x101 LUNAR_COLONIZATION cost None live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_COLONIZATION ; ExtraFreeBonuses=((B_MOON_ROCKS 1)) ; iConquestProb=100 ; iHealth=3 ; CommerceChanges=(-1000 25) ; SpecialistCounts=((SP_SCIENTIST 1)) ; bAutoBuild=1 ; 
+  TechYieldChanges=((T_VERTICAL_FARMING (25000)) (T_ACCELERATED_GERMINATION (35000)) (T_DEEP_SPACE_COLONIES (12500)) (T_ARTIFICIAL_PHOTOSYNTHESIS (70000)) (T_LUNAR_MEGASTRUCTURES (25000)) (T_EXTRATERRESTRIAL_AGRICULTURE (110000)) (T_COLONY_ARCOLOGY (37500)) (T_ECOSYNTHESIS (62500)) (T_STELLAR_ENGINE (300000)) (T_STAR_LIFTING (150000)) (T_KARDASHEV_ASCENSION (750000))) ; 
+  TechHappinessChanges=((T_VERTICAL_FARMING 15) (T_ACCELERATED_GERMINATION 15) (T_ORGANIC_CITIES 30) (T_COLONY_ARCOLOGY 30) (T_ECOSYNTHESIS 30) (T_STELLAR_ENGINE 45) (T_STAR_LIFTING 30) (T_KARDASHEV_ASCENSION 120)) ; 
+  TechHealthChanges=((T_VERTICAL_FARMING 15) (T_ACCELERATED_GERMINATION 15) (T_ORGANIC_CITIES 30) (T_COLONY_ARCOLOGY 30) (T_ECOSYNTHESIS 45) (T_STELLAR_ENGINE 60) (T_STAR_LIFTING 35) (T_KARDASHEV_ASCENSION 130)) ; 
+
+# CISLUNAR_AGRICULTURAL_LAB [REG x102 AUGMENTED_CONSUMABLES cost 702 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_AUGMENTED_CONSUMABLES ; iHurryCostModifier=10000 ; CommerceChanges=(-5 200) ; YieldChanges=(5) ; 
+  TechYieldChanges=((T_VERTICAL_FARMING (900)) (T_ACCELERATED_GERMINATION (900)) (T_BOTANICAL_ALCHEMY (1000)) (T_ARTIFICIAL_PHOTOSYNTHESIS (0 1000)) (T_EXTRATERRESTRIAL_AGRICULTURE (1500)) (T_ECOSYNTHESIS (3000))) ; 
+
+# CISLUNAR_REFUELING_STATION [REG x102 LUNAR_MANUFACTURING cost 702 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_LUNAR_MANUFACTURING ; iHurryCostModifier=10000 ; CommerceChanges=(200) ; YieldChanges=(0 0 10) ; PrereqAmountBuildings=((LUNAR_WATER_EXTRACTION_FACILITY 1)) ; 
+  PrereqInCityBuildings=(CISLUNAR_DOCKING_BAY) ; ExtraFreeBonuses=((B_ROCKET_FUEL 1)) ; 
+
+# FB9_LUNAR_GOODS_TERMINAL [REG x102 LUNAR_MANUFACTURING cost 4355 live=True EARTH] FutureBuildings9
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_MANUFACTURING ; iHurryCostModifier=100 ; iConquestProb=66 ; iTradeRoutes=1 ; iAsset=10 ; CommerceChanges=(20 0 0 0) ; Flavors=((F_GOLD 7)) ; costmods=1/1/1/1 ; 
+
+# LUNAR_ALGAE_LAB [REG x102 LUNAR_MANUFACTURING cost 800 live=True LUNAR] P2K
+  Advisor=GROWTH ; PrereqTech=T_LUNAR_MANUFACTURING ; Bonus=B_GLASSWARE ; ConstructCondition=(((GOM_BONUS B_CEMENT) (GOM_BONUS B_ALGAE) (GOM_BONUS B_CHEMICALS))) ; ExtraFreeBonuses=((B_PHARMACEUTICALS 1)) ; 
+  iHurryCostModifier=10000 ; iConquestProb=70 ; iHealth=1 ; CommerceChanges=(-50 25) ; SpecialistCounts=((SP_SCIENTIST 1)) ; PrereqInCityBuildings=(LUNAR_HYDROPONICS_FARM) ; Flavors=((F_GROWTH 10)) ; bPrereqPower=1 ; 
+
+# LUNAR_ASSEMBLY_PLANT [REG x102 LUNAR_MANUFACTURING cost 1300 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_MANUFACTURING ; Bonus=B_PARTS ; PrereqBonuses=(B_CEMENT) ; iHurryCostModifier=10000 ; iConquestProb=70 ; YieldModifiers=(0 25) ; CommerceChanges=(-200) ; 
+  TechCommerceChanges=((T_LUNAR_TRADE (20000))) ; SpecialistCounts=((SP_ENGINEER 2)) ; PrereqInCityBuildings=(LUNAR_ROCK_QUARRY) ; Flavors=((F_PRODUCTION 10)) ; bPrereqPower=1 ; 
+
+# LUNAR_BUG_FARM [REG x102 LUNAR_MANUFACTURING cost 800 live=True LUNAR] P2K
+  Advisor=GROWTH ; PrereqTech=T_LUNAR_MANUFACTURING ; Bonus=B_CEMENT ; ExtraFreeBonuses=((B_BUGS 1)) ; iHurryCostModifier=10000 ; iConquestProb=70 ; iHealth=1 ; YieldChanges=(4) ; CommerceChanges=(-10) ; 
+  PrereqInCityBuildings=(LUNAR_WATER_EXTRACTION_FACILITY) ; Flavors=((F_GROWTH 10)) ; bPrereqPower=1 ; TechYieldChanges=((T_EXTRATERRESTRIAL_AGRICULTURE (1200))) ; 
+
+# LUNAR_FISH_FARM [REG x102 LUNAR_MANUFACTURING cost 800 live=True LUNAR] P2K
+  Advisor=GROWTH ; PrereqTech=T_LUNAR_MANUFACTURING ; Bonus=B_CEMENT ; ConstructCondition=(((GOM_BONUS B_GLASSWARE) (GOM_BONUS B_ALGAE))) ; ExtraFreeBonuses=((B_RAW_FISH 1)) ; iHurryCostModifier=10000 ; iConquestProb=70 ; 
+  iHealth=1 ; iHappiness=1 ; YieldChanges=(4) ; CommerceChanges=(-5) ; PrereqInCityBuildings=(LUNAR_WATER_EXTRACTION_FACILITY) ; Flavors=((F_GROWTH 10)) ; bPrereqPower=1 ; 
+  TechYieldChanges=((T_EXTRATERRESTRIAL_AGRICULTURE (1200)) (T_ECOSYNTHESIS (1800))) ; 
+
+# LUNAR_GREENHOUSE_COMPLEX [REG x102 LUNAR_MANUFACTURING cost 1950 live=True LUNAR] P2K
+  Advisor=GROWTH ; PrereqTech=T_LUNAR_MANUFACTURING ; Bonus=B_GLASSWARE ; ConstructCondition=(((GOM_BONUS B_FERTILIZERS))) ; PrereqBonuses=(B_STEEL_WARES B_TITANIUM_WARES B_ALUMINUM_WARES) ; iHurryCostModifier=10000 ; 
+  iConquestProb=70 ; YieldChanges=(36) ; CommerceChanges=(-10) ; PrereqInCityBuildings=(LUNAR_HYDROPONICS_FARM) ; Flavors=((F_GROWTH 10)) ; bPrereqPower=1 ; 
+  TechYieldChanges=((T_EXTRATERRESTRIAL_AGRICULTURE (5400)) (T_ECOSYNTHESIS (8100)) (T_STELLAR_ENGINE (10800))) ; YieldModifiers=(50) ; 
+
+# LUNAR_MANUFACTURING_PLANT [REG x102 LUNAR_MANUFACTURING cost 800 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_MANUFACTURING ; Bonus=B_SYNTHETIC_RUBBER ; ConstructCondition=(((GOM_BONUS B_PLASTIC) (GOM_BONUS B_CEMENT))) ; PrereqBonuses=(B_STEEL_WARES B_TITANIUM_WARES B_ALUMINUM_WARES) ; 
+  ExtraFreeBonuses=((B_PARTS 1)) ; iHurryCostModifier=10000 ; iConquestProb=70 ; YieldModifiers=(0 20) ; CommerceChanges=(-200) ; 
+  BonusYieldChanges=((B_ALUMINUM_WARES (0 5)) (B_TITANIUM_WARES (0 5)) (B_STEEL_WARES (0 5))) ; TechCommerceChanges=((T_LUNAR_TRADE (20000))) ; SpecialistCounts=((SP_ENGINEER 3)) ; 
+  PrereqInCityBuildings=(LUNAR_ROCK_QUARRY) ; Flavors=((F_PRODUCTION 10)) ; bPrereqPower=1 ; 
+
+# LUNAR_OBSERVATORY [REG x102 LUNAR_MANUFACTURING cost 1300 live=True LUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_LUNAR_MANUFACTURING ; Bonus=B_GLASSWARE ; PrereqBonuses=(B_CEMENT) ; PrereqOrFeature=((FE_CRATER_MEDIUM 1) (FE_CRATER_LARGE 1) (FE_CRATER_SMALL 1)) ; iHurryCostModifier=10000 ; 
+  iConquestProb=70 ; CommerceChanges=(-5 50) ; SpecialistCounts=((SP_SCIENTIST 1)) ; PrereqInCityBuildings=(SPACE_COLONY_LUNAR_BASE) ; Flavors=((F_SCIENCE 10)) ; bPrereqPower=1 ; 
+
+# LUNAR_ORGANIC_POLYMERE_FACTORY [REG x102 LUNAR_MANUFACTURING cost 800 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_MANUFACTURING ; Bonus=B_CHEMICALS ; ConstructCondition=(((GOM_BONUS B_CEMENT) (GOM_BONUS B_ALGAE))) ; ExtraFreeBonuses=((B_PLASTIC 1) (B_SYNTHETIC_RUBBER 1) (B_WATER_BOTTLES 1)) ; 
+  iHurryCostModifier=10000 ; iConquestProb=70 ; YieldChanges=(0 2) ; CommerceChanges=(-250) ; TechCommerceChanges=((T_LUNAR_TRADE (10000))) ; PrereqInCityBuildings=(LUNAR_WATER_EXTRACTION_FACILITY) ; 
+  Flavors=((F_GOLD 10)) ; bPrereqPower=1 ; Properties=((P_FLAMMABILITY 15)) ; 
+
+# LUNAR_RESEARCH_BASE [REG x102 LUNAR_MANUFACTURING cost 2000 live=True LUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_LUNAR_MANUFACTURING ; Bonus=B_CHEMICALS ; PrereqBonuses=(B_CEMENT) ; iHurryCostModifier=10000 ; iConquestProb=70 ; CommerceChanges=(-500 200) ; 
+  BonusCommercePercentChanges=((B_STEEL_WARES (0 500)) (B_ALGAE (0 500)) (B_ALUMINUM_WARES (0 500)) (B_TITANIUM_WARES (0 500)) (B_MANGANESE (0 1000)) (B_MAGNESIUM_ORE (0 500)) (B_PLASTIC (0 500)) (B_SYNTHETIC_RUBBER (0 500)) (B_ROCKET_FUEL (0 500))) ; 
+  SpecialistCounts=((SP_SCIENTIST 3)) ; PrereqOrBuildings=(LUNAR_ALGAE_LAB LUNAR_OBSERVATORY) ; Flavors=((F_SCIENCE 10)) ; bPrereqPower=1 ; Properties=((P_FLAMMABILITY 5)) ; 
+
+# LUNAR_ROCKET_FUEL_REFINERY [REG x102 LUNAR_MANUFACTURING cost 1300 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_MANUFACTURING ; Bonus=B_CEMENT ; ExtraFreeBonuses=((B_HYDROGEN 1) (B_ROCKET_FUEL 1)) ; iHurryCostModifier=10000 ; iConquestProb=70 ; CommerceChanges=(50) ; 
+  TechCommerceChanges=((T_LUNAR_TRADE (20000))) ; PrereqInCityBuildings=(LUNAR_WATER_EXTRACTION_FACILITY LUNAR_ORGANIC_POLYMERE_FACTORY) ; Flavors=((F_GOLD 10)) ; bPrereqPower=1 ; Properties=((P_FLAMMABILITY 10)) ; 
+
+# LUNAR_SILICON_PROCESSING_FACILITY [REG x102 LUNAR_MANUFACTURING cost 1300 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_MANUFACTURING ; Bonus=B_CEMENT ; PrereqBonuses=(B_PARTS) ; ExtraFreeBonuses=((B_MICROCHIPS 1)) ; iHurryCostModifier=10000 ; iConquestProb=70 ; YieldChanges=(0 2) ; 
+  CommerceChanges=(-200) ; TechCommerceChanges=((T_LUNAR_TRADE (10000))) ; PrereqInCityBuildings=(LUNAR_ROCK_QUARRY) ; Flavors=((F_GOLD 10)) ; bPrereqPower=1 ; Properties=((P_FLAMMABILITY 5)) ; 
+
+# LUNAR_SOLAR_ARRAY [WW x102 LUNAR_MANUFACTURING cost 7800 live=True LUNAR] P2K
+  iMaxGlobalInstances=1 ; Advisor=ECONOMY ; PrereqTech=T_LUNAR_MANUFACTURING ; Bonus=B_PLASTIC ; PrereqBonuses=(B_MICROCHIPS) ; FreeBuilding=LUNAR_SOLAR_PANELS ; bPower=1 ; iHurryCostModifier=1000000 ; iConquestProb=100 ; 
+  YieldChanges=(0 50) ; CommerceChanges=(-15) ; PrereqInCityBuildings=(LUNAR_ASSEMBLY_PLANT LUNAR_SILICON_PROCESSING_FACILITY) ; bPrereqPower=1 ; 
+  TechYieldChanges=((T_SOLAR_ORDNANCE (0 10000)) (T_STELLAR_ENGINE (0 20000)) (T_KARDASHEV_ASCENSION (0 30000))) ; 
+
+# CISLUNAR_CONTROL_SYSTEM [REG x103 SYNTHETIC_SENTIENCE cost 800 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_SYNTHETIC_SENTIENCE ; iHurryCostModifier=10000 ; CommerceChanges=(400 200 0 50) ; PrereqInCityBuildings=(SPACE_COLONY_CISLUNAR) ; iRevIdxLocal=-5 ; 
+
+# CISLUNAR_HOTEL [REG x103 LUNAR_TOURISM cost 800 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_LUNAR_TOURISM ; iHurryCostModifier=10000 ; CommerceChanges=(1000) ; YieldChanges=(0 0 10) ; iMaintenanceModifier=-2 ; FreeSpecialistCounts=((SP_MERCHANT 1)) ; 
+  PrereqInCityBuildings=(CISLUNAR_DOCKING_BAY CISLUNAR_AGRICULTURAL_LAB) ; PropertyManipulators=(( P_TOURISM 1)) ; 
+
+# LUNAR_HOTEL [REG x103 LUNAR_TOURISM cost 2000 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_TOURISM ; Bonus=B_CEMENT ; iHurryCostModifier=10000 ; iConquestProb=70 ; CommerceChanges=(1000) ; PrereqInCityBuildings=(LUNAR_SPACE_PORT) ; Flavors=((F_GOLD 10)) ; bPrereqPower=1 ; 
+
+# LUNAR_SHIPYARD [REG x103 PLASTIC_ELECTRONICS cost 2000 live=True LUNAR] P2K
+  Advisor=MILITARY ; PrereqTech=T_PLASTIC_ELECTRONICS ; TechTypes=(T_LUNAR_MANUFACTURING) ; Bonus=B_MICROCHIPS ; ConstructCondition=(((GOM_BONUS B_GLASSWARE) (GOM_BONUS B_ROCKET_FUEL) (GOM_BONUS B_PARTS))) ; 
+  iHurryCostModifier=10000 ; iConquestProb=70 ; CommerceChanges=(-500) ; TechCommerceChanges=((T_LUNAR_TRADE (20000))) ; SpecialistCounts=((SP_ENGINEER 3)) ; 
+  UnitCombatProdModifiers=((UC_ORBITAL_AIRCRAFT 50) (UC_EARLY_SPACESHIP 50) (UC_SOLAR_SAIL_SPACESHIP 50) (UC_NUCLEAR_SPACESHIP 50) (UC_ANTIMATTER_SPACESHIP 50) (UC_WORMHOLE_SPACESHIP 50)) ; 
+  PrereqInCityBuildings=(LUNAR_ASSEMBLY_PLANT) ; Flavors=((F_MILITARY 10)) ; bPrereqPower=1 ; 
+
+# LUNAR_SPACE_PORT [REG x103 LUNAR_TOURISM cost 1300 live=True LUNAR] P2K
+  Advisor=ECONOMY ; PrereqTech=T_LUNAR_TOURISM ; Bonus=B_SYNTHETIC_RUBBER ; ConstructCondition=(((GOM_BONUS B_PLASTIC) (GOM_BONUS B_ROCKET_FUEL))) ; PrereqBonuses=(B_STEEL_WARES B_TITANIUM_WARES B_ALUMINUM_WARES) ; 
+  iHurryCostModifier=10000 ; iConquestProb=70 ; iTradeRoutes=5 ; iTradeRouteModifier=100 ; CommerceChanges=(100) ; SpecialistCounts=((SP_MERCHANT 1)) ; PrereqInCityBuildings=(LUNAR_LAUNCH_SITE) ; Flavors=((F_GOLD 10)) ; 
+  bPrereqPower=1 ; 
+
+# CISLUNAR_SHIELDING [REG x104 ELECTROMAGNETIC_FIELD_SHIELDING cost 905 live=True CISLUNAR] P2K
+  Advisor=SCIENCE ; PrereqTech=T_ELECTROMAGNETIC_FIELD_SHIELDING ; iHurryCostModifier=10000 ; iDefense=50 ; iBombardDefense=20 ; iLocalDynamicDefense=20 ; 
+
+# FB4_CISLUNAR_MAGSAIL_TUGS [REG x104 MAGNETIC_SAILS cost 3855 live=True CISLUNAR] FutureBuildings4
+  Advisor=ECONOMY ; PrereqTech=T_MAGNETIC_SAILS ; iHurryCostModifier=10000 ; iConquestProb=66 ; iTradeRoutes=2 ; iAsset=8 ; CommerceChanges=(25) ; PrereqInCityBuildings=(SPACE_COLONY_CISLUNAR) ; Flavors=((F_GOLD 8)) ; 
+
+# FB4_LUNAR_OXYGEN_WORKS [REG x104 NOVUS_CHEMISTRY cost 5255 live=True LUNAR] FutureBuildings4
+  Advisor=GROWTH ; PrereqTech=T_NOVUS_CHEMISTRY ; iHurryCostModifier=10000 ; iConquestProb=66 ; iHealth=3 ; iAsset=8 ; YieldChanges=(10 5) ; PrereqInCityBuildings=(SPACE_COLONY_LUNAR_BASE) ; Flavors=((F_GROWTH 8)) ; 

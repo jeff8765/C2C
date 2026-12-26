@@ -1,0 +1,8 @@
+﻿  tech unit: revert the core patch (the weave's script)
+    core tech file reverted by apply_core_patch_techs.py: its original, 1106602 bytes, sha256 009688077074; backup removed
+  Assets\XML\Technologies\CIV4TechInfos.xml: the revert left differences - RESTORED from the copy taken at install (now byte-identical)
+  Assets\XML\Technologies\CIV4TechInfos.xml.pre-horizons.bak: the revert left differences - RESTORED from the copy taken at install (now byte-identical)
+  tech unit: the round-7 module tech file is back (VERIFIED byte-identical)
+  tech unit: = the archived round-12 unit in tools/tech_units/r12 (module and core file): VERIFIED
+  core tech file: VERIFIED byte-identical to before the test install (1135657 bytes, sha256 6cd224c18e515765)
+test install removed: 883 files, 0 empty art folders, 2 changed mod files checked

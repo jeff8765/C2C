@@ -1,0 +1,11 @@
+rebuilt8-ctl0 = control C0 of decision 28 (agent r10-eng-core1, 2026-11-17): canonical + apply_patches7g.py ONLY
+base: HZ\engine\c2c\Sources, git a08cb8cc67b509a897408a6435780fb7ddaaf4e1 (tag v44.BETA.8419) + rounds 1-7 as in the canonical tree
+scripts: 9641eea0cf9702945dc098d29432001282759adf  engine/apply_patches7g.py   (tree = fresh canonical + 7g, diff -rq equal)
+build: dll\rebuilt8-ctl0\build.sh ctl0 (FinalRelease, FBuild -j6, deploy not run), incremental in scratchpad\c2cbuild7h
+       (after its two det files were restored from canonical), 01:47:43 - 02:19:07, exit=0, warning LNK4089 only
+result:
+  2f2433a3ae696a6c7696f3c901b138af1d947e0c *CvGameCoreDLL.dll   (10,326,016 bytes = rebuilt7g)
+  58945342bc239727642c8db51266dda7d589215b *CvGameCoreDLL.pdb
+binary check against HZ\engine\dll\rebuilt7g (pesame_vs_7g.txt, pereloc_vs_7g.txt): every section the same size;
+  .text: 1247 differing slots, ALL relocated absolute addresses moved by +-4 (strings behind the build-copy path,
+  which is one character longer: c2cbuild7h vs c2cbuild7); no other code byte differs. => same source, same compiler.

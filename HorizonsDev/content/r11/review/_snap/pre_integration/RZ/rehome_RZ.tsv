@@ -1,0 +1,5 @@
+type	kind	old_tech	new_tech	why
+BUILDING_HZ_URANIBORG	building	TECH_ASTRONOMY	TECH_HZ_NAKED_EYE_OBSERVATORIES	Tycho Brahe's Uraniborg (round 1, HR) is THE naked-eye observatory. FINAL PLAN: rehome_check_r11.py SAFE-EARLIER; new grid 63 -> 57 (d -6). Pack Type: staged line in HR. ACCEPTED.
+BUILDING_JAMES_WEBB_SPACE_TELESCOPE	building	TECH_EXOPLANET_DISCOVERY	TECH_HZ_SPACE_TELESCOPES	The subject of Space Telescopes (core WW). FINAL PLAN: SAFE-EARLIER; new grid 123 -> 115 (d -8); it keeps its Jet Propulsion Laboratory requirement. Core Type: merge entry. ACCEPTED.
+BUILDING_NEUTRINO_OBSERVATORY	building	TECH_IMAGINARY_PHYSICS	TECH_HZ_MULTI_MESSENGER_ASTRONOMY	The neutrino messenger (core). FINAL PLAN: SAFE-LATER (nothing stranded); new grid 127 -> 132 (d +5). Core Type: merge entry. ACCEPTED.
+BUILDING_HZ_HYPERTELESCOPE	building	TECH_PLANET_SCOUTING	TECH_HZ_HYPERTELESCOPES	The Hypertelescope (round 9, BQ, space WW) IS the subject of Hypertelescopes. FINAL PLAN: SAFE-LATER (nothing stranded); new grid 174 -> 175 (d +1). Pack Type: staged line in BQ; its iCost stays. ACCEPTED.

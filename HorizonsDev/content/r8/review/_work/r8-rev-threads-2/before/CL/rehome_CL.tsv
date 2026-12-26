@@ -1,0 +1,2 @@
+type	kind	old_tech	new_tech	why
+BUILDING_HZ_STARSHADE_FLOTILLA	building	TECH_OPTRONICS	TECH_HZ_EXO_EARTH_IMAGING	The Starshade Flotilla (round 6, batch AO) IS the starshade of Exo-Earth Imaging. rehome_check.py does not know round-8 technologies (exit 3), so it was run against TECH_LUNAR_TRADE, a live technology at the same cost column 109: VERDICT: SAFE-EARLIER (column 114 -> 109; nothing stranded; it still needs a cislunar colony and a Cislunar Telescope; iCost 30755 stays as set for column 114). Round 6 content: the coordinator decides (DV may want it).

@@ -1,0 +1,24 @@
+diff -ru c2cbuild16/Sources/CvCity.cpp c2cbuild17/Sources/CvCity.cpp
+--- c2cbuild16/Sources/CvCity.cpp	2026-12-01 21:44:32.563662300 -0800
++++ c2cbuild17/Sources/CvCity.cpp	2026-12-06 05:47:51.012128100 -0800
+@@ -22370,6 +22370,20 @@
+ 
+ 		foreach_(const BuildingTypes eTypeX, getHasBuildings())
+ 		{
++			// Horizons r17 D1 (see HorizonsDev\content\r14\ENGINE_R17.md): CvPlayer::changeBuildingCommerceChange
++			// pushes the owner's per-building commerce change into every city where the building is fully active, and
++			// clearModifierTotals() leaves every ledger building fully active until its city re-processes it here.  So
++			// what this city holds for eTypeX now is exactly the owner's change pushed in since the clear (city events,
++			// player events and vote sources are replayed after this loop), and processBuilding() below adds the owner's
++			// whole change again - the doubling.  Drop the pushed part first; afterwards the city holds the owner's change
++			// once while the building is fully active, as in a game that was never recalculated.
++			for (int iHzC = 0; iHzC < NUM_COMMERCE_TYPES; iHzC++)
++			{
++				if (getBuildingCommerceChange(eTypeX, (CommerceTypes)iHzC) != 0)
++				{
++					setBuildingCommerceChange(eTypeX, (CommerceTypes)iHzC, 0);
++				}
++			}
+ 			const CvBuildingInfo& info = GC.getBuildingInfo(eTypeX);
+ 
+ 			// Toffer - Xml changes may have invalidated a building the city have; hence bValid.

@@ -1,0 +1,105 @@
+﻿=== raw index vs lxml entry counts ===
+   392    392  Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml
+    59     59  Assets\XML\Buildings\GroupWonders_CIV4BuildingInfos.xml
+   155    155  Assets\XML\Buildings\NationalWonders_CIV4BuildingInfos.xml
+  2401   2401  Assets\XML\Buildings\Regular_CIV4BuildingInfos.xml
+   445    445  Assets\XML\Buildings\SpecialBuildings_CIV4BuildingInfos.xml
+    91     91  Assets\XML\Buildings\zAnimals_CIV4BuildingInfos.xml
+    32     32  Assets\XML\Buildings\zCultures_CIV4BuildingInfos.xml
+   109    109  Assets\XML\Buildings\zEarthBuildings_CIV4BuildingInfos.xml
+   134    134  Assets\XML\Buildings\zFolklore_CIV4BuildingInfos.xml
+    48     48  Assets\XML\Buildings\zProviders_CIV4BuildingInfos.xml
+    35     35  Assets\Modules\Alt_Timelines\Megafauna\Megafauna_CIV4BuildingInfos.xml
+     7      7  Assets\Modules\Alt_Timelines\Megafauna\zDepend_Megafauna_CIV4BuildingInfos.xml
+   399    399  Assets\Modules\Cultures\Cultures_CIV4BuildingInfos.xml
+     8      8  Assets\Modules\Cultures\zDepend_CIV4BuildingInfos.xml
+   950    950  Assets\Modules\Pepper2000\P2K_CIV4BuildingInfos.xml
+    14     14  Assets\Modules\FutureBuildings\FutureBuildings10_CIV4BuildingInfos.xml
+    28     28  Assets\Modules\FutureBuildings\FutureBuildings11_CIV4BuildingInfos.xml
+    42     42  Assets\Modules\FutureBuildings\FutureBuildings12_CIV4BuildingInfos.xml
+    28     28  Assets\Modules\FutureBuildings\FutureBuildings2_CIV4BuildingInfos.xml
+     5      5  Assets\Modules\FutureBuildings\FutureBuildings3_CIV4BuildingInfos.xml
+    32     32  Assets\Modules\FutureBuildings\FutureBuildings4_CIV4BuildingInfos.xml
+    31     31  Assets\Modules\FutureBuildings\FutureBuildings5_CIV4BuildingInfos.xml
+    36     36  Assets\Modules\FutureBuildings\FutureBuildings6_CIV4BuildingInfos.xml
+    20     20  Assets\Modules\FutureBuildings\FutureBuildings7_CIV4BuildingInfos.xml
+    29     29  Assets\Modules\FutureBuildings\FutureBuildings8_CIV4BuildingInfos.xml
+    32     32  Assets\Modules\FutureBuildings\FutureBuildings9_CIV4BuildingInfos.xml
+    30     30  Assets\Modules\FutureBuildings\FutureBuildings_CIV4BuildingInfos.xml
+    82     82  Assets\Modules\FutureBuildings\zDepend_FutureBuildings_CIV4BuildingInfos.xml
+raw index consistent: True
+
+=== <ConstructCondition>: used by 90 loaded buildings ===
+element names: [('Has', 289), ('GOMType', 289), ('ID', 289), ('And', 73), ('Or', 25)]
+GOMType values: [('GOM_BONUS', 189), ('GOM_FEATURE', 43), ('GOM_BUILDING', 31), ('GOM_TECH', 18), ('GOM_TERRAIN', 8)]
+Is values: []
+PropertyType values: []
+shapes (17 distinct):
+   29  And[Has(GOM_BONUS),Has(GOM_BONUS)]   e.g. BUILDING_CONFUCIAN_SCHOOL
+   23  And[Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS)]   e.g. BUILDING_NEUSCHWANSTEIN
+   13  And[Has(GOM_BONUS)]   e.g. BUILDING_ELEMENTARY_SCHOOL
+    9  Or[Has(GOM_TECH),Has(GOM_TECH)]   e.g. BUILDING_NATIONAL_SMELTER_ALUMINUM
+    3  And[Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS)]   e.g. BUILDING_ELECTRONICS_MANUFACTURING_DISTRICT
+    2  Or[Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS)]   e.g. BUILDING_FORGE
+    1  Or[Has(GOM_BONUS),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FE   e.g. BUILDING_CULTURE_NEANDERTHAL
+    1  Or[Has(GOM_BONUS),Has(GOM_BONUS)]   e.g. BUILDING_HOUSE_OF_PARLIAMENT
+    1  Or[Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS)]   e.g. BUILDING_CARRIAGE_BUILDER
+    1  Or[Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_TERRAIN),Has(GOM_TERRAIN),Has(GOM_TERRAIN),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEAT   e.g. BUILDING_FLINT_GATHERER
+    1  And[Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS),Has(GOM_BONUS)]   e.g. BUILDING_POLICE_PRECINCT
+    1  And[Or[Has(GOM_BUILDING),Has(GOM_BUILDING),Has(GOM_BUILDING)],Or[Has(GOM_BUILDING),Has(GOM_BUILDING),Has(GOM_BUILDING),Has(GOM_BUILDING)]]   e.g. BUILDING_DANCE_BIRD
+    1  And[Or[Has(GOM_BUILDING),Has(GOM_BUILDING),Has(GOM_BUILDING)],Or[Has(GOM_BUILDING),Has(GOM_BUILDING),Has(GOM_BUILDING)]]   e.g. BUILDING_ENCLOSURE_BIRD
+    1  And[Has(GOM_BUILDING),Or[Has(GOM_BUILDING),Has(GOM_BUILDING),Has(GOM_BUILDING),Has(GOM_BUILDING)],Or[Has(GOM_BUILDING),Has(GOM_BUILDING),Has(GOM_BUILDING)]]   e.g. BUILDING_COASTAL_FISH_FARM
+    1  Or[Has(GOM_BUILDING),Has(GOM_BUILDING),Has(GOM_BUILDING)]   e.g. BUILDING_ENCLOSURE_EXOTIC_HERBIVORE
+    1  And[Has(GOM_BUILDING),Or[Has(GOM_BUILDING),Has(GOM_BUILDING),Has(GOM_BUILDING)],Or[Has(GOM_BUILDING),Has(GOM_BUILDING),Has(GOM_BUILDING)]]   e.g. BUILDING_FISH_PENS
+    1  Or[Has(GOM_TERRAIN),Has(GOM_TERRAIN),Has(GOM_TERRAIN),Has(GOM_TERRAIN),Has(GOM_TERRAIN),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE),Has(GOM_FEATURE)]   e.g. BUILDING_PRESENCE_OF_FIRE
+
+=== <NewCityFree>: used by 13 loaded buildings ===
+element names: [('Has', 13), ('GOMType', 13), ('ID', 13), ('And', 4), ('Is', 4)]
+GOMType values: [('GOM_TECH', 13)]
+Is values: [('TAG_COASTAL', 4)]
+PropertyType values: []
+shapes (2 distinct):
+    9  Has(GOM_TECH)   e.g. BUILDING_BARRACKS
+    4  And[Is(TAG_COASTAL),Has(GOM_TECH)]   e.g. BUILDING_FISHERMANS_HUT
+
+=== <Active>: used by 67 loaded buildings ===
+element names: [('Has', 98), ('GOMType', 98), ('ID', 98)]
+GOMType values: [('GOM_TECH', 98)]
+Is values: []
+PropertyType values: []
+
+=== <FreePromotionCondition>: used by 24 loaded buildings ===
+element names: [('Has', 24), ('GOMType', 24), ('ID', 24)]
+GOMType values: [('GOM_UNITCOMBAT', 24)]
+Is values: []
+PropertyType values: []
+shapes (1 distinct):
+   24  Has(GOM_UNITCOMBAT)   e.g. BUILDING_EU_HARVARD_UNIVERSITY
+
+=== <ReplacementCondition>: used by 0 loaded buildings ===
+
+=== <TargetCondition>: used by 0 loaded buildings ===
+
+=== building-referencing tags (any tag containing <BuildingType> or text BUILDING_*) ===
+  2791  PrereqInCityBuildings
+  1709  ReplacementBuildings
+  1555  ObsoletesToBuilding
+   960  PrereqOrBuildings
+   331  FreeBuilding
+   196  PrereqAmountBuildings
+   149  GlobalBuildingExtraCommerces
+   102  GlobalBuildingProductionModifiers
+    96  PrereqNotInCityBuildings
+    55  BuildingProductionModifiers
+    12  BuildingHappinessChanges
+     8  GlobalBuildingCostModifiers
+     5  ConstructCondition
+     3  FreeAreaBuilding
+
+=== PrereqAmountBuildings: iNumBuildingNeeded distribution; bForceNoPrereqScaling ===
+[('1', 136), ('2', 34), ('3', 61), ('4', 37), ('5', 5), ('6', 1), ('10', 5)]
+buildings with bForceNoPrereqScaling=1: 25  of which have PrereqAmountBuildings: 25
+buildings with PrereqAmountBuildings: 196
+[(('NW', 'NationalWonders_CIV4BuildingInfos.xml'), 20), (('NW', 'P2K_CIV4BuildingInfos.xml'), 11), (('NW', 'zCultures_CIV4BuildingInfos.xml'), 8), (('REG', 'P2K_CIV4BuildingInfos.xml'), 28), (('REG', 'Regular_CIV4BuildingInfos.xml'), 18), (('REG', 'SpecialBuildings_CIV4BuildingInfos.xml'), 1), (('REG', 'zAnimals_CIV4BuildingInfos.xml'), 10), (('REG', 'zFolklore_CIV4BuildingInfos.xml'), 10), (('WW', 'GreatWonders_CIV4BuildingInfos.xml'), 32), (('WW', 'GroupWonders_CIV4BuildingInfos.xml'), 15), (('WW', 'P2K_CIV4BuildingInfos.xml'), 42), (('WW', 'SpecialBuildings_CIV4BuildingInfos.xml'), 1)]
+
+=== techs lacking iGridX / iGridY / iCost / Era (enabled only) ===

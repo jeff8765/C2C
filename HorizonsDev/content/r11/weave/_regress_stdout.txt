@@ -1,0 +1,32 @@
+﻿regress_r8 - profile r11, round-11 block EMPTY (HZ_WEAVE_R11_EMPTY=1), work folder weave\_regress_r8
+  build   exit 0   wrote C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\Horizo
+  layout  exit 0   wrote C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\Horizo
+  check   exit 0   --- violations: 0 ---
+  emit    exit 0         written to C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Co
+  verify  exit 0   verify: 55 checks, 0 FAILED - the emitted files encode the plan, and revert gives back the original bytes
+
+A. against round 8 (content\r8)
+SAME   plan = content\r8\TECH_PLAN_R8.tsv                             c3804bb87ad32965
+SAME   columns.tsv                                                    d5a002673f15dec0
+SAME   grid_after.tsv                                                 526720686e6b978a
+SAME   changes_existing.tsv                                           8cd9fe3dd63e59b0
+SAME   out\apply_core_patch_techs.py                                  4e1a919feac8a856
+SAME   out\Horizons_TX_placeholder_CIV4GameText.xml                   c04d9567700bcca7
+SAME*  out\Horizons_TX_CIV4TechInfos.xml                              lines differing: [2] of 10765
+         r8  line 2: <!-- Horizons module, batch TX (round 7 Tapestry + round 8 Crescendo): the 316 technologies of the tech weave. Grid cell, era, cost and prerequisites 
+         r11 line 2: <!-- Horizons module, batch TX (round 7 Tapestry + round 8 Crescendo + round 11 Grandeur): the 316 technologies of the tech weave. Grid cell, era, cos
+SAME*  out\core_patch_techs.json                                      differing keys ['"about"']; plan_sha256 + "techs" identical: True
+DIFF   out\emit_summary.json                                          differing: ['files.Horizons_TX_CIV4TechInfos.xml', 'files.core_patch_techs.json', 'generated', 'staged_tech_text_keys']
+SAME   check output = content\r8\weave\check_last.txt                
+DIFF   verify: every check line (plan file name aside)                55 checks
+       r11: ok    placeholder text file defines no key twice and none that a staged batch defines (2118 staged keys of new techs)
+       r8 : ok    placeholder text file defines no key twice and none that a staged batch defines (1270 staged keys of new techs)
+
+B. against the INSTALLED game (read only)
+SAME   installed module file = content\r8\weave\out                   5fe6077e3638c30a
+SAME*  installed module file = ours with line 2 put back             
+SAME   installed core file = our patch applied to the pre-horizons backup 9c28ee51c2d65b86
+ok     our patch, check on the live game (read only)                  CIV4TechInfos.xml: patched and current - 681 techs move, 259 prerequisite lists change; ba
+
+SAME = byte-identical; SAME* = identical but for the differences named in this script's docstring
+REGRESS R8 FAILED: emit_summary.json; verify lines

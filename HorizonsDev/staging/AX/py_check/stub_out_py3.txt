@@ -1,0 +1,314 @@
+interpreter: Python 3.11.7
+
+== HzAxDepartAlphaCentauri (Worldship Alpha Centauri: 20 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_ALPHA_CENTAURI)
+  ok    HzAxDepartAlphaCentauri: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzAxDepartAlphaCentauri: getAIValue returns the int 0 (the AI never trains or uses a worldship)
+  ok    HzAxDepartAlphaCentauri: no city on the plot -> False
+  ok    HzAxDepartAlphaCentauri: own city with the yard and exactly 120 citizens -> True (100 would stay)
+  ok    HzAxDepartAlphaCentauri isPossible: only API names of the fakes were used
+  ok    HzAxDepartAlphaCentauri: own city with the yard and 119 citizens -> False (one short)
+  ok    HzAxDepartAlphaCentauri: own city with the yard and 1 citizens -> False
+  ok    HzAxDepartAlphaCentauri: own city with the yard and 50 citizens -> False
+  ok    HzAxDepartAlphaCentauri: own city with the yard and 20 citizens -> False
+  ok    HzAxDepartAlphaCentauri: own city with the yard and 100 citizens -> False
+  ok    HzAxDepartAlphaCentauri: own megacity of 450 with the yard -> True
+  ok    HzAxDepartAlphaCentauri: another player's city with a yard and 450 citizens -> False
+  ok    HzAxDepartAlphaCentauri: own orbital city of 450 without the Worldship Yard -> False
+  ok    HzAxDepartAlphaCentauri: own surface city (TERRAIN_LUNAR_MARE, no yard can stand there) -> False
+  ok    HzAxDepartAlphaCentauri: own surface city (TERRAIN_MARTIAN_PLAINS, no yard can stand there) -> False
+  ok    HzAxDepartAlphaCentauri: own city in disorder (or its owner in anarchy) -> False
+  ok    HzAxDepartAlphaCentauri: own city under occupation -> False
+  ok    HzAxDepartAlphaCentauri: Worldship Yard missing from the game (type -1) -> False
+  ok    HzAxDepartAlphaCentauri: plot object without any API -> False, no exception
+  ok    HzAxDepartAlphaCentauri: isPossible does not depend on game-speed lookups
+  ok    HzAxDepartAlphaCentauri: depart at speed 100 percent -> population 300 -> 280, hall built, happy timer 20, small food store untouched
+  ok    HzAxDepartAlphaCentauri: depart at speed 300 percent -> population 300 -> 280, hall built, happy timer 60, small food store untouched
+  ok    HzAxDepartAlphaCentauri: depart at speed 1000 percent -> population 300 -> 280, hall built, happy timer 200, small food store untouched
+  ok    HzAxDepartAlphaCentauri: depart at speed 50 percent -> population 300 -> 280, hall built, happy timer 10, small food store untouched
+  ok    HzAxDepartAlphaCentauri: depart at speed 5 percent -> population 300 -> 280, hall built, happy timer 2, small food store untouched
+  ok    HzAxDepartAlphaCentauri doOutcome: only API names of the fakes were used
+  ok    HzAxDepartAlphaCentauri: a full food store (9000) is cut to half of the NEW growth threshold (3549), right after the population change
+  ok    HzAxDepartAlphaCentauri: message to players 1, 2 and 4 (alive, not the owner; player 3 is dead): [1, 2, 4]
+  ok    HzAxDepartAlphaCentauri: message text: The Lunarian Worldship Alpha Centauri has departed from Lagrange Harbour with 20 citizens aboard, bound for Alpha Centauri, 4.37 light-years away. It will not arrive for about 250 years.
+  ok    HzAxDepartAlphaCentauri: from exactly 120 citizens the city keeps 100
+  ok    HzAxDepartAlphaCentauri: doOutcome in a city of 119 changes nothing
+  ok    HzAxDepartAlphaCentauri: doOutcome in a city of 20 changes nothing
+  ok    HzAxDepartAlphaCentauri: doOutcome in a city of 1 changes nothing
+  ok    HzAxDepartAlphaCentauri: doOutcome in another player's city changes nothing
+  ok    HzAxDepartAlphaCentauri: doOutcome on a plot without a city changes nothing
+  ok    HzAxDepartAlphaCentauri: hall already in the city -> not added twice, the rest happens
+  ok    HzAxDepartAlphaCentauri: hall Type missing from the game -> no building call, no error, the rest happens
+  ok    HzAxDepartAlphaCentauri: a failing changePopulation is caught and logged once, nothing propagates
+  ok    HzAxDepartAlphaCentauri: a failing changeHasBuilding is caught and logged once, nothing propagates
+  ok    HzAxDepartAlphaCentauri: a failing changeHappinessTimer is caught and logged once, nothing propagates
+  ok    HzAxDepartAlphaCentauri: a failing addMessage is caught and logged once, nothing propagates
+  ok    HzAxDepartAlphaCentauri: a failing getSpeedPercent is caught and logged once, nothing propagates
+  ok    HzAxDepartAlphaCentauri: a failing getText is caught and logged once, nothing propagates
+  ok    HzAxDepartAlphaCentauri: doOutcome on a plot object without any API raises nothing and logs once
+  ok    HzAxDepartAlphaCentauri: display: 20 citizens leave for Alpha Centauri for good (100 must stay); the Alpha Centauri Departure Hall rises here; +1 happiness for 20 turns; every civilization hears the news
+  ok    HzAxDepartAlphaCentauri: display at speed 300 names 60 turns
+  ok    HzAxDepartAlphaCentauri: display falls back to a unicode text when a lookup fails: 20 citizens leave for Alpha Centauri for good
+  ok    HzAxDepartAlphaCentauri: display with a plot object without any API is still unicode
+  ok    HzAxDepartAlphaCentauri getDisplay: only API names of the fakes were used
+
+== HzAxDepartBarnardsStar (Worldship Barnard's Star: 24 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_BARNARDS_STAR)
+  ok    HzAxDepartBarnardsStar: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzAxDepartBarnardsStar: getAIValue returns the int 0 (the AI never trains or uses a worldship)
+  ok    HzAxDepartBarnardsStar: no city on the plot -> False
+  ok    HzAxDepartBarnardsStar: own city with the yard and exactly 124 citizens -> True (100 would stay)
+  ok    HzAxDepartBarnardsStar isPossible: only API names of the fakes were used
+  ok    HzAxDepartBarnardsStar: own city with the yard and 123 citizens -> False (one short)
+  ok    HzAxDepartBarnardsStar: own city with the yard and 1 citizens -> False
+  ok    HzAxDepartBarnardsStar: own city with the yard and 50 citizens -> False
+  ok    HzAxDepartBarnardsStar: own city with the yard and 24 citizens -> False
+  ok    HzAxDepartBarnardsStar: own city with the yard and 100 citizens -> False
+  ok    HzAxDepartBarnardsStar: own megacity of 450 with the yard -> True
+  ok    HzAxDepartBarnardsStar: another player's city with a yard and 450 citizens -> False
+  ok    HzAxDepartBarnardsStar: own orbital city of 450 without the Worldship Yard -> False
+  ok    HzAxDepartBarnardsStar: own surface city (TERRAIN_LUNAR_MARE, no yard can stand there) -> False
+  ok    HzAxDepartBarnardsStar: own surface city (TERRAIN_MARTIAN_PLAINS, no yard can stand there) -> False
+  ok    HzAxDepartBarnardsStar: own city in disorder (or its owner in anarchy) -> False
+  ok    HzAxDepartBarnardsStar: own city under occupation -> False
+  ok    HzAxDepartBarnardsStar: Worldship Yard missing from the game (type -1) -> False
+  ok    HzAxDepartBarnardsStar: plot object without any API -> False, no exception
+  ok    HzAxDepartBarnardsStar: isPossible does not depend on game-speed lookups
+  ok    HzAxDepartBarnardsStar: depart at speed 100 percent -> population 300 -> 276, hall built, happy timer 20, small food store untouched
+  ok    HzAxDepartBarnardsStar: depart at speed 300 percent -> population 300 -> 276, hall built, happy timer 60, small food store untouched
+  ok    HzAxDepartBarnardsStar: depart at speed 1000 percent -> population 300 -> 276, hall built, happy timer 200, small food store untouched
+  ok    HzAxDepartBarnardsStar: depart at speed 50 percent -> population 300 -> 276, hall built, happy timer 10, small food store untouched
+  ok    HzAxDepartBarnardsStar: depart at speed 5 percent -> population 300 -> 276, hall built, happy timer 2, small food store untouched
+  ok    HzAxDepartBarnardsStar doOutcome: only API names of the fakes were used
+  ok    HzAxDepartBarnardsStar: a full food store (9000) is cut to half of the NEW growth threshold (3499), right after the population change
+  ok    HzAxDepartBarnardsStar: message to players 1, 2 and 4 (alive, not the owner; player 3 is dead): [1, 2, 4]
+  ok    HzAxDepartBarnardsStar: message text: The Lunarian Worldship Barnard's Star has departed from Lagrange Harbour with 24 citizens aboard, bound for Barnard's Star, 5.96 light-years away. It will not arrive for about 300 years.
+  ok    HzAxDepartBarnardsStar: from exactly 124 citizens the city keeps 100
+  ok    HzAxDepartBarnardsStar: doOutcome in a city of 123 changes nothing
+  ok    HzAxDepartBarnardsStar: doOutcome in a city of 24 changes nothing
+  ok    HzAxDepartBarnardsStar: doOutcome in a city of 1 changes nothing
+  ok    HzAxDepartBarnardsStar: doOutcome in another player's city changes nothing
+  ok    HzAxDepartBarnardsStar: doOutcome on a plot without a city changes nothing
+  ok    HzAxDepartBarnardsStar: hall already in the city -> not added twice, the rest happens
+  ok    HzAxDepartBarnardsStar: hall Type missing from the game -> no building call, no error, the rest happens
+  ok    HzAxDepartBarnardsStar: a failing changePopulation is caught and logged once, nothing propagates
+  ok    HzAxDepartBarnardsStar: a failing changeHasBuilding is caught and logged once, nothing propagates
+  ok    HzAxDepartBarnardsStar: a failing changeHappinessTimer is caught and logged once, nothing propagates
+  ok    HzAxDepartBarnardsStar: a failing addMessage is caught and logged once, nothing propagates
+  ok    HzAxDepartBarnardsStar: a failing getSpeedPercent is caught and logged once, nothing propagates
+  ok    HzAxDepartBarnardsStar: a failing getText is caught and logged once, nothing propagates
+  ok    HzAxDepartBarnardsStar: doOutcome on a plot object without any API raises nothing and logs once
+  ok    HzAxDepartBarnardsStar: display: 24 citizens leave for Barnard's Star for good (100 must stay); the Barnard's Star Departure Hall rises here; +1 happiness for 20 turns; every civilization hears the news
+  ok    HzAxDepartBarnardsStar: display at speed 300 names 60 turns
+  ok    HzAxDepartBarnardsStar: display falls back to a unicode text when a lookup fails: 24 citizens leave for Barnard's Star for good
+  ok    HzAxDepartBarnardsStar: display with a plot object without any API is still unicode
+  ok    HzAxDepartBarnardsStar getDisplay: only API names of the fakes were used
+
+== HzAxDepartEpsilonEridani (Worldship Epsilon Eridani: 28 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_EPSILON_ERIDANI)
+  ok    HzAxDepartEpsilonEridani: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzAxDepartEpsilonEridani: getAIValue returns the int 0 (the AI never trains or uses a worldship)
+  ok    HzAxDepartEpsilonEridani: no city on the plot -> False
+  ok    HzAxDepartEpsilonEridani: own city with the yard and exactly 128 citizens -> True (100 would stay)
+  ok    HzAxDepartEpsilonEridani isPossible: only API names of the fakes were used
+  ok    HzAxDepartEpsilonEridani: own city with the yard and 127 citizens -> False (one short)
+  ok    HzAxDepartEpsilonEridani: own city with the yard and 1 citizens -> False
+  ok    HzAxDepartEpsilonEridani: own city with the yard and 50 citizens -> False
+  ok    HzAxDepartEpsilonEridani: own city with the yard and 28 citizens -> False
+  ok    HzAxDepartEpsilonEridani: own city with the yard and 100 citizens -> False
+  ok    HzAxDepartEpsilonEridani: own megacity of 450 with the yard -> True
+  ok    HzAxDepartEpsilonEridani: another player's city with a yard and 450 citizens -> False
+  ok    HzAxDepartEpsilonEridani: own orbital city of 450 without the Worldship Yard -> False
+  ok    HzAxDepartEpsilonEridani: own surface city (TERRAIN_LUNAR_MARE, no yard can stand there) -> False
+  ok    HzAxDepartEpsilonEridani: own surface city (TERRAIN_MARTIAN_PLAINS, no yard can stand there) -> False
+  ok    HzAxDepartEpsilonEridani: own city in disorder (or its owner in anarchy) -> False
+  ok    HzAxDepartEpsilonEridani: own city under occupation -> False
+  ok    HzAxDepartEpsilonEridani: Worldship Yard missing from the game (type -1) -> False
+  ok    HzAxDepartEpsilonEridani: plot object without any API -> False, no exception
+  ok    HzAxDepartEpsilonEridani: isPossible does not depend on game-speed lookups
+  ok    HzAxDepartEpsilonEridani: depart at speed 100 percent -> population 300 -> 272, hall built, happy timer 20, small food store untouched
+  ok    HzAxDepartEpsilonEridani: depart at speed 300 percent -> population 300 -> 272, hall built, happy timer 60, small food store untouched
+  ok    HzAxDepartEpsilonEridani: depart at speed 1000 percent -> population 300 -> 272, hall built, happy timer 200, small food store untouched
+  ok    HzAxDepartEpsilonEridani: depart at speed 50 percent -> population 300 -> 272, hall built, happy timer 10, small food store untouched
+  ok    HzAxDepartEpsilonEridani: depart at speed 5 percent -> population 300 -> 272, hall built, happy timer 2, small food store untouched
+  ok    HzAxDepartEpsilonEridani doOutcome: only API names of the fakes were used
+  ok    HzAxDepartEpsilonEridani: a full food store (9000) is cut to half of the NEW growth threshold (3449), right after the population change
+  ok    HzAxDepartEpsilonEridani: message to players 1, 2 and 4 (alive, not the owner; player 3 is dead): [1, 2, 4]
+  ok    HzAxDepartEpsilonEridani: message text: The Lunarian Worldship Epsilon Eridani has departed from Lagrange Harbour with 28 citizens aboard, bound for Epsilon Eridani, 10.5 light-years away. It will not arrive for about 420 years.
+  ok    HzAxDepartEpsilonEridani: from exactly 128 citizens the city keeps 100
+  ok    HzAxDepartEpsilonEridani: doOutcome in a city of 127 changes nothing
+  ok    HzAxDepartEpsilonEridani: doOutcome in a city of 28 changes nothing
+  ok    HzAxDepartEpsilonEridani: doOutcome in a city of 1 changes nothing
+  ok    HzAxDepartEpsilonEridani: doOutcome in another player's city changes nothing
+  ok    HzAxDepartEpsilonEridani: doOutcome on a plot without a city changes nothing
+  ok    HzAxDepartEpsilonEridani: hall already in the city -> not added twice, the rest happens
+  ok    HzAxDepartEpsilonEridani: hall Type missing from the game -> no building call, no error, the rest happens
+  ok    HzAxDepartEpsilonEridani: a failing changePopulation is caught and logged once, nothing propagates
+  ok    HzAxDepartEpsilonEridani: a failing changeHasBuilding is caught and logged once, nothing propagates
+  ok    HzAxDepartEpsilonEridani: a failing changeHappinessTimer is caught and logged once, nothing propagates
+  ok    HzAxDepartEpsilonEridani: a failing addMessage is caught and logged once, nothing propagates
+  ok    HzAxDepartEpsilonEridani: a failing getSpeedPercent is caught and logged once, nothing propagates
+  ok    HzAxDepartEpsilonEridani: a failing getText is caught and logged once, nothing propagates
+  ok    HzAxDepartEpsilonEridani: doOutcome on a plot object without any API raises nothing and logs once
+  ok    HzAxDepartEpsilonEridani: display: 28 citizens leave for Epsilon Eridani for good (100 must stay); the Epsilon Eridani Departure Hall rises here; +1 happiness for 20 turns; every civilization hears the news
+  ok    HzAxDepartEpsilonEridani: display at speed 300 names 60 turns
+  ok    HzAxDepartEpsilonEridani: display falls back to a unicode text when a lookup fails: 28 citizens leave for Epsilon Eridani for good
+  ok    HzAxDepartEpsilonEridani: display with a plot object without any API is still unicode
+  ok    HzAxDepartEpsilonEridani getDisplay: only API names of the fakes were used
+
+== HzAxDepartRoss128 (Worldship Ross 128: 32 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_ROSS_128)
+  ok    HzAxDepartRoss128: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzAxDepartRoss128: getAIValue returns the int 0 (the AI never trains or uses a worldship)
+  ok    HzAxDepartRoss128: no city on the plot -> False
+  ok    HzAxDepartRoss128: own city with the yard and exactly 132 citizens -> True (100 would stay)
+  ok    HzAxDepartRoss128 isPossible: only API names of the fakes were used
+  ok    HzAxDepartRoss128: own city with the yard and 131 citizens -> False (one short)
+  ok    HzAxDepartRoss128: own city with the yard and 1 citizens -> False
+  ok    HzAxDepartRoss128: own city with the yard and 50 citizens -> False
+  ok    HzAxDepartRoss128: own city with the yard and 32 citizens -> False
+  ok    HzAxDepartRoss128: own city with the yard and 100 citizens -> False
+  ok    HzAxDepartRoss128: own megacity of 450 with the yard -> True
+  ok    HzAxDepartRoss128: another player's city with a yard and 450 citizens -> False
+  ok    HzAxDepartRoss128: own orbital city of 450 without the Worldship Yard -> False
+  ok    HzAxDepartRoss128: own surface city (TERRAIN_LUNAR_MARE, no yard can stand there) -> False
+  ok    HzAxDepartRoss128: own surface city (TERRAIN_MARTIAN_PLAINS, no yard can stand there) -> False
+  ok    HzAxDepartRoss128: own city in disorder (or its owner in anarchy) -> False
+  ok    HzAxDepartRoss128: own city under occupation -> False
+  ok    HzAxDepartRoss128: Worldship Yard missing from the game (type -1) -> False
+  ok    HzAxDepartRoss128: plot object without any API -> False, no exception
+  ok    HzAxDepartRoss128: isPossible does not depend on game-speed lookups
+  ok    HzAxDepartRoss128: depart at speed 100 percent -> population 300 -> 268, hall built, happy timer 20, small food store untouched
+  ok    HzAxDepartRoss128: depart at speed 300 percent -> population 300 -> 268, hall built, happy timer 60, small food store untouched
+  ok    HzAxDepartRoss128: depart at speed 1000 percent -> population 300 -> 268, hall built, happy timer 200, small food store untouched
+  ok    HzAxDepartRoss128: depart at speed 50 percent -> population 300 -> 268, hall built, happy timer 10, small food store untouched
+  ok    HzAxDepartRoss128: depart at speed 5 percent -> population 300 -> 268, hall built, happy timer 2, small food store untouched
+  ok    HzAxDepartRoss128 doOutcome: only API names of the fakes were used
+  ok    HzAxDepartRoss128: a full food store (9000) is cut to half of the NEW growth threshold (3399), right after the population change
+  ok    HzAxDepartRoss128: message to players 1, 2 and 4 (alive, not the owner; player 3 is dead): [1, 2, 4]
+  ok    HzAxDepartRoss128: message text: The Lunarian Worldship Ross 128 has departed from Lagrange Harbour with 32 citizens aboard, bound for Ross 128, 11.0 light-years away. It will not arrive for about 440 years.
+  ok    HzAxDepartRoss128: from exactly 132 citizens the city keeps 100
+  ok    HzAxDepartRoss128: doOutcome in a city of 131 changes nothing
+  ok    HzAxDepartRoss128: doOutcome in a city of 32 changes nothing
+  ok    HzAxDepartRoss128: doOutcome in a city of 1 changes nothing
+  ok    HzAxDepartRoss128: doOutcome in another player's city changes nothing
+  ok    HzAxDepartRoss128: doOutcome on a plot without a city changes nothing
+  ok    HzAxDepartRoss128: hall already in the city -> not added twice, the rest happens
+  ok    HzAxDepartRoss128: hall Type missing from the game -> no building call, no error, the rest happens
+  ok    HzAxDepartRoss128: a failing changePopulation is caught and logged once, nothing propagates
+  ok    HzAxDepartRoss128: a failing changeHasBuilding is caught and logged once, nothing propagates
+  ok    HzAxDepartRoss128: a failing changeHappinessTimer is caught and logged once, nothing propagates
+  ok    HzAxDepartRoss128: a failing addMessage is caught and logged once, nothing propagates
+  ok    HzAxDepartRoss128: a failing getSpeedPercent is caught and logged once, nothing propagates
+  ok    HzAxDepartRoss128: a failing getText is caught and logged once, nothing propagates
+  ok    HzAxDepartRoss128: doOutcome on a plot object without any API raises nothing and logs once
+  ok    HzAxDepartRoss128: display: 32 citizens leave for Ross 128 for good (100 must stay); the Ross 128 Departure Hall rises here; +1 happiness for 20 turns; every civilization hears the news
+  ok    HzAxDepartRoss128: display at speed 300 names 60 turns
+  ok    HzAxDepartRoss128: display falls back to a unicode text when a lookup fails: 32 citizens leave for Ross 128 for good
+  ok    HzAxDepartRoss128: display with a plot object without any API is still unicode
+  ok    HzAxDepartRoss128 getDisplay: only API names of the fakes were used
+
+== HzAxDepartTauCeti (Worldship Tau Ceti: 36 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_TAU_CETI)
+  ok    HzAxDepartTauCeti: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzAxDepartTauCeti: getAIValue returns the int 0 (the AI never trains or uses a worldship)
+  ok    HzAxDepartTauCeti: no city on the plot -> False
+  ok    HzAxDepartTauCeti: own city with the yard and exactly 136 citizens -> True (100 would stay)
+  ok    HzAxDepartTauCeti isPossible: only API names of the fakes were used
+  ok    HzAxDepartTauCeti: own city with the yard and 135 citizens -> False (one short)
+  ok    HzAxDepartTauCeti: own city with the yard and 1 citizens -> False
+  ok    HzAxDepartTauCeti: own city with the yard and 50 citizens -> False
+  ok    HzAxDepartTauCeti: own city with the yard and 36 citizens -> False
+  ok    HzAxDepartTauCeti: own city with the yard and 100 citizens -> False
+  ok    HzAxDepartTauCeti: own megacity of 450 with the yard -> True
+  ok    HzAxDepartTauCeti: another player's city with a yard and 450 citizens -> False
+  ok    HzAxDepartTauCeti: own orbital city of 450 without the Worldship Yard -> False
+  ok    HzAxDepartTauCeti: own surface city (TERRAIN_LUNAR_MARE, no yard can stand there) -> False
+  ok    HzAxDepartTauCeti: own surface city (TERRAIN_MARTIAN_PLAINS, no yard can stand there) -> False
+  ok    HzAxDepartTauCeti: own city in disorder (or its owner in anarchy) -> False
+  ok    HzAxDepartTauCeti: own city under occupation -> False
+  ok    HzAxDepartTauCeti: Worldship Yard missing from the game (type -1) -> False
+  ok    HzAxDepartTauCeti: plot object without any API -> False, no exception
+  ok    HzAxDepartTauCeti: isPossible does not depend on game-speed lookups
+  ok    HzAxDepartTauCeti: depart at speed 100 percent -> population 300 -> 264, hall built, happy timer 20, small food store untouched
+  ok    HzAxDepartTauCeti: depart at speed 300 percent -> population 300 -> 264, hall built, happy timer 60, small food store untouched
+  ok    HzAxDepartTauCeti: depart at speed 1000 percent -> population 300 -> 264, hall built, happy timer 200, small food store untouched
+  ok    HzAxDepartTauCeti: depart at speed 50 percent -> population 300 -> 264, hall built, happy timer 10, small food store untouched
+  ok    HzAxDepartTauCeti: depart at speed 5 percent -> population 300 -> 264, hall built, happy timer 2, small food store untouched
+  ok    HzAxDepartTauCeti doOutcome: only API names of the fakes were used
+  ok    HzAxDepartTauCeti: a full food store (9000) is cut to half of the NEW growth threshold (3349), right after the population change
+  ok    HzAxDepartTauCeti: message to players 1, 2 and 4 (alive, not the owner; player 3 is dead): [1, 2, 4]
+  ok    HzAxDepartTauCeti: message text: The Lunarian Worldship Tau Ceti has departed from Lagrange Harbour with 36 citizens aboard, bound for Tau Ceti, 11.9 light-years away. It will not arrive for about 400 years.
+  ok    HzAxDepartTauCeti: from exactly 136 citizens the city keeps 100
+  ok    HzAxDepartTauCeti: doOutcome in a city of 135 changes nothing
+  ok    HzAxDepartTauCeti: doOutcome in a city of 36 changes nothing
+  ok    HzAxDepartTauCeti: doOutcome in a city of 1 changes nothing
+  ok    HzAxDepartTauCeti: doOutcome in another player's city changes nothing
+  ok    HzAxDepartTauCeti: doOutcome on a plot without a city changes nothing
+  ok    HzAxDepartTauCeti: hall already in the city -> not added twice, the rest happens
+  ok    HzAxDepartTauCeti: hall Type missing from the game -> no building call, no error, the rest happens
+  ok    HzAxDepartTauCeti: a failing changePopulation is caught and logged once, nothing propagates
+  ok    HzAxDepartTauCeti: a failing changeHasBuilding is caught and logged once, nothing propagates
+  ok    HzAxDepartTauCeti: a failing changeHappinessTimer is caught and logged once, nothing propagates
+  ok    HzAxDepartTauCeti: a failing addMessage is caught and logged once, nothing propagates
+  ok    HzAxDepartTauCeti: a failing getSpeedPercent is caught and logged once, nothing propagates
+  ok    HzAxDepartTauCeti: a failing getText is caught and logged once, nothing propagates
+  ok    HzAxDepartTauCeti: doOutcome on a plot object without any API raises nothing and logs once
+  ok    HzAxDepartTauCeti: display: 36 citizens leave for Tau Ceti for good (100 must stay); the Tau Ceti Departure Hall rises here; +1 happiness for 20 turns; every civilization hears the news
+  ok    HzAxDepartTauCeti: display at speed 300 names 60 turns
+  ok    HzAxDepartTauCeti: display falls back to a unicode text when a lookup fails: 36 citizens leave for Tau Ceti for good
+  ok    HzAxDepartTauCeti: display with a plot object without any API is still unicode
+  ok    HzAxDepartTauCeti getDisplay: only API names of the fakes were used
+
+== HzAxDepartTeegardensStar (Worldship Teegarden's Star: 40 citizens leave, at least 100 stay, hall BUILDING_HZ_DEPARTURE_TEEGARDENS_STAR)
+  ok    HzAxDepartTeegardensStar: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzAxDepartTeegardensStar: getAIValue returns the int 0 (the AI never trains or uses a worldship)
+  ok    HzAxDepartTeegardensStar: no city on the plot -> False
+  ok    HzAxDepartTeegardensStar: own city with the yard and exactly 140 citizens -> True (100 would stay)
+  ok    HzAxDepartTeegardensStar isPossible: only API names of the fakes were used
+  ok    HzAxDepartTeegardensStar: own city with the yard and 139 citizens -> False (one short)
+  ok    HzAxDepartTeegardensStar: own city with the yard and 1 citizens -> False
+  ok    HzAxDepartTeegardensStar: own city with the yard and 50 citizens -> False
+  ok    HzAxDepartTeegardensStar: own city with the yard and 40 citizens -> False
+  ok    HzAxDepartTeegardensStar: own city with the yard and 100 citizens -> False
+  ok    HzAxDepartTeegardensStar: own megacity of 450 with the yard -> True
+  ok    HzAxDepartTeegardensStar: another player's city with a yard and 450 citizens -> False
+  ok    HzAxDepartTeegardensStar: own orbital city of 450 without the Worldship Yard -> False
+  ok    HzAxDepartTeegardensStar: own surface city (TERRAIN_LUNAR_MARE, no yard can stand there) -> False
+  ok    HzAxDepartTeegardensStar: own surface city (TERRAIN_MARTIAN_PLAINS, no yard can stand there) -> False
+  ok    HzAxDepartTeegardensStar: own city in disorder (or its owner in anarchy) -> False
+  ok    HzAxDepartTeegardensStar: own city under occupation -> False
+  ok    HzAxDepartTeegardensStar: Worldship Yard missing from the game (type -1) -> False
+  ok    HzAxDepartTeegardensStar: plot object without any API -> False, no exception
+  ok    HzAxDepartTeegardensStar: isPossible does not depend on game-speed lookups
+  ok    HzAxDepartTeegardensStar: depart at speed 100 percent -> population 300 -> 260, hall built, happy timer 20, small food store untouched
+  ok    HzAxDepartTeegardensStar: depart at speed 300 percent -> population 300 -> 260, hall built, happy timer 60, small food store untouched
+  ok    HzAxDepartTeegardensStar: depart at speed 1000 percent -> population 300 -> 260, hall built, happy timer 200, small food store untouched
+  ok    HzAxDepartTeegardensStar: depart at speed 50 percent -> population 300 -> 260, hall built, happy timer 10, small food store untouched
+  ok    HzAxDepartTeegardensStar: depart at speed 5 percent -> population 300 -> 260, hall built, happy timer 2, small food store untouched
+  ok    HzAxDepartTeegardensStar doOutcome: only API names of the fakes were used
+  ok    HzAxDepartTeegardensStar: a full food store (9000) is cut to half of the NEW growth threshold (3299), right after the population change
+  ok    HzAxDepartTeegardensStar: message to players 1, 2 and 4 (alive, not the owner; player 3 is dead): [1, 2, 4]
+  ok    HzAxDepartTeegardensStar: message text: The Lunarian Worldship Teegarden's Star has departed from Lagrange Harbour with 40 citizens aboard, bound for Teegarden's Star, 12.5 light-years away. It will not arrive for about 420 years.
+  ok    HzAxDepartTeegardensStar: from exactly 140 citizens the city keeps 100
+  ok    HzAxDepartTeegardensStar: doOutcome in a city of 139 changes nothing
+  ok    HzAxDepartTeegardensStar: doOutcome in a city of 40 changes nothing
+  ok    HzAxDepartTeegardensStar: doOutcome in a city of 1 changes nothing
+  ok    HzAxDepartTeegardensStar: doOutcome in another player's city changes nothing
+  ok    HzAxDepartTeegardensStar: doOutcome on a plot without a city changes nothing
+  ok    HzAxDepartTeegardensStar: hall already in the city -> not added twice, the rest happens
+  ok    HzAxDepartTeegardensStar: hall Type missing from the game -> no building call, no error, the rest happens
+  ok    HzAxDepartTeegardensStar: a failing changePopulation is caught and logged once, nothing propagates
+  ok    HzAxDepartTeegardensStar: a failing changeHasBuilding is caught and logged once, nothing propagates
+  ok    HzAxDepartTeegardensStar: a failing changeHappinessTimer is caught and logged once, nothing propagates
+  ok    HzAxDepartTeegardensStar: a failing addMessage is caught and logged once, nothing propagates
+  ok    HzAxDepartTeegardensStar: a failing getSpeedPercent is caught and logged once, nothing propagates
+  ok    HzAxDepartTeegardensStar: a failing getText is caught and logged once, nothing propagates
+  ok    HzAxDepartTeegardensStar: doOutcome on a plot object without any API raises nothing and logs once
+  ok    HzAxDepartTeegardensStar: display: 40 citizens leave for Teegarden's Star for good (100 must stay); the Teegarden's Star Departure Hall rises here; +1 happiness for 20 turns; every civilization hears the news
+  ok    HzAxDepartTeegardensStar: display at speed 300 names 60 turns
+  ok    HzAxDepartTeegardensStar: display falls back to a unicode text when a lookup fails: 40 citizens leave for Teegarden's Star for good
+  ok    HzAxDepartTeegardensStar: display with a plot object without any API is still unicode
+  ok    HzAxDepartTeegardensStar getDisplay: only API names of the fakes were used
+
+== all six worldships in one city of 170 (the DLL re-runs isPossible for every unit before it executes)
+  ok    stack of six in a city of 170: Alpha Centauri (170 -> 150) and Barnard's Star (150 -> 126) depart, the other four are refused (126 is less than 128): Alpha Centauri, Barnard's Star, population 126
+  ok    stack of six in a city of 450: all depart (180 citizens), 270 stay
+  ok    and the city holds all six halls
+
+RESULT: all 297 checks ok

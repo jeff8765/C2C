@@ -1,0 +1,13 @@
+interpreter: Python 2.4.1
+PASS  import HzDeepTimeData from the installed game (Python/Contrib/HzDeepTimeData.py)
+PASS  import HzDeepTime from the installed game (Python/Contrib/HzDeepTime.py)
+PASS  import HzDeepTimeRules from the installed game (Python/Contrib/HzDeepTimeRules.py)
+PASS  HzDeepTimeData.py installed = staging/DT copy (18307 bytes)
+PASS  HzDeepTime.py installed = staging/DT copy (101464 bytes)
+PASS  HzDeepTimeRules.py installed = staging/DM copy (30512 bytes)
+PASS  HzDeepTimeData.pyc: none left behind by this run
+PASS  HzDeepTime.pyc: none left behind by this run
+PASS  HzDeepTimeRules.pyc: none left behind by this run
+PASS  HzDeepTime registers its World tab (registerTab(2, "HzHistTabWorld", ...))
+RESULT: 10 checks, 0 failed
+--- stderr while importing (first 20 lines) ---

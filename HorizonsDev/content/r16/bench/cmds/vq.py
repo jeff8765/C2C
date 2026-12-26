@@ -1,0 +1,1 @@
+say('VIC API %s | PL %s | trig %s' % ([m for m in dir(GC.getGame()) if m.find('ictor') >= 0], [m for m in dir(GC.getPlayer(0)) if m.find('Trigger') >= 0 or m.find('EventOcc') >= 0], [m for m in dir(GC.getEventTriggerInfo(0)) if m.find('Event') >= 0]))

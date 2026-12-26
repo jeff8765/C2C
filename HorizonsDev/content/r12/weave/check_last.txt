@@ -1,0 +1,68 @@
+plan: 540 new techs, 44 inserted columns
+--- per era ---
+era            cols before  cols after  techs before  new  techs after
+PREHISTORIC             18          18            98    7          105
+ANCIENT                 13          16            94   37          131
+CLASSICAL                9          12            59   35           94
+MEDIEVAL                 9          14            54   61          115
+RENAISSANCE             11          17            59   80          139
+INDUSTRIAL              10          18            67   83          150
+ATOMIC                  15          24           102   84          186
+INFORMATION             13          18            79   48          127
+NANOTECH                11          14            85   35          120
+TRANSHUMAN              13          15            76   40          116
+STELLAR                 15          15            51   30           81
+--- information ---
+amendments (installed pack techs whose AND list gains a round-12 tech): 8
+     TECH_HZ_SPACE_LAW += TECH_HZ_PLANETARY_QUARANTINE
+     TECH_HZ_CANAL_LOCKS += TECH_HZ_FLASH_LOCKS
+     TECH_HZ_EARTHQUAKE_ENGINEERING += TECH_HZ_SOIL_MECHANICS
+     TECH_HZ_NITROGEN_FIXATION += TECH_HZ_PERENNIAL_IRRIGATION
+     TECH_HZ_GREEN_REVOLUTION += TECH_HZ_RIVER_BASIN_PLANNING
+     TECH_HZ_SOLAR_GEOENGINEERING += TECH_HZ_ALBEDO_MODIFICATION
+     TECH_HZ_FRONTIER_SETTLEMENT += TECH_HZ_DIKES_AND_SLUICES
+     TECH_HZ_ENCLOSED_DOCKS += TECH_HZ_RIVER_HYDRAULICS
+hidden (disabled) techs that share a cell with a visible tech: 1 in the live tree, 96 after the weave (they keep their iGridX; a hidden tech takes no cell)
+largest iGridX of any tech: 160 in the live tree, 181 after the weave (enabled tree: 137 -> 181)
+replacement through an existing tech: in TECH_PLAGUE_MEDICINE, TECH_THEOLOGY is replaced by TECH_HZ_INFIRMARIES, which needs TECH_THEOLOGY through existing techs
+AND icons implied by another prerequisite of the same tech: 2 in the live tree; after the weave 0 existing icons become implied as a side effect (they stay); the new techs carry 206 AND icons, 0 of them implied
+AND icons of the INSTALLED tree that the round-12 rows make implied (side effects; they stay): 17 (and 47 icons that were implied already as installed)
+     TECH_PAVED_ROADS: icon TECH_CITY_PLANNING now implied by TECH_MACHINERY
+     TECH_WATERWHEELS: icon TECH_CANAL_SYSTEMS now implied by TECH_MACHINERY
+     TECH_CORPORATION: icon TECH_HZ_FRONTIER_SETTLEMENT now implied by TECH_HZ_WINDMILL_DRAINAGE
+     TECH_PATENT_RIGHTS: icon TECH_HZ_PLANNED_TOWNS now implied by TECH_CORPORATION
+     TECH_ARTILLERY: icon TECH_HZ_CANNON_FOUNDING now implied by TECH_HZ_SHIP_CANALS
+     TECH_AGRICHEMICALS: icon TECH_AGRICULTURAL_ENGINEERING now implied by TECH_PLASTICS
+     TECH_COUNTERCULTURE: icon TECH_HZ_COMPARATIVE_RELIGION now implied by TECH_LEGALIZED_GAMBLING
+     TECH_NEW_URBANISM: icon TECH_HZ_SUBURBIA now implied by TECH_RECYCLING
+     TECH_DIRECT_MERCHANDISING: icon TECH_HZ_MAIL_ORDER now implied by TECH_HZ_STREAMING_MEDIA
+     TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS: icon TECH_HZ_COASTAL_ENGINEERING now implied by TECH_NANOTECH_LIFESTYLE
+     TECH_PROTOTYPED_PATHOGENS: icon TECH_HZ_DIAMOND_SYNTHESIS now implied by TECH_HZ_GERONTOLOGY
+     TECH_NANOELECTRONICS: icon TECH_HZ_PHOTOLITHOGRAPHY now implied by TECH_PLASTIC_ELECTRONICS
+     TECH_UNIVERSAL_TRANSLATOR: icon TECH_HZ_MACHINE_TRANSLATION now implied by TECH_ANDROIDS
+     TECH_NOVO_PALEONTOLOGY: icon TECH_HZ_GENE_BANKS now implied by TECH_NEURON_ENGINEERING
+     TECH_EXTRATERRESTRIAL_AGRICULTURE: icon TECH_HZ_CLOSED_ECOSYSTEMS now implied by TECH_HZ_SOIL_GENESIS
+     TECH_COLONY_ARCOLOGY: icon TECH_HZ_HABITAT_BIOSECURITY now implied by TECH_GALACTIC_LIFESTYLE
+     TECH_ASTROECOLOGY: icon TECH_HZ_ECOPOIESIS now implied by TECH_GALACTIC_LIFESTYLE
+mandatory for TECH_KARDASHEV_ASCENSION: 776 of 824 enabled techs before, 1310 of 1364 after; new techs on the mandatory path: 534 of 540
+back-fill: 277 of the 540 new techs have no new tech among their prerequisites (all open at once in a game that owns every old tech); longest chain of new techs: 10; per era: PREHISTORIC 7, ANCIENT 28, CLASSICAL 24, MEDIEVAL 27, RENAISSANCE 38, INDUSTRIAL 30, ATOMIC 28, INFORMATION 30, NANOTECH 24, TRANSHUMAN 22, STELLAR 19
+baseline: TECH_ATOMIC_LIFESTYLE has 5 AND prerequisites in the live tree
+arrow lengths before: [(1, 732), (2, 90), (3, 8), (4, 1)]
+arrow lengths after : [(1, 1205), (2, 123), (3, 33), (4, 5), (5, 2), (7, 1), (8, 2)]
+existing arrow lengthened by inserted columns: TECH_RENAISSANCE_LIFESTYLE <- TECH_ANATOMY spans 5 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_INDUSTRIAL_LIFESTYLE <- TECH_REPRESENTATIVE_DEMOCRACY spans 5 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_ATOMIC_LIFESTYLE <- TECH_RADIO spans 8 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_EXTREME_SPORTS <- TECH_COUNTERCULTURE spans 4 columns (was 3)
+existing arrow lengthened by inserted columns: TECH_GENETICS <- TECH_MOLECULAR_BIOLOGY spans 4 columns (was 3)
+existing arrow lengthened by inserted columns: TECH_INFORMATION_LIFESTYLE <- TECH_COMPOSITES spans 8 columns (was 1)
+existing arrow lengthened by inserted columns: TECH_PERSONALIZED_HEALTH <- TECH_BIOMATHEMATICS spans 4 columns (was 3)
+long arrow: TECH_BRAIN_MACHINE_INTERFACE <- TECH_AUGMENTED_REALITY spans 4 columns (was 4)
+columns with enabled techs: 137 before, 181 after (44 inserted)
+NOTE: 44 inserted columns is outside the 10-20 the brief calls moderate
+arrows passing through an occupied cell: 7 before, 7 after
+  arrows into / out of new techs that cross a cell: 0
+  existing arrows that cross a NEW tech's cell: 0
+  existing arrows that newly cross an existing cell (because of the shift): 0
+  crossings of the live tree that the weave removes: 0
+overlapping vertical runs of arrows with different ends ("tangles"): 0 before, 0 after, 0 of them new
+--- violations: 0 ---

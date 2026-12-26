@@ -1,0 +1,29 @@
+== promote --r16 --check
+round 16 masters: 19 requested pictures; 0 already in art/prod, 19 to copy, 0 not painted yet (stand-ins at pack time with --standins)
+rc=1
+== promote --r16
+round 16 masters: 19 requested pictures; 0 already in art/prod, 19 copied from art/out/r16_*, 0 not painted yet (stand-ins at pack time with --standins)
+rc=0
+== status --r16
+round 16 pictures (rendered = master in art\prod; scene = scene function written, not rendered; alias = made at pack time from its target)
+
+SW  (no art_SW.tsv yet)
+
+SU  (no art_SU.tsv yet)
+
+ST  7 ids
+  icon       7 | rendered 7 | scene not rendered 0 | missing 0 | aliases ready 0, waiting 0
+
+MF  5 ids
+  icon       5 | rendered 5 | scene not rendered 0 | missing 0 | aliases ready 0, waiting 0
+
+DY  1 ids
+  icon       1 | rendered 1 | scene not rendered 0 | missing 0 | aliases ready 0, waiting 0
+
+SF  6 ids
+  event      6 | rendered 6 | scene not rendered 0 | missing 0 | aliases ready 0, waiting 0
+
+Painters: put scenes in art/icons_rd_<name>.py (ICONS = {id: function}); render one id with
+    PAINT_MODE=<icon|splash|event|portrait|flag> python build_art.py render <id>
+and look at prod/<mode>/<id>.png (or python r2_sheet.py <mode> <id> out\<sheet>.png).
+rc=0

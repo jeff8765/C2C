@@ -1,0 +1,663 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../../../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_LIBRARY_START_1</Tag>
+		<English>Your people have begun to paint signs on bark and stone: a hand for a person, wavy lines for water, a notch for every moon since the last flood. The elders call it a strange kind of memory, one that does not die with the one who remembers. One day the signs will become writing, and writing will need a home where it can be kept, copied and read. Every language has a word for that home. Yours will be a library.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q1</Tag>
+		<English>The Library (1 of 6) - The King's Tablets[PARAGRAPH:1]When your scribes know Writing, have a city of at least 6 citizens with a School of Scribes or a Library.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q1_FAIL</Tag>
+		<English>The city that carried the saga of the Library has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_LIBRARY_C1_1</Tag>
+		<English>In the seventh century BC the Assyrian king Ashurbanipal, who boasted that he could read inscriptions from before the Flood, sent scribes across his empire to copy every text worth keeping. Your scribes at %s2_city have begun the same work. Tablets of laws, omens, hymns, letters and epics stand in rows on the shelves, each marked as the property of the city, and the archive grows week by week.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C1_1</Tag>
+		<English>Keep the tablet of the great flood in the archive, for all to read.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C1_2</Tag>
+		<English>Make the chief scribe teacher to the whole kingdom.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C1_3</Tag>
+		<English>Read the great epic aloud in the square, ten nights running.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q2</Tag>
+		<English>The Library (2 of 6) - The Books from the Ships[PARAGRAPH:1]When your scholars know Literature, found a National Archives (or own one of the great libraries - the Great Library, the Library of Nineveh or the Ho Trai Library).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q2_FAIL</Tag>
+		<English>The city that carried the saga of the Library has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q2_NEWS</Tag>
+		<English>The saga of the Library continues in your quest log: The Books from the Ships.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_LIBRARY_C2_1</Tag>
+		<English>The kings of Alexandria wanted a copy of every book in the world. The physician Galen tells how Ptolemy III had every ship that put into the harbour searched for books: each one was copied, the owners were handed the copy, and the original went to the library, labelled as coming from the ships. Athens, Galen says, lent its official texts of the great tragedians against a huge deposit, and got back only new copies. Your own archive now collects in the same spirit.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C2_1</Tag>
+		<English>Give the scholars free meals and a salary, as Alexandria did.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C2_2</Tag>
+		<English>Borrow the great plays from abroad, and gladly lose the deposit.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C2_3</Tag>
+		<English>Charge every ship in the harbour a small fee for the copying.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q3</Tag>
+		<English>The Library (3 of 6) - The House of Wisdom[PARAGRAPH:1]When your scholars know Paper, have a city of at least 10 citizens, home to at least three religions, with a Library or a University (the House of Wisdom also counts).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q3_FAIL</Tag>
+		<English>The city that carried the saga of the Library has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q3_NEWS</Tag>
+		<English>The saga of the Library continues in your quest log: The House of Wisdom.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_LIBRARY_C3_1</Tag>
+		<English>In Baghdad, under the Abbasid caliphs, scholars put the learning of Greece, Persia and India into Arabic: Euclid and Ptolemy, Galen and Aristotle, Indian numerals and astronomy. Many of the translators were Christians, among them Hunayn ibn Ishaq, the most famous of all, and the story goes that the caliph al-Mamun paid him the weight of his books in gold. Paper from the city's own mills made the work cheap. Now scholars of many faiths work side by side in the library of %s2_city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C3_1</Tag>
+		<English>Keep the book of restoring and balancing as the library's treasure.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C3_2</Tag>
+		<English>Pay translators of every faith a salary for life.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C3_3</Tag>
+		<English>Invite the scholars of every faith to debate in the palace.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q4</Tag>
+		<English>The Library (4 of 6) - The Printed Page[PARAGRAPH:1]When your printers know Printing Press, own at least two Printer's Workshops or Book Publishers in all (the book factories and districts that replace them count too, and so do Gutenberg's Press and the Encyclopedie).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q4_FAIL</Tag>
+		<English>The city that carried the saga of the Library has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q4_NEWS</Tag>
+		<English>The saga of the Library continues in your quest log: The Printed Page.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_LIBRARY_C4_1</Tag>
+		<English>Before the press, books were copied by hand, and only the Church, the universities, princes and the rich could own many. Within a few generations of Gutenberg, pedlars carried cheap printed almanacs, ballads and storybooks from village to village; by one estimate, the English of the 1660s bought some four hundred thousand almanacs a year. More and more craftsmen, servants and farmers learned to read. Later, German critics warned of a reading mania among the young, who devoured novel after novel. Your own presses now turn out books faster than any scribe could copy them.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C4_1</Tag>
+		<English>Let the presses run day and night - an age of letters begins.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C4_2</Tag>
+		<English>Commission an encyclopedia of everything your people know.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C4_3</Tag>
+		<English>Pay your writers for novels, plays and poems.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q5</Tag>
+		<English>The Library (5 of 6) - Every Book for Everyone[PARAGRAPH:1]When your engineers know Cloud Computing, have a city of at least 20 citizens with a Cloud Server or a data center (or the Internet Archive, a National Academic Database or an Online University).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q5_FAIL</Tag>
+		<English>The city that carried the saga of the Library has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q5_NEWS</Tag>
+		<English>The saga of the Library continues in your quest log: Every Book for Everyone.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_LIBRARY_C5_1</Tag>
+		<English>On 4 July 1971 Michael Hart, a student with an account on the University of Illinois mainframe, typed out the American Declaration of Independence and made it free to every user of the network. It is often called the first electronic book, and it was the beginning of a library that anyone could copy without end. Volunteers have since typed and scanned tens of thousands of books, and great archives keep copies of the web itself. In %s2_city, every book your people have ever printed is now a moment away.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C5_1</Tag>
+		<English>Keep the first electronic book as the founding text of your archive.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C5_2</Tag>
+		<English>Hire the volunteers who typed and checked the old books.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C5_3</Tag>
+		<English>Open the archive to every school and home, free of charge.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q6</Tag>
+		<English>The Library (6 of 6) - The Library of Sol[PARAGRAPH:1]When your archivists know Data Archival, have a city of at least 40 citizens with a Total History Archive, a Universal Library or Quantum Data Storage (or the Noosphere or the Encyclopedia Galactica).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q6_FAIL</Tag>
+		<English>The city that carried the saga of the Library has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_Q6_NEWS</Tag>
+		<English>The saga of the Library continues in your quest log: The Library of Sol.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_LIBRARY_C6_1</Tag>
+		<English>Many of the great libraries of history were lost in the end. Nineveh burned; the books of Alexandria dwindled away over centuries; the House of Wisdom died when Baghdad fell in 1258, and the story goes that the Tigris ran black with ink. Your archivists at %s2_city propose a library that cannot be lost: everything your people have ever written, copied without end to vaults on Earth, in orbit and among the outer moons, so that no fire, war or failure can ever silence it again.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENTTRIGGER_HZ_SA_LIBRARY_C6</Tag>
+		<English>The %s1_civ_adjective archivists of %s2_city have completed the saga of the Library: the Library of Sol opens its doors on every world.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C6_1</Tag>
+		<English>Open the Library of Sol, and proclaim a golden age of learning.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C6_2</Tag>
+		<English>Name two great scholars as its first keepers.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_LIBRARY_C6_3</Tag>
+		<English>Begin with a reading from the oldest tablet in your archive.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_STARS_START_1</Tag>
+		<English>Your people have raised a ring of great stones, set so that on the longest day of the year the sun rises between two of them. Many peoples built such rings, at Stonehenge in Britain and, it is thought, at Nabta Playa in the Sahara, and no one remembers who first noticed that the sky keeps better time than anything on Earth. The watchers of the stones say the sky has much more to teach. They would like to learn it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q1</Tag>
+		<English>The Stars (1 of 6) - When the Pleiades Rise[PARAGRAPH:1]When your people know Stargazing, own at least two Stargazer's Huts or Astrology Schools in all (Observatories count too, and so does the Nebra Sky Disc).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q1_FAIL</Tag>
+		<English>The city that carried the saga of the Stars has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_STARS_C1_1</Tag>
+		<English>Around 700 BC the Greek poet Hesiod told farmers to begin the harvest when the Pleiades rise before dawn, and to plough when they set at dawn. In the high Andes, potato farmers still watch the same seven stars before dawn in late June: if they shine large and bright, good rains will come; if they look dim, planting waits. In 2000 scientists found that this works, for the high, thin cloud of an El Nino year, a year of poor rains, dims the stars. Your own skywatchers now keep a calendar of the fields.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C1_1</Tag>
+		<English>Make the skywatchers keepers of the calendar, honoured as priests.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C1_2</Tag>
+		<English>Teach them to measure the sky, not just to watch it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C1_3</Tag>
+		<English>Celebrate each harvest with a feast the whole land will remember.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q2</Tag>
+		<English>The Stars (2 of 6) - The Catalogue of Hipparchus[PARAGRAPH:1]When your astronomers know Calendar, have a city of at least 8 citizens with an Astrology School or an Observatory (a later Planetarium or Astronomical Database also counts).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q2_FAIL</Tag>
+		<English>The city that carried the saga of the Stars has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q2_NEWS</Tag>
+		<English>The saga of the Stars continues in your quest log: The Catalogue of Hipparchus.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_STARS_C2_1</Tag>
+		<English>On the island of Rhodes in the second century BC, the astronomer Hipparchus measured the positions of the stars more carefully than anyone before him. Comparing his figures with those of an astronomer who had worked a century and a half earlier, he found that Spica and other bright stars had shifted by about two degrees: the slow drift we now call the precession of the equinoxes. Your astronomers at %s2_city have finished a catalogue of their own, star by star.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C2_1</Tag>
+		<English>Keep the catalogue in the city as its greatest treasure.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C2_2</Tag>
+		<English>Send the astronomer to teach in every school of the land.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C2_3</Tag>
+		<English>Hold a night festival under the stars.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q3</Tag>
+		<English>The Stars (3 of 6) - The Sextant of Samarkand[PARAGRAPH:1]When your scholars know Education, have a University in at least two of your cities.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q3_FAIL</Tag>
+		<English>The city that carried the saga of the Stars has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q3_NEWS</Tag>
+		<English>The saga of the Stars continues in your quest log: The Sextant of Samarkand.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_STARS_C3_1</Tag>
+		<English>Ulugh Beg, grandson of Timur and ruler of Samarkand, founded a college in the city around 1420 and, a few years later, on a hill outside it, an observatory whose great meridian arc was so large that it was cut into the rock. His astronomers measured the length of the year to within about a minute and catalogued about a thousand stars. After his death the observatory was pulled down, and its arc lay buried until an archaeologist dug it out in 1908. Your universities now train astronomers of the same calibre.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C3_1</Tag>
+		<English>Found a royal college of astronomers in your capital.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C3_2</Tag>
+		<English>Proclaim the new star tables across the land, and celebrate.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C3_3</Tag>
+		<English>Sell your star tables to the navigators of every nation.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q4</Tag>
+		<English>The Stars (4 of 6) - The Starry Messenger[PARAGRAPH:1]When your astronomers know Astronomy, have a city of at least 12 citizens with an Observatory (a later Planetarium or Astronomical Database also counts).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q4_FAIL</Tag>
+		<English>The city that carried the saga of the Stars has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q4_NEWS</Tag>
+		<English>The saga of the Stars continues in your quest log: The Starry Messenger.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_STARS_C4_1</Tag>
+		<English>In 1609 Galileo Galilei heard of a Dutch spyglass, built a better one himself and turned it on the night sky. Within months he had seen mountains on the Moon, countless faint stars in the Milky Way and four small moons circling Jupiter. He published it all in March 1610 in a short book called the Starry Messenger, and the first printing sold out within a week. Your astronomers at %s2_city have just turned a telescope of their own on the sky.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C4_1</Tag>
+		<English>Keep the first copy of the little book in the observatory library.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C4_2</Tag>
+		<English>Give the astronomer a chair at your university, for life.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C4_3</Tag>
+		<English>Let every citizen look through the telescope, one night each.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q5</Tag>
+		<English>The Stars (5 of 6) - The Expanding Universe[PARAGRAPH:1]When your astronomers know Cosmology, have a city of at least 20 citizens with a Planetarium, a Radio Telescope, an Astronomical Database or a Neutrino Observatory.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q5_FAIL</Tag>
+		<English>The city that carried the saga of the Stars has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q5_NEWS</Tag>
+		<English>The saga of the Stars continues in your quest log: The Expanding Universe.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_STARS_C5_1</Tag>
+		<English>In 1912 Henrietta Swan Leavitt, measuring photographic plates at Harvard, found that a certain kind of pulsing star reveals its true brightness by the rhythm of its pulse, so that it can serve as a measuring rod across space. In 1923 Edwin Hubble found one in the Andromeda nebula and showed that it lay far outside our own galaxy; by 1929 he and others had found that the farther a galaxy is, the faster it moves away. The universe is expanding, and your astronomers at %s2_city have seen it too.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C5_1</Tag>
+		<English>Keep the plate marked VAR! under glass in your observatory.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C5_2</Tag>
+		<English>Give the plate measurers the posts and credit they earned.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C5_3</Tag>
+		<English>Open the planetarium dome to every schoolchild in the land.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q6</Tag>
+		<English>The Stars (6 of 6) - The Eye of Sol[PARAGRAPH:1]When your astronomers know Planet Scanning, have a city of at least 40 citizens with a Deep Sky Survey Nexus, a Cislunar Interferometry Baseline, a Long-Baseline Interferometer, a Deep Space Telescope or an Ephemeris Reconciliation Observatory.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q6_FAIL</Tag>
+		<English>The city that carried the saga of the Stars has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_Q6_NEWS</Tag>
+		<English>The saga of the Stars continues in your quest log: The Eye of Sol.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_STARS_C6_1</Tag>
+		<English>Two telescopes far apart, their signals combined, see as sharply as one telescope as wide as the distance between them. In 2019 astronomers showed the first picture of the shadow of a black hole, made with that trick by a network of radio dishes spread across the Earth. Your astronomers at %s2_city propose to do it on the scale of the Solar System: telescopes on Earth, around the Moon, among the asteroids and out by the ice giants, joined into one eye as wide as the orbits of the planets.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENTTRIGGER_HZ_SA_STARS_C6</Tag>
+		<English>The %s1_civ_adjective astronomers of %s2_city have completed the saga of the Stars: the Eye of Sol opens across the orbits of the planets.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C6_1</Tag>
+		<English>Open the Eye of Sol, and proclaim a golden age of discovery.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C6_2</Tag>
+		<English>Name two great astronomers as its first directors.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_STARS_C6_3</Tag>
+		<English>Show its first picture on every screen of every world.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_FLIGHT_START_1</Tag>
+		<English>Your falconers watch the hawk ride the wind without a beat of its wings, and every child who sees it wants to follow. Every people has stories of those who tried: Daedalus and Icarus on wings of feathers and wax, Wayland the smith, King Bladud of Britain. The stories mostly end badly. The wish to fly has never ended at all.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q1</Tag>
+		<English>Flight (1 of 6) - Kites over the City Walls[PARAGRAPH:1]When your craftsmen know Ancient Machinery, have a city of at least 6 citizens with a Weaver or a silk farm (or the factories that replace them) and at least three more happy than unhappy citizens.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q1_FAIL</Tag>
+		<English>The city that carried the saga of Flight has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_FLIGHT_C1_1</Tag>
+		<English>Chinese writers tell of the philosopher Mozi, who is said to have spent three years building a bird of wood that flew for a day and then broke, and of the carpenter Lu Ban, whose wooden magpie, they say, stayed aloft for three days. Whatever the truth of those stories, kites of silk and bamboo were flying in China more than two thousand years ago, and were later used to send signals and to measure distances. Today the sky over %s2_city is full of them.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C1_1</Tag>
+		<English>Honour the carpenters who build the kites, as Lu Ban is honoured.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C1_2</Tag>
+		<English>Paint the kites with the legends of the city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C1_3</Tag>
+		<English>Hold a kite festival every spring.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q2</Tag>
+		<English>Flight (2 of 6) - The Leap at Cordoba[PARAGRAPH:1]When your engineers know Engineering, have a city of at least 8 citizens with a Glassblower's Workshop (the glassware factories and districts that replace it count too).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q2_FAIL</Tag>
+		<English>The city that carried the saga of Flight has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q2_NEWS</Tag>
+		<English>The saga of Flight continues in your quest log: The Leap at Cordoba.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_FLIGHT_C2_1</Tag>
+		<English>In the ninth century Abbas ibn Firnas, a poet, musician and inventor of Cordoba said to be the first in his land to make glass from stone, decided to fly. The historian al-Maqqari tells how he covered himself in feathers, fixed wings to his body, leapt from a height and glided a long way before he came down hard and hurt his back, having forgotten that birds land on their tails. Today your people at %s2_city gather on the heights to watch a new attempt.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C2_1</Tag>
+		<English>Hang the patched wings in the palace hall, for all to see.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C2_2</Tag>
+		<English>Give the inventor a workshop, and a tail for the next attempt.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C2_3</Tag>
+		<English>Let the whole city laugh, cheer and try again.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q3</Tag>
+		<English>Flight (3 of 6) - The Codex on the Flight of Birds[PARAGRAPH:1]When your engineers know Invention, have a city of at least 10 citizens with an Inventor's Workshop.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q3_FAIL</Tag>
+		<English>The city that carried the saga of Flight has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q3_NEWS</Tag>
+		<English>The saga of Flight continues in your quest log: The Codex on the Flight of Birds.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_FLIGHT_C3_1</Tag>
+		<English>Leonardo da Vinci watched birds all his life. Around 1505 he filled a small notebook with drawings of their wings and notes on how they rise, turn and land on the wind, and on how a machine might copy them; elsewhere he set down his earliest memory, of a kite, the bird, swooping down to his cradle. There is no evidence that he ever flew, but his notes were centuries ahead of their time. Your inventors at %s2_city have been studying birds the same way.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C3_1</Tag>
+		<English>Keep the little notebook in the city library, under lock and key.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C3_2</Tag>
+		<English>Pay the inventor to build his great bird.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C3_3</Tag>
+		<English>Hold a festival of paper birds and kites in the square.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q4</Tag>
+		<English>Flight (4 of 6) - Twelve Seconds[PARAGRAPH:1]When your engineers know Flight, have at least two Airports, Airfields or Military Airbases (their successors count too).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q4_FAIL</Tag>
+		<English>The city that carried the saga of Flight has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q4_NEWS</Tag>
+		<English>The saga of Flight continues in your quest log: Twelve Seconds.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_FLIGHT_C4_1</Tag>
+		<English>Flight came in steps. In 1783 balloons carried the first people into the sky. In 1853 George Cayley's glider carried a man, by tradition his coachman, across a valley in Yorkshire, and in the 1890s Otto Lilienthal made some two thousand glides from hills near Berlin. Then, on 17 December 1903 near Kitty Hawk, Orville Wright stayed aloft for twelve seconds in the powered aeroplane that he and his brother Wilbur had built. Six years later Louis Bleriot flew across the English Channel. Your own airfields are open now.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C4_1</Tag>
+		<English>Give your best designers a contract, and a hangar of their own.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C4_2</Tag>
+		<English>Fill the sky with air shows, and let everyone fly once.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C4_3</Tag>
+		<English>Carry the mail by air, and charge for every letter.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q5</Tag>
+		<English>Flight (5 of 6) - Wings over Mars[PARAGRAPH:1]When your engineers know Planetary Colonization, have a city of at least 25 citizens with a Commercial or Military Spaceport, a Maglev Launcher, a Wireless Space Launch or an Aerospace Complex (or a spaceport or launch site in space).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q5_FAIL</Tag>
+		<English>The city that carried the saga of Flight has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q5_NEWS</Tag>
+		<English>The saga of Flight continues in your quest log: Wings over Mars.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_FLIGHT_C5_1</Tag>
+		<English>On 19 April 2021 a small helicopter called Ingenuity lifted itself three metres into the thin air of Mars, hovered, and landed again forty seconds later: the first powered, controlled flight on another world. Under its solar panel it carried a scrap of muslin from the wing of the Wright brothers' 1903 Flyer. It was meant to fly five times; it flew seventy-two. Your engineers at %s2_city share the same ambition: whatever world your people reach, they mean to fly there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C5_1</Tag>
+		<English>Set a scrap of the Flyer's wing cloth beside your spaceport's controls.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C5_2</Tag>
+		<English>Hire the engineers who taught a machine to fly on its own.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C5_3</Tag>
+		<English>Broadcast every flight live to every home in the land.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q6</Tag>
+		<English>Flight (6 of 6) - Wings over Titan[PARAGRAPH:1]When your engineers know Weightless Flight, have a city of at least 40 citizens with a Hybrid Airship Port, a Stratospheric Spaceport, a Dense-Air Flight Hub, a Titan Airport or Orbital Drone Wing Hangars.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q6_FAIL</Tag>
+		<English>The city that carried the saga of Flight has been lost to us, and the saga ends there.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_Q6_NEWS</Tag>
+		<English>The saga of Flight continues in your quest log: Wings over Titan.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_SA_FLIGHT_C6_1</Tag>
+		<English>On Saturn's moon Titan the air is about four times as dense as at sea level on Earth, and gravity is weaker than on our own Moon. Scientists have long calculated that a person there could fly by flapping wings strapped to the arms, like Icarus, with no sun near enough to melt the wax. Your people at %s2_city have made it real: gliders ride the winds of the outer moons, children learn to fly in the weightless hubs of orbital habitats, and the oldest dream of all has become a sport.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENTTRIGGER_HZ_SA_FLIGHT_C6</Tag>
+		<English>The %s1_civ_adjective flyers of %s2_city have completed the saga of Flight: the Wings of Sol open the skies of every world.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C6_1</Tag>
+		<English>Open the flight halls to every citizen of every world, and celebrate.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C6_2</Tag>
+		<English>Train two great engineers to design the wings of the future.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_SA_FLIGHT_C6_3</Tag>
+		<English>Hold the first games of flight between the worlds.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_FLOOD_TABLET</Tag>
+		<English>The Flood Tablet</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_FLOOD_TABLET_PEDIA</Tag>
+		<English>In 1872 George Smith, a self-taught assistant at the British Museum, was sorting clay fragments brought back from the ruins of Nineveh when he recognized a story. A man warned by a god builds a great boat, saves his family and the animals, and when the waters fall sends out a dove, a swallow and a raven to look for land. It was the eleventh tablet of the Epic of Gilgamesh, copied for the library of King Ashurbanipal more than two and a half thousand years before. The story goes that Smith leapt up and rushed about the room in his excitement. When Nineveh was sacked in 612 BC the palace burned, and the fire hardened many of the clay tablets in its library. About thirty thousand tablets and fragments from it survive.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_FLOOD_TABLET_STRATEGY</Tag>
+		<English>Gives its city lasting research, culture and education, a little contentment and a steady flow of great scientists: a first treasure for an archive that will grow with your civilization.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_BOOK_OF_ALJABR</Tag>
+		<English>The Book of al-Jabr</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_BOOK_OF_ALJABR_PEDIA</Tag>
+		<English>Around 820 the mathematician Muhammad ibn Musa al-Khwarizmi, a scholar at the court of the caliph al-Mamun in Baghdad, wrote a short handbook of calculation by restoring and balancing, in Arabic al-jabr and al-muqabala. It taught, in words rather than symbols, how to solve the practical problems of inheritance, trade and land measurement by moving quantities from one side of an equation to the other and cancelling what was equal on both. Translated into Latin in the twelfth century, the book gave Europe the word algebra. Al-Khwarizmi also wrote the book that spread the Indian numerals, zero among them, through the Arabic-speaking world and on to Europe, where the Latin form of his name became the word algorithm.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_BOOK_OF_ALJABR_STRATEGY</Tag>
+		<English>Raises the research of its city for good and draws great scientists to it, with a little culture and education besides.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_FIRST_EBOOK</Tag>
+		<English>The First Electronic Book</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_FIRST_EBOOK_PEDIA</Tag>
+		<English>In the summer of 1971 Michael Hart, a student at the University of Illinois, was given an account on the university mainframe, with computer time that he reckoned to be worth a fortune. He decided that the greatest value a computer could create was to store and share the books of libraries. On 4 July he typed the text of the United States Declaration of Independence and made it available to the hundred or so people on the network. That file became the first text of Project Gutenberg, the oldest digital library. For many years it grew very slowly: its tenth book was finished only in 1989. Today it offers tens of thousands, free to anyone, each one typed or scanned and checked by volunteers who simply wanted others to be able to read it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_FIRST_EBOOK_STRATEGY</Tag>
+		<English>Raises research and education in its city, gives it one free specialist and draws great scientists.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_LIBRARY_OF_SOL</Tag>
+		<English>The Library of Sol</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_LIBRARY_OF_SOL_PEDIA</Tag>
+		<English>Many great libraries before it were lost: Ashurbanipal's in the fire that took Nineveh, the library of Alexandria by slow neglect over centuries, the House of Wisdom in the fall of Baghdad in 1258. The archivists of the Stellar age drew the obvious lesson. No single building, however strong, can keep a library safe; only copies can. The Library of Sol is therefore everywhere at once: every text, image and record a civilization has made, copied to vaults on the home world, in the habitats of the Lagrange points and among the moons of the outer planets, each copy checking all the others. Above its reading room is a single word: purple, the first word read in 2023 from a scroll of Herculaneum that Vesuvius had burned in AD 79, made legible by computers without the scroll ever being unrolled.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_LIBRARY_OF_SOL_STRATEGY</Tag>
+		<English>The crown of the saga of the Library: research and culture rise in every city of your empire and great people come faster everywhere, while its own city becomes the scholarly capital of the system. It can never be captured: if its city falls, the crown is lost.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_HIPPARCHUS_CATALOGUE</Tag>
+		<English>The Catalogue of Hipparchus</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_HIPPARCHUS_CATALOGUE_PEDIA</Tag>
+		<English>Hipparchus of Nicaea, who worked on Rhodes in the second century BC, is believed to have made the first comprehensive catalogue of the stars in the Greek world, giving the positions of some eight hundred and fifty of them. He also laid the foundations of trigonometry, measured the length of the year with remarkable accuracy and discovered the precession of the equinoxes. For two thousand years his catalogue was known only through later writers, above all Ptolemy. Then in 2022 scholars using multispectral imaging announced that they had found faint traces of it beneath a later Christian text on a reused parchment, probably from St Catherine's Monastery in Sinai: the coordinates of the outermost stars of the Northern Crown, accurate to about a degree. Other scholars have since questioned whether the passage really comes from his catalogue.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_HIPPARCHUS_CATALOGUE_STRATEGY</Tag>
+		<English>Gives its city lasting research and culture, a little education and a steady stream of great scientists.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_STARRY_MESSENGER</Tag>
+		<English>The Starry Messenger</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_STARRY_MESSENGER_PEDIA</Tag>
+		<English>Sidereus Nuncius, the Starry Messenger, is a short book that Galileo Galilei published in Venice in March 1610. In it he described what he had seen through telescopes he had made himself: a Moon with mountains and valleys like the Earth's, a Milky Way made of countless faint stars, and four small bodies circling Jupiter, which he named the Medicean Stars in honour of the family he hoped would employ him. Within months he was court mathematician and philosopher to the Grand Duke of Tuscany. The five hundred and fifty copies of the first printing sold out within a week, and the argument about the place of the Earth in the heavens was never the same again.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_STARRY_MESSENGER_STRATEGY</Tag>
+		<English>Boosts research and culture in its city and draws great scientists, and visitors come from far away to see the first copy.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_ANDROMEDA_PLATE</Tag>
+		<English>The Andromeda Plate</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_ANDROMEDA_PLATE_PEDIA</Tag>
+		<English>On the night of 5 October 1923 Edwin Hubble exposed a glass photographic plate of the Andromeda nebula with the 100-inch telescope at Mount Wilson, then the largest in the world. Comparing it with older plates, he realized that one faint point he had marked N, for nova, was in fact a Cepheid, a star whose brightness rises and falls in a steady rhythm. Thanks to Henrietta Swan Leavitt's work on such stars, its rhythm told him how bright it really was, and so how far away: much too far to belong to our own galaxy. He crossed out the N and wrote VAR! beside it. The plate that proved Andromeda to be a galaxy of its own is kept at the Carnegie Observatories in Pasadena.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_ANDROMEDA_PLATE_STRATEGY</Tag>
+		<English>Raises research in its city, gives it a free scientist and makes great people appear there faster.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_EYE_OF_SOL</Tag>
+		<English>The Eye of Sol</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_EYE_OF_SOL_PEDIA</Tag>
+		<English>Astronomers have long known that the sharpness of a telescope depends on its width, and in the twentieth century they learned to combine several telescopes far apart so that they act as one telescope as wide as the distance between them. With radio dishes spread across the Earth they photographed the shadow of a black hole, a picture first shown in 2019. The Eye of Sol takes the idea as far as the Solar System allows: hundreds of instruments on the home world, in lunar orbit, among the asteroids and beyond the ice giants, their signals combined into a single eye billions of kilometres wide. It can make out the continents of planets around other stars, and its keepers like to say that it has never once been switched off.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_EYE_OF_SOL_STRATEGY</Tag>
+		<English>The crown of the saga of the Stars: great people of every kind appear faster in all your cities, and its own city becomes a powerhouse of research that sees far across the land. It can never be captured: if its city falls, the crown is lost.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_WINGS_OF_IBN_FIRNAS</Tag>
+		<English>The Wings of Ibn Firnas</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_WINGS_OF_IBN_FIRNAS_PEDIA</Tag>
+		<English>Abbas ibn Firnas, who was born in Ronda about 810 and died in Cordoba in 887, was a poet, musician, astronomer and inventor at the court of the Umayyad emirs. He is credited with a way of making glass from stone, with an instrument of rings for showing the movements of the heavens, and with a room in his house where visitors saw an artificial sky of stars and clouds, with thunder and lightning. His most famous exploit is first told in an eleventh-century chronicle of Cordoba; the historian al-Maqqari, writing in the seventeenth century from older sources, gives the best-known version: dressed in feathers and wearing wings, Ibn Firnas leapt from a height, flew some distance and landed badly, having forgotten to give himself a tail. A bridge in Cordoba and a crater on the Moon now bear his name.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_WINGS_OF_IBN_FIRNAS_STRATEGY</Tag>
+		<English>Brings great engineers to its city and gives it culture and contentment, and travellers come to see the wings.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_CODEX_ON_FLIGHT</Tag>
+		<English>The Codex on the Flight of Birds</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_CODEX_ON_FLIGHT_PEDIA</Tag>
+		<English>The Codex on the Flight of Birds is a small notebook of eighteen sheets that Leonardo da Vinci filled in Florence around 1505. In his mirror writing he studied how birds balance, how they rise without beating their wings and how they use the wind to turn and to land, and how the weight of a flying machine would have to be placed to keep it steady. He wrote that the great bird would take its first flight from the back of the great swan, Monte Ceceri above Florence, and fill the universe with amazement. No reliable record shows that the flight ever took place. Stolen and broken up in the nineteenth century, the notebook was made whole again after 1920 and is kept today in the Royal Library of Turin.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_CODEX_ON_FLIGHT_STRATEGY</Tag>
+		<English>Makes great people of every kind appear faster in its city and adds culture and education: a home for inventors.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_FLYER_WING_CLOTH</Tag>
+		<English>The Flyer's Wing Cloth</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_FLYER_WING_CLOTH_PEDIA</Tag>
+		<English>The aeroplane that Orville and Wilbur Wright flew at Kitty Hawk on 17 December 1903 was covered in unbleached muslin. When Orville Wright re-covered the Flyer for exhibition, the Wright family kept pieces of its original fabric, and some of them have travelled very far. In 1969 Neil Armstrong carried a piece of the wing cloth and a sliver of a propeller to the Moon. In 2021 a scrap no bigger than a postage stamp, fixed under the solar panel of Ingenuity, flew on Mars with the little helicopter that made the first powered flight there, from an airfield its team named Wright Brothers Field. The cloth that first carried Orville Wright above a beach for twelve seconds has now been to two other worlds.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_FLYER_WING_CLOTH_STRATEGY</Tag>
+		<English>Gives its city more production, an extra trade route and a steady stream of great engineers.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_WINGS_OF_SOL</Tag>
+		<English>The Wings of Sol</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_WINGS_OF_SOL_PEDIA</Tag>
+		<English>On Titan, where the air is dense and gravity is weak, people can fly on wings strapped to their arms; in the spinning habitats of the Lagrange points they can fly in the weightless hub with no wings at all. The Wings of Sol began as a club of flyers who wanted to try every kind of flight the Solar System offers, and became the greatest institution of flight in history: academies, races and airways linking the skies of every inhabited world. Its great hall is painted with every attempt to fly that history remembers, from the kites of ancient China and the leap of Ibn Firnas to the little helicopter on Mars, and every new flyer touches a replica of the Wright brothers' wing before a first flight.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_WINGS_OF_SOL_STRATEGY</Tag>
+		<English>The crown of the saga of Flight: more trade routes and contentment in every city of your empire, and its own city becomes a great hub of travel, trade and great engineers. It can never be captured: if its city falls, the crown is lost.</English>
+	</TEXT>
+</Civ4GameText>

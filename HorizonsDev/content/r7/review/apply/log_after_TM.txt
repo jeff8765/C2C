@@ -1,0 +1,9 @@
+===== TM
+-- verify rc=0
+   batch TM: 10 technologies, 20 buildings (REG 13, WW 6, NW 1), 4 re-homes, 11 great-person names
+   verify_tm: 0 problems
+-- validate rc=0
+   new buildings: 20 (WW 6, NW 1, regular 13); events: 0; triggers: 0; text keys: 100
+   other staged batches read for cross-batch references: 77 (2802 Types, 6958 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

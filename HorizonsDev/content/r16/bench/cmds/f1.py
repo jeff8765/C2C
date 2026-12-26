@@ -1,0 +1,6 @@
+GC.getGame().setAIAutoPlay(0, 0)
+cap = capital()
+cap.changeHasBuilding(iC, True)
+r = HzSunward._peek()
+say("F1: Coordinator set at turn %d after seeding (sd %s n %d); active %s; Keystone %d" % (GC.getGame().getGameTurn(), r["sd"], r["n"], cap.isActiveBuilding(iC), GC.getTeam(0).getBuildingCount(T("BUILDING_HZ_SW_KEYSTONE"))))
+autoplay(8)

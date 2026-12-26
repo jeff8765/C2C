@@ -1,0 +1,17 @@
+interpreter: Python 2.4.1
+PASS  import HzSunwardData from the sandbox game (Python/Contrib/HzSunwardData.py)
+PASS  import HzSunward from the sandbox game (Python/Contrib/HzSunward.py)
+PASS  import HzSunwardScreen from the sandbox game (Python/Contrib/HzSunwardScreen.py)
+PASS  HzSunwardData.pyc: none left behind by this run
+PASS  HzSunward.pyc: none left behind by this run
+PASS  HzSunwardScreen.pyc: none left behind by this run
+PASS  HzSunward.py installed = staging/SW copy (71044 bytes)
+PASS  HzSunwardData.py installed = staging/SW copy (11002 bytes)
+PASS  HzSunwardScreen.py installed = staging/SU copy (28334 bytes)
+PASS  CvRandomEventInterface.py holds the sunward fence once
+PASS  CvRandomEventInterface.py (with the sunward block) compiles under Python 2.4
+PASS  init.xml loads HzSunward once
+PASS  round 15 untouched: the voyages fence still once in CvRandomEventInterface.py and in init.xml
+PASS  the sunward block comes after the voyages block in both files
+RESULT: 14 checks, 0 failed
+--- stderr while importing (first 20 lines) ---

@@ -1,0 +1,16 @@
+rebuilt15-rc1 recipe (2026-12-01, r12-eng): rebuilt14 + apply_patches15perf.py (P0-P9, PY) + apply_patches15earth.py (E1-E8)
++ apply_patches15earthai.py (A1-A3)
+base: C:\Users\jeffr\HorizonsStore\engine\c2cbuild14\Sources (read-only rebuilt14 source)
+then, in this order: python content/r12/engine/apply_patches15perf.py --src=<copy>/Sources
+                     python content/r12/engine/apply_patches15earth.py --src=<copy>/Sources
+                     python content/r12/engine/apply_patches15earthai.py --src=<copy>/Sources      (scripts/ holds the copies used)
+proof: fresh copy of c2cbuild14\Sources + the three scripts = c2cbuild15\Sources at build time: 857 files, 0 differing
+       (38 files changed against rebuilt14, +2038 / -38 lines)
+build: bash build15.sh 15rc1 in C:\Users\jeffr\HorizonsStore\engine\c2cbuild15, 20:30-21:38, exit=0. The first try (20:27,
+       build15rc1_try1_FinalRelease.log) failed in CvGame.cpp 1510: a boost::bind of CvPlot::setPlotType could not take a 4th
+       parameter; fixed in the earth SCRIPT (E1 keeps units through a static counter), the tree re-made from c2cbuild14 + the
+       three scripts. Warnings as rebuilt14 (C4244 CvPlayer.cpp, LNK4089).
+interface: engine\pecompare.py vs rebuilt14 -> "compatible at the interface level"
+content: needs the schema lines of ENGINE_BUILD_R15.md section 3 before any XML uses PlotTypeChange / iRiverChannel;
+         without the new tags the live XML takes the old paths (asset checksum unchanged - to be confirmed in the game).
+result: sha1.txt. NOT installed.

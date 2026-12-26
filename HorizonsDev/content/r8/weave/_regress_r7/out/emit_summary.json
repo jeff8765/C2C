@@ -1,0 +1,136 @@
+{
+ "generated": "2026-11-15 08:44",
+ "cost_factor": 1.0,
+ "n_techs": 141,
+ "plan_sha256": "7ca67b88e496f487dc1ed7a68cc4d695ddc8ffdbb286a672be9ebbb90fdb8721",
+ "core_source": "Assets\\XML\\Technologies\\CIV4TechInfos.xml.pre-horizons.bak",
+ "core_source_sha256": "0096880770744476648752d4abbb0894ae5b68b78ebfdee05877bdf1a14a98b3",
+ "n_existing_moved": 681,
+ "n_existing_lists_changed": 151,
+ "staging": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Sword\\Beyond the Sword\\Mods\\Caveman2Cosmos\\HorizonsDev\\staging",
+ "author_tables": {
+  "TL": "TL\\techs_TL.tsv",
+  "TH": "TH\\techs_TH.tsv",
+  "TN": "TN\\techs_TN.tsv",
+  "TC": "TC\\techs_TC.tsv",
+  "TK": "TK\\techs_TK.tsv",
+  "TQ": "TQ\\techs_TQ.tsv",
+  "TM": "TM\\techs_TM.tsv",
+  "TS": "TS\\techs_TS.tsv",
+  "TJ": "TJ\\techs_TJ.tsv",
+  "TP": "TP\\techs_TP.tsv",
+  "TA": "TA\\techs_TA.tsv",
+  "TF": "TF\\techs_TF.tsv",
+  "TG": "TG\\techs_TG.tsv",
+  "TW": "TW\\techs_TW.tsv",
+  "TU": "TU\\techs_TU.tsv",
+  "TB": "TB\\techs_TB.tsv",
+  "TE": "TE\\techs_TE.tsv",
+  "TO": "TO\\techs_TO.tsv",
+  "TD": "TD\\techs_TD.tsv"
+ },
+ "techs_on_default_author_data": {},
+ "n_on_defaults": 0,
+ "rejected": [],
+ "warnings": [],
+ "effects_written": {
+  "TECH_HZ_SPINNING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_SYNTHETIC_FIBERS": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_SUGAR_REFINING": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_COLD_CHAIN": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_ABACUS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_POSITIONAL_NOTATION": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_WAYFINDING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_SATELLITE_NAVIGATION": [
+   "iWorkerSpeedModifier:10"
+  ],
+  "TECH_HZ_MARINE_CHRONOMETER": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_OUTRIGGER_CANOES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_CONTAINERIZATION": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_VACCINATION": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_GERM_THEORY": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_TREATIES": [
+   "iGlobalForeignTradeModifier:5"
+  ],
+  "TECH_HZ_LAW_OF_NATIONS": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_HUMAN_RIGHTS": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_CARAVAN_TRADE": [
+   "iTradeRoutes:1"
+  ],
+  "TECH_HZ_BILLS_OF_EXCHANGE": [
+   "iGlobalForeignTradeModifier:5"
+  ],
+  "TECH_HZ_BRICKMAKING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_CANAL_LOCKS": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_HORSE_COLLAR": [
+   "iWorkerSpeedModifier:10"
+  ],
+  "TECH_HZ_GREEN_REVOLUTION": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_CHARCOAL_BURNING": [
+   "iFeatureProductionModifier:10"
+  ],
+  "TECH_HZ_SIGNALING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_TOKENS_AND_SEALS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_SCRIBAL_SCHOOLS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_ACADEMIES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_PHYSIC_GARDENS": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_LAUNCH_LOOPS": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_PLANETARY_SUNSHADES": [
+   "iHealth:1"
+  ]
+ },
+ "placeholder_keys": 0,
+ "staged_tech_text_keys": 564,
+ "files": {
+  "Horizons_TX_CIV4TechInfos.xml": "5b0d9c2c2008be874e4fe80d6d8333bda2acd7084060ff154c65b4001a93c076",
+  "core_patch_techs.json": "b448b6a2d0da3800bbb4320f9c9f123f3c396e1c301f91aa1f4ca02b14e160d7",
+  "apply_core_patch_techs.py": "4e1a919feac8a85629e39fc14845dbc22962edfc4c18391df24e7c4072225b31",
+  "Horizons_TX_placeholder_CIV4GameText.xml": "c04d9567700bcca770d5f6d8d29e19bfba9a0baa8192c6c87d32ac6afcb6aba0"
+ }
+}

@@ -1,0 +1,7 @@
+code	act	kind	status	note
+DT	I	core	planned	HzDeepTime.py + HzDeepTimeData.py + HzDeepTimeRules.py (authored in staging/DM, decision 19); XML: TERRAIN_HZ_SHELF + its terrain art define, the markers, the question and pulse triggers, texts; core patches by tools/apply_core_patch_dt.py (init.xml events line, CvRandomEventInterface wrappers, the World tab of HzHistory.py); shipped with EVERY act
+DM	I	map	planned	mapfix/v4/C2C_Sol.py alone (World age option, glacial pass; decision 19); needs DT; install puts v4 live, remove puts the map before it back (= mapfix/v3)
+FD	I	xml	planned	Act I stories and Ice Age wonders; every item gated on BUILDING_HZ_MARK_ICE_AGE
+DX	I	guide	planned	guide pages (tools agent): tools/gen_dx.py writes two Concepts pages + 8 hints from DT / FD / YA; companion of Acts I AND II (gathered with either - integrate.r13_wanted); needs DT
+YA	II	xml	planned	Act II stories and epoch builds; buildables at column 35 or later, gated by an epoch marker (EPOCH_ or SEEN_)
+NC	III	xml	planned	Act III (reserved, specified after Acts I and II run in the game)

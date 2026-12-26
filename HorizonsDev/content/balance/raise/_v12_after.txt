@@ -1,0 +1,61 @@
+== part A: the validator stack (hz_validate + rounds 7-10) with the round-11 rules
+
+== XML\GameText\Modules\Horizons\Horizons_KB_CIV4GameText.xml
+  WARN  [TXT_KEY_BUILDING_HZ_MARK_LEVELLED_2_PEDIA] R11-WORDS building pedia has 79 words; PRIMER 5 wants 90-160
+
+---- summary ----
+files: 2  (BuildingInfo x1, TEXT x1)
+new buildings: 47 (WW 24, NW 6, regular 17); events: 0; triggers: 0; text keys: 188
+other staged batches read for cross-batch references: 283 (22 Types, 21218 text keys)
+round 11: judged against the installed game (R11-BASE, hz_refs_r11_installed.json); 22 round-11 technologies (TECH_PLAN_R11.tsv); batches KB; cut-off live column 26; 37 rules (validate_r11.py --rules)
+R11-CUT exemption X2 BUILDING_HZ_MARK_CHANNELS_3 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_CHANNELS_6 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_CANAL_2 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_CANAL_4 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_RECLAIMED_3 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_RECLAIMED_6 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_RESERVOIR_1 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_RESERVOIR_2 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_LEVELLED_2 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_EMPIRE_CHANNELS_12 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_EMPIRE_CHANNELS_30 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_EMPIRE_CANAL_4 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_EMPIRE_CANAL_10 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_EMPIRE_RECLAIMED_8 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_EMPIRE_RECLAIMED_20 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_EMPIRE_RESERVOIR_3 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+R11-CUT exemption X2 BUILDING_HZ_MARK_EMPIRE_RESERVOIR_8 (Horizons_KB_CIV4BuildingInfos.xml): iCost -1: event-only building
+round 11 note: R11-REINST 235 Types / text keys are defined by the INSTALLED copy of the same file (this batch as installed) - not counted as clashes
+round 11 note: TECH_HZ_EARTHEN_DAMS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DIVERSION_WEIRS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DIKES_AND_SLUICES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_FLASH_LOCKS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_WINDMILL_DRAINAGE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_RIVER_HYDRAULICS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_RIVER_REGULATION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_STEAM_DREDGING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SHIP_CANALS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PERENNIAL_IRRIGATION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SOIL_MECHANICS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_RIVER_BASIN_PLANNING of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_DESERT_RECLAMATION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_BUILDING_WITH_NATURE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_COMPARATIVE_PLANETOLOGY of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ALBEDO_MODIFICATION of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_PLANETARY_QUARANTINE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SUPER_GREENHOUSE_GASES of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SOLID_STATE_GREENHOUSE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_SOIL_GENESIS of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ARTIFICIAL_LUNAR_ATMOSPHERE of the round-11 plan is already a technology of the installed game
+round 11 note: TECH_HZ_ATMOSPHERIC_FREEZE_OUT of the round-11 plan is already a technology of the installed game
+round 11 note: the installed Horizons module is newer than hz_refs_r11_installed.json: run python tools\build_refs_r11.py
+round 11 note: the installed Horizons module is newer than hz_refs_r9_installed.json: run python build_refs_r9.py
+part A: ERRORS 0, WARNINGS 1
+
+== part B: no improvements or builds staged - tools/validate_r10_layers.py not needed
+
+== part C: no improvements or art defines staged - R11-ART, R12-ART and the KFM rule not needed
+
+== R10-N1: 0 great-person names in the given batches, ERRORS 0
+ERRORS: 0  WARNINGS: 1
+round 12 note: R12-MARK 17 marker buildings without a technology (granted by HzWorldwright.py) not counted

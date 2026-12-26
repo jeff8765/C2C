@@ -1,0 +1,11 @@
+id	kind	subject	fallback_now	brief
+C4	model	Navigation Buoy (complementary improvement, home CW, group C; 10 x 10, 16 high)	Art/Structures/buildings/Lighthouse/Lighthouse.nif at 0.3	NEW C4 red can buoy with a topmark and a bell cage
+hz_impr_navigation_buoy	button	Navigation Buoy (improvement and build button)	Art/Interface/Buttons/builds/Tower.dds	paint: Navigation Buoy
+-	model	Fish Haven (live model kept, plan section 7)	Art/terrain/features/coral/coral.nif at 0.25	LIVE Art/terrain/features/coral/coral.nif at scale 0.25 (the Coral Reef feature uses 0.45) + NEW marker stake in the same production
+hz_impr_artificial_reef	button	Fish Haven (improvement and build button)	Art/Interface/Buttons/Horizons/hz_impr_kelp_farm.dds	paint: Fish Haven
+LIVE	model	Offshore Wind Farm (complementary improvement, home NE, group -)	DELIVERED: Art/Terrain/Horizons/hz_impr_offshore_turbine/hz_impr_offshore_turbine.nif (+ .dds) from art3d\out\r10\hz_impr_offshore_turbine	LIVE Art/Structures/Improvements/WindMill/windmill_mod.nif at scale 1.0 (the Sea Mill uses 0.75)
+hz_impr_offshore_wind_farm	button	Offshore Wind Farm (improvement and build button)	Art/Interface/Buttons/Builds/BuildWindgenerator.dds	paint: Offshore Wind Farm
+C5	model	Floating Solar (complementary improvement, home BAND, group C; 3 rafts of 50 x 36, 5 high)	Art/Structures/Improvements/Solar/soltown.nif at 0.8	NEW C5 panel rafts on pontoons with a walkway, 3 band pieces
+hz_impr_floating_solar	button	Floating Solar (improvement and build button)	Art/electricity/Art/solarvoltplant.dds	paint: Floating Solar
+C6	model	Wave-Energy Converter (complementary improvement, home BAND, group C; 3 tubes of 60 x 6, 4 high)	Art/Structures/Improvements/Tidal Harness/Tidal.nif at 0.6	NEW C6 three red hinged tube "snakes" lying head to the swell
+hz_impr_wave_converter	button	Wave-Energy Converter (improvement and build button)	Art/Interface/Buttons/Builds/Tidal_Harness.dds	paint: Wave-Energy Converter

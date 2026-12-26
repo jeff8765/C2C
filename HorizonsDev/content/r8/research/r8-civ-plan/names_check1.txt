@@ -1,0 +1,107 @@
+﻿free  CIVIC_HZ_SELF_PRESERVATION  "Self-Preservation"
+  near 0.87 contains promotionline  PROMOTIONLINE_SELFPRESERVATION                 "Self Preservation Promotion Line"  (live core)
+  near 0.81 similar  tech           TECH_FOOD_PRESERVATION                         "Food Preservation"  (live core)
+free  CIVIC_HZ_ANCESTRAL_GLORY  "Ancestral Glory"
+free  CIVIC_HZ_ETERNAL_CITY  "Eternal City"
+  near 0.84 similar  gamespeed      GAMESPEED_ETERNITY                             "Eternity"  (live core)
+  near 0.81 inside   improvement    IMPROVEMENT_CITY                               "City"  (live core [dead gated:TECH_DUMMY])
+  near 0.81 inside   unit           UNIT_ERNA                                      "Erna"  (live module:Cultures)
+free  CIVIC_HZ_HOLY_MISSION  "Holy Mission"
+free  CIVIC_HZ_MERCANTILE_AMBITION  "Mercantile Ambition"
+free  CIVIC_HZ_MANIFEST_DESTINY  "Manifest Destiny"
+  near 0.78 inside   greatperson-name TXT_KEY_GREAT_PERSON_MANI                      "Mani"  (live core)
+  near 0.78 inside   bonus          BONUS_MANI                                     "Mani"  (live module:Cultures)
+  near 0.78 inside   worldsize      WORLDSIZE_TINY                                 "Tiny"  (live core)
+free  CIVIC_HZ_WORKSHOP_OF_THE_WORLD  "Workshop of the World"
+  near 0.83 inside   improvement    IMPROVEMENT_WORKSHOP                           "Workshop"  (live core)
+free  CIVIC_HZ_SUPERPOWER_RIVALRY  "Superpower Rivalry"
+  near 0.79 inside   civicoption    CIVICOPTION_POWER                              "Power"  (live core)
+free  CIVIC_HZ_HIGH_FRONTIER  "The High Frontier"
+  near 0.80 inside   sealevel       SEALEVEL_HIGH                                  "High"  (live core)
+free  CIVIC_HZ_HARVEST_OF_THE_SUN  "Harvest of the Sun"
+free  CIVIC_HZ_BEYOND_THE_CRADLE  "Beyond the Cradle"
+free  CIVIC_HZ_BIOPHILIA  "Biophilia"
+free  CIVIC_HZ_PERPETUAL_PEACE  "Perpetual Peace"
+free  CIVIC_HZ_MEMORY_OF_THE_WORLD  "Memory of the World"
+free  CIVIC_HZ_FUTARCHY  "Futarchy"
+  near 0.87 contains building       BUILDING_FUTARCHY_MARKET                       "Futarchy Market"  (live core)
+  near 0.85 inside   tech           TECH_HZ_THE_ARCH                               "The Arch"  (live module:Horizons TX)
+free  CIVIC_HZ_DEMARCHY  "Demarchy"
+  near 0.89 inside   promotion      PROMOTION_MARCH                                "March"  (live core)
+  near 0.89 inside   month          MONTH_MARCH                                    "March"  (live core)
+  near 0.85 inside   tech           TECH_HZ_THE_ARCH                               "The Arch"  (live module:Horizons TX)
+free  CIVIC_HZ_OPEN_GOVERNMENT  "Open Government"
+  near 0.91 inside   civicoption    CIVICOPTION_GOVERNMENT                         "Government"  (live core)
+  near 0.88 similar  tech           TECH_HZ_E_GOVERNMENT                           "E-Government"  (plan tech draft CD)
+free  CIVIC_HZ_POLYCENTRIC_GOVERNANCE  "Polycentric Governance"
+  near 0.76 inside   unit           UNIT_ERNA                                      "Erna"  (live module:Cultures)
+free  CIVIC_HZ_TRUSTEES_OF_POSTERITY  "Trustees of Posterity"
+free  CIVIC_HZ_FRANCHISE_OF_MINDS  "Franchise of Minds"
+CLASH CIVIC_HZ_MILITARY_INDUSTRIAL_COMPLEX  "Military-Industrial Complex"
+  EXACT     building       BUILDING_MILITARY_INDUSTRIAL_COMPLEX           "Military Industrial Complex"  (live core)
+  near 0.82 inside   era            C2C_ERA_INDUSTRIAL                             "Industrial"  (live core)
+  near 0.80 inside   advisor        ADVISOR_MILITARY                               "Military"  (live core)
+  near 0.80 inside   civicoption    CIVICOPTION_MILITARY                           "Military"  (live core)
+  near 0.76 inside   bonus          BONUS_INDUS                                    "Indus"  (live module:Cultures)
+free  CIVIC_HZ_HUMAN_CONTROL  "Meaningful Human Control"
+free  CIVIC_HZ_INTERFAITH_DIALOGUE  "Interfaith Dialogue"
+free  CIVIC_HZ_ECOTHEOLOGY  "Ecotheology"
+  near 0.92 inside   tech           TECH_THEOLOGY                                  "Theology"  (live core)
+free  CIVIC_HZ_MORPHOLOGICAL_FREEDOM  "Morphological Freedom"
+free  CIVIC_HZ_PLURAL_PERSONHOOD  "Plural Personhood"
+free  CIVIC_HZ_RESTORATIVE_JUSTICE  "Restorative Justice"
+  near 0.82 inside   civicoption    CIVICOPTION_HZ_JUSTICE                         "Justice"  (live module:Horizons TV)
+free  CIVIC_HZ_COGNITIVE_LIBERTY  "Cognitive Liberty"
+free  CIVIC_HZ_PEER_PRODUCTION  "Peer Production"
+  near 0.91 inside   yield          YIELD_PRODUCTION                               "Production"  (live core)
+  near 0.91 inside   concept-basic  CONCEPT_PRODUCTION                             "Production"  (live core)
+free  CIVIC_HZ_ASTEROID_HOMESTEADING  "Asteroid Homesteading"
+free  CIVIC_HZ_NATIONAL_INSURANCE  "National Insurance"
+  near 0.86 inside   tech           TECH_INSURANCE                                 "Insurance"  (live core)
+free  CIVIC_HZ_LONGEVITY_DIVIDEND  "Longevity Dividend"
+  near 0.86 inside   project        PROJECT_LONGEVITY                              "Longevity"  (live core)
+  near 0.77 inside   gamespeed      GAMESPEED_LONG                                 "Long"  (live core)
+free  CIVIC_HZ_CLEARING_UNION  "Clearing Union"
+free  CIVIC_HZ_WATER_STANDARD  "Water Standard"
+  near 0.88 inside   worldsize      WORLDSIZE_STANDARD                             "Standard"  (live core)
+free  CIVIC_HZ_COLLECTIVE_BARGAINING  "Collective Bargaining"
+free  CIVIC_HZ_RIGHT_TO_DISCONNECT  "Right to Disconnect"
+free  CIVIC_HZ_MASS_HIGHER_EDUCATION  "Mass Higher Education"
+  near 0.84 inside   civicoption    CIVICOPTION_EDUCATION                          "Education"  (live core)
+  near 0.84 inside   tech           TECH_EDUCATION                                 "Education"  (live core)
+  near 0.84 inside   property       PROPERTY_EDUCATION                             "Education"  (live core)
+  near 0.76 inside   sealevel       SEALEVEL_HIGH                                  "High"  (live core)
+  near 0.76 inside   unit           UNIT_ASSYRIAN_REDU                             "Redu"  (live module:Cultures)
+free  CIVIC_HZ_LIFELONG_LEARNING  "Lifelong Learning"
+  near 0.89 contains building       BUILDING_HZ_LIFELONG_LEARNING                  "Lifelong Learning Endowment"  (live module:Horizons FW)
+  near 0.77 inside   gamespeed      GAMESPEED_LONG                                 "Long"  (live core)
+free  CIVIC_HZ_LANGUAGE_ACADEMIES  "Language Academies"
+  near 0.86 inside   tech           TECH_HZ_ACADEMIES                              "Academies"  (live module:Horizons TX)
+  near 0.84 inside   civicoption    CIVICOPTION_LANGUAGE                           "Language"  (live core)
+  near 0.84 inside   tech           TECH_LANGUAGE                                  "Language"  (live core)
+free  CIVIC_HZ_PLAIN_LANGUAGE  "Plain Language"
+  near 0.88 inside   civicoption    CIVICOPTION_LANGUAGE                           "Language"  (live core)
+  near 0.88 inside   tech           TECH_LANGUAGE                                  "Language"  (live core)
+free  CIVIC_HZ_CLIMATE_PASSPORT  "Climate Passport"
+  near 0.78 inside   building       BUILDING_PORT                                  "Port"  (live core)
+free  CIVIC_HZ_UPLOAD_CITIZENSHIP  "Upload Citizenship"
+  near 0.89 inside   tech           TECH_HZ_CITIZENSHIP                            "Citizenship"  (live module:Horizons TX)
+  near 0.82 inside   specialist     SPECIALIST_CITIZEN                             "Citizen"  (live core)
+  near 0.77 inside   command        COMMAND_LOAD                                   "Load"  (live core)
+free  CIVIC_HZ_LATIFUNDIA  "Latifundia"
+free  CIVIC_HZ_BIOREGENERATIVE_FARMING  "Bioregenerative Farming"
+  near 0.75 inside   improvement    IMPROVEMENT_FARM                               "Farm"  (live core)
+  near 0.75 inside   bonus          BONUS_MING                                     "Ming"  (live module:Cultures)
+free  CIVIC_HZ_DEBRIS_MITIGATION  "Debris Mitigation"
+free  CIVIC_HZ_PLANETARY_PROTECTION  "Planetary Protection"
+free  CIVIC_HZ_PLANETARY_DEFENSE_COALITION  "Planetary Defense Coalition"
+  near 0.83 similar  building       BUILDING_PLANETARY_DEFENSE_COMMAND             "Planetary Defense Command"  (live module:FutureBuildings)
+  near 0.75 inside   bonus          BONUS_COAL                                     "Coal"  (live core)
+free  CIVIC_HZ_SOL_COMMONS  "Sol Commons"
+free  CIVICOPTION_HZ_PURPOSE  "Purpose"
+  reserved  civicoption    CIVICOPTION_HZ_PURPOSE                         "Purpose"  (plan fixed (guide 1.3/5.2) VP)
+free  CIVIC_HZ_ENDURANCE  "Endurance"
+free  CIVIC_HZ_KEEPERS_OF_MEMORY  "Keepers of Memory"
+free  CIVIC_HZ_GREAT_POWER_RIVALRY  "Great-Power Rivalry"
+  near 0.79 inside   event          EVENT_HERO_SPAWN_1                             "Great!"  (live core)
+  near 0.79 inside   civicoption    CIVICOPTION_POWER                              "Power"  (live core)

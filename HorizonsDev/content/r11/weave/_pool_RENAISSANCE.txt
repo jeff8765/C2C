@@ -1,0 +1,127 @@
+era RENAISSANCE columns 60-79, round-11 columns [74, 75, 76, 77, 78, 79]
+free clean cells: 64:1 67:3,19 68:1,7,17,19 69:19 72:3 73:3,5,13,15 74:1,3,5,7,11,13,15,17,19 75:1,3,5,7,11,13,15,17,19 76:1,3,5,7,11,13,15,17,19 77:1,3,5,7,11,13,15,17,19 78:1,3,5,7,11,13,15,17,19 79:1,3,5,7,11,13,15,17,19
+-- sources (x y name type) within 8 of x=74
+   66  1 Cavalry Tactics                    TECH_CAVALRY_TACTICS
+   66  3 Naval Tactics                      TECH_NAVAL_TACTICS
+   66  7 Pendulum Clock                     TECH_HZ_PENDULUM_CLOCK (r7)
+   66  9 Social Contract                    TECH_SOCIAL_CONTRACT
+   66 11 Scientific Method                  TECH_SCIENTIFIC_METHOD
+   66 13 Patent Rights                      TECH_PATENT_RIGHTS
+   66 15 Stock Brokering                    TECH_STOCK_BROKERING
+   66 17 Canal Locks                        TECH_HZ_CANAL_LOCKS (r7)
+   66 19 Silviculture                       TECH_HZ_SILVICULTURE (r8)
+   67  1 Horse Racing                       TECH_HZ_HORSE_RACING (r8)
+   67  7 Probability                        TECH_HZ_PROBABILITY (r7)
+   67  9 Law of Nations                     TECH_HZ_LAW_OF_NATIONS (r7)
+   67 13 Logarithms                         TECH_HZ_LOGARITHMS (r7)
+   67 15 Scientific Societies               TECH_HZ_SCIENTIFIC_SOCIETIES (r7)
+   67 17 Central Banking                    TECH_HZ_CENTRAL_BANKING (r7)
+   68  5 Explosives                         TECH_EXPLOSIVES
+   68  9 Enlightenment                      TECH_ENLIGHTENMENT
+   68 11 Chemistry                          TECH_CHEMISTRY
+   68 13 Calculus                           TECH_CALCULUS
+   68 15 Microbiology                       TECH_MICROBIOLOGY
+   69  1 Mine Warfare                       TECH_MINE_WARFARE
+   69  3 Neurology                          TECH_HZ_NEUROLOGY (r8)
+   69  5 Biology                            TECH_BIOLOGY
+   69  7 Encyclopedism                      TECH_HZ_ENCYCLOPEDISM (r7)
+   69  9 Liberalism                         TECH_LIBERALISM
+   69 11 Geology                            TECH_GEOLOGY
+   69 13 Physics                            TECH_PHYSICS
+   69 15 Heavy Chemicals                    TECH_HZ_HEAVY_CHEMICALS (r8)
+   69 17 Lithography                        TECH_HZ_LITHOGRAPHY (r8)
+   70  1 Elixirs and Tonics                 TECH_ELIXIRS_AND_TONICS
+   70  3 Zoology                            TECH_ZOOLOGY
+   70  5 Botany                             TECH_BOTANY
+   70  7 Economics                          TECH_ECONOMICS
+   70  9 Constitution                       TECH_CONSTITUTION
+   70 11 Archeology                         TECH_ARCHEOLOGY
+   70 13 Atmospheric Engine                 TECH_HZ_ATMOSPHERIC_ENGINE (r7)
+   70 15 Rifling                            TECH_RIFLING
+   70 17 Sextant                            TECH_SEXTANT
+   70 19 Marine Chronometer                 TECH_HZ_MARINE_CHRONOMETER (r7)
+   71  1 Selective Breeding                 TECH_HZ_SELECTIVE_BREEDING (r7)
+   71  3 Paleontology                       TECH_PALEONTOLOGY
+   71  5 Water Closets                      TECH_HZ_WATER_CLOSETS (r8)
+   71  7 Replaceable Parts                  TECH_REPLACEABLE_PARTS
+   71  9 Nationalism                        TECH_NATIONALISM
+   71 11 Coke Smelting                      TECH_HZ_COKE_SMELTING (r7)
+   71 13 Hot Air Balloon                    TECH_HOT_AIR_BALLOON
+   71 15 Pneumatic Chemistry                TECH_HZ_PNEUMATIC_CHEMISTRY (r8)
+   71 17 Scientific Expeditions             TECH_HZ_SCIENTIFIC_EXPEDITIONS (r7)
+   71 19 Geodesy                            TECH_HZ_GEODESY (r7)
+   72  5 Folklore Studies                   TECH_HZ_FOLKLORE_STUDIES (r8)
+   72  7 Semaphore Lines                    TECH_HZ_SEMAPHORE_LINES (r7)
+   72  9 Representative Democracy           TECH_REPRESENTATIVE_DEMOCRACY
+   72 11 Military Tradition                 TECH_MILITARY_TRADITION
+   72 13 Aerodynamics                       TECH_HZ_AERODYNAMICS (r8)
+   72 15 Grand War                          TECH_GRAND_WAR
+   73  1 Zoological Gardens                 TECH_HZ_ZOOLOGICAL_GARDENS (r8)
+   73  7 Psychiatry                         TECH_HZ_PSYCHIATRY (r8)
+   73 11 Modern Policing                    TECH_HZ_MODERN_POLICING (r8)
+   73 17 Public Museums                     TECH_HZ_PUBLIC_MUSEUMS (r8)
+   73 19 Climatology                        TECH_HZ_CLIMATOLOGY (r8)
+-- dependents (x name type ands) in 80-97
+   81 Photography                        TECH_PHOTOGRAPHY                     ands 2
+   81 Marine Biology                     TECH_MARINE_BIOLOGY                  ands 4
+   81 Deputization                       TECH_DEPUTIZATION                    ands 0
+   81 Steam Power                        TECH_STEAM_POWER                     ands 1
+   81 Military Science                   TECH_MILITARY_SCIENCE                ands 3
+   81 Romanticism                        TECH_ROMANTICISM                     ands 4
+   81 Statistics                         TECH_STATISTICS                      ands 3
+   82 Journalism                         TECH_JOURNALISM                      ands 0
+   82 Emancipation                       TECH_EMANCIPATION                    ands 1
+   82 Food Preservation                  TECH_FOOD_PRESERVATION               ands 1
+   82 Screw Propeller                    TECH_SCREW_PROPELLER                 ands 0
+   82 Thermodynamics                     TECH_THERMODYNAMICS                  ands 1
+   82 Railroad                           TECH_RAILROAD                        ands 0
+   83 Wildlife Conservation              TECH_WILDLIFE_CONSERVATION           ands 4
+   83 Gas Lighting                       TECH_GAS_LIGHTING                    ands 3
+   83 Machine Tools                      TECH_MACHINE_TOOLS                   ands 0
+   83 Balloon                            TECH_BALLOON_WARFARE                 ands 1
+   83 Organic Chemistry                  TECH_ORGANIC_CHEMISTRY               ands 2
+   84 Telegraph                          TECH_TELEGRAPH                       ands 2
+   84 Firefighting                       TECH_FIREFIGHTING                    ands 2
+   84 Assembly Line                      TECH_ASSEMBLY_LINE                   ands 1
+   84 Refining                           TECH_REFINING                        ands 1
+   85 Meteorology                        TECH_METEOROLOGY                     ands 1
+   85 Modern Sanitation                  TECH_MODERN_SANITATION               ands 4
+   85 Agricultural Engineering           TECH_AGRICULTURAL_ENGINEERING        ands 4
+   85 Nitroglycerin                      TECH_NITROGLYCERIN                   ands 3
+   85 Steel                              TECH_STEEL                           ands 1
+   85 Marxism                            TECH_MARXISM                         ands 1
+   85 Polymerization                     TECH_POLYMERIZATION                  ands 1
+   85 Combustion                         TECH_COMBUSTION                      ands 3
+   86 Medicine                           TECH_MEDICINE                        ands 2
+   86 Barbed Wire                        TECH_BARBED_WIRE                     ands 1
+   86 Lawn Sports                        TECH_LAWN_SPORTS                     ands 1
+   86 Electricity                        TECH_ELECTRICITY                     ands 2
+   86 Bicycles                           TECH_BICYCLES                        ands 1
+   86 Semi-Automatic Weapons             TECH_SEMI_AUTOMATIC_WEAPONS          ands 2
+   86 Labor Unions                       TECH_LABOR_UNIONS                    ands 0
+   86 Realism                            TECH_REALISM                         ands 2
+   86 Water Sports                       TECH_WATER_SPORTS                    ands 0
+   87 Criminology                        TECH_CRIMINOLOGY                     ands 3
+   87 Antibiotics                        TECH_ANTIBIOTICS                     ands 1
+   87 Incandescent Lighting              TECH_INCANDESCENT_LIGHTING           ands 0
+   87 Refrigeration                      TECH_REFRIGERATION                   ands 2
+   87 Telephone                          TECH_TELEPHONE                       ands 1
+   87 Civil Engineering                  TECH_CIVIL_ENGINEERING               ands 3
+   87 Hydroelectricity                   TECH_HYDROELECTRICITY                ands 0
+   87 Imperialism                        TECH_IMPERIALISM                     ands 2
+   87 Women's Suffrage                   TECH_WOMENS_SUFFRAGE                 ands 0
+   87 Impressionism                      TECH_IMPRESSIONISM                   ands 0
+   89 Psychology                         TECH_PSYCHOLOGY                      ands 4
+   89 Motion Pictures                    TECH_MOTION_PICTURES                 ands 1
+   89 Motorized Transportation           TECH_MOTORIZED_TRANSPORTATION        ands 3
+   89 Management                         TECH_MANAGEMENT                      ands 2
+   89 Gyrocompass                        TECH_GYROCOMPASS                     ands 1
+   89 Artillery                          TECH_ARTILLERY                       ands 0
+   89 Foreign Policy                     TECH_FOREIGN_POLICY                  ands 1
+   90 Cubism                             TECH_CUBISM                          ands 1
+   90 Animation                          TECH_ANIMATION                       ands 1
+   90 Motorsports                        TECH_MOTORSPORTS                     ands 0
+   90 Mass Transit                       TECH_MASS_TRANSIT                    ands 1
+   90 Radio                              TECH_RADIO                           ands 1
+   90 Compulsory Education               TECH_COMPULSORY_EDUCATION            ands 2
+   90 Expressionism                      TECH_EXPRESSIONISM                   ands 1

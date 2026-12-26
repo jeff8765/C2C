@@ -1,0 +1,152 @@
+era INDUSTRIAL columns 78-95, round-11 columns [93, 94, 95]
+free clean cells: 87:7 90:15 91:1,3,15,17 92:1,3,5,11,15,17 93:1,3,5,7,11,13,15,17,19 94:1,3,5,7,11,13,15,17,19 95:1,3,5,7,11,13,15,17,19
+-- sources (x y name type) within 8 of x=93
+   85  1 Criminology                        TECH_CRIMINOLOGY
+   85  3 Antibiotics                        TECH_ANTIBIOTICS
+   85  5 Incandescent Lighting              TECH_INCANDESCENT_LIGHTING
+   85  7 Refrigeration                      TECH_REFRIGERATION
+   85  9 Telephone                          TECH_TELEPHONE
+   85 11 Civil Engineering                  TECH_CIVIL_ENGINEERING
+   85 13 Hydroelectricity                   TECH_HYDROELECTRICITY
+   85 15 Imperialism                        TECH_IMPERIALISM
+   85 17 Women's Suffrage                   TECH_WOMENS_SUFFRAGE
+   85 19 Impressionism                      TECH_IMPRESSIONISM
+   86  7 X-Rays                             TECH_HZ_XRAYS (r7)
+   86  9 Sound Recording                    TECH_HZ_SOUND_RECORDING (r7)
+   86 11 Standard Time                      TECH_HZ_STANDARD_TIME (r7)
+   86 13 Alternating Current                TECH_HZ_ALTERNATING_CURRENT (r7)
+   86 17 Humanitarian Law                   TECH_HZ_HUMANITARIAN_LAW (r7)
+   87  1 Psychology                         TECH_PSYCHOLOGY
+   87  3 Motion Pictures                    TECH_MOTION_PICTURES
+   87  5 Motorized Transportation           TECH_MOTORIZED_TRANSPORTATION
+   87 11 Management                         TECH_MANAGEMENT
+   87 13 Gyrocompass                        TECH_GYROCOMPASS
+   87 15 Artillery                          TECH_ARTILLERY
+   87 17 Foreign Policy                     TECH_FOREIGN_POLICY
+   88  1 Cubism                             TECH_CUBISM
+   88  3 Animation                          TECH_ANIMATION
+   88  5 Motorsports                        TECH_MOTORSPORTS
+   88  7 Mass Transit                       TECH_MASS_TRANSIT
+   88  9 Radio                              TECH_RADIO
+   88 11 Compulsory Education               TECH_COMPULSORY_EDUCATION
+   88 13 Mechanical Computation             TECH_HZ_MECHANICAL_COMPUTATION (r7)
+   88 15 Secret Services                    TECH_HZ_SECRET_SERVICES (r8)
+   88 17 International Organizations        TECH_HZ_INTERNATIONAL_ORGANIZATIONS (r8)
+   88 19 Expressionism                      TECH_EXPRESSIONISM
+   89  1 Public Parks                       TECH_HZ_PUBLIC_PARKS (r8)
+   89  3 Suburbia                           TECH_HZ_SUBURBIA (r8)
+   89  5 Oil Drilling                       TECH_HZ_OIL_DRILLING (r8)
+   89  7 Variety Theatre                    TECH_HZ_VARIETY_THEATRE (r8)
+   89 11 Package Tours                      TECH_HZ_PACKAGE_TOURS (r8)
+   89 13 Electric Tramways                  TECH_HZ_STREETCARS (r8)
+   89 15 Science Fiction                    TECH_HZ_SCIENCE_FICTION (r8)
+   89 17 Periodic Law                       TECH_HZ_PERIODIC_LAW (r8)
+   89 19 Psychoanalysis                     TECH_HZ_PSYCHOANALYSIS (r8)
+   90  1 Building Codes                     TECH_HZ_BUILDING_CODES (r8)
+   90  3 Sports Federations                 TECH_HZ_SPORTS_FEDERATIONS (r8)
+   90 13 Petrochemicals                     TECH_HZ_PETROCHEMICALS (r8)
+   90 19 Comparative Religion               TECH_HZ_COMPARATIVE_RELIGION (r8)
+   91  5 Open-Pit Mining                    TECH_HZ_OPEN_PIT_MINING (r8)
+   91  7 Home Appliances                    TECH_HZ_HOME_APPLIANCES (r8)
+   91 11 Seaside Resorts                    TECH_HZ_SEASIDE_RESORTS (r8)
+   92  7 Air Conditioning                   TECH_HZ_AIR_CONDITIONING (r8)
+   92 13 Comics                             TECH_HZ_COMICS (r8)
+   92 19 Cosmism                            TECH_HZ_COSMISM (r8)
+-- dependents (x name type ands) in 96-113
+   97 Abstract Mathematics               TECH_ABSTRACT_MATHEMATICS            ands 0
+   97 Propaganda                         TECH_PROPAGANDA                      ands 2
+   97 Industrialism                      TECH_INDUSTRIALISM                   ands 0
+   97 Trench Warfare                     TECH_TRENCH_WARFARE                  ands 3
+   97 Flight                             TECH_FLIGHT                          ands 3
+   98 Encryption Machines                TECH_ENCRYPTION_MACHINES             ands 1
+   98 Theory of Relativity               TECH_THEORY_OF_RELATIVITY            ands 0
+   98 Communism                          TECH_COMMUNISM                       ands 1
+   98 Fascism                            TECH_FASCISM                         ands 1
+   98 Advanced Metallurgy                TECH_ADVANCED_METALLURGY             ands 2
+   98 Automatic Weapons                  TECH_AUTOMATIC_WEAPONS               ands 0
+   98 Naval Flight                       TECH_NAVAL_FLIGHT                    ands 0
+   98 Zeppelins                          TECH_ZEPPELINS                       ands 0
+   99 Decryption Machines                TECH_DECRYPTION_MACHINES             ands 1
+   99 Quantum Physics                    TECH_QUANTUM_PHYSICS                 ands 2
+   99 Cosmology                          TECH_COSMOLOGY                       ands 1
+   99 Consumerism                        TECH_CONSUMERISM                     ands 1
+   99 Aviation                           TECH_AVIATION                        ands 1
+   99 Armored Vehicles                   TECH_ARMORED_VEHICLES                ands 1
+   99 Plastics                           TECH_PLASTICS                        ands 1
+   99 Guerrilla Warfare                  TECH_GUERRILLA_WARFARE               ands 3
+   99 Submarine Warfare                  TECH_SUBMARINE_WARFARE               ands 2
+   99 Coast Guard                        TECH_COAST_GUARD                     ands 1
+  100 Fission                            TECH_FISSION                         ands 2
+  100 Modern Art                         TECH_MODERN_ART                      ands 2
+  100 Applied Economics                  TECH_APPLIED_ECONOMICS               ands 1
+  100 Rocketry                           TECH_ROCKETRY                        ands 2
+  100 Mechanized Warfare                 TECH_MECHANIZED_WARFARE              ands 1
+  100 Agrichemicals                      TECH_AGRICHEMICALS                   ands 1
+  100 Electronics                        TECH_ELECTRONICS                     ands 1
+  100 Amphibious Warfare                 TECH_AMPHIBIOUS_WARFARE              ands 1
+  101 Modern Physics                     TECH_MODERN_PHYSICS                  ands 2
+  101 Dada                               TECH_DADA                            ands 0
+  101 Logistics                          TECH_LOGISTICS                       ands 1
+  101 Highway Systems                    TECH_HIGHWAY_SYSTEMS                 ands 1
+  101 Franchises                         TECH_FRANCHISES                      ands 2
+  101 Physical Chemistry                 TECH_PHYSICAL_CHEMISTRY              ands 0
+  101 Television                         TECH_TELEVISION                      ands 1
+  101 Sonar                              TECH_SONAR                           ands 1
+  101 Early Computing                    TECH_EARLY_COMPUTING                 ands 1
+  103 Surrealism                         TECH_SURREALISM                      ands 1
+  103 Globalization                      TECH_GLOBALIZATION                   ands 2
+  103 Manufacturing                      TECH_MANUFACTURING                   ands 2
+  103 Biological Warfare                 TECH_BIOLOGICAL_WARFARE              ands 1
+  103 Mass Media                         TECH_MASS_MEDIA                      ands 2
+  103 Radar                              TECH_RADAR                           ands 1
+  103 Computer Science                   TECH_COMPUTER_SCIENCE                ands 0
+  104 Conglomerates                      TECH_CONGLOMERATES                   ands 2
+  104 Advanced Aviation                  TECH_ADVANCED_AVIATION               ands 2
+  104 Pop Art                            TECH_POP_ART                         ands 3
+  104 Microwaves                         TECH_MICROWAVES                      ands 1
+  104 Modern Sports                      TECH_MODERN_SPORTS                   ands 2
+  105 Postmodernism                      TECH_POSTMODERNISM                   ands 2
+  105 Tourism                            TECH_TOURISM                         ands 4
+  105 Modern Health Care                 TECH_MODERN_HEALTH_CARE              ands 2
+  105 Vertical Flight                    TECH_VERTICAL_FLIGHT                 ands 1
+  105 Jet Propulsion                     TECH_JET_PROPULSION                  ands 2
+  105 Radio Astronomy                    TECH_RADIO_ASTRONOMY                 ands 0
+  105 Nuclear Power                      TECH_NUCLEAR_POWER                   ands 2
+  105 Semiconductors                     TECH_SEMICONDUCTORS                  ands 2
+  106 Gastronomy                         TECH_GASTRONOMY                      ands 0
+  106 Legalized Gambling                 TECH_LEGALIZED_GAMBLING              ands 0
+  106 Ecology                            TECH_ECOLOGY                         ands 2
+  106 Supersonic Flight                  TECH_SUPERSONIC_FLIGHT               ands 0
+  106 Advanced Rocketry                  TECH_ADVANCED_ROCKETRY               ands 1
+  106 Deep Sea Exploration               TECH_DEEP_SEA_EXPLORATION            ands 1
+  106 Solar Power                        TECH_SOLAR_POWER                     ands 0
+  107 Hydroponics                        TECH_HYDROPONICS                     ands 2
+  107 Counterculture                     TECH_COUNTERCULTURE                  ands 3
+  107 Molecular Biology                  TECH_MOLECULAR_BIOLOGY               ands 1
+  107 Satellites                         TECH_SATELLITES                      ands 1
+  107 Modern Seismology                  TECH_MODERN_SEISMOLOGY               ands 0
+  107 Laser                              TECH_LASER                           ands 1
+  107 Personal Computers                 TECH_PERSONAL_COMPUTERS              ands 1
+  109 Minority Rights                    TECH_MINORITY_RIGHTS                 ands 1
+  109 Recycling                          TECH_RECYCLING                       ands 0
+  109 Modern Warfare                     TECH_MODERN_WARFARE                  ands 3
+  109 Astronautics                       TECH_ASTRONAUTICS                    ands 1
+  109 Volcanology                        TECH_VOLCANOLOGY                     ands 0
+  109 Computer Networks                  TECH_COMPUTER_NETWORKS               ands 0
+  109 Long-Range Forecasting             TECH_LONG_RANGE_FORECASTING          ands 1
+  110 New Urbanism                       TECH_NEW_URBANISM                    ands 4
+  110 Astro Environmental Systems        TECH_ASTRO_ENVIRONMENTAL_SYSTEMS     ands 1
+  110 Fire Suppression                   TECH_FIRE_SUPPRESSION                ands 1
+  110 Microprocessor                     TECH_MICROPROCESSOR                  ands 0
+  110 Climate Models                     TECH_CLIMATE_MODELS                  ands 3
+  111 Extreme Sports                     TECH_EXTREME_SPORTS                  ands 4
+  111 Genetics                           TECH_GENETICS                        ands 0
+  111 Guided Weapons                     TECH_GUIDED_WEAPONS                  ands 1
+  111 Lunar Exploration                  TECH_LUNAR_EXPLORATION               ands 0
+  111 3D Modelling                       TECH_3D_MODELLING                    ands 0
+  112 Urban Culture                      TECH_URBAN_CULTURE                   ands 3
+  112 Composites                         TECH_COMPOSITES                      ands 2
+  112 Space Stations                     TECH_SPACE_STATIONS                  ands 1
+  112 Astrobiology                       TECH_ASTROBIOLOGY                    ands 2
+  112 Astrogeology                       TECH_ASTROGEOLOGY                    ands 2
+  112 Robotics                           TECH_ROBOTICS                        ands 0

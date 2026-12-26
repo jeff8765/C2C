@@ -1,0 +1,102 @@
+=== B5 assemble: exit 1, 117.1 s
+  | own      UNIT_HZ_HERRING_BUSS               -> TECH_HZ_HERRING_FISHERY        SAFE-SAME [staging\MB\Modules\Horizons\Horizons_MB_CIV4UnitInfos.xml]
+  |          note: already applied in staging\MB\Modules\Horizons\Horizons_MB_CIV4UnitInfos.xml
+  | own      BUILDING_HZ_URANIBORG              -> TECH_HZ_NAKED_EYE_OBSERVATORIES SAFE-SAME [staging\HR\Modules\Horizons\Horizons_HR_CIV4BuildingInfos.xml]
+  |          note: already applied in staging\HR\Modules\Horizons\Horizons_HR_CIV4BuildingInfos.xml
+  | merge    BUILDING_JAMES_WEBB_SPACE_TELESCOPE -> TECH_HZ_SPACE_TELESCOPES       SAFE-EARLIER
+  | merge    BUILDING_NEUTRINO_OBSERVATORY      -> TECH_HZ_MULTI_MESSENGER_ASTRONOMY SAFE-LATER (nothing stranded)
+  | own      BUILDING_HZ_HYPERTELESCOPE         -> TECH_HZ_HYPERTELESCOPES        SAFE-SAME [staging\BQ\Modules\Horizons\Horizons_BQ_CIV4BuildingInfos.xml]
+  |          note: already applied in staging\BQ\Modules\Horizons\Horizons_BQ_CIV4BuildingInfos.xml
+  | own      BUILDING_HZ_HEROS_AUTOMATON_THEATRE -> TECH_HZ_AUTOMATA               SAFE-SAME [staging\QC\Modules\Horizons\Horizons_QC_CIV4BuildingInfos.xml]
+  |          note: already applied in staging\QC\Modules\Horizons\Horizons_QC_CIV4BuildingInfos.xml
+  | merge    BUILDING_MARTIAN_ORBITAL_MIRROR_ARRAY -> TECH_HZ_ORBITAL_REFLECTORS     SAFE-LATER (nothing stranded)
+  | own      UNIT_HZ_BARBER_SURGEON             -> TECH_HZ_BARBERING              SAFE-SAME [staging\MB\Modules\Horizons\Horizons_MB_CIV4UnitInfos.xml]
+  |          note: already applied in staging\MB\Modules\Horizons\Horizons_MB_CIV4UnitInfos.xml
+  | 33 rows: 22 merge (22 buildings, 0 units, 0 bonus rows), 11 in the pack's own XML, 0 refused; 0 of the applied rows are RISKY
+  | TOGETHER (the 33 rows at once): nothing waits a column or more longer than today; 0 things wait less than one column longer; 8 things become usable earlier than today
+  | apply: 0 file changes; ledger content\r11\rehome_applied_r11.tsv
+  | round 11: 33 rows, 0 refused
+  | 
+  | === round 12 re-homes (tools/rehome_r12.py apply)
+  | pending  IMPROVEMENT_HZ_POLDER: TECH_HZ_COASTAL_ENGINEERING -> TECH_HZ_DIKES_AND_SLUICES (column 52; WN\Modules\Horizons\Horizons_WN_CIV4ImprovementInfos.xml)
+  | pending  BUILD_HZ_POLDER: TECH_HZ_COASTAL_ENGINEERING -> TECH_HZ_DIKES_AND_SLUICES (column 52; WN\Modules\Horizons\Horizons_WN_CIV4BuildInfos.xml)
+  | pending  BUILDING_HZ_SUPER_GREENHOUSE_WORKS: TECH_PLANETARY_TERRAFORMING -> TECH_HZ_SUPER_GREENHOUSE_GASES (column 159; PH\Modules\Horizons\Horizons_PH_CIV4BuildingInfos.xml)
+  | apply: 3 lines written, 0 refused (ledger content\r12\rehome_applied_r12.tsv)
+  | 
+  | === catalogue pages
+  | CONCEPT_HZ_PACK_OVERVIEW           2519 chars
+  | CONCEPT_HZ_PACK_WONDERS_EARLY      6126 chars
+  | CONCEPT_HZ_PACK_WONDERS_LATE       7302 chars
+  | CONCEPT_HZ_PACK_LEGACY             5574 chars
+  | CONCEPT_HZ_PACK_ICE_GIANTS         3813 chars
+  | CONCEPT_HZ_PACK_TRADE_GOODS        5691 chars
+  | CONCEPT_HZ_PACK_EVENTS_SHIPS       2555 chars
+  | history: 108 WW + 30 other; legacy 12; ice giants 24; goods 14 (+32 buildings); events 35; units 8; FB splashes 26
+  | 
+  | === great-person texts (tools/gen_xb.py)
+  | unique-name keys (installed + staged): 750; entries written: 750
+  |   note: TXT_KEY_GREAT_PERSON_HZ_DANIEL_BURNHAM "Daniel Burnham" has differing rows in staging\CI\gp_names_CI.tsv, staging\RY\gp_names_RY.tsv - the first is used
+  | staging\XB\XML\GameText\Modules\Horizons\Horizons_XB_CIV4GameText.xml unchanged
+  | 
+  | === round 2 guide pages
+  | Traceback (most recent call last):
+  |   File "C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\HorizonsDev\tools\gen_xy.py", line 12
+  |     for el in parse(os.path.join(MOD, 'Assets', 'XML', 'Civilizations', 'CIV4CivilizationInfos.xml')).iter():
+  |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\HorizonsDev\tools\gen_xy.py", line 47
+  |     return etree.parse(path, etree.XMLParser(remove_comments=True)).getroot()
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "src/lxml/etree.pyx", line 3711, in lxml.etree.parse
+  |   File "src/lxml/parser.pxi", line 2031, in lxml.etree._parseDocument
+  |   File "src/lxml/parser.pxi", line 2057, in lxml.etree._parseDocumentFromURL
+  |   File "src/lxml/parser.pxi", line 1958, in lxml.etree._parseDocFromFile
+  |   File "src/lxml/parser.pxi", line 1230, in lxml.etree._BaseParser._parseDocFromFile
+  |   File "src/lxml/parser.pxi", line 647, in lxml.etree._ParserContext._handleParseResultDoc
+  |   File "src/lxml/parser.pxi", line 765, in lxml.etree._handleParseResult
+  |   File "src/lxml/parser.pxi", line 687, in lxml.etree._raiseParseError
+  | OSError: Error reading file 'C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\Assets\XML\Civil
+  | 
+  | === staging put back to the state before the assembly (end of the assembly): 3 paths (restored PH\Modules\Horizons\Horizons_PH_CIV4BuildingInfos.xml, restored WN\Modules\Horizons\Horizons_WN_CIV4BuildInfos.xml, restored 
+  |     list: backups\assemble_staging_restore.log - the assembly's generated and re-homed files live only in final/
+  | FAILED: round 2 guide pages (exit 1)
+=== B6 integrate check: exit 1, 5.3 s
+  |   TX (apply_core_patch_tx.py): staged, but final/ does not carry batch TX - not applied by install
+  |   DA (apply_core_patch_da.py): staged, but final/ does not carry batch DA - not applied by install
+  |   BA (apply_core_patch_ba.py): staged, but final/ does not carry batch BA - not applied by install
+  |   GX (apply_core_patch_gx.py): staged, but final/ does not carry batch GX - not applied by install
+  |   GX (apply_core_patch_r10.py): staged, but final/ does not carry batch GX - not applied by install
+  |   GU (apply_core_patch_gu.py): staged, but final/ does not carry batch GU - not applied by install
+  |   LG (apply_core_patch_lg.py): staged, but final/ does not carry batch LG - not applied by install
+  |   KA (apply_core_patch_r12.py): staged, but final/ does not carry batch KA - not applied by install
+  |   KA (apply_core_patch_r12defs.py): staged, but final/ does not carry batch KA - not applied by install
+  |   KP (apply_core_patch_kp.py): staged, but final/ does not carry batch KP - not applied by install
+  |   JK (apply_core_patch_jk.py): staged, but final/ does not carry batch JK - not applied by install
+  |   DT (apply_core_patch_dt.py): staged, but final/ does not carry batch DT - not applied by install
+  |   LV (apply_core_patch_lv.py): staged, but final/ does not carry batch LV - not applied by install
+  |   core_patch.py check (no batch with a table in final/): ok
+  | tech unit (module tech file + patch of the core tech file):
+  |   installed: 944 core technologies + 652 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+  | round 9: final/ carries 0 batches (-); installed 15 (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); round-8 state archive: 6 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the S
+  | round 10: final/ carries 0 batches (-); installed 8 (GX GW GS GL GO GE GU GK); round-9 state archive: 71 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Swor
+  |   engine unit: in use rebuilt16 (sha1 dfdc436ff5e3); record before round 10 rebuilt7g, round 10 uses rebuilt16 (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\
+  |   !!! round 10 is installed only in part (installed: GX GW GS GL GO GE GU GK; final/ carries: none) - an install or a removal was interrupted: run "python tools/integrate.py install --dll rebuilt16" again to complete it,
+  |   !!! round 10: GX apply_core_patch_r10.py: not (all) applied - lsystem PROBLEM no generated plot-art file in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mo
+  | round 11: final/ carries 0 batches (-); installed 58 (RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC EA EB EC WM W
+  |   technology plan: final; archived round-8 unit (tools/tech_units/r8): ok; fingerprint of the round-10 game (tools/fingerprint_before_install_r11.json): present
+  |   note: installed round-11 batches differ from final/ (installed: RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC E
+  | round 12 Act I: final/ carries -; installed KA KB KT KS KE KP KX
+  | round 12 Act II: final/ carries -; installed VK VL
+  | round 12 Act III: final/ carries -; installed JK
+  |   round-11 state archive: 27 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\backups
+  |   note: installed round-12 batches that final/ does not carry: KA KB KT KS KE KP KX VK VL JK - install refuses; remove them first
+  |   generation installed: r14; final/ carries: none (round-7 archive ok)
+  |   final/ carries no module tech file: install would take the core patch off and remove the module tech file
+  | great-person names (installed): 750 unique names; each with its name text and its _PEDIA text
+  | game fonts (resource glyph cells):
+  |   GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak)
+  |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak)
+  | victories (installed):
+  |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+  |   VICTORY_HZ_GARDEN: 5 threshold buildings
+  |   VICTORY_HZ_CONCORD: 5 threshold buildings
+  |   VICTORY_HZ_CHRONICLE: 4 threshold buildings

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, round 11, batch LA: unit art defines. Every model, animation and shadow is a live one; new are the Type and the Button -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- Titan Submarine: clone of ART_DEF_UNIT_HZ_ORBITAL_SURVEYOR (model Art/Units/FinalFrontier_Scout/II/Scout.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_TITAN_SUBMARINE</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_titan_submarine.dds</Button>
+			<fScale>0.55</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_Scout/II/Scout.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_Scout/II/Scout.kfm</KFM>
+			<SHADERNIF>Art/Units/FinalFrontier_Scout/II/Scout_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/FighterShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>0.2</fBankRate>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_SPACESHIP_FORTIFY</SelectionSound>
+			<ActionSound>AS3D_UN_SPACESHIP_FORTIFY</ActionSound>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

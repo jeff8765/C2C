@@ -1,0 +1,26 @@
+$ python tools\test_stage.py install KA KB KT KS KE KP KX --dll rebuilt15-rc1
+(exit 0)
+  engine unit: rebuilt14 in use (sha1 dcd90ab698c5); the stage uses rebuilt15-rc1 (present)
+  tech unit: weave output C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r12\weave\out - SWAPPED for the installed round-11 unit
+  tech unit preflight ok (scratch copy): check, apply, apply again, revert; 540 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 517 of them; core file 1106602 -> 1135657 bytes; every prerequisite resolves; revert = original bytes
+  engine unit: variant rebuilt15-rc1: present in C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\pa1\sbx\HorizonsDev\engine\dll\rebuilt15-rc1
+    in use now: rebuilt15-rc1  (10440704 bytes, sha1 0c6dca52a0e0)
+  32 art files copied from the batches' Assets/art folders
+  painted pictures of the staged round-8 / round-9 batches: 339 packed as the art build packs them (stand-ins only where none is painted yet)
+  placeholder texts of the weave: 0 keys installed
+  Python/Contrib/HzWorldwright.py copied
+  Python/Contrib/HzWorldwrightData.py copied
+  core patch tools\apply_core_patch_r12.py: apply
+    mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\pa1\sbx
+    Assets/XML/Schema/C2C_CIV4UnitSchema.xml: patched (backup C2C_CIV4UnitSchema.xml.pre-horizons.bak created)
+  core patch tools\apply_core_patch_r12defs.py: apply
+    mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\pa1\sbx
+    Assets/XML/GlobalDefinesAlt.xml: switch OFF - nothing to apply
+  core patch tools\apply_core_patch_kp.py: apply
+    mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\pa1\sbx
+    Assets/Python/EntryPoints/CvRandomEventInterface.py: patched (existing backup kept)
+    Assets/Config/init.xml: patched (backup init.xml.pre-horizons.bak created)
+  tech unit: core patch (apply_core_patch_techs.py apply)
+    core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+test install: 228 files (164 pictures: 164 painted, 0 stand-ins copied from existing pictures; generated art defines: 47 buildings, 0 resources, 38 splashes - 85 of them with their painted picture); 6 mod files changed (copies kept)
+  tech unit: installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)

@@ -1,0 +1,159 @@
+1. GRID AND EARTH  (Earth disc = land-capable zone + ocean rim; normal map = the mod's own grid for that world size)
+size      cells      grid    plots  v1 plots   % v1 | Standard Earth             Large Earth                Small Earth               
+Duel         22     88x88     7744     20736   37.3 |   1508 =  98.2% (r 0.497)    1788 = 116.4% (r 0.542)    1280 =  83.3% (r 0.457) 
+Tiny         30   120x120    14400     28224   51.0 |   3436 =  99.4% (r 0.552)    4044 = 117.0% (r 0.597)    2912 =  84.3% (r 0.508) 
+Small        34   136x136    18496     36864   50.2 |   4716 = 100.3% (r 0.569)    5488 = 116.7% (r 0.614)    3996 =  84.9% (r 0.524) 
+Standard     38   152x152    23104     50176   46.0 |   6172 = 100.5% (r 0.583)    7176 = 116.8% (r 0.628)    5228 =  85.1% (r 0.536) 
+Large        42   168x168    28224     65536   43.1 |   7788 = 100.2% (r 0.593)    9008 = 115.8% (r 0.637)    6584 =  84.7% (r 0.545) 
+Huge         46   184x184    33856     82944   40.8 |   9572 =  99.7% (r 0.600)   11048 = 115.1% (r 0.645)    8112 =  84.5% (r 0.552) 
+Giant        50   200x200    40000    102400   39.1 |  11572 =  99.6% (r 0.607)   13352 = 114.9% (r 0.652)    9796 =  84.3% (r 0.558) 
+Gigantic     54   216x216    46656    123904   37.7 |  13740 =  99.4% (r 0.612)   15840 = 114.6% (r 0.657)   11636 =  84.2% (r 0.563) 
+   (Earth disc plots = share of a normal map of that world size; r = disc radius as a share of half the grid)
+
+2. PLOTS PER ZONE, Standard Earth  (INNER, NEA and BELT are all inner-system terrain; BODY = Sun, Moon, planets, moons)
+size        plots |  EARTH    RIM  ORBIT    CIS  INNER    NEA   BELT  OUTER    TNO   OORT   BODY
+Duel         7744 |   1176    332    200   1571   1836    552    462   1104    166     48    297
+Tiny        14400 |   2912    524    324   2779   3211    741    964   2051    309     84    501
+Small       18496 |   3996    720    372   3471   4069    863   1240   2611    405    112    637
+Standard    23104 |   5228    944    420   4299   5045    927   1500   3245    531    144    821
+Large       28224 |   6584   1204    508   5167   6102   1047   1851   3938    670    180    973
+Huge        33856 |   8112   1460    660   6087   7261   1155   2212   4706    842    220   1141
+Giant       40000 |   9796   1776    780   7095   8506   1250   2628   5530   1002    264   1373
+Gigantic    46656 |  11636   2104    908   8219   9817   1369   3078   6433   1199    312   1581
+
+2. PLOTS PER ZONE, Large Earth  (INNER, NEA and BELT are all inner-system terrain; BODY = Sun, Moon, planets, moons)
+size        plots |  EARTH    RIM  ORBIT    CIS  INNER    NEA   BELT  OUTER    TNO   OORT   BODY
+Duel         7744 |   1436    352    212   1539   1586    550    462   1104    166     48    289
+Tiny        14400 |   3412    632    308   2631   2770    774    964   2051    309     84    465
+Small       18496 |   4628    860    396   3287   3497    871   1240   2611    405    112    589
+Standard    23104 |   6060   1116    428   4031   4329    959   1500   3245    531    144    761
+Large       28224 |   7620   1388    564   4823   5216   1061   1851   3938    670    180    913
+Huge        33856 |   9372   1676    716   5691   6201   1176   2211   4706    842    220   1045
+Giant       40000 |  11296   2056    812   6587   7220   1322   2626   5530   1002    264   1285
+Gigantic    46656 |  13392   2448    968   7579   8334   1439   3075   6433   1199    312   1477
+
+2. PLOTS PER ZONE, Small Earth  (INNER, NEA and BELT are all inner-system terrain; BODY = Sun, Moon, planets, moons)
+size        plots |  EARTH    RIM  ORBIT    CIS  INNER    NEA   BELT  OUTER    TNO   OORT   BODY
+Duel         7744 |    968    312    188   1503   2224    472    462   1104    166     48    297
+Tiny        14400 |   2456    456    300   2567   3992    720    964   2051    309     84    501
+Small       18496 |   3380    616    348   3223   5092    832   1240   2611    405    112    637
+Standard    23104 |   4420    808    380   3983   6352    920   1500   3245    531    144    821
+Large       28224 |   5584   1000    496   4799   7776    956   1852   3938    670    180    973
+Huge        33856 |   6876   1236    604   5663   9292   1064   2212   4706    842    220   1141
+Giant       40000 |   8288   1508    696   6619  10892   1200   2628   5530   1002    264   1373
+Gigantic    46656 |   9848   1788    856   7591  12656   1312   3080   6433   1199    312   1581
+
+3. PLOTS PER BODY, Standard Earth
+size      |  SUN MOON MERC VENU MARS JUPI SATU URAN NEPT   IO EURO GANY CALL TITA ENCE UMBR TRIT
+Duel      |   45   21    9   21   25   37   25   21   21    5    5    9    9   21    5    9    9
+Tiny      |   89   45   21   37   49   69   45   37   37    5    5    9    9   21    5    9    9
+Small     |  101   61   21   45   69   89   69   45   45    5    5   13   13   25    5   13   13
+Standard  |  137   69   25   57   89  101   81   57   57    9    9   21   21   37    9   21   21
+Large     |  161   89   37   69   97  129   97   69   69    9    9   21   21   45    9   21   21
+Huge      |  193  109   37   81  121  149  113   81   81    9    9   25   25   49    9   25   25
+Giant     |  225  129   45   97  145  185  137   97   97   13   13   29   29   61   13   29   29
+Gigantic  |  261  145   49  109  169  213  161  109  109   13   13   37   37   69   13   37   37
+
+3. PLOTS PER BODY, Large Earth
+size      |  SUN MOON MERC VENU MARS JUPI SATU URAN NEPT   IO EURO GANY CALL TITA ENCE UMBR TRIT
+Duel      |   37   21    9   21   25   37   25   21   21    5    5    9    9   21    5    9    9
+Tiny      |   61   37   21   37   49   69   45   37   37    5    5    9    9   21    5    9    9
+Small     |   69   45   21   45   69   89   69   45   45    5    5   13   13   25    5   13   13
+Standard  |   97   49   25   57   89  101   81   57   57    9    9   21   21   37    9   21   21
+Large     |  121   69   37   69   97  129   97   69   69    9    9   21   21   45    9   21   21
+Huge      |  137   69   37   81  121  149  113   81   81    9    9   25   25   49    9   25   25
+Giant     |  169   97   45   97  145  185  137   97   97   13   13   29   29   61   13   29   29
+Gigantic  |  193  109   49  109  169  213  161  109  109   13   13   37   37   69   13   37   37
+
+3. PLOTS PER BODY, Small Earth
+size      |  SUN MOON MERC VENU MARS JUPI SATU URAN NEPT   IO EURO GANY CALL TITA ENCE UMBR TRIT
+Duel      |   45   21    9   21   25   37   25   21   21    5    5    9    9   21    5    9    9
+Tiny      |   89   45   21   37   49   69   45   37   37    5    5    9    9   21    5    9    9
+Small     |  101   61   21   45   69   89   69   45   45    5    5   13   13   25    5   13   13
+Standard  |  137   69   25   57   89  101   81   57   57    9    9   21   21   37    9   21   21
+Large     |  161   89   37   69   97  129   97   69   69    9    9   21   21   45    9   21   21
+Huge      |  193  109   37   81  121  149  113   81   81    9    9   25   25   49    9   25   25
+Giant     |  225  129   45   97  145  185  137   97   97   13   13   29   29   61   13   29   29
+Gigantic  |  261  145   49  109  169  213  161  109  109   13   13   37   37   69   13   37   37
+
+4. FIXED EXTRAS, Standard Earth
+size      ring S / U  small moons   methane  Titan city r.   Mars ice     start zone  to space 
+Duel      21 / 21     4/3/3/2       2        2               2 (8%)       556         7        
+Tiny      29 / 29     4/3/3/2       2        2               8 (16%)      1876        7        
+Small     37 / 29     4/3/3/2       2        2               8 (12%)      2756        7        
+Standard  45 / 37     4/3/3/2       3        3               12 (14%)     3804        7        
+Large     45 / 37     4/3/3/2       3        3               16 (16%)     4984        8        
+Huge      53 / 45     4/3/3/2       3        3               22 (18%)     6320        8        
+Giant     53 / 45     4/3/3/2       3        3               20 (14%)     7804        8        
+Gigantic  61 / 45     4/3/3/2       3        3               22 (13%)     9460        9        
+   (ring = planetary-ring plots around Saturn / Uranus; small moons J/S/U/N; Titan city r. = rings a city at Titan's centre can work
+    entirely on Titan; start zone = plots where a capital may go; to space = plots from the start zone to the nearest space plot)
+
+5. PLOTS PER TERRAIN (maps generated inside python24.dll: seed 1, Standard Earth, medium sea level, temperate)
+terrain                            Duel     Tiny    Small Standard    Large     Huge    Giant Gigantic
+ORBIT                               200      324      372      420      508      660      780      908
+CISLUNAR_SPACE                     1571     2779     3471     4299     5167     6087     7095     8219
+INNER_SOLAR_SYSTEM                 2844     4902     6154     7450     8973    10595    12345    14218
+OUTER_SOLAR_SYSTEM                 1104     2051     2611     3245     3938     4706     5530     6433
+TRANSNEPTUNIAN_SPACE                206      380      499      649      818     1015     1214     1452
+ASTEROID_SURFACE                      6       14       18       22       27       33       39       46
+KUIPER_BELT_OBJECT                    8       13       18       26       32       47       52       59
+SUN                                  45       89      101      137      161      193      225      261
+MERCURY                               9       21       21       25       37       37       45       49
+VENUS                                 9       15       18       23       27       33       39       43
+VENUS_LOWLANDS                        6       11       14       17       21       24       29       33
+VENUS_HIGHLANDS                       6       11       13       17       21       24       29       33
+LUNAR_REGOLITH                        7       16       22       24       31       38       45       51
+LUNAR_MARE                            5       11       15       17       22       27       32       36
+LUNAR_HIGHLAND                        4        9       12       14       18       22       26       29
+LUNAR_RILLE                           3        5        7        8       11       13       16       17
+LUNAR_DOME                            2        4        5        6        7        9       10       12
+MARTIAN_PLAINS                        7       13       19       25       26       31       40       47
+MARTIAN_BARREN                        7       11       17       21       23       28       35       41
+MARTIAN_ROCKY                         3        6        9       11       11       14       18       21
+MARTIAN_PERMAFROST                    3        6        9       11       11       14       17       21
+MARTIAN_ICE                           2        8        8       12       16       22       20       22
+MARTIAN_DESERT                        2        3        4        5        6        7        9       10
+MARTIAN_DUNES                         1        2        3        4        4        5        6        7
+JUPITER                              37       69       89      101      129      149      185      213
+IO                                    5        5        5        9        9        9       13       13
+EUROPA                                5        5        5        9        9        9       13       13
+GANYMEDE                              9        9       13       21       21       25       29       37
+CALLISTO                              9        9       13       21       21       25       29       37
+SATURN                               25       45       69       81       97      113      137      161
+TITAN                                19       19       23       34       42       46       58       66
+METHANE_OCEAN                         2        2        2        3        3        3        3        3
+ENCELADUS                             5        5        5        9        9        9       13       13
+URANUS                               21       37       45       57       69       81       97      109
+UMBRIEL                               9        9       13       21       21       25       29       37
+NEPTUNE                              21       37       45       57       69       81       97      109
+TRITON                                9        9       13       21       21       25       29       37
+(Earth land)                        497     1131     1554     2030     2565     3151     3804     4524
+(Earth water incl. rim)            1011     2305     3162     4142     5223     6421     7768     9216
+(Earth land % of disc)             32.9     32.9     32.9     32.8     32.9     32.9     32.8     32.9
+
+6. SPACE FEATURES (same maps), feature@zone
+feature                            Duel     Tiny    Small Standard    Large     Huge    Giant Gigantic
+ASTEROIDS@NEA                        27       37       43       46       52       57       62       68
+ASTEROIDS@BELT                       73      154      198      240      296      353      420      492
+ASTEROIDS@OUTER                      11       20       26       32       39       47       55       64
+ASTEROIDS@TNO                         8       15       20       26       33       42       50       59
+PLANETARY_RING@OUTER                 42       58       66       82       82       98       98      106
+SMALL_MOON@OUTER                     12       12       12       12       12       12       12       12
+SEDNOID@TNO                           4        4        7       10       11       14       17       22
+OORT_CLOUD@OORT                      48       84      112      144      180      220      264      312
+CRATER_SMALL@BODY                     2        2        2        2        3        3        4        4
+CRATER_MEDIUM@BODY                    1        1        1        1        1        2        2        2
+CRATER_LARGE@BODY                     0        0        0        1        1        1        1        2
+
+7. RIVERS, LAKES, STARTS (same maps)
+                                                 Duel     Tiny    Small Standard    Large     Huge    Giant Gigantic
+river edges on Earth                               69      162      290      449      550      661      866     1037
+river edges in space after the DLL's pass        1894     3341     4104     4743     5780     6857     7712     9013
+river edges in space at the end                     0        0        0        0        0        0        0        0
+lakes made (Earth only)                             0        2        2        6        5        7       14       10
+civilizations placed                                2        4        6        8       10       12       14       16
+smallest distance between capitals                 22       19       13       14       15       16       15       15
+DLL start range without modifier                  531      425      306      214      173      138      123      104
+DLL start range with the script's modifier         21       25       24       21       19       16       19       16
+map edge latitude (rescaled XML)                   28       25       25       24       24       23       23       23

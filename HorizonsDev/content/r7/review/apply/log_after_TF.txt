@@ -1,0 +1,13 @@
+===== TF
+-- gen rc=0
+     WW  MINERAL_FERTILIZERS      HZ_ROTHAMSTED_EXPERIMENTAL_STATION         4260
+     WW  GREEN_REVOLUTION         HZ_INTERNATIONAL_RICE_RESEARCH_INSTITUTE   7380
+     NW  MINERAL_FERTILIZERS      HZ_ROYAL_AGRICULTURAL_COLLEGE              1420
+   written: 14 buildings, 7 technologies, 26 art rows
+-- verify rc=0
+   verify_tf: 0 problems (buildings {'REG': 9, 'WW': 4, 'NW': 1}, technologies 7, texts 70, art rows 26)
+-- validate rc=0
+   new buildings: 14 (WW 4, NW 1, regular 9); events: 0; triggers: 0; text keys: 70
+   other staged batches read for cross-batch references: 77 (2808 Types, 6988 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

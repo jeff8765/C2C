@@ -1,0 +1,58 @@
+﻿run r17_T4c: scans from turn 0 to 734; built pairs 158, buildable pairs 246
+
+batch  kind  items  ever_buildable  built_by_any  pairs_built   never_built_though_buildable
+FH     ORD      18               0             0            0   
+FH     WW        6               0             0            0   
+FI     NW        2               0             0            0   
+FI     ORD      21               0             0            0   
+FI     WW        6               0             0            0   
+FL     NW        1               0             0            0   
+FL     ORD      18               0             0            0   
+FL     WW        6               0             0            0   
+FM     NW        6               0             0            0   
+FM     ORD      25               0             0            0   
+FM     WW        7               0             0            0   
+FO     NW        1               0             0            0   
+FO     ORD      17               0             0            0   
+FO     WW        5               0             0            0   
+FP     NW        3               0             0            0   
+FP     ORD      29              17            13          152   HZ_HERB_LORE_HUT, HZ_STONE_ROASTING_PIT, HZ_SWIDDEN_FIELD, HZ_TENT_MAKER
+FP     WW       10               8             6            6   HZ_KATHU_PAN, HZ_LEPENSKI_VIR
+FQ     NW        3               0             0            0   
+FQ     ORD      14               0             0            0   
+FQ     WW        5               0             0            0   
+FR     NW        2               0             0            0   
+FR     ORD      20               0             0            0   
+FR     WW        5               0             0            0   
+FS     NW        9               0             0            0   
+FS     ORD      27               0             0            0   
+FS     WW        2               0             0            0   
+FT     NW        1               0             0            0   
+FT     ORD      20               0             0            0   
+FT     WW        7               0             0            0   
+FU     NW        5               0             0            0   
+FU     ORD      21               0             0            0   
+FU     WW        4               0             0            0   
+
+built items (players):
+  BUILDING_HZ_AXE_MAKERS_BENCH             FP  ORD by 14 civilizations
+  BUILDING_HZ_BARKCLOTH_BEATER             FP  ORD by 14 civilizations
+  BUILDING_HZ_BONE_POINT_CARVER            FP  ORD by 14 civilizations
+  BUILDING_HZ_COMMUNAL_HEARTH              FP  ORD by 14 civilizations
+  BUILDING_HZ_HAMMERSTONE_QUARRY           FP  ORD by 14 civilizations
+  BUILDING_HZ_HUNTING_BLIND                FP  ORD by 14 civilizations
+  BUILDING_HZ_RUNNERS_CAMP                 FP  ORD by 14 civilizations
+  BUILDING_HZ_SHAFT_SCRAPERS_BENCH         FP  ORD by 14 civilizations
+  BUILDING_HZ_SLOTTED_POINT_MAKER          FP  ORD by 14 civilizations
+  BUILDING_HZ_WINDBREAK                    FP  ORD by 14 civilizations
+  BUILDING_HZ_GOSSIP_CIRCLE                FP  ORD by 5 civilizations
+  BUILDING_HZ_SPEAR_MAKER                  FP  ORD by 5 civilizations
+  BUILDING_HZ_PEACEMAKING_CIRCLE           FP  ORD by 2 civilizations
+  BUILDING_HZ_BORDER_CAVE                  FP  WW  by 1 civilizations
+  BUILDING_HZ_GROTTE_DES_PIGEONS           FP  WW  by 1 civilizations
+  BUILDING_HZ_HOWIESONS_POORT              FP  WW  by 1 civilizations
+  BUILDING_HZ_KEBARA_CAVE                  FP  WW  by 1 civilizations
+  BUILDING_HZ_SPIENNES_FLINT_MINES         FP  WW  by 1 civilizations
+  BUILDING_HZ_SWEET_TRACK                  FP  WW  by 1 civilizations
+
+space rule: 0 built rows outside their map category []

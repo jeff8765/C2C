@@ -1,0 +1,5 @@
+exec(open('census.py').read().split("rows = []")[0])
+e=units.get('UNIT_MARTIAN_WORKER'); print(e and [(os.path.basename(p),k) for p,k in e.history])
+print(e.get('PrereqTech'), tech_desc(e.get('PrereqTech')), e.get('iCost'))
+bl=e.el('Builds'); print([M.txt(x) for x in M.descend(bl,'BuildType')] if bl is not None else None)
+print([os.path.basename(f) for f in unit_files if 'P2K' in f or 'Pepper' in f])

@@ -1,0 +1,15 @@
+XML XML\Art\CIV4ArtDefines_Building.xml  ART_DEF_BUILDING_HQ_MOONBEAN_COFFEE  [Type]
+XML XML\Art\CIV4ArtDefines_Building.xml  ART_DEF_BUILDING_MOONBEAN_COFFEESHOP  [Type]
+XML XML\Art\CIV4ArtDefines_Unit.xml  ART_DEF_UNIT_CEO_MOONBEAN_EXECUTIVE  [Type]
+XML XML\Buildings\Regular_CIV4BuildingInfos.xml  BUILDING_MOONBEAN_COFFEESHOP  [ArtDefineTag,Civilopedia,Description,PrereqCorporation,Type]
+XML XML\Buildings\SpecialBuildings_CIV4BuildingInfos.xml  BUILDING_HQ_MOONBEAN_COFFEE  [ArtDefineTag,Civilopedia,Description,FoundsCorporation,GlobalCorporationCommerce,Type]
+XML XML\Civilizations\CIV4CivicInfos.xml  CIVIC_SPECIALIZED  [BuildingType]
+XML XML\GameInfo\CIV4CorporationInfo.xml  CORPORATION_MOONBEAN  [Civilopedia,Description,Type]
+TXT XML\GameText\Corporations_CIV4GameText.xml  TXT_KEY_BUILDING_CORPORATION_MOONBEAN
+TXT XML\GameText\Corporations_CIV4GameText.xml  TXT_KEY_BUILDING_HQ_MOONBEAN_COFFEE
+TXT XML\GameText\Corporations_CIV4GameText.xml  TXT_KEY_BUILDING_HQ_MOONBEAN_COFFEE_PEDIA
+TXT XML\GameText\Corporations_CIV4GameText.xml  TXT_KEY_BUILDING_MOONBEAN_COFFEESHOP
+TXT XML\GameText\Corporations_CIV4GameText.xml  TXT_KEY_BUILDING_MOONBEAN_COFFEESHOP_PEDIA
+TXT XML\GameText\Units_CIV4GameText.xml  TXT_KEY_UNIT_MOONBEAN_EXECUTIVE
+XML XML\Units\U_Land_CIV4UnitInfos.xml  UNIT_MOONBEAN_EXECUTIVE  [BuildingType,CorporationType,Description,EarlyArtDefineTag,LateArtDefineTag,PrereqCorporation,Type]
+XML XML\Units\U_Land_CIV4UnitInfos.xml  UNIT_MERCHANT  [BuildingType]

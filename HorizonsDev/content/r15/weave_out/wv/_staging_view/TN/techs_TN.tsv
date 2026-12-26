@@ -1,0 +1,8 @@
+type	advisor	flavors	effects	quote_source
+TECH_HZ_ABACUS	ADVISOR_ECONOMY	FLAVOR_GOLD:4;FLAVOR_SCIENCE:3	bGoodyTech:1	Polybius, Histories 5.26.13 (on courtiers), 2nd century BC; tr. W. R. Paton, Loeb Classical Library 1922 (LacusCurtius text); "for those" capitalised at the start
+TECH_HZ_POSITIONAL_NOTATION	ADVISOR_SCIENCE	FLAVOR_SCIENCE:5;FLAVOR_GOLD:3	iGlobalTradeModifier:5	Leonardo of Pisa (Fibonacci), Liber Abaci, 1202, opening of chapter 1; tr. L. E. Sigler, Springer 2002, as quoted in A. F. Horadam's review, Fibonacci Quarterly 42.1 (2004)
+TECH_HZ_LOGARITHMS	ADVISOR_SCIENCE	FLAVOR_SCIENCE:6;FLAVOR_PRODUCTION:2		Henry Briggs, letter of 10 March 1615 to a friend, quoted in the MacTutor biography of John Napier (St Andrews)
+TECH_HZ_PROBABILITY	ADVISOR_ECONOMY	FLAVOR_GOLD:4;FLAVOR_SCIENCE:4		Laplace, Essai philosophique sur les probabilites, 1814 ("la theorie des probabilites n'est, au fond, que le bon sens reduit au calcul"), English as on Wikiquote; the opening clause "One sees, from this Essay, that" is left out
+TECH_HZ_MECHANICAL_COMPUTATION	ADVISOR_SCIENCE	FLAVOR_SCIENCE:5;FLAVOR_PRODUCTION:3;FLAVOR_GOLD:2		Ada Lovelace, Note G to her translation of L. F. Menabrea, Sketch of the Analytical Engine, Taylor's Scientific Memoirs vol. 3, 1843 (text at fourmilab.ch/babbage/sketch.html); replaces Note A, which TL uses for the Jacquard Loom
+TECH_HZ_INFORMATION_THEORY	ADVISOR_SCIENCE	FLAVOR_SCIENCE:6;FLAVOR_ESPIONAGE:2		Claude E. Shannon, A Mathematical Theory of Communication, Bell System Technical Journal, 1948, introduction
+TECH_HZ_PUBLIC_KEY_CRYPTOGRAPHY	ADVISOR_SCIENCE	FLAVOR_ESPIONAGE:5;FLAVOR_GOLD:3;FLAVOR_SCIENCE:3		W. Stanley Jevons, The Principles of Science, 1874 (quoted on Wikipedia, William Stanley Jevons, "Jevons's number")

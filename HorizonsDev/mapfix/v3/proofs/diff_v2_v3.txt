@@ -1,0 +1,24 @@
+--- v2/C2C_Sol.py
++++ v3/C2C_Sol.py
+@@ -2,3 +2,3 @@
+ #	FILE:	 C2C_Sol.py
+-#	PURPOSE: Sol-system map for the Dyson-swarm endgame redesign (revision 2).
++#	PURPOSE: Sol-system map for the Dyson-swarm endgame redesign (revision 3).
+ #
+@@ -1194,3 +1194,16 @@
+ def afterGeneration():
++	# Revision 3: the Horizons Earth natural wonders (Contrib\HzAtlas.py) are placed after fixEarthClimate, on the
++	# final water terrains (inside placeC2CBonuses all of Earth's water is still tropical). Without HzAtlas, or if it
++	# fails, this is revision 2 exactly.
++	try:
++		import HzAtlas
++		HzAtlas.deferEarthWonders()
++	except:
++		pass
+ 	MGU.placeC2CBonuses()
+ 	fixEarthClimate()
++	try:
++		import HzAtlas
++		HzAtlas.placeDeferredEarth()
++	except:
++		pass

@@ -1,0 +1,14 @@
+Same script, stock C2C bonus latitude limits (poles at 90) instead of the installed 'rescaled' ones:
+
+size 0 option 0: map edge latitude 90/-90; DLL latitude at rows (row:lat; rows = bottom edge, bottom of Earth, equator, top of Earth, top edge): 0:90,22:44,43:1,65:44,87:90
+    climate zone rows tropical/temperate/polar: 12/20/56; Earth water: COAST 173, COAST_POLAR 102, COAST_TROPICAL 121, OCEAN 184, OCEAN_POLAR 70, OCEAN_TROPICAL 105, SEA 95, SEA_POLAR 62, SEA_TROPICAL 99
+    checks not zero: none
+size 3 option 0: map edge latitude 90/-90; DLL latitude at rows (row:lat; rows = bottom edge, bottom of Earth, equator, top of Earth, top edge): 0:90,32:51,75:0,119:51,151:90
+    climate zone rows tropical/temperate/polar: 24/42/86; Earth water: COAST 362, COAST_POLAR 252, COAST_TROPICAL 264, LAKE_SHORE 7, OCEAN 1293, OCEAN_POLAR 323, OCEAN_TROPICAL 938, SEA 277, SEA_POLAR 181, SEA_TROPICAL 245
+    checks not zero: none
+size 3 option 1: map edge latitude 90/-90; DLL latitude at rows (row:lat; rows = bottom edge, bottom of Earth, equator, top of Earth, top edge): 0:90,28:56,75:0,123:56,151:90
+    climate zone rows tropical/temperate/polar: 24/46/82; Earth water: COAST 387, COAST_POLAR 276, COAST_TROPICAL 270, LAKE_SHORE 12, OCEAN 1591, OCEAN_POLAR 413, OCEAN_TROPICAL 1094, SEA 332, SEA_POLAR 193, SEA_TROPICAL 251
+    checks not zero: none
+size 7 option 2: map edge latitude 90/-90; DLL latitude at rows (row:lat; rows = bottom edge, bottom of Earth, equator, top of Earth, top edge): 0:90,47:50,107:0,168:50,215:90
+    climate zone rows tropical/temperate/polar: 32/58/126; Earth water: COAST 511, COAST_POLAR 330, COAST_TROPICAL 355, LAKE_SHORE 13, OCEAN 2665, OCEAN_POLAR 862, OCEAN_TROPICAL 1966, SEA 475, SEA_POLAR 299, SEA_TROPICAL 333
+    checks not zero: none

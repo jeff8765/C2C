@@ -1,0 +1,38 @@
+regex <iFoodKept> : 20 entries match
+by class: {'WW': 3, 'NW': 1, 'REG': 16}
+
+--- BUILDING_FACTORY_REFRIGERATORS [REG] TECH_REFRIGERATION x68 cost 800 live=True (Regular_CIV4BuildingInfos.xml)
+	<iFoodKept>20</iFoodKept>
+
+--- BUILDING_MODERN_GRANARY [REG] TECH_AGRICULTURAL_ENGINEERING x66 cost 740 live=True (Regular_CIV4BuildingInfos.xml)
+	<iFoodKept>20</iFoodKept>
+
+--- BUILDING_ELECTRONICS_MANUFACTURING_DISTRICT [REG] TECH_RAPID_PROTOTYPING x93 cost 2405 live=True (Regular_CIV4BuildingInfos.xml)
+	<iFoodKept>25</iFoodKept>
+
+--- BUILDING_MODERN_WAREHOUSE [REG] TECH_CHEMISTRY x56 cost 495 live=True (Regular_CIV4BuildingInfos.xml)
+	<iFoodKept>9</iFoodKept>
+
+--- BUILDING_PALACE_OF_POTALA [WW] TECH_EDUCATION x48 cost 2208 live=True (GreatWonders_CIV4BuildingInfos.xml)
+	<iFoodKept>20</iFoodKept>
+
+--- BUILDING_INTERSTELLAR_CRYONIC_SLEEPING_QUARTERS [REG] TECH_INTERSTELLAR_TRAVEL x124 cost 1192 live=False (P2K_CIV4BuildingInfos.xml)
+	<iFoodKept>-5</iFoodKept>
+
+--- BUILDING_INTERSTELLAR_CIRCULAR_WASTE_MANAGEMENT [REG] TECH_CLOSED_ECONOMIES x126 cost 1548 live=True (P2K_CIV4BuildingInfos.xml)
+	<iFoodKept>5</iFoodKept>
+
+--- BUILDING_PLANETARY_IMMIGRATION_OFFICE [REG] TECH_FUSION_SPACECRAFT x126 cost 9105 live=True (Regular_CIV4BuildingInfos.xml)
+	<iFoodKept>5</iFoodKept>
+
+--- BUILDING_INTERSTELLAR_CONTROLLED_BREEDING [REG] TECH_PRECISION_SOCIAL_ENGINEERING x127 cost 1757 live=True (P2K_CIV4BuildingInfos.xml)
+	<iFoodKept>-5</iFoodKept>
+
+--- BUILDING_CELLAR [REG] TECH_MASONRY x24 cost 146 live=True (Regular_CIV4BuildingInfos.xml)
+	<iFoodKept>2</iFoodKept>
+
+--- BUILDING_ICEHOUSE [REG] TECH_MASONRY x24 cost 146 live=True (Regular_CIV4BuildingInfos.xml)
+	<iFoodKept>4</iFoodKept>
+
+--- BUILDING_INTERSTELLAR_ADAPTED_HUMANS [REG] TECH_ADAPTIVE_RADIATION x130 cost 2536 live=True (P2K_CIV4BuildingInfos.xml)
+	<iFoodKept>10</iFoodKept>

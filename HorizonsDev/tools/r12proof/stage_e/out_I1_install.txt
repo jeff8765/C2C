@@ -1,0 +1,106 @@
+$ python tools\integrate.py install --dll rebuilt15
+(exit 0)
+tech unit preflight ok (scratch copy): check, apply, apply again, revert; 540 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 517 of them; core file 1106602 -> 1135657 bytes; every prerequisite resolves; revert = original bytes
+engine unit: rebuilt14 in use now (sha1 dcd90ab698c5); round 10 will use rebuilt15 (copied into engine/dll from content/r10/engine/dll)
+engine unit (round 12 Act I): rebuilt14 in use now (sha1 dcd90ab698c5); Act I will use rebuilt15 (copyable)
+round 12: final/ carries KA KB KT KS KE KP KX VK VL JK (acts I,II,III); installed now: VK VL JK
+BUILDING_DYSON_SWARM_COORDINATOR: already fixed
+BUILDING_SOLAR_DYSON_SPHERE: already fixed
+tech unit: the installed core patch is not what final/ gives - taking it off before the files change
+  core tech file reverted by apply_core_patch_techs.py: its original, 1106602 bytes, sha256 009688077074; backup removed
+round-11 state: 5 files of the round-11 game archived before round 12 replaces them (C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx\backups_r11_state)
+engine unit: variant rebuilt15: copied from C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\engine\dll\rebuilt15 (sha1 df91ef0b6f48)
+  in use now: rebuilt15  (10440704 bytes, sha1 df91ef0b6f48)
+engine unit: rebuilt15 in use (before round 10: rebuilt7g, written down in C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx\backups_r10_engine.json)
+installed 231 files (0 mod files replaced with backup, 7 pack files refreshed)
+pruned 0 stale files from the pack's own folders
+MLF: already registered
+map script: already installed
+core patch LD (apply_core_patch_ld.py): already applied
+core patch AY (apply_core_patch_ay.py):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/Python/Platyping/NaturalWonders.py: already applied
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Python/Contrib/HzAtlas.py: updated
+core patch TX (apply_core_patch_tx.py):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/Python/Contrib/HzTapestry.py: updated
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Python/Screens/Advisors/CvCivicsScreen.py: already applied
+Assets/Python/Screens/Advisors/CvForeignAdvisor.py: already applied
+Assets/Python/Contrib/DynamicCivNames.py: already applied
+core patch DA (apply_core_patch_da.py):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Python/Screens/CvVictoryScreen.py: already applied
+Assets/Python/Contrib/HzTapestry.py: patched (pack file, no backup)
+core patch BA (apply_core_patch_ba.py):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Python/Contrib/HzTapestry.py: patched (pack file, no backup)
+core patch GX (apply_core_patch_gx.py):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/XML/Schema/C2C_CIV4TerrainSchema.xml: already applied
+core patch GX (apply_core_patch_r10.py):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+    option  Assets/XML/GameInfo/CIV4GameOptionInfos.xml: GAMEOPTION_MAP_MULTIPLE_IMPROVEMENTS applied (last entry)
+    lsystem Assets/XML/Buildings/CIV4PlotLSystem.xml: applied (generated 1060044 bytes, 45 Types drawn, from original e18e3b563e17)
+    python  strata_py_patch.py: 4 of 5 edits applied (1 pending)
+check: ok - each part is applied or can be applied
+Assets/XML/GameInfo/CIV4GameOptionInfos.xml: already applied
+Assets/XML/Buildings/CIV4PlotLSystem.xml: already applied
+    python  written   Assets/Python/Contrib/HzAtlas.py
+    python  unchanged Assets/Python/CvGameUtils.py
+    python  unchanged Assets/Python/EntryPoints/CvRandomEventInterface.py
+core patch GU (apply_core_patch_gu.py):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/XML/GameText/Global_CIV4GameText.xml: already applied
+Assets/XML/GameText/Improvements_CIV4GameText.xml: already applied
+Assets/XML/GameText/Build_CIV4GameText.xml: already applied
+core patch LG (apply_core_patch_lg.py):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/Python/EntryPoints/CvRandomEventInterface.py: already applied
+Assets/Python/Screens/Advisors/CvForeignAdvisor.py: already applied
+Assets/Python/Screens/Advisors/CvCivicsScreen.py: already applied
+Assets/Python/Contrib/HzTapestry.py: patched (pack file, no backup)
+core patch KA (apply_core_patch_r12.py):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/XML/Schema/C2C_CIV4UnitSchema.xml: patched (backup C2C_CIV4UnitSchema.xml.pre-horizons.bak created)
+core patch KA (apply_core_patch_r12defs.py):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/XML/GlobalDefinesAlt.xml: switch OFF - nothing to apply
+core patch KP (apply_core_patch_kp.py):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/Python/EntryPoints/CvRandomEventInterface.py: patched (existing backup kept)
+Assets/Config/init.xml: patched (existing backup kept)
+core patch JK (apply_core_patch_jk.py):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx
+Assets/Python/Screens/CvMainInterface.py: already applied
+Assets/Config/init.xml: already applied
+core patch tables (core_patch.py AP AQ):
+mod root: C:\Users\jeffr\AppData\Local\Temp\claude\7acef40f1dccca9d\b9025dca-9203-468d-bbb2-3606a3ab452b\scratchpad\se2\sbx; batches: AP AQ
+Assets/Python/EntryPoints/CvCultureLinkInterface.py  (LF)  unchanged
+    AP CIVILIZATION_HZ_VIETNAM            in block
+    AP CIVILIZATION_HZ_MAJAPAHIT          in block
+    AP CIVILIZATION_HZ_CHOLA              in block
+    AP CIVILIZATION_HZ_NUBIA              in block
+    AP CIVILIZATION_HZ_SWAHILI            in block
+    AP CIVILIZATION_HZ_KONGO              in block
+    AP CIVILIZATION_HZ_PHOENICIA          in block
+    AP CIVILIZATION_HZ_ARMENIA            in block
+    AQ CIVILIZATION_HZ_GEORGIA            in block
+    AQ CIVILIZATION_HZ_HUNGARY            in block
+    AQ CIVILIZATION_HZ_VENICE             in block
+    AQ CIVILIZATION_HZ_HUNS               in block
+    AQ CIVILIZATION_HZ_MAPUCHE            in block
+    AQ CIVILIZATION_HZ_SHAWNEE            in block
+    AQ CIVILIZATION_HZ_HAITI              in block
+    AQ CIVILIZATION_HZ_GRAN_COLOMBIA      in block
+Assets/Python/Contrib/DynamicCivNames.py  (LF)  unchanged
+    AP LEADER_HZ_TRUNG_TRAC               in block
+    AP LEADER_HZ_AMANIRENAS               in block
+    AQ LEADER_HZ_TAMAR                    in block
+tech unit: core patch (apply_core_patch_techs.py apply):
+  core tech file patched (1135657 bytes, sha256 6cd224c18e51; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+verified: all 6646 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+verified: tech unit whole - installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)

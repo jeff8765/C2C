@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Horizons module, batch GO: improvement art defines. FALLBACK models: every NIF here is a LIVE model until
+     the model makers deliver the ids of CONTENT_PLAN_R10.md section 7 (art_GO.tsv); buttons are live buttons
+     to be repainted. The plot-art file (R10\engine\gfx\make_layer_lsystem.py) takes the NIF / KFM from here. -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<ImprovementArtInfos>
+		<!-- Propellant Depot: model B4; fallback = ART_DEF_IMPROVEMENT_HZ_LAGRANGE_DEPOT -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_PROPELLANT_DEPOT</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.2</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_Starbase/Starbase.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_Starbase/Starbase.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_lagrange_depot.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Laser Relay Station: model B5; fallback = ART_DEF_IMPROVEMENT_RADAR_TOWER -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_LASER_RELAY</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.45</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/radar/Radar.nif</NIF>
+			<KFM/>
+			<Button>Art/Structures/Improvements/radar/radar_button.dds</Button>
+		</ImprovementArtInfo>
+	</ImprovementArtInfos>
+</Civ4ArtDefines>

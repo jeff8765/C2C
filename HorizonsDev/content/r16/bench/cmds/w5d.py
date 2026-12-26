@@ -1,0 +1,5 @@
+cap = capital()
+pop0 = cap.getPopulation()
+depart(0, cap, SHIP)
+say('DEPART %s: hall %d, population %d -> %d; %s' % (SHIP, cap.hasBuilding(hallOf(SHIP)), pop0, cap.getPopulation(), ship15()))
+autoplay(9)

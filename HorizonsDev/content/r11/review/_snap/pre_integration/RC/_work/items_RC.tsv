@@ -1,0 +1,16 @@
+kind	type	name	tech	and_techs	cost	cost_col	cats	summary
+REG	BUILDING_HZ_OFFICE_OF_CEREMONIES	Office of Ceremonies	TECH_HZ_COURT_CEREMONIAL		280	40	MAPCATEGORY_EARTH	+1 happy, +1 gold, +2 culture
+WW	BUILDING_HZ_MAGNAURA	Magnaura	TECH_HZ_COURT_CEREMONIAL		1680	40	MAPCATEGORY_EARTH	+2 happy, +4 gold, +6 culture (doubles), +20 percent Great People rate, Great Statesman points, tourism 4; needs pop 5 and an Office of Ceremonies
+REG	BUILDING_HZ_CHAPEL_ROYAL	Chapel Royal	TECH_HZ_CORONATION_RITES		380	49	MAPCATEGORY_EARTH	+1 happy, +3 culture, Great Artist points
+WW	BUILDING_HZ_REIMS_CATHEDRAL	Reims Cathedral	TECH_HZ_CORONATION_RITES		2280	49	MAPCATEGORY_EARTH	+3 happy, +2 gold, +8 culture (doubles), Great Prophet points, tourism 5; needs pop 6 and a Chapel Royal
+REG	BUILDING_HZ_HERALDS_COLLEGE	Heralds' College	TECH_HZ_ORDERS_OF_KNIGHTHOOD		380	49	MAPCATEGORY_EARTH	+2 gold, +1 culture, +2 espionage, +10 percent Great General rate
+WW	BUILDING_HZ_ST_GEORGES_CHAPEL	St George's Chapel	TECH_HZ_ORDERS_OF_KNIGHTHOOD		2280	49	MAPCATEGORY_EARTH	+2 happy, +3 gold, +6 culture (doubles), +2 experience, +25 percent Great General rate, Great General points, tourism 4; needs pop 6 and a Heralds' College
+REG	BUILDING_HZ_NOBLE_ACADEMY	Noble Academy	TECH_HZ_COURT_SOCIETY		580	60	MAPCATEGORY_EARTH	+3 research, +2 culture, +1 espionage, education 6
+NW	BUILDING_HZ_CAPSTONE_CROWN	Crown Jewels	TECH_HZ_COURT_SOCIETY		1160	60	MAPCATEGORY_EARTH	capstone: every Office of Ceremonies and every Chapel Royal +1 culture; Tradition of the Crown for units trained here; needs 2 Offices of Ceremonies and 2 Chapels Royal
+REG	BUILDING_HZ_HALL_OF_FLAGS	Hall of Flags	TECH_HZ_NATIONAL_SYMBOLS		870	70	MAPCATEGORY_EARTH	+1 happy, +3 culture, -10 percent war weariness
+WW	BUILDING_HZ_ALTAR_OF_THE_FATHERLAND	Altar of the Fatherland	TECH_HZ_NATIONAL_SYMBOLS		5220	70	MAPCATEGORY_EARTH	+3 happy, +10 culture (doubles), -20 percent war weariness, +1 experience in every city, Great Artist points, tourism 6; needs pop 10 and a Hall of Flags
+REG	BUILDING_HZ_INDEPENDENCE_SQUARE	Independence Square	TECH_HZ_SELF_DETERMINATION		1685	85	MAPCATEGORY_EARTH	+2 happy, +1 gold, +4 culture, tourism 3
+REG	BUILDING_HZ_STATE_DATA_EXCHANGE	State Data Exchange	TECH_HZ_DIGITAL_STATEHOOD		7805	122	MAPCATEGORY_CISLUNAR,MAPCATEGORY_SOLAR_SYSTEM	space: +4 production, +10 gold, +12 research, +8 espionage
+REG	BUILDING_HZ_DIGITAL_CITIZENSHIP_OFFICE	Digital Citizenship Office	TECH_HZ_DIGITAL_STATEHOOD		7805	122	MAPCATEGORY_CISLUNAR,MAPCATEGORY_SOLAR_SYSTEM	space: +14 gold, +8 culture, +1 happy, 2 Merchant slots; needs a State Data Exchange
+UNIT	UNIT_HZ_YEOMEN_OF_THE_GUARD	Yeomen of the Guard	TECH_HZ_CORONATION_RITES		460	49	MAPCATEGORY_EARTH	Early Imperial Guard x47 (387 hammers, strength 18) -> Renaissance Imperial Guard x61 (568, 30)
+UNIT	UNIT_HZ_MUSKETEERS_OF_THE_GUARD	Musketeers of the Guard	TECH_HZ_COURT_SOCIETY	TECH_FLINTLOCK	640	60	MAPCATEGORY_EARTH	Renaissance Imperial Guard x61 (568 hammers, strength 30) -> Palace Guard (UC, x77, 900, 42; not named) -> Modern Imperial Guard x87 (1237, 60)

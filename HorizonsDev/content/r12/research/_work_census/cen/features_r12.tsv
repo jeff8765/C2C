@@ -1,0 +1,148 @@
+type	name	src	yields	riverside	health	movement	defense	appearance	growth	spread	flags	terrains	mapcat	theme
+FEATURE_ICE	Ice	core	0/0/0	0/0/0		2					bAddsFreshWater bImpassable	COAST_POLAR OCEAN_POLAR SEA_POLAR TRENCH_POLAR		
+FEATURE_JUNGLE	Jungle	core	-1/0/0	0/0/0	-20	2	50		10			GRASSLAND MUDDY LUSH MARSH		forest
+FEATURE_OASIS	Oasis	core	3/0/2	0/0/0				1000			bNoCoast bNoRiver bNoAdjacent bRequiresFlatlands bAddsFreshWater bIgnoreTerrainCulture	DESERT DUNES SCRUB		water
+FEATURE_FLOOD_PLAINS	Flood Plains	core	1/0/0	1/0/1	-40			4000			bRequiresFlatlands bRequiresRiver bIgnoreTerrainCulture	DESERT DUNES MUDDY PLAINS SCRUB		water
+FEATURE_FOREST	Forest	core	0/1/0	0/0/0	25	1	50					GRASSLAND PLAINS TAIGA LUSH MUDDY		forest
+FEATURE_FOREST_YOUNG	Young Forest	core	0/1/0	0/0/0	25		20	400	15			GRASSLAND PLAINS TAIGA LUSH MUDDY		forest
+FEATURE_FOREST_BURNT	Burnt Forest	core	0/0/0	0/0/0		1	15	100				GRASSLAND PLAINS TAIGA LUSH MUDDY		forest
+FEATURE_FOREST_ANCIENT	Ancient Forest	core	1/1/0	0/0/0	50	2	50	300				GRASSLAND PLAINS TAIGA LUSH MUDDY		forest
+FEATURE_SWAMP	Swamp	core	-1/0/0	0/0/1	-50	3	25	200			bRequiresFlatlands bAddsFreshWater	MARSH MUDDY LUSH GRASSLAND		water
+FEATURE_INFECTIOUS_SMOG	Infectious Smog	core	-10/-10/-10	0/0/0	-100	1				500		BADLAND BARREN COAST COAST_POLAR COAST_TROPICAL LAKE_SHORE DESERT DUNES GRASSLAND ICE JAGGED LUSH +12		
+FEATURE_FALLOUT	Fallout	core	-5/-5/-5	0/0/0	-80	1			60		bNoImprovement			
+FEATURE_PLAGUED_SMOG	Plagued Smog	core	-25/-25/-25	0/0/0	-200	4				1000		BADLAND BARREN COAST COAST_POLAR COAST_TROPICAL LAKE_SHORE DESERT DUNES GRASSLAND ICE JAGGED LUSH +12		
+FEATURE_BAMBOO	Bamboo	core	0/2/0	0/0/0		1	50	500	20			LUSH MUDDY ROCKY MARSH		forest
+FEATURE_CACTUS	Cactus	core	1/-1/0	0/0/0				800	10		bRequiresFlatlands	DESERT SCRUB		
+FEATURE_SAVANNA	Savanna	core	0/1/0	0/0/1	25		10	1000	15			DESERT PLAINS GRASSLAND ROCKY SCRUB		forest
+FEATURE_MANGROVE	Mangrove	core	0/0/0	0/0/0		2	25	200	10		bNoCity bCoastalOnly bRequiresFlatlands	MARSH LUSH MUDDY COAST_TROPICAL		forest
+FEATURE_VERY_TALL_GRASS	Very Tall Grass	core	1/0/0	0/0/0	10		15	500	20			GRASSLAND PLAINS MARSH LUSH MUDDY ROCKY SCRUB		
+FEATURE_VOLCANO_ACTIVE	Volcano - Active	core	0/1/0	0/0/0		1		300			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak	BARREN ROCKY BADLAND JAGGED		
+FEATURE_VOLCANO_DORMANT	Volcano - Dormant	core	0/0/0	0/0/0				300			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak	BARREN ROCKY BADLAND JAGGED		
+FEATURE_CRATER	Crater	core	0/0/0	0/0/0		1	-15	60				BARREN DESERT GRASSLAND ICE LUSH MUDDY PERMAFROST PLAINS ROCKY BADLAND JAGGED SALT_FLATS +3		
+FEATURE_TAR_PIT	Tar Pit	core	0/1/0	0/0/0		2	-50	50			bRequiresFlatlands	MARSH MUDDY LUSH GRASSLAND PLAINS BARREN ROCKY BADLAND JAGGED SCRUB DESERT TAIGA +1		
+FEATURE_POLAR_ROCK_ARCH	Polar Outcrop	core	0/0/0	0/0/0		1	15	50				ICE PERMAFROST JAGGED TAIGA TUNDRA		
+FEATURE_POLAR_ROCK_ARCH2	Polar Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	ICE PERMAFROST JAGGED TAIGA TUNDRA		
+FEATURE_POLAR_ROCK_FORM1	Polar Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	ICE PERMAFROST JAGGED TAIGA TUNDRA		
+FEATURE_POLAR_ROCK_FORM2	Polar Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	ICE PERMAFROST JAGGED TAIGA TUNDRA		
+FEATURE_POLAR_ROCK_FORM3	Polar Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	ICE PERMAFROST JAGGED TAIGA TUNDRA		
+FEATURE_POLAR_ROCK_FORM4	Polar Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	ICE PERMAFROST JAGGED TAIGA TUNDRA		
+FEATURE_DARK_ROCK_ARCH	Dark Outcrop	core	0/0/0	0/0/0		1	15	50				ROCKY BARREN		
+FEATURE_DARK_ROCK_ARCH2	Dark Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	ROCKY BARREN		
+FEATURE_DARK_ROCK_FORM1	Dark Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	ROCKY BARREN		
+FEATURE_DARK_ROCK_FORM2	Dark Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	ROCKY BARREN		
+FEATURE_DARK_ROCK_FORM3	Dark Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	ROCKY BARREN		
+FEATURE_DARK_ROCK_FORM4	Dark Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	ROCKY BARREN		
+FEATURE_ROCK_ARCH	Outcrop	core	0/0/0	0/0/0		1	15	50				DESERT DUNES BADLAND SCRUB		
+FEATURE_ROCK_ARCH2	Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	DESERT DUNES BADLAND SCRUB		
+FEATURE_ROCK_FORM1	Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	DESERT DUNES BADLAND SCRUB		
+FEATURE_ROCK_FORM2	Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	DESERT DUNES BADLAND SCRUB		
+FEATURE_ROCK_FORM3	Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	DESERT DUNES BADLAND SCRUB		
+FEATURE_ROCK_FORM4	Outcrop	core	0/0/0	0/0/0		1	15	50			bGraphicalOnly	DESERT DUNES BADLAND SCRUB		
+FEATURE_CORAL_REEF	Coral Reef	core	0/0/2	0/0/0		4		500	5			COAST COAST_POLAR COAST_TROPICAL LAKE LAKE_SHORE		
+FEATURE_CORAL_REEF_BEACON	Coral Reef (Beacon)	core	1/0/3	0/0/0		2		-1				COAST COAST_POLAR COAST_TROPICAL LAKE LAKE_SHORE		
+FEATURE_CORAL_REEF_LIGHTHOUSE	Coral Reef (Lighthouse)	core	1/1/4	0/0/0		1		-1				COAST COAST_POLAR COAST_TROPICAL LAKE LAKE_SHORE		
+FEATURE_PEAT_BOG	Peat Bog	core	-1/0/0	0/0/1	-50	2	25	80			bRequiresFlatlands bAddsFreshWater bNoCity	TAIGA PLAINS GRASSLAND		water
+FEATURE_KELP	Kelp	core	1/0/1	0/0/0		1		400	15			COAST COAST_POLAR LAKE_SHORE		
+FEATURE_SEA_GRASS	Sea Grass	core	1/0/1	0/0/0		1		400	15			COAST COAST_TROPICAL		
+FEATURE_REEF	Reef	core	-1/0/0	0/0/0		5		400			bNukeImmune	COAST COAST_POLAR COAST_TROPICAL LAKE LAKE_SHORE		
+FEATURE_REEF_BEACON	Reef (Beacon)	core	0/0/1	0/0/0		2		-1				COAST COAST_POLAR COAST_TROPICAL LAKE LAKE_SHORE		
+FEATURE_REEF_LIGHTHOUSE	Reef (Lighthouse)	core	0/1/2	0/0/0		1		-1				COAST COAST_POLAR COAST_TROPICAL LAKE LAKE_SHORE		
+FEATURE_CAVES	Caves	core	0/0/0	0/0/0			30	500			bNoAdjacent	BARREN DESERT DUNES GRASSLAND ICE LUSH MARSH MUDDY PERMAFROST PLAINS ROCKY BADLAND +5		
+FEATURE_CITY_RUINS	City Ruins	core	0/0/0	0/0/0		1	15							
+FEATURE_ARCOLOGY_RUINS	Arcology Ruins	core	0/0/0	0/0/0		1	15							
+FEATURE_RADIATION_CLOUD	Radiation Cloud	core	0/0/0	0/0/0		1					bNoImprovement bNukeImmune			
+FEATURE_PLATY_AUYANTEPUI	Auy?ntepui	core	0/0/0	0/0/0							bNoCoast bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak bIgnoreTerrainCulture	GRASSLAND		
+FEATURE_PLATY_GREAT_BARRIER	Great Barrier Reef	core	1/0/2	0/0/0		5					bNoCity bNukeImmune bIgnoreTerrainCulture	COAST_TROPICAL		
+FEATURE_GREAT_BARRIER_REEF_BEACON	Great Barrier Reef (Beacon)	core	2/0/3	0/0/0		2		-1			bNoCity bNukeImmune bIgnoreTerrainCulture	COAST_TROPICAL		
+FEATURE_GREAT_BARRIER_REEF_LIGHTHOUSE	Great Barrier Reef (Lighthouse)	core	2/1/4	0/0/0		1		-1			bNoCity bNukeImmune bIgnoreTerrainCulture	COAST_TROPICAL		
+FEATURE_PLATY_EVEREST	Mount Everest	core	0/0/0	0/0/0		2					bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak bIgnoreTerrainCulture	ICE PERMAFROST JAGGED TUNDRA		
+FEATURE_PLATY_FUJI	Mount Fuji	core	0/0/0	0/0/0		1					bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak bIgnoreTerrainCulture	ICE PERMAFROST JAGGED TUNDRA		
+FEATURE_PLATY_AURORA	Aurora	core	0/0/0	0/0/0							bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	ICE TUNDRA TAIGA		
+FEATURE_PLATY_BAIKAL	Lake Baikal	core	0/0/0	0/0/0		1					bNoCoast bNoRiver bRequiresFlatlands bAddsFreshWater bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	GRASSLAND PLAINS TAIGA		water
+FEATURE_PLATY_BARRINGER_CRATER	Barringer Crater	core	0/0/0	0/0/0		1					bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	SCRUB DESERT BARREN		
+FEATURE_PLATY_BASALT_ORGAN	Basalt Organ	core	0/0/0	0/0/0		1	25				bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	SALT_FLATS BARREN ROCKY		
+FEATURE_PLATY_DEVILS_TABLE	Devil's Table	core	0/0/0	0/0/0		1	25				bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	PLAINS DESERT SCRUB		
+FEATURE_PLATY_SOPKA	Klyuchevskaya Sopka	core	0/0/0	0/0/0		1					bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak bIgnoreTerrainCulture	ICE PERMAFROST JAGGED TUNDRA		
+FEATURE_PLATY_KRAKATOA	Krakatoa	core	0/0/0	0/0/0		1					bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak bIgnoreTerrainCulture	COAST COAST_TROPICAL SEA SEA_TROPICAL		
+FEATURE_PLATY_NGORONGORO_CRATER	Ngorongoro Crater	core	0/0/0	0/0/0		1					bAddsFreshWater bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	PLAINS GRASSLAND SCRUB		
+FEATURE_PLATY_NUKUORO	Nukuoro	core	0/0/0	0/0/0		2					bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	COAST_TROPICAL		
+FEATURE_PLATY_PAMUKKALE	Pamukkale	core	0/0/0	0/0/0		2					bRequiresFlatlands bAddsFreshWater bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	TAIGA ICE TUNDRA		
+FEATURE_PLATY_PRAVCICKA_BRANA	Pravcicka Brana	core	0/0/0	0/0/0		2	25				bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	PLAINS ROCKY SCRUB		
+FEATURE_PLATY_SHARK_BAY	Shark Bay	core	0/0/0	0/0/0		2	25				bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	COAST COAST_TROPICAL		
+FEATURE_PLATY_SINAI	Mt. Sinai	core	0/0/0	0/0/0							bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak bIgnoreTerrainCulture	DESERT DUNES		
+FEATURE_PLATY_SUGARLOAF	Sugarloaf Mountain	core	0/0/0	0/0/0							bNoCoast bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak bIgnoreTerrainCulture	COAST COAST_TROPICAL COAST_POLAR		
+FEATURE_PLATY_ULURU	Uluru	core	0/0/0	0/0/0		1	25				bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	DESERT SCRUB		
+FEATURE_PLATY_VICTORIA_FALLS	Victoria Falls	core	0/0/0	0/0/0		1					bNoRiver bRequiresFlatlands bAddsFreshWater bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	LUSH MUDDY MARSH		
+FEATURE_PLATY_KILIMANJARO	Kilimanjaro	core	0/0/0	0/0/0		2					bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak bIgnoreTerrainCulture	SCRUB		
+FEATURE_PLATY_DEAD_SEA	Dead Sea	core	0/0/0	0/0/0		1					bNoRiver bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	SALT_FLATS DESERT		
+FEATURE_OORT_CLOUD	Oort Cloud	module:Pepper2000	0/0/0	0/0/0		2	50					TRANSTELLAR_SPACE TRANSNEPTUNIAN_SPACE		
+FEATURE_SEDNOID	Sednoid	module:Pepper2000	0/0/0	0/0/0		2	50					TRANSNEPTUNIAN_SPACE		
+FEATURE_BLUE_DWARF	Blue Dwarf	module:Pepper2000	0/0/0	0/0/0		2	50					ORION_ARM MILKY_WAY		
+FEATURE_BLUE_SUPERGIANT	Blue Supergiant	module:Pepper2000	0/0/0	0/0/0		2	50				bNoCity	ORION_ARM MILKY_WAY		
+FEATURE_BROWN_DWARF	Brown Dwarf	module:Pepper2000	0/0/0	0/0/0		2	50					TRANSTELLAR_SPACE		
+FEATURE_CARBON_PLANET	Carbon Planet	module:Pepper2000	0/0/0	0/0/0		2	50					TRANSTELLAR_SPACE		
+FEATURE_CHTHONIAN_PLANET	Chthonian Planet	module:Pepper2000	0/0/0	0/0/0		2	50					TRANSTELLAR_SPACE		
+FEATURE_DESERT_PLANET	Desert Planet	module:Pepper2000	0/0/0	0/0/0		2	50					TRANSTELLAR_SPACE		reclaim
+FEATURE_DWARF_GALAXY	Dwarf Galaxy	module:Pepper2000	0/0/0	0/0/0		2	50					LOCAL_GROUP VIRGO_SUPERCLUSTER		
+FEATURE_GALAXY	Galaxy	module:Pepper2000	0/0/0	0/0/0		2	50					LOCAL_GROUP VIRGO_SUPERCLUSTER		
+FEATURE_HOT_JUPITER	Hot Jupiter	module:Pepper2000	0/0/0	0/0/0		2	50					TRANSTELLAR_SPACE		
+FEATURE_MINI_NEPTUNE	Mini Neptune	module:Pepper2000	0/0/0	0/0/0		2	50					TRANSTELLAR_SPACE		
+FEATURE_PLANETARY_RING	Planetary Ring	module:Pepper2000	0/0/0	0/0/0		2	50					OUTER_SOLAR_SYSTEM		
+FEATURE_QUASAR	Quasar	module:Pepper2000	0/0/0	0/0/0		2	50				bNoCity	OBSERVABLE_UNIVERSE		
+FEATURE_ROGUE_PLANET	Rogue Planet	module:Pepper2000	0/0/0	0/0/0		2	50					TRANSTELLAR_SPACE		
+FEATURE_SMALL_MOON	Small Moon	module:Pepper2000	0/0/0	0/0/0		2	50					OUTER_SOLAR_SYSTEM		
+FEATURE_SUPER_EARTH	Super Earth	module:Pepper2000	0/0/0	0/0/0		2	50					TRANSTELLAR_SPACE		
+FEATURE_WHITE_DWARF	White Dwarf	module:Pepper2000	0/0/0	0/0/0		2	50					TRANSTELLAR_SPACE ORION_ARM MILKY_WAY		
+FEATURE_OCEAN_PLANET	Ocean Planet	module:Pepper2000	0/0/0	0/0/0		2	50					TRANSTELLAR_SPACE		
+FEATURE_SUPERMASSIVE_BLACK_HOLE	Supermassive Black Hole	module:Pepper2000	0/0/0	0/0/0		2	50				bNoCity	GALACTIC_CORE		
+FEATURE_CRATER_MEDIUM	Medium Crater	module:Pepper2000	0/0/0	0/0/0			25	300			bNoAdjacent bRequiresFlatlands bNoImprovement	LUNAR_REGOLITH LUNAR_MARE LUNAR_HIGHLAND LUNAR_DOME LUNAR_RILLE		
+FEATURE_CRATER_LARGE	Large Crater	module:Pepper2000	0/0/0	0/0/0		1	50	250			bNoAdjacent bRequiresFlatlands bNoImprovement	LUNAR_REGOLITH LUNAR_MARE LUNAR_HIGHLAND LUNAR_DOME LUNAR_RILLE		
+FEATURE_CRATER_SMALL	Small Crater	module:Pepper2000	0/0/0	0/0/0		1		250			bNoAdjacent bRequiresFlatlands bNoImprovement	LUNAR_REGOLITH LUNAR_MARE LUNAR_HIGHLAND LUNAR_DOME LUNAR_RILLE		
+FEATURE_ASTEROIDS	Asteroids	module:Pepper2000	0/0/0	0/0/0		2	50					INNER_SOLAR_SYSTEM OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE		
+FEATURE_BLACK_HOLE	Black Hole	module:Pepper2000	0/0/0	0/0/0		4		500			bNoCoast bNoRiver bNoAdjacent bRequiresFlatlands bNoCity bNoImprovement bVisibleAlways bNukeImmune	ORION_ARM MILKY_WAY		
+FEATURE_PLATY_HZ_NW_GRAND_CANYON	Grand Canyon	Horizons	0/1/3	0/0/0		2	25	-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	ROCKY BADLAND DESERT SCRUB		
+FEATURE_PLATY_HZ_NW_MONUMENT_VALLEY	Monument Valley	Horizons	0/1/2	0/0/0		1	25	-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	DESERT SCRUB BADLAND ROCKY DUNES		
+FEATURE_PLATY_HZ_NW_BEAR_LODGE	Bear Lodge (Devils Tower)	Horizons	0/1/2	0/0/0		1	25	-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	PLAINS GRASSLAND		
+FEATURE_PLATY_HZ_NW_GIANT_SEQUOIAS	Giant Sequoias	Horizons	1/1/2	0/0/0	100	2		-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	GRASSLAND TAIGA LUSH		
+FEATURE_PLATY_HZ_NW_GREAT_GEYSIR	Great Geysir	Horizons	0/2/2	0/0/0		1		-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	TUNDRA TAIGA PERMAFROST ROCKY		
+FEATURE_PLATY_HZ_NW_TORRES_DEL_PAINE	Torres del Paine	Horizons	0/2/3	0/0/0		2		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak bIgnoreTerrainCulture	TUNDRA TAIGA PLAINS		
+FEATURE_PLATY_HZ_NW_SALAR_DE_UYUNI	Salar de Uyuni	Horizons	0/1/2	0/0/0		1		-1			bNoRiver bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	SALT_FLATS DESERT BARREN		
+FEATURE_PLATY_HZ_NW_IGUAZU_FALLS	Iguazu Falls	Horizons	1/0/3	0/0/0		2		-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	LUSH GRASSLAND MUDDY		
+FEATURE_PLATY_HZ_NW_PERITO_MORENO	Perito Moreno Glacier	Horizons	0/1/3	0/0/0		2		-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	TUNDRA PERMAFROST ICE TAIGA		
+FEATURE_PLATY_HZ_NW_GALAPAGOS	Galapagos Islands	Horizons	2/0/2	0/0/0		2		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	COAST_TROPICAL SEA_TROPICAL		reclaim
+FEATURE_PLATY_HZ_NW_MATTERHORN	Matterhorn	Horizons	0/1/4	0/0/0		2		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak bIgnoreTerrainCulture	TUNDRA TAIGA PERMAFROST JAGGED ROCKY		
+FEATURE_PLATY_HZ_NW_MAELSTROM	Maelstrom (Moskstraumen)	Horizons	2/0/2	0/0/0		2		-1			bCoastalOnly bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	COAST_POLAR COAST		
+FEATURE_PLATY_HZ_NW_CAPPADOCIA	Fairy Chimneys of Cappadocia	Horizons	1/1/2	0/0/0		1	25	-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	ROCKY PLAINS BARREN SCRUB		
+FEATURE_PLATY_HZ_NW_TSINGY	Tsingy de Bemaraha	Horizons	0/1/2	0/0/0		2	25	-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	SCRUB PLAINS LUSH ROCKY GRASSLAND		
+FEATURE_PLATY_HZ_NW_SOSSUSVLEI	Sossusvlei	Horizons	0/1/3	0/0/0		2		-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	DUNES DESERT BARREN SCRUB		
+FEATURE_PLATY_HZ_NW_RICHAT	Richat Structure	Horizons	0/1/2	0/0/0		1		-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	DESERT DUNES BARREN ROCKY BADLAND		
+FEATURE_PLATY_HZ_NW_DALLOL	Dallol	Horizons	0/2/2	0/0/0		1		-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	SALT_FLATS DESERT BARREN BADLAND		
+FEATURE_PLATY_HZ_NW_BAOBABS	Avenue of the Baobabs	Horizons	1/0/2	0/0/0		1		-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	SCRUB PLAINS GRASSLAND		
+FEATURE_PLATY_HZ_NW_ZHANGJIAJIE	Zhangjiajie Pillars	Horizons	0/1/3	0/0/0		2	25	-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	LUSH GRASSLAND MUDDY		
+FEATURE_PLATY_HZ_NW_ZHANGYE_DANXIA	Zhangye Danxia	Horizons	0/1/2	0/0/0		1		-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	ROCKY BADLAND BARREN DESERT SCRUB		
+FEATURE_PLATY_HZ_NW_KAILASH	Mount Kailash	Horizons	0/1/4	0/0/0		2		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak bIgnoreTerrainCulture	JAGGED PERMAFROST TUNDRA ROCKY		
+FEATURE_PLATY_HZ_NW_HA_LONG_BAY	Ha Long Bay	Horizons	1/0/3	0/0/0		2	25	-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	COAST_TROPICAL COAST		
+FEATURE_PLATY_HZ_NW_CHOCOLATE_HILLS	Chocolate Hills	Horizons	1/0/2	0/0/0		1		-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	GRASSLAND LUSH		
+FEATURE_PLATY_HZ_NW_HEAVEN_LAKE	Heaven Lake (Mount Paektu)	Horizons	1/0/2	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	TAIGA ROCKY TUNDRA PERMAFROST JAGGED		water
+FEATURE_PLATY_HZ_NW_BUNGLE_BUNGLE	Bungle Bungle Range	Horizons	0/1/2	0/0/0		2	25	-1			bRequiresFlatlands bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	SCRUB PLAINS BARREN DESERT ROCKY		
+FEATURE_PLATY_HZ_NW_TWELVE_APOSTLES	Twelve Apostles	Horizons	1/0/2	0/0/0		2		-1			bCoastalOnly bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	COAST		
+FEATURE_PLATY_HZ_NW_EREBUS	Mount Erebus	Horizons	0/2/3	0/0/0		2		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bCountsAsPeak bIgnoreTerrainCulture	ICE PERMAFROST JAGGED TUNDRA		
+FEATURE_PLATY_HZ_NW_GREAT_BLUE_HOLE	Great Blue Hole	Horizons	1/0/3	0/0/0		2		-1			bCoastalOnly bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	COAST_TROPICAL		
+FEATURE_PLATY_HZ_NW_LOKI_PATERA	Loki Patera	Horizons	0/3/2	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	IO		
+FEATURE_PLATY_HZ_NW_CONAMARA_CHAOS	Conamara Chaos	Horizons	1/0/3	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	EUROPA		
+FEATURE_PLATY_HZ_NW_TIGER_STRIPES	Tiger Stripes of Enceladus	Horizons	1/0/4	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	ENCELADUS		
+FEATURE_PLATY_HZ_NW_WUNDA	Wunda Crater	Horizons	1/0/2	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	UMBRIEL		
+FEATURE_PLATY_HZ_NW_TRITON_GEYSERS	Geysers of Triton	Horizons	1/0/3	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	TRITON		
+FEATURE_PLATY_HZ_NW_VALHALLA	Valhalla Basin	Horizons	0/1/3	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	CALLISTO		
+FEATURE_PLATY_HZ_NW_SHANGRI_LA	Shangri-La Dune Sea	Horizons	0/2/2	0/0/0		2		-1			bNoCoast bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	TITAN		
+FEATURE_PLATY_HZ_NW_TYCHO	Tycho Crater	Horizons	0/1/3	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	LUNAR_HIGHLAND		
+FEATURE_PLATY_HZ_NW_SHACKLETON	Shackleton Crater	Horizons	1/1/2	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	LUNAR_HIGHLAND LUNAR_REGOLITH		
+FEATURE_PLATY_HZ_NW_CALORIS	Caloris Basin	Horizons	0/2/2	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	MERCURY		
+FEATURE_PLATY_HZ_NW_MAXWELL_MONTES	Maxwell Montes	Horizons	0/1/3	0/0/0		2	25	-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	VENUS_HIGHLANDS		
+FEATURE_PLATY_HZ_NW_VALLES_MARINERIS	Valles Marineris	Horizons	0/2/3	0/0/0		2	25	-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	MARTIAN_ROCKY MARTIAN_BARREN MARTIAN_DESERT		
+FEATURE_PLATY_HZ_NW_OLYMPUS_MONS	Olympus Mons	Horizons	0/1/4	0/0/0		2	25	-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	MARTIAN_ROCKY MARTIAN_PLAINS MARTIAN_BARREN		
+FEATURE_PLATY_HZ_NW_GREAT_RED_SPOT	Great Red Spot	Horizons	0/1/3	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	JUPITER		
+FEATURE_PLATY_HZ_NW_SATURN_HEXAGON	Saturn's Hexagon	Horizons	0/1/3	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	SATURN		
+FEATURE_PLATY_HZ_NW_GREAT_DARK_SPOT	Great Dark Spot	Horizons	0/1/2	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	NEPTUNE		
+FEATURE_PLATY_HZ_NW_ARROKOTH	Arrokoth	Horizons	0/1/3	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	TRANSNEPTUNIAN_SPACE KUIPER_BELT_OBJECT		
+FEATURE_PLATY_HZ_NW_HALLEY	Halley's Comet	Horizons	1/0/3	0/0/0		1		-1			bNoCity bNoImprovement bNoBonus bNukeImmune bIgnoreTerrainCulture	OUTER_SOLAR_SYSTEM TRANSNEPTUNIAN_SPACE		

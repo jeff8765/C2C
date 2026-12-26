@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4ReligionInfo>
+  <ReligionInfos>
+    <ReligionInfo>
+      <Type>RELIGION_HZ_DREAMING</Type>
+      <Description>TXT_KEY_TECH_HZ_FIXTURE_DREAMING</Description>
+      <Adjective>TXT_KEY_TECH_HZ_FIXTURE_DREAMING_ADJECTIVE</Adjective>
+      <Civilopedia>TXT_KEY_TECH_HZ_FIXTURE_DREAMING_PEDIA</Civilopedia>
+      <TechPrereq>TECH_HZ_FIXTURE_DREAMING</TechPrereq>
+      <FreeUnit>UNIT_HZ_FIX_MISSIONARY</FreeUnit>
+      <iFreeUnits>1</iFreeUnits>
+      <iSpreadFactor>20</iSpreadFactor>
+      <iTGAIndex>29</iTGAIndex>
+      <GlobalReligionCommerces>
+        <iGlobalReligionCommerce>1</iGlobalReligionCommerce>
+        <iGlobalReligionCommerce>0</iGlobalReligionCommerce>
+        <iGlobalReligionCommerce>1</iGlobalReligionCommerce>
+      </GlobalReligionCommerces>
+      <HolyCityCommerces>
+        <iHolyCityCommerce>0</iHolyCityCommerce>
+        <iHolyCityCommerce>0</iHolyCityCommerce>
+        <iHolyCityCommerce>3</iHolyCityCommerce>
+      </HolyCityCommerces>
+      <StateReligionCommerces>
+        <iStateReligionCommerce>0</iStateReligionCommerce>
+        <iStateReligionCommerce>0</iStateReligionCommerce>
+        <iStateReligionCommerce>1</iStateReligionCommerce>
+      </StateReligionCommerces>
+      <Button>Art/Interface/Buttons/Horizons/hz_rel_dreaming.dds</Button>
+      <TechButton>Art/Interface/Buttons/Horizons/hz_rel_dreaming.dds</TechButton>
+      <GenericTechButton>Art/Interface/Buttons/Horizons/hz_rel_dreaming.dds</GenericTechButton>
+      <MovieFile>Art/Cutscene/Druid_Generic_Found.nif</MovieFile>
+      <MovieSound>AS2D_BUILD_SHINTO_MOVIE</MovieSound>
+      <Sound>AS2D_BUILD_SHINTO</Sound>
+      <Flavors>
+        <Flavor>
+          <FlavorType>FLAVOR_RELIGION</FlavorType>
+          <iFlavor>2</iFlavor>
+        </Flavor>
+      </Flavors>
+    </ReligionInfo>
+  </ReligionInfos>
+</Civ4ReligionInfo>

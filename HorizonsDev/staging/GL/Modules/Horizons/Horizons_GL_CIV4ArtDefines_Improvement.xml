@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Horizons module, batch GL: improvement art defines. FALLBACK models: every NIF here is a LIVE model until
+     the model makers deliver the ids of CONTENT_PLAN_R10.md section 7 (art_GL.tsv); buttons are live buttons
+     to be repainted. The plot-art file (R10\engine\gfx\make_layer_lsystem.py) takes the NIF / KFM from here. -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<ImprovementArtInfos>
+		<!-- Bee Yard: model D1; fallback = ART_DEF_IMPROVEMENT_HUNTING_CAMP -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_APIARY</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.5</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/Camp/Camp.nif</NIF>
+			<KFM>Art/Structures/Improvements/Camp/Camp.kfm</KFM>
+			<Button>,Art/Interface/Buttons/Builds/BuildPasture.dds,Art/Interface/Buttons/Actions_Builds_LeaderHeads_Specialists_Atlas.dds,8,7</Button>
+		</ImprovementArtInfo>
+		<!-- Wayside Shrine: model E3; delivered model (one NIF, its texture beside it) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_WAYSIDE_SHRINE</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_wayside_shrine/hz_impr_wayside_shrine.nif</NIF>
+			<KFM/>
+			<Button>,Art/Interface/Buttons/Buildings/ChichenItza.dds,Art/RoM_Atlas.dds,2,2</Button>
+		</ImprovementArtInfo>
+		<!-- Terraces: model D2; fallback = ART_DEF_IMPROVEMENT_FARM -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_TERRACES</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/Farm/an_eu_farm01.nif</NIF>
+			<KFM>Art/Structures/Improvements/Farm/an_eu_farm01.kfm</KFM>
+			<Button>,Art/Interface/Buttons/Builds/BuildFarm.dds,Art/Interface/Buttons/Actions_Builds_LeaderHeads_Specialists_Atlas.dds,3,7</Button>
+		</ImprovementArtInfo>
+		<!-- Qanat: model D6; fallback = ART_DEF_IMPROVEMENT_WINDTRAP -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_QANAT</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.6</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/Windtrap/Windtrap.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Builds/Groundwater_well.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Hedgerows: model D3; fallback = ART_DEF_IMPROVEMENT_YOUNG_FOREST -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_HEDGEROWS</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.5</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Terrain/Features/New Forest/new forest.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Builds/tree_farm.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Shelterbelt: model D4; fallback = ART_DEF_IMPROVEMENT_TREEFARM -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_SHELTERBELT</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.6</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/hybridforest/ForestPreserve.nif</NIF>
+			<KFM>Art/Structures/Improvements/hybridforest/ForestPreserve.kfm</KFM>
+			<Button>Art/Interface/Buttons/Builds/hybrid_forest.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Wayside Inn: model E4; delivered model (one NIF, its texture beside it) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_WAYSIDE_INN</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_wayside_inn/hz_impr_wayside_inn.nif</NIF>
+			<KFM/>
+			<Button>,Art/Interface/Buttons/Builds/BuildCottage.dds,Art/Interface/Buttons/Actions_Builds_LeaderHeads_Specialists_Atlas.dds,2,7</Button>
+		</ImprovementArtInfo>
+		<!-- Pumpjack: model E5; delivered model (one NIF, its texture beside it) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_PUMPJACK</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_pumpjack/hz_impr_pumpjack.nif</NIF>
+			<KFM/>
+			<Button>,Art/Interface/Buttons/Builds/BuildWell.dds,Art/Interface/Buttons/Actions_Builds_LeaderHeads_Specialists_Atlas.dds,4,8</Button>
+		</ImprovementArtInfo>
+		<!-- Broadcast Mast: model LIVE; fallback = ART_DEF_IMPROVEMENT_RADIO_TOWER -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_BROADCAST_MAST</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.8</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/terrain/Improvements/RadioTower/RadioTower.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Builds/BuildRadioTower.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Centre-Pivot Irrigation: model D5; fallback = ART_DEF_IMPROVEMENT_GREENHOUSE -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_CENTRE_PIVOT</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.6</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/Greenhouse/greenhouse.nif</NIF>
+			<KFM/>
+			<Button>,Art/Interface/Buttons/Builds/BuildFarm.dds,Art/Interface/Buttons/Actions_Builds_LeaderHeads_Specialists_Atlas.dds,3,7</Button>
+		</ImprovementArtInfo>
+		<!-- Seismic Survey Station: model E6; delivered model (one NIF, its texture beside it) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_SEISMIC_SURVEY</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_seismic_survey/hz_impr_seismic_survey.nif</NIF>
+			<KFM/>
+			<Button>,Art/Interface/Buttons/Builds/BuildWorkshop.dds,Art/Interface/Buttons/Actions_Builds_LeaderHeads_Specialists_Atlas.dds,8,8</Button>
+		</ImprovementArtInfo>
+		<!-- Rectenna Field: model A5; delivered model (combined band; pieces _sw / _s / _se beside it) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_RECTENNA_FIELD</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_rectenna_field/hz_impr_rectenna_field.nif</NIF>
+			<KFM/>
+			<Button>art/interface/buttons/improvements/space_solar_array.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Carbon-Capture Array: model E7; delivered model (one NIF, its texture beside it) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_CARBON_CAPTURE</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_carbon_capture/hz_impr_carbon_capture.nif</NIF>
+			<KFM/>
+			<Button>Art/electricity/art/geothermalplant.dds</Button>
+		</ImprovementArtInfo>
+	</ImprovementArtInfos>
+</Civ4ArtDefines>

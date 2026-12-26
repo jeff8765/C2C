@@ -1,0 +1,944 @@
+interpreter: Python 2.4.1
+
+== HzQpHomeBoneFluteBand (show at home; leaves no resident)
+  ok    HzQpHomeBoneFluteBand: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpHomeBoneFluteBand: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpHomeBoneFluteBand: isPossible on an object without any API returns False instead of raising
+  ok    HzQpHomeBoneFluteBand: getDisplay on an object without any API returns a unicode fallback: +1 happiness for 10 turns; then the players move on to the next town
+  ok    HzQpHomeBoneFluteBand: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpHomeBoneFluteBand: no city on the plot -> False
+  ok    HzQpHomeBoneFluteBand: own city, calm, no running happiness timer -> True
+  ok    HzQpHomeBoneFluteBand isPossible: only API names of the fakes were used
+  ok    HzQpHomeBoneFluteBand: another player's city -> False (that is the tour outcome)
+  ok    HzQpHomeBoneFluteBand: own city in disorder (or its owner in anarchy) -> False
+  ok    HzQpHomeBoneFluteBand: own city under occupation -> False
+  ok    HzQpHomeBoneFluteBand: own city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpHomeBoneFluteBand: own city on TERRAIN_GRASSLAND -> True
+  ok    HzQpHomeBoneFluteBand: own city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpHomeBoneFluteBand: own city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeBoneFluteBand: own city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeBoneFluteBand: own city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpHomeBoneFluteBand: own city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpHomeBoneFluteBand: own city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpHomeBoneFluteBand: own city on TERRAIN_MERCURY -> True
+  ok    HzQpHomeBoneFluteBand: own city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpHomeBoneFluteBand: own city on TERRAIN_TITAN -> True
+  ok    HzQpHomeBoneFluteBand: own city on TERRAIN_ORBIT -> True
+  ok    HzQpHomeBoneFluteBand: own city on TERRAIN_SUN -> True
+  ok    HzQpHomeBoneFluteBand: show at speed 100 percent -> happiness timer 10, no resident
+  ok    HzQpHomeBoneFluteBand: show at speed 300 percent -> happiness timer 30, no resident
+  ok    HzQpHomeBoneFluteBand: show at speed 1000 percent -> happiness timer 100, no resident
+  ok    HzQpHomeBoneFluteBand: show at speed 50 percent -> happiness timer 5, no resident
+  ok    HzQpHomeBoneFluteBand: show at speed 25 percent -> happiness timer 2, no resident
+  ok    HzQpHomeBoneFluteBand doOutcome: only API names of the fakes were used
+  ok    HzQpHomeBoneFluteBand: city with 0 residents -> no specialist call, display: +1 happiness for 10 turns; then the players move on to the next town
+  ok    HzQpHomeBoneFluteBand: city with 3 residents -> no specialist call, display: +1 happiness for 10 turns; then the players move on to the next town
+  ok    HzQpHomeBoneFluteBand: a stack of five in one city -> exactly one performs
+  ok    HzQpHomeBoneFluteBand: a failing API call (changeHappinessTimer) is caught and logged once, nothing propagates
+  ok    HzQpHomeBoneFluteBand: doOutcome in another player's city changes nothing
+  ok    HzQpHomeBoneFluteBand: display: +1 happiness for 10 turns; then the players move on to the next town
+  ok    HzQpHomeBoneFluteBand getDisplay: only API names of the fakes were used
+
+== HzQpTourBoneFluteBand (show on tour; 30 culture for the host)
+  ok    HzQpTourBoneFluteBand: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpTourBoneFluteBand: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpTourBoneFluteBand: isPossible on an object without any API returns False instead of raising
+  ok    HzQpTourBoneFluteBand: getDisplay on an object without any API returns a unicode fallback: the host city celebrates
+  ok    HzQpTourBoneFluteBand: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpTourBoneFluteBand: no city on the plot -> False
+  ok    HzQpTourBoneFluteBand: own city -> False (that is the home outcome)
+  ok    HzQpTourBoneFluteBand: city of a civilization at peace, calm, no timer -> True
+  ok    HzQpTourBoneFluteBand isPossible: only API names of the fakes were used
+  ok    HzQpTourBoneFluteBand: NPC (barbarian) city -> False
+  ok    HzQpTourBoneFluteBand: city of a civilization at war with us -> False
+  ok    HzQpTourBoneFluteBand: at war with somebody else only -> True
+  ok    HzQpTourBoneFluteBand: host city in disorder -> False
+  ok    HzQpTourBoneFluteBand: host city under occupation -> False
+  ok    HzQpTourBoneFluteBand: host city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpTourBoneFluteBand: foreign city on TERRAIN_GRASSLAND -> True
+  ok    HzQpTourBoneFluteBand: foreign city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpTourBoneFluteBand: foreign city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpTourBoneFluteBand: foreign city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpTourBoneFluteBand: foreign city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpTourBoneFluteBand: foreign city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpTourBoneFluteBand: foreign city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpTourBoneFluteBand: foreign city on TERRAIN_MERCURY -> True
+  ok    HzQpTourBoneFluteBand: foreign city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpTourBoneFluteBand: foreign city on TERRAIN_TITAN -> True
+  ok    HzQpTourBoneFluteBand: foreign city on TERRAIN_ORBIT -> True
+  ok    HzQpTourBoneFluteBand: foreign city on TERRAIN_SUN -> True
+  ok    HzQpTourBoneFluteBand: show at speed 100 percent -> 30 culture on the HOST's account, timer 10, host likes us +1
+  ok    HzQpTourBoneFluteBand: show at speed 300 percent -> 90 culture on the HOST's account, timer 30, host likes us +1
+  ok    HzQpTourBoneFluteBand: show at speed 25 percent -> 7 culture on the HOST's account, timer 2, host likes us +1
+  ok    HzQpTourBoneFluteBand doOutcome: only API names of the fakes were used
+  ok    HzQpTourBoneFluteBand: host attitude extra 0 -> 1 (culture still given)
+  ok    HzQpTourBoneFluteBand: display then: the host city gains 30 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourBoneFluteBand: host attitude extra 1 -> 1 (culture still given)
+  ok    HzQpTourBoneFluteBand: display then: the host city gains 30 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourBoneFluteBand: host attitude extra 2 -> 2 (culture still given)
+  ok    HzQpTourBoneFluteBand: display then: the host city gains 30 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourBoneFluteBand: host attitude extra 5 -> 5 (culture still given)
+  ok    HzQpTourBoneFluteBand: display then: the host city gains 30 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourBoneFluteBand: host attitude extra -3 -> -2 (culture still given)
+  ok    HzQpTourBoneFluteBand: display then: the host city gains 30 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourBoneFluteBand: host attitude extra -1 -> 0 (culture still given)
+  ok    HzQpTourBoneFluteBand: display then: the host city gains 30 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourBoneFluteBand: a stack of five in one host city -> exactly one performs
+  ok    HzQpTourBoneFluteBand: three shows in three cities of one host -> attitude stops at +1, every city gets its culture
+  ok    HzQpTourBoneFluteBand: a failing API call is caught and logged once, nothing propagates
+  ok    HzQpTourBoneFluteBand: doOutcome in our own city changes nothing
+  ok    HzQpTourBoneFluteBand: display: the host city gains 30 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourBoneFluteBand getDisplay: only API names of the fakes were used
+
+== BoneFluteBand: home and tour split every city plot between them
+  ok    BoneFluteBand: city of player 0 -> home
+  ok    BoneFluteBand: city of player 1 -> tour
+  ok    BoneFluteBand: city of player 2 -> tour
+  ok    BoneFluteBand: city of player 1 (NPC) -> none
+  ok    BoneFluteBand: city of player 1 (at war) -> none
+
+== HzQpHomeEpicSingers (show at home; leaves no resident)
+  ok    HzQpHomeEpicSingers: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpHomeEpicSingers: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpHomeEpicSingers: isPossible on an object without any API returns False instead of raising
+  ok    HzQpHomeEpicSingers: getDisplay on an object without any API returns a unicode fallback: +1 happiness for 10 turns; then the players move on to the next town
+  ok    HzQpHomeEpicSingers: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpHomeEpicSingers: no city on the plot -> False
+  ok    HzQpHomeEpicSingers: own city, calm, no running happiness timer -> True
+  ok    HzQpHomeEpicSingers isPossible: only API names of the fakes were used
+  ok    HzQpHomeEpicSingers: another player's city -> False (that is the tour outcome)
+  ok    HzQpHomeEpicSingers: own city in disorder (or its owner in anarchy) -> False
+  ok    HzQpHomeEpicSingers: own city under occupation -> False
+  ok    HzQpHomeEpicSingers: own city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpHomeEpicSingers: own city on TERRAIN_GRASSLAND -> True
+  ok    HzQpHomeEpicSingers: own city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpHomeEpicSingers: own city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeEpicSingers: own city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeEpicSingers: own city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpHomeEpicSingers: own city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpHomeEpicSingers: own city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpHomeEpicSingers: own city on TERRAIN_MERCURY -> True
+  ok    HzQpHomeEpicSingers: own city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpHomeEpicSingers: own city on TERRAIN_TITAN -> True
+  ok    HzQpHomeEpicSingers: own city on TERRAIN_ORBIT -> True
+  ok    HzQpHomeEpicSingers: own city on TERRAIN_SUN -> True
+  ok    HzQpHomeEpicSingers: show at speed 100 percent -> happiness timer 10, no resident
+  ok    HzQpHomeEpicSingers: show at speed 300 percent -> happiness timer 30, no resident
+  ok    HzQpHomeEpicSingers: show at speed 1000 percent -> happiness timer 100, no resident
+  ok    HzQpHomeEpicSingers: show at speed 50 percent -> happiness timer 5, no resident
+  ok    HzQpHomeEpicSingers: show at speed 25 percent -> happiness timer 2, no resident
+  ok    HzQpHomeEpicSingers doOutcome: only API names of the fakes were used
+  ok    HzQpHomeEpicSingers: city with 0 residents -> no specialist call, display: +1 happiness for 10 turns; then the players move on to the next town
+  ok    HzQpHomeEpicSingers: city with 3 residents -> no specialist call, display: +1 happiness for 10 turns; then the players move on to the next town
+  ok    HzQpHomeEpicSingers: a stack of five in one city -> exactly one performs
+  ok    HzQpHomeEpicSingers: a failing API call (changeHappinessTimer) is caught and logged once, nothing propagates
+  ok    HzQpHomeEpicSingers: doOutcome in another player's city changes nothing
+  ok    HzQpHomeEpicSingers: display: +1 happiness for 10 turns; then the players move on to the next town
+  ok    HzQpHomeEpicSingers getDisplay: only API names of the fakes were used
+
+== HzQpTourEpicSingers (show on tour; 45 culture for the host)
+  ok    HzQpTourEpicSingers: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpTourEpicSingers: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpTourEpicSingers: isPossible on an object without any API returns False instead of raising
+  ok    HzQpTourEpicSingers: getDisplay on an object without any API returns a unicode fallback: the host city celebrates
+  ok    HzQpTourEpicSingers: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpTourEpicSingers: no city on the plot -> False
+  ok    HzQpTourEpicSingers: own city -> False (that is the home outcome)
+  ok    HzQpTourEpicSingers: city of a civilization at peace, calm, no timer -> True
+  ok    HzQpTourEpicSingers isPossible: only API names of the fakes were used
+  ok    HzQpTourEpicSingers: NPC (barbarian) city -> False
+  ok    HzQpTourEpicSingers: city of a civilization at war with us -> False
+  ok    HzQpTourEpicSingers: at war with somebody else only -> True
+  ok    HzQpTourEpicSingers: host city in disorder -> False
+  ok    HzQpTourEpicSingers: host city under occupation -> False
+  ok    HzQpTourEpicSingers: host city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpTourEpicSingers: foreign city on TERRAIN_GRASSLAND -> True
+  ok    HzQpTourEpicSingers: foreign city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpTourEpicSingers: foreign city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpTourEpicSingers: foreign city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpTourEpicSingers: foreign city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpTourEpicSingers: foreign city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpTourEpicSingers: foreign city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpTourEpicSingers: foreign city on TERRAIN_MERCURY -> True
+  ok    HzQpTourEpicSingers: foreign city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpTourEpicSingers: foreign city on TERRAIN_TITAN -> True
+  ok    HzQpTourEpicSingers: foreign city on TERRAIN_ORBIT -> True
+  ok    HzQpTourEpicSingers: foreign city on TERRAIN_SUN -> True
+  ok    HzQpTourEpicSingers: show at speed 100 percent -> 45 culture on the HOST's account, timer 10, host likes us +1
+  ok    HzQpTourEpicSingers: show at speed 300 percent -> 135 culture on the HOST's account, timer 30, host likes us +1
+  ok    HzQpTourEpicSingers: show at speed 25 percent -> 11 culture on the HOST's account, timer 2, host likes us +1
+  ok    HzQpTourEpicSingers doOutcome: only API names of the fakes were used
+  ok    HzQpTourEpicSingers: host attitude extra 0 -> 1 (culture still given)
+  ok    HzQpTourEpicSingers: display then: the host city gains 45 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourEpicSingers: host attitude extra 1 -> 1 (culture still given)
+  ok    HzQpTourEpicSingers: display then: the host city gains 45 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourEpicSingers: host attitude extra 2 -> 2 (culture still given)
+  ok    HzQpTourEpicSingers: display then: the host city gains 45 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourEpicSingers: host attitude extra 5 -> 5 (culture still given)
+  ok    HzQpTourEpicSingers: display then: the host city gains 45 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourEpicSingers: host attitude extra -3 -> -2 (culture still given)
+  ok    HzQpTourEpicSingers: display then: the host city gains 45 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourEpicSingers: host attitude extra -1 -> 0 (culture still given)
+  ok    HzQpTourEpicSingers: display then: the host city gains 45 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourEpicSingers: a stack of five in one host city -> exactly one performs
+  ok    HzQpTourEpicSingers: three shows in three cities of one host -> attitude stops at +1, every city gets its culture
+  ok    HzQpTourEpicSingers: a failing API call is caught and logged once, nothing propagates
+  ok    HzQpTourEpicSingers: doOutcome in our own city changes nothing
+  ok    HzQpTourEpicSingers: display: the host city gains 45 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourEpicSingers getDisplay: only API names of the fakes were used
+
+== EpicSingers: home and tour split every city plot between them
+  ok    EpicSingers: city of player 0 -> home
+  ok    EpicSingers: city of player 1 -> tour
+  ok    EpicSingers: city of player 2 -> tour
+  ok    EpicSingers: city of player 1 (NPC) -> none
+  ok    EpicSingers: city of player 1 (at war) -> none
+
+== HzQpHomeThespianWagon (show at home; leaves no resident)
+  ok    HzQpHomeThespianWagon: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpHomeThespianWagon: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpHomeThespianWagon: isPossible on an object without any API returns False instead of raising
+  ok    HzQpHomeThespianWagon: getDisplay on an object without any API returns a unicode fallback: +1 happiness for 10 turns; then the players move on to the next town
+  ok    HzQpHomeThespianWagon: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpHomeThespianWagon: no city on the plot -> False
+  ok    HzQpHomeThespianWagon: own city, calm, no running happiness timer -> True
+  ok    HzQpHomeThespianWagon isPossible: only API names of the fakes were used
+  ok    HzQpHomeThespianWagon: another player's city -> False (that is the tour outcome)
+  ok    HzQpHomeThespianWagon: own city in disorder (or its owner in anarchy) -> False
+  ok    HzQpHomeThespianWagon: own city under occupation -> False
+  ok    HzQpHomeThespianWagon: own city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpHomeThespianWagon: own city on TERRAIN_GRASSLAND -> True
+  ok    HzQpHomeThespianWagon: own city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpHomeThespianWagon: own city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeThespianWagon: own city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeThespianWagon: own city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpHomeThespianWagon: own city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpHomeThespianWagon: own city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpHomeThespianWagon: own city on TERRAIN_MERCURY -> True
+  ok    HzQpHomeThespianWagon: own city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpHomeThespianWagon: own city on TERRAIN_TITAN -> True
+  ok    HzQpHomeThespianWagon: own city on TERRAIN_ORBIT -> True
+  ok    HzQpHomeThespianWagon: own city on TERRAIN_SUN -> True
+  ok    HzQpHomeThespianWagon: show at speed 100 percent -> happiness timer 10, no resident
+  ok    HzQpHomeThespianWagon: show at speed 300 percent -> happiness timer 30, no resident
+  ok    HzQpHomeThespianWagon: show at speed 1000 percent -> happiness timer 100, no resident
+  ok    HzQpHomeThespianWagon: show at speed 50 percent -> happiness timer 5, no resident
+  ok    HzQpHomeThespianWagon: show at speed 25 percent -> happiness timer 2, no resident
+  ok    HzQpHomeThespianWagon doOutcome: only API names of the fakes were used
+  ok    HzQpHomeThespianWagon: city with 0 residents -> no specialist call, display: +1 happiness for 10 turns; then the players move on to the next town
+  ok    HzQpHomeThespianWagon: city with 3 residents -> no specialist call, display: +1 happiness for 10 turns; then the players move on to the next town
+  ok    HzQpHomeThespianWagon: a stack of five in one city -> exactly one performs
+  ok    HzQpHomeThespianWagon: a failing API call (changeHappinessTimer) is caught and logged once, nothing propagates
+  ok    HzQpHomeThespianWagon: doOutcome in another player's city changes nothing
+  ok    HzQpHomeThespianWagon: display: +1 happiness for 10 turns; then the players move on to the next town
+  ok    HzQpHomeThespianWagon getDisplay: only API names of the fakes were used
+
+== HzQpTourThespianWagon (show on tour; 100 culture for the host)
+  ok    HzQpTourThespianWagon: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpTourThespianWagon: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpTourThespianWagon: isPossible on an object without any API returns False instead of raising
+  ok    HzQpTourThespianWagon: getDisplay on an object without any API returns a unicode fallback: the host city celebrates
+  ok    HzQpTourThespianWagon: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpTourThespianWagon: no city on the plot -> False
+  ok    HzQpTourThespianWagon: own city -> False (that is the home outcome)
+  ok    HzQpTourThespianWagon: city of a civilization at peace, calm, no timer -> True
+  ok    HzQpTourThespianWagon isPossible: only API names of the fakes were used
+  ok    HzQpTourThespianWagon: NPC (barbarian) city -> False
+  ok    HzQpTourThespianWagon: city of a civilization at war with us -> False
+  ok    HzQpTourThespianWagon: at war with somebody else only -> True
+  ok    HzQpTourThespianWagon: host city in disorder -> False
+  ok    HzQpTourThespianWagon: host city under occupation -> False
+  ok    HzQpTourThespianWagon: host city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpTourThespianWagon: foreign city on TERRAIN_GRASSLAND -> True
+  ok    HzQpTourThespianWagon: foreign city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpTourThespianWagon: foreign city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpTourThespianWagon: foreign city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpTourThespianWagon: foreign city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpTourThespianWagon: foreign city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpTourThespianWagon: foreign city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpTourThespianWagon: foreign city on TERRAIN_MERCURY -> True
+  ok    HzQpTourThespianWagon: foreign city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpTourThespianWagon: foreign city on TERRAIN_TITAN -> True
+  ok    HzQpTourThespianWagon: foreign city on TERRAIN_ORBIT -> True
+  ok    HzQpTourThespianWagon: foreign city on TERRAIN_SUN -> True
+  ok    HzQpTourThespianWagon: show at speed 100 percent -> 100 culture on the HOST's account, timer 10, host likes us +1
+  ok    HzQpTourThespianWagon: show at speed 300 percent -> 300 culture on the HOST's account, timer 30, host likes us +1
+  ok    HzQpTourThespianWagon: show at speed 25 percent -> 25 culture on the HOST's account, timer 2, host likes us +1
+  ok    HzQpTourThespianWagon doOutcome: only API names of the fakes were used
+  ok    HzQpTourThespianWagon: host attitude extra 0 -> 1 (culture still given)
+  ok    HzQpTourThespianWagon: display then: the host city gains 100 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourThespianWagon: host attitude extra 1 -> 1 (culture still given)
+  ok    HzQpTourThespianWagon: display then: the host city gains 100 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourThespianWagon: host attitude extra 2 -> 2 (culture still given)
+  ok    HzQpTourThespianWagon: display then: the host city gains 100 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourThespianWagon: host attitude extra 5 -> 5 (culture still given)
+  ok    HzQpTourThespianWagon: display then: the host city gains 100 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourThespianWagon: host attitude extra -3 -> -2 (culture still given)
+  ok    HzQpTourThespianWagon: display then: the host city gains 100 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourThespianWagon: host attitude extra -1 -> 0 (culture still given)
+  ok    HzQpTourThespianWagon: display then: the host city gains 100 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourThespianWagon: a stack of five in one host city -> exactly one performs
+  ok    HzQpTourThespianWagon: three shows in three cities of one host -> attitude stops at +1, every city gets its culture
+  ok    HzQpTourThespianWagon: a failing API call is caught and logged once, nothing propagates
+  ok    HzQpTourThespianWagon: doOutcome in our own city changes nothing
+  ok    HzQpTourThespianWagon: display: the host city gains 100 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourThespianWagon getDisplay: only API names of the fakes were used
+
+== ThespianWagon: home and tour split every city plot between them
+  ok    ThespianWagon: city of player 0 -> home
+  ok    ThespianWagon: city of player 1 -> tour
+  ok    ThespianWagon: city of player 2 -> tour
+  ok    ThespianWagon: city of player 1 (NPC) -> none
+  ok    ThespianWagon: city of player 1 (at war) -> none
+
+== HzQpHomeTroubadours (show at home; settles as Artist)
+  ok    HzQpHomeTroubadours: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpHomeTroubadours: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpHomeTroubadours: isPossible on an object without any API returns False instead of raising
+  ok    HzQpHomeTroubadours: getDisplay on an object without any API returns a unicode fallback: a merry city
+  ok    HzQpHomeTroubadours: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpHomeTroubadours: no city on the plot -> False
+  ok    HzQpHomeTroubadours: own city, calm, no running happiness timer -> True
+  ok    HzQpHomeTroubadours isPossible: only API names of the fakes were used
+  ok    HzQpHomeTroubadours: another player's city -> False (that is the tour outcome)
+  ok    HzQpHomeTroubadours: own city in disorder (or its owner in anarchy) -> False
+  ok    HzQpHomeTroubadours: own city under occupation -> False
+  ok    HzQpHomeTroubadours: own city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpHomeTroubadours: own city on TERRAIN_GRASSLAND -> True
+  ok    HzQpHomeTroubadours: own city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpHomeTroubadours: own city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeTroubadours: own city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeTroubadours: own city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpHomeTroubadours: own city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpHomeTroubadours: own city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpHomeTroubadours: own city on TERRAIN_MERCURY -> True
+  ok    HzQpHomeTroubadours: own city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpHomeTroubadours: own city on TERRAIN_TITAN -> True
+  ok    HzQpHomeTroubadours: own city on TERRAIN_ORBIT -> True
+  ok    HzQpHomeTroubadours: own city on TERRAIN_SUN -> True
+  ok    HzQpHomeTroubadours: show at speed 100 percent -> happiness timer 10, one free Artist
+  ok    HzQpHomeTroubadours: show at speed 300 percent -> happiness timer 30, one free Artist
+  ok    HzQpHomeTroubadours: show at speed 1000 percent -> happiness timer 100, one free Artist
+  ok    HzQpHomeTroubadours: show at speed 50 percent -> happiness timer 5, one free Artist
+  ok    HzQpHomeTroubadours: show at speed 25 percent -> happiness timer 2, one free Artist
+  ok    HzQpHomeTroubadours doOutcome: only API names of the fakes were used
+  ok    HzQpHomeTroubadours: city with 2 resident Artists and 1 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeTroubadours: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeTroubadours: city with 0 resident Artists and 3 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeTroubadours: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeTroubadours: city with 3 resident Artists and 2 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeTroubadours: display after that show (5 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeTroubadours: city with 1 resident Artists and 1 Celebrities -> the troupe settles
+  ok    HzQpHomeTroubadours: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeTroubadours: city with 2 resident Artists and 0 Celebrities -> the troupe settles
+  ok    HzQpHomeTroubadours: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeTroubadours: city with 0 resident Artists and 0 Celebrities -> the troupe settles
+  ok    HzQpHomeTroubadours: display after that show (1 residents): +1 happiness for 10 turns; the players stay on as a resident Artist
+  ok    HzQpHomeTroubadours: a stack of five in one city -> exactly one performs
+  ok    HzQpHomeTroubadours: specialist type missing from the game -> show without a resident, no error
+  ok    HzQpHomeTroubadours: a failing API call (changeFreeSpecialistCount) is caught and logged once, nothing propagates
+  ok    HzQpHomeTroubadours: doOutcome in another player's city changes nothing
+  ok    HzQpHomeTroubadours: display: +1 happiness for 10 turns; the players stay on as a resident Artist
+  ok    HzQpHomeTroubadours getDisplay: only API names of the fakes were used
+
+== HzQpTourTroubadours (show on tour; 180 culture for the host)
+  ok    HzQpTourTroubadours: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpTourTroubadours: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpTourTroubadours: isPossible on an object without any API returns False instead of raising
+  ok    HzQpTourTroubadours: getDisplay on an object without any API returns a unicode fallback: the host city celebrates
+  ok    HzQpTourTroubadours: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpTourTroubadours: no city on the plot -> False
+  ok    HzQpTourTroubadours: own city -> False (that is the home outcome)
+  ok    HzQpTourTroubadours: city of a civilization at peace, calm, no timer -> True
+  ok    HzQpTourTroubadours isPossible: only API names of the fakes were used
+  ok    HzQpTourTroubadours: NPC (barbarian) city -> False
+  ok    HzQpTourTroubadours: city of a civilization at war with us -> False
+  ok    HzQpTourTroubadours: at war with somebody else only -> True
+  ok    HzQpTourTroubadours: host city in disorder -> False
+  ok    HzQpTourTroubadours: host city under occupation -> False
+  ok    HzQpTourTroubadours: host city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpTourTroubadours: foreign city on TERRAIN_GRASSLAND -> True
+  ok    HzQpTourTroubadours: foreign city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpTourTroubadours: foreign city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpTourTroubadours: foreign city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpTourTroubadours: foreign city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpTourTroubadours: foreign city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpTourTroubadours: foreign city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpTourTroubadours: foreign city on TERRAIN_MERCURY -> True
+  ok    HzQpTourTroubadours: foreign city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpTourTroubadours: foreign city on TERRAIN_TITAN -> True
+  ok    HzQpTourTroubadours: foreign city on TERRAIN_ORBIT -> True
+  ok    HzQpTourTroubadours: foreign city on TERRAIN_SUN -> True
+  ok    HzQpTourTroubadours: show at speed 100 percent -> 180 culture on the HOST's account, timer 10, host likes us +1
+  ok    HzQpTourTroubadours: show at speed 300 percent -> 540 culture on the HOST's account, timer 30, host likes us +1
+  ok    HzQpTourTroubadours: show at speed 25 percent -> 45 culture on the HOST's account, timer 2, host likes us +1
+  ok    HzQpTourTroubadours doOutcome: only API names of the fakes were used
+  ok    HzQpTourTroubadours: host attitude extra 0 -> 1 (culture still given)
+  ok    HzQpTourTroubadours: display then: the host city gains 180 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourTroubadours: host attitude extra 1 -> 1 (culture still given)
+  ok    HzQpTourTroubadours: display then: the host city gains 180 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourTroubadours: host attitude extra 2 -> 2 (culture still given)
+  ok    HzQpTourTroubadours: display then: the host city gains 180 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourTroubadours: host attitude extra 5 -> 5 (culture still given)
+  ok    HzQpTourTroubadours: display then: the host city gains 180 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourTroubadours: host attitude extra -3 -> -2 (culture still given)
+  ok    HzQpTourTroubadours: display then: the host city gains 180 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourTroubadours: host attitude extra -1 -> 0 (culture still given)
+  ok    HzQpTourTroubadours: display then: the host city gains 180 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourTroubadours: a stack of five in one host city -> exactly one performs
+  ok    HzQpTourTroubadours: three shows in three cities of one host -> attitude stops at +1, every city gets its culture
+  ok    HzQpTourTroubadours: a failing API call is caught and logged once, nothing propagates
+  ok    HzQpTourTroubadours: doOutcome in our own city changes nothing
+  ok    HzQpTourTroubadours: display: the host city gains 180 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourTroubadours getDisplay: only API names of the fakes were used
+
+== Troubadours: home and tour split every city plot between them
+  ok    Troubadours: city of player 0 -> home
+  ok    Troubadours: city of player 1 -> tour
+  ok    Troubadours: city of player 2 -> tour
+  ok    Troubadours: city of player 1 (NPC) -> none
+  ok    Troubadours: city of player 1 (at war) -> none
+
+== HzQpHomeCommediaTroupe (show at home; settles as Artist)
+  ok    HzQpHomeCommediaTroupe: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpHomeCommediaTroupe: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpHomeCommediaTroupe: isPossible on an object without any API returns False instead of raising
+  ok    HzQpHomeCommediaTroupe: getDisplay on an object without any API returns a unicode fallback: a merry city
+  ok    HzQpHomeCommediaTroupe: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpHomeCommediaTroupe: no city on the plot -> False
+  ok    HzQpHomeCommediaTroupe: own city, calm, no running happiness timer -> True
+  ok    HzQpHomeCommediaTroupe isPossible: only API names of the fakes were used
+  ok    HzQpHomeCommediaTroupe: another player's city -> False (that is the tour outcome)
+  ok    HzQpHomeCommediaTroupe: own city in disorder (or its owner in anarchy) -> False
+  ok    HzQpHomeCommediaTroupe: own city under occupation -> False
+  ok    HzQpHomeCommediaTroupe: own city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpHomeCommediaTroupe: own city on TERRAIN_GRASSLAND -> True
+  ok    HzQpHomeCommediaTroupe: own city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpHomeCommediaTroupe: own city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeCommediaTroupe: own city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeCommediaTroupe: own city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpHomeCommediaTroupe: own city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpHomeCommediaTroupe: own city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpHomeCommediaTroupe: own city on TERRAIN_MERCURY -> True
+  ok    HzQpHomeCommediaTroupe: own city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpHomeCommediaTroupe: own city on TERRAIN_TITAN -> True
+  ok    HzQpHomeCommediaTroupe: own city on TERRAIN_ORBIT -> True
+  ok    HzQpHomeCommediaTroupe: own city on TERRAIN_SUN -> True
+  ok    HzQpHomeCommediaTroupe: show at speed 100 percent -> happiness timer 10, one free Artist
+  ok    HzQpHomeCommediaTroupe: show at speed 300 percent -> happiness timer 30, one free Artist
+  ok    HzQpHomeCommediaTroupe: show at speed 1000 percent -> happiness timer 100, one free Artist
+  ok    HzQpHomeCommediaTroupe: show at speed 50 percent -> happiness timer 5, one free Artist
+  ok    HzQpHomeCommediaTroupe: show at speed 25 percent -> happiness timer 2, one free Artist
+  ok    HzQpHomeCommediaTroupe doOutcome: only API names of the fakes were used
+  ok    HzQpHomeCommediaTroupe: city with 2 resident Artists and 1 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeCommediaTroupe: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeCommediaTroupe: city with 0 resident Artists and 3 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeCommediaTroupe: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeCommediaTroupe: city with 3 resident Artists and 2 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeCommediaTroupe: display after that show (5 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeCommediaTroupe: city with 1 resident Artists and 1 Celebrities -> the troupe settles
+  ok    HzQpHomeCommediaTroupe: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeCommediaTroupe: city with 2 resident Artists and 0 Celebrities -> the troupe settles
+  ok    HzQpHomeCommediaTroupe: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeCommediaTroupe: city with 0 resident Artists and 0 Celebrities -> the troupe settles
+  ok    HzQpHomeCommediaTroupe: display after that show (1 residents): +1 happiness for 10 turns; the players stay on as a resident Artist
+  ok    HzQpHomeCommediaTroupe: a stack of five in one city -> exactly one performs
+  ok    HzQpHomeCommediaTroupe: specialist type missing from the game -> show without a resident, no error
+  ok    HzQpHomeCommediaTroupe: a failing API call (changeFreeSpecialistCount) is caught and logged once, nothing propagates
+  ok    HzQpHomeCommediaTroupe: doOutcome in another player's city changes nothing
+  ok    HzQpHomeCommediaTroupe: display: +1 happiness for 10 turns; the players stay on as a resident Artist
+  ok    HzQpHomeCommediaTroupe getDisplay: only API names of the fakes were used
+
+== HzQpTourCommediaTroupe (show on tour; 200 culture for the host)
+  ok    HzQpTourCommediaTroupe: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpTourCommediaTroupe: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpTourCommediaTroupe: isPossible on an object without any API returns False instead of raising
+  ok    HzQpTourCommediaTroupe: getDisplay on an object without any API returns a unicode fallback: the host city celebrates
+  ok    HzQpTourCommediaTroupe: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpTourCommediaTroupe: no city on the plot -> False
+  ok    HzQpTourCommediaTroupe: own city -> False (that is the home outcome)
+  ok    HzQpTourCommediaTroupe: city of a civilization at peace, calm, no timer -> True
+  ok    HzQpTourCommediaTroupe isPossible: only API names of the fakes were used
+  ok    HzQpTourCommediaTroupe: NPC (barbarian) city -> False
+  ok    HzQpTourCommediaTroupe: city of a civilization at war with us -> False
+  ok    HzQpTourCommediaTroupe: at war with somebody else only -> True
+  ok    HzQpTourCommediaTroupe: host city in disorder -> False
+  ok    HzQpTourCommediaTroupe: host city under occupation -> False
+  ok    HzQpTourCommediaTroupe: host city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpTourCommediaTroupe: foreign city on TERRAIN_GRASSLAND -> True
+  ok    HzQpTourCommediaTroupe: foreign city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpTourCommediaTroupe: foreign city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpTourCommediaTroupe: foreign city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpTourCommediaTroupe: foreign city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpTourCommediaTroupe: foreign city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpTourCommediaTroupe: foreign city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpTourCommediaTroupe: foreign city on TERRAIN_MERCURY -> True
+  ok    HzQpTourCommediaTroupe: foreign city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpTourCommediaTroupe: foreign city on TERRAIN_TITAN -> True
+  ok    HzQpTourCommediaTroupe: foreign city on TERRAIN_ORBIT -> True
+  ok    HzQpTourCommediaTroupe: foreign city on TERRAIN_SUN -> True
+  ok    HzQpTourCommediaTroupe: show at speed 100 percent -> 200 culture on the HOST's account, timer 10, host likes us +1
+  ok    HzQpTourCommediaTroupe: show at speed 300 percent -> 600 culture on the HOST's account, timer 30, host likes us +1
+  ok    HzQpTourCommediaTroupe: show at speed 25 percent -> 50 culture on the HOST's account, timer 2, host likes us +1
+  ok    HzQpTourCommediaTroupe doOutcome: only API names of the fakes were used
+  ok    HzQpTourCommediaTroupe: host attitude extra 0 -> 1 (culture still given)
+  ok    HzQpTourCommediaTroupe: display then: the host city gains 200 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourCommediaTroupe: host attitude extra 1 -> 1 (culture still given)
+  ok    HzQpTourCommediaTroupe: display then: the host city gains 200 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourCommediaTroupe: host attitude extra 2 -> 2 (culture still given)
+  ok    HzQpTourCommediaTroupe: display then: the host city gains 200 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourCommediaTroupe: host attitude extra 5 -> 5 (culture still given)
+  ok    HzQpTourCommediaTroupe: display then: the host city gains 200 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourCommediaTroupe: host attitude extra -3 -> -2 (culture still given)
+  ok    HzQpTourCommediaTroupe: display then: the host city gains 200 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourCommediaTroupe: host attitude extra -1 -> 0 (culture still given)
+  ok    HzQpTourCommediaTroupe: display then: the host city gains 200 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourCommediaTroupe: a stack of five in one host city -> exactly one performs
+  ok    HzQpTourCommediaTroupe: three shows in three cities of one host -> attitude stops at +1, every city gets its culture
+  ok    HzQpTourCommediaTroupe: a failing API call is caught and logged once, nothing propagates
+  ok    HzQpTourCommediaTroupe: doOutcome in our own city changes nothing
+  ok    HzQpTourCommediaTroupe: display: the host city gains 200 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourCommediaTroupe getDisplay: only API names of the fakes were used
+
+== CommediaTroupe: home and tour split every city plot between them
+  ok    CommediaTroupe: city of player 0 -> home
+  ok    CommediaTroupe: city of player 1 -> tour
+  ok    CommediaTroupe: city of player 2 -> tour
+  ok    CommediaTroupe: city of player 1 (NPC) -> none
+  ok    CommediaTroupe: city of player 1 (at war) -> none
+
+== HzQpHomeCircusCaravan (show at home; settles as Celebrity)
+  ok    HzQpHomeCircusCaravan: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpHomeCircusCaravan: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpHomeCircusCaravan: isPossible on an object without any API returns False instead of raising
+  ok    HzQpHomeCircusCaravan: getDisplay on an object without any API returns a unicode fallback: a merry city
+  ok    HzQpHomeCircusCaravan: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpHomeCircusCaravan: no city on the plot -> False
+  ok    HzQpHomeCircusCaravan: own city, calm, no running happiness timer -> True
+  ok    HzQpHomeCircusCaravan isPossible: only API names of the fakes were used
+  ok    HzQpHomeCircusCaravan: another player's city -> False (that is the tour outcome)
+  ok    HzQpHomeCircusCaravan: own city in disorder (or its owner in anarchy) -> False
+  ok    HzQpHomeCircusCaravan: own city under occupation -> False
+  ok    HzQpHomeCircusCaravan: own city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpHomeCircusCaravan: own city on TERRAIN_GRASSLAND -> True
+  ok    HzQpHomeCircusCaravan: own city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpHomeCircusCaravan: own city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeCircusCaravan: own city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeCircusCaravan: own city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpHomeCircusCaravan: own city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpHomeCircusCaravan: own city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpHomeCircusCaravan: own city on TERRAIN_MERCURY -> True
+  ok    HzQpHomeCircusCaravan: own city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpHomeCircusCaravan: own city on TERRAIN_TITAN -> True
+  ok    HzQpHomeCircusCaravan: own city on TERRAIN_ORBIT -> True
+  ok    HzQpHomeCircusCaravan: own city on TERRAIN_SUN -> True
+  ok    HzQpHomeCircusCaravan: show at speed 100 percent -> happiness timer 10, one free Celebrity
+  ok    HzQpHomeCircusCaravan: show at speed 300 percent -> happiness timer 30, one free Celebrity
+  ok    HzQpHomeCircusCaravan: show at speed 1000 percent -> happiness timer 100, one free Celebrity
+  ok    HzQpHomeCircusCaravan: show at speed 50 percent -> happiness timer 5, one free Celebrity
+  ok    HzQpHomeCircusCaravan: show at speed 25 percent -> happiness timer 2, one free Celebrity
+  ok    HzQpHomeCircusCaravan doOutcome: only API names of the fakes were used
+  ok    HzQpHomeCircusCaravan: city with 2 resident Artists and 1 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeCircusCaravan: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeCircusCaravan: city with 0 resident Artists and 3 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeCircusCaravan: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeCircusCaravan: city with 3 resident Artists and 2 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeCircusCaravan: display after that show (5 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeCircusCaravan: city with 1 resident Artists and 1 Celebrities -> the troupe settles
+  ok    HzQpHomeCircusCaravan: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeCircusCaravan: city with 2 resident Artists and 0 Celebrities -> the troupe settles
+  ok    HzQpHomeCircusCaravan: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeCircusCaravan: city with 0 resident Artists and 0 Celebrities -> the troupe settles
+  ok    HzQpHomeCircusCaravan: display after that show (1 residents): +1 happiness for 10 turns; the players stay on as a resident Celebrity
+  ok    HzQpHomeCircusCaravan: a stack of five in one city -> exactly one performs
+  ok    HzQpHomeCircusCaravan: specialist type missing from the game -> show without a resident, no error
+  ok    HzQpHomeCircusCaravan: a failing API call (changeFreeSpecialistCount) is caught and logged once, nothing propagates
+  ok    HzQpHomeCircusCaravan: doOutcome in another player's city changes nothing
+  ok    HzQpHomeCircusCaravan: display: +1 happiness for 10 turns; the players stay on as a resident Celebrity
+  ok    HzQpHomeCircusCaravan getDisplay: only API names of the fakes were used
+
+== HzQpTourCircusCaravan (show on tour; 300 culture for the host)
+  ok    HzQpTourCircusCaravan: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpTourCircusCaravan: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpTourCircusCaravan: isPossible on an object without any API returns False instead of raising
+  ok    HzQpTourCircusCaravan: getDisplay on an object without any API returns a unicode fallback: the host city celebrates
+  ok    HzQpTourCircusCaravan: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpTourCircusCaravan: no city on the plot -> False
+  ok    HzQpTourCircusCaravan: own city -> False (that is the home outcome)
+  ok    HzQpTourCircusCaravan: city of a civilization at peace, calm, no timer -> True
+  ok    HzQpTourCircusCaravan isPossible: only API names of the fakes were used
+  ok    HzQpTourCircusCaravan: NPC (barbarian) city -> False
+  ok    HzQpTourCircusCaravan: city of a civilization at war with us -> False
+  ok    HzQpTourCircusCaravan: at war with somebody else only -> True
+  ok    HzQpTourCircusCaravan: host city in disorder -> False
+  ok    HzQpTourCircusCaravan: host city under occupation -> False
+  ok    HzQpTourCircusCaravan: host city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpTourCircusCaravan: foreign city on TERRAIN_GRASSLAND -> True
+  ok    HzQpTourCircusCaravan: foreign city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpTourCircusCaravan: foreign city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpTourCircusCaravan: foreign city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpTourCircusCaravan: foreign city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpTourCircusCaravan: foreign city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpTourCircusCaravan: foreign city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpTourCircusCaravan: foreign city on TERRAIN_MERCURY -> True
+  ok    HzQpTourCircusCaravan: foreign city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpTourCircusCaravan: foreign city on TERRAIN_TITAN -> True
+  ok    HzQpTourCircusCaravan: foreign city on TERRAIN_ORBIT -> True
+  ok    HzQpTourCircusCaravan: foreign city on TERRAIN_SUN -> True
+  ok    HzQpTourCircusCaravan: show at speed 100 percent -> 300 culture on the HOST's account, timer 10, host likes us +1
+  ok    HzQpTourCircusCaravan: show at speed 300 percent -> 900 culture on the HOST's account, timer 30, host likes us +1
+  ok    HzQpTourCircusCaravan: show at speed 25 percent -> 75 culture on the HOST's account, timer 2, host likes us +1
+  ok    HzQpTourCircusCaravan doOutcome: only API names of the fakes were used
+  ok    HzQpTourCircusCaravan: host attitude extra 0 -> 1 (culture still given)
+  ok    HzQpTourCircusCaravan: display then: the host city gains 300 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourCircusCaravan: host attitude extra 1 -> 1 (culture still given)
+  ok    HzQpTourCircusCaravan: display then: the host city gains 300 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourCircusCaravan: host attitude extra 2 -> 2 (culture still given)
+  ok    HzQpTourCircusCaravan: display then: the host city gains 300 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourCircusCaravan: host attitude extra 5 -> 5 (culture still given)
+  ok    HzQpTourCircusCaravan: display then: the host city gains 300 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourCircusCaravan: host attitude extra -3 -> -2 (culture still given)
+  ok    HzQpTourCircusCaravan: display then: the host city gains 300 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourCircusCaravan: host attitude extra -1 -> 0 (culture still given)
+  ok    HzQpTourCircusCaravan: display then: the host city gains 300 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourCircusCaravan: a stack of five in one host city -> exactly one performs
+  ok    HzQpTourCircusCaravan: three shows in three cities of one host -> attitude stops at +1, every city gets its culture
+  ok    HzQpTourCircusCaravan: a failing API call is caught and logged once, nothing propagates
+  ok    HzQpTourCircusCaravan: doOutcome in our own city changes nothing
+  ok    HzQpTourCircusCaravan: display: the host city gains 300 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourCircusCaravan getDisplay: only API names of the fakes were used
+
+== CircusCaravan: home and tour split every city plot between them
+  ok    CircusCaravan: city of player 0 -> home
+  ok    CircusCaravan: city of player 1 -> tour
+  ok    CircusCaravan: city of player 2 -> tour
+  ok    CircusCaravan: city of player 1 (NPC) -> none
+  ok    CircusCaravan: city of player 1 (at war) -> none
+
+== HzQpHomeTouringBand (show at home; settles as Celebrity)
+  ok    HzQpHomeTouringBand: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpHomeTouringBand: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpHomeTouringBand: isPossible on an object without any API returns False instead of raising
+  ok    HzQpHomeTouringBand: getDisplay on an object without any API returns a unicode fallback: a merry city
+  ok    HzQpHomeTouringBand: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpHomeTouringBand: no city on the plot -> False
+  ok    HzQpHomeTouringBand: own city, calm, no running happiness timer -> True
+  ok    HzQpHomeTouringBand isPossible: only API names of the fakes were used
+  ok    HzQpHomeTouringBand: another player's city -> False (that is the tour outcome)
+  ok    HzQpHomeTouringBand: own city in disorder (or its owner in anarchy) -> False
+  ok    HzQpHomeTouringBand: own city under occupation -> False
+  ok    HzQpHomeTouringBand: own city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpHomeTouringBand: own city on TERRAIN_GRASSLAND -> True
+  ok    HzQpHomeTouringBand: own city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpHomeTouringBand: own city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeTouringBand: own city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeTouringBand: own city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpHomeTouringBand: own city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpHomeTouringBand: own city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpHomeTouringBand: own city on TERRAIN_MERCURY -> True
+  ok    HzQpHomeTouringBand: own city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpHomeTouringBand: own city on TERRAIN_TITAN -> True
+  ok    HzQpHomeTouringBand: own city on TERRAIN_ORBIT -> True
+  ok    HzQpHomeTouringBand: own city on TERRAIN_SUN -> True
+  ok    HzQpHomeTouringBand: show at speed 100 percent -> happiness timer 10, one free Celebrity
+  ok    HzQpHomeTouringBand: show at speed 300 percent -> happiness timer 30, one free Celebrity
+  ok    HzQpHomeTouringBand: show at speed 1000 percent -> happiness timer 100, one free Celebrity
+  ok    HzQpHomeTouringBand: show at speed 50 percent -> happiness timer 5, one free Celebrity
+  ok    HzQpHomeTouringBand: show at speed 25 percent -> happiness timer 2, one free Celebrity
+  ok    HzQpHomeTouringBand doOutcome: only API names of the fakes were used
+  ok    HzQpHomeTouringBand: city with 2 resident Artists and 1 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeTouringBand: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeTouringBand: city with 0 resident Artists and 3 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeTouringBand: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeTouringBand: city with 3 resident Artists and 2 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeTouringBand: display after that show (5 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeTouringBand: city with 1 resident Artists and 1 Celebrities -> the troupe settles
+  ok    HzQpHomeTouringBand: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeTouringBand: city with 2 resident Artists and 0 Celebrities -> the troupe settles
+  ok    HzQpHomeTouringBand: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeTouringBand: city with 0 resident Artists and 0 Celebrities -> the troupe settles
+  ok    HzQpHomeTouringBand: display after that show (1 residents): +1 happiness for 10 turns; the players stay on as a resident Celebrity
+  ok    HzQpHomeTouringBand: a stack of five in one city -> exactly one performs
+  ok    HzQpHomeTouringBand: specialist type missing from the game -> show without a resident, no error
+  ok    HzQpHomeTouringBand: a failing API call (changeFreeSpecialistCount) is caught and logged once, nothing propagates
+  ok    HzQpHomeTouringBand: doOutcome in another player's city changes nothing
+  ok    HzQpHomeTouringBand: display: +1 happiness for 10 turns; the players stay on as a resident Celebrity
+  ok    HzQpHomeTouringBand getDisplay: only API names of the fakes were used
+
+== HzQpTourTouringBand (show on tour; 500 culture for the host)
+  ok    HzQpTourTouringBand: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpTourTouringBand: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpTourTouringBand: isPossible on an object without any API returns False instead of raising
+  ok    HzQpTourTouringBand: getDisplay on an object without any API returns a unicode fallback: the host city celebrates
+  ok    HzQpTourTouringBand: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpTourTouringBand: no city on the plot -> False
+  ok    HzQpTourTouringBand: own city -> False (that is the home outcome)
+  ok    HzQpTourTouringBand: city of a civilization at peace, calm, no timer -> True
+  ok    HzQpTourTouringBand isPossible: only API names of the fakes were used
+  ok    HzQpTourTouringBand: NPC (barbarian) city -> False
+  ok    HzQpTourTouringBand: city of a civilization at war with us -> False
+  ok    HzQpTourTouringBand: at war with somebody else only -> True
+  ok    HzQpTourTouringBand: host city in disorder -> False
+  ok    HzQpTourTouringBand: host city under occupation -> False
+  ok    HzQpTourTouringBand: host city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpTourTouringBand: foreign city on TERRAIN_GRASSLAND -> True
+  ok    HzQpTourTouringBand: foreign city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpTourTouringBand: foreign city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpTourTouringBand: foreign city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpTourTouringBand: foreign city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpTourTouringBand: foreign city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpTourTouringBand: foreign city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpTourTouringBand: foreign city on TERRAIN_MERCURY -> True
+  ok    HzQpTourTouringBand: foreign city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpTourTouringBand: foreign city on TERRAIN_TITAN -> True
+  ok    HzQpTourTouringBand: foreign city on TERRAIN_ORBIT -> True
+  ok    HzQpTourTouringBand: foreign city on TERRAIN_SUN -> True
+  ok    HzQpTourTouringBand: show at speed 100 percent -> 500 culture on the HOST's account, timer 10, host likes us +1
+  ok    HzQpTourTouringBand: show at speed 300 percent -> 1500 culture on the HOST's account, timer 30, host likes us +1
+  ok    HzQpTourTouringBand: show at speed 25 percent -> 125 culture on the HOST's account, timer 2, host likes us +1
+  ok    HzQpTourTouringBand doOutcome: only API names of the fakes were used
+  ok    HzQpTourTouringBand: host attitude extra 0 -> 1 (culture still given)
+  ok    HzQpTourTouringBand: display then: the host city gains 500 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourTouringBand: host attitude extra 1 -> 1 (culture still given)
+  ok    HzQpTourTouringBand: display then: the host city gains 500 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourTouringBand: host attitude extra 2 -> 2 (culture still given)
+  ok    HzQpTourTouringBand: display then: the host city gains 500 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourTouringBand: host attitude extra 5 -> 5 (culture still given)
+  ok    HzQpTourTouringBand: display then: the host city gains 500 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourTouringBand: host attitude extra -3 -> -2 (culture still given)
+  ok    HzQpTourTouringBand: display then: the host city gains 500 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourTouringBand: host attitude extra -1 -> 0 (culture still given)
+  ok    HzQpTourTouringBand: display then: the host city gains 500 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourTouringBand: a stack of five in one host city -> exactly one performs
+  ok    HzQpTourTouringBand: three shows in three cities of one host -> attitude stops at +1, every city gets its culture
+  ok    HzQpTourTouringBand: a failing API call is caught and logged once, nothing propagates
+  ok    HzQpTourTouringBand: doOutcome in our own city changes nothing
+  ok    HzQpTourTouringBand: display: the host city gains 500 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourTouringBand getDisplay: only API names of the fakes were used
+
+== TouringBand: home and tour split every city plot between them
+  ok    TouringBand: city of player 0 -> home
+  ok    TouringBand: city of player 1 -> tour
+  ok    TouringBand: city of player 2 -> tour
+  ok    TouringBand: city of player 1 (NPC) -> none
+  ok    TouringBand: city of player 1 (at war) -> none
+
+== HzQpHomeHologramRevue (show at home; settles as Celebrity)
+  ok    HzQpHomeHologramRevue: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpHomeHologramRevue: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpHomeHologramRevue: isPossible on an object without any API returns False instead of raising
+  ok    HzQpHomeHologramRevue: getDisplay on an object without any API returns a unicode fallback: a merry city
+  ok    HzQpHomeHologramRevue: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpHomeHologramRevue: no city on the plot -> False
+  ok    HzQpHomeHologramRevue: own city, calm, no running happiness timer -> True
+  ok    HzQpHomeHologramRevue isPossible: only API names of the fakes were used
+  ok    HzQpHomeHologramRevue: another player's city -> False (that is the tour outcome)
+  ok    HzQpHomeHologramRevue: own city in disorder (or its owner in anarchy) -> False
+  ok    HzQpHomeHologramRevue: own city under occupation -> False
+  ok    HzQpHomeHologramRevue: own city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpHomeHologramRevue: own city on TERRAIN_GRASSLAND -> True
+  ok    HzQpHomeHologramRevue: own city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpHomeHologramRevue: own city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeHologramRevue: own city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeHologramRevue: own city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpHomeHologramRevue: own city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpHomeHologramRevue: own city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpHomeHologramRevue: own city on TERRAIN_MERCURY -> True
+  ok    HzQpHomeHologramRevue: own city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpHomeHologramRevue: own city on TERRAIN_TITAN -> True
+  ok    HzQpHomeHologramRevue: own city on TERRAIN_ORBIT -> True
+  ok    HzQpHomeHologramRevue: own city on TERRAIN_SUN -> True
+  ok    HzQpHomeHologramRevue: show at speed 100 percent -> happiness timer 10, one free Celebrity
+  ok    HzQpHomeHologramRevue: show at speed 300 percent -> happiness timer 30, one free Celebrity
+  ok    HzQpHomeHologramRevue: show at speed 1000 percent -> happiness timer 100, one free Celebrity
+  ok    HzQpHomeHologramRevue: show at speed 50 percent -> happiness timer 5, one free Celebrity
+  ok    HzQpHomeHologramRevue: show at speed 25 percent -> happiness timer 2, one free Celebrity
+  ok    HzQpHomeHologramRevue doOutcome: only API names of the fakes were used
+  ok    HzQpHomeHologramRevue: city with 2 resident Artists and 1 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeHologramRevue: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeHologramRevue: city with 0 resident Artists and 3 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeHologramRevue: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeHologramRevue: city with 3 resident Artists and 2 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeHologramRevue: display after that show (5 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeHologramRevue: city with 1 resident Artists and 1 Celebrities -> the troupe settles
+  ok    HzQpHomeHologramRevue: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeHologramRevue: city with 2 resident Artists and 0 Celebrities -> the troupe settles
+  ok    HzQpHomeHologramRevue: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeHologramRevue: city with 0 resident Artists and 0 Celebrities -> the troupe settles
+  ok    HzQpHomeHologramRevue: display after that show (1 residents): +1 happiness for 10 turns; the players stay on as a resident Celebrity
+  ok    HzQpHomeHologramRevue: a stack of five in one city -> exactly one performs
+  ok    HzQpHomeHologramRevue: specialist type missing from the game -> show without a resident, no error
+  ok    HzQpHomeHologramRevue: a failing API call (changeFreeSpecialistCount) is caught and logged once, nothing propagates
+  ok    HzQpHomeHologramRevue: doOutcome in another player's city changes nothing
+  ok    HzQpHomeHologramRevue: display: +1 happiness for 10 turns; the players stay on as a resident Celebrity
+  ok    HzQpHomeHologramRevue getDisplay: only API names of the fakes were used
+
+== HzQpTourHologramRevue (show on tour; 1500 culture for the host)
+  ok    HzQpTourHologramRevue: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpTourHologramRevue: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpTourHologramRevue: isPossible on an object without any API returns False instead of raising
+  ok    HzQpTourHologramRevue: getDisplay on an object without any API returns a unicode fallback: the host city celebrates
+  ok    HzQpTourHologramRevue: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpTourHologramRevue: no city on the plot -> False
+  ok    HzQpTourHologramRevue: own city -> False (that is the home outcome)
+  ok    HzQpTourHologramRevue: city of a civilization at peace, calm, no timer -> True
+  ok    HzQpTourHologramRevue isPossible: only API names of the fakes were used
+  ok    HzQpTourHologramRevue: NPC (barbarian) city -> False
+  ok    HzQpTourHologramRevue: city of a civilization at war with us -> False
+  ok    HzQpTourHologramRevue: at war with somebody else only -> True
+  ok    HzQpTourHologramRevue: host city in disorder -> False
+  ok    HzQpTourHologramRevue: host city under occupation -> False
+  ok    HzQpTourHologramRevue: host city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpTourHologramRevue: foreign city on TERRAIN_GRASSLAND -> True
+  ok    HzQpTourHologramRevue: foreign city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpTourHologramRevue: foreign city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpTourHologramRevue: foreign city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpTourHologramRevue: foreign city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpTourHologramRevue: foreign city on TERRAIN_LUNAR_MARE -> True
+  ok    HzQpTourHologramRevue: foreign city on TERRAIN_MARTIAN_PLAINS -> True
+  ok    HzQpTourHologramRevue: foreign city on TERRAIN_MERCURY -> True
+  ok    HzQpTourHologramRevue: foreign city on TERRAIN_ASTEROID_SURFACE -> True
+  ok    HzQpTourHologramRevue: foreign city on TERRAIN_TITAN -> True
+  ok    HzQpTourHologramRevue: foreign city on TERRAIN_ORBIT -> True
+  ok    HzQpTourHologramRevue: foreign city on TERRAIN_SUN -> True
+  ok    HzQpTourHologramRevue: show at speed 100 percent -> 1500 culture on the HOST's account, timer 10, host likes us +1
+  ok    HzQpTourHologramRevue: show at speed 300 percent -> 4500 culture on the HOST's account, timer 30, host likes us +1
+  ok    HzQpTourHologramRevue: show at speed 25 percent -> 375 culture on the HOST's account, timer 2, host likes us +1
+  ok    HzQpTourHologramRevue doOutcome: only API names of the fakes were used
+  ok    HzQpTourHologramRevue: host attitude extra 0 -> 1 (culture still given)
+  ok    HzQpTourHologramRevue: display then: the host city gains 1500 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourHologramRevue: host attitude extra 1 -> 1 (culture still given)
+  ok    HzQpTourHologramRevue: display then: the host city gains 1500 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourHologramRevue: host attitude extra 2 -> 2 (culture still given)
+  ok    HzQpTourHologramRevue: display then: the host city gains 1500 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourHologramRevue: host attitude extra 5 -> 5 (culture still given)
+  ok    HzQpTourHologramRevue: display then: the host city gains 1500 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourHologramRevue: host attitude extra -3 -> -2 (culture still given)
+  ok    HzQpTourHologramRevue: display then: the host city gains 1500 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourHologramRevue: host attitude extra -1 -> 0 (culture still given)
+  ok    HzQpTourHologramRevue: display then: the host city gains 1500 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourHologramRevue: a stack of five in one host city -> exactly one performs
+  ok    HzQpTourHologramRevue: three shows in three cities of one host -> attitude stops at +1, every city gets its culture
+  ok    HzQpTourHologramRevue: a failing API call is caught and logged once, nothing propagates
+  ok    HzQpTourHologramRevue: doOutcome in our own city changes nothing
+  ok    HzQpTourHologramRevue: display: the host city gains 1500 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourHologramRevue getDisplay: only API names of the fakes were used
+
+== HologramRevue: home and tour split every city plot between them
+  ok    HologramRevue: city of player 0 -> home
+  ok    HologramRevue: city of player 1 -> tour
+  ok    HologramRevue: city of player 2 -> tour
+  ok    HologramRevue: city of player 1 (NPC) -> none
+  ok    HologramRevue: city of player 1 (at war) -> none
+
+== HzQpHomeZeroGAcrobats (show at home; settles as Celebrity; orbital cities only)
+  ok    HzQpHomeZeroGAcrobats: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpHomeZeroGAcrobats: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpHomeZeroGAcrobats: isPossible on an object without any API returns False instead of raising
+  ok    HzQpHomeZeroGAcrobats: getDisplay on an object without any API returns a unicode fallback: a merry city
+  ok    HzQpHomeZeroGAcrobats: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpHomeZeroGAcrobats: no city on the plot -> False
+  ok    HzQpHomeZeroGAcrobats: own city, calm, no running happiness timer -> True
+  ok    HzQpHomeZeroGAcrobats isPossible: only API names of the fakes were used
+  ok    HzQpHomeZeroGAcrobats: another player's city -> False (that is the tour outcome)
+  ok    HzQpHomeZeroGAcrobats: own city in disorder (or its owner in anarchy) -> False
+  ok    HzQpHomeZeroGAcrobats: own city under occupation -> False
+  ok    HzQpHomeZeroGAcrobats: own city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpHomeZeroGAcrobats: own city on TERRAIN_GRASSLAND -> False
+  ok    HzQpHomeZeroGAcrobats: own city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpHomeZeroGAcrobats: own city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeZeroGAcrobats: own city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpHomeZeroGAcrobats: own city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpHomeZeroGAcrobats: own city on TERRAIN_LUNAR_MARE -> False
+  ok    HzQpHomeZeroGAcrobats: own city on TERRAIN_MARTIAN_PLAINS -> False
+  ok    HzQpHomeZeroGAcrobats: own city on TERRAIN_MERCURY -> False
+  ok    HzQpHomeZeroGAcrobats: own city on TERRAIN_ASTEROID_SURFACE -> False
+  ok    HzQpHomeZeroGAcrobats: own city on TERRAIN_TITAN -> False
+  ok    HzQpHomeZeroGAcrobats: own city on TERRAIN_ORBIT -> False
+  ok    HzQpHomeZeroGAcrobats: own city on TERRAIN_SUN -> False
+  ok    HzQpHomeZeroGAcrobats: terrain -1 -> False
+  ok    HzQpHomeZeroGAcrobats: space terrains missing from the game -> False
+  ok    HzQpHomeZeroGAcrobats: show at speed 100 percent -> happiness timer 10, one free Celebrity
+  ok    HzQpHomeZeroGAcrobats: show at speed 300 percent -> happiness timer 30, one free Celebrity
+  ok    HzQpHomeZeroGAcrobats: show at speed 1000 percent -> happiness timer 100, one free Celebrity
+  ok    HzQpHomeZeroGAcrobats: show at speed 50 percent -> happiness timer 5, one free Celebrity
+  ok    HzQpHomeZeroGAcrobats: show at speed 25 percent -> happiness timer 2, one free Celebrity
+  ok    HzQpHomeZeroGAcrobats doOutcome: only API names of the fakes were used
+  ok    HzQpHomeZeroGAcrobats: city with 2 resident Artists and 1 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeZeroGAcrobats: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeZeroGAcrobats: city with 0 resident Artists and 3 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeZeroGAcrobats: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeZeroGAcrobats: city with 3 resident Artists and 2 Celebrities -> no new resident, the show still runs
+  ok    HzQpHomeZeroGAcrobats: display after that show (5 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeZeroGAcrobats: city with 1 resident Artists and 1 Celebrities -> the troupe settles
+  ok    HzQpHomeZeroGAcrobats: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeZeroGAcrobats: city with 2 resident Artists and 0 Celebrities -> the troupe settles
+  ok    HzQpHomeZeroGAcrobats: display after that show (3 residents): +1 happiness for 10 turns; three troupes already live here, so the players move on
+  ok    HzQpHomeZeroGAcrobats: city with 0 resident Artists and 0 Celebrities -> the troupe settles
+  ok    HzQpHomeZeroGAcrobats: display after that show (1 residents): +1 happiness for 10 turns; the players stay on as a resident Celebrity
+  ok    HzQpHomeZeroGAcrobats: a stack of five in one city -> exactly one performs
+  ok    HzQpHomeZeroGAcrobats: specialist type missing from the game -> show without a resident, no error
+  ok    HzQpHomeZeroGAcrobats: a failing API call (changeFreeSpecialistCount) is caught and logged once, nothing propagates
+  ok    HzQpHomeZeroGAcrobats: doOutcome in another player's city changes nothing
+  ok    HzQpHomeZeroGAcrobats: display: +1 happiness for 10 turns; the players stay on as a resident Celebrity
+  ok    HzQpHomeZeroGAcrobats getDisplay: only API names of the fakes were used
+
+== HzQpTourZeroGAcrobats (show on tour; 2800 culture for the host; orbital cities only)
+  ok    HzQpTourZeroGAcrobats: isPossible, doOutcome, getDisplay, getAIValue defined
+  ok    HzQpTourZeroGAcrobats: getAIValue returns the int 0 (the AI never uses the action anyway)
+  ok    HzQpTourZeroGAcrobats: isPossible on an object without any API returns False instead of raising
+  ok    HzQpTourZeroGAcrobats: getDisplay on an object without any API returns a unicode fallback: the host city celebrates
+  ok    HzQpTourZeroGAcrobats: doOutcome on an object without any API raises nothing and logs once
+  ok    HzQpTourZeroGAcrobats: no city on the plot -> False
+  ok    HzQpTourZeroGAcrobats: own city -> False (that is the home outcome)
+  ok    HzQpTourZeroGAcrobats: city of a civilization at peace, calm, no timer -> True
+  ok    HzQpTourZeroGAcrobats isPossible: only API names of the fakes were used
+  ok    HzQpTourZeroGAcrobats: NPC (barbarian) city -> False
+  ok    HzQpTourZeroGAcrobats: city of a civilization at war with us -> False
+  ok    HzQpTourZeroGAcrobats: at war with somebody else only -> True
+  ok    HzQpTourZeroGAcrobats: host city in disorder -> False
+  ok    HzQpTourZeroGAcrobats: host city under occupation -> False
+  ok    HzQpTourZeroGAcrobats: host city already enjoying temporary happiness -> False (one show at a time)
+  ok    HzQpTourZeroGAcrobats: foreign city on TERRAIN_GRASSLAND -> False
+  ok    HzQpTourZeroGAcrobats: foreign city on TERRAIN_CISLUNAR_SPACE -> True
+  ok    HzQpTourZeroGAcrobats: foreign city on TERRAIN_INNER_SOLAR_SYSTEM -> True
+  ok    HzQpTourZeroGAcrobats: foreign city on TERRAIN_OUTER_SOLAR_SYSTEM -> True
+  ok    HzQpTourZeroGAcrobats: foreign city on TERRAIN_TRANSNEPTUNIAN_SPACE -> True
+  ok    HzQpTourZeroGAcrobats: foreign city on TERRAIN_LUNAR_MARE -> False
+  ok    HzQpTourZeroGAcrobats: foreign city on TERRAIN_MARTIAN_PLAINS -> False
+  ok    HzQpTourZeroGAcrobats: foreign city on TERRAIN_MERCURY -> False
+  ok    HzQpTourZeroGAcrobats: foreign city on TERRAIN_ASTEROID_SURFACE -> False
+  ok    HzQpTourZeroGAcrobats: foreign city on TERRAIN_TITAN -> False
+  ok    HzQpTourZeroGAcrobats: foreign city on TERRAIN_ORBIT -> False
+  ok    HzQpTourZeroGAcrobats: foreign city on TERRAIN_SUN -> False
+  ok    HzQpTourZeroGAcrobats: show at speed 100 percent -> 2800 culture on the HOST's account, timer 10, host likes us +1
+  ok    HzQpTourZeroGAcrobats: show at speed 300 percent -> 8400 culture on the HOST's account, timer 30, host likes us +1
+  ok    HzQpTourZeroGAcrobats: show at speed 25 percent -> 700 culture on the HOST's account, timer 2, host likes us +1
+  ok    HzQpTourZeroGAcrobats doOutcome: only API names of the fakes were used
+  ok    HzQpTourZeroGAcrobats: host attitude extra 0 -> 1 (culture still given)
+  ok    HzQpTourZeroGAcrobats: display then: the host city gains 2800 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourZeroGAcrobats: host attitude extra 1 -> 1 (culture still given)
+  ok    HzQpTourZeroGAcrobats: display then: the host city gains 2800 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourZeroGAcrobats: host attitude extra 2 -> 2 (culture still given)
+  ok    HzQpTourZeroGAcrobats: display then: the host city gains 2800 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourZeroGAcrobats: host attitude extra 5 -> 5 (culture still given)
+  ok    HzQpTourZeroGAcrobats: display then: the host city gains 2800 culture and +1 happiness for 10 turns; shows cannot raise its ruler's opinion of you any further
+  ok    HzQpTourZeroGAcrobats: host attitude extra -3 -> -2 (culture still given)
+  ok    HzQpTourZeroGAcrobats: display then: the host city gains 2800 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourZeroGAcrobats: host attitude extra -1 -> 0 (culture still given)
+  ok    HzQpTourZeroGAcrobats: display then: the host city gains 2800 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourZeroGAcrobats: a stack of five in one host city -> exactly one performs
+  ok    HzQpTourZeroGAcrobats: three shows in three cities of one host -> attitude stops at +1, every city gets its culture
+  ok    HzQpTourZeroGAcrobats: a failing API call is caught and logged once, nothing propagates
+  ok    HzQpTourZeroGAcrobats: doOutcome in our own city changes nothing
+  ok    HzQpTourZeroGAcrobats: display: the host city gains 2800 culture and +1 happiness for 10 turns; its ruler's opinion of you rises by 1
+  ok    HzQpTourZeroGAcrobats getDisplay: only API names of the fakes were used
+
+== ZeroGAcrobats: home and tour split every city plot between them
+  ok    ZeroGAcrobats: city of player 0 -> home
+  ok    ZeroGAcrobats: city of player 1 -> tour
+  ok    ZeroGAcrobats: city of player 2 -> tour
+  ok    ZeroGAcrobats: city of player 1 (NPC) -> none
+  ok    ZeroGAcrobats: city of player 1 (at war) -> none
+
+RESULT: all 887 checks ok

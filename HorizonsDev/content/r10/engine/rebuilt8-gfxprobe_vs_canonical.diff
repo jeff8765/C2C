@@ -1,0 +1,970 @@
+--- canonical/CvEventReporter.cpp
++++ c2cbuild8/CvEventReporter.cpp
+@@ -287,6 +287,7 @@
+ 
+ void CvEventReporter::plotPicked(CvPlot *pPlot)
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvEventReporter::plotPicked"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	m_kPythonEventMgr.reportPlotPicked(pPlot);
+ }
+ 
+@@ -297,6 +298,7 @@
+ 
+ void CvEventReporter::gotoPlotSet(CvPlot *pPlot, PlayerTypes ePlayer)
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvEventReporter::gotoPlotSet"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	m_kPythonEventMgr.reportGotoPlotSet(pPlot, ePlayer);
+ }
+ 
+--- canonical/CvGame.cpp
++++ c2cbuild8/CvGame.cpp
+@@ -2589,6 +2589,7 @@
+ 
+ void CvGame::selectAll(CvPlot* pPlot) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::selectAll"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	if (pPlot)
+ 	{
+ 		CvUnit* pCenterUnit = pPlot->getCenterUnit(isDebugMode());
+--- canonical/CvGameCoreUtils.cpp
++++ c2cbuild8/CvGameCoreUtils.cpp
+@@ -101,6 +101,8 @@
+ 
+ DirectionTypes estimateDirection(const CvPlot* pFromPlot, const CvPlot* pToPlot)
+ {
++	pFromPlot = CvPlot::toVisualHost(pFromPlot, "estimateDirection.from"); // Horizons round 10 probe (rebuilt8-gfxprobe)
++	pToPlot = CvPlot::toVisualHost(pToPlot, "estimateDirection.to"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	FAssertMsg(pFromPlot != NULL && pToPlot != NULL, "Both plots must be valid to estimate direction the direction between them");
+ 	return estimateDirection(dxWrap(pToPlot->getX() - pFromPlot->getX()), dyWrap(pToPlot->getY() - pFromPlot->getY()));
+ }
+--- canonical/CvGameInterface.cpp
++++ c2cbuild8/CvGameInterface.cpp
+@@ -775,6 +775,7 @@
+ 
+ CvUnit* CvGame::getPlotUnit(const CvPlot* pPlot, int iIndex) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::getPlotUnit"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	PROFILE_FUNC();
+ 
+ 	if (pPlot)
+@@ -818,6 +819,7 @@
+ 
+ void CvGame::getPlotUnits(const CvPlot* pPlot, std::vector<CvUnit*>& plotUnits) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::getPlotUnits"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	PROFILE_FUNC();
+ 	plotUnits.erase(plotUnits.begin(), plotUnits.end());
+ 
+@@ -1054,6 +1056,7 @@
+ 
+ /*DllExport*/ bool CvGame::cyclePlotUnits(const CvPlot* pPlot, bool bForward, bool bAuto, int iCount) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::cyclePlotUnits"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	OutputDebugString("exe is cycling units on plot ctrl+MouseWheelRoll\n");
+ 	return nextPlotUnit(pPlot, bForward, bAuto, iCount);
+ }
+@@ -1096,6 +1099,7 @@
+ 
+ void CvGame::selectionListMove(CvPlot* pPlot, bool bAlt, bool bShift, bool bCtrl) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::selectionListMove"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	PROFILE_EXTRA_FUNC();
+ 	if (!pPlot)
+ 	{
+@@ -1306,6 +1310,7 @@
+ 
+ bool CvGame::canHandleAction(int iAction, CvPlot* pPlot, bool bTestVisible, bool bUseCache) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::canHandleAction"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	PROFILE_FUNC();
+ 
+ 	if (canDoControl((ControlTypes)GC.getActionInfo(iAction).getControlType()))
+@@ -2225,6 +2230,7 @@
+ 
+ void CvGame::startFlyoutMenu(const CvPlot* pPlot, std::vector<CvFlyoutMenuData>& aFlyoutItems) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::startFlyoutMenu"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	PROFILE_EXTRA_FUNC();
+ 	aFlyoutItems.clear();
+ 
+@@ -2528,6 +2534,7 @@
+ 
+ ColorTypes CvGame::getPlotHighlightColor(CvPlot* pPlot) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::getPlotHighlightColor"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	if (!pPlot) return NO_COLOR;
+ 
+ 	if (gDLL->GetWorldBuilderMode())
+@@ -2797,6 +2804,7 @@
+ 
+ bool CvGame::canDoPing(CvPlot* pPlot, PlayerTypes ePlayer) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::canDoPing"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	return pPlot && pPlot->isRevealed(getActiveTeam(), false) && GET_PLAYER(ePlayer).getTeam() == getActiveTeam();
+ }
+ 
+@@ -2902,6 +2910,7 @@
+ 
+ void CvGame::handleCityScreenPlotPicked(CvCity* pCity, CvPlot* pPlot, bool bAlt, bool bShift, bool bCtrl) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::handleCityScreenPlotPicked"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	FAssert(pPlot);
+ 	if (pCity && pPlot)
+ 	{
+@@ -2924,6 +2933,7 @@
+ 
+ void CvGame::handleCityScreenPlotDoublePicked(CvCity* pCity, CvPlot* pPlot, bool bAlt, bool bShift, bool bCtrl) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::handleCityScreenPlotDoublePicked"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	if (pCity && pCity->plot() == pPlot)
+ 	{
+ 		gDLL->getInterfaceIFace()->clearSelectedCities();
+@@ -2932,6 +2942,7 @@
+ 
+ void CvGame::handleCityScreenPlotRightPicked(CvCity* pCity, CvPlot* pPlot, bool bAlt, bool bShift, bool bCtrl) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::handleCityScreenPlotRightPicked"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	if (pCity && pPlot
+ 	&& pCity->getOwner() == getActivePlayer() && pPlot->getOwner() == getActivePlayer() && pCity->getCityPlotIndex(pPlot) != -1)
+ 	{
+@@ -2941,6 +2952,7 @@
+ 
+ void CvGame::handleCityPlotRightPicked(CvCity* pCity, CvPlot* pPlot, bool bAlt, bool bShift, bool bCtrl) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvGame::handleCityPlotRightPicked"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	if (pPlot)
+ 	{
+ 		if (pCity && gDLL->getInterfaceIFace()->isCitySelected(pCity))
+--- canonical/CvGameTextMgr.cpp
++++ c2cbuild8/CvGameTextMgr.cpp
+@@ -34373,6 +34373,8 @@
+ 
+ void CvGameTextMgr::getPlotHelp(CvPlot* mousePlot, CvCity* city, CvPlot* flagPlot, bool bAlt, CvWStringBuffer& strHelp)
+ {
++	mousePlot = CvPlot::toVisualHost(mousePlot, "CvGameTextMgr::getPlotHelp.mouse"); // Horizons round 10 probe (rebuilt8-gfxprobe)
++	flagPlot = CvPlot::toVisualHost(flagPlot, "CvGameTextMgr::getPlotHelp.flag"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	PROFILE_EXTRA_FUNC();
+ 
+ 	if (city)
+--- canonical/CvInfos.cpp
++++ c2cbuild8/CvInfos.cpp
+@@ -17356,7 +17356,9 @@
+ 
+ void CvReligionInfo::setChar(int i)
+ {
+-	m_iChar = 8550 + m_iTGAIndex * 2;
++	// Horizons round 8 (2026-11), variant rebuilt7g: keep the code the exe's numbering gives (assignFontIds) instead
++	// of the code of the vanilla exe (first symbol code 8483); see HorizonsDev\engine\NOTES_REBUILT7.md, G1.
++	m_iChar = i;
+ }
+ 
+ int CvReligionInfo::getHolyCityChar() const
+@@ -17366,7 +17368,9 @@
+ 
+ void CvReligionInfo::setHolyCityChar(int i)
+ {
+-	m_iHolyCityChar = 8551 + m_iTGAIndex * 2;
++	// Horizons round 8 (2026-11), variant rebuilt7g: keep the code the exe's numbering gives (assignFontIds) instead
++	// of the code of the vanilla exe (first symbol code 8483); see HorizonsDev\engine\NOTES_REBUILT7.md, G1.
++	m_iHolyCityChar = i;
+ }
+ 
+ int CvReligionInfo::getFreeUnit() const
+@@ -17725,7 +17729,9 @@
+ 
+ void CvCorporationInfo::setChar(int i)
+ {
+-	m_iChar = 8550 + (GC.getGAMEFONT_TGA_RELIGIONS() + m_iTGAIndex) * 2;
++	// Horizons round 8 (2026-11), variant rebuilt7g: keep the code the exe's numbering gives (assignFontIds) instead
++	// of the code of the vanilla exe (first symbol code 8483); see HorizonsDev\engine\NOTES_REBUILT7.md, G1.
++	m_iChar = i;
+ }
+ 
+ int CvCorporationInfo::getHeadquarterChar() const
+@@ -17735,7 +17741,9 @@
+ 
+ void CvCorporationInfo::setHeadquarterChar(int i)
+ {
+-	m_iHeadquarterChar = 8551 + (GC.getGAMEFONT_TGA_RELIGIONS() + m_iTGAIndex) * 2;
++	// Horizons round 8 (2026-11), variant rebuilt7g: keep the code the exe's numbering gives (assignFontIds) instead
++	// of the code of the vanilla exe (first symbol code 8483); see HorizonsDev\engine\NOTES_REBUILT7.md, G1.
++	m_iHeadquarterChar = i;
+ }
+ 
+ int CvCorporationInfo::getFreeUnit() const
+--- canonical/CvPlot.cpp
++++ c2cbuild8/CvPlot.cpp
+@@ -56,6 +56,23 @@
+ typedef stdext::hash_map<int, unitDefenderInfo> DefenderScoreCache;
+ static DefenderScoreCache* g_bestDefenderCache = NULL;
+ 
++// Horizons round 10 probe (rebuilt8-gfxprobe): counters of the visual proxy plots (CyPlot.getDebugVisualInfo) and their log
++namespace
++{
++	int g_iHzVisualProxyHits = 0;			// proxy pointers that arrived at an exported entry point (P7: stays 0)
++	int g_iHzVisualProxiesAlive = 0;		// proxy CvPlot objects alive
++	int g_iHzVisualBuildersAlive = 0;		// proxy plot builders alive
++	int g_iHzVisualBuildersCreated = 0;
++	int g_iHzVisualBuildersDestroyed = 0;
++	int g_iHzVisualFeaturesCreated = 0;		// second feature entities created (check g)
++	const char* const HZ_VISUAL_LOG = "HorizonsVisualProxies.log";
++
++	const char* hzImprovementName(int eImprovement)
++	{
++		return (eImprovement >= 0 && eImprovement < GC.getNumImprovementInfos()) ? GC.getImprovementInfo((ImprovementTypes)eImprovement).getType() : "NONE";
++	}
++}
++
+ // Public Functions...
+ 
+ #pragma warning( disable : 4355 )
+@@ -103,6 +120,20 @@
+ 	m_pFeatureSymbol = NULL;
+ 	m_pPlotBuilder = NULL;
+ 	m_pRouteSymbol = NULL;
++	// Horizons round 10 probe (rebuilt8-gfxprobe): before reset(), whose uninit() -> hideGraphics() reads them
++	m_pVisualHost = NULL;
++	m_apVisualProxy[0] = NULL;
++	m_apVisualProxy[1] = NULL;
++	m_pDebugVisualFeature = NULL;
++	m_iVisualSlot = 0;
++	for (int iSlot = 0; iSlot < NUM_VISUAL_LAYER_SLOTS; ++iSlot)
++	{
++		m_aeDebugVisualLayer[iSlot] = NO_IMPROVEMENT;
++		m_aeDebugVisualSeen[iSlot] = NO_IMPROVEMENT;
++		m_aiDebugVisualOffset[2 * iSlot] = 0;
++		m_aiDebugVisualOffset[2 * iSlot + 1] = 0;
++	}
++	m_eDebugVisualFeature = NO_FEATURE;
+ 	m_pRiverSymbol = NULL;
+ 	m_pFlagSymbol = NULL;
+ 	m_pFlagSymbolOffset = NULL;
+@@ -150,6 +181,17 @@
+ 	pageGraphicsOut();
+ 
+ 	uninit();
++
++	// Horizons round 10 probe (rebuilt8-gfxprobe): uninit() -> hideGraphics(ALL) destroyed the proxies' builders above; only now the objects go.
++	for (int iSlot = 0; iSlot < NUM_VISUAL_LAYER_SLOTS; ++iSlot)
++	{
++		if (m_apVisualProxy[iSlot] != NULL)
++		{
++			delete m_apVisualProxy[iSlot];
++			m_apVisualProxy[iSlot] = NULL;
++			--g_iHzVisualProxiesAlive;
++		}
++	}
+ 
+ 	SAFE_DELETE_ARRAY(m_baseYields);
+ 	SAFE_DELETE_ARRAY(m_aiYield);
+@@ -263,6 +305,16 @@
+ 	m_bPlotLayoutDirty = false;
+ 	m_bLayoutStateWorked = false;
+ 
++	// Horizons round 10 probe (rebuilt8-gfxprobe): not saved; uninit() above already dropped the proxies' builders
++	for (int iSlot = 0; iSlot < NUM_VISUAL_LAYER_SLOTS; ++iSlot)
++	{
++		m_aeDebugVisualLayer[iSlot] = NO_IMPROVEMENT;
++		m_aeDebugVisualSeen[iSlot] = NO_IMPROVEMENT;
++		m_aiDebugVisualOffset[2 * iSlot] = 0;
++		m_aiDebugVisualOffset[2 * iSlot + 1] = 0;
++	}
++	m_eDebugVisualFeature = NO_FEATURE;
++
+ 	m_movementCharacteristicsHash = 0;
+ 
+ 	m_eOwner = NO_PLAYER;
+@@ -395,6 +447,10 @@
+ 	if (toShow & ECvPlotGraphics::FEATURE)
+ 	{
+ 		updateFeatureSymbol();
++		if (m_eDebugVisualFeature != NO_FEATURE) // Horizons round 10 probe (rebuilt8-gfxprobe)
++		{
++			updateDebugVisualFeature();
++		}
+ 	}
+ 	if (toShow & ECvPlotGraphics::RIVER)
+ 	{
+@@ -426,6 +482,15 @@
+ 
+ void CvPlot::hideGraphics(ECvPlotGraphics::type toHide /*= ECvPlotGraphics::ALL*/)
+ {
++	if (m_pVisualHost != NULL) // Horizons round 10 probe (rebuilt8-gfxprobe): a proxy owns nothing but its builder
++	{
++		m_visibleGraphics = ECvPlotGraphics::NONE;
++		if (toHide & ECvPlotGraphics::FEATURE)
++		{
++			destroyVisualBuilder();
++		}
++		return;
++	}
+ 	m_visibleGraphics = m_visibleGraphics & ~toHide;
+ 
+ 	if (toHide & ECvPlotGraphics::SYMBOLS)
+@@ -440,6 +505,10 @@
+ 		{
+ 			gDLL->getPlotBuilderIFace()->destroy(m_pPlotBuilder);
+ 			m_pPlotBuilder = NULL;
++		}
++		if (hasVisualLayerState() || m_pDebugVisualFeature != NULL) // Horizons round 10 probe (rebuilt8-gfxprobe)
++		{
++			hideVisualProxies();
+ 		}
+ 	}
+ 	if (toHide & ECvPlotGraphics::RIVER)
+@@ -554,7 +623,9 @@
+ #endif
+ 	const CvViewport* pCurrentViewport = GC.getCurrentViewport();
+ 
+-	return pCurrentViewport->plotXToPointX(pCurrentViewport->getViewportXFromMapX(getX()));
++	const float fX = pCurrentViewport->plotXToPointX(pCurrentViewport->getViewportXFromMapX(getX()));
++	// Horizons round 10 probe (rebuilt8-gfxprobe): a proxy may be offset from its host (check P8)
++	return m_pVisualHost != NULL ? fX + m_pVisualHost->m_aiDebugVisualOffset[2 * m_iVisualSlot] : fX;
+ }
+ 
+ 
+@@ -566,7 +637,9 @@
+ #endif
+ 	const CvViewport* pCurrentViewport = GC.getCurrentViewport();
+ 
+-	return pCurrentViewport->plotYToPointY(pCurrentViewport->getViewportYFromMapY(getY()));
++	const float fY = pCurrentViewport->plotYToPointY(pCurrentViewport->getViewportYFromMapY(getY()));
++	// Horizons round 10 probe (rebuilt8-gfxprobe): a proxy may be offset from its host (check P8)
++	return m_pVisualHost != NULL ? fY + m_pVisualHost->m_aiDebugVisualOffset[2 * m_iVisualSlot + 1] : fY;
+ }
+ 
+ 
+@@ -584,6 +657,11 @@
+ 
+ 		pt3Point.x = pCurrentViewport->plotXToPointX(pCurrentViewport->getViewportXFromMapX(getX()));
+ 		pt3Point.y = pCurrentViewport->plotYToPointY(pCurrentViewport->getViewportYFromMapY(getY()));
++		if (m_pVisualHost != NULL) // Horizons round 10 probe (rebuilt8-gfxprobe) (check P8)
++		{
++			pt3Point.x += m_pVisualHost->m_aiDebugVisualOffset[2 * m_iVisualSlot];
++			pt3Point.y += m_pVisualHost->m_aiDebugVisualOffset[2 * m_iVisualSlot + 1];
++		}
+ 		pt3Point.z = 0.0f;
+ 		pt3Point.z = gDLL->getEngineIFace()->GetHeightmapZ(pt3Point);
+ 	}
+@@ -1149,6 +1227,10 @@
+ 	if (!shouldHaveGraphics())
+ 	{
+ 		return;
++	}
++	if (m_apVisualProxy[0] != NULL || m_apVisualProxy[1] != NULL) // Horizons round 10 probe (rebuilt8-gfxprobe)
++	{
++		syncVisualProxyMirrors();
+ 	}
+ 	FAssert(GC.getGame().getActiveTeam() != NO_TEAM);
+ 
+@@ -9554,6 +9636,10 @@
+ 			setRevealedOwner(eTeam, NO_PLAYER);
+ 			setRevealedImprovementType(eTeam, NO_IMPROVEMENT);
+ 			setRevealedRouteType(eTeam, NO_ROUTE);
++			if (eTeam == GC.getGame().getActiveTeam() && hasVisualLayerState()) // Horizons round 10 probe (rebuilt8-gfxprobe)
++			{
++				refreshDebugVisualSeen(false);
++			}
+ 
+ 			if (pCity != NULL)
+ 			{
+@@ -9565,6 +9651,10 @@
+ 			setRevealedOwner(eTeam, getOwner());
+ 			setRevealedImprovementType(eTeam, getImprovementType());
+ 			setRevealedRouteType(eTeam, getRouteType());
++			if (eTeam == GC.getGame().getActiveTeam() && hasVisualLayerState()) // Horizons round 10 probe (rebuilt8-gfxprobe)
++			{
++				refreshDebugVisualSeen(true);
++			}
+ 
+ 			if (pCity != NULL)
+ 			{
+@@ -11724,9 +11814,23 @@
+ 
+ void CvPlot::setLayoutDirty(bool bDirty)
+ {
++	// Horizons round 10 probe (rebuilt8-gfxprobe): a proxy only keeps its own flag (the exe clears it after rebuilding the proxy's builder);
++	// it never creates a builder itself - its host does (updateVisualProxies).
++	if (m_pVisualHost != NULL)
++	{
++		m_bPlotLayoutDirty = bDirty;
++		return;
++	}
++
+ 	if (!GC.IsGraphicsInitialized() || !isInViewport())
+ 	{
+ 		return;
++	}
++
++	// Horizons round 10 probe (rebuilt8-gfxprobe): before the host's own builder logic, which returns early without a primary or a bonus.
++	if (bDirty && hasVisualLayerState())
++	{
++		updateVisualProxies();
+ 	}
+ 
+ 	if (isLayoutDirty() != bDirty)
+@@ -11773,7 +11877,7 @@
+ {
+ 	bool bSame = true;
+ 	// is worked
+-	bSame &= m_bLayoutStateWorked == isBeingWorked();
++	bSame &= m_bLayoutStateWorked == visualHost()->isBeingWorked(); // Horizons round 10 probe (rebuilt8-gfxprobe): visualHost() == this for a map plot
+ 
+ 	// done
+ 	return !bSame;
+@@ -11781,7 +11885,7 @@
+ 
+ void CvPlot::setLayoutStateToCurrent()
+ {
+-	m_bLayoutStateWorked = isBeingWorked();
++	m_bLayoutStateWorked = visualHost()->isBeingWorked(); // Horizons round 10 probe (rebuilt8-gfxprobe): visualHost() == this for a map plot
+ }
+ 
+ //------------------------------------------------------------------------------------------------
+@@ -11791,6 +11895,16 @@
+ 	eType = NO_IMPROVEMENT;
+ 	bWorked = false;
+ 
++	if (m_pVisualHost != NULL) // Horizons round 10 probe (rebuilt8-gfxprobe)
++	{
++		if (GC.getGame().getActiveTeam() != NO_TEAM)
++		{
++			eType = (ImprovementTypes)m_eImprovementType;
++			bWorked = m_pVisualHost->isActiveVisible(false) && m_pVisualHost->isBeingWorked();
++		}
++		return;
++	}
++
+ 	if (GC.getGame().getActiveTeam() == NO_TEAM)
+ 	{
+ 		return;
+@@ -11798,7 +11912,7 @@
+ 
+ 	eType = getRevealedImprovementType(GC.getGame().getActiveTeam(), true);
+ 
+-	if (eType == NO_IMPROVEMENT && isActiveVisible(true) && isBeingWorked() && !isCity())
++	if (eType == NO_IMPROVEMENT && isActiveVisible(true) && isBeingWorked() && !isCity() && !hasShownVisualLayer()) // Horizons round 10 probe (rebuilt8-gfxprobe): last term
+ 	{
+ 		if (isWater())
+ 		{
+@@ -11822,6 +11936,11 @@
+ 	eType = NO_BONUS;
+ 	bImproved = false;
+ 	bWorked = false;
++
++	if (m_pVisualHost != NULL) // Horizons round 10 probe (rebuilt8-gfxprobe)
++	{
++		return;
++	}
+ 
+ 	if (GC.getGame().getActiveTeam() == NO_TEAM)
+ 	{
+@@ -12566,6 +12685,11 @@
+ 
+ bool CvPlot::shouldDisplayBridge(CvPlot* pToPlot, PlayerTypes ePlayer) const
+ {
++	pToPlot = toVisualHost(pToPlot, "CvPlot::shouldDisplayBridge"); // Horizons round 10 probe (rebuilt8-gfxprobe)
++	if (m_pVisualHost != NULL)
++	{
++		return m_pVisualHost->shouldDisplayBridge(pToPlot, ePlayer);
++	}
+ 	TeamTypes eObservingTeam = GET_PLAYER(ePlayer).getTeam();
+ 	TeamTypes eOurTeam = getRevealedTeam(eObservingTeam, true);
+ 	TeamTypes eOtherTeam = NO_TEAM;
+@@ -13293,6 +13417,311 @@
+ 	return m_bNull;
+ }
+ 
++
++// ---------------------------------------------------------------------------------------------------------------
++// Horizons round 10 probe (rebuilt8-gfxprobe): visual proxy plots.  HorizonsDev\content\r10\ENGINE_PROBE_BUILD.md
++// (the counters are at the top of this file, beside the other file statics)
++// ---------------------------------------------------------------------------------------------------------------
++CvPlot* CvPlot::normaliseVisualProxy(const CvPlot* pProxy, const char* szWhere)
++{
++	CvPlot* pHost = pProxy->m_pVisualHost;
++	++g_iHzVisualProxyHits;
++	logging::logMsg(HZ_VISUAL_LOG, "PROXY POINTER at %s: proxy %p slot %d -> host %p (%d,%d), hits %d", szWhere, (const void*)pProxy, (int)pProxy->m_iVisualSlot, (const void*)pHost, (int)pHost->getX(), (int)pHost->getY(), g_iHzVisualProxyHits);
++	FAssertMsg(false, "visual proxy pointer reached game code");
++	return pHost;
++}
++
++int CvPlot::getDebugVisualInfo(int iWhat)
++{
++	switch (iWhat)
++	{
++	case 0: return g_iHzVisualProxyHits;
++	case 1: return g_iHzVisualProxiesAlive;
++	case 2: return g_iHzVisualBuildersAlive;
++	case 3: return g_iHzVisualBuildersCreated;
++	case 4: return g_iHzVisualBuildersDestroyed;
++	case 5: return g_iHzVisualFeaturesCreated;
++	default: return -1;
++	}
++}
++
++bool CvPlot::hasVisualLayerState() const
++{
++	return m_apVisualProxy[0] != NULL || m_apVisualProxy[1] != NULL
++		|| m_aeDebugVisualLayer[0] != NO_IMPROVEMENT || m_aeDebugVisualLayer[1] != NO_IMPROVEMENT;
++}
++
++ImprovementTypes CvPlot::getShownVisualLayer(int iSlot) const
++{
++	if (GC.getGame().getActiveTeam() == NO_TEAM)
++	{
++		return NO_IMPROVEMENT;
++	}
++	// Debug mode shows the true state, as getRevealedImprovementType(eTeam, true) does for the primary.
++	if (GC.getGame().isDebugMode())
++	{
++		return (ImprovementTypes)m_aeDebugVisualLayer[iSlot];
++	}
++	return (ImprovementTypes)m_aeDebugVisualSeen[iSlot];
++}
++
++bool CvPlot::hasShownVisualLayer() const
++{
++	return getShownVisualLayer(0) != NO_IMPROVEMENT || getShownVisualLayer(1) != NO_IMPROVEMENT;
++}
++
++ImprovementTypes CvPlot::getDebugVisualLayer(int iSlot) const
++{
++	if (iSlot < 0 || iSlot >= NUM_VISUAL_LAYER_SLOTS)
++	{
++		return NO_IMPROVEMENT;
++	}
++	return (ImprovementTypes)visualHost()->m_aeDebugVisualLayer[iSlot];
++}
++
++void CvPlot::setDebugVisualLayer(int iSlot, ImprovementTypes eImprovement)
++{
++	if (m_pVisualHost != NULL || iSlot < 0 || iSlot >= NUM_VISUAL_LAYER_SLOTS)
++	{
++		return;
++	}
++	if (eImprovement < 0 || eImprovement >= GC.getNumImprovementInfos())
++	{
++		eImprovement = NO_IMPROVEMENT;
++	}
++	m_aeDebugVisualLayer[iSlot] = (short)eImprovement;
++
++	// Fog memory: the active team sees the change only while it sees the plot (setRevealed refreshes it later).
++	const TeamTypes eActiveTeam = GC.getGame().getActiveTeam();
++	if (eActiveTeam != NO_TEAM && isVisible(eActiveTeam, false))
++	{
++		m_aeDebugVisualSeen[iSlot] = (short)eImprovement;
++	}
++	logging::logMsg(HZ_VISUAL_LOG, "setDebugVisualLayer host %p (%d,%d) slot %d = %s (seen %s)", (const void*)this, (int)getX(), (int)getY(), iSlot, hzImprovementName(eImprovement), hzImprovementName(m_aeDebugVisualSeen[iSlot]));
++	setLayoutDirty(true);
++}
++
++void CvPlot::setDebugVisualPointOffset(int iSlot, int iDX, int iDY)
++{
++	if (m_pVisualHost != NULL || iSlot < 0 || iSlot >= NUM_VISUAL_LAYER_SLOTS)
++	{
++		return;
++	}
++	m_aiDebugVisualOffset[2 * iSlot] = (short)range(iDX, -1000, 1000);
++	m_aiDebugVisualOffset[2 * iSlot + 1] = (short)range(iDY, -1000, 1000);
++	logging::logMsg(HZ_VISUAL_LOG, "setDebugVisualPointOffset host %p (%d,%d) slot %d = (%d, %d)", (const void*)this, (int)getX(), (int)getY(), iSlot, (int)m_aiDebugVisualOffset[2 * iSlot], (int)m_aiDebugVisualOffset[2 * iSlot + 1]);
++	// A new builder, so that the exe asks for the point again when it initialises it (the proxy object stays).
++	if (m_apVisualProxy[iSlot] != NULL && m_apVisualProxy[iSlot]->m_pPlotBuilder != NULL)
++	{
++		m_apVisualProxy[iSlot]->destroyVisualBuilder();
++	}
++	setLayoutDirty(true);
++}
++
++void CvPlot::refreshDebugVisualSeen(bool bRevealed)
++{
++	bool bChanged = false;
++	for (int iSlot = 0; iSlot < NUM_VISUAL_LAYER_SLOTS; ++iSlot)
++	{
++		const short eNew = bRevealed ? m_aeDebugVisualLayer[iSlot] : (short)NO_IMPROVEMENT;
++		if (m_aeDebugVisualSeen[iSlot] != eNew)
++		{
++			m_aeDebugVisualSeen[iSlot] = eNew;
++			bChanged = true;
++		}
++	}
++	if (bChanged)
++	{
++		setLayoutDirty(true);
++	}
++}
++
++// Host: create, dirty or drop the proxies' builders.  Called from the host's setLayoutDirty(true) before the host's
++// own builder logic, so a plot that has only visual layers (no primary, no bonus, no builder) still draws them.
++void CvPlot::updateVisualProxies()
++{
++	const bool bGraphics = isGraphicsVisible(ECvPlotGraphics::FEATURE);
++
++	for (int iSlot = 0; iSlot < NUM_VISUAL_LAYER_SLOTS; ++iSlot)
++	{
++		const ImprovementTypes eShow = bGraphics ? getShownVisualLayer(iSlot) : NO_IMPROVEMENT;
++		CvPlot* pProxy = m_apVisualProxy[iSlot];
++
++		if (eShow == NO_IMPROVEMENT)
++		{
++			if (pProxy != NULL && pProxy->m_pPlotBuilder != NULL)
++			{
++				pProxy->destroyVisualBuilder();
++			}
++			continue;
++		}
++		if (pProxy == NULL)
++		{
++			pProxy = new CvPlot();
++			pProxy->m_pVisualHost = this;
++			pProxy->m_iVisualSlot = (short)iSlot;
++			m_apVisualProxy[iSlot] = pProxy;
++			++g_iHzVisualProxiesAlive;
++			logging::logMsg(HZ_VISUAL_LOG, "proxy allocated: host %p (%d,%d) slot %d proxy %p (alive %d)", (const void*)this, (int)getX(), (int)getY(), iSlot, (const void*)pProxy, g_iHzVisualProxiesAlive);
++		}
++		pProxy->copyVisualHostState();
++		pProxy->m_eImprovementType = (short)eShow;
++		// Same order as the host (setLayoutDirty, then updatePlotBuilder): dirty first, then create + init.
++		pProxy->m_bPlotLayoutDirty = true;
++		if (pProxy->m_pPlotBuilder == NULL)
++		{
++			pProxy->m_pPlotBuilder = gDLL->getPlotBuilderIFace()->create();
++			gDLL->getPlotBuilderIFace()->init(pProxy->m_pPlotBuilder, pProxy);
++			++g_iHzVisualBuildersAlive;
++			++g_iHzVisualBuildersCreated;
++			logging::logMsg(HZ_VISUAL_LOG, "builder created: host %p (%d,%d) slot %d proxy %p shows %s (alive %d, created %d)", (const void*)this, (int)getX(), (int)getY(), iSlot, (const void*)pProxy, hzImprovementName(eShow), g_iHzVisualBuildersAlive, g_iHzVisualBuildersCreated);
++		}
++	}
++}
++
++// Proxy: drop its builder; the proxy object itself stays in its host's pool (ENGINE_MAP_GFX E2).
++void CvPlot::destroyVisualBuilder()
++{
++	if (m_pPlotBuilder != NULL)
++	{
++		gDLL->getPlotBuilderIFace()->destroy(m_pPlotBuilder);
++		m_pPlotBuilder = NULL;
++		--g_iHzVisualBuildersAlive;
++		++g_iHzVisualBuildersDestroyed;
++		logging::logMsg(HZ_VISUAL_LOG, "builder destroyed: proxy %p slot %d (alive %d, destroyed %d)", (const void*)this, (int)m_iVisualSlot, g_iHzVisualBuildersAlive, g_iHzVisualBuildersDestroyed);
++	}
++	m_bPlotLayoutDirty = false;
++}
++
++// Host: hideGraphics(FEATURE) - drop the proxies' builders and the debug feature entity with the host's own.
++void CvPlot::hideVisualProxies()
++{
++	for (int iSlot = 0; iSlot < NUM_VISUAL_LAYER_SLOTS; ++iSlot)
++	{
++		if (m_apVisualProxy[iSlot] != NULL)
++		{
++			m_apVisualProxy[iSlot]->destroyVisualBuilder();
++		}
++	}
++	if (m_pDebugVisualFeature != NULL)
++	{
++		gDLL->getFeatureIFace()->destroy(m_pDebugVisualFeature);
++		m_pDebugVisualFeature = NULL;
++	}
++}
++
++// Host: refresh the mirrored fields of the proxies that are drawn (visibility changed).
++void CvPlot::syncVisualProxyMirrors()
++{
++	for (int iSlot = 0; iSlot < NUM_VISUAL_LAYER_SLOTS; ++iSlot)
++	{
++		if (m_apVisualProxy[iSlot] != NULL && m_apVisualProxy[iSlot]->m_pPlotBuilder != NULL)
++		{
++			m_apVisualProxy[iSlot]->copyVisualHostState();
++		}
++	}
++}
++
++// Proxy: mirror what the exported getters read, so that none of those (hot) getters needs a proxy branch.
++// Arrays are filled through the host's getters, never copied by size (a loaded plot's arrays have the saved size).
++void CvPlot::copyVisualHostState()
++{
++	const CvPlot* pHost = m_pVisualHost;
++	if (pHost == NULL)
++	{
++		return;
++	}
++	m_iX = pHost->m_iX;
++	m_iY = pHost->m_iY;
++	m_iArea = pHost->m_iArea;
++	m_pPlotArea = NULL;
++	m_iFeatureVariety = pHost->m_iFeatureVariety;
++	m_iRiverID = pHost->m_iRiverID;
++	m_bHills = pHost->m_bHills;
++	m_bNOfRiver = pHost->m_bNOfRiver;
++	m_bWOfRiver = pHost->m_bWOfRiver;
++	m_bIrrigated = pHost->m_bIrrigated;
++	m_eOwner = pHost->m_eOwner;
++	m_ePlotType = pHost->m_ePlotType;
++	m_eTerrainType = pHost->m_eTerrainType;
++	m_eFeatureType = pHost->m_eFeatureType;
++	m_eRouteType = pHost->m_eRouteType;
++	m_eRiverNSDirection = pHost->m_eRiverNSDirection;
++	m_eRiverWEDirection = pHost->m_eRiverWEDirection;
++
++	if (m_abRevealed == NULL)
++	{
++		m_abRevealed = new bool[MAX_TEAMS];
++	}
++	if (m_aiRevealedOwner == NULL)
++	{
++		m_aiRevealedOwner = new char[MAX_TEAMS];
++	}
++	if (m_aeRevealedRouteType == NULL)
++	{
++		m_aeRevealedRouteType = new short[MAX_TEAMS];
++	}
++	if (m_aiVisibilityCount == NULL)
++	{
++		m_aiVisibilityCount = new short[MAX_TEAMS];
++	}
++	for (int iI = 0; iI < MAX_TEAMS; ++iI)
++	{
++		m_abRevealed[iI] = pHost->isRevealed((TeamTypes)iI, false);
++		m_aiRevealedOwner[iI] = (char)pHost->getRevealedOwner((TeamTypes)iI, false);
++		m_aeRevealedRouteType[iI] = (short)pHost->getRevealedRouteType((TeamTypes)iI, false);
++		m_aiVisibilityCount[iI] = pHost->isVisible((TeamTypes)iI, false) ? 1 : 0;
++	}
++	if (m_abRiverCrossing == NULL)
++	{
++		m_abRiverCrossing = new bool[NUM_DIRECTION_TYPES];
++	}
++	for (int iI = 0; iI < NUM_DIRECTION_TYPES; ++iI)
++	{
++		m_abRiverCrossing[iI] = pHost->isRiverCrossing((DirectionTypes)iI);
++	}
++}
++
++// Check (g), the fall-back probe: a second feature entity of a graphical-only dummy feature at this REAL plot.
++void CvPlot::setDebugVisualFeature(FeatureTypes eFeature)
++{
++	if (m_pVisualHost != NULL)
++	{
++		return;
++	}
++	if (eFeature < 0 || eFeature >= GC.getNumFeatureInfos())
++	{
++		eFeature = NO_FEATURE;
++	}
++	m_eDebugVisualFeature = (short)eFeature;
++	logging::logMsg(HZ_VISUAL_LOG, "setDebugVisualFeature host %p (%d,%d) = %s", (const void*)this, (int)getX(), (int)getY(), eFeature != NO_FEATURE ? GC.getFeatureInfo(eFeature).getType() : "NONE");
++	updateDebugVisualFeature();
++}
++
++void CvPlot::updateDebugVisualFeature()
++{
++	if (m_pDebugVisualFeature != NULL)
++	{
++		gDLL->getFeatureIFace()->destroy(m_pDebugVisualFeature);
++		m_pDebugVisualFeature = NULL;
++	}
++	if (m_eDebugVisualFeature == NO_FEATURE || !isGraphicsVisible(ECvPlotGraphics::FEATURE))
++	{
++		return;
++	}
++	m_pDebugVisualFeature = gDLL->getFeatureIFace()->createFeature();
++	if (m_pDebugVisualFeature != NULL)
++	{
++		gDLL->getFeatureIFace()->init(m_pDebugVisualFeature, 0, 0, (FeatureTypes)m_eDebugVisualFeature, this);
++		if (!isRevealed(GC.getGame().getActiveTeam(), true))
++		{
++			gDLL->getFeatureIFace()->Hide(m_pDebugVisualFeature, true);
++		}
++		++g_iHzVisualFeaturesCreated;
++		logging::logMsg(HZ_VISUAL_LOG, "debug feature entity created: host %p (%d,%d) %s (created %d)", (const void*)this, (int)getX(), (int)getY(), GC.getFeatureInfo((FeatureTypes)m_eDebugVisualFeature).getType(), g_iHzVisualFeaturesCreated);
++	}
++}
++
+ void CvPlot::setNull(bool bNull)
+ {
+ 	m_bNull = bNull;
+--- canonical/CvPlot.h
++++ c2cbuild8/CvPlot.h
+@@ -1210,6 +1210,53 @@
+ 
+ 		DECLARE_MAP_FUNCTOR_CONST_2(CvPlot, bool, isPlotGroupConnectedBonus, PlayerTypes, BonusTypes);
+ 	};
++
++	// Horizons round 10 probe (rebuilt8-gfxprobe): visual proxy plots (drawing only, no game rules).
++	// Appended at the END of the class on purpose: no existing member moves (ENGINE_MAP_GFX E8).
++	// A proxy is a CvPlot owned by its host plot, never part of CvMap, never saved; the exe only reaches it through
++	// the plot builder the host gave it.  Host: m_pVisualHost == NULL.  Proxy: m_pVisualHost == its host.
++public:
++	enum { NUM_VISUAL_LAYER_SLOTS = 2 };
++	bool isVisualProxy() const { return m_pVisualHost != NULL; }
++	CvPlot* visualHost() { return m_pVisualHost != NULL ? m_pVisualHost : this; }
++	const CvPlot* visualHost() const { return m_pVisualHost != NULL ? m_pVisualHost : this; }
++	// Normalisation at the exported entry points: a proxy pointer from the exe becomes its host (logged, counted).
++	static CvPlot* toVisualHost(CvPlot* pPlot, const char* szWhere)
++	{
++		return (pPlot != NULL && pPlot->m_pVisualHost != NULL) ? normaliseVisualProxy(pPlot, szWhere) : pPlot;
++	}
++	static const CvPlot* toVisualHost(const CvPlot* pPlot, const char* szWhere)
++	{
++		return (pPlot != NULL && pPlot->m_pVisualHost != NULL) ? normaliseVisualProxy(pPlot, szWhere) : pPlot;
++	}
++	// Debug-only setters (Python): no game-rule effect.
++	void setDebugVisualLayer(int iSlot, ImprovementTypes eImprovement);
++	ImprovementTypes getDebugVisualLayer(int iSlot) const;
++	void setDebugVisualPointOffset(int iSlot, int iDX, int iDY);
++	void setDebugVisualFeature(FeatureTypes eFeature);
++	static int getDebugVisualInfo(int iWhat);
++
++protected:
++	static CvPlot* normaliseVisualProxy(const CvPlot* pProxy, const char* szWhere);
++	bool hasVisualLayerState() const;
++	bool hasShownVisualLayer() const;
++	ImprovementTypes getShownVisualLayer(int iSlot) const;
++	void refreshDebugVisualSeen(bool bRevealed);
++	void updateVisualProxies();
++	void hideVisualProxies();
++	void syncVisualProxyMirrors();
++	void copyVisualHostState();
++	void destroyVisualBuilder();
++	void updateDebugVisualFeature();
++
++	CvPlot* m_pVisualHost;
++	CvPlot* m_apVisualProxy[NUM_VISUAL_LAYER_SLOTS];
++	CvFeature* m_pDebugVisualFeature;
++	short m_aeDebugVisualLayer[NUM_VISUAL_LAYER_SLOTS];	// host: the debug layer per slot (ImprovementTypes)
++	short m_aeDebugVisualSeen[NUM_VISUAL_LAYER_SLOTS];	// host: what the active team last saw (fog memory)
++	short m_aiDebugVisualOffset[2 * NUM_VISUAL_LAYER_SLOTS];	// host: point offset per slot, world units (P8)
++	short m_eDebugVisualFeature;	// host: FeatureTypes of the second feature entity (check g)
++	short m_iVisualSlot;	// proxy: its slot
+ };
+ 
+ #endif // CvPlot_h__
+--- canonical/CvPythonPlotLoader.cpp
++++ c2cbuild8/CvPythonPlotLoader.cpp
+@@ -103,6 +103,12 @@
+ 		.def("setBonusType", &CyPlot::setBonusType, "void (int eNewValue)")
+ 		.def("getImprovementType", &CyPlot::getImprovementType, "int ()")
+ 		.def("setImprovementType", &CyPlot::setImprovementType, "void (int eNewValue)")
++		// Horizons round 10 probe (rebuilt8-gfxprobe): debug-only drawing setters, no game-rule effect
++		.def("setDebugVisualLayer", &CyPlot::setDebugVisualLayer, "void (int iSlot, int eImprovement) - probe: slot iSlot (0/1) draws eImprovement through a proxy plot (-1 = none)")
++		.def("getDebugVisualLayer", &CyPlot::getDebugVisualLayer, "int (int iSlot) - probe")
++		.def("setDebugVisualPointOffset", &CyPlot::setDebugVisualPointOffset, "void (int iSlot, int iDX, int iDY) - probe P8: the slot's proxy reports host point + (iDX, iDY) world units")
++		.def("setDebugVisualFeature", &CyPlot::setDebugVisualFeature, "void (int eFeature) - probe (g): a second feature entity of eFeature at this plot (-1 = none)")
++		.def("getDebugVisualInfo", &CyPlot::getDebugVisualInfo, "int (int iWhat) - probe counters: 0 proxy pointers normalised, 1 proxies alive, 2 builders alive, 3 created, 4 destroyed, 5 debug features created")
+ 		.def("getRouteType", &CyPlot::getRouteType, "int ()")
+ 		.def("setRouteType", &CyPlot::setRouteType, "void (int (RouteTypes) eNewValue)")
+ 
+--- canonical/CvSelectionGroup.cpp
++++ c2cbuild8/CvSelectionGroup.cpp
+@@ -2628,6 +2628,7 @@
+ // Returns true if one of the units can execute the interface mode at the specified plot...
+ bool CvSelectionGroup::canDoInterfaceModeAt(InterfaceModeTypes eInterfaceMode, CvPlot* pPlot)
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvSelectionGroup::canDoInterfaceModeAt"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	PROFILE_EXTRA_FUNC();
+ 	FAssertMsg(eInterfaceMode != NO_INTERFACEMODE, "InterfaceMode is not assigned a valid value");
+ 
+@@ -2909,6 +2910,7 @@
+ }
+ /*DllExport*/ bool CvSelectionGroup::canMoveInto(CvPlot* pPlot, bool bAttack)
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvSelectionGroup::canMoveInto"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ #ifdef _DEBUG
+ 	OutputDebugString("exe is asking if group can move into a plot\n");
+ #endif
+@@ -2929,6 +2931,7 @@
+ }
+ /*DllExport*/ bool CvSelectionGroup::canMoveOrAttackInto(CvPlot* pPlot, bool bDeclareWar)
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvSelectionGroup::canMoveOrAttackInto"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ #ifdef _DEBUG
+ 	OutputDebugString("exe is asking if group can move into or attack a plot\n");
+ #endif
+--- canonical/CvUnit.cpp
++++ c2cbuild8/CvUnit.cpp
+@@ -13445,12 +13445,14 @@
+ 
+ float CvUnit::maxCombatStrFloat(const CvPlot* pPlot, const CvUnit* pAttacker) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvUnit::maxCombatStrFloat"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	return maxCombatStr(pPlot, pAttacker) / 100.0f;
+ }
+ 
+ 
+ float CvUnit::currCombatStrFloat(const CvPlot* pPlot, const CvUnit* pAttacker) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvUnit::currCombatStrFloat"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	return currCombatStr(pPlot, pAttacker) / 100.0f;
+ }
+ 
+@@ -15741,6 +15743,7 @@
+ 
+ bool CvUnit::atPlot(const CvPlot* pPlot) const
+ {
++	pPlot = CvPlot::toVisualHost(pPlot, "CvUnit::atPlot"); // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 	return plot() == pPlot;
+ }
+ 
+--- canonical/CyPlot.cpp
++++ c2cbuild8/CyPlot.cpp
+@@ -16,9 +16,9 @@
+ // Python wrapper class for CvPlot
+ //
+ 
+-CyPlot::CyPlot(CvPlot* pPlot, bool bInViewportSpace) : m_pPlot(pPlot), m_bIsInViewportSpace(bInViewportSpace) {}
+-
+-CyPlot::CyPlot(CvPlot* pPlot) : m_pPlot(pPlot), m_bIsInViewportSpace(false) {}
++CyPlot::CyPlot(CvPlot* pPlot, bool bInViewportSpace) : m_pPlot(CvPlot::toVisualHost(pPlot, "CyPlot")), m_bIsInViewportSpace(bInViewportSpace) {} // Horizons round 10 probe (rebuilt8-gfxprobe)
++
++CyPlot::CyPlot(CvPlot* pPlot) : m_pPlot(CvPlot::toVisualHost(pPlot, "CyPlot")), m_bIsInViewportSpace(false) {} // Horizons round 10 probe (rebuilt8-gfxprobe)
+ 
+ CyPlot::CyPlot() : m_pPlot(NULL), m_bIsInViewportSpace(false) {}
+ 
+@@ -418,6 +418,32 @@
+ void CyPlot::setImprovementType(int /*ImprovementTypes*/ eNewValue)
+ {
+ 	if (m_pPlot) m_pPlot->setImprovementType((ImprovementTypes)eNewValue);
++}
++
++// Horizons round 10 probe (rebuilt8-gfxprobe): debug-only drawing setters, no game-rule effect
++void CyPlot::setDebugVisualLayer(int iSlot, int /*ImprovementTypes*/ eImprovement)
++{
++	if (m_pPlot) m_pPlot->setDebugVisualLayer(iSlot, (ImprovementTypes)eImprovement);
++}
++
++int /*ImprovementTypes*/ CyPlot::getDebugVisualLayer(int iSlot) const
++{
++	return m_pPlot ? m_pPlot->getDebugVisualLayer(iSlot) : -1;
++}
++
++void CyPlot::setDebugVisualPointOffset(int iSlot, int iDX, int iDY)
++{
++	if (m_pPlot) m_pPlot->setDebugVisualPointOffset(iSlot, iDX, iDY);
++}
++
++void CyPlot::setDebugVisualFeature(int /*FeatureTypes*/ eFeature)
++{
++	if (m_pPlot) m_pPlot->setDebugVisualFeature((FeatureTypes)eFeature);
++}
++
++int CyPlot::getDebugVisualInfo(int iWhat) const
++{
++	return CvPlot::getDebugVisualInfo(iWhat);
+ }
+ 
+ int /*RouteTypes*/ CyPlot::getRouteType() const
+--- canonical/CyPlot.h
++++ c2cbuild8/CyPlot.h
+@@ -119,6 +119,12 @@
+ 	void setBonusType(int /*BonusTypes*/ eNewValue);
+ 	int /*ImprovementTypes*/ getImprovementType() const;
+ 	void setImprovementType(int /*ImprovementTypes*/ eNewValue);
++	// Horizons round 10 probe (rebuilt8-gfxprobe): debug-only drawing setters
++	void setDebugVisualLayer(int iSlot, int /*ImprovementTypes*/ eImprovement);
++	int /*ImprovementTypes*/ getDebugVisualLayer(int iSlot) const;
++	void setDebugVisualPointOffset(int iSlot, int iDX, int iDY);
++	void setDebugVisualFeature(int /*FeatureTypes*/ eFeature);
++	int getDebugVisualInfo(int iWhat) const;
+ 	int /*RouteTypes*/ getRouteType() const;
+ 	void setRouteType(int /*RouteTypes*/ eNewValue);
+ 

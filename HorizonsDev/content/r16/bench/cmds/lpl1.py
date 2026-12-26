@@ -1,0 +1,6 @@
+GC.getGame().setAIAutoPlay(0, 0)
+r = HzSunward._peek()
+say('LAY1 turn %d before: sd %s n %d open %d' % (GC.getGame().getGameTurn(), r['sd'], r['n'], len(openBerthsList())))
+res = layTo(20)
+say('LAY1 laid %s; st %d sd %s n %d; fieldLog last %s' % (res, r['st'], r['sd'], r['n'], HzSunward.fieldLog[-1:]))
+autoplay(6)

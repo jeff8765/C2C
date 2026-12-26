@@ -1,0 +1,6760 @@
+[
+ {
+  "size": "Duel",
+  "option": "Standard Earth",
+  "W": 88,
+  "H": 88,
+  "plots": 7744,
+  "v1plots": 20736,
+  "shareOfV1": 37.3,
+  "normalMapPlots": 1536,
+  "rings": {
+   "rStart": 0.30407272727272733,
+   "rLand": 0.4404363636363637,
+   "rEarth": 0.4972545454545455,
+   "rOrbit": 0.5313454545454546,
+   "rCis": 0.7384909090909091
+  },
+  "ringsPlots": {
+   "rStart": 13.38,
+   "rLand": 19.38,
+   "rEarth": 21.88,
+   "rOrbit": 23.38,
+   "rCis": 32.49
+  },
+  "kinds": {
+   "OORT": 48,
+   "TNO": 166,
+   "OUTER": 1104,
+   "BELT": 462,
+   "INNER": 1836,
+   "BODY": 297,
+   "NEA": 552,
+   "CIS": 1571,
+   "ORBIT": 200,
+   "RIM": 332,
+   "EARTH": 1176
+  },
+  "earthDisc": 1508,
+  "earthDiscVsNormal": 98.2,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "INNER-OUTER",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 60,
+    "y": 66,
+    "radius": 2.81,
+    "plots": 21,
+    "edgeMargin": 19,
+    "distPlots": 27.9,
+    "distShare": 0.634
+   },
+   {
+    "name": "SUN",
+    "x": 7,
+    "y": 30,
+    "radius": 3.75,
+    "plots": 45,
+    "edgeMargin": 4,
+    "distPlots": 38.9,
+    "distShare": 0.884
+   },
+   {
+    "name": "MERCURY",
+    "x": 6,
+    "y": 49,
+    "radius": 1.68,
+    "plots": 9,
+    "edgeMargin": 5,
+    "distPlots": 37.9,
+    "distShare": 0.861
+   },
+   {
+    "name": "VENUS",
+    "x": 30,
+    "y": 7,
+    "radius": 2.42,
+    "plots": 21,
+    "edgeMargin": 5,
+    "distPlots": 38.9,
+    "distShare": 0.884
+   },
+   {
+    "name": "MARS",
+    "x": 81,
+    "y": 53,
+    "radius": 2.96,
+    "plots": 25,
+    "edgeMargin": 4,
+    "distPlots": 38.7,
+    "distShare": 0.879
+   },
+   {
+    "name": "JUPITER",
+    "x": 9,
+    "y": 78,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 6,
+    "distPlots": 48.8,
+    "distShare": 1.109
+   },
+   {
+    "name": "IO",
+    "x": 15,
+    "y": 81,
+    "radius": 1.0,
+    "plots": 5,
+    "edgeMargin": 5,
+    "distPlots": 47.1,
+    "distShare": 1.07
+   },
+   {
+    "name": "EUROPA",
+    "x": 6,
+    "y": 72,
+    "radius": 1.0,
+    "plots": 5,
+    "edgeMargin": 5,
+    "distPlots": 47.1,
+    "distShare": 1.07
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 12,
+    "y": 84,
+    "radius": 1.5,
+    "plots": 9,
+    "edgeMargin": 2,
+    "distPlots": 51.3,
+    "distShare": 1.166
+   },
+   {
+    "name": "CALLISTO",
+    "x": 3,
+    "y": 75,
+    "radius": 1.5,
+    "plots": 9,
+    "edgeMargin": 2,
+    "distPlots": 51.3,
+    "distShare": 1.166
+   },
+   {
+    "name": "SATURN",
+    "x": 81,
+    "y": 10,
+    "radius": 2.9,
+    "plots": 25,
+    "edgeMargin": 4,
+    "distPlots": 50.3,
+    "distShare": 1.143
+   },
+   {
+    "name": "TITAN",
+    "x": 75,
+    "y": 4,
+    "radius": 2.25,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 50.5,
+    "distShare": 1.148
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 81,
+    "y": 16,
+    "radius": 1.0,
+    "plots": 5,
+    "edgeMargin": 5,
+    "distPlots": 46.5,
+    "distShare": 1.057
+   },
+   {
+    "name": "URANUS",
+    "x": 9,
+    "y": 6,
+    "radius": 2.42,
+    "plots": 21,
+    "edgeMargin": 4,
+    "distPlots": 51.0,
+    "distShare": 1.158
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 4,
+    "y": 11,
+    "radius": 1.5,
+    "plots": 9,
+    "edgeMargin": 3,
+    "distPlots": 51.2,
+    "distShare": 1.163
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 81,
+    "y": 78,
+    "radius": 2.42,
+    "plots": 21,
+    "edgeMargin": 4,
+    "distPlots": 51.0,
+    "distShare": 1.158
+   },
+   {
+    "name": "TRITON",
+    "x": 77,
+    "y": 82,
+    "radius": 1.5,
+    "plots": 9,
+    "edgeMargin": 4,
+    "distPlots": 51.0,
+    "distShare": 1.16
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": false,
+  "methaneSeas": 2,
+  "titanWorkedByCentreCity": 2,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 21,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 21,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 2,
+   "north": 1,
+   "south": 1,
+   "share": 8.0
+  },
+  "startZone": 556,
+  "startZoneToSpace": 7,
+  "corners": [
+   {
+    "OUTER": 284,
+    "TNO": 40,
+    "OORT": 12
+   },
+   {
+    "OUTER": 274,
+    "TNO": 37,
+    "OORT": 12
+   },
+   {
+    "OUTER": 262,
+    "TNO": 49,
+    "OORT": 12
+   },
+   {
+    "OUTER": 284,
+    "TNO": 40,
+    "OORT": 12
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Duel",
+  "option": "Large Earth",
+  "W": 88,
+  "H": 88,
+  "plots": 7744,
+  "v1plots": 20736,
+  "shareOfV1": 37.3,
+  "normalMapPlots": 1536,
+  "rings": {
+   "rStart": 0.34880272727272726,
+   "rLand": 0.4851663636363636,
+   "rEarth": 0.5419845454545454,
+   "rOrbit": 0.5760754545454545,
+   "rCis": 0.7640809090909091
+  },
+  "ringsPlots": {
+   "rStart": 15.35,
+   "rLand": 21.35,
+   "rEarth": 23.85,
+   "rOrbit": 25.35,
+   "rCis": 33.62
+  },
+  "kinds": {
+   "OORT": 48,
+   "TNO": 166,
+   "OUTER": 1104,
+   "BELT": 462,
+   "INNER": 1586,
+   "BODY": 289,
+   "NEA": 550,
+   "CIS": 1539,
+   "ORBIT": 212,
+   "RIM": 352,
+   "EARTH": 1436
+  },
+  "earthDisc": 1788,
+  "earthDiscVsNormal": 116.4,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "INNER-OUTER",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 61,
+    "y": 67,
+    "radius": 2.39,
+    "plots": 21,
+    "edgeMargin": 18,
+    "distPlots": 29.3,
+    "distShare": 0.666
+   },
+   {
+    "name": "SUN",
+    "x": 7,
+    "y": 30,
+    "radius": 3.19,
+    "plots": 37,
+    "edgeMargin": 4,
+    "distPlots": 38.9,
+    "distShare": 0.884
+   },
+   {
+    "name": "MERCURY",
+    "x": 5,
+    "y": 49,
+    "radius": 1.68,
+    "plots": 9,
+    "edgeMargin": 4,
+    "distPlots": 38.9,
+    "distShare": 0.884
+   },
+   {
+    "name": "VENUS",
+    "x": 30,
+    "y": 7,
+    "radius": 2.42,
+    "plots": 21,
+    "edgeMargin": 5,
+    "distPlots": 38.9,
+    "distShare": 0.884
+   },
+   {
+    "name": "MARS",
+    "x": 81,
+    "y": 54,
+    "radius": 2.96,
+    "plots": 25,
+    "edgeMargin": 4,
+    "distPlots": 38.9,
+    "distShare": 0.885
+   },
+   {
+    "name": "JUPITER",
+    "x": 9,
+    "y": 78,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 6,
+    "distPlots": 48.8,
+    "distShare": 1.109
+   },
+   {
+    "name": "IO",
+    "x": 15,
+    "y": 81,
+    "radius": 1.0,
+    "plots": 5,
+    "edgeMargin": 5,
+    "distPlots": 47.1,
+    "distShare": 1.07
+   },
+   {
+    "name": "EUROPA",
+    "x": 6,
+    "y": 72,
+    "radius": 1.0,
+    "plots": 5,
+    "edgeMargin": 5,
+    "distPlots": 47.1,
+    "distShare": 1.07
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 12,
+    "y": 84,
+    "radius": 1.5,
+    "plots": 9,
+    "edgeMargin": 2,
+    "distPlots": 51.3,
+    "distShare": 1.166
+   },
+   {
+    "name": "CALLISTO",
+    "x": 3,
+    "y": 75,
+    "radius": 1.5,
+    "plots": 9,
+    "edgeMargin": 2,
+    "distPlots": 51.3,
+    "distShare": 1.166
+   },
+   {
+    "name": "SATURN",
+    "x": 81,
+    "y": 10,
+    "radius": 2.9,
+    "plots": 25,
+    "edgeMargin": 4,
+    "distPlots": 50.3,
+    "distShare": 1.143
+   },
+   {
+    "name": "TITAN",
+    "x": 75,
+    "y": 4,
+    "radius": 2.25,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 50.5,
+    "distShare": 1.148
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 81,
+    "y": 16,
+    "radius": 1.0,
+    "plots": 5,
+    "edgeMargin": 5,
+    "distPlots": 46.5,
+    "distShare": 1.057
+   },
+   {
+    "name": "URANUS",
+    "x": 9,
+    "y": 6,
+    "radius": 2.42,
+    "plots": 21,
+    "edgeMargin": 4,
+    "distPlots": 51.0,
+    "distShare": 1.158
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 4,
+    "y": 11,
+    "radius": 1.5,
+    "plots": 9,
+    "edgeMargin": 3,
+    "distPlots": 51.2,
+    "distShare": 1.163
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 81,
+    "y": 78,
+    "radius": 2.42,
+    "plots": 21,
+    "edgeMargin": 4,
+    "distPlots": 51.0,
+    "distShare": 1.158
+   },
+   {
+    "name": "TRITON",
+    "x": 77,
+    "y": 82,
+    "radius": 1.5,
+    "plots": 9,
+    "edgeMargin": 4,
+    "distPlots": 51.0,
+    "distShare": 1.16
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": false,
+  "methaneSeas": 2,
+  "titanWorkedByCentreCity": 2,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 21,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 21,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 2,
+   "north": 1,
+   "south": 1,
+   "share": 8.0
+  },
+  "startZone": 732,
+  "startZoneToSpace": 7,
+  "corners": [
+   {
+    "OUTER": 284,
+    "TNO": 40,
+    "OORT": 12
+   },
+   {
+    "OUTER": 274,
+    "TNO": 37,
+    "OORT": 12
+   },
+   {
+    "OUTER": 262,
+    "TNO": 49,
+    "OORT": 12
+   },
+   {
+    "OUTER": 284,
+    "TNO": 40,
+    "OORT": 12
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Duel",
+  "option": "Small Earth",
+  "W": 88,
+  "H": 88,
+  "plots": 7744,
+  "v1plots": 20736,
+  "shareOfV1": 37.3,
+  "normalMapPlots": 1536,
+  "rings": {
+   "rStart": 0.2642923636363637,
+   "rLand": 0.40065600000000007,
+   "rEarth": 0.4574741818181819,
+   "rOrbit": 0.49156509090909095,
+   "rCis": 0.6987105454545455
+  },
+  "ringsPlots": {
+   "rStart": 11.63,
+   "rLand": 17.63,
+   "rEarth": 20.13,
+   "rOrbit": 21.63,
+   "rCis": 30.74
+  },
+  "kinds": {
+   "OORT": 48,
+   "TNO": 166,
+   "OUTER": 1104,
+   "BELT": 462,
+   "INNER": 2224,
+   "BODY": 297,
+   "NEA": 472,
+   "CIS": 1503,
+   "ORBIT": 188,
+   "RIM": 312,
+   "EARTH": 968
+  },
+  "earthDisc": 1280,
+  "earthDiscVsNormal": 83.3,
+  "touching": [
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "INNER-OUTER",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 61,
+    "y": 63,
+    "radius": 2.81,
+    "plots": 21,
+    "edgeMargin": 22,
+    "distPlots": 26.2,
+    "distShare": 0.595
+   },
+   {
+    "name": "SUN",
+    "x": 8,
+    "y": 31,
+    "radius": 3.75,
+    "plots": 45,
+    "edgeMargin": 5,
+    "distPlots": 37.6,
+    "distShare": 0.855
+   },
+   {
+    "name": "MERCURY",
+    "x": 7,
+    "y": 49,
+    "radius": 1.68,
+    "plots": 9,
+    "edgeMargin": 6,
+    "distPlots": 36.9,
+    "distShare": 0.839
+   },
+   {
+    "name": "VENUS",
+    "x": 31,
+    "y": 8,
+    "radius": 2.42,
+    "plots": 21,
+    "edgeMargin": 6,
+    "distPlots": 37.6,
+    "distShare": 0.855
+   },
+   {
+    "name": "MARS",
+    "x": 80,
+    "y": 53,
+    "radius": 2.96,
+    "plots": 25,
+    "edgeMargin": 5,
+    "distPlots": 37.7,
+    "distShare": 0.857
+   },
+   {
+    "name": "JUPITER",
+    "x": 9,
+    "y": 78,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 6,
+    "distPlots": 48.8,
+    "distShare": 1.109
+   },
+   {
+    "name": "IO",
+    "x": 15,
+    "y": 81,
+    "radius": 1.0,
+    "plots": 5,
+    "edgeMargin": 5,
+    "distPlots": 47.1,
+    "distShare": 1.07
+   },
+   {
+    "name": "EUROPA",
+    "x": 6,
+    "y": 72,
+    "radius": 1.0,
+    "plots": 5,
+    "edgeMargin": 5,
+    "distPlots": 47.1,
+    "distShare": 1.07
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 12,
+    "y": 84,
+    "radius": 1.5,
+    "plots": 9,
+    "edgeMargin": 2,
+    "distPlots": 51.3,
+    "distShare": 1.166
+   },
+   {
+    "name": "CALLISTO",
+    "x": 3,
+    "y": 75,
+    "radius": 1.5,
+    "plots": 9,
+    "edgeMargin": 2,
+    "distPlots": 51.3,
+    "distShare": 1.166
+   },
+   {
+    "name": "SATURN",
+    "x": 81,
+    "y": 10,
+    "radius": 2.9,
+    "plots": 25,
+    "edgeMargin": 4,
+    "distPlots": 50.3,
+    "distShare": 1.143
+   },
+   {
+    "name": "TITAN",
+    "x": 75,
+    "y": 4,
+    "radius": 2.25,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 50.5,
+    "distShare": 1.148
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 81,
+    "y": 16,
+    "radius": 1.0,
+    "plots": 5,
+    "edgeMargin": 5,
+    "distPlots": 46.5,
+    "distShare": 1.057
+   },
+   {
+    "name": "URANUS",
+    "x": 9,
+    "y": 6,
+    "radius": 2.42,
+    "plots": 21,
+    "edgeMargin": 4,
+    "distPlots": 51.0,
+    "distShare": 1.158
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 4,
+    "y": 11,
+    "radius": 1.5,
+    "plots": 9,
+    "edgeMargin": 3,
+    "distPlots": 51.2,
+    "distShare": 1.163
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 81,
+    "y": 78,
+    "radius": 2.42,
+    "plots": 21,
+    "edgeMargin": 4,
+    "distPlots": 51.0,
+    "distShare": 1.158
+   },
+   {
+    "name": "TRITON",
+    "x": 77,
+    "y": 82,
+    "radius": 1.5,
+    "plots": 9,
+    "edgeMargin": 4,
+    "distPlots": 51.0,
+    "distShare": 1.16
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": false,
+  "methaneSeas": 2,
+  "titanWorkedByCentreCity": 2,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 21,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 21,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 2,
+   "north": 1,
+   "south": 1,
+   "share": 8.0
+  },
+  "startZone": 432,
+  "startZoneToSpace": 7,
+  "corners": [
+   {
+    "OUTER": 284,
+    "TNO": 40,
+    "OORT": 12
+   },
+   {
+    "OUTER": 274,
+    "TNO": 37,
+    "OORT": 12
+   },
+   {
+    "OUTER": 262,
+    "TNO": 49,
+    "OORT": 12
+   },
+   {
+    "OUTER": 284,
+    "TNO": 40,
+    "OORT": 12
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Tiny",
+  "option": "Standard Earth",
+  "W": 120,
+  "H": 120,
+  "plots": 14400,
+  "v1plots": 28224,
+  "shareOfV1": 51.0,
+  "normalMapPlots": 3456,
+  "rings": {
+   "rStart": 0.407656,
+   "rLand": 0.507656,
+   "rEarth": 0.5518,
+   "rOrbit": 0.5768,
+   "rCis": 0.7627333333333333
+  },
+  "ringsPlots": {
+   "rStart": 24.46,
+   "rLand": 30.46,
+   "rEarth": 33.11,
+   "rOrbit": 34.61,
+   "rCis": 45.76
+  },
+  "kinds": {
+   "OORT": 84,
+   "TNO": 309,
+   "OUTER": 2051,
+   "BELT": 964,
+   "INNER": 3211,
+   "BODY": 501,
+   "NEA": 741,
+   "CIS": 2779,
+   "ORBIT": 324,
+   "RIM": 524,
+   "EARTH": 2912
+  },
+  "earthDisc": 3436,
+  "earthDiscVsNormal": 99.4,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 87,
+    "y": 89,
+    "radius": 3.83,
+    "plots": 45,
+    "edgeMargin": 27,
+    "distPlots": 40.3,
+    "distShare": 0.672
+   },
+   {
+    "name": "SUN",
+    "x": 10,
+    "y": 41,
+    "radius": 5.12,
+    "plots": 89,
+    "edgeMargin": 5,
+    "distPlots": 52.8,
+    "distShare": 0.881
+   },
+   {
+    "name": "MERCURY",
+    "x": 7,
+    "y": 67,
+    "radius": 2.29,
+    "plots": 21,
+    "edgeMargin": 5,
+    "distPlots": 53.0,
+    "distShare": 0.884
+   },
+   {
+    "name": "VENUS",
+    "x": 41,
+    "y": 10,
+    "radius": 3.3,
+    "plots": 37,
+    "edgeMargin": 7,
+    "distPlots": 52.8,
+    "distShare": 0.881
+   },
+   {
+    "name": "MARS",
+    "x": 111,
+    "y": 73,
+    "radius": 4.03,
+    "plots": 49,
+    "edgeMargin": 4,
+    "distPlots": 53.2,
+    "distShare": 0.887
+   },
+   {
+    "name": "JUPITER",
+    "x": 11,
+    "y": 108,
+    "radius": 4.57,
+    "plots": 69,
+    "edgeMargin": 7,
+    "distPlots": 68.6,
+    "distShare": 1.143
+   },
+   {
+    "name": "IO",
+    "x": 18,
+    "y": 111,
+    "radius": 1.22,
+    "plots": 5,
+    "edgeMargin": 7,
+    "distPlots": 66.1,
+    "distShare": 1.102
+   },
+   {
+    "name": "EUROPA",
+    "x": 8,
+    "y": 101,
+    "radius": 1.22,
+    "plots": 5,
+    "edgeMargin": 7,
+    "distPlots": 66.1,
+    "distShare": 1.102
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 14,
+    "y": 115,
+    "radius": 1.86,
+    "plots": 9,
+    "edgeMargin": 3,
+    "distPlots": 71.8,
+    "distShare": 1.196
+   },
+   {
+    "name": "CALLISTO",
+    "x": 4,
+    "y": 105,
+    "radius": 1.86,
+    "plots": 9,
+    "edgeMargin": 3,
+    "distPlots": 71.8,
+    "distShare": 1.196
+   },
+   {
+    "name": "SATURN",
+    "x": 112,
+    "y": 12,
+    "radius": 3.96,
+    "plots": 45,
+    "edgeMargin": 4,
+    "distPlots": 70.8,
+    "distShare": 1.18
+   },
+   {
+    "name": "TITAN",
+    "x": 105,
+    "y": 5,
+    "radius": 2.62,
+    "plots": 21,
+    "edgeMargin": 3,
+    "distPlots": 71.0,
+    "distShare": 1.183
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 112,
+    "y": 19,
+    "radius": 1.22,
+    "plots": 5,
+    "edgeMargin": 6,
+    "distPlots": 66.3,
+    "distShare": 1.105
+   },
+   {
+    "name": "URANUS",
+    "x": 12,
+    "y": 8,
+    "radius": 3.3,
+    "plots": 37,
+    "edgeMargin": 5,
+    "distPlots": 70.1,
+    "distShare": 1.168
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 6,
+    "y": 14,
+    "radius": 1.86,
+    "plots": 9,
+    "edgeMargin": 5,
+    "distPlots": 70.2,
+    "distShare": 1.171
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 111,
+    "y": 107,
+    "radius": 3.3,
+    "plots": 37,
+    "edgeMargin": 5,
+    "distPlots": 70.1,
+    "distShare": 1.168
+   },
+   {
+    "name": "TRITON",
+    "x": 106,
+    "y": 112,
+    "radius": 1.86,
+    "plots": 9,
+    "edgeMargin": 6,
+    "distPlots": 70.1,
+    "distShare": 1.169
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": false,
+  "methaneSeas": 2,
+  "titanWorkedByCentreCity": 2,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 29,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 29,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 8,
+   "north": 4,
+   "south": 4,
+   "share": 16.3
+  },
+  "startZone": 1876,
+  "startZoneToSpace": 7,
+  "corners": [
+   {
+    "OUTER": 518,
+    "TNO": 90,
+    "OORT": 21
+   },
+   {
+    "OUTER": 527,
+    "TNO": 56,
+    "OORT": 21
+   },
+   {
+    "OUTER": 488,
+    "TNO": 73,
+    "OORT": 21
+   },
+   {
+    "OUTER": 518,
+    "TNO": 90,
+    "OORT": 21
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Tiny",
+  "option": "Large Earth",
+  "W": 120,
+  "H": 120,
+  "plots": 14400,
+  "v1plots": 28224,
+  "shareOfV1": 51.0,
+  "normalMapPlots": 3456,
+  "rings": {
+   "rStart": 0.4488076,
+   "rLand": 0.5488076,
+   "rEarth": 0.59653,
+   "rOrbit": 0.62153,
+   "rCis": 0.7883233333333334
+  },
+  "ringsPlots": {
+   "rStart": 26.93,
+   "rLand": 32.93,
+   "rEarth": 35.79,
+   "rOrbit": 37.29,
+   "rCis": 47.3
+  },
+  "kinds": {
+   "OORT": 84,
+   "TNO": 309,
+   "OUTER": 2051,
+   "BELT": 964,
+   "INNER": 2770,
+   "BODY": 465,
+   "NEA": 774,
+   "CIS": 2631,
+   "ORBIT": 308,
+   "RIM": 632,
+   "EARTH": 3412
+  },
+  "earthDisc": 4044,
+  "earthDiscVsNormal": 117.0,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 88,
+    "y": 91,
+    "radius": 3.25,
+    "plots": 37,
+    "edgeMargin": 25,
+    "distPlots": 42.5,
+    "distShare": 0.708
+   },
+   {
+    "name": "SUN",
+    "x": 9,
+    "y": 41,
+    "radius": 4.35,
+    "plots": 61,
+    "edgeMargin": 5,
+    "distPlots": 53.8,
+    "distShare": 0.896
+   },
+   {
+    "name": "MERCURY",
+    "x": 6,
+    "y": 67,
+    "radius": 2.29,
+    "plots": 21,
+    "edgeMargin": 4,
+    "distPlots": 54.0,
+    "distShare": 0.9
+   },
+   {
+    "name": "VENUS",
+    "x": 41,
+    "y": 9,
+    "radius": 3.3,
+    "plots": 37,
+    "edgeMargin": 6,
+    "distPlots": 53.8,
+    "distShare": 0.896
+   },
+   {
+    "name": "MARS",
+    "x": 111,
+    "y": 73,
+    "radius": 4.03,
+    "plots": 49,
+    "edgeMargin": 4,
+    "distPlots": 53.2,
+    "distShare": 0.887
+   },
+   {
+    "name": "JUPITER",
+    "x": 11,
+    "y": 108,
+    "radius": 4.57,
+    "plots": 69,
+    "edgeMargin": 7,
+    "distPlots": 68.6,
+    "distShare": 1.143
+   },
+   {
+    "name": "IO",
+    "x": 18,
+    "y": 111,
+    "radius": 1.22,
+    "plots": 5,
+    "edgeMargin": 7,
+    "distPlots": 66.1,
+    "distShare": 1.102
+   },
+   {
+    "name": "EUROPA",
+    "x": 8,
+    "y": 101,
+    "radius": 1.22,
+    "plots": 5,
+    "edgeMargin": 7,
+    "distPlots": 66.1,
+    "distShare": 1.102
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 14,
+    "y": 115,
+    "radius": 1.86,
+    "plots": 9,
+    "edgeMargin": 3,
+    "distPlots": 71.8,
+    "distShare": 1.196
+   },
+   {
+    "name": "CALLISTO",
+    "x": 4,
+    "y": 105,
+    "radius": 1.86,
+    "plots": 9,
+    "edgeMargin": 3,
+    "distPlots": 71.8,
+    "distShare": 1.196
+   },
+   {
+    "name": "SATURN",
+    "x": 112,
+    "y": 12,
+    "radius": 3.96,
+    "plots": 45,
+    "edgeMargin": 4,
+    "distPlots": 70.8,
+    "distShare": 1.18
+   },
+   {
+    "name": "TITAN",
+    "x": 105,
+    "y": 5,
+    "radius": 2.62,
+    "plots": 21,
+    "edgeMargin": 3,
+    "distPlots": 71.0,
+    "distShare": 1.183
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 112,
+    "y": 19,
+    "radius": 1.22,
+    "plots": 5,
+    "edgeMargin": 6,
+    "distPlots": 66.3,
+    "distShare": 1.105
+   },
+   {
+    "name": "URANUS",
+    "x": 12,
+    "y": 8,
+    "radius": 3.3,
+    "plots": 37,
+    "edgeMargin": 5,
+    "distPlots": 70.1,
+    "distShare": 1.168
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 6,
+    "y": 14,
+    "radius": 1.86,
+    "plots": 9,
+    "edgeMargin": 5,
+    "distPlots": 70.2,
+    "distShare": 1.171
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 111,
+    "y": 107,
+    "radius": 3.3,
+    "plots": 37,
+    "edgeMargin": 5,
+    "distPlots": 70.1,
+    "distShare": 1.168
+   },
+   {
+    "name": "TRITON",
+    "x": 106,
+    "y": 112,
+    "radius": 1.86,
+    "plots": 9,
+    "edgeMargin": 6,
+    "distPlots": 70.1,
+    "distShare": 1.169
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": false,
+  "methaneSeas": 2,
+  "titanWorkedByCentreCity": 2,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 29,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 29,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 8,
+   "north": 4,
+   "south": 4,
+   "share": 16.3
+  },
+  "startZone": 2284,
+  "startZoneToSpace": 7,
+  "corners": [
+   {
+    "OUTER": 518,
+    "TNO": 90,
+    "OORT": 21
+   },
+   {
+    "OUTER": 527,
+    "TNO": 56,
+    "OORT": 21
+   },
+   {
+    "OUTER": 488,
+    "TNO": 73,
+    "OORT": 21
+   },
+   {
+    "OUTER": 518,
+    "TNO": 90,
+    "OORT": 21
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Tiny",
+  "option": "Small Earth",
+  "W": 120,
+  "H": 120,
+  "plots": 14400,
+  "v1plots": 28224,
+  "shareOfV1": 51.0,
+  "normalMapPlots": 3456,
+  "rings": {
+   "rStart": 0.3659893333333333,
+   "rLand": 0.4659893333333333,
+   "rEarth": 0.507656,
+   "rOrbit": 0.532656,
+   "rCis": 0.7185893333333333
+  },
+  "ringsPlots": {
+   "rStart": 21.96,
+   "rLand": 27.96,
+   "rEarth": 30.46,
+   "rOrbit": 31.96,
+   "rCis": 43.12
+  },
+  "kinds": {
+   "OORT": 84,
+   "TNO": 309,
+   "OUTER": 2051,
+   "BELT": 964,
+   "INNER": 3992,
+   "BODY": 501,
+   "NEA": 720,
+   "CIS": 2567,
+   "ORBIT": 300,
+   "RIM": 456,
+   "EARTH": 2456
+  },
+  "earthDisc": 2912,
+  "earthDiscVsNormal": 84.3,
+  "touching": [
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 85,
+    "y": 87,
+    "radius": 3.83,
+    "plots": 45,
+    "edgeMargin": 29,
+    "distPlots": 37.5,
+    "distShare": 0.625
+   },
+   {
+    "name": "SUN",
+    "x": 11,
+    "y": 42,
+    "radius": 5.12,
+    "plots": 89,
+    "edgeMargin": 6,
+    "distPlots": 51.6,
+    "distShare": 0.859
+   },
+   {
+    "name": "MERCURY",
+    "x": 8,
+    "y": 67,
+    "radius": 2.29,
+    "plots": 21,
+    "edgeMargin": 6,
+    "distPlots": 52.0,
+    "distShare": 0.867
+   },
+   {
+    "name": "VENUS",
+    "x": 42,
+    "y": 11,
+    "radius": 3.3,
+    "plots": 37,
+    "edgeMargin": 8,
+    "distPlots": 51.6,
+    "distShare": 0.859
+   },
+   {
+    "name": "MARS",
+    "x": 109,
+    "y": 73,
+    "radius": 4.03,
+    "plots": 49,
+    "edgeMargin": 6,
+    "distPlots": 51.3,
+    "distShare": 0.855
+   },
+   {
+    "name": "JUPITER",
+    "x": 11,
+    "y": 108,
+    "radius": 4.57,
+    "plots": 69,
+    "edgeMargin": 7,
+    "distPlots": 68.6,
+    "distShare": 1.143
+   },
+   {
+    "name": "IO",
+    "x": 18,
+    "y": 111,
+    "radius": 1.22,
+    "plots": 5,
+    "edgeMargin": 7,
+    "distPlots": 66.1,
+    "distShare": 1.102
+   },
+   {
+    "name": "EUROPA",
+    "x": 8,
+    "y": 101,
+    "radius": 1.22,
+    "plots": 5,
+    "edgeMargin": 7,
+    "distPlots": 66.1,
+    "distShare": 1.102
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 14,
+    "y": 115,
+    "radius": 1.86,
+    "plots": 9,
+    "edgeMargin": 3,
+    "distPlots": 71.8,
+    "distShare": 1.196
+   },
+   {
+    "name": "CALLISTO",
+    "x": 4,
+    "y": 105,
+    "radius": 1.86,
+    "plots": 9,
+    "edgeMargin": 3,
+    "distPlots": 71.8,
+    "distShare": 1.196
+   },
+   {
+    "name": "SATURN",
+    "x": 112,
+    "y": 12,
+    "radius": 3.96,
+    "plots": 45,
+    "edgeMargin": 4,
+    "distPlots": 70.8,
+    "distShare": 1.18
+   },
+   {
+    "name": "TITAN",
+    "x": 105,
+    "y": 5,
+    "radius": 2.62,
+    "plots": 21,
+    "edgeMargin": 3,
+    "distPlots": 71.0,
+    "distShare": 1.183
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 112,
+    "y": 19,
+    "radius": 1.22,
+    "plots": 5,
+    "edgeMargin": 6,
+    "distPlots": 66.3,
+    "distShare": 1.105
+   },
+   {
+    "name": "URANUS",
+    "x": 12,
+    "y": 8,
+    "radius": 3.3,
+    "plots": 37,
+    "edgeMargin": 5,
+    "distPlots": 70.1,
+    "distShare": 1.168
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 6,
+    "y": 14,
+    "radius": 1.86,
+    "plots": 9,
+    "edgeMargin": 5,
+    "distPlots": 70.2,
+    "distShare": 1.171
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 111,
+    "y": 107,
+    "radius": 3.3,
+    "plots": 37,
+    "edgeMargin": 5,
+    "distPlots": 70.1,
+    "distShare": 1.168
+   },
+   {
+    "name": "TRITON",
+    "x": 106,
+    "y": 112,
+    "radius": 1.86,
+    "plots": 9,
+    "edgeMargin": 6,
+    "distPlots": 70.1,
+    "distShare": 1.169
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": false,
+  "methaneSeas": 2,
+  "titanWorkedByCentreCity": 2,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 29,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 29,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 8,
+   "north": 4,
+   "south": 4,
+   "share": 16.3
+  },
+  "startZone": 1512,
+  "startZoneToSpace": 7,
+  "corners": [
+   {
+    "OUTER": 518,
+    "TNO": 90,
+    "OORT": 21
+   },
+   {
+    "OUTER": 527,
+    "TNO": 56,
+    "OORT": 21
+   },
+   {
+    "OUTER": 488,
+    "TNO": 73,
+    "OORT": 21
+   },
+   {
+    "OUTER": 518,
+    "TNO": 90,
+    "OORT": 21
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Small",
+  "option": "Standard Earth",
+  "W": 136,
+  "H": 136,
+  "plots": 18496,
+  "v1plots": 36864,
+  "shareOfV1": 50.2,
+  "normalMapPlots": 4704,
+  "rings": {
+   "rStart": 0.43565599999999993,
+   "rLand": 0.523891294117647,
+   "rEarth": 0.5694470588235294,
+   "rOrbit": 0.5915058823529412,
+   "rCis": 0.7705764705882353
+  },
+  "ringsPlots": {
+   "rStart": 29.62,
+   "rLand": 35.62,
+   "rEarth": 38.72,
+   "rOrbit": 40.22,
+   "rCis": 52.4
+  },
+  "kinds": {
+   "OORT": 112,
+   "TNO": 405,
+   "OUTER": 2611,
+   "BELT": 1240,
+   "INNER": 4069,
+   "BODY": 637,
+   "NEA": 863,
+   "CIS": 3471,
+   "ORBIT": 372,
+   "RIM": 720,
+   "EARTH": 3996
+  },
+  "earthDisc": 4716,
+  "earthDiscVsNormal": 100.3,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 96,
+    "y": 104,
+    "radius": 4.34,
+    "plots": 61,
+    "edgeMargin": 27,
+    "distPlots": 46.3,
+    "distShare": 0.681
+   },
+   {
+    "name": "SUN",
+    "x": 11,
+    "y": 47,
+    "radius": 5.8,
+    "plots": 101,
+    "edgeMargin": 6,
+    "distPlots": 60.1,
+    "distShare": 0.884
+   },
+   {
+    "name": "MERCURY",
+    "x": 8,
+    "y": 76,
+    "radius": 2.59,
+    "plots": 21,
+    "edgeMargin": 6,
+    "distPlots": 60.1,
+    "distShare": 0.884
+   },
+   {
+    "name": "VENUS",
+    "x": 47,
+    "y": 11,
+    "radius": 3.74,
+    "plots": 45,
+    "edgeMargin": 8,
+    "distPlots": 60.1,
+    "distShare": 0.884
+   },
+   {
+    "name": "MARS",
+    "x": 126,
+    "y": 83,
+    "radius": 4.57,
+    "plots": 69,
+    "edgeMargin": 5,
+    "distPlots": 60.5,
+    "distShare": 0.89
+   },
+   {
+    "name": "JUPITER",
+    "x": 12,
+    "y": 123,
+    "radius": 5.18,
+    "plots": 89,
+    "edgeMargin": 7,
+    "distPlots": 78.5,
+    "distShare": 1.154
+   },
+   {
+    "name": "IO",
+    "x": 19,
+    "y": 126,
+    "radius": 1.38,
+    "plots": 5,
+    "edgeMargin": 8,
+    "distPlots": 76.0,
+    "distShare": 1.118
+   },
+   {
+    "name": "EUROPA",
+    "x": 9,
+    "y": 116,
+    "radius": 1.38,
+    "plots": 5,
+    "edgeMargin": 8,
+    "distPlots": 76.0,
+    "distShare": 1.118
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 16,
+    "y": 131,
+    "radius": 2.11,
+    "plots": 13,
+    "edgeMargin": 2,
+    "distPlots": 81.8,
+    "distShare": 1.202
+   },
+   {
+    "name": "CALLISTO",
+    "x": 4,
+    "y": 119,
+    "radius": 2.11,
+    "plots": 13,
+    "edgeMargin": 2,
+    "distPlots": 81.8,
+    "distShare": 1.202
+   },
+   {
+    "name": "SATURN",
+    "x": 126,
+    "y": 14,
+    "radius": 4.49,
+    "plots": 69,
+    "edgeMargin": 5,
+    "distPlots": 79.3,
+    "distShare": 1.166
+   },
+   {
+    "name": "TITAN",
+    "x": 118,
+    "y": 6,
+    "radius": 2.96,
+    "plots": 25,
+    "edgeMargin": 4,
+    "distPlots": 79.6,
+    "distShare": 1.17
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 126,
+    "y": 22,
+    "radius": 1.38,
+    "plots": 5,
+    "edgeMargin": 8,
+    "distPlots": 74.1,
+    "distShare": 1.09
+   },
+   {
+    "name": "URANUS",
+    "x": 13,
+    "y": 9,
+    "radius": 3.74,
+    "plots": 45,
+    "edgeMargin": 6,
+    "distPlots": 80.0,
+    "distShare": 1.176
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 7,
+    "y": 15,
+    "radius": 2.11,
+    "plots": 13,
+    "edgeMargin": 5,
+    "distPlots": 80.1,
+    "distShare": 1.178
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 126,
+    "y": 122,
+    "radius": 3.74,
+    "plots": 45,
+    "edgeMargin": 6,
+    "distPlots": 80.0,
+    "distShare": 1.176
+   },
+   {
+    "name": "TRITON",
+    "x": 121,
+    "y": 127,
+    "radius": 2.11,
+    "plots": 13,
+    "edgeMargin": 6,
+    "distPlots": 80.0,
+    "distShare": 1.177
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": false,
+  "methaneSeas": 2,
+  "titanWorkedByCentreCity": 2,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 37,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 29,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 8,
+   "north": 4,
+   "south": 4,
+   "share": 11.6
+  },
+  "startZone": 2756,
+  "startZoneToSpace": 7,
+  "corners": [
+   {
+    "OUTER": 674,
+    "TNO": 107,
+    "OORT": 28
+   },
+   {
+    "OUTER": 639,
+    "TNO": 101,
+    "OORT": 28
+   },
+   {
+    "OUTER": 626,
+    "TNO": 88,
+    "OORT": 28
+   },
+   {
+    "OUTER": 672,
+    "TNO": 109,
+    "OORT": 28
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Small",
+  "option": "Large Earth",
+  "W": 136,
+  "H": 136,
+  "plots": 18496,
+  "v1plots": 36864,
+  "shareOfV1": 50.2,
+  "normalMapPlots": 4704,
+  "rings": {
+   "rStart": 0.4768076,
+   "rLand": 0.5650428941176471,
+   "rEarth": 0.6141770588235295,
+   "rOrbit": 0.6362358823529413,
+   "rCis": 0.7961664705882354
+  },
+  "ringsPlots": {
+   "rStart": 32.42,
+   "rLand": 38.42,
+   "rEarth": 41.76,
+   "rOrbit": 43.26,
+   "rCis": 54.14
+  },
+  "kinds": {
+   "OORT": 112,
+   "TNO": 405,
+   "OUTER": 2611,
+   "BELT": 1240,
+   "INNER": 3497,
+   "BODY": 589,
+   "NEA": 871,
+   "CIS": 3287,
+   "ORBIT": 396,
+   "RIM": 860,
+   "EARTH": 4628
+  },
+  "earthDisc": 5488,
+  "earthDiscVsNormal": 116.7,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 100,
+    "y": 104,
+    "radius": 3.69,
+    "plots": 45,
+    "edgeMargin": 28,
+    "distPlots": 48.9,
+    "distShare": 0.719
+   },
+   {
+    "name": "SUN",
+    "x": 10,
+    "y": 47,
+    "radius": 4.93,
+    "plots": 69,
+    "edgeMargin": 6,
+    "distPlots": 61.0,
+    "distShare": 0.898
+   },
+   {
+    "name": "MERCURY",
+    "x": 7,
+    "y": 76,
+    "radius": 2.59,
+    "plots": 21,
+    "edgeMargin": 5,
+    "distPlots": 61.1,
+    "distShare": 0.898
+   },
+   {
+    "name": "VENUS",
+    "x": 47,
+    "y": 10,
+    "radius": 3.74,
+    "plots": 45,
+    "edgeMargin": 7,
+    "distPlots": 61.0,
+    "distShare": 0.898
+   },
+   {
+    "name": "MARS",
+    "x": 127,
+    "y": 83,
+    "radius": 4.57,
+    "plots": 69,
+    "edgeMargin": 4,
+    "distPlots": 61.5,
+    "distShare": 0.904
+   },
+   {
+    "name": "JUPITER",
+    "x": 12,
+    "y": 123,
+    "radius": 5.18,
+    "plots": 89,
+    "edgeMargin": 7,
+    "distPlots": 78.5,
+    "distShare": 1.154
+   },
+   {
+    "name": "IO",
+    "x": 19,
+    "y": 126,
+    "radius": 1.38,
+    "plots": 5,
+    "edgeMargin": 8,
+    "distPlots": 76.0,
+    "distShare": 1.118
+   },
+   {
+    "name": "EUROPA",
+    "x": 9,
+    "y": 116,
+    "radius": 1.38,
+    "plots": 5,
+    "edgeMargin": 8,
+    "distPlots": 76.0,
+    "distShare": 1.118
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 16,
+    "y": 131,
+    "radius": 2.11,
+    "plots": 13,
+    "edgeMargin": 2,
+    "distPlots": 81.8,
+    "distShare": 1.202
+   },
+   {
+    "name": "CALLISTO",
+    "x": 4,
+    "y": 119,
+    "radius": 2.11,
+    "plots": 13,
+    "edgeMargin": 2,
+    "distPlots": 81.8,
+    "distShare": 1.202
+   },
+   {
+    "name": "SATURN",
+    "x": 126,
+    "y": 14,
+    "radius": 4.49,
+    "plots": 69,
+    "edgeMargin": 5,
+    "distPlots": 79.3,
+    "distShare": 1.166
+   },
+   {
+    "name": "TITAN",
+    "x": 118,
+    "y": 6,
+    "radius": 2.96,
+    "plots": 25,
+    "edgeMargin": 4,
+    "distPlots": 79.6,
+    "distShare": 1.17
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 126,
+    "y": 22,
+    "radius": 1.38,
+    "plots": 5,
+    "edgeMargin": 8,
+    "distPlots": 74.1,
+    "distShare": 1.09
+   },
+   {
+    "name": "URANUS",
+    "x": 13,
+    "y": 9,
+    "radius": 3.74,
+    "plots": 45,
+    "edgeMargin": 6,
+    "distPlots": 80.0,
+    "distShare": 1.176
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 7,
+    "y": 15,
+    "radius": 2.11,
+    "plots": 13,
+    "edgeMargin": 5,
+    "distPlots": 80.1,
+    "distShare": 1.178
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 126,
+    "y": 122,
+    "radius": 3.74,
+    "plots": 45,
+    "edgeMargin": 6,
+    "distPlots": 80.0,
+    "distShare": 1.176
+   },
+   {
+    "name": "TRITON",
+    "x": 121,
+    "y": 127,
+    "radius": 2.11,
+    "plots": 13,
+    "edgeMargin": 6,
+    "distPlots": 80.0,
+    "distShare": 1.177
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": false,
+  "methaneSeas": 2,
+  "titanWorkedByCentreCity": 2,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 37,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 29,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 8,
+   "north": 4,
+   "south": 4,
+   "share": 11.6
+  },
+  "startZone": 3284,
+  "startZoneToSpace": 7,
+  "corners": [
+   {
+    "OUTER": 674,
+    "TNO": 107,
+    "OORT": 28
+   },
+   {
+    "OUTER": 639,
+    "TNO": 101,
+    "OORT": 28
+   },
+   {
+    "OUTER": 626,
+    "TNO": 88,
+    "OORT": 28
+   },
+   {
+    "OUTER": 672,
+    "TNO": 109,
+    "OORT": 28
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Small",
+  "option": "Small Earth",
+  "W": 136,
+  "H": 136,
+  "plots": 18496,
+  "v1plots": 36864,
+  "shareOfV1": 50.2,
+  "normalMapPlots": 4704,
+  "rings": {
+   "rStart": 0.3937446964705883,
+   "rLand": 0.4819799905882354,
+   "rEarth": 0.5238912941176471,
+   "rOrbit": 0.5459501176470589,
+   "rCis": 0.725020705882353
+  },
+  "ringsPlots": {
+   "rStart": 26.77,
+   "rLand": 32.77,
+   "rEarth": 35.62,
+   "rOrbit": 37.12,
+   "rCis": 49.3
+  },
+  "kinds": {
+   "OORT": 112,
+   "TNO": 405,
+   "OUTER": 2611,
+   "BELT": 1240,
+   "INNER": 5092,
+   "BODY": 637,
+   "NEA": 832,
+   "CIS": 3223,
+   "ORBIT": 348,
+   "RIM": 616,
+   "EARTH": 3380
+  },
+  "earthDisc": 3996,
+  "earthDiscVsNormal": 84.9,
+  "touching": [
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 96,
+    "y": 100,
+    "radius": 4.34,
+    "plots": 61,
+    "edgeMargin": 31,
+    "distPlots": 43.2,
+    "distShare": 0.636
+   },
+   {
+    "name": "SUN",
+    "x": 12,
+    "y": 47,
+    "radius": 5.8,
+    "plots": 101,
+    "edgeMargin": 7,
+    "distPlots": 59.2,
+    "distShare": 0.87
+   },
+   {
+    "name": "MERCURY",
+    "x": 9,
+    "y": 76,
+    "radius": 2.59,
+    "plots": 21,
+    "edgeMargin": 7,
+    "distPlots": 59.1,
+    "distShare": 0.869
+   },
+   {
+    "name": "VENUS",
+    "x": 47,
+    "y": 12,
+    "radius": 3.74,
+    "plots": 45,
+    "edgeMargin": 9,
+    "distPlots": 59.2,
+    "distShare": 0.87
+   },
+   {
+    "name": "MARS",
+    "x": 124,
+    "y": 83,
+    "radius": 4.57,
+    "plots": 69,
+    "edgeMargin": 7,
+    "distPlots": 58.6,
+    "distShare": 0.862
+   },
+   {
+    "name": "JUPITER",
+    "x": 12,
+    "y": 123,
+    "radius": 5.18,
+    "plots": 89,
+    "edgeMargin": 7,
+    "distPlots": 78.5,
+    "distShare": 1.154
+   },
+   {
+    "name": "IO",
+    "x": 19,
+    "y": 126,
+    "radius": 1.38,
+    "plots": 5,
+    "edgeMargin": 8,
+    "distPlots": 76.0,
+    "distShare": 1.118
+   },
+   {
+    "name": "EUROPA",
+    "x": 9,
+    "y": 116,
+    "radius": 1.38,
+    "plots": 5,
+    "edgeMargin": 8,
+    "distPlots": 76.0,
+    "distShare": 1.118
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 16,
+    "y": 131,
+    "radius": 2.11,
+    "plots": 13,
+    "edgeMargin": 2,
+    "distPlots": 81.8,
+    "distShare": 1.202
+   },
+   {
+    "name": "CALLISTO",
+    "x": 4,
+    "y": 119,
+    "radius": 2.11,
+    "plots": 13,
+    "edgeMargin": 2,
+    "distPlots": 81.8,
+    "distShare": 1.202
+   },
+   {
+    "name": "SATURN",
+    "x": 126,
+    "y": 14,
+    "radius": 4.49,
+    "plots": 69,
+    "edgeMargin": 5,
+    "distPlots": 79.3,
+    "distShare": 1.166
+   },
+   {
+    "name": "TITAN",
+    "x": 118,
+    "y": 6,
+    "radius": 2.96,
+    "plots": 25,
+    "edgeMargin": 4,
+    "distPlots": 79.6,
+    "distShare": 1.17
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 126,
+    "y": 22,
+    "radius": 1.38,
+    "plots": 5,
+    "edgeMargin": 8,
+    "distPlots": 74.1,
+    "distShare": 1.09
+   },
+   {
+    "name": "URANUS",
+    "x": 13,
+    "y": 9,
+    "radius": 3.74,
+    "plots": 45,
+    "edgeMargin": 6,
+    "distPlots": 80.0,
+    "distShare": 1.176
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 7,
+    "y": 15,
+    "radius": 2.11,
+    "plots": 13,
+    "edgeMargin": 5,
+    "distPlots": 80.1,
+    "distShare": 1.178
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 126,
+    "y": 122,
+    "radius": 3.74,
+    "plots": 45,
+    "edgeMargin": 6,
+    "distPlots": 80.0,
+    "distShare": 1.176
+   },
+   {
+    "name": "TRITON",
+    "x": 121,
+    "y": 127,
+    "radius": 2.11,
+    "plots": 13,
+    "edgeMargin": 6,
+    "distPlots": 80.0,
+    "distShare": 1.177
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": false,
+  "methaneSeas": 2,
+  "titanWorkedByCentreCity": 2,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 37,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 29,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 8,
+   "north": 4,
+   "south": 4,
+   "share": 11.6
+  },
+  "startZone": 2260,
+  "startZoneToSpace": 7,
+  "corners": [
+   {
+    "OUTER": 674,
+    "TNO": 107,
+    "OORT": 28
+   },
+   {
+    "OUTER": 639,
+    "TNO": 101,
+    "OORT": 28
+   },
+   {
+    "OUTER": 626,
+    "TNO": 88,
+    "OORT": 28
+   },
+   {
+    "OUTER": 672,
+    "TNO": 109,
+    "OORT": 28
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Standard",
+  "option": "Standard Earth",
+  "W": 152,
+  "H": 152,
+  "plots": 23104,
+  "v1plots": 50176,
+  "shareOfV1": 46.0,
+  "normalMapPlots": 6144,
+  "rings": {
+   "rStart": 0.45751915789473685,
+   "rLand": 0.5364665263157895,
+   "rEarth": 0.5831157894736843,
+   "rOrbit": 0.6031157894736843,
+   "rCis": 0.7767684210526317
+  },
+  "ringsPlots": {
+   "rStart": 34.77,
+   "rLand": 40.77,
+   "rEarth": 44.32,
+   "rOrbit": 45.84,
+   "rCis": 59.03
+  },
+  "kinds": {
+   "OORT": 144,
+   "TNO": 531,
+   "OUTER": 3245,
+   "BELT": 1500,
+   "INNER": 5045,
+   "BODY": 821,
+   "NEA": 927,
+   "CIS": 4299,
+   "ORBIT": 420,
+   "RIM": 944,
+   "EARTH": 5228
+  },
+  "earthDisc": 6172,
+  "earthDiscVsNormal": 100.5,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 110,
+    "y": 115,
+    "radius": 4.85,
+    "plots": 69,
+    "edgeMargin": 32,
+    "distPlots": 52.4,
+    "distShare": 0.69
+   },
+   {
+    "name": "SUN",
+    "x": 12,
+    "y": 52,
+    "radius": 6.48,
+    "plots": 137,
+    "edgeMargin": 6,
+    "distPlots": 67.7,
+    "distShare": 0.891
+   },
+   {
+    "name": "MERCURY",
+    "x": 9,
+    "y": 85,
+    "radius": 2.9,
+    "plots": 25,
+    "edgeMargin": 7,
+    "distPlots": 67.2,
+    "distShare": 0.884
+   },
+   {
+    "name": "VENUS",
+    "x": 52,
+    "y": 12,
+    "radius": 4.18,
+    "plots": 57,
+    "edgeMargin": 8,
+    "distPlots": 67.7,
+    "distShare": 0.891
+   },
+   {
+    "name": "MARS",
+    "x": 141,
+    "y": 93,
+    "radius": 5.11,
+    "plots": 89,
+    "edgeMargin": 5,
+    "distPlots": 67.8,
+    "distShare": 0.892
+   },
+   {
+    "name": "JUPITER",
+    "x": 13,
+    "y": 138,
+    "radius": 5.79,
+    "plots": 101,
+    "edgeMargin": 8,
+    "distPlots": 88.4,
+    "distShare": 1.163
+   },
+   {
+    "name": "IO",
+    "x": 21,
+    "y": 142,
+    "radius": 1.54,
+    "plots": 9,
+    "edgeMargin": 8,
+    "distPlots": 86.0,
+    "distShare": 1.131
+   },
+   {
+    "name": "EUROPA",
+    "x": 9,
+    "y": 130,
+    "radius": 1.54,
+    "plots": 9,
+    "edgeMargin": 8,
+    "distPlots": 86.0,
+    "distShare": 1.131
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 17,
+    "y": 147,
+    "radius": 2.36,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 92.4,
+    "distShare": 1.216
+   },
+   {
+    "name": "CALLISTO",
+    "x": 4,
+    "y": 134,
+    "radius": 2.36,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 92.4,
+    "distShare": 1.216
+   },
+   {
+    "name": "SATURN",
+    "x": 141,
+    "y": 15,
+    "radius": 5.02,
+    "plots": 81,
+    "edgeMargin": 5,
+    "distPlots": 89.2,
+    "distShare": 1.173
+   },
+   {
+    "name": "TITAN",
+    "x": 133,
+    "y": 7,
+    "radius": 3.31,
+    "plots": 37,
+    "edgeMargin": 4,
+    "distPlots": 89.4,
+    "distShare": 1.177
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 141,
+    "y": 24,
+    "radius": 1.54,
+    "plots": 9,
+    "edgeMargin": 9,
+    "distPlots": 83.3,
+    "distShare": 1.096
+   },
+   {
+    "name": "URANUS",
+    "x": 15,
+    "y": 10,
+    "radius": 4.18,
+    "plots": 57,
+    "edgeMargin": 6,
+    "distPlots": 89.2,
+    "distShare": 1.173
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 8,
+    "y": 17,
+    "radius": 2.36,
+    "plots": 21,
+    "edgeMargin": 6,
+    "distPlots": 89.3,
+    "distShare": 1.175
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 141,
+    "y": 136,
+    "radius": 4.18,
+    "plots": 57,
+    "edgeMargin": 6,
+    "distPlots": 89.2,
+    "distShare": 1.173
+   },
+   {
+    "name": "TRITON",
+    "x": 135,
+    "y": 142,
+    "radius": 2.36,
+    "plots": 21,
+    "edgeMargin": 7,
+    "distPlots": 89.2,
+    "distShare": 1.174
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 37,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 12,
+   "north": 6,
+   "south": 6,
+   "share": 13.5
+  },
+  "startZone": 3804,
+  "startZoneToSpace": 7,
+  "corners": [
+   {
+    "OUTER": 825,
+    "TNO": 152,
+    "OORT": 36
+   },
+   {
+    "OUTER": 802,
+    "TNO": 126,
+    "OORT": 36
+   },
+   {
+    "OUTER": 793,
+    "TNO": 101,
+    "OORT": 36
+   },
+   {
+    "OUTER": 825,
+    "TNO": 152,
+    "OORT": 36
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Standard",
+  "option": "Large Earth",
+  "W": 152,
+  "H": 152,
+  "plots": 23104,
+  "v1plots": 50176,
+  "shareOfV1": 46.0,
+  "normalMapPlots": 6144,
+  "rings": {
+   "rStart": 0.4986707578947369,
+   "rLand": 0.5776181263157896,
+   "rEarth": 0.6278457894736843,
+   "rOrbit": 0.6478457894736843,
+   "rCis": 0.8023584210526317
+  },
+  "ringsPlots": {
+   "rStart": 37.9,
+   "rLand": 43.9,
+   "rEarth": 47.72,
+   "rOrbit": 49.24,
+   "rCis": 60.98
+  },
+  "kinds": {
+   "OORT": 144,
+   "TNO": 531,
+   "OUTER": 3245,
+   "BELT": 1500,
+   "INNER": 4329,
+   "BODY": 761,
+   "NEA": 959,
+   "CIS": 4031,
+   "ORBIT": 428,
+   "RIM": 1116,
+   "EARTH": 6060
+  },
+  "earthDisc": 7176,
+  "earthDiscVsNormal": 116.8,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 112,
+    "y": 117,
+    "radius": 4.12,
+    "plots": 49,
+    "edgeMargin": 30,
+    "distPlots": 55.3,
+    "distShare": 0.727
+   },
+   {
+    "name": "SUN",
+    "x": 11,
+    "y": 52,
+    "radius": 5.51,
+    "plots": 97,
+    "edgeMargin": 6,
+    "distPlots": 68.6,
+    "distShare": 0.903
+   },
+   {
+    "name": "MERCURY",
+    "x": 8,
+    "y": 85,
+    "radius": 2.9,
+    "plots": 25,
+    "edgeMargin": 6,
+    "distPlots": 68.2,
+    "distShare": 0.897
+   },
+   {
+    "name": "VENUS",
+    "x": 52,
+    "y": 11,
+    "radius": 4.18,
+    "plots": 57,
+    "edgeMargin": 7,
+    "distPlots": 68.6,
+    "distShare": 0.903
+   },
+   {
+    "name": "MARS",
+    "x": 142,
+    "y": 93,
+    "radius": 5.11,
+    "plots": 89,
+    "edgeMargin": 4,
+    "distPlots": 68.8,
+    "distShare": 0.905
+   },
+   {
+    "name": "JUPITER",
+    "x": 13,
+    "y": 138,
+    "radius": 5.79,
+    "plots": 101,
+    "edgeMargin": 8,
+    "distPlots": 88.4,
+    "distShare": 1.163
+   },
+   {
+    "name": "IO",
+    "x": 21,
+    "y": 142,
+    "radius": 1.54,
+    "plots": 9,
+    "edgeMargin": 8,
+    "distPlots": 86.0,
+    "distShare": 1.131
+   },
+   {
+    "name": "EUROPA",
+    "x": 9,
+    "y": 130,
+    "radius": 1.54,
+    "plots": 9,
+    "edgeMargin": 8,
+    "distPlots": 86.0,
+    "distShare": 1.131
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 17,
+    "y": 147,
+    "radius": 2.36,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 92.4,
+    "distShare": 1.216
+   },
+   {
+    "name": "CALLISTO",
+    "x": 4,
+    "y": 134,
+    "radius": 2.36,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 92.4,
+    "distShare": 1.216
+   },
+   {
+    "name": "SATURN",
+    "x": 141,
+    "y": 15,
+    "radius": 5.02,
+    "plots": 81,
+    "edgeMargin": 5,
+    "distPlots": 89.2,
+    "distShare": 1.173
+   },
+   {
+    "name": "TITAN",
+    "x": 133,
+    "y": 7,
+    "radius": 3.31,
+    "plots": 37,
+    "edgeMargin": 4,
+    "distPlots": 89.4,
+    "distShare": 1.177
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 141,
+    "y": 24,
+    "radius": 1.54,
+    "plots": 9,
+    "edgeMargin": 9,
+    "distPlots": 83.3,
+    "distShare": 1.096
+   },
+   {
+    "name": "URANUS",
+    "x": 15,
+    "y": 10,
+    "radius": 4.18,
+    "plots": 57,
+    "edgeMargin": 6,
+    "distPlots": 89.2,
+    "distShare": 1.173
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 8,
+    "y": 17,
+    "radius": 2.36,
+    "plots": 21,
+    "edgeMargin": 6,
+    "distPlots": 89.3,
+    "distShare": 1.175
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 141,
+    "y": 136,
+    "radius": 4.18,
+    "plots": 57,
+    "edgeMargin": 6,
+    "distPlots": 89.2,
+    "distShare": 1.173
+   },
+   {
+    "name": "TRITON",
+    "x": 135,
+    "y": 142,
+    "radius": 2.36,
+    "plots": 21,
+    "edgeMargin": 7,
+    "distPlots": 89.2,
+    "distShare": 1.174
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 37,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 12,
+   "north": 6,
+   "south": 6,
+   "share": 13.5
+  },
+  "startZone": 4508,
+  "startZoneToSpace": 8,
+  "corners": [
+   {
+    "OUTER": 825,
+    "TNO": 152,
+    "OORT": 36
+   },
+   {
+    "OUTER": 802,
+    "TNO": 126,
+    "OORT": 36
+   },
+   {
+    "OUTER": 793,
+    "TNO": 101,
+    "OORT": 36
+   },
+   {
+    "OUTER": 825,
+    "TNO": 152,
+    "OORT": 36
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Standard",
+  "option": "Small Earth",
+  "W": 152,
+  "H": 152,
+  "plots": 23104,
+  "v1plots": 50176,
+  "shareOfV1": 46.0,
+  "normalMapPlots": 6144,
+  "rings": {
+   "rStart": 0.41460183578947374,
+   "rLand": 0.49354920421052634,
+   "rEarth": 0.5364665263157895,
+   "rOrbit": 0.5564665263157895,
+   "rCis": 0.7301191578947369
+  },
+  "ringsPlots": {
+   "rStart": 31.51,
+   "rLand": 37.51,
+   "rEarth": 40.77,
+   "rOrbit": 42.29,
+   "rCis": 55.49
+  },
+  "kinds": {
+   "OORT": 144,
+   "TNO": 531,
+   "OUTER": 3245,
+   "BELT": 1500,
+   "INNER": 6352,
+   "BODY": 821,
+   "NEA": 920,
+   "CIS": 3983,
+   "ORBIT": 380,
+   "RIM": 808,
+   "EARTH": 4420
+  },
+  "earthDisc": 5228,
+  "earthDiscVsNormal": 85.1,
+  "touching": [
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 108,
+    "y": 112,
+    "radius": 4.85,
+    "plots": 69,
+    "edgeMargin": 35,
+    "distPlots": 48.9,
+    "distShare": 0.643
+   },
+   {
+    "name": "SUN",
+    "x": 14,
+    "y": 53,
+    "radius": 6.48,
+    "plots": 137,
+    "edgeMargin": 8,
+    "distPlots": 65.5,
+    "distShare": 0.862
+   },
+   {
+    "name": "MERCURY",
+    "x": 10,
+    "y": 85,
+    "radius": 2.9,
+    "plots": 25,
+    "edgeMargin": 8,
+    "distPlots": 66.2,
+    "distShare": 0.871
+   },
+   {
+    "name": "VENUS",
+    "x": 53,
+    "y": 14,
+    "radius": 4.18,
+    "plots": 57,
+    "edgeMargin": 10,
+    "distPlots": 65.5,
+    "distShare": 0.862
+   },
+   {
+    "name": "MARS",
+    "x": 139,
+    "y": 92,
+    "radius": 5.11,
+    "plots": 89,
+    "edgeMargin": 7,
+    "distPlots": 65.6,
+    "distShare": 0.863
+   },
+   {
+    "name": "JUPITER",
+    "x": 13,
+    "y": 138,
+    "radius": 5.79,
+    "plots": 101,
+    "edgeMargin": 8,
+    "distPlots": 88.4,
+    "distShare": 1.163
+   },
+   {
+    "name": "IO",
+    "x": 21,
+    "y": 142,
+    "radius": 1.54,
+    "plots": 9,
+    "edgeMargin": 8,
+    "distPlots": 86.0,
+    "distShare": 1.131
+   },
+   {
+    "name": "EUROPA",
+    "x": 9,
+    "y": 130,
+    "radius": 1.54,
+    "plots": 9,
+    "edgeMargin": 8,
+    "distPlots": 86.0,
+    "distShare": 1.131
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 17,
+    "y": 147,
+    "radius": 2.36,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 92.4,
+    "distShare": 1.216
+   },
+   {
+    "name": "CALLISTO",
+    "x": 4,
+    "y": 134,
+    "radius": 2.36,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 92.4,
+    "distShare": 1.216
+   },
+   {
+    "name": "SATURN",
+    "x": 141,
+    "y": 15,
+    "radius": 5.02,
+    "plots": 81,
+    "edgeMargin": 5,
+    "distPlots": 89.2,
+    "distShare": 1.173
+   },
+   {
+    "name": "TITAN",
+    "x": 133,
+    "y": 7,
+    "radius": 3.31,
+    "plots": 37,
+    "edgeMargin": 4,
+    "distPlots": 89.4,
+    "distShare": 1.177
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 141,
+    "y": 24,
+    "radius": 1.54,
+    "plots": 9,
+    "edgeMargin": 9,
+    "distPlots": 83.3,
+    "distShare": 1.096
+   },
+   {
+    "name": "URANUS",
+    "x": 15,
+    "y": 10,
+    "radius": 4.18,
+    "plots": 57,
+    "edgeMargin": 6,
+    "distPlots": 89.2,
+    "distShare": 1.173
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 8,
+    "y": 17,
+    "radius": 2.36,
+    "plots": 21,
+    "edgeMargin": 6,
+    "distPlots": 89.3,
+    "distShare": 1.175
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 141,
+    "y": 136,
+    "radius": 4.18,
+    "plots": 57,
+    "edgeMargin": 6,
+    "distPlots": 89.2,
+    "distShare": 1.173
+   },
+   {
+    "name": "TRITON",
+    "x": 135,
+    "y": 142,
+    "radius": 2.36,
+    "plots": 21,
+    "edgeMargin": 7,
+    "distPlots": 89.2,
+    "distShare": 1.174
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 37,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 12,
+   "north": 6,
+   "south": 6,
+   "share": 13.5
+  },
+  "startZone": 3112,
+  "startZoneToSpace": 7,
+  "corners": [
+   {
+    "OUTER": 825,
+    "TNO": 152,
+    "OORT": 36
+   },
+   {
+    "OUTER": 802,
+    "TNO": 126,
+    "OORT": 36
+   },
+   {
+    "OUTER": 793,
+    "TNO": 101,
+    "OORT": 36
+   },
+   {
+    "OUTER": 825,
+    "TNO": 152,
+    "OORT": 36
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Large",
+  "option": "Standard Earth",
+  "W": 168,
+  "H": 168,
+  "plots": 28224,
+  "v1plots": 65536,
+  "shareOfV1": 43.1,
+  "normalMapPlots": 7776,
+  "rings": {
+   "rStart": 0.47368457142857145,
+   "rLand": 0.5451131428571429,
+   "rEarth": 0.5925142857142857,
+   "rOrbit": 0.6125142857142857,
+   "rCis": 0.7817809523809524
+  },
+  "ringsPlots": {
+   "rStart": 39.79,
+   "rLand": 45.79,
+   "rEarth": 49.77,
+   "rOrbit": 51.45,
+   "rCis": 65.67
+  },
+  "kinds": {
+   "OORT": 180,
+   "TNO": 670,
+   "OUTER": 3938,
+   "BELT": 1851,
+   "INNER": 6102,
+   "BODY": 973,
+   "NEA": 1047,
+   "CIS": 5167,
+   "ORBIT": 508,
+   "RIM": 1204,
+   "EARTH": 6584
+  },
+  "earthDisc": 7788,
+  "earthDiscVsNormal": 100.2,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 123,
+    "y": 127,
+    "radius": 5.36,
+    "plots": 89,
+    "edgeMargin": 35,
+    "distPlots": 58.8,
+    "distShare": 0.699
+   },
+   {
+    "name": "SUN",
+    "x": 13,
+    "y": 58,
+    "radius": 7.17,
+    "plots": 161,
+    "edgeMargin": 6,
+    "distPlots": 75.0,
+    "distShare": 0.892
+   },
+   {
+    "name": "MERCURY",
+    "x": 10,
+    "y": 94,
+    "radius": 3.2,
+    "plots": 37,
+    "edgeMargin": 7,
+    "distPlots": 74.2,
+    "distShare": 0.884
+   },
+   {
+    "name": "VENUS",
+    "x": 58,
+    "y": 13,
+    "radius": 4.62,
+    "plots": 69,
+    "edgeMargin": 9,
+    "distPlots": 75.0,
+    "distShare": 0.892
+   },
+   {
+    "name": "MARS",
+    "x": 156,
+    "y": 103,
+    "radius": 5.64,
+    "plots": 97,
+    "edgeMargin": 6,
+    "distPlots": 75.1,
+    "distShare": 0.894
+   },
+   {
+    "name": "JUPITER",
+    "x": 14,
+    "y": 153,
+    "radius": 6.4,
+    "plots": 129,
+    "edgeMargin": 8,
+    "distPlots": 98.3,
+    "distShare": 1.17
+   },
+   {
+    "name": "IO",
+    "x": 23,
+    "y": 157,
+    "radius": 1.71,
+    "plots": 9,
+    "edgeMargin": 9,
+    "distPlots": 95.2,
+    "distShare": 1.133
+   },
+   {
+    "name": "EUROPA",
+    "x": 10,
+    "y": 144,
+    "radius": 1.71,
+    "plots": 9,
+    "edgeMargin": 9,
+    "distPlots": 95.2,
+    "distShare": 1.133
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 18,
+    "y": 163,
+    "radius": 2.6,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 103.0,
+    "distShare": 1.226
+   },
+   {
+    "name": "CALLISTO",
+    "x": 4,
+    "y": 149,
+    "radius": 2.6,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 103.0,
+    "distShare": 1.226
+   },
+   {
+    "name": "SATURN",
+    "x": 156,
+    "y": 17,
+    "radius": 5.54,
+    "plots": 97,
+    "edgeMargin": 6,
+    "distPlots": 98.4,
+    "distShare": 1.171
+   },
+   {
+    "name": "TITAN",
+    "x": 147,
+    "y": 8,
+    "radius": 3.66,
+    "plots": 45,
+    "edgeMargin": 5,
+    "distPlots": 98.7,
+    "distShare": 1.174
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 156,
+    "y": 26,
+    "radius": 1.71,
+    "plots": 9,
+    "edgeMargin": 10,
+    "distPlots": 92.5,
+    "distShare": 1.102
+   },
+   {
+    "name": "URANUS",
+    "x": 16,
+    "y": 12,
+    "radius": 4.62,
+    "plots": 69,
+    "edgeMargin": 8,
+    "distPlots": 98.3,
+    "distShare": 1.171
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 9,
+    "y": 19,
+    "radius": 2.6,
+    "plots": 21,
+    "edgeMargin": 7,
+    "distPlots": 98.5,
+    "distShare": 1.173
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 155,
+    "y": 151,
+    "radius": 4.62,
+    "plots": 69,
+    "edgeMargin": 8,
+    "distPlots": 98.3,
+    "distShare": 1.171
+   },
+   {
+    "name": "TRITON",
+    "x": 149,
+    "y": 157,
+    "radius": 2.6,
+    "plots": 21,
+    "edgeMargin": 8,
+    "distPlots": 98.5,
+    "distShare": 1.172
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 37,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 16,
+   "north": 8,
+   "south": 8,
+   "share": 16.5
+  },
+  "startZone": 4984,
+  "startZoneToSpace": 8,
+  "corners": [
+   {
+    "OUTER": 996,
+    "TNO": 196,
+    "OORT": 45
+   },
+   {
+    "OUTER": 961,
+    "TNO": 170,
+    "OORT": 45
+   },
+   {
+    "OUTER": 985,
+    "TNO": 108,
+    "OORT": 45
+   },
+   {
+    "OUTER": 996,
+    "TNO": 196,
+    "OORT": 45
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Large",
+  "option": "Large Earth",
+  "W": 168,
+  "H": 168,
+  "plots": 28224,
+  "v1plots": 65536,
+  "shareOfV1": 43.1,
+  "normalMapPlots": 7776,
+  "rings": {
+   "rStart": 0.5148361714285714,
+   "rLand": 0.5862647428571428,
+   "rEarth": 0.6372442857142857,
+   "rOrbit": 0.6572442857142857,
+   "rCis": 0.8073709523809524
+  },
+  "ringsPlots": {
+   "rStart": 43.25,
+   "rLand": 49.25,
+   "rEarth": 53.53,
+   "rOrbit": 55.21,
+   "rCis": 67.82
+  },
+  "kinds": {
+   "OORT": 180,
+   "TNO": 670,
+   "OUTER": 3938,
+   "BELT": 1851,
+   "INNER": 5216,
+   "BODY": 913,
+   "NEA": 1061,
+   "CIS": 4823,
+   "ORBIT": 564,
+   "RIM": 1388,
+   "EARTH": 7620
+  },
+  "earthDisc": 9008,
+  "earthDiscVsNormal": 115.8,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 125,
+    "y": 129,
+    "radius": 4.56,
+    "plots": 69,
+    "edgeMargin": 34,
+    "distPlots": 61.6,
+    "distShare": 0.733
+   },
+   {
+    "name": "SUN",
+    "x": 12,
+    "y": 58,
+    "radius": 6.09,
+    "plots": 121,
+    "edgeMargin": 6,
+    "distPlots": 75.9,
+    "distShare": 0.904
+   },
+   {
+    "name": "MERCURY",
+    "x": 9,
+    "y": 94,
+    "radius": 3.2,
+    "plots": 37,
+    "edgeMargin": 6,
+    "distPlots": 75.2,
+    "distShare": 0.896
+   },
+   {
+    "name": "VENUS",
+    "x": 58,
+    "y": 12,
+    "radius": 4.62,
+    "plots": 69,
+    "edgeMargin": 8,
+    "distPlots": 75.9,
+    "distShare": 0.904
+   },
+   {
+    "name": "MARS",
+    "x": 157,
+    "y": 103,
+    "radius": 5.64,
+    "plots": 97,
+    "edgeMargin": 5,
+    "distPlots": 76.0,
+    "distShare": 0.905
+   },
+   {
+    "name": "JUPITER",
+    "x": 14,
+    "y": 153,
+    "radius": 6.4,
+    "plots": 129,
+    "edgeMargin": 8,
+    "distPlots": 98.3,
+    "distShare": 1.17
+   },
+   {
+    "name": "IO",
+    "x": 23,
+    "y": 157,
+    "radius": 1.71,
+    "plots": 9,
+    "edgeMargin": 9,
+    "distPlots": 95.2,
+    "distShare": 1.133
+   },
+   {
+    "name": "EUROPA",
+    "x": 10,
+    "y": 144,
+    "radius": 1.71,
+    "plots": 9,
+    "edgeMargin": 9,
+    "distPlots": 95.2,
+    "distShare": 1.133
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 18,
+    "y": 163,
+    "radius": 2.6,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 103.0,
+    "distShare": 1.226
+   },
+   {
+    "name": "CALLISTO",
+    "x": 4,
+    "y": 149,
+    "radius": 2.6,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 103.0,
+    "distShare": 1.226
+   },
+   {
+    "name": "SATURN",
+    "x": 156,
+    "y": 17,
+    "radius": 5.54,
+    "plots": 97,
+    "edgeMargin": 6,
+    "distPlots": 98.4,
+    "distShare": 1.171
+   },
+   {
+    "name": "TITAN",
+    "x": 147,
+    "y": 8,
+    "radius": 3.66,
+    "plots": 45,
+    "edgeMargin": 5,
+    "distPlots": 98.7,
+    "distShare": 1.174
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 156,
+    "y": 26,
+    "radius": 1.71,
+    "plots": 9,
+    "edgeMargin": 10,
+    "distPlots": 92.5,
+    "distShare": 1.102
+   },
+   {
+    "name": "URANUS",
+    "x": 16,
+    "y": 12,
+    "radius": 4.62,
+    "plots": 69,
+    "edgeMargin": 8,
+    "distPlots": 98.3,
+    "distShare": 1.171
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 9,
+    "y": 19,
+    "radius": 2.6,
+    "plots": 21,
+    "edgeMargin": 7,
+    "distPlots": 98.5,
+    "distShare": 1.173
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 155,
+    "y": 151,
+    "radius": 4.62,
+    "plots": 69,
+    "edgeMargin": 8,
+    "distPlots": 98.3,
+    "distShare": 1.171
+   },
+   {
+    "name": "TRITON",
+    "x": 149,
+    "y": 157,
+    "radius": 2.6,
+    "plots": 21,
+    "edgeMargin": 8,
+    "distPlots": 98.5,
+    "distShare": 1.172
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 37,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 16,
+   "north": 8,
+   "south": 8,
+   "share": 16.5
+  },
+  "startZone": 5884,
+  "startZoneToSpace": 8,
+  "corners": [
+   {
+    "OUTER": 996,
+    "TNO": 196,
+    "OORT": 45
+   },
+   {
+    "OUTER": 961,
+    "TNO": 170,
+    "OORT": 45
+   },
+   {
+    "OUTER": 985,
+    "TNO": 108,
+    "OORT": 45
+   },
+   {
+    "OUTER": 996,
+    "TNO": 196,
+    "OORT": 45
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Large",
+  "option": "Small Earth",
+  "W": 168,
+  "H": 168,
+  "plots": 28224,
+  "v1plots": 65536,
+  "shareOfV1": 43.1,
+  "normalMapPlots": 7776,
+  "rings": {
+   "rStart": 0.43007552000000004,
+   "rLand": 0.5015040914285714,
+   "rEarth": 0.5451131428571429,
+   "rOrbit": 0.5651131428571429,
+   "rCis": 0.7343798095238095
+  },
+  "ringsPlots": {
+   "rStart": 36.13,
+   "rLand": 42.13,
+   "rEarth": 45.79,
+   "rOrbit": 47.47,
+   "rCis": 61.69
+  },
+  "kinds": {
+   "OORT": 180,
+   "TNO": 670,
+   "OUTER": 3938,
+   "BELT": 1852,
+   "INNER": 7776,
+   "BODY": 973,
+   "NEA": 956,
+   "CIS": 4799,
+   "ORBIT": 496,
+   "RIM": 1000,
+   "EARTH": 5584
+  },
+  "earthDisc": 6584,
+  "earthDiscVsNormal": 84.7,
+  "touching": [
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 119,
+    "y": 125,
+    "radius": 5.36,
+    "plots": 89,
+    "edgeMargin": 37,
+    "distPlots": 54.6,
+    "distShare": 0.65
+   },
+   {
+    "name": "SUN",
+    "x": 15,
+    "y": 59,
+    "radius": 7.17,
+    "plots": 161,
+    "edgeMargin": 8,
+    "distPlots": 72.7,
+    "distShare": 0.866
+   },
+   {
+    "name": "MERCURY",
+    "x": 12,
+    "y": 94,
+    "radius": 3.2,
+    "plots": 37,
+    "edgeMargin": 9,
+    "distPlots": 72.3,
+    "distShare": 0.86
+   },
+   {
+    "name": "VENUS",
+    "x": 59,
+    "y": 15,
+    "radius": 4.62,
+    "plots": 69,
+    "edgeMargin": 11,
+    "distPlots": 72.7,
+    "distShare": 0.866
+   },
+   {
+    "name": "MARS",
+    "x": 154,
+    "y": 102,
+    "radius": 5.64,
+    "plots": 97,
+    "edgeMargin": 8,
+    "distPlots": 72.9,
+    "distShare": 0.868
+   },
+   {
+    "name": "JUPITER",
+    "x": 14,
+    "y": 153,
+    "radius": 6.4,
+    "plots": 129,
+    "edgeMargin": 8,
+    "distPlots": 98.3,
+    "distShare": 1.17
+   },
+   {
+    "name": "IO",
+    "x": 23,
+    "y": 157,
+    "radius": 1.71,
+    "plots": 9,
+    "edgeMargin": 9,
+    "distPlots": 95.2,
+    "distShare": 1.133
+   },
+   {
+    "name": "EUROPA",
+    "x": 10,
+    "y": 144,
+    "radius": 1.71,
+    "plots": 9,
+    "edgeMargin": 9,
+    "distPlots": 95.2,
+    "distShare": 1.133
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 18,
+    "y": 163,
+    "radius": 2.6,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 103.0,
+    "distShare": 1.226
+   },
+   {
+    "name": "CALLISTO",
+    "x": 4,
+    "y": 149,
+    "radius": 2.6,
+    "plots": 21,
+    "edgeMargin": 2,
+    "distPlots": 103.0,
+    "distShare": 1.226
+   },
+   {
+    "name": "SATURN",
+    "x": 156,
+    "y": 17,
+    "radius": 5.54,
+    "plots": 97,
+    "edgeMargin": 6,
+    "distPlots": 98.4,
+    "distShare": 1.171
+   },
+   {
+    "name": "TITAN",
+    "x": 147,
+    "y": 8,
+    "radius": 3.66,
+    "plots": 45,
+    "edgeMargin": 5,
+    "distPlots": 98.7,
+    "distShare": 1.174
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 156,
+    "y": 26,
+    "radius": 1.71,
+    "plots": 9,
+    "edgeMargin": 10,
+    "distPlots": 92.5,
+    "distShare": 1.102
+   },
+   {
+    "name": "URANUS",
+    "x": 16,
+    "y": 12,
+    "radius": 4.62,
+    "plots": 69,
+    "edgeMargin": 8,
+    "distPlots": 98.3,
+    "distShare": 1.171
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 9,
+    "y": 19,
+    "radius": 2.6,
+    "plots": 21,
+    "edgeMargin": 7,
+    "distPlots": 98.5,
+    "distShare": 1.173
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 155,
+    "y": 151,
+    "radius": 4.62,
+    "plots": 69,
+    "edgeMargin": 8,
+    "distPlots": 98.3,
+    "distShare": 1.171
+   },
+   {
+    "name": "TRITON",
+    "x": 149,
+    "y": 157,
+    "radius": 2.6,
+    "plots": 21,
+    "edgeMargin": 8,
+    "distPlots": 98.5,
+    "distShare": 1.172
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 37,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 16,
+   "north": 8,
+   "south": 8,
+   "share": 16.5
+  },
+  "startZone": 4112,
+  "startZoneToSpace": 7,
+  "corners": [
+   {
+    "OUTER": 996,
+    "TNO": 196,
+    "OORT": 45
+   },
+   {
+    "OUTER": 961,
+    "TNO": 170,
+    "OORT": 45
+   },
+   {
+    "OUTER": 985,
+    "TNO": 108,
+    "OORT": 45
+   },
+   {
+    "OUTER": 996,
+    "TNO": 196,
+    "OORT": 45
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Huge",
+  "option": "Standard Earth",
+  "W": 184,
+  "H": 184,
+  "plots": 33856,
+  "v1plots": 82944,
+  "shareOfV1": 40.8,
+  "normalMapPlots": 9600,
+  "rings": {
+   "rStart": 0.48703860869565213,
+   "rLand": 0.552256,
+   "rEarth": 0.6002782608695652,
+   "rOrbit": 0.6202782608695652,
+   "rCis": 0.7859217391304347
+  },
+  "ringsPlots": {
+   "rStart": 44.81,
+   "rLand": 50.81,
+   "rEarth": 55.23,
+   "rOrbit": 57.07,
+   "rCis": 72.3
+  },
+  "kinds": {
+   "OORT": 220,
+   "TNO": 842,
+   "OUTER": 4706,
+   "BELT": 2212,
+   "INNER": 7261,
+   "BODY": 1141,
+   "NEA": 1155,
+   "CIS": 6087,
+   "ORBIT": 660,
+   "RIM": 1460,
+   "EARTH": 8112
+  },
+  "earthDisc": 9572,
+  "earthDiscVsNormal": 99.7,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 132,
+    "y": 142,
+    "radius": 5.87,
+    "plots": 109,
+    "edgeMargin": 36,
+    "distPlots": 64.7,
+    "distShare": 0.704
+   },
+   {
+    "name": "SUN",
+    "x": 15,
+    "y": 63,
+    "radius": 7.85,
+    "plots": 193,
+    "edgeMargin": 8,
+    "distPlots": 81.6,
+    "distShare": 0.887
+   },
+   {
+    "name": "MERCURY",
+    "x": 10,
+    "y": 103,
+    "radius": 3.51,
+    "plots": 37,
+    "edgeMargin": 7,
+    "distPlots": 82.3,
+    "distShare": 0.895
+   },
+   {
+    "name": "VENUS",
+    "x": 63,
+    "y": 15,
+    "radius": 5.06,
+    "plots": 81,
+    "edgeMargin": 10,
+    "distPlots": 81.6,
+    "distShare": 0.887
+   },
+   {
+    "name": "MARS",
+    "x": 171,
+    "y": 113,
+    "radius": 6.18,
+    "plots": 121,
+    "edgeMargin": 6,
+    "distPlots": 82.4,
+    "distShare": 0.895
+   },
+   {
+    "name": "JUPITER",
+    "x": 15,
+    "y": 168,
+    "radius": 7.01,
+    "plots": 149,
+    "edgeMargin": 8,
+    "distPlots": 108.2,
+    "distShare": 1.176
+   },
+   {
+    "name": "IO",
+    "x": 24,
+    "y": 172,
+    "radius": 1.87,
+    "plots": 9,
+    "edgeMargin": 10,
+    "distPlots": 105.1,
+    "distShare": 1.142
+   },
+   {
+    "name": "EUROPA",
+    "x": 11,
+    "y": 159,
+    "radius": 1.87,
+    "plots": 9,
+    "edgeMargin": 10,
+    "distPlots": 105.1,
+    "distShare": 1.142
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 20,
+    "y": 178,
+    "radius": 2.85,
+    "plots": 25,
+    "edgeMargin": 3,
+    "distPlots": 112.2,
+    "distShare": 1.22
+   },
+   {
+    "name": "CALLISTO",
+    "x": 5,
+    "y": 163,
+    "radius": 2.85,
+    "plots": 25,
+    "edgeMargin": 3,
+    "distPlots": 112.2,
+    "distShare": 1.22
+   },
+   {
+    "name": "SATURN",
+    "x": 171,
+    "y": 19,
+    "radius": 6.07,
+    "plots": 113,
+    "edgeMargin": 6,
+    "distPlots": 107.6,
+    "distShare": 1.17
+   },
+   {
+    "name": "TITAN",
+    "x": 162,
+    "y": 10,
+    "radius": 4.01,
+    "plots": 49,
+    "edgeMargin": 6,
+    "distPlots": 107.8,
+    "distShare": 1.171
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 171,
+    "y": 29,
+    "radius": 1.87,
+    "plots": 9,
+    "edgeMargin": 11,
+    "distPlots": 101.1,
+    "distShare": 1.099
+   },
+   {
+    "name": "URANUS",
+    "x": 18,
+    "y": 13,
+    "radius": 5.06,
+    "plots": 81,
+    "edgeMargin": 8,
+    "distPlots": 107.5,
+    "distShare": 1.169
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 10,
+    "y": 21,
+    "radius": 2.85,
+    "plots": 25,
+    "edgeMargin": 8,
+    "distPlots": 107.8,
+    "distShare": 1.171
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 170,
+    "y": 165,
+    "radius": 5.06,
+    "plots": 81,
+    "edgeMargin": 8,
+    "distPlots": 107.5,
+    "distShare": 1.169
+   },
+   {
+    "name": "TRITON",
+    "x": 163,
+    "y": 172,
+    "radius": 2.85,
+    "plots": 25,
+    "edgeMargin": 9,
+    "distPlots": 107.7,
+    "distShare": 1.17
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 53,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 22,
+   "north": 11,
+   "south": 11,
+   "share": 18.2
+  },
+  "startZone": 6320,
+  "startZoneToSpace": 8,
+  "corners": [
+   {
+    "OUTER": 1190,
+    "TNO": 241,
+    "OORT": 55
+   },
+   {
+    "OUTER": 1149,
+    "TNO": 217,
+    "OORT": 55
+   },
+   {
+    "OUTER": 1177,
+    "TNO": 143,
+    "OORT": 55
+   },
+   {
+    "OUTER": 1190,
+    "TNO": 241,
+    "OORT": 55
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Huge",
+  "option": "Large Earth",
+  "W": 184,
+  "H": 184,
+  "plots": 33856,
+  "v1plots": 82944,
+  "shareOfV1": 40.8,
+  "normalMapPlots": 9600,
+  "rings": {
+   "rStart": 0.5281902086956521,
+   "rLand": 0.5934075999999999,
+   "rEarth": 0.6450082608695651,
+   "rOrbit": 0.6650082608695651,
+   "rCis": 0.8115117391304347
+  },
+  "ringsPlots": {
+   "rStart": 48.59,
+   "rLand": 54.59,
+   "rEarth": 59.34,
+   "rOrbit": 61.18,
+   "rCis": 74.66
+  },
+  "kinds": {
+   "OORT": 220,
+   "TNO": 842,
+   "OUTER": 4706,
+   "BELT": 2211,
+   "INNER": 6201,
+   "BODY": 1045,
+   "NEA": 1176,
+   "CIS": 5691,
+   "ORBIT": 716,
+   "RIM": 1676,
+   "EARTH": 9372
+  },
+  "earthDisc": 11048,
+  "earthDiscVsNormal": 115.1,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 137,
+    "y": 142,
+    "radius": 4.99,
+    "plots": 69,
+    "edgeMargin": 37,
+    "distPlots": 68.0,
+    "distShare": 0.739
+   },
+   {
+    "name": "SUN",
+    "x": 13,
+    "y": 63,
+    "radius": 6.67,
+    "plots": 137,
+    "edgeMargin": 7,
+    "distPlots": 83.5,
+    "distShare": 0.908
+   },
+   {
+    "name": "MERCURY",
+    "x": 9,
+    "y": 103,
+    "radius": 3.51,
+    "plots": 37,
+    "edgeMargin": 6,
+    "distPlots": 83.3,
+    "distShare": 0.905
+   },
+   {
+    "name": "VENUS",
+    "x": 63,
+    "y": 13,
+    "radius": 5.06,
+    "plots": 81,
+    "edgeMargin": 8,
+    "distPlots": 83.5,
+    "distShare": 0.908
+   },
+   {
+    "name": "MARS",
+    "x": 172,
+    "y": 113,
+    "radius": 6.18,
+    "plots": 121,
+    "edgeMargin": 5,
+    "distPlots": 83.3,
+    "distShare": 0.906
+   },
+   {
+    "name": "JUPITER",
+    "x": 15,
+    "y": 168,
+    "radius": 7.01,
+    "plots": 149,
+    "edgeMargin": 8,
+    "distPlots": 108.2,
+    "distShare": 1.176
+   },
+   {
+    "name": "IO",
+    "x": 24,
+    "y": 172,
+    "radius": 1.87,
+    "plots": 9,
+    "edgeMargin": 10,
+    "distPlots": 105.1,
+    "distShare": 1.142
+   },
+   {
+    "name": "EUROPA",
+    "x": 11,
+    "y": 159,
+    "radius": 1.87,
+    "plots": 9,
+    "edgeMargin": 10,
+    "distPlots": 105.1,
+    "distShare": 1.142
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 20,
+    "y": 178,
+    "radius": 2.85,
+    "plots": 25,
+    "edgeMargin": 3,
+    "distPlots": 112.2,
+    "distShare": 1.22
+   },
+   {
+    "name": "CALLISTO",
+    "x": 5,
+    "y": 163,
+    "radius": 2.85,
+    "plots": 25,
+    "edgeMargin": 3,
+    "distPlots": 112.2,
+    "distShare": 1.22
+   },
+   {
+    "name": "SATURN",
+    "x": 171,
+    "y": 19,
+    "radius": 6.07,
+    "plots": 113,
+    "edgeMargin": 6,
+    "distPlots": 107.6,
+    "distShare": 1.17
+   },
+   {
+    "name": "TITAN",
+    "x": 162,
+    "y": 10,
+    "radius": 4.01,
+    "plots": 49,
+    "edgeMargin": 6,
+    "distPlots": 107.8,
+    "distShare": 1.171
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 171,
+    "y": 29,
+    "radius": 1.87,
+    "plots": 9,
+    "edgeMargin": 11,
+    "distPlots": 101.1,
+    "distShare": 1.099
+   },
+   {
+    "name": "URANUS",
+    "x": 18,
+    "y": 13,
+    "radius": 5.06,
+    "plots": 81,
+    "edgeMargin": 8,
+    "distPlots": 107.5,
+    "distShare": 1.169
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 10,
+    "y": 21,
+    "radius": 2.85,
+    "plots": 25,
+    "edgeMargin": 8,
+    "distPlots": 107.8,
+    "distShare": 1.171
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 170,
+    "y": 165,
+    "radius": 5.06,
+    "plots": 81,
+    "edgeMargin": 8,
+    "distPlots": 107.5,
+    "distShare": 1.169
+   },
+   {
+    "name": "TRITON",
+    "x": 163,
+    "y": 172,
+    "radius": 2.85,
+    "plots": 25,
+    "edgeMargin": 9,
+    "distPlots": 107.7,
+    "distShare": 1.17
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 53,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 22,
+   "north": 11,
+   "south": 11,
+   "share": 18.2
+  },
+  "startZone": 7424,
+  "startZoneToSpace": 8,
+  "corners": [
+   {
+    "OUTER": 1190,
+    "TNO": 241,
+    "OORT": 55
+   },
+   {
+    "OUTER": 1149,
+    "TNO": 217,
+    "OORT": 55
+   },
+   {
+    "OUTER": 1177,
+    "TNO": 143,
+    "OORT": 55
+   },
+   {
+    "OUTER": 1190,
+    "TNO": 241,
+    "OORT": 55
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Huge",
+  "option": "Small Earth",
+  "W": 184,
+  "H": 184,
+  "plots": 33856,
+  "v1plots": 82944,
+  "shareOfV1": 40.8,
+  "normalMapPlots": 9600,
+  "rings": {
+   "rStart": 0.44285812869565216,
+   "rLand": 0.50807552,
+   "rEarth": 0.552256,
+   "rOrbit": 0.572256,
+   "rCis": 0.7378994782608695
+  },
+  "ringsPlots": {
+   "rStart": 40.74,
+   "rLand": 46.74,
+   "rEarth": 50.81,
+   "rOrbit": 52.65,
+   "rCis": 67.89
+  },
+  "kinds": {
+   "OORT": 220,
+   "TNO": 842,
+   "OUTER": 4706,
+   "BELT": 2212,
+   "INNER": 9292,
+   "BODY": 1141,
+   "NEA": 1064,
+   "CIS": 5663,
+   "ORBIT": 604,
+   "RIM": 1236,
+   "EARTH": 6876
+  },
+  "earthDisc": 8112,
+  "earthDiscVsNormal": 84.5,
+  "touching": [
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 131,
+    "y": 137,
+    "radius": 5.87,
+    "plots": 109,
+    "edgeMargin": 41,
+    "distPlots": 60.3,
+    "distShare": 0.655
+   },
+   {
+    "name": "SUN",
+    "x": 17,
+    "y": 64,
+    "radius": 7.85,
+    "plots": 193,
+    "edgeMargin": 10,
+    "distPlots": 79.4,
+    "distShare": 0.863
+   },
+   {
+    "name": "MERCURY",
+    "x": 13,
+    "y": 103,
+    "radius": 3.51,
+    "plots": 37,
+    "edgeMargin": 10,
+    "distPlots": 79.3,
+    "distShare": 0.862
+   },
+   {
+    "name": "VENUS",
+    "x": 64,
+    "y": 17,
+    "radius": 5.06,
+    "plots": 81,
+    "edgeMargin": 12,
+    "distPlots": 79.4,
+    "distShare": 0.863
+   },
+   {
+    "name": "MARS",
+    "x": 168,
+    "y": 112,
+    "radius": 6.18,
+    "plots": 121,
+    "edgeMargin": 9,
+    "distPlots": 79.2,
+    "distShare": 0.861
+   },
+   {
+    "name": "JUPITER",
+    "x": 15,
+    "y": 168,
+    "radius": 7.01,
+    "plots": 149,
+    "edgeMargin": 8,
+    "distPlots": 108.2,
+    "distShare": 1.176
+   },
+   {
+    "name": "IO",
+    "x": 24,
+    "y": 172,
+    "radius": 1.87,
+    "plots": 9,
+    "edgeMargin": 10,
+    "distPlots": 105.1,
+    "distShare": 1.142
+   },
+   {
+    "name": "EUROPA",
+    "x": 11,
+    "y": 159,
+    "radius": 1.87,
+    "plots": 9,
+    "edgeMargin": 10,
+    "distPlots": 105.1,
+    "distShare": 1.142
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 20,
+    "y": 178,
+    "radius": 2.85,
+    "plots": 25,
+    "edgeMargin": 3,
+    "distPlots": 112.2,
+    "distShare": 1.22
+   },
+   {
+    "name": "CALLISTO",
+    "x": 5,
+    "y": 163,
+    "radius": 2.85,
+    "plots": 25,
+    "edgeMargin": 3,
+    "distPlots": 112.2,
+    "distShare": 1.22
+   },
+   {
+    "name": "SATURN",
+    "x": 171,
+    "y": 19,
+    "radius": 6.07,
+    "plots": 113,
+    "edgeMargin": 6,
+    "distPlots": 107.6,
+    "distShare": 1.17
+   },
+   {
+    "name": "TITAN",
+    "x": 162,
+    "y": 10,
+    "radius": 4.01,
+    "plots": 49,
+    "edgeMargin": 6,
+    "distPlots": 107.8,
+    "distShare": 1.171
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 171,
+    "y": 29,
+    "radius": 1.87,
+    "plots": 9,
+    "edgeMargin": 11,
+    "distPlots": 101.1,
+    "distShare": 1.099
+   },
+   {
+    "name": "URANUS",
+    "x": 18,
+    "y": 13,
+    "radius": 5.06,
+    "plots": 81,
+    "edgeMargin": 8,
+    "distPlots": 107.5,
+    "distShare": 1.169
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 10,
+    "y": 21,
+    "radius": 2.85,
+    "plots": 25,
+    "edgeMargin": 8,
+    "distPlots": 107.8,
+    "distShare": 1.171
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 170,
+    "y": 165,
+    "radius": 5.06,
+    "plots": 81,
+    "edgeMargin": 8,
+    "distPlots": 107.5,
+    "distShare": 1.169
+   },
+   {
+    "name": "TRITON",
+    "x": 163,
+    "y": 172,
+    "radius": 2.85,
+    "plots": 25,
+    "edgeMargin": 9,
+    "distPlots": 107.7,
+    "distShare": 1.17
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 53,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 22,
+   "north": 11,
+   "south": 11,
+   "share": 18.2
+  },
+  "startZone": 5220,
+  "startZoneToSpace": 8,
+  "corners": [
+   {
+    "OUTER": 1190,
+    "TNO": 241,
+    "OORT": 55
+   },
+   {
+    "OUTER": 1149,
+    "TNO": 217,
+    "OORT": 55
+   },
+   {
+    "OUTER": 1177,
+    "TNO": 143,
+    "OORT": 55
+   },
+   {
+    "OUTER": 1190,
+    "TNO": 241,
+    "OORT": 55
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Giant",
+  "option": "Standard Earth",
+  "W": 200,
+  "H": 200,
+  "plots": 40000,
+  "v1plots": 102400,
+  "shareOfV1": 39.1,
+  "normalMapPlots": 11616,
+  "rings": {
+   "rStart": 0.4982560000000001,
+   "rLand": 0.5582560000000001,
+   "rEarth": 0.6068000000000001,
+   "rOrbit": 0.6268000000000001,
+   "rCis": 0.7894000000000001
+  },
+  "ringsPlots": {
+   "rStart": 49.83,
+   "rLand": 55.83,
+   "rEarth": 60.68,
+   "rOrbit": 62.68,
+   "rCis": 78.94
+  },
+  "kinds": {
+   "OORT": 264,
+   "TNO": 1002,
+   "OUTER": 5530,
+   "BELT": 2628,
+   "INNER": 8506,
+   "BODY": 1373,
+   "NEA": 1250,
+   "CIS": 7095,
+   "ORBIT": 780,
+   "RIM": 1776,
+   "EARTH": 9796
+  },
+  "earthDisc": 11572,
+  "earthDiscVsNormal": 99.6,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 147,
+    "y": 152,
+    "radius": 6.38,
+    "plots": 129,
+    "edgeMargin": 41,
+    "distPlots": 70.8,
+    "distShare": 0.708
+   },
+   {
+    "name": "SUN",
+    "x": 16,
+    "y": 69,
+    "radius": 8.53,
+    "plots": 225,
+    "edgeMargin": 8,
+    "distPlots": 88.9,
+    "distShare": 0.889
+   },
+   {
+    "name": "MERCURY",
+    "x": 11,
+    "y": 112,
+    "radius": 3.81,
+    "plots": 45,
+    "edgeMargin": 8,
+    "distPlots": 89.4,
+    "distShare": 0.894
+   },
+   {
+    "name": "VENUS",
+    "x": 69,
+    "y": 16,
+    "radius": 5.5,
+    "plots": 97,
+    "edgeMargin": 11,
+    "distPlots": 88.9,
+    "distShare": 0.889
+   },
+   {
+    "name": "MARS",
+    "x": 186,
+    "y": 123,
+    "radius": 6.72,
+    "plots": 145,
+    "edgeMargin": 7,
+    "distPlots": 89.6,
+    "distShare": 0.896
+   },
+   {
+    "name": "JUPITER",
+    "x": 17,
+    "y": 182,
+    "radius": 7.62,
+    "plots": 185,
+    "edgeMargin": 10,
+    "distPlots": 116.7,
+    "distShare": 1.167
+   },
+   {
+    "name": "IO",
+    "x": 27,
+    "y": 187,
+    "radius": 2.03,
+    "plots": 13,
+    "edgeMargin": 10,
+    "distPlots": 113.6,
+    "distShare": 1.136
+   },
+   {
+    "name": "EUROPA",
+    "x": 12,
+    "y": 172,
+    "radius": 2.03,
+    "plots": 13,
+    "edgeMargin": 10,
+    "distPlots": 113.6,
+    "distShare": 1.136
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 22,
+    "y": 193,
+    "radius": 3.1,
+    "plots": 29,
+    "edgeMargin": 3,
+    "distPlots": 121.4,
+    "distShare": 1.214
+   },
+   {
+    "name": "CALLISTO",
+    "x": 6,
+    "y": 177,
+    "radius": 3.1,
+    "plots": 29,
+    "edgeMargin": 3,
+    "distPlots": 121.4,
+    "distShare": 1.214
+   },
+   {
+    "name": "SATURN",
+    "x": 186,
+    "y": 20,
+    "radius": 6.6,
+    "plots": 137,
+    "edgeMargin": 7,
+    "distPlots": 117.5,
+    "distShare": 1.175
+   },
+   {
+    "name": "TITAN",
+    "x": 176,
+    "y": 10,
+    "radius": 4.36,
+    "plots": 61,
+    "edgeMargin": 6,
+    "distPlots": 117.7,
+    "distShare": 1.177
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 186,
+    "y": 31,
+    "radius": 2.03,
+    "plots": 13,
+    "edgeMargin": 11,
+    "distPlots": 110.3,
+    "distShare": 1.103
+   },
+   {
+    "name": "URANUS",
+    "x": 19,
+    "y": 14,
+    "radius": 5.5,
+    "plots": 97,
+    "edgeMargin": 9,
+    "distPlots": 117.4,
+    "distShare": 1.174
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 11,
+    "y": 22,
+    "radius": 3.1,
+    "plots": 29,
+    "edgeMargin": 8,
+    "distPlots": 117.6,
+    "distShare": 1.176
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 185,
+    "y": 180,
+    "radius": 5.5,
+    "plots": 97,
+    "edgeMargin": 9,
+    "distPlots": 117.4,
+    "distShare": 1.174
+   },
+   {
+    "name": "TRITON",
+    "x": 178,
+    "y": 187,
+    "radius": 3.1,
+    "plots": 29,
+    "edgeMargin": 9,
+    "distPlots": 117.6,
+    "distShare": 1.176
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 53,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 20,
+   "north": 10,
+   "south": 10,
+   "share": 13.8
+  },
+  "startZone": 7804,
+  "startZoneToSpace": 8,
+  "corners": [
+   {
+    "OUTER": 1410,
+    "TNO": 280,
+    "OORT": 66
+   },
+   {
+    "OUTER": 1361,
+    "TNO": 244,
+    "OORT": 66
+   },
+   {
+    "OUTER": 1349,
+    "TNO": 198,
+    "OORT": 66
+   },
+   {
+    "OUTER": 1410,
+    "TNO": 280,
+    "OORT": 66
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Giant",
+  "option": "Large Earth",
+  "W": 200,
+  "H": 200,
+  "plots": 40000,
+  "v1plots": 102400,
+  "shareOfV1": 39.1,
+  "normalMapPlots": 11616,
+  "rings": {
+   "rStart": 0.5394076000000001,
+   "rLand": 0.5994076000000002,
+   "rEarth": 0.6515300000000002,
+   "rOrbit": 0.6715300000000002,
+   "rCis": 0.8149900000000001
+  },
+  "ringsPlots": {
+   "rStart": 53.94,
+   "rLand": 59.94,
+   "rEarth": 65.15,
+   "rOrbit": 67.15,
+   "rCis": 81.5
+  },
+  "kinds": {
+   "OORT": 264,
+   "TNO": 1002,
+   "OUTER": 5530,
+   "BELT": 2626,
+   "INNER": 7220,
+   "BODY": 1285,
+   "NEA": 1322,
+   "CIS": 6587,
+   "ORBIT": 812,
+   "RIM": 2056,
+   "EARTH": 11296
+  },
+  "earthDisc": 13352,
+  "earthDiscVsNormal": 114.9,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 149,
+    "y": 155,
+    "radius": 5.42,
+    "plots": 97,
+    "edgeMargin": 39,
+    "distPlots": 74.4,
+    "distShare": 0.744
+   },
+   {
+    "name": "SUN",
+    "x": 14,
+    "y": 69,
+    "radius": 7.25,
+    "plots": 169,
+    "edgeMargin": 7,
+    "distPlots": 90.8,
+    "distShare": 0.908
+   },
+   {
+    "name": "MERCURY",
+    "x": 10,
+    "y": 112,
+    "radius": 3.81,
+    "plots": 45,
+    "edgeMargin": 7,
+    "distPlots": 90.4,
+    "distShare": 0.904
+   },
+   {
+    "name": "VENUS",
+    "x": 69,
+    "y": 15,
+    "radius": 5.5,
+    "plots": 97,
+    "edgeMargin": 10,
+    "distPlots": 89.8,
+    "distShare": 0.898
+   },
+   {
+    "name": "MARS",
+    "x": 187,
+    "y": 123,
+    "radius": 6.72,
+    "plots": 145,
+    "edgeMargin": 6,
+    "distPlots": 90.6,
+    "distShare": 0.906
+   },
+   {
+    "name": "JUPITER",
+    "x": 17,
+    "y": 182,
+    "radius": 7.62,
+    "plots": 185,
+    "edgeMargin": 10,
+    "distPlots": 116.7,
+    "distShare": 1.167
+   },
+   {
+    "name": "IO",
+    "x": 27,
+    "y": 187,
+    "radius": 2.03,
+    "plots": 13,
+    "edgeMargin": 10,
+    "distPlots": 113.6,
+    "distShare": 1.136
+   },
+   {
+    "name": "EUROPA",
+    "x": 12,
+    "y": 172,
+    "radius": 2.03,
+    "plots": 13,
+    "edgeMargin": 10,
+    "distPlots": 113.6,
+    "distShare": 1.136
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 22,
+    "y": 193,
+    "radius": 3.1,
+    "plots": 29,
+    "edgeMargin": 3,
+    "distPlots": 121.4,
+    "distShare": 1.214
+   },
+   {
+    "name": "CALLISTO",
+    "x": 6,
+    "y": 177,
+    "radius": 3.1,
+    "plots": 29,
+    "edgeMargin": 3,
+    "distPlots": 121.4,
+    "distShare": 1.214
+   },
+   {
+    "name": "SATURN",
+    "x": 186,
+    "y": 20,
+    "radius": 6.6,
+    "plots": 137,
+    "edgeMargin": 7,
+    "distPlots": 117.5,
+    "distShare": 1.175
+   },
+   {
+    "name": "TITAN",
+    "x": 176,
+    "y": 10,
+    "radius": 4.36,
+    "plots": 61,
+    "edgeMargin": 6,
+    "distPlots": 117.7,
+    "distShare": 1.177
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 186,
+    "y": 31,
+    "radius": 2.03,
+    "plots": 13,
+    "edgeMargin": 11,
+    "distPlots": 110.3,
+    "distShare": 1.103
+   },
+   {
+    "name": "URANUS",
+    "x": 19,
+    "y": 14,
+    "radius": 5.5,
+    "plots": 97,
+    "edgeMargin": 9,
+    "distPlots": 117.4,
+    "distShare": 1.174
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 11,
+    "y": 22,
+    "radius": 3.1,
+    "plots": 29,
+    "edgeMargin": 8,
+    "distPlots": 117.6,
+    "distShare": 1.176
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 185,
+    "y": 180,
+    "radius": 5.5,
+    "plots": 97,
+    "edgeMargin": 9,
+    "distPlots": 117.4,
+    "distShare": 1.174
+   },
+   {
+    "name": "TRITON",
+    "x": 178,
+    "y": 187,
+    "radius": 3.1,
+    "plots": 29,
+    "edgeMargin": 9,
+    "distPlots": 117.6,
+    "distShare": 1.176
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 53,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 20,
+   "north": 10,
+   "south": 10,
+   "share": 13.8
+  },
+  "startZone": 9144,
+  "startZoneToSpace": 9,
+  "corners": [
+   {
+    "OUTER": 1410,
+    "TNO": 280,
+    "OORT": 66
+   },
+   {
+    "OUTER": 1361,
+    "TNO": 244,
+    "OORT": 66
+   },
+   {
+    "OUTER": 1349,
+    "TNO": 198,
+    "OORT": 66
+   },
+   {
+    "OUTER": 1410,
+    "TNO": 280,
+    "OORT": 66
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Giant",
+  "option": "Small Earth",
+  "W": 200,
+  "H": 200,
+  "plots": 40000,
+  "v1plots": 102400,
+  "shareOfV1": 39.1,
+  "normalMapPlots": 11616,
+  "rings": {
+   "rStart": 0.4535955200000001,
+   "rLand": 0.5135955200000001,
+   "rEarth": 0.5582560000000001,
+   "rOrbit": 0.5782560000000001,
+   "rCis": 0.7408560000000001
+  },
+  "ringsPlots": {
+   "rStart": 45.36,
+   "rLand": 51.36,
+   "rEarth": 55.83,
+   "rOrbit": 57.83,
+   "rCis": 74.09
+  },
+  "kinds": {
+   "OORT": 264,
+   "TNO": 1002,
+   "OUTER": 5530,
+   "BELT": 2628,
+   "INNER": 10892,
+   "BODY": 1373,
+   "NEA": 1200,
+   "CIS": 6619,
+   "ORBIT": 696,
+   "RIM": 1508,
+   "EARTH": 8288
+  },
+  "earthDisc": 9796,
+  "earthDiscVsNormal": 84.3,
+  "touching": [
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 142,
+    "y": 150,
+    "radius": 6.38,
+    "plots": 129,
+    "edgeMargin": 43,
+    "distPlots": 66.0,
+    "distShare": 0.66
+   },
+   {
+    "name": "SUN",
+    "x": 18,
+    "y": 70,
+    "radius": 8.53,
+    "plots": 225,
+    "edgeMargin": 10,
+    "distPlots": 86.7,
+    "distShare": 0.867
+   },
+   {
+    "name": "MERCURY",
+    "x": 14,
+    "y": 112,
+    "radius": 3.81,
+    "plots": 45,
+    "edgeMargin": 11,
+    "distPlots": 86.4,
+    "distShare": 0.864
+   },
+   {
+    "name": "VENUS",
+    "x": 70,
+    "y": 18,
+    "radius": 5.5,
+    "plots": 97,
+    "edgeMargin": 13,
+    "distPlots": 86.7,
+    "distShare": 0.867
+   },
+   {
+    "name": "MARS",
+    "x": 183,
+    "y": 122,
+    "radius": 6.72,
+    "plots": 145,
+    "edgeMargin": 10,
+    "distPlots": 86.5,
+    "distShare": 0.865
+   },
+   {
+    "name": "JUPITER",
+    "x": 17,
+    "y": 182,
+    "radius": 7.62,
+    "plots": 185,
+    "edgeMargin": 10,
+    "distPlots": 116.7,
+    "distShare": 1.167
+   },
+   {
+    "name": "IO",
+    "x": 27,
+    "y": 187,
+    "radius": 2.03,
+    "plots": 13,
+    "edgeMargin": 10,
+    "distPlots": 113.6,
+    "distShare": 1.136
+   },
+   {
+    "name": "EUROPA",
+    "x": 12,
+    "y": 172,
+    "radius": 2.03,
+    "plots": 13,
+    "edgeMargin": 10,
+    "distPlots": 113.6,
+    "distShare": 1.136
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 22,
+    "y": 193,
+    "radius": 3.1,
+    "plots": 29,
+    "edgeMargin": 3,
+    "distPlots": 121.4,
+    "distShare": 1.214
+   },
+   {
+    "name": "CALLISTO",
+    "x": 6,
+    "y": 177,
+    "radius": 3.1,
+    "plots": 29,
+    "edgeMargin": 3,
+    "distPlots": 121.4,
+    "distShare": 1.214
+   },
+   {
+    "name": "SATURN",
+    "x": 186,
+    "y": 20,
+    "radius": 6.6,
+    "plots": 137,
+    "edgeMargin": 7,
+    "distPlots": 117.5,
+    "distShare": 1.175
+   },
+   {
+    "name": "TITAN",
+    "x": 176,
+    "y": 10,
+    "radius": 4.36,
+    "plots": 61,
+    "edgeMargin": 6,
+    "distPlots": 117.7,
+    "distShare": 1.177
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 186,
+    "y": 31,
+    "radius": 2.03,
+    "plots": 13,
+    "edgeMargin": 11,
+    "distPlots": 110.3,
+    "distShare": 1.103
+   },
+   {
+    "name": "URANUS",
+    "x": 19,
+    "y": 14,
+    "radius": 5.5,
+    "plots": 97,
+    "edgeMargin": 9,
+    "distPlots": 117.4,
+    "distShare": 1.174
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 11,
+    "y": 22,
+    "radius": 3.1,
+    "plots": 29,
+    "edgeMargin": 8,
+    "distPlots": 117.6,
+    "distShare": 1.176
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 185,
+    "y": 180,
+    "radius": 5.5,
+    "plots": 97,
+    "edgeMargin": 9,
+    "distPlots": 117.4,
+    "distShare": 1.174
+   },
+   {
+    "name": "TRITON",
+    "x": 178,
+    "y": 187,
+    "radius": 3.1,
+    "plots": 29,
+    "edgeMargin": 9,
+    "distPlots": 117.6,
+    "distShare": 1.176
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 53,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 20,
+   "north": 10,
+   "south": 10,
+   "share": 13.8
+  },
+  "startZone": 6456,
+  "startZoneToSpace": 8,
+  "corners": [
+   {
+    "OUTER": 1410,
+    "TNO": 280,
+    "OORT": 66
+   },
+   {
+    "OUTER": 1361,
+    "TNO": 244,
+    "OORT": 66
+   },
+   {
+    "OUTER": 1349,
+    "TNO": 198,
+    "OORT": 66
+   },
+   {
+    "OUTER": 1410,
+    "TNO": 280,
+    "OORT": 66
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Gigantic",
+  "option": "Standard Earth",
+  "W": 216,
+  "H": 216,
+  "plots": 46656,
+  "v1plots": 123904,
+  "shareOfV1": 37.7,
+  "normalMapPlots": 13824,
+  "rings": {
+   "rStart": 0.5078115555555556,
+   "rLand": 0.5633671111111112,
+   "rEarth": 0.6123555555555555,
+   "rOrbit": 0.6323555555555556,
+   "rCis": 0.7923629629629629
+  },
+  "ringsPlots": {
+   "rStart": 54.84,
+   "rLand": 60.84,
+   "rEarth": 66.13,
+   "rOrbit": 68.29,
+   "rCis": 85.58
+  },
+  "kinds": {
+   "OORT": 312,
+   "TNO": 1199,
+   "OUTER": 6433,
+   "BELT": 3078,
+   "INNER": 9817,
+   "BODY": 1581,
+   "NEA": 1369,
+   "CIS": 8219,
+   "ORBIT": 908,
+   "RIM": 2104,
+   "EARTH": 11636
+  },
+  "earthDisc": 13740,
+  "earthDiscVsNormal": 99.4,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 155,
+    "y": 168,
+    "radius": 6.89,
+    "plots": 145,
+    "edgeMargin": 41,
+    "distPlots": 76.9,
+    "distShare": 0.712
+   },
+   {
+    "name": "SUN",
+    "x": 17,
+    "y": 74,
+    "radius": 9.21,
+    "plots": 261,
+    "edgeMargin": 8,
+    "distPlots": 96.5,
+    "distShare": 0.894
+   },
+   {
+    "name": "MERCURY",
+    "x": 12,
+    "y": 121,
+    "radius": 4.11,
+    "plots": 49,
+    "edgeMargin": 8,
+    "distPlots": 96.4,
+    "distShare": 0.893
+   },
+   {
+    "name": "VENUS",
+    "x": 75,
+    "y": 17,
+    "radius": 5.94,
+    "plots": 109,
+    "edgeMargin": 12,
+    "distPlots": 96.2,
+    "distShare": 0.89
+   },
+   {
+    "name": "MARS",
+    "x": 201,
+    "y": 132,
+    "radius": 7.26,
+    "plots": 169,
+    "edgeMargin": 7,
+    "distPlots": 96.7,
+    "distShare": 0.895
+   },
+   {
+    "name": "JUPITER",
+    "x": 18,
+    "y": 197,
+    "radius": 8.23,
+    "plots": 213,
+    "edgeMargin": 10,
+    "distPlots": 126.6,
+    "distShare": 1.172
+   },
+   {
+    "name": "IO",
+    "x": 29,
+    "y": 202,
+    "radius": 2.19,
+    "plots": 13,
+    "edgeMargin": 11,
+    "distPlots": 122.9,
+    "distShare": 1.138
+   },
+   {
+    "name": "EUROPA",
+    "x": 13,
+    "y": 186,
+    "radius": 2.19,
+    "plots": 13,
+    "edgeMargin": 11,
+    "distPlots": 122.9,
+    "distShare": 1.138
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 24,
+    "y": 209,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 3,
+    "distPlots": 131.4,
+    "distShare": 1.217
+   },
+   {
+    "name": "CALLISTO",
+    "x": 6,
+    "y": 191,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 3,
+    "distPlots": 131.4,
+    "distShare": 1.217
+   },
+   {
+    "name": "SATURN",
+    "x": 201,
+    "y": 22,
+    "radius": 7.13,
+    "plots": 161,
+    "edgeMargin": 7,
+    "distPlots": 126.7,
+    "distShare": 1.173
+   },
+   {
+    "name": "TITAN",
+    "x": 190,
+    "y": 11,
+    "radius": 4.71,
+    "plots": 69,
+    "edgeMargin": 7,
+    "distPlots": 127.0,
+    "distShare": 1.176
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 201,
+    "y": 34,
+    "radius": 2.19,
+    "plots": 13,
+    "edgeMargin": 12,
+    "distPlots": 118.9,
+    "distShare": 1.101
+   },
+   {
+    "name": "URANUS",
+    "x": 21,
+    "y": 15,
+    "radius": 5.94,
+    "plots": 109,
+    "edgeMargin": 10,
+    "distPlots": 126.6,
+    "distShare": 1.173
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 12,
+    "y": 24,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 9,
+    "distPlots": 126.9,
+    "distShare": 1.175
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 200,
+    "y": 194,
+    "radius": 5.94,
+    "plots": 109,
+    "edgeMargin": 10,
+    "distPlots": 126.6,
+    "distShare": 1.173
+   },
+   {
+    "name": "TRITON",
+    "x": 192,
+    "y": 202,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 10,
+    "distPlots": 126.8,
+    "distShare": 1.174
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 61,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 22,
+   "north": 11,
+   "south": 11,
+   "share": 13.0
+  },
+  "startZone": 9460,
+  "startZoneToSpace": 9,
+  "corners": [
+   {
+    "OUTER": 1641,
+    "TNO": 333,
+    "OORT": 78
+   },
+   {
+    "OUTER": 1574,
+    "TNO": 303,
+    "OORT": 78
+   },
+   {
+    "OUTER": 1577,
+    "TNO": 230,
+    "OORT": 78
+   },
+   {
+    "OUTER": 1641,
+    "TNO": 333,
+    "OORT": 78
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Gigantic",
+  "option": "Large Earth",
+  "W": 216,
+  "H": 216,
+  "plots": 46656,
+  "v1plots": 123904,
+  "shareOfV1": 37.7,
+  "normalMapPlots": 13824,
+  "rings": {
+   "rStart": 0.5489631555555554,
+   "rLand": 0.604518711111111,
+   "rEarth": 0.6570855555555555,
+   "rOrbit": 0.6770855555555555,
+   "rCis": 0.8179529629629629
+  },
+  "ringsPlots": {
+   "rStart": 59.29,
+   "rLand": 65.29,
+   "rEarth": 70.97,
+   "rOrbit": 73.13,
+   "rCis": 88.34
+  },
+  "kinds": {
+   "OORT": 312,
+   "TNO": 1199,
+   "OUTER": 6433,
+   "BELT": 3075,
+   "INNER": 8334,
+   "BODY": 1477,
+   "NEA": 1439,
+   "CIS": 7579,
+   "ORBIT": 968,
+   "RIM": 2448,
+   "EARTH": 13392
+  },
+  "earthDisc": 15840,
+  "earthDiscVsNormal": 114.6,
+  "touching": [
+   "BELT-BODY",
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-NEA",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 161,
+    "y": 168,
+    "radius": 5.86,
+    "plots": 109,
+    "edgeMargin": 42,
+    "distPlots": 80.8,
+    "distShare": 0.748
+   },
+   {
+    "name": "SUN",
+    "x": 15,
+    "y": 74,
+    "radius": 7.83,
+    "plots": 193,
+    "edgeMargin": 8,
+    "distPlots": 98.4,
+    "distShare": 0.911
+   },
+   {
+    "name": "MERCURY",
+    "x": 11,
+    "y": 121,
+    "radius": 4.11,
+    "plots": 49,
+    "edgeMargin": 7,
+    "distPlots": 97.4,
+    "distShare": 0.902
+   },
+   {
+    "name": "VENUS",
+    "x": 74,
+    "y": 16,
+    "radius": 5.94,
+    "plots": 109,
+    "edgeMargin": 11,
+    "distPlots": 97.4,
+    "distShare": 0.902
+   },
+   {
+    "name": "MARS",
+    "x": 202,
+    "y": 133,
+    "radius": 7.26,
+    "plots": 169,
+    "edgeMargin": 6,
+    "distPlots": 97.9,
+    "distShare": 0.906
+   },
+   {
+    "name": "JUPITER",
+    "x": 18,
+    "y": 197,
+    "radius": 8.23,
+    "plots": 213,
+    "edgeMargin": 10,
+    "distPlots": 126.6,
+    "distShare": 1.172
+   },
+   {
+    "name": "IO",
+    "x": 29,
+    "y": 202,
+    "radius": 2.19,
+    "plots": 13,
+    "edgeMargin": 11,
+    "distPlots": 122.9,
+    "distShare": 1.138
+   },
+   {
+    "name": "EUROPA",
+    "x": 13,
+    "y": 186,
+    "radius": 2.19,
+    "plots": 13,
+    "edgeMargin": 11,
+    "distPlots": 122.9,
+    "distShare": 1.138
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 24,
+    "y": 209,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 3,
+    "distPlots": 131.4,
+    "distShare": 1.217
+   },
+   {
+    "name": "CALLISTO",
+    "x": 6,
+    "y": 191,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 3,
+    "distPlots": 131.4,
+    "distShare": 1.217
+   },
+   {
+    "name": "SATURN",
+    "x": 201,
+    "y": 22,
+    "radius": 7.13,
+    "plots": 161,
+    "edgeMargin": 7,
+    "distPlots": 126.7,
+    "distShare": 1.173
+   },
+   {
+    "name": "TITAN",
+    "x": 190,
+    "y": 11,
+    "radius": 4.71,
+    "plots": 69,
+    "edgeMargin": 7,
+    "distPlots": 127.0,
+    "distShare": 1.176
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 201,
+    "y": 34,
+    "radius": 2.19,
+    "plots": 13,
+    "edgeMargin": 12,
+    "distPlots": 118.9,
+    "distShare": 1.101
+   },
+   {
+    "name": "URANUS",
+    "x": 21,
+    "y": 15,
+    "radius": 5.94,
+    "plots": 109,
+    "edgeMargin": 10,
+    "distPlots": 126.6,
+    "distShare": 1.173
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 12,
+    "y": 24,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 9,
+    "distPlots": 126.9,
+    "distShare": 1.175
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 200,
+    "y": 194,
+    "radius": 5.94,
+    "plots": 109,
+    "edgeMargin": 10,
+    "distPlots": 126.6,
+    "distShare": 1.173
+   },
+   {
+    "name": "TRITON",
+    "x": 192,
+    "y": 202,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 10,
+    "distPlots": 126.8,
+    "distShare": 1.174
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 61,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 22,
+   "north": 11,
+   "south": 11,
+   "share": 13.0
+  },
+  "startZone": 11032,
+  "startZoneToSpace": 9,
+  "corners": [
+   {
+    "OUTER": 1641,
+    "TNO": 333,
+    "OORT": 78
+   },
+   {
+    "OUTER": 1574,
+    "TNO": 303,
+    "OORT": 78
+   },
+   {
+    "OUTER": 1577,
+    "TNO": 230,
+    "OORT": 78
+   },
+   {
+    "OUTER": 1641,
+    "TNO": 333,
+    "OORT": 78
+   }
+  ],
+  "fails": []
+ },
+ {
+  "size": "Gigantic",
+  "option": "Small Earth",
+  "W": 216,
+  "H": 216,
+  "plots": 46656,
+  "v1plots": 123904,
+  "shareOfV1": 37.7,
+  "normalMapPlots": 13824,
+  "rings": {
+   "rStart": 0.46274218666666667,
+   "rLand": 0.5182977422222222,
+   "rEarth": 0.5633671111111112,
+   "rOrbit": 0.5833671111111112,
+   "rCis": 0.7433745185185185
+  },
+  "ringsPlots": {
+   "rStart": 49.98,
+   "rLand": 55.98,
+   "rEarth": 60.84,
+   "rOrbit": 63.0,
+   "rCis": 80.28
+  },
+  "kinds": {
+   "OORT": 312,
+   "TNO": 1199,
+   "OUTER": 6433,
+   "BELT": 3080,
+   "INNER": 12656,
+   "BODY": 1581,
+   "NEA": 1312,
+   "CIS": 7591,
+   "ORBIT": 856,
+   "RIM": 1788,
+   "EARTH": 9848
+  },
+  "earthDisc": 11636,
+  "earthDiscVsNormal": 84.2,
+  "touching": [
+   "BELT-INNER",
+   "BELT-OUTER",
+   "BODY-CIS",
+   "BODY-INNER",
+   "BODY-OUTER",
+   "CIS-NEA",
+   "CIS-ORBIT",
+   "EARTH-RIM",
+   "INNER-NEA",
+   "OORT-TNO",
+   "ORBIT-RIM",
+   "OUTER-TNO"
+  ],
+  "bodies": [
+   {
+    "name": "MOON",
+    "x": 154,
+    "y": 162,
+    "radius": 6.89,
+    "plots": 145,
+    "edgeMargin": 47,
+    "distPlots": 71.6,
+    "distShare": 0.663
+   },
+   {
+    "name": "SUN",
+    "x": 19,
+    "y": 75,
+    "radius": 9.21,
+    "plots": 261,
+    "edgeMargin": 10,
+    "distPlots": 94.3,
+    "distShare": 0.873
+   },
+   {
+    "name": "MERCURY",
+    "x": 15,
+    "y": 121,
+    "radius": 4.11,
+    "plots": 49,
+    "edgeMargin": 11,
+    "distPlots": 93.5,
+    "distShare": 0.866
+   },
+   {
+    "name": "VENUS",
+    "x": 75,
+    "y": 19,
+    "radius": 5.94,
+    "plots": 109,
+    "edgeMargin": 14,
+    "distPlots": 94.3,
+    "distShare": 0.873
+   },
+   {
+    "name": "MARS",
+    "x": 198,
+    "y": 132,
+    "radius": 7.26,
+    "plots": 169,
+    "edgeMargin": 10,
+    "distPlots": 93.8,
+    "distShare": 0.868
+   },
+   {
+    "name": "JUPITER",
+    "x": 18,
+    "y": 197,
+    "radius": 8.23,
+    "plots": 213,
+    "edgeMargin": 10,
+    "distPlots": 126.6,
+    "distShare": 1.172
+   },
+   {
+    "name": "IO",
+    "x": 29,
+    "y": 202,
+    "radius": 2.19,
+    "plots": 13,
+    "edgeMargin": 11,
+    "distPlots": 122.9,
+    "distShare": 1.138
+   },
+   {
+    "name": "EUROPA",
+    "x": 13,
+    "y": 186,
+    "radius": 2.19,
+    "plots": 13,
+    "edgeMargin": 11,
+    "distPlots": 122.9,
+    "distShare": 1.138
+   },
+   {
+    "name": "GANYMEDE",
+    "x": 24,
+    "y": 209,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 3,
+    "distPlots": 131.4,
+    "distShare": 1.217
+   },
+   {
+    "name": "CALLISTO",
+    "x": 6,
+    "y": 191,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 3,
+    "distPlots": 131.4,
+    "distShare": 1.217
+   },
+   {
+    "name": "SATURN",
+    "x": 201,
+    "y": 22,
+    "radius": 7.13,
+    "plots": 161,
+    "edgeMargin": 7,
+    "distPlots": 126.7,
+    "distShare": 1.173
+   },
+   {
+    "name": "TITAN",
+    "x": 190,
+    "y": 11,
+    "radius": 4.71,
+    "plots": 69,
+    "edgeMargin": 7,
+    "distPlots": 127.0,
+    "distShare": 1.176
+   },
+   {
+    "name": "ENCELADUS",
+    "x": 201,
+    "y": 34,
+    "radius": 2.19,
+    "plots": 13,
+    "edgeMargin": 12,
+    "distPlots": 118.9,
+    "distShare": 1.101
+   },
+   {
+    "name": "URANUS",
+    "x": 21,
+    "y": 15,
+    "radius": 5.94,
+    "plots": 109,
+    "edgeMargin": 10,
+    "distPlots": 126.6,
+    "distShare": 1.173
+   },
+   {
+    "name": "UMBRIEL",
+    "x": 12,
+    "y": 24,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 9,
+    "distPlots": 126.9,
+    "distShare": 1.175
+   },
+   {
+    "name": "NEPTUNE",
+    "x": 200,
+    "y": 194,
+    "radius": 5.94,
+    "plots": 109,
+    "edgeMargin": 10,
+    "distPlots": 126.6,
+    "distShare": 1.173
+   },
+   {
+    "name": "TRITON",
+    "x": 192,
+    "y": 202,
+    "radius": 3.35,
+    "plots": 37,
+    "edgeMargin": 10,
+    "distPlots": 126.8,
+    "distShare": 1.174
+   }
+  ],
+  "closestBodies": "JUPITER-IO: 1 free plot(s) between",
+  "titanHoldsCityRadius1": true,
+  "titanHoldsCityRadius2": true,
+  "titanHoldsCityRadius3": true,
+  "methaneSeas": 3,
+  "titanWorkedByCentreCity": 3,
+  "rings_": {
+   "JUPITER": {
+    "ring": 0,
+    "smallMoons": 4
+   },
+   "SATURN": {
+    "ring": 61,
+    "smallMoons": 3
+   },
+   "URANUS": {
+    "ring": 45,
+    "smallMoons": 3
+   },
+   "NEPTUNE": {
+    "ring": 0,
+    "smallMoons": 2
+   }
+  },
+  "marsIce": {
+   "plots": 22,
+   "north": 11,
+   "south": 11,
+   "share": 13.0
+  },
+  "startZone": 7860,
+  "startZoneToSpace": 8,
+  "corners": [
+   {
+    "OUTER": 1641,
+    "TNO": 333,
+    "OORT": 78
+   },
+   {
+    "OUTER": 1574,
+    "TNO": 303,
+    "OORT": 78
+   },
+   {
+    "OUTER": 1577,
+    "TNO": 230,
+    "OORT": 78
+   },
+   {
+    "OUTER": 1641,
+    "TNO": 333,
+    "OORT": 78
+   }
+  ],
+  "fails": []
+ }
+]

@@ -1,0 +1,14 @@
+===== TU
+-- gen rc=0
+     tech PEDAGOGY                 pedia 157 w, quote  58 ch, strat 21 w
+     tech BIG_SCIENCE              pedia 161 w, quote 107 ch, strat 23 w
+     tech OPEN_KNOWLEDGE           pedia 167 w, quote 179 ch, strat 31 w
+   written: buildings XML, game text, techs_TU.tsv, art_TU.tsv, rehome_TU.tsv, gp_names_TU.tsv, hints_TU.json
+-- verify rc=0
+   verify_tu: 10 technologies, 19 buildings (ordinary 12, World Wonders 6, National Wonders 1), 97 texts, 36 art rows
+   verify_tu: OK (0 errors)
+-- validate rc=0
+   new buildings: 19 (WW 6, NW 1, regular 12); events: 0; triggers: 0; text keys: 97
+   other staged batches read for cross-batch references: 77 (2803 Types, 6961 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

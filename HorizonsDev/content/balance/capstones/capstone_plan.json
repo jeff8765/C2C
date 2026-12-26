@@ -1,0 +1,554 @@
+[
+ {
+  "type": "BUILDING_HZ_LEGACY_CRADLE",
+  "rel": "Modules/Horizons/Horizons_HL_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_PREHISTORIC",
+  "cost": 100,
+  "v_before": 12.4,
+  "target": 40.7,
+  "v_after": 41.2,
+  "note": "capped at x6; filled +7 spread over YieldChanges[0]/CommerceChanges[1]/CommerceChanges[2]/CommerceChanges[0]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     2
+    ],
+    "new": [
+     14
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     1
+    ],
+    "new": [
+     1,
+     2,
+     8
+    ]
+   },
+   {
+    "tag": "iGlobalHappiness",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LEGACY_TABLETS",
+  "rel": "Modules/Horizons/Horizons_HL_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 336,
+  "v_before": 4.0,
+  "target": 57.15,
+  "v_after": 57.45,
+  "note": "capped at x6; filled +47 spread over YieldChanges[1]/CommerceChanges[1]/CommerceChanges[2]/CommerceChanges[0]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     11,
+     12,
+     24
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 6
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LEGACY_MEGALITHS",
+  "rel": "Modules/Horizons/Horizons_HL_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ANCIENT",
+  "cost": 306,
+  "v_before": 32.35,
+  "target": 42.8,
+  "v_after": 43.95,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 5
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LEGACY_ROME",
+  "rel": "Modules/Horizons/Horizons_HL_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_CLASSICAL",
+  "cost": 560,
+  "v_before": 7.75,
+  "target": 63.58,
+  "v_after": 64.55,
+  "note": "capped at x6; filled +29 spread over YieldChanges[0]/CommerceChanges[1]/CommerceChanges[2]/CommerceChanges[0]",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     2
+    ],
+    "new": [
+     8,
+     12
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     7,
+     7,
+     25
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 1,
+    "new": 6
+   },
+   {
+    "tag": "iWorkerSpeedModifier",
+    "old": 30,
+    "new": 90
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LEGACY_LETTERS",
+  "rel": "Modules/Horizons/Horizons_HL_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_RENAISSANCE",
+  "cost": 1030,
+  "v_before": 18.23,
+  "target": 59.95,
+  "v_after": 60.22,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     13
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 9
+   },
+   {
+    "tag": "iGlobalGreatPeopleRateModifier",
+    "old": 15,
+    "new": 45
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_KUNSTKAMMER",
+  "rel": "Modules/Horizons/Horizons_QC_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_RENAISSANCE",
+  "cost": 990,
+  "v_before": 36.54,
+  "target": 52.56,
+  "v_after": 53.19,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     4
+    ],
+    "new": [
+     0,
+     0,
+     13
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 7
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LEGACY_IRON",
+  "rel": "Modules/Horizons/Horizons_HL_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 1480,
+  "v_before": 12.15,
+  "target": 117.64,
+  "v_after": 118.65,
+  "note": "capped at x6; filled +69 spread over YieldChanges[1]/CommerceChanges[1]/CommerceChanges[2]/CommerceChanges[0]",
+  "edits": [
+   {
+    "tag": "YieldModifiers",
+    "old": [
+     0,
+     10
+    ],
+    "new": [
+     0,
+     30
+    ]
+   },
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     2
+    ],
+    "new": [
+     17,
+     17,
+     29
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 12
+   },
+   {
+    "tag": "YieldChanges",
+    "old": [],
+    "new": [
+     0,
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LEGACY_CANALS",
+  "rel": "Modules/Horizons/Horizons_HL_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INDUSTRIAL",
+  "cost": 1660,
+  "v_before": 37.2,
+  "target": 96.61,
+  "v_after": 97.6,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     6,
+     0,
+     2
+    ],
+    "new": [
+     23,
+     0,
+     8
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 8
+   },
+   {
+    "tag": "iGlobalTradeRoutes",
+    "old": 1,
+    "new": 2
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LEGACY_FLIGHT",
+  "rel": "Modules/Horizons/Horizons_HL_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 3210,
+  "v_before": 22.57,
+  "target": 171.9,
+  "v_after": 172.35,
+  "note": "capped at x6; filled +89 spread over CommerceChanges[2]/CommerceChanges[1]/CommerceChanges[0]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     6
+    ],
+    "new": [
+     29,
+     30,
+     66
+    ]
+   },
+   {
+    "tag": "GlobalCommerceModifiers",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     13
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 12
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LEGACY_COMPUTING",
+  "rel": "Modules/Horizons/Horizons_HL_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_ATOMIC",
+  "cost": 2820,
+  "v_before": 27.92,
+  "target": 190.53,
+  "v_after": 190.82,
+  "note": "capped at x6; filled +72 spread over CommerceChanges[1]/CommerceChanges[2]/CommerceChanges[0]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     5,
+     2
+    ],
+    "new": [
+     24,
+     54,
+     36
+    ]
+   },
+   {
+    "tag": "GlobalCommerceModifiers",
+    "old": [
+     0,
+     4
+    ],
+    "new": [
+     0,
+     14
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 12
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LEGACY_OBSERVATORIES",
+  "rel": "Modules/Horizons/Horizons_HL_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 3850,
+  "v_before": 55.05,
+  "target": 153.18,
+  "v_after": 153.55,
+  "note": "capped at x6; filled +1 spread over CommerceChanges[1]/CommerceChanges[2]/CommerceChanges[0]",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     1,
+     18
+    ]
+   },
+   {
+    "tag": "CommerceModifiers",
+    "old": [
+     0,
+     25
+    ],
+    "new": [
+     0,
+     75
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 12
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_LEGACY_CONSERVATION",
+  "rel": "Modules/Horizons/Horizons_HL_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_INFORMATION",
+  "cost": 3210,
+  "v_before": 89.8,
+  "target": 105.38,
+  "v_after": 130.4,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     3
+    ],
+    "new": [
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "tag": "iGlobalHealth",
+    "old": 2,
+    "new": 3
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_SWARM_FOUNDRY",
+  "rel": "Modules/Horizons/Horizons_DS_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 14410,
+  "v_before": 83.0,
+  "target": 147.59,
+  "v_after": 149.5,
+  "note": "",
+  "edits": [
+   {
+    "tag": "YieldChanges",
+    "old": [
+     0,
+     60
+    ],
+    "new": [
+     0,
+     105
+    ]
+   },
+   {
+    "tag": "iGreatPeopleRateChange",
+    "old": 2,
+    "new": 4
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_GARDEN_INSTITUTE",
+  "rel": "Modules/Horizons/Horizons_DG_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_TRANSHUMAN",
+  "cost": 13310,
+  "v_before": 101.75,
+  "target": 151.97,
+  "v_after": 152.45,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     60,
+     20
+    ],
+    "new": [
+     0,
+     95,
+     32
+    ]
+   },
+   {
+    "tag": "iHealth",
+    "old": 2,
+    "new": 3
+   }
+  ]
+ },
+ {
+  "type": "BUILDING_HZ_VOYAGE_FINALE",
+  "rel": "Modules/Horizons/Horizons_DV_CIV4BuildingInfos.xml",
+  "era": "C2C_ERA_GALACTIC",
+  "cost": 150000,
+  "v_before": 1303.8,
+  "target": 1602.57,
+  "v_after": 1603.0,
+  "note": "",
+  "edits": [
+   {
+    "tag": "CommerceChanges",
+    "old": [
+     0,
+     0,
+     500,
+     0
+    ],
+    "new": [
+     0,
+     0,
+     819,
+     0
+    ]
+   },
+   {
+    "tag": "iGlobalHappiness",
+    "old": 3,
+    "new": 4
+   }
+  ]
+ }
+]

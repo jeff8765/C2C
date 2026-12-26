@@ -1,0 +1,91 @@
+﻿capstone                       B    tech                                     era             own    inv   value  target  ratio  checks
+CAPSTONE_SWORD                 RW   TECH_HZ_GENERAL_STAFF                    INDUSTRIAL     1740   4430    14.7    37.4   0.39  
+      prereq: 2xDRILL_GROUND(475 RW) + 2xKRIEGSSPIEL_ROOM(870 RW)
+      PROPOSE value 37.8 (1.01) GBEC x2.50 | GBEC DRILL_GROUND=0/3 KRIEGSSPIEL_ROOM=0/3 | iExperience=2   [staging\RW\_work\gen_rw.py:532]
+CAPSTONE_POWDER                RP   TECH_HZ_WAR_ROCKETS                      RENAISSANCE    1160   3480     7.3    21.2   0.34  
+      prereq: 2xBORING_MILL(580 RP) + 2xGUNNERY_SCHOOL(580 RP)
+      PROPOSE value 20.9 (0.99) GBEC x3.50 | GBEC GUNNERY_SCHOOL=0/3 | iMilitaryProductionModifier=35   [staging\RP\_work\gen_rp.py:467]
+CAPSTONE_SADDLE                RH   TECH_HZ_VETERINARY_SCHOOLS               RENAISSANCE    1160   3480     7.1    21.2   0.33  
+      prereq: 2xRIDING_ACADEMY(580 RH) + 2xVETERINARY_COLLEGE(580 RH)
+      PROPOSE value 19.1 (0.90) GBEC x3.50 | GBEC VETERINARY_COLLEGE=0/3 |    [staging\RH\_work\gen_rh.py:522]
+CAPSTONE_CROWN                 RC   TECH_HZ_COURT_SOCIETY                    RENAISSANCE    1160   2480     7.2    15.1   0.48  
+      prereq: 2xOFFICE_OF_CEREMONIES(280 RC) + 2xCHAPEL_ROYAL(380 RC)
+      PROPOSE value 14.4 (0.95) GBEC x2.50 | GBEC OFFICE_OF_CEREMONIES=0/0/1 CHAPEL_ROYAL=0/0/3 |    [staging\RC\_work\gen_rc.py:467]
+CAPSTONE_FORUM                 RF   TECH_HZ_MASS_PETITIONS                   RENAISSANCE    1160   3480     7.2    21.2   0.34  
+      prereq: 2xPAMPHLET_PRESS(580 RF) + 2xCAMPAIGN_COMMITTEE_ROOM(580 RF)
+      PROPOSE value 21.6 (1.02) GBEC x2.50 | GBEC PAMPHLET_PRESS=0/0/3 CAMPAIGN_COMMITTEE_ROOM=0/0/3 |    [staging\RF\_work\gen_rf.py:574]
+CAPSTONE_TREK                  RM   TECH_HZ_GUEST_WORK                       ATOMIC         3370   7500    27.0    59.0   0.46  
+      prereq: 2xDIASPORA_MERCHANTS_HALL(380 RM) + 2xREMITTANCE_OFFICE(1685 RM)
+      PROPOSE value 58.2 (0.99) GBEC x3.50 | GBEC FOUNDERS_HEROON=0/0/3 DIASPORA_MERCHANTS_HALL=3 REMITTANCE_OFFICE=4 | CommerceChanges=[3, 0, 2] iHappiness=1 iGreatPeopleRateChange=1   [staging\RM\_work\gen_rm.py:476]
+CAPSTONE_GUILD                 RG   TECH_HZ_SCIENTIFIC_MANAGEMENT            INDUSTRIAL     1740   4640    14.8    39.2   0.38  
+      prereq: 2xMILL_VILLAGE(580 RG) + 2xTIME_STUDY_OFFICE(870 RG)
+      PROPOSE value 41.2 (1.05) GBEC x3.50 | GBEC MILL_VILLAGE=4 TIME_STUDY_OFFICE=0/3 | iGreatPeopleRateChange=1   [staging\RG\_work\gen_rg.py:580]
+CAPSTONE_BAZAAR                RB   TECH_HZ_DEPARTMENT_STORES                INDUSTRIAL     1740   5080    15.0    42.9   0.35  
+      prereq: 3xAGORANOMION(280 RB) + 2xCOURT_OF_PIEPOWDER(380 RB) + 2xBARGAIN_BASEMENT(870 RB)
+      PROPOSE value 43.8 (1.02) GBEC x3.50 | GBEC AGORANOMION=4 COURT_OF_PIEPOWDER=4 | CommerceChanges=[1, 0, 1] iGreatPeopleRateChange=1   [staging\RB\_work\gen_rb.py:440]
+CAPSTONE_COURIER               RU   TECH_HZ_POSTAL_REFORM                    INDUSTRIAL     1740   3260    14.7    27.5   0.53  
+      prereq: 2xCOURIER_HOUSE(380 RU) + 2xLETTER_OFFICE(380 RU)
+      PROPOSE value 29.1 (1.06) GBEC x2.50 | GBEC COURIER_HOUSE=2 LETTER_OFFICE=3 | CommerceChanges=[1, 0, 1] iGreatPeopleRateChange=1   [staging\RU\_work\gen_ru.py:375]
+CAPSTONE_JEWEL                 RJ   TECH_HZ_ROYAL_MANUFACTORIES              RENAISSANCE    1160   2320     7.4    14.2   0.52  
+      prereq: 2xGOLDSMITHS_WORKSHOP(200 RJ) + 2xLAPIDARY_MILL(380 RJ)
+      PROPOSE value 14.6 (1.03) GBEC x1.50 | GBEC GOLDSMITHS_WORKSHOP=0/0/2 LAPIDARY_MILL=0/0/2 |    [staging\RJ\_work\gen_rj.py:457]
+CAPSTONE_KILN                  RK   TECH_HZ_TECHNICAL_CERAMICS               ATOMIC         3370   5266    42.8    41.4   1.03  
+      prereq: 2xDRAGON_KILN(368 RK) + 2xPLATE_GLASS_WORKS(580 RK)
+      within 5 percent
+CAPSTONE_HARBOR                RO   TECH_HZ_ENCLOSED_DOCKS                   RENAISSANCE    1160   2880    18.3    17.6   1.04  coastal
+      prereq: 2xWET_DOCK(580 RO) + 2xHARBOR_MOLE(280 RO)
+      within 5 percent
+CAPSTONE_CRADLE                RD   TECH_HZ_CHILD_PROTECTION                 INDUSTRIAL     1740   4046    34.8    34.2   1.02  
+      prereq: 3xBIRTHING_HOUSE(270 RD) + 2xFOUNDLING_WHEEL(368 RD) + 2xLYING_IN_HOSPITAL(380 RD)
+      within 5 percent
+CAPSTONE_ALMS                  RA   TECH_HZ_WELFARE_STATE                    ATOMIC         3370   7110    56.0    55.9   1.00  
+      prereq: 3xCOMMUNITY_CHEST(280 RA) + 2xFRIENDLY_SOCIETY_HALL(580 RA) + 2xSETTLEMENT_HOUSE(870 RA)
+      within 5 percent
+CAPSTONE_TOMB                  RT   TECH_HZ_GARDEN_CEMETERIES                RENAISSANCE    1160   4320    26.9    26.4   1.02  
+      prereq: 3xNECROPOLIS(280 RT) + 2xRURAL_CEMETERY(580 RT) + 2xWAR_MEMORIAL(580 RT)
+      within 5 percent
+CAPSTONE_FEAST                 RE   TECH_HZ_CARNIVAL_SEASON                  MEDIEVAL        760   2480     7.9    25.0   0.32  
+      prereq: 2xAKITU_HOUSE(200 RE) + 2xTHEORIC_FUND(280 RE) + 2xMASK_MAKERS_GUILD(380 RE)
+      PROPOSE value 25.9 (1.04) GBEC x3.50 | GBEC AKITU_HOUSE=0/0/3 THEORIC_FUND=0/0/4 |    [staging\RE\_work\gen_re.py:416]
+CAPSTONE_TONGUE                RL   TECH_HZ_DECIPHERMENT                     RENAISSANCE    1160   2710     7.2    16.5   0.44  
+      prereq: 2xHALL_OF_GLOSSES(280 RL) + 2xLANGUAGE_ACADEMY(495 RL)
+      PROPOSE value 18.0 (1.09) GBEC x2.50 | GBEC HALL_OF_GLOSSES=0/0/2 LANGUAGE_ACADEMY=0/0/3 |    [staging\RL\_work\gen_rl.py:511]
+CAPSTONE_STREET                RY   TECH_HZ_GARDEN_CITIES                    INDUSTRIAL     1740   5220    15.0    44.1   0.34  
+      prereq: 2xGRAND_BOULEVARD(870 RY) + 2xCOTTAGE_ESTATE(870 RY)
+      PROPOSE value 42.6 (0.97) GBEC x3.50 | GBEC BASTIDE_SQUARE=3 GRAND_BOULEVARD=0/0/3 COTTAGE_ESTATE=0/0/4 |    [staging\RY\_work\gen_ry.py:505]
+CAPSTONE_NET                   RN   TECH_HZ_FISH_HATCHERIES                  INDUSTRIAL     1740   3860    14.4    32.6   0.44  coastal
+      prereq: 3xFISH_SALTING_VATS(200 RN) + 2xHERRING_PACKING_HOUSE(380 RN) + 2xFLAKE_YARD(380 RN)
+      PROPOSE value 32.4 (0.99) GBEC x2.50 | GBEC FISH_SALTING_VATS=2 HERRING_PACKING_HOUSE=0/2 FLAKE_YARD=0/0/3 |    [staging\RN\_work\gen_rn.py:487]
+CAPSTONE_DOME                  RZ   TECH_HZ_ASTROPHOTOGRAPHY                 INDUSTRIAL     1740   2986    15.0    25.2   0.59  
+      prereq: 2xASTRONOMERS_TERRACE(243 RZ) + 2xMURAL_QUADRANT(380 RZ)
+      PROPOSE value 27.0 (1.07) GBEC x1.50 | GBEC ASTRONOMERS_TERRACE=0/2 MURAL_QUADRANT=0/2 | iGreatPeopleRateChange=1   [staging\RZ\_work\gen_rz.py:560]
+CAPSTONE_HELIX                 RX   TECH_HZ_MENDELIAN_INHERITANCE            INDUSTRIAL     1740   5220    15.0    44.1   0.34  
+      prereq: 2xHISTOLOGY_LABORATORY(870 RX) + 2xPLANT_BREEDING_STATION(870 RX)
+      PROPOSE value 45.0 (1.02) GBEC x3.50 | GBEC HISTOLOGY_LABORATORY=0/3 PLANT_BREEDING_STATION=0/4 | iGreatPeopleRateChange=1   [staging\RX\_work\gen_rx.py:486]
+CAPSTONE_GEAR                  RR   TECH_HZ_FEEDBACK_CONTROL                 INDUSTRIAL     1740   3060    15.0    25.8   0.58  
+      prereq: 2xAUTOMATON_WORKSHOP(280 RR) + 2xDEVICE_MAKERS_WORKSHOP(380 RR)
+      PROPOSE value 27.0 (1.04) GBEC x1.50 | GBEC AUTOMATON_WORKSHOP=0/2 DEVICE_MAKERS_WORKSHOP=0/2 | iGreatPeopleRateChange=1   [staging\RR\_work\gen_rr.py:498]
+CAPSTONE_SCREEN                RV   TECH_HZ_DOCUMENTARY_FILM                 INDUSTRIAL     1740   4470    14.7    37.7   0.39  
+      prereq: 2xLANTERN_THEATRE(495 RV) + 2xNEWSREEL_THEATRE(870 RV)
+      PROPOSE value 37.5 (0.99) GBEC x4.50 | GBEC LANTERN_THEATRE=0/0/3 NEWSREEL_THEATRE=0/0/5 | CommerceChanges=[0, 0, 7, 2] iGreatPeopleRateChange=1   [staging\RV\_work\gen_rv.py:453]
+CAPSTONE_QUEST                 RQ   TECH_HZ_POLAR_EXPLORATION                INDUSTRIAL     1740   5220    15.0    44.1   0.34  
+      prereq: 2xPOLAR_INSTITUTE(870 RQ) + 2xHYPERBARIC_CHAMBER(870 RQ)
+      PROPOSE value 45.0 (1.02) GBEC x3.50 | GBEC POLAR_INSTITUTE=0/3 HYPERBARIC_CHAMBER=0/4 | iGreatPeopleRateChange=1   [staging\RQ\_work\gen_rq.py:435]
+CAPSTONE_BEACON                LB   TECH_HZ_ARC_LIGHTING                     INDUSTRIAL     1740   6380    15.2    53.9   0.28  coastal
+      prereq: 3xSTREET_LANTERNS(580 LB) + 2xLIGHTHOUSE_DEPOT(580 LB) + 2xARC_LIGHT_STATION(870 LB)
+      PROPOSE value 53.6 (0.99) GBEC x3.50 | GBEC STREET_LANTERNS=3 LIGHTHOUSE_DEPOT=4 ARC_LIGHT_STATION=4 | CommerceChanges=[1]   [staging\LB\_work\gen_lb.py:460]
+CAPSTONE_FROST                 LF   TECH_HZ_GAS_LIQUEFACTION                 INDUSTRIAL     1740   6765    14.4    57.1   0.25  
+      prereq: 3xSORBET_HOUSE(515 LF) + 2xICE_WAREHOUSE(870 LF) + 2xAIR_SEPARATION_PLANT(870 LF)
+      PROPOSE value 57.6 (1.01) GBEC x3.50 | GBEC SORBET_HOUSE=0/0/4 ICE_WAREHOUSE=4 AIR_SEPARATION_PLANT=0/4 |    [staging\LF\_work\gen_lf.py:434]
+CAPSTONE_QUANTUM               LQ   TECH_HZ_FIELD_THEORY                     INDUSTRIAL     1740   4430    15.1    37.4   0.40  
+      prereq: 2xBAROMETER_MAKER(475 LQ) + 2xSPARK_GAP_LABORATORY(870 LQ)
+      PROPOSE value 38.1 (1.02) GBEC x2.50 | GBEC BAROMETER_MAKER=0/3 SPARK_GAP_LABORATORY=0/3 | YieldChanges=[0, 1] CommerceChanges=[0, 1]   [staging\LQ\_work\gen_lq.py:470]
+CAPSTONE_LEDGER                LE   TECH_HZ_NATIONAL_ACCOUNTS                ATOMIC         3370   6100    27.6    47.9   0.58  
+      prereq: 2xSTATISTICAL_TABLE_OFFICE(495 LE) + 2xFACULTY_OF_ECONOMICS(870 LE)
+      PROPOSE value 49.2 (1.03) GBEC x1.50 | GBEC STATISTICAL_TABLE_OFFICE=2/2 FACULTY_OF_ECONOMICS=0/1 NATIONAL_ACCOUNTS_BUREAU=2/2 |    [staging\LE\_work\gen_le.py:491]
+CAPSTONE_MIRROR                LM   TECH_HZ_PHYSICAL_CULTURE                 INDUSTRIAL     1740   5080    14.4    42.9   0.34  
+      prereq: 3xPALAESTRA(280 LM) + 2xBARBERS_BATHHOUSE(380 LM) + 2xGYMNASTICS_HALL(870 LM)
+      PROPOSE value 43.2 (1.01) GBEC x2.50 | GBEC PALAESTRA=0/3 BARBERS_BATHHOUSE=3 GYMNASTICS_HALL=0/0/3 |    [staging\LM\_work\gen_lm.py:440]
+CAPSTONE_FATHOM                LA   TECH_HZ_SUBMARINE_CABLES                 INDUSTRIAL     1740   5220    14.8    44.1   0.33  coastal
+      prereq: 2xCABLE_STATION(870 LA) + 2xRECOMPRESSION_CHAMBER(870 LA)
+      PROPOSE value 43.4 (0.98) GBEC x3.50 | GBEC CABLE_STATION=3 RECOMPRESSION_CHAMBER=0/4 | CommerceChanges=[2, 3] iForeignTradeRouteModifier=10   [staging\LA\_work\gen_la.py:407]

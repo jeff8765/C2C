@@ -1,0 +1,37 @@
+﻿=== C2C_Sol_patched.py scale x1 ===
+embedded interpreter: Python 2.4.1 (#65, Mar 30 2005, 09:13:57) [MSC v.1310 32 bit (Intel)]
+PyRun_SimpleString returned 0 after 8 s
+  py2.4 host exit code: 0
+  py3 exit code: 0
+=== C2C_Sol_original.py scale x1 ===
+embedded interpreter: Python 2.4.1 (#65, Mar 30 2005, 09:13:57) [MSC v.1310 32 bit (Intel)]
+PyRun_SimpleString returned 0 after 8 s
+  py2.4 host exit code: 0
+  py3 exit code: 0
+=== C2C_Sol_patched.py scale x4 ===
+embedded interpreter: Python 2.4.1 (#65, Mar 30 2005, 09:13:57) [MSC v.1310 32 bit (Intel)]
+PyRun_SimpleString returned 0 after 90 s
+  py2.4 host exit code: 0
+  py3 exit code: 0
+=== C2C_Sol_original.py scale x4 ===
+embedded interpreter: Python 2.4.1 (#65, Mar 30 2005, 09:13:57) [MSC v.1310 32 bit (Intel)]
+PyRun_SimpleString returned 0 after 95 s
+  py2.4 host exit code: 0
+  py3 exit code: 0
+=== C2C_Sol_patched_plus_initfractal.py scale x1 ===
+embedded interpreter: Python 2.4.1 (#65, Mar 30 2005, 09:13:57) [MSC v.1310 32 bit (Intel)]
+PyRun_SimpleString returned 0 after 7 s
+  py2.4 host exit code: 0
+  py3 exit code: 0
+=== comparison ===
+patched   x1: interpreter 2.4.1 | ALL DONE | maps=24 checksums=24 | identical to py3 except version line: True | exceptions: none
+            under 2.4, min plots over the 24 maps: URANUS=2, UMBRIEL=1, NEPTUNE=2, TRITON=1 | initFractal() called before generatePlotTypes: ['0']
+patched   x4: interpreter 2.4.1 | ALL DONE | maps=24 checksums=24 | identical to py3 except version line: True | exceptions: none
+            under 2.4, min plots over the 24 maps: URANUS=12, UMBRIEL=4, NEPTUNE=13, TRITON=2 | initFractal() called before generatePlotTypes: ['0']
+original  x1: interpreter 2.4.1 | ALL DONE | maps=24 checksums=24 | identical to py3 except version line: True | exceptions: none
+            under 2.4, min plots over the 24 maps: URANUS=0, UMBRIEL=0, NEPTUNE=0, TRITON=0 | initFractal() called before generatePlotTypes: ['0']
+original  x4: interpreter 2.4.1 | ALL DONE | maps=24 checksums=24 | identical to py3 except version line: True | exceptions: none
+            under 2.4, min plots over the 24 maps: URANUS=0, UMBRIEL=0, NEPTUNE=0, TRITON=0 | initFractal() called before generatePlotTypes: ['0']
+patchedplusinit x1: interpreter 2.4.1 | ALL DONE | maps=24 checksums=24 | identical to py3 except version line: True | exceptions: none
+            under 2.4, min plots over the 24 maps: URANUS=2, UMBRIEL=1, NEPTUNE=2, TRITON=1 | initFractal() called before generatePlotTypes: ['1']
+OVERALL: Python 2.4.1 and Python 3 agree on every map

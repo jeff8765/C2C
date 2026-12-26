@@ -1,0 +1,15 @@
+$ python tools\test_stage.py status
+(exit 0)
+batches: KA KB KT KS KE KP KX
+state: complete
+files created: 228 (still present: 228)
+changed: Assets\Config\init.xml (as installed)
+changed: Assets\CvGameCoreDLL.dll (as installed)
+changed: Assets\CvGameCoreDLL.pdb (as installed)
+changed: Assets\Python\EntryPoints\CvRandomEventInterface.py (as installed)
+changed: Assets\XML\Schema\C2C_CIV4UnitSchema.xml (as installed)
+changed: Assets\XML\Technologies\CIV4TechInfos.xml (as installed)
+changed: Assets\XML\Technologies\CIV4TechInfos.xml.pre-horizons.bak (as installed)
+tech unit (weave output C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r12\weave\out):
+  installed: 944 core technologies + 540 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+engine unit: rebuilt15-rc1 in use (sha1 0c6dca52a0e0); the stage asked for rebuilt15-rc1; before the stage: rebuilt14

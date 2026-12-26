@@ -1,0 +1,787 @@
+PASS A: activated
+PASS A: safety net at activation - Shelf Plain without a stored baseline became Plains (decision 27)
+PASS A: strings moved into the record and cleared
+PASS A: World tab and Book source registered
+PASS A: safety net at load - a Shelf Plain made after activation became Plains (decision 27)
+PASS A: map = the rules' state after T1, except city / held / foreign plots
+PASS A: map = the rules' state after T2, except city / held / foreign plots
+PASS A: T2 relapse - land froze again after T1
+PASS A: map = the rules' state after T3, except city / held / foreign plots
+PASS A: a razed city's doorstep rejoins at the next pulse
+PASS A: map = the rules' state after T4, except city / held / foreign plots
+PASS A: map = the rules' state after T5, except city / held / foreign plots
+PASS A: map = the rules' state after T5, except city / held / foreign plots
+PASS A: map = the rules' state after L1, except city / held / foreign plots
+PASS A: dials 0 after L1 = the baseline (Holocene) map
+PASS A: map = the rules' state after L2, except city / held / foreign plots
+PASS A: map = the rules' state after ~W_THERA, except city / held / foreign plots
+PASS A: map = the rules' state after L3, except city / held / foreign plots
+PASS A: map = the rules' state after ~L3, except city / held / foreign plots
+PASS A: map = the rules' state after L4, except city / held / foreign plots
+PASS A: map = the rules' state after L5, except city / held / foreign plots
+PASS A: map = the rules' state after L6, except city / held / foreign plots
+PASS A: map = the rules' state after ~W_SAMALAS, except city / held / foreign plots
+PASS A: map = the rules' state after L7, except city / held / foreign plots
+PASS A: map = the rules' state after L7D, except city / held / foreign plots
+PASS A: map = the rules' state after ~W_TAMBORA, except city / held / foreign plots
+PASS A: map = the rules' state after L8, except city / held / foreign plots
+PASS A: dials 0 after L8 = the baseline (Holocene) map
+PASS A: no plot beside a city ever turned to water (decision 21)
+PASS A: a stored shelf plot the normaliser made grassland never drowned and was left alone (decision 27)
+PASS A: a city beside the shelf (plot 6381): its eight neighbours stay land
+PASS A: ... and its shelf neighbours end as Plains
+PASS A: a city beside the shelf (plot 8004): its eight neighbours stay land
+PASS A: ... and its shelf neighbours end as Plains
+PASS A: no Shelf Plain left after T5
+PASS A: the kept Plains are the new baseline
+PASS A: a city founded in the middle of T3's pulse holds its doorstep
+PASS A: no pluvial / green lake is made beside a city
+PASS A: ICE_AGE marker in every city
+PASS A: no ship left on sea ice
+PASS A: a stack moved off sea ice - every member moved itself, ONCE, to one plot, in one group (bench A2 Q3; patch 13.1 follow-up: a refuge the running pulse will not ice)
+PASS A: the calendar ran out (queue empty, no pulse)
+PASS A: decision 30 - city X1 on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS A: decision 30 - city X2b on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS A: decision 30 - city X4 on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS A: decision 30 - X4 was founded inside T4's pulse, before its bridge drowned
+PASS A: decision 30 - two cities on one island share one causeway
+PASS A: decision 30 - a razed city's causeway is released (no other city needs it): its island ends alone
+PASS A: decision 30 - ... and one shared with a living city is kept (X2a razed, X2b keeps it)
+PASS A: review N-B / decision 31 - at the end of Act I only cities, doorsteps and land roads keep dry shelf; 0 plots kept without a reason
+PASS A: decision 34 a - the engine's reshape never had a unit to move (DT's ladder moved every one first)
+PASS A: decision 34 a - units on main-path drownings: moved by DT's ladder (over 6 plots here), told once, the plot reshaped
+PASS A: decision 31 - a scout on the bridge plot whose drowning cuts an island off: moved over 6 plots away, its owner told, the plot drowned, never held
+PASS A: decision 30 - a city on a true island: nothing held, no message
+PASS A: decision 30 - one land-road message per city (X1, X2a, X2b, X3, X4)
+PASS A: decision 30 - the land-road search runs only at a founding or a state's begin (no whole-map walk on quiet turns)
+PASS A: review M2 - the barbarian on a cut plot was moved, the plot drowned, no unit captured or stacked with an enemy
+PASS A: decision 31 - an air unit of a player with no city goes to the nearest land plot (not deleted, the plot drowns)
+PASS A: decision 31 - a unit that may enter no plot goes to its owner's nearest city
+PASS A: decision 31 - an NPC unit with neither a plot nor a city is removed
+PASS A: decision 31 - no plot is held for a unit
+PASS A: review S1 - no water plot went foreign through DT's own drownings (engine re-terrain 265 plots)
+PASS A: note 3 - at every pulse end the glacial rows follow the cold dial (some still polar after T1 / T2)
+PASS A: note 3 - after the thaw the glacial rows are temperate again
+PASS A: review S3 - a planted feature under an item that brings another feature is kept
+PASS A: review S6 - one overlay message while it stays on (redrawn quietly each turn)
+PASS A: no city plot ever changed
+PASS A: the cost budget held in every pulse turn (decision 23: spent <= TURN_BUDGET)
+PASS A: area-cut plots only on a pulse's last turn
+PASS A: no finished state played out in fewer than SPAN turns (decision 23)
+PASS A: every state of the calendar reached
+PASS A: states began in calendar order
+PASS A: no stub error (domains, enums, stale areas, invalid features)
+PASS A: DROWNED_LAND marker for the player who lost >= 6 owned shelf plots
+PASS A: no EPOCH marker of a past epoch left
+PASS A: SEEN_T3 marker in every city
+PASS A: decision 30 - the overlay shows held drownings (doorsteps, land roads) in their own colour
+PASS A: drowned shelf plots got fishing bonuses
+PASS A: counts of 1 take the singular in every DT message (bench C2)
+PASS A: the game texts switch singular / plural ([NUMn:..])
+PASS A: a drowning forecast counted plots within reach of the player's cities (decision 21)
+PASS A: the forecast overlay coloured plots
+PASS A: the core global warming is off under Living
+PASS A: the Book gets one clause per state
+PASS A: the World page draws (labels and the curve)
+PASS A: the World page's overlay button is handled
+PASS A: patch 15.1 F5 - every left-column row of the World page ends before the right column (X / 2 + 4) at 1024 x 768 up to 2560 x 1440, the 'Real history' line whole across its rows, one row per line (rows [(1024, 25), (1280, 25), (1600, 25), (1920, 25), (2560, 25)])
+PASS A: patch 15.1 F5 - the P5 line wraps into 2 rows at 1024 x 768, none cut
+PASS A: no logged failure in the module
+PASS A: Ice Age - L3 = dry +2 short, then back to L2's +1
+PASS A: Tambora in the deep Little Ice Age capped at ROWS_MAX rows (decision 20)
+PASS A: stories fire only in / after their state
+PASS A: one DT story per player per turn
+PASS A: the pacer lane (turn % 8 == 5) holds
+PASS A: note 2 - one story a lane turn, the turn going round the eligible stories (asked twice: the same answer)
+PASS A: review 7.2 - fired stories leave the lane: over 400 turns every lane turn fires one story until none is left (the rate does not fall)
+PASS A: decision 34 b - stories the engine refuses (population 5, cities of 1) are no candidates: every lane turn fires one of the others until none is left
+PASS A: decision 34 b - ... and they are candidates again once a city has the population
+PASS A: review D34-1 - a city-picking story with max population 2: cities of 1 qualify whatever the total; a non-picking one tests the total
+PASS A: review S-D34-1 - the far-move message counts from the turn's first plot: 4 + 4 plots -> told once, 7 then 4 back -> not told, 7 -> told once
+PASS A: review S-D34-2 - gen_dt.py warns about a made-up value tag and a made-up list tag, reads the checked ones
+PASS A: review S-D34-2 - no control byte 0x01-0x08 in DT's .py files (the heredoc trap)
+PASS A: decision 34 c - gen_dt.py stops on a ':' in a Description text and passes a dash
+PASS A: decision 34 c - no ':' in any of DT's 17 Description texts (names, the answers' buttons)
+PASS A: review N-E - a city's road is told once to its owner and once more to the new owner of the captured city
+PASS A: patch 13.1 (decision 38 a) - the land-road message is owed at the founding (nothing sent inside the found, roadMsg = -2 - owner), sent once at the owner's next turn start, forced (bForce True, as C2C's CvUtil.sendMessage)
+PASS A: patch 13.1 - an owed land-road message is dropped when the city is no longer the owner's or gone (no stale line)
+PASS A: review N-C - a land-road search that runs out is logged
+PASS A: review N-D - pruning the session caches keeps the T5 state the land-road search needs
+PASS A: note 5 - a rules header of another version is logged
+PASS A: note 7 - the second hot-seat player is told the first answer stands
+PASS A: note 8 - a plot drowned at x = 0 clears the east river edge of x = W - 1 on a wrap-X map
+PASS A: patch 13.1 (decision 38 b) - cyan (held) only ever marks a drowning kept dry: a freeze beside a city is not held, a drowning there is (doorstep)
+PASS A: patch 13.1 (decision 38 b) - freezes and new sea ice in magenta, no kind left white; the legend says so and words cyan as a drowning kept for a city
+PASS A: patch 13.1 - COLOR_MAGENTA is a colour of the game (Assets CIV4ColorVals.xml, read only)
+PASS A: patch 13.1 (decision 38 c) - the climate question <= 100 characters, each answer <= 36 (one line of the event panel), the explanation in the Living answer's hover
+PASS A: patch 13.1 (decision 38 d) - the Ice Age marker reads as a condition of the game in the red 'Requires' line of a page without a city
+PASS A: patch 13.1 (decision 38 e) - World page of a late activation: no epoch dated at the activation turn, 'Now' without a date, the list headed as the game's calendar
+PASS A: patch 13.1 (decision 38 e) - a state that began in the game is dated and labelled as a game date; the real-history line says so
+PASS A: patch 13.1 (decision 38 f) - the Shelf Plain page opens with what the plot does (its text box shows the first lines)
+PASS A: patch 13.1 (decision 38 f) - Woolly Rhinoceros and Irish Elk may enter ice (WA's table), their other impassables kept
+PASS A: patch 13.1 follow-up - the ladder takes the nearest legal plot the running pulse will not change under the unit
+PASS A: patch 13.1 follow-up - fallback: no such plot on the map, or none within EVAC_SAFE_RINGS rings beyond the first legal plot - the first legal plot, as before the patch (counted 'refuge changes again')
+PASS A: patch 13.1 follow-up - the pulse turn's sets: land units avoid plots that will drown (from the turn's position on, the cut list), ships plots that will rise; none for air units or outside a pulse turn
+PASS B: activated
+PASS B: safety net at activation - Shelf Plain without a stored baseline became Plains (decision 27)
+PASS B: activation marks the states up to the lead column past, silently
+PASS B: World tab and Book source registered
+PASS B: map = the rules' state after ~W_THERA, except city / held / foreign plots
+PASS B: dials 0 after ~W_THERA = the baseline (Holocene) map
+PASS B: map = the rules' state after L3, except city / held / foreign plots
+PASS B: safety net at load - a Shelf Plain made after activation became Plains (decision 27)
+PASS B: map = the rules' state after L4, except city / held / foreign plots
+PASS B: map = the rules' state after L5, except city / held / foreign plots
+PASS B: map = the rules' state after L6, except city / held / foreign plots
+PASS B: map = the rules' state after L7, except city / held / foreign plots
+PASS B: map = the rules' state after L7D, except city / held / foreign plots
+PASS B: map = the rules' state after ~W_TAMBORA, except city / held / foreign plots
+PASS B: map = the rules' state after L8, except city / held / foreign plots
+PASS B: dials 0 after L8 = the baseline (Holocene) map
+PASS B: no plot beside a city ever turned to water (decision 21)
+PASS B: the calendar ran out (queue empty, no pulse)
+PASS B: note 3 - no climate zone set without an Ice Age
+PASS B: review S6 - one overlay message while it stays on (redrawn quietly each turn)
+PASS B: review S4 - one failing item: skipped, logged once, its state still finished
+PASS B: no city plot ever changed
+PASS B: the cost budget held in every pulse turn (decision 23: spent <= TURN_BUDGET)
+PASS B: area-cut plots only on a pulse's last turn
+PASS B: no finished state played out in fewer than SPAN turns (decision 23)
+PASS B (the authors' tables): stories fire only in / after their state
+PASS B (the authors' tables): one DT story per player per turn
+PASS B (the authors' tables): the pacer lane (turn % 8 == 5) holds
+PASS B: no stub error
+PASS B: worked land holds through Act II (decision 8)
+PASS B: Act II changed the land
+PASS B: no Act I state in a game that did not begin in an Ice Age
+PASS B: the Book leaves out the states marked past at activation
+PASS B: no logged failure in the module (but the injected one)
+PASS B: activated in L2's time - L3 = dry +1 short, then 0; L4 = cold -1 (decision 20)
+PASS F: activated
+PASS F: safety net at activation - Shelf Plain without a stored baseline became Plains (decision 27)
+PASS F: activation marks the states up to the lead column past, silently
+PASS F: World tab and Book source registered
+PASS F: map = the rules' state after L3, except city / held / foreign plots
+PASS F: safety net at load - a Shelf Plain made after activation became Plains (decision 27)
+PASS F: map = the rules' state after L4, except city / held / foreign plots
+PASS F: map = the rules' state after L5, except city / held / foreign plots
+PASS F: map = the rules' state after L6, except city / held / foreign plots
+PASS F: map = the rules' state after L7, except city / held / foreign plots
+PASS F: map = the rules' state after L7D, except city / held / foreign plots
+PASS F: map = the rules' state after ~W_TAMBORA, except city / held / foreign plots
+PASS F: map = the rules' state after L8, except city / held / foreign plots
+PASS F: dials 0 after L8 = the baseline (Holocene) map
+PASS F: no plot beside a city ever turned to water (decision 21)
+PASS F: the calendar ran out (queue empty, no pulse)
+PASS F: note 3 - no climate zone set without an Ice Age
+PASS F: review S3 - a planted feature under an item that brings another feature is kept
+PASS F: review S6 - one overlay message while it stays on (redrawn quietly each turn)
+PASS F: no city plot ever changed
+PASS F: the cost budget held in every pulse turn (decision 23: spent <= TURN_BUDGET)
+PASS F: area-cut plots only on a pulse's last turn
+PASS F: no finished state played out in fewer than SPAN turns (decision 23)
+PASS F: the player's game - L3 = dry +1 short, then 0; L4 = cold -1, dry 0 (decision 20)
+PASS F: L6 = cold -1, dry 0 (L6's dry +1 minus L2's +1)
+PASS F: no stub error
+PASS F: no logged failure in the module
+PASS G: activated
+PASS G: safety net at activation - Shelf Plain without a stored baseline became Plains (decision 27)
+PASS G: activation marks the states up to the lead column past, silently
+PASS G: World tab and Book source registered
+PASS G: safety net at load - a Shelf Plain made after activation became Plains (decision 27)
+PASS G: map = the rules' state after ~W_THERA, except city / held / foreign plots
+PASS G: map = the rules' state after L3, except city / held / foreign plots
+PASS G: map = the rules' state after L4, except city / held / foreign plots
+PASS G: map = the rules' state after L5, except city / held / foreign plots
+PASS G: map = the rules' state after L6, except city / held / foreign plots
+PASS G: map = the rules' state after L7, except city / held / foreign plots
+PASS G: map = the rules' state after L7D, except city / held / foreign plots
+PASS G: map = the rules' state after ~W_TAMBORA, except city / held / foreign plots
+PASS G: map = the rules' state after L8, except city / held / foreign plots
+PASS G: dials 0 after L8 = the baseline (Holocene) map
+PASS G: no plot beside a city ever turned to water (decision 21)
+PASS G: the calendar ran out (queue empty, no pulse)
+PASS G: note 3 - no climate zone set without an Ice Age
+PASS G: review S3 - a planted feature under an item that brings another feature is kept
+PASS G: review S6 - one overlay message while it stays on (redrawn quietly each turn)
+PASS G: no city plot ever changed
+PASS G: the cost budget held in every pulse turn (decision 23: spent <= TURN_BUDGET)
+PASS G: area-cut plots only on a pulse's last turn
+PASS G: no finished state played out in fewer than SPAN turns (decision 23)
+PASS G: never green - L1 begins and changes nothing on the map (decision 20)
+PASS G: L2 = dry +1, L3 = dry +2 short then back to +1
+PASS G: no stub error
+PASS C: activated
+PASS C: safety net at activation - Shelf Plain without a stored baseline became Plains (decision 27)
+PASS C: strings moved into the record and cleared
+PASS C: World tab and Book source registered
+PASS C: safety net at load - a Shelf Plain made after activation became Plains (decision 27)
+PASS C: map = the rules' state after T1, except city / held / foreign plots
+PASS C: map = the rules' state after T2, except city / held / foreign plots
+PASS C: T2 relapse - land froze again after T1
+PASS C: map = the rules' state after T3, except city / held / foreign plots
+PASS C: a razed city's doorstep rejoins at the next pulse
+PASS C: map = the rules' state after T4, except city / held / foreign plots
+PASS C: map = the rules' state after T5, except city / held / foreign plots
+PASS C: map = the rules' state after T5, except city / held / foreign plots
+PASS C: no plot beside a city ever turned to water (decision 21)
+PASS C: a stored shelf plot the normaliser made grassland never drowned and was left alone (decision 27)
+PASS C: a city beside the shelf (plot 6381): its eight neighbours stay land
+PASS C: ... and its shelf neighbours end as Plains
+PASS C: a city beside the shelf (plot 8004): its eight neighbours stay land
+PASS C: ... and its shelf neighbours end as Plains
+PASS C: no Shelf Plain left after T5
+PASS C: the kept Plains are the new baseline
+PASS C: a city founded in the middle of T3's pulse holds its doorstep
+PASS C: no pluvial / green lake is made beside a city
+PASS C: ICE_AGE marker in every city
+PASS C: no ship left on sea ice
+PASS C: a stack moved off sea ice - every member moved itself, ONCE, to one plot, in one group (bench A2 Q3; patch 13.1 follow-up: a refuge the running pulse will not ice)
+PASS C: the calendar ran out (queue empty, no pulse)
+PASS C: decision 30 - city X1 on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS C: decision 30 - city X2b on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS C: decision 30 - city X4 on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS C: decision 30 - X4 was founded inside T4's pulse, before its bridge drowned
+PASS C: decision 30 - two cities on one island share one causeway
+PASS C: decision 30 - a razed city's causeway is released (no other city needs it): its island ends alone
+PASS C: decision 30 - ... and one shared with a living city is kept (X2a razed, X2b keeps it)
+PASS C: review N-B / decision 31 - at the end of Act I only cities, doorsteps and land roads keep dry shelf; 0 plots kept without a reason
+PASS C: review N-B - a class of drownings a fault skipped in T4 is not kept: drowned by the kept pulse, logged once
+PASS C: decision 34 a - the engine's reshape never had a unit to move (DT's ladder moved every one first)
+PASS C: decision 34 a - units on main-path drownings: moved by DT's ladder (over 6 plots here), told once, the plot reshaped
+PASS C: decision 31 - a scout on the bridge plot whose drowning cuts an island off: moved over 6 plots away, its owner told, the plot drowned, never held
+PASS C: decision 30 - a city on a true island: nothing held, no message
+PASS C: decision 30 - one land-road message per city (X1, X2a, X2b, X3, X4)
+PASS C: decision 30 - the land-road search runs only at a founding or a state's begin (no whole-map walk on quiet turns)
+PASS C: review M2 - the barbarian on a cut plot was moved, the plot drowned, no unit captured or stacked with an enemy
+PASS C: decision 31 - an air unit of a player with no city goes to the nearest land plot (not deleted, the plot drowns)
+PASS C: decision 31 - a unit that may enter no plot goes to its owner's nearest city
+PASS C: decision 31 - an NPC unit with neither a plot nor a city is removed
+PASS C: decision 31 - no plot is held for a unit
+PASS C: review S1 - no water plot went foreign through DT's own drownings (engine re-terrain 226 plots)
+PASS C: note 3 - at every pulse end the glacial rows follow the cold dial (some still polar after T1 / T2)
+PASS C: note 3 - after the thaw the glacial rows are temperate again
+PASS C: review S6 - one overlay message while it stays on (redrawn quietly each turn)
+PASS C: no city plot ever changed
+PASS C: the cost budget held in every pulse turn (decision 23: spent <= TURN_BUDGET)
+PASS C: area-cut plots only on a pulse's last turn
+PASS C: no finished state played out in fewer than SPAN turns (decision 23)
+PASS C: Gentle - no map change in Act II
+PASS C: Gentle - Act II states still begin (forecasts, stories, Book)
+PASS C: no stub error
+PASS D: activated
+PASS D: safety net at activation - Shelf Plain without a stored baseline became Plains (decision 27)
+PASS D: strings moved into the record and cleared
+PASS D: World tab and Book source registered
+PASS D: safety net at load - a Shelf Plain made after activation became Plains (decision 27)
+PASS D: map = the rules' state after T1, except city / held / foreign plots
+PASS D: map = the rules' state after T2, except city / held / foreign plots
+PASS D: T2 relapse - land froze again after T1
+PASS D: map = the rules' state after T3, except city / held / foreign plots
+PASS D: a razed city's doorstep rejoins at the next pulse
+PASS D: map = the rules' state after T4, except city / held / foreign plots
+PASS D: map = the rules' state after T5, except city / held / foreign plots
+PASS D: map = the rules' state after T5, except city / held / foreign plots
+PASS D: no plot beside a city ever turned to water (decision 21)
+PASS D: a stored shelf plot the normaliser made grassland never drowned and was left alone (decision 27)
+PASS D: a city beside the shelf (plot 6381): its eight neighbours stay land
+PASS D: ... and its shelf neighbours end as Plains
+PASS D: a city beside the shelf (plot 8004): its eight neighbours stay land
+PASS D: ... and its shelf neighbours end as Plains
+PASS D: no Shelf Plain left after T5
+PASS D: the kept Plains are the new baseline
+PASS D: a city founded in the middle of T3's pulse holds its doorstep
+PASS D: no pluvial / green lake is made beside a city
+PASS D: ICE_AGE marker in every city
+PASS D: no ship left on sea ice
+PASS D: a stack moved off sea ice - every member moved itself, ONCE, to one plot, in one group (bench A2 Q3; patch 13.1 follow-up: a refuge the running pulse will not ice)
+PASS D: the calendar ran out (queue empty, no pulse)
+PASS D: decision 30 - city X1 on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS D: decision 30 - city X4 on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS D: decision 30 - X4 was founded inside T4's pulse, before its bridge drowned
+PASS D: decision 30 - two cities on one island share one causeway
+PASS D: decision 30 - a razed city's causeway is released (no other city needs it): its island ends alone
+PASS D: review N-B - a city razed inside T5's pulse: its road and doorstep drown at the end of Act I, nothing kept
+PASS D: review N-B / decision 31 - at the end of Act I only cities, doorsteps and land roads keep dry shelf; 0 plots kept without a reason
+PASS D: decision 34 a - the engine's reshape never had a unit to move (DT's ladder moved every one first)
+PASS D: decision 34 a - units on main-path drownings: moved by DT's ladder (over 6 plots here), told once, the plot reshaped
+PASS D: decision 31 - a scout on the bridge plot whose drowning cuts an island off: moved over 6 plots away, its owner told, the plot drowned, never held
+PASS D: decision 30 - a city on a true island: nothing held, no message
+PASS D: decision 30 - one land-road message per city (X1, X2a, X2b, X3, X4)
+PASS D: decision 30 - the land-road search runs only at a founding or a state's begin (no whole-map walk on quiet turns)
+PASS D: review M2 - the barbarian on a cut plot was moved, the plot drowned, no unit captured or stacked with an enemy
+PASS D: decision 31 - an air unit of a player with no city goes to the nearest land plot (not deleted, the plot drowns)
+PASS D: decision 31 - a unit that may enter no plot goes to its owner's nearest city
+PASS D: decision 31 - an NPC unit with neither a plot nor a city is removed
+PASS D: decision 31 - no plot is held for a unit
+PASS D: review S1 - no water plot went foreign through DT's own drownings (engine re-terrain 279 plots)
+PASS D: note 3 - at every pulse end the glacial rows follow the cold dial (some still polar after T1 / T2)
+PASS D: note 3 - after the thaw the glacial rows are temperate again
+PASS D: review S6 - one overlay message while it stays on (redrawn quietly each turn)
+PASS D: no city plot ever changed
+PASS D: the cost budget held in every pulse turn (decision 23: spent <= TURN_BUDGET)
+PASS D: area-cut plots only on a pulse's last turn
+PASS D: no finished state played out in fewer than SPAN turns (decision 23)
+PASS D: Still - Act II never scheduled
+PASS D: Still - the core global warming is the core's again
+PASS D: no stub error
+PASS E: activated
+PASS E: safety net at activation - Shelf Plain without a stored baseline became Plains (decision 27)
+PASS E: strings moved into the record and cleared
+PASS E: World tab and Book source registered
+PASS E: safety net at load - a Shelf Plain made after activation became Plains (decision 27)
+PASS E: map = the rules' state after L6, except city / held / foreign plots
+PASS E: map = the rules' state after L7, except city / held / foreign plots
+PASS E: map = the rules' state after L7D, except city / held / foreign plots
+PASS E: map = the rules' state after W_TAMBORA, except city / held / foreign plots
+PASS E: map = the rules' state after L8, except city / held / foreign plots
+PASS E: dials 0 after L8 = the baseline (Holocene) map
+PASS E: no plot beside a city ever turned to water (decision 21)
+PASS E: a stored shelf plot the normaliser made grassland never drowned and was left alone (decision 27)
+PASS E: a city beside the shelf (plot 6381): its eight neighbours stay land
+PASS E: ... and its shelf neighbours end as Plains
+PASS E: a city beside the shelf (plot 8004): its eight neighbours stay land
+PASS E: ... and its shelf neighbours end as Plains
+PASS E: no Shelf Plain left after T5
+PASS E: the kept Plains are the new baseline
+PASS E: a city founded in the middle of T3's pulse holds its doorstep
+PASS E: no pluvial / green lake is made beside a city
+PASS E: ICE_AGE marker in every city
+PASS E: no ship left on sea ice
+PASS E: the calendar ran out (queue empty, no pulse)
+PASS E: decision 30 - city X1 on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS E: decision 30 - city X2b on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS E: decision 30 - city X4 on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS E: decision 30 - X4 was founded inside T4's pulse, before its bridge drowned
+PASS E: decision 30 - two cities on one island share one causeway
+PASS E: decision 30 - a razed city's causeway is released (no other city needs it): its island ends alone
+PASS E: decision 30 - ... and one shared with a living city is kept (X2a razed, X2b keeps it)
+PASS E: review N-B / decision 31 - at the end of Act I only cities, doorsteps and land roads keep dry shelf; 0 plots kept without a reason
+PASS E: decision 34 a - the engine's reshape never had a unit to move (DT's ladder moved every one first)
+PASS E: decision 34 a - units on main-path drownings: moved by DT's ladder (over 6 plots here), told once, the plot reshaped
+PASS E: decision 31 - a scout on the bridge plot whose drowning cuts an island off: moved over 6 plots away, its owner told, the plot drowned, never held
+PASS E: decision 30 - a city on a true island: nothing held, no message
+PASS E: decision 30 - one land-road message per city (X1, X2a, X2b, X3, X4)
+PASS E: decision 30 - the land-road search runs only at a founding or a state's begin (no whole-map walk on quiet turns)
+PASS E: review M2 - the barbarian on a cut plot was moved, the plot drowned, no unit captured or stacked with an enemy
+PASS E: decision 31 - an air unit of a player with no city goes to the nearest land plot (not deleted, the plot drowns)
+PASS E: decision 31 - a unit that may enter no plot goes to its owner's nearest city
+PASS E: decision 31 - an NPC unit with neither a plot nor a city is removed
+PASS E: decision 31 - no plot is held for a unit
+PASS E: review S1 - no water plot went foreign through DT's own drownings (engine re-terrain 303 plots)
+PASS E: note 3 - at every pulse end the glacial rows follow the cold dial (some still polar after T1 / T2)
+PASS E: note 3 - after the thaw the glacial rows are temperate again
+PASS E: review S3 - a planted feature under an item that brings another feature is kept
+PASS E: review S6 - one overlay message while it stays on (redrawn quietly each turn)
+PASS E: no city plot ever changed
+PASS E: the cost budget held in every pulse turn (decision 23: spent <= TURN_BUDGET)
+PASS E: area-cut plots only on a pulse's last turn
+PASS E: no finished state played out in fewer than SPAN turns (decision 23)
+PASS E (the authors' tables, Eternity): stories fire only in / after their state
+PASS E (the authors' tables, Eternity): one DT story per player per turn
+PASS E (the authors' tables, Eternity): the pacer lane (turn % 8 == 5) holds
+PASS E: long states overtaken by the next one (fast tech pace, decision 23)
+PASS E: ... and the map still ends at the rules' state (every pulse end checked; final dials 0)
+PASS E: no stub error
+PASS H: activated
+PASS H: safety net at activation - Shelf Plain without a stored baseline became Plains (decision 27)
+PASS H: activation marks the states up to the lead column past, silently
+PASS H: World tab and Book source registered
+PASS H: safety net at load - a Shelf Plain made after activation became Plains (decision 27)
+PASS H: no plot beside a city ever turned to water (decision 21)
+PASS H: the calendar ran out (queue empty, no pulse)
+PASS H: note 3 - no climate zone set without an Ice Age
+PASS H: review S6 - one overlay message while it stays on (redrawn quietly each turn)
+PASS H: no city plot ever changed
+PASS H: the cost budget held in every pulse turn (decision 23: spent <= TURN_BUDGET)
+PASS H: area-cut plots only on a pulse's last turn
+PASS H: no finished state played out in fewer than SPAN turns (decision 23)
+PASS H: wrap-Y - the states begin, the map is never changed in Act II
+PASS H: no stub error
+PASS H: no logged failure in the module
+PASS S1: activated
+PASS S1: safety net at activation - Shelf Plain without a stored baseline became Plains (decision 27)
+PASS S1: strings moved into the record and cleared
+PASS S1: World tab and Book source registered
+PASS S1: map = the rules' state after L4, except city / held / foreign plots
+PASS S1: map = the rules' state after L5, except city / held / foreign plots
+PASS S1: map = the rules' state after L6, except city / held / foreign plots
+PASS S1: map = the rules' state after L7, except city / held / foreign plots
+PASS S1: map = the rules' state after L7D, except city / held / foreign plots
+PASS S1: map = the rules' state after ~W_TAMBORA, except city / held / foreign plots
+PASS S1: map = the rules' state after L8, except city / held / foreign plots
+PASS S1: dials 0 after L8 = the baseline (Holocene) map
+PASS S1: no plot beside a city ever turned to water (decision 21)
+PASS S1: a stored shelf plot the normaliser made grassland never drowned and was left alone (decision 27)
+PASS S1: a city beside the shelf (plot 6381): its eight neighbours stay land
+PASS S1: ... and its shelf neighbours end as Plains
+PASS S1: a city beside the shelf (plot 8004): its eight neighbours stay land
+PASS S1: ... and its shelf neighbours end as Plains
+PASS S1: no Shelf Plain left after T5
+PASS S1: the kept Plains are the new baseline
+PASS S1: a city founded in the middle of T3's pulse holds its doorstep
+PASS S1: no pluvial / green lake is made beside a city
+PASS S1: ICE_AGE marker in every city
+PASS S1: no ship left on sea ice
+PASS S1: the calendar ran out (queue empty, no pulse)
+PASS S1: decision 30 - city X1 on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS S1: decision 30 - city X2b on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS S1: decision 30 - city X4 on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS S1: decision 30 - X4 was founded inside T4's pulse, before its bridge drowned
+PASS S1: decision 30 - two cities on one island share one causeway
+PASS S1: decision 30 - a razed city's causeway is released (no other city needs it): its island ends alone
+PASS S1: decision 30 - ... and one shared with a living city is kept (X2a razed, X2b keeps it)
+PASS S1: review N-B / decision 31 - at the end of Act I only cities, doorsteps and land roads keep dry shelf; 0 plots kept without a reason
+PASS S1: decision 34 a - the engine's reshape never had a unit to move (DT's ladder moved every one first)
+PASS S1: decision 34 a - units on main-path drownings: moved by DT's ladder (over 6 plots here), told once, the plot reshaped
+PASS S1: decision 31 - a scout on the bridge plot whose drowning cuts an island off: moved over 6 plots away, its owner told, the plot drowned, never held
+PASS S1: decision 30 - a city on a true island: nothing held, no message
+PASS S1: decision 30 - one land-road message per city (X1, X2a, X2b, X3, X4)
+PASS S1: decision 30 - the land-road search runs only at a founding or a state's begin (no whole-map walk on quiet turns)
+PASS S1: review M2 - the barbarian on a cut plot was moved, the plot drowned, no unit captured or stacked with an enemy
+PASS S1: decision 31 - an air unit of a player with no city goes to the nearest land plot (not deleted, the plot drowns)
+PASS S1: decision 31 - a unit that may enter no plot goes to its owner's nearest city
+PASS S1: decision 31 - an NPC unit with neither a plot nor a city is removed
+PASS S1: decision 31 - no plot is held for a unit
+PASS S1: review S1 - no water plot went foreign through DT's own drownings (engine re-terrain 308 plots)
+PASS S1: note 3 - at every pulse end the glacial rows follow the cold dial (some still polar after T1 / T2)
+PASS S1: note 3 - after the thaw the glacial rows are temperate again
+PASS S1: review S3 - a planted feature under an item that brings another feature is kept
+PASS S1: review S6 - one overlay message while it stays on (redrawn quietly each turn)
+PASS S1: review S2 - an Earthworks-like change on a plot DT had not touched is never undone
+PASS S1: no city plot ever changed
+PASS S1: the cost budget held in every pulse turn (decision 23: spent <= TURN_BUDGET)
+PASS S1: area-cut plots only on a pulse's last turn
+PASS S1: no finished state played out in fewer than SPAN turns (decision 23)
+PASS S1: no stub error
+PASS S2: activated
+PASS S2: safety net at activation - Shelf Plain without a stored baseline became Plains (decision 27)
+PASS S2: strings moved into the record and cleared
+PASS S2: World tab and Book source registered
+PASS S2: map = the rules' state after L4, except city / held / foreign plots
+PASS S2: map = the rules' state after L5, except city / held / foreign plots
+PASS S2: map = the rules' state after L6, except city / held / foreign plots
+PASS S2: map = the rules' state after L7, except city / held / foreign plots
+PASS S2: map = the rules' state after L7D, except city / held / foreign plots
+PASS S2: map = the rules' state after ~W_TAMBORA, except city / held / foreign plots
+PASS S2: map = the rules' state after L8, except city / held / foreign plots
+PASS S2: dials 0 after L8 = the baseline (Holocene) map
+PASS S2: no plot beside a city ever turned to water (decision 21)
+PASS S2: a stored shelf plot the normaliser made grassland never drowned and was left alone (decision 27)
+PASS S2: a city beside the shelf (plot 6381): its eight neighbours stay land
+PASS S2: ... and its shelf neighbours end as Plains
+PASS S2: a city beside the shelf (plot 8004): its eight neighbours stay land
+PASS S2: ... and its shelf neighbours end as Plains
+PASS S2: no Shelf Plain left after T5
+PASS S2: the kept Plains are the new baseline
+PASS S2: a city founded in the middle of T3's pulse holds its doorstep
+PASS S2: no pluvial / green lake is made beside a city
+PASS S2: ICE_AGE marker in every city
+PASS S2: no ship left on sea ice
+PASS S2: the calendar ran out (queue empty, no pulse)
+PASS S2: decision 30 - city X1 on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS S2: decision 30 - city X2b on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS S2: decision 30 - city X4 on a Holocene island joined by shelf ends the thaw on a land area >= 40
+PASS S2: decision 30 - X4 was founded inside T4's pulse, before its bridge drowned
+PASS S2: decision 30 - two cities on one island share one causeway
+PASS S2: decision 30 - a razed city's causeway is released (no other city needs it): its island ends alone
+PASS S2: decision 30 - ... and one shared with a living city is kept (X2a razed, X2b keeps it)
+PASS S2: review N-B / decision 31 - at the end of Act I only cities, doorsteps and land roads keep dry shelf; 0 plots kept without a reason
+PASS S2: decision 34 a - the engine's reshape never had a unit to move (DT's ladder moved every one first)
+PASS S2: decision 34 a - units on main-path drownings: moved by DT's ladder (over 6 plots here), told once, the plot reshaped
+PASS S2: decision 31 - a scout on the bridge plot whose drowning cuts an island off: moved over 6 plots away, its owner told, the plot drowned, never held
+PASS S2: decision 30 - a city on a true island: nothing held, no message
+PASS S2: decision 30 - one land-road message per city (X1, X2a, X2b, X3, X4)
+PASS S2: decision 30 - the land-road search runs only at a founding or a state's begin (no whole-map walk on quiet turns)
+PASS S2: review M2 - the barbarian on a cut plot was moved, the plot drowned, no unit captured or stacked with an enemy
+PASS S2: decision 31 - an air unit of a player with no city goes to the nearest land plot (not deleted, the plot drowns)
+PASS S2: decision 31 - a unit that may enter no plot goes to its owner's nearest city
+PASS S2: decision 31 - an NPC unit with neither a plot nor a city is removed
+PASS S2: decision 31 - no plot is held for a unit
+PASS S2: review S1 - no water plot went foreign through DT's own drownings (engine re-terrain 308 plots)
+PASS S2: note 3 - at every pulse end the glacial rows follow the cold dial (some still polar after T1 / T2)
+PASS S2: note 3 - after the thaw the glacial rows are temperate again
+PASS S2: review S3 - a planted feature under an item that brings another feature is kept
+PASS S2: review S6 - one overlay message while it stays on (redrawn quietly each turn)
+PASS S2: review S2 - an Earthworks-like change on a plot DT had not touched is never undone
+PASS S2: no city plot ever changed
+PASS S2: the cost budget held in every pulse turn (decision 23: spent <= TURN_BUDGET)
+PASS S2: area-cut plots only on a pulse's last turn
+PASS S2: no finished state played out in fewer than SPAN turns (decision 23)
+PASS S: review S2 - the same game with and without save / load every 37 turns ends on the same map, the same pulses
+PASS S2: no stub error
+PASS M1: MapRegen is registered
+PASS M1: a regenerated Ice Age map - the record holds map 2's baselines and header, nothing of map 1
+PASS M1: ... and its first turns run without a foreign plot
+PASS M1: regenerated as a Holocene map - no Ice Age, no stored baseline
+PASS M1: no stub error
+PASS IDLE: decision 34 d - every per-turn handler of DT costs under 3 ms on an idle turn at 164 x 164 with 59 cities (cheapest of 30 turns; the means are in the info lines)
+PASS IDLE: no stub error
+PASS IDLE: no logged failure in the module
+
+INFO A: 266 shelf plots dry at T0, 9 owned by player 0 (8 farmed)
+INFO A: M2 units placed for T1: barbarian on 4030 with 7 of the player's units around it, air unit on 4148
+INFO A after T1 (turn 235): differ from the rules' state - city 2, held 5, foreign 1, unexplained 0; feature-only differences 3
+INFO A: 76 sea-ice plots in T2; a ship with cargo put on plot [11230]
+INFO A after T2 (turn 297): differ from the rules' state - city 2, held 5, foreign 1, unexplained 0; feature-only differences 4
+INFO A: decision 34 a - 6 units on T3 drownings, every plot within 6 rings closed to them
+INFO A after T3 (turn 431): differ from the rules' state - city 6, held 7, foreign 1, unexplained 0; feature-only differences 8
+INFO A: city razed at turn 298 (after T2)
+INFO A: decision 31 - a scout on I2's bridge plot 6606 at T4's pulse start, no plot within 6 rings open to it
+INFO A: X4 founded at turn 460 in T4's pulse (item 23), its bridge still dry
+INFO A after T4 (turn 506): differ from the rules' state - city 6, held 18, foreign 1, unexplained 0; feature-only differences 13
+INFO A after T5 (turn 560): differ from the rules' state - city 6, held 41, foreign 1, unexplained 0; feature-only differences 13
+INFO A after T5 (turn 572): differ from the rules' state - city 6, held 1, foreign 1, unexplained 0; feature-only differences 13
+INFO A after L1 (turn 740): differ from the rules' state - city 5, held 0, foreign 1, unexplained 0; feature-only differences 21
+INFO A after L2 (turn 890): differ from the rules' state - city 6, held 0, foreign 1, unexplained 0; feature-only differences 25
+INFO A after ~W_THERA (turn 950): differ from the rules' state - city 6, held 0, foreign 1, unexplained 0; feature-only differences 75
+INFO A after L3 (turn 1010): differ from the rules' state - city 7, held 0, foreign 1, unexplained 0; feature-only differences 74
+INFO A after ~L3 (turn 1034): differ from the rules' state - city 6, held 0, foreign 1, unexplained 0; feature-only differences 73
+INFO A after L4 (turn 1166): differ from the rules' state - city 5, held 0, foreign 1, unexplained 0; feature-only differences 70
+INFO A after L5 (turn 1380): differ from the rules' state - city 5, held 0, foreign 1, unexplained 0; feature-only differences 20
+INFO A after L6 (turn 1536): differ from the rules' state - city 6, held 0, foreign 1, unexplained 0; feature-only differences 24
+INFO A after ~W_SAMALAS (turn 1730): differ from the rules' state - city 6, held 0, foreign 1, unexplained 0; feature-only differences 24
+INFO A after L7 (turn 1776): differ from the rules' state - city 5, held 0, foreign 1, unexplained 0; feature-only differences 20
+INFO A after L7D (turn 2002): differ from the rules' state - city 5, held 0, foreign 1, unexplained 0; feature-only differences 19
+INFO A after ~W_TAMBORA (turn 2300): differ from the rules' state - city 5, held 0, foreign 1, unexplained 0; feature-only differences 90
+INFO A after L8 (turn 2431): differ from the rules' state - city 5, held 0, foreign 1, unexplained 0; feature-only differences 91
+INFO A: normaliser-grassland plot 5761 (stored shelf; the rules drown it at dials 0: True)
+INFO A: kept Plains 17; city founded mid-pulse (5776, 5775, 370)
+INFO A: end of Act I - kept {'road': 8, 'doorstep': 9}, 0 dry shelf plots without a reason given to the sea
+INFO A: decision 30 - most plots one turn's land-road searches looked at: 681 (map 15376)
+INFO A: M2 - 7 of the player's 7 units beside the barbarian alive at the pulse end; strict (held path) True
+INFO A: most cost spent in one turn 1400 of 1400
+INFO A: 415 pulse turns, 5938 plots applied, 152 skipped, 80 held to pulse ends, 3 area rebuilds, 283 reshapes, 80 setPlotType
+INFO A: skips {'city': 101, 'road': 19, 'unit removed': 1, 'doorstep': 35, 'unit sent far': 8, 'foreign': 1}
+INFO A: state begins [(0, 'T0'), (188, 'T1'), (278, 'T2'), (368, 'T3'), (458, 'T4'), (548, 'T5'), (728, 'L1'), (878, 'L2'), (938, 'W_THERA'), (998, 'L3'), (1148, 'L4'), (1358, 'L5'), (1508, 'L6'), (1718, 'W_SAMALAS'), (1748, 'L7'), (1988, 'L7D'), (2288, 'W_TAMBORA'), (2408, 'L8')]
+INFO A: counts {'green': 429, 'veg': 366, 'thaw': 1911, 'seaice-': 657, 'drown': 248, 'coast': 419, 'dry': 383, 'seaice+': 394, 'freeze': 1175, 'lakedry': 30, 'lakefill': 6}; drowned owned shelf {1: 5, 0: 3}; answer 0 (asked turn 2)
+INFO A: overtaken states [(944, '^W_THERA', 119), (1724, '^W_SAMALAS', 70), (2294, '^W_TAMBORA', 139)]; finished ['T1', 'T2', 'T3', 'T4', 'T5', 'T5', 'L1', 'L2', '~W_THERA', 'L3', '~L3', 'L4', 'L5', 'L6', '~W_SAMALAS', 'L7', 'L7D', '~W_TAMBORA', 'L8']; pulse turns {'T1': 47, 'T2': 19, 'T3': 63, 'T4': 48, 'T5': 24, 'L1': 12, 'L2': 12, 'W_THERA': 5, '~W_THERA': 6, 'L3': 12, '~L3': 12, 'L4': 18, 'L5': 22, 'L6': 28, 'W_SAMALAS': 5, '~W_SAMALAS': 6, 'L7': 28, 'L7D': 14, 'W_TAMBORA': 5, '~W_TAMBORA': 6, 'L8': 23}
+INFO A: 3 messages with a count of 1 in the singular, e.g. ['Forecast: Dawn of the Holocene will begin in 8 turns. The sea will take 2 plots within reach of your cities, with 1 improvement and 1 route of yours. The shore next to a city is kept: the eight plots around every city never drown, and no city loses its land road to the mainland.']
+INFO A: drowning forecasts ['The First Warmth will begin in 8 turns. The sea will take 0 plots within reach of your cities, with 0 improvements and 0 routes of yours', 'Dawn of the Holocene will begin in 8 turns. The sea will take 2 plots within reach of your cities, with 1 improvement and 1 route of yours', 'The Great Drowning will begin in 8 turns. The sea will take 2 plots within reach of your cities, with 1 improvement and 1 route of yours']
+INFO A: 4 of 4 stories could fire at least once; never: []
+INFO A: story hits [(293, 'FD_T2_DURING'), (389, 'FD_T3_AFTER'), (939, 'YA_THERA'), (1149, 'YA_L4_AFTER')]
+INFO A: 60 messages; first [(1, 0, 'A land road to City7 is kept: the shelf plots that join it to the mainland will not drown.', 63, 40), (1, 0, 'A land road to City8 is kept: the shelf plots that join it to the mainland will not drown.', 66, 50), (1, 0, 'A land road to City9 is kept: the shelf plots that join it to the mainland will not drown.', 67, 50)]
+INFO B after ~W_THERA (turn 25): differ from the rules' state - city 0, held 0, foreign 0, unexplained 0; feature-only differences 49
+INFO B after L3 (turn 38): differ from the rules' state - city 1, held 7, foreign 0, unexplained 0; feature-only differences 53
+INFO B after L4 (turn 71): differ from the rules' state - city 0, held 11, foreign 0, unexplained 0; feature-only differences 50
+INFO B after L5 (turn 119): differ from the rules' state - city 1, held 12, foreign 0, unexplained 0; feature-only differences 2
+INFO B after L6 (turn 149): differ from the rules' state - city 0, held 11, foreign 0, unexplained 0; feature-only differences 1
+INFO B after L7 (turn 192): differ from the rules' state - city 1, held 12, foreign 0, unexplained 0; feature-only differences 2
+INFO B after L7D (turn 238): differ from the rules' state - city 1, held 21, foreign 0, unexplained 0; feature-only differences 1
+INFO B after ~W_TAMBORA (turn 295): differ from the rules' state - city 1, held 21, foreign 0, unexplained 0; feature-only differences 72
+INFO B after L8 (turn 331): differ from the rules' state - city 0, held 0, foreign 0, unexplained 0; feature-only differences 72
+INFO B: most cost spent in one turn 1400 of 1400
+INFO B: 152 pulse turns, 2438 plots applied, 169 skipped, 0 held to pulse ends, 0 area rebuilds, 0 reshapes, 0 setPlotType
+INFO B: skips {'error': 5, 'worked': 155, 'city': 9}
+INFO B: state begins [(0, 'L1'), (0, 'L2'), (14, 'W_THERA'), (26, 'L3'), (56, 'L4'), (98, 'L5'), (128, 'L6'), (170, 'W_SAMALAS'), (176, 'L7'), (224, 'L7D'), (284, 'W_TAMBORA'), (308, 'L8')]
+INFO B: counts {'seaice+': 306, 'freeze': 912, 'veg': 146, 'dry': 71, 'green': 100, 'thaw': 717, 'seaice-': 186}; drowned owned shelf {}; answer 0 (asked turn 2)
+INFO B: overtaken states [(20, '^W_THERA', 120), (56, '^~L3', 32), (176, '^W_SAMALAS', 70), (290, '^W_TAMBORA', 141)]; finished ['~W_THERA', 'L3', 'L4', 'L5', 'L6', 'L7', 'L7D', '~W_TAMBORA', 'L8']; pulse turns {'W_THERA': 5, '~W_THERA': 5, 'L3': 12, '~L3': 5, 'L4': 15, 'L5': 21, 'L6': 21, 'W_SAMALAS': 5, 'L7': 16, 'L7D': 14, 'W_TAMBORA': 5, '~W_TAMBORA': 5, 'L8': 23}
+INFO B (the authors' tables): 27 of 54 stories could fire at least once; never: ['EVENTTRIGGER_HZ_FD_T0_CAVE_ABOVE_THE_FAR_SHORE', 'EVENTTRIGGER_HZ_FD_T0_FOOTPRINTS_BY_LAKE_OTERO', 'EVENTTRIGGER_HZ_FD_T0_LAKES_OF_WILLANDRA', 'EVENTTRIGGER_HZ_FD_T0_THOSE_WHO_WAITED', 'EVENTTRIGGER_HZ_FD_T1_THE_ICE_DAM_BREAKS', 'EVENTTRIGGER_HZ_FD_T1_THE_SEA_COMES_UP_THE_PLAIN', 'EVENTTRIGGER_HZ_FD_T1_TWO_ROADS_SOUTH', 'EVENTTRIGGER_HZ_FD_T1_VILLAGE_BY_LAKE_HULA', 'EVENTTRIGGER_HZ_FD_T2_FLOWER_OF_THE_COLD', 'EVENTTRIGGER_HZ_FD_T2_REINDEER_AUTUMN', 'EVENTTRIGGER_HZ_FD_T2_RYE_IN_THE_COLD', 'EVENTTRIGGER_HZ_FD_T2_WHAT_BROUGHT_THE_COLD', 'EVENTTRIGGER_HZ_FD_T3_FIFTY_YEARS_OF_SPRING', 'EVENTTRIGGER_HZ_FD_T3_LAKE_IN_THE_TENERE', 'EVENTTRIGGER_HZ_FD_T3_LAST_WALK_TO_ASIA', 'EVENTTRIGGER_HZ_FD_T3_WHERE_THE_GIANTS_WENT', 'EVENTTRIGGER_HZ_FD_T4_BLACK_SEA_QUESTION', 'EVENTTRIGGER_HZ_FD_T4_LAKE_AS_LARGE_AS_A_SEA', 'EVENTTRIGGER_HZ_FD_T4_THE_PLAIN_BECOMES_A_STRAIT', 'EVENTTRIGGER_HZ_FD_T4_WAVE_FROM_THE_NORTH', 'EVENTTRIGGER_HZ_FD_T5_LARGEST_LAKE_ON_EARTH', 'EVENTTRIGGER_HZ_FD_T5_THE_LAST_MAMMOTHS', 'EVENTTRIGGER_HZ_FD_T5_THE_LOBSTERS_FLINTS', 'EVENTTRIGGER_HZ_FD_T5_WELL_THAT_TURNED_SALT', 'EVENTTRIGGER_HZ_YA_L1_ANIMALS_ON_THE_ROCK', 'EVENTTRIGGER_HZ_YA_L1_CATTLE_TO_CAMELS', 'EVENTTRIGGER_HZ_YA_L3_GRAIN_FOR_UGARIT']
+INFO F after L3 (turn 26): differ from the rules' state - city 1, held 7, foreign 0, unexplained 0; feature-only differences 5
+INFO F after L4 (turn 59): differ from the rules' state - city 0, held 11, foreign 0, unexplained 0; feature-only differences 1
+INFO F after L5 (turn 107): differ from the rules' state - city 1, held 12, foreign 0, unexplained 0; feature-only differences 1
+INFO F after L6 (turn 137): differ from the rules' state - city 0, held 11, foreign 0, unexplained 0; feature-only differences 1
+INFO F after L7 (turn 180): differ from the rules' state - city 1, held 12, foreign 0, unexplained 0; feature-only differences 1
+INFO F after L7D (turn 226): differ from the rules' state - city 1, held 21, foreign 0, unexplained 0; feature-only differences 0
+INFO F after ~W_TAMBORA (turn 283): differ from the rules' state - city 1, held 21, foreign 0, unexplained 0; feature-only differences 71
+INFO F after L8 (turn 319): differ from the rules' state - city 0, held 0, foreign 0, unexplained 0; feature-only differences 72
+INFO F: most cost spent in one turn 1400 of 1400
+INFO F: 142 pulse turns, 2261 plots applied, 160 skipped, 0 held to pulse ends, 0 area rebuilds, 0 reshapes, 0 setPlotType
+INFO F: skips {'worked': 151, 'city': 9}
+INFO F: state begins [(0, 'L1'), (0, 'L2'), (0, 'W_THERA'), (14, 'L3'), (44, 'L4'), (86, 'L5'), (116, 'L6'), (158, 'W_SAMALAS'), (164, 'L7'), (212, 'L7D'), (272, 'W_TAMBORA'), (296, 'L8')]
+INFO F: counts {'dry': 71, 'green': 100, 'thaw': 717, 'seaice+': 259, 'freeze': 846, 'veg': 80, 'seaice-': 188}; drowned owned shelf {}; answer 0 (asked turn 2)
+INFO F: overtaken states [(44, '^~L3', 32), (164, '^W_SAMALAS', 70), (278, '^W_TAMBORA', 141)]; finished ['L3', 'L4', 'L5', 'L6', 'L7', 'L7D', '~W_TAMBORA', 'L8']; pulse turns {'L3': 12, '~L3': 5, 'L4': 15, 'L5': 21, 'L6': 21, 'W_SAMALAS': 5, 'L7': 16, 'L7D': 14, 'W_TAMBORA': 5, '~W_TAMBORA': 5, 'L8': 23}
+INFO F: begins [('L3', (0, 1), 79), ('~L3', (0, 0), 79), ('^~L3', (0, 0), 32), ('L4', (-1, 0), 242), ('L5', (1, 0), 347), ('L6', (-1, 0), 347), ('W_SAMALAS', (0, 0), 163), ('^W_SAMALAS', (0, 0), 70), ('L7', (1, 0), 347), ('L7D', (2, 0), 280), ('W_TAMBORA', (3, 0), 273), ('^W_TAMBORA', (3, 0), 141), ('~W_TAMBORA', (2, 0), 82), ('L8', (0, 0), 454)]
+INFO G after ~W_THERA (turn 85): differ from the rules' state - city 1, held 7, foreign 0, unexplained 0; feature-only differences 54
+INFO G after L3 (turn 98): differ from the rules' state - city 2, held 13, foreign 0, unexplained 0; feature-only differences 57
+INFO G after L4 (turn 137): differ from the rules' state - city 0, held 11, foreign 0, unexplained 0; feature-only differences 53
+INFO G after L5 (turn 179): differ from the rules' state - city 1, held 12, foreign 0, unexplained 0; feature-only differences 3
+INFO G after L6 (turn 215): differ from the rules' state - city 1, held 18, foreign 0, unexplained 0; feature-only differences 6
+INFO G after L7 (turn 258): differ from the rules' state - city 1, held 12, foreign 0, unexplained 0; feature-only differences 3
+INFO G after L7D (turn 298): differ from the rules' state - city 1, held 21, foreign 0, unexplained 0; feature-only differences 2
+INFO G after ~W_TAMBORA (turn 355): differ from the rules' state - city 1, held 21, foreign 0, unexplained 0; feature-only differences 73
+INFO G after L8 (turn 391): differ from the rules' state - city 0, held 0, foreign 0, unexplained 0; feature-only differences 74
+INFO G: most cost spent in one turn 1400 of 1400
+INFO G: 181 pulse turns, 2967 plots applied, 220 skipped, 0 held to pulse ends, 0 area rebuilds, 0 reshapes, 0 setPlotType
+INFO G: skips {'worked': 205, 'city': 15}
+INFO G: state begins [(32, 'L1'), (62, 'L2'), (74, 'W_THERA'), (86, 'L3'), (116, 'L4'), (158, 'L5'), (188, 'L6'), (230, 'W_SAMALAS'), (236, 'L7'), (284, 'L7D'), (344, 'W_TAMBORA'), (368, 'L8')]
+INFO G: counts {'dry': 406, 'seaice+': 309, 'freeze': 910, 'veg': 144, 'green': 293, 'thaw': 717, 'seaice-': 188}; drowned owned shelf {}; answer 0 (asked turn 2)
+INFO G: overtaken states [(74, '^L2', 79), (80, '^W_THERA', 197), (116, '^~L3', 59), (236, '^W_SAMALAS', 70), (350, '^W_TAMBORA', 141)]; finished ['~W_THERA', 'L3', 'L4', 'L5', 'L6', 'L7', 'L7D', '~W_TAMBORA', 'L8']; pulse turns {'L2': 11, 'W_THERA': 5, '~W_THERA': 5, 'L3': 12, '~L3': 5, 'L4': 21, 'L5': 21, 'L6': 27, 'W_SAMALAS': 5, 'L7': 22, 'L7D': 14, 'W_TAMBORA': 5, '~W_TAMBORA': 5, 'L8': 23}
+INFO C: 266 shelf plots dry at T0, 9 owned by player 0 (8 farmed)
+INFO C: M2 units placed for T1: barbarian on 4030 with 7 of the player's units around it, air unit on 4148
+INFO C after T1 (turn 235): differ from the rules' state - city 2, held 5, foreign 1, unexplained 0; feature-only differences 3
+INFO C: 76 sea-ice plots in T2; a ship with cargo put on plot [11230]
+INFO C after T2 (turn 297): differ from the rules' state - city 2, held 5, foreign 1, unexplained 0; feature-only differences 4
+INFO C: decision 34 a - 6 units on T3 drownings, every plot within 6 rings closed to them
+INFO C after T3 (turn 431): differ from the rules' state - city 6, held 7, foreign 1, unexplained 0; feature-only differences 8
+INFO C: city razed at turn 298 (after T2)
+INFO C: decision 31 - a scout on I2's bridge plot 6606 at T4's pulse start, no plot within 6 rings open to it
+INFO C: X4 founded at turn 460 in T4's pulse (item 23), its bridge still dry
+INFO UNEXPLAINED C after T4 (turn 506) plot 3783 live 2 TERRAIN_ICE target (3, 'TERRAIN_COAST_POLAR') base (3, 18, 44, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 4149 live 2 TERRAIN_ICE target (3, 'TERRAIN_COAST_POLAR') base (3, 18, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 4278 live 2 TERRAIN_ICE target (3, 'TERRAIN_COAST_POLAR') base (3, 18, -1, 0, -1, -1, 23) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 4401 live 2 TERRAIN_ICE target (3, 'TERRAIN_SEA_POLAR') base (3, 24, -1, 0, -1, -1, 23) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 4524 live 2 TERRAIN_ICE target (3, 'TERRAIN_COAST') base (3, 17, -1, 0, -1, -1, 23) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 4653 live 2 TERRAIN_ICE target (3, 'TERRAIN_COAST') base (3, 17, 44, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 4896 live 2 TERRAIN_ICE target (3, 'TERRAIN_COAST') base (3, 17, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 4902 live 2 TERRAIN_ICE target (3, 'TERRAIN_COAST') base (3, 17, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 6258 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST') base (3, 17, -1, 0, -1, -1, 8) hold False city-adjacent [6381]
+INFO UNEXPLAINED C after T4 (turn 506) plot 6507 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST') base (3, 17, -1, 0, -1, -1, 7) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 6858 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 6900 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, 44, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 7017 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 7026 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, 45, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 7128 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 7131 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 7230 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 7260 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 7725 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 7) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 8241 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 8343 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 8361 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 8505 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 8733 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 8739 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 8748 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST_TROPICAL') base (3, 19, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 8859 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST') base (3, 17, 44, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 8865 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST') base (3, 17, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 9006 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST') base (3, 17, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 9213 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST') base (3, 17, -1, 0, -1, 115, 7) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 9252 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST') base (3, 17, 44, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 9462 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST') base (3, 17, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 9711 live 2 TERRAIN_HZ_SHELF target (3, 'TERRAIN_COAST') base (3, 17, -1, 0, -1, 115, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 10467 live 2 TERRAIN_ICE target (3, 'TERRAIN_COAST') base (3, 17, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 10833 live 2 TERRAIN_ICE target (3, 'TERRAIN_COAST') base (3, 17, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO UNEXPLAINED C after T4 (turn 506) plot 10959 live 2 TERRAIN_ICE target (3, 'TERRAIN_COAST_POLAR') base (3, 18, -1, 0, -1, -1, 8) hold False city-adjacent []
+INFO C after T4 (turn 506): differ from the rules' state - city 6, held 19, foreign 1, unexplained 36; feature-only differences 12
+INFO C after T5 (turn 560): differ from the rules' state - city 6, held 78, foreign 1, unexplained 0; feature-only differences 12
+INFO C after T5 (turn 572): differ from the rules' state - city 6, held 1, foreign 1, unexplained 0; feature-only differences 13
+INFO C: normaliser-grassland plot 5761 (stored shelf; the rules drown it at dials 0: True)
+INFO C: kept Plains 17; city founded mid-pulse (5776, 5775, 370)
+INFO C: end of Act I - kept {'road': 8, 'doorstep': 9}, 37 dry shelf plots without a reason given to the sea
+INFO C: fault plot 6258 dry: ter TERRAIN_PLAINS fx False base (2, 2, -1, 0, -1, 0, -1) target (2, 2) hold False known None city-near [6381]
+INFO C: fault plot 5775 dry: ter TERRAIN_PLAINS fx False base (2, 2, -1, 0, -1, -1, -1) target (2, 2) hold False known None city-near [5776]
+INFO C: fault plot 6876 dry: ter TERRAIN_SALT_FLATS fx False base None target (3, 35) hold False known (2, 10, -1) city-near True
+INFO C: fault class in T4: 40 items failed, 37 dry shelf plots drowned by the kept pulse
+INFO C: decision 30 - most plots one turn's land-road searches looked at: 681 (map 15376)
+INFO C: M2 - 7 of the player's 7 units beside the barbarian alive at the pulse end; strict (held path) True
+INFO C: most cost spent in one turn 1400 of 1400
+INFO C: 201 pulse turns, 2822 plots applied, 113 skipped, 78 held to pulse ends, 4 area rebuilds, 277 reshapes, 78 setPlotType
+INFO C: skips {'city': 26, 'road': 19, 'unit removed': 1, 'doorstep': 31, 'unit sent far': 8, 'error': 40, 'foreign': 1}
+INFO C: state begins [(0, 'T0'), (188, 'T1'), (278, 'T2'), (368, 'T3'), (458, 'T4'), (548, 'T5'), (728, 'L1'), (878, 'L2'), (938, 'W_THERA'), (998, 'L3'), (1148, 'L4'), (1358, 'L5'), (1508, 'L6'), (1718, 'W_SAMALAS'), (1748, 'L7'), (1988, 'L7D'), (2288, 'W_TAMBORA'), (2408, 'L8')]
+INFO C: counts {'green': 141, 'veg': 143, 'thaw': 1143, 'seaice-': 469, 'drown': 248, 'coast': 419, 'dry': 20, 'seaice+': 85, 'freeze': 203, 'lakedry': 23, 'lakefill': 6}; drowned owned shelf {1: 5, 0: 3}; answer 1 (asked turn 2)
+INFO C: overtaken states []; finished ['T1', 'T2', 'T3', 'T4', 'T5', 'T5']; pulse turns {'T1': 47, 'T2': 19, 'T3': 63, 'T4': 48, 'T5': 24}
+INFO D: 266 shelf plots dry at T0, 9 owned by player 0 (8 farmed)
+INFO D: M2 units placed for T1: barbarian on 4030 with 7 of the player's units around it, air unit on 4148
+INFO D after T1 (turn 235): differ from the rules' state - city 2, held 5, foreign 1, unexplained 0; feature-only differences 3
+INFO D: 76 sea-ice plots in T2; a ship with cargo put on plot [11230]
+INFO D after T2 (turn 297): differ from the rules' state - city 2, held 5, foreign 1, unexplained 0; feature-only differences 4
+INFO D: decision 34 a - 6 units on T3 drownings, every plot within 6 rings closed to them
+INFO D after T3 (turn 431): differ from the rules' state - city 6, held 7, foreign 1, unexplained 0; feature-only differences 8
+INFO D: city razed at turn 298 (after T2)
+INFO D: decision 31 - a scout on I2's bridge plot 6606 at T4's pulse start, no plot within 6 rings open to it
+INFO D: X4 founded at turn 460 in T4's pulse (item 23), its bridge still dry
+INFO D after T4 (turn 506): differ from the rules' state - city 6, held 18, foreign 1, unexplained 0; feature-only differences 13
+INFO D: X2b razed at turn 550 inside T5's pulse; dry bridge plots then [6269, 6268]
+INFO D after T5 (turn 560): differ from the rules' state - city 6, held 33, foreign 1, unexplained 0; feature-only differences 13
+INFO D after T5 (turn 572): differ from the rules' state - city 6, held 1, foreign 1, unexplained 0; feature-only differences 13
+INFO D: normaliser-grassland plot 5761 (stored shelf; the rules drown it at dials 0: True)
+INFO D: kept Plains 14; city founded mid-pulse (5776, 5775, 370)
+INFO D: end of Act I - kept {'road': 6, 'doorstep': 8}, 2 dry shelf plots without a reason given to the sea
+INFO D: decision 30 - most plots one turn's land-road searches looked at: 681 (map 15376)
+INFO D: M2 - 7 of the player's 7 units beside the barbarian alive at the pulse end; strict (held path) True
+INFO D: most cost spent in one turn 1400 of 1400
+INFO D: 201 pulse turns, 2812 plots applied, 79 skipped, 81 held to pulse ends, 4 area rebuilds, 280 reshapes, 81 setPlotType
+INFO D: skips {'city': 29, 'road': 19, 'unit removed': 1, 'doorstep': 34, 'unit sent far': 8, 'foreign': 1}
+INFO D: state begins [(0, 'T0'), (188, 'T1'), (278, 'T2'), (368, 'T3'), (458, 'T4'), (548, 'T5')]
+INFO D: counts {'green': 141, 'veg': 140, 'thaw': 1143, 'seaice-': 469, 'drown': 251, 'coast': 412, 'dry': 20, 'seaice+': 85, 'freeze': 203, 'lakedry': 23, 'lakefill': 6}; drowned owned shelf {1: 5, 0: 3}; answer 2 (asked turn 2)
+INFO D: overtaken states []; finished ['T1', 'T2', 'T3', 'T4', 'T5', 'T5']; pulse turns {'T1': 47, 'T2': 19, 'T3': 63, 'T4': 48, 'T5': 24}
+INFO E: 266 shelf plots dry at T0, 9 owned by player 0 (8 farmed)
+INFO E: M2 units placed for T1: barbarian on 4030 with 7 of the player's units around it, air unit on 4148
+INFO E: decision 34 a - 6 units on T3 drownings, every plot within 6 rings closed to them
+INFO E: decision 31 - a scout on I2's bridge plot 6606 at T4's pulse start, no plot within 6 rings open to it
+INFO E: X4 founded at turn 116 in T4's pulse (item 385), its bridge still dry
+INFO E after L6 (turn 364): differ from the rules' state - city 6, held 46, foreign 1, unexplained 0; feature-only differences 15
+INFO E after L7 (turn 412): differ from the rules' state - city 5, held 0, foreign 1, unexplained 0; feature-only differences 14
+INFO E after L7D (turn 460): differ from the rules' state - city 5, held 0, foreign 1, unexplained 0; feature-only differences 13
+INFO E after W_TAMBORA (turn 494): differ from the rules' state - city 5, held 0, foreign 1, unexplained 0; feature-only differences 13
+INFO E after L8 (turn 544): differ from the rules' state - city 5, held 0, foreign 1, unexplained 0; feature-only differences 14
+INFO E: normaliser-grassland plot 5761 (stored shelf; the rules drown it at dials 0: True)
+INFO E: kept Plains 21; city founded mid-pulse (5776, 5775, 98)
+INFO E: no sea-ice plot for the stack
+INFO E: end of Act I - kept {'road': 8, 'doorstep': 13}, 2 dry shelf plots without a reason given to the sea
+INFO E: decision 30 - most plots one turn's land-road searches looked at: 681 (map 15376)
+INFO E: M2 - 7 of the player's 7 units beside the barbarian alive at the pulse end; strict (held path) False
+INFO E: most cost spent in one turn 1400 of 1400
+INFO E: 438 pulse turns, 14523 plots applied, 232 skipped, 20 held to pulse ends, 1 area rebuilds, 277 reshapes, 20 setPlotType
+INFO E: skips {'city': 91, 'doorstep': 70, 'unit sent far': 8, 'road': 52, 'foreign': 7, 'worked': 18, 'unit removed': 1}
+INFO E: state begins [(0, 'T0'), (60, 'T1'), (78, 'T2'), (96, 'T3'), (114, 'T4'), (132, 'T5'), (168, 'L1'), (198, 'L2'), (210, 'W_THERA'), (222, 'L3'), (252, 'L4'), (295, 'L5'), (324, 'L6'), (366, 'W_SAMALAS'), (372, 'L7'), (420, 'L7D'), (480, 'W_TAMBORA'), (504, 'L8')]
+INFO E: counts {'green': 712, 'veg': 959, 'thaw': 6098, 'seaice+': 224, 'seaice-': 3057, 'lakedry': 160, 'lakefill': 5, 'drown': 1217, 'dry': 271, 'coast': 1096, 'emerge': 5, 'freeze': 733}; drowned owned shelf {0: 3, 1: 2}; answer 0 (asked turn 2)
+INFO E: overtaken states [(78, '^T1', 287), (96, '^T2', 349), (114, '^T3', 418), (132, '^T4', 638), (168, '^T5', 1202), (198, '^L1', 1245), (210, '^L2', 1311), (222, '^W_THERA', 891), (252, '^L3', 1403), (295, '^L4', 1815), (324, '^L5', 1724), (366, '^L6', 1), (372, '^W_SAMALAS', 70), (504, '^~W_TAMBORA', 70)]; finished ['L6', 'L7', 'L7D', 'W_TAMBORA', 'L8']; pulse turns {'T1': 17, 'T2': 17, 'T3': 17, 'T4': 17, 'T5': 35, 'L1': 29, 'L2': 11, 'W_THERA': 11, 'L3': 29, 'L4': 42, 'L5': 28, 'L6': 41, 'W_SAMALAS': 5, 'L7': 40, 'L7D': 40, 'W_TAMBORA': 14, '~W_TAMBORA': 5, 'L8': 40}
+INFO E (the authors' tables, Eternity): 47 of 54 stories could fire at least once; never: ['EVENTTRIGGER_HZ_FD_T1_TWO_ROADS_SOUTH', 'EVENTTRIGGER_HZ_FD_T2_REINDEER_AUTUMN', 'EVENTTRIGGER_HZ_FD_T2_WHAT_BROUGHT_THE_COLD', 'EVENTTRIGGER_HZ_FD_T3_LAKE_IN_THE_TENERE', 'EVENTTRIGGER_HZ_FD_T3_WHERE_THE_GIANTS_WENT', 'EVENTTRIGGER_HZ_FD_T4_BLACK_SEA_QUESTION', 'EVENTTRIGGER_HZ_FD_T4_LAKE_AS_LARGE_AS_A_SEA']
+INFO H: most cost spent in one turn 0 of 1400
+INFO H: 0 pulse turns, 0 plots applied, 0 skipped, 0 held to pulse ends, 0 area rebuilds, 0 reshapes, 0 setPlotType
+INFO H: skips {}
+INFO H: state begins [(32, 'L1'), (62, 'L2'), (74, 'W_THERA'), (86, 'L3'), (116, 'L4'), (158, 'L5'), (188, 'L6'), (230, 'W_SAMALAS'), (236, 'L7'), (284, 'L7D'), (344, 'W_TAMBORA'), (368, 'L8')]
+INFO H: counts {}; drowned owned shelf {}; answer 0 (asked turn 2)
+INFO H: overtaken states []; finished []; pulse turns {}
+INFO S1: 266 shelf plots dry at T0, 9 owned by player 0 (8 farmed)
+INFO S1: M2 units placed for T1: barbarian on 4030 with 7 of the player's units around it, air unit on 4148
+INFO S1: S2 edits at turn 64: terrain of 5618 -> TERRAIN_PLAINS, feature of 3913 removed
+INFO S1: decision 34 a - 6 units on T3 drownings, every plot within 6 rings closed to them
+INFO S1: decision 31 - a scout on I2's bridge plot 6606 at T4's pulse start, no plot within 6 rings open to it
+INFO S1: X4 founded at turn 100 in T4's pulse (item 385), its bridge still dry
+INFO S1 after L4 (turn 275): differ from the rules' state - city 5, held 45, foreign 2, unexplained 0; feature-only differences 15
+INFO S1 after L5 (turn 303): differ from the rules' state - city 5, held 0, foreign 2, unexplained 0; feature-only differences 15
+INFO S1 after L6 (turn 336): differ from the rules' state - city 6, held 0, foreign 2, unexplained 0; feature-only differences 19
+INFO S1 after L7 (turn 379): differ from the rules' state - city 5, held 0, foreign 2, unexplained 0; feature-only differences 15
+INFO S1 after L7D (turn 418): differ from the rules' state - city 5, held 0, foreign 2, unexplained 0; feature-only differences 14
+INFO S1 after ~W_TAMBORA (turn 476): differ from the rules' state - city 5, held 0, foreign 2, unexplained 0; feature-only differences 85
+INFO S1 after L8 (turn 511): differ from the rules' state - city 5, held 0, foreign 2, unexplained 0; feature-only differences 86
+INFO S1: normaliser-grassland plot 5761 (stored shelf; the rules drown it at dials 0: True)
+INFO S1: kept Plains 21; city founded mid-pulse (5776, 5775, 82)
+INFO S1: no sea-ice plot for the stack
+INFO S1: end of Act I - kept {'road': 8, 'doorstep': 13}, 1 dry shelf plots without a reason given to the sea
+INFO S1: decision 30 - most plots one turn's land-road searches looked at: 681 (map 15376)
+INFO S1: M2 - 7 of the player's 7 units beside the barbarian alive at the pulse end; strict (held path) False
+INFO S1: most cost spent in one turn 1400 of 1400
+INFO S1: 351 pulse turns, 12466 plots applied, 204 skipped, 20 held to pulse ends, 1 area rebuilds, 277 reshapes, 20 setPlotType
+INFO S1: skips {'city': 101, 'foreign': 16, 'doorstep': 45, 'unit sent far': 8, 'road': 38, 'worked': 10, 'unit removed': 1}
+INFO S1: state begins [(0, 'T0'), (44, 'T1'), (62, 'T2'), (80, 'T3'), (98, 'T4'), (116, 'T5'), (152, 'L1'), (182, 'L2'), (194, 'W_THERA'), (206, 'L3'), (236, 'L4'), (278, 'L5'), (308, 'L6'), (350, 'W_SAMALAS'), (356, 'L7'), (404, 'L7D'), (464, 'W_TAMBORA'), (488, 'L8')]
+INFO S1: counts {'green': 713, 'veg': 978, 'thaw': 5686, 'seaice-': 2167, 'drown': 852, 'seaice+': 271, 'lakedry': 114, 'lakefill': 5, 'dry': 403, 'coast': 383, 'emerge': 5, 'freeze': 903}; drowned owned shelf {0: 3, 1: 2}; answer 0 (asked turn 2)
+INFO S1: overtaken states [(62, '^T1', 287), (80, '^T2', 415), (98, '^T3', 418), (116, '^T4', 638), (152, '^T5', 1224), (182, '^L1', 1260), (194, '^L2', 1327), (200, '^W_THERA', 559), (206, '^~W_THERA', 581), (230, '^L3', 1438), (236, '^~L3', 399), (278, '^L4', 12), (356, '^W_SAMALAS', 70), (470, '^W_TAMBORA', 139)]; finished ['L4', 'L5', 'L6', 'L7', 'L7D', '~W_TAMBORA', 'L8']; pulse turns {'T1': 17, 'T2': 17, 'T3': 17, 'T4': 17, 'T5': 35, 'L1': 29, 'L2': 11, 'W_THERA': 5, '~W_THERA': 5, 'L3': 23, '~L3': 5, 'L4': 41, 'L5': 25, 'L6': 28, 'W_SAMALAS': 5, 'L7': 23, 'L7D': 14, 'W_TAMBORA': 5, '~W_TAMBORA': 6, 'L8': 23}
+INFO S2: 266 shelf plots dry at T0, 9 owned by player 0 (8 farmed)
+INFO S2: M2 units placed for T1: barbarian on 4030 with 7 of the player's units around it, air unit on 4148
+INFO S2: S2 edits at turn 64: terrain of 5618 -> TERRAIN_PLAINS, feature of 3913 removed
+INFO S2: decision 34 a - 6 units on T3 drownings, every plot within 6 rings closed to them
+INFO S2: decision 31 - a scout on I2's bridge plot 6606 at T4's pulse start, no plot within 6 rings open to it
+INFO S2: X4 founded at turn 100 in T4's pulse (item 385), its bridge still dry
+INFO S2 after L4 (turn 275): differ from the rules' state - city 5, held 45, foreign 2, unexplained 0; feature-only differences 15
+INFO S2 after L5 (turn 303): differ from the rules' state - city 5, held 0, foreign 2, unexplained 0; feature-only differences 15
+INFO S2 after L6 (turn 336): differ from the rules' state - city 6, held 0, foreign 2, unexplained 0; feature-only differences 19
+INFO S2 after L7 (turn 379): differ from the rules' state - city 5, held 0, foreign 2, unexplained 0; feature-only differences 15
+INFO S2 after L7D (turn 418): differ from the rules' state - city 5, held 0, foreign 2, unexplained 0; feature-only differences 14
+INFO S2 after ~W_TAMBORA (turn 476): differ from the rules' state - city 5, held 0, foreign 2, unexplained 0; feature-only differences 85
+INFO S2 after L8 (turn 511): differ from the rules' state - city 5, held 0, foreign 2, unexplained 0; feature-only differences 86
+INFO S2: normaliser-grassland plot 5761 (stored shelf; the rules drown it at dials 0: True)
+INFO S2: kept Plains 21; city founded mid-pulse (5776, 5775, 82)
+INFO S2: no sea-ice plot for the stack
+INFO S2: end of Act I - kept {'road': 8, 'doorstep': 13}, 1 dry shelf plots without a reason given to the sea
+INFO S2: decision 30 - most plots one turn's land-road searches looked at: 681 (map 15376)
+INFO S2: M2 - 7 of the player's 7 units beside the barbarian alive at the pulse end; strict (held path) False
+INFO S2: most cost spent in one turn 1400 of 1400
+INFO S2: 351 pulse turns, 12466 plots applied, 204 skipped, 20 held to pulse ends, 1 area rebuilds, 277 reshapes, 20 setPlotType
+INFO S2: skips {'city': 101, 'foreign': 16, 'doorstep': 45, 'unit sent far': 8, 'road': 38, 'worked': 10, 'unit removed': 1}
+INFO S2: state begins [(0, 'T0'), (44, 'T1'), (62, 'T2'), (80, 'T3'), (98, 'T4'), (116, 'T5'), (152, 'L1'), (182, 'L2'), (194, 'W_THERA'), (206, 'L3'), (236, 'L4'), (278, 'L5'), (308, 'L6'), (350, 'W_SAMALAS'), (356, 'L7'), (404, 'L7D'), (464, 'W_TAMBORA'), (488, 'L8')]
+INFO S2: counts {'green': 713, 'veg': 978, 'thaw': 5686, 'seaice-': 2167, 'drown': 852, 'seaice+': 271, 'lakedry': 114, 'lakefill': 5, 'dry': 403, 'coast': 383, 'emerge': 5, 'freeze': 903}; drowned owned shelf {0: 3, 1: 2}; answer 0 (asked turn 2)
+INFO S2: overtaken states [(62, '^T1', 287), (80, '^T2', 415), (98, '^T3', 418), (116, '^T4', 638), (152, '^T5', 1224), (182, '^L1', 1260), (194, '^L2', 1327), (200, '^W_THERA', 559), (206, '^~W_THERA', 581), (230, '^L3', 1438), (236, '^~L3', 399), (278, '^L4', 12), (356, '^W_SAMALAS', 70), (470, '^W_TAMBORA', 139)]; finished ['L4', 'L5', 'L6', 'L7', 'L7D', '~W_TAMBORA', 'L8']; pulse turns {'T1': 17, 'T2': 17, 'T3': 17, 'T4': 17, 'T5': 35, 'L1': 29, 'L2': 11, 'W_THERA': 5, '~W_THERA': 5, 'L3': 23, '~L3': 5, 'L4': 41, 'L5': 25, 'L6': 28, 'W_SAMALAS': 5, 'L7': 23, 'L7D': 14, 'W_TAMBORA': 5, '~W_TAMBORA': 6, 'L8': 23}
+INFO IDLE: 164 x 164, 59 cities of 12 players, 54 stories, a running Holocene game activated at column 30, 30 idle turns (pulse on 0)
+INFO IDLE: BeginActivePlayerTurn                  0.001 ms a turn (mean), 0.001 ms (cheapest turn)
+INFO IDLE: BeginGameTurn                          0.004 ms a turn (mean), 0.003 ms (cheapest turn)
+INFO IDLE: canAsk (all players)                   0.018 ms a turn (mean), 0.014 ms (cheapest turn)
+INFO IDLE: storyCanDo (all players x stories)     0.721 ms a turn (mean), 0.645 ms (cheapest turn)
+INFO IDLE: warmingCanDo (all players)             0.019 ms a turn (mean), 0.016 ms (cheapest turn)
+INFO IDLE: the first turn of the session (activation of a running game: frozen baseline, net, markers) 221.0 ms
+INFO IDLE: the record in the save: 42080 bytes (pickle), 0.03 ms (BugData pickles it at every save)
+
+RESULT: 0 of 520 checks failed (python 3.11.7)

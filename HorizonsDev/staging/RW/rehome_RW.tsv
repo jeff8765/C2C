@@ -1,0 +1,2 @@
+type	kind	old_tech	new_tech	why
+BUILDING_SUN_TZUS_ART_OF_WAR	building	TECH_MILITARY_TRAINING	TECH_HZ_MILITARY_TREATISES	Sun Tzu's Art of War (core World Wonder) IS the subject of Military Treatises. Review r11-rev-t1, final plan: python tools/rehome_check_r11.py BUILDING_SUN_TZUS_ART_OF_WAR TECH_HZ_MILITARY_TREATISES -> VERDICT: SAFE-LATER (column 33 -> 40, later by 7, within the 9-column limit for a live wonder; nothing stranded; one reference, BUILDING_CULTURE_CHINESE BuildingProductionModifiers, not stranded). Accepted (DECISIONS_R11 10). iCost 1296 stays.

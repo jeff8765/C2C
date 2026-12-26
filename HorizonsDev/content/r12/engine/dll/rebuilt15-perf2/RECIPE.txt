@@ -1,0 +1,9 @@
+rebuilt15-perf2 recipe (2026-12-01, r12-eng): rebuilt14 + apply_patches15perf.py (all items P0-P9, PY) - the turn-time build
+(no map-work code). Differs from rebuilt15-perf by P0 (best route "computed: none") and P9 (research choice building lists).
+base: C:\Users\jeffr\HorizonsStore\engine\c2cbuild14\Sources (read-only rebuilt14 source)
+then: python content/r12/engine/apply_patches15perf.py --src=<copy>/Sources   (scripts/ holds the copies used)
+proof: fresh copy of c2cbuild14\Sources + the script = c2cbuild15\Sources at build time, 857 files, 0 differing
+build: bash build15.sh 15perf2 in C:\Users\jeffr\HorizonsStore\engine\c2cbuild15, 19:12-20:26 (link ~70 min, busy PC), exit=0;
+       warnings as rebuilt14 (C4244 CvPlayer.cpp, LNK4089)
+interface: engine\pecompare.py vs rebuilt14 -> "compatible at the interface level"
+result: sha1.txt. NOT installed.

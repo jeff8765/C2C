@@ -1,0 +1,3884 @@
+{
+ "BUILD_MOAI_STATUES": {
+  "files": [
+   "Modules\\Cultures\\Cultures_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MEGALITH_CONSTRUCTION",
+   "ImprovementType": "IMPROVEMENT_MOAI",
+   "iTime": "200",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_BONUS_DONKEY": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_DONKEY",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_HORSE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_HORSE",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_ELEPHANTS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_ELEPHANTS",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_BISON": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_BISON",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_CAMEL": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_CAMEL",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_COW": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_COW",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_DEER": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_DEER",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_BEAVERS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_BEAVERS",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_KANGAROO": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_KANGAROO",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_LLAMA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_LLAMA",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_MAMMOTH": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_MAMMOTH",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_PIG": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_PIG",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_POULTRY": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_POULTRY",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_RABBIT": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_RABBIT",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_SEA_LION_AND_SEAL": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_SEA_LION_AND_SEAL",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_SHEEP": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_SHEEP",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_WALRUS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_WALRUS",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_GUINEA_PIGS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_GUINEA_PIGS",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_PARROTS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_PARROTS",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_BARLEY": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_BARLEY",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_CORN": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_CORN",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_FLAX": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_FLAX",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_POMEGRANATE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_POMEGRANATE",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_KAVA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_KAVA",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_GUAVAS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_GUAVAS",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_MELONS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_MELONS",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_POTATOES": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_POTATOES",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_PUMPKIN": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_PUMPKIN",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_RICE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_RICE",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_SQUASH": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_SQUASH",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_WHEAT": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_WHEAT",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_ALMONDS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_ALMONDS",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_APPLE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_APPLE",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_BANANA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_BANANA",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_COCONUT": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_COCONUT",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_DATES": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_DATES",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_FIG": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_FIG",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_LEMONS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_LEMONS",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_MANGO": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_MANGO",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_OLIVES": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_OLIVES",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_PAPAYA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_PAPAYA",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_PISTACHIO": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_PISTACHIO",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_GRAPES": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_GRAPES",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_HENNA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_HENNA",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_INDIGO": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_INDIGO",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_RUBBER": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_RUBBER",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_PRIME_TIMBER": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_PRIME_TIMBER",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_HEMP": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_HEMP",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_COCA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_COCA",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_COCOA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_COCOA",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_COFFEE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_COFFEE",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_COTTON": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_COTTON",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_INCENSE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_INCENSE",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_MUSHROOMS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_MUSHROOMS",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_OPIUM": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_OPIUM",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_PAPYRUS": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_PAPYRUS",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_PEYOTE": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_PEYOTE",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_PRICKLY_PEAR": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_PRICKLY_PEAR",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_RESIN": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_RESIN",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_SILK": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_SILK",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_SPICES": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_SPICES",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_SUGAR": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_SUGAR",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_TEA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_TEA",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_TOBACCO": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_TOBACCO",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_BONUS_VANILLA": {
+  "files": [
+   "Modules\\NotSoGood\\AnimalPlacing\\AnimalPlacing_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "NONE",
+   "ImprovementType": "IMPROVEMENT_BONUS_VANILLA",
+   "RouteType": "NONE",
+   "iTime": "200",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_LUNAR_PATH": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_COLONIZATION",
+   "ObsoleteTech": "TECH_SUPERSONIC_RAILS",
+   "RouteType": "ROUTE_LUNAR_PATH",
+   "iTime": "600",
+   "iCost": "20",
+   "bKill": "0"
+  }
+ },
+ "BUILD_PLANETARY_MAGLEV": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SUPERSONIC_RAILS",
+   "RouteType": "ROUTE_PLANETARY_MAGLEV",
+   "iTime": "600",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_ORBITAL_TRAJECTORY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS",
+   "RouteType": "ROUTE_ORBITAL_TRAJECTORY",
+   "iTime": "600",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SOLAR_TRAJECTORY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ASTROGATION_CONSTELLATION",
+   "RouteType": "ROUTE_SOLAR_TRAJECTORY",
+   "iTime": "600",
+   "iCost": "100",
+   "bKill": "0"
+  }
+ },
+ "BUILD_WORMHOLE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WORMHOLE_TRAVERSAL",
+   "RouteType": "ROUTE_WORMHOLE",
+   "iTime": "600",
+   "iCost": "150",
+   "bKill": "0"
+  }
+ },
+ "BUILD_COMPACT_WORMHOLE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COMPACT_WORMHOLES",
+   "RouteType": "ROUTE_COMPACT_WORMHOLE",
+   "iTime": "600",
+   "iCost": "150",
+   "bKill": "0"
+  }
+ },
+ "BUILD_MEGAWORMHOLE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MEGAWORMHOLES",
+   "RouteType": "ROUTE_MEGAWORMHOLE",
+   "iTime": "600",
+   "iCost": "150",
+   "bKill": "0"
+  }
+ },
+ "BUILD_HYPERLANE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_HYPERLANES",
+   "RouteType": "ROUTE_HYPERLANE",
+   "iTime": "600",
+   "iCost": "150",
+   "bKill": "0"
+  }
+ },
+ "BUILD_ASPATIAL_ROUTE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SPATIAL_TRANSCENDENCE",
+   "RouteType": "ROUTE_ASPATIAL_ROUTE",
+   "iTime": "800",
+   "iCost": "150",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SPACE_STATION_LV1": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SPACE_STATIONS",
+   "ObsoleteTech": "TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS",
+   "ImprovementType": "IMPROVEMENT_SPACE_STATION_LV1",
+   "RouteType": "NONE",
+   "iTime": "6000",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SPACE_STATION_LV2": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SPACE_TOURISM",
+   "ObsoleteTech": "TECH_ADVANCED_ENVIRONMENTAL_SYSTEMS",
+   "ImprovementType": "IMPROVEMENT_SPACE_STATION_LV2",
+   "RouteType": "NONE",
+   "iTime": "9000",
+   "iCost": "500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SPACE_STATION_LV3": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ASTEROID_MINING",
+   "ImprovementType": "IMPROVEMENT_SPACE_STATION_LV3",
+   "RouteType": "NONE",
+   "iTime": "12000",
+   "iCost": "800",
+   "bKill": "0"
+  }
+ },
+ "BUILD_LUNAR_ARCOLOGY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MEGASTRUCTURES",
+   "ImprovementType": "IMPROVEMENT_LUNAR_ARCOLOGY",
+   "RouteType": "NONE",
+   "iTime": "3000",
+   "iCost": "1500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_COSMIC_EXPANSION_NODE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_DARK_ENERGY_HARVESTING",
+   "ImprovementType": "IMPROVEMENT_COSMIC_EXPANSION_NODE",
+   "RouteType": "NONE",
+   "iTime": "3000",
+   "iCost": "1500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_TRUE_VACUUM": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CONTROLLED_VACUUM_COLLAPSE",
+   "ImprovementType": "IMPROVEMENT_TRUE_VACUUM",
+   "RouteType": "NONE",
+   "iTime": "3000",
+   "iCost": "1500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_VENUS_SURFACE_MINE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ABYSS_COLONIZATION",
+   "ImprovementType": "IMPROVEMENT_VENUS_SURFACE_MINE",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_VENUS_AERIAL_FARM": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_BOTANICAL_ALCHEMY",
+   "ImprovementType": "IMPROVEMENT_VENUS_AERIAL_FARM",
+   "RouteType": "NONE",
+   "iTime": "4000",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_MARTIAN_MINE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANETARY_EXTRACTION",
+   "ImprovementType": "IMPROVEMENT_MARTIAN_MINE",
+   "RouteType": "NONE",
+   "iTime": "4000",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_MARTIAN_FARM": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_EXTRATERRESTRIAL_AGRICULTURE",
+   "ImprovementType": "IMPROVEMENT_MARTIAN_FARM",
+   "RouteType": "NONE",
+   "iTime": "4000",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_DYSON_SPHERE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ASTROENGINEERING",
+   "ImprovementType": "IMPROVEMENT_DYSON_SPHERE",
+   "RouteType": "NONE",
+   "iTime": "4000",
+   "iCost": "400",
+   "bKill": "0"
+  }
+ },
+ "BUILD_CISLUNAR_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ION_BEAMS",
+   "ImprovementType": "IMPROVEMENT_CISLUNAR_BASE",
+   "RouteType": "NONE",
+   "iTime": "2000",
+   "iCost": "150",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SOLAR_SYSTEM_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SOLAR_ORDNANCE",
+   "ImprovementType": "IMPROVEMENT_SOLAR_SYSTEM_BASE",
+   "RouteType": "NONE",
+   "iTime": "4000",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_INTERSTELLAR_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEAPONIZED_GRAVITY_FIELDS",
+   "ImprovementType": "IMPROVEMENT_INTERSTELLAR_BASE",
+   "RouteType": "NONE",
+   "iTime": "3000",
+   "iCost": "400",
+   "bKill": "0"
+  }
+ },
+ "BUILD_INTERGALACTIC_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_EXTREME_ENERGY_WEAPONS",
+   "ImprovementType": "IMPROVEMENT_INTERGALACTIC_BASE",
+   "RouteType": "NONE",
+   "iTime": "3000",
+   "iCost": "400",
+   "bKill": "0"
+  }
+ },
+ "BUILD_HYPERSPACE_BUNKER": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COSMIC_WARFARE",
+   "ImprovementType": "IMPROVEMENT_HYPERSPACE_BUNKER",
+   "RouteType": "NONE",
+   "iTime": "3000",
+   "iCost": "400",
+   "bKill": "0"
+  }
+ },
+ "BUILD_TERRAFORM_MOON": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_TERRAFORMING",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_MOON",
+   "iTime": "2500",
+   "iCost": "30",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_GREEN_MOON"
+  }
+ },
+ "BUILD_TERRAFORM_MARS": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANETARY_TERRAFORMING",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_MARS",
+   "iTime": "2500",
+   "iCost": "30",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_GREEN_MARS"
+  }
+ },
+ "BUILD_TERRAFORM_NEUTRON_STAR": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_INDUCED_SUPERNOVA",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_NEUTRON_STAR",
+   "iTime": "2500",
+   "iCost": "30",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_NEUTRON_STAR"
+  }
+ },
+ "BUILD_TERRAFORM_HYPERSPACE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_DUALFLUX_QUANTUM_TEMPORAL_RIFT",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_HYPERSPACE",
+   "iTime": "2500",
+   "iCost": "30",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_HYPERSPACE"
+  }
+ },
+ "BUILD_TERRAFORM_PAST": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TIME_REVERSAL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_PAST",
+   "iTime": "2500",
+   "iCost": "30",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_DISTANT_PAST"
+  }
+ },
+ "BUILD_TERRAFORM_FUTURE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TIME_REVERSAL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_FUTURE",
+   "iTime": "2500",
+   "iCost": "30",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_DISTANT_FUTURE"
+  }
+ },
+ "BUILD_TERRAFORM_BRANESPACE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_STRING_MANIPULATION",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_BRANESPACE",
+   "iTime": "2500",
+   "iCost": "30",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_BRANESPACE"
+  }
+ },
+ "BUILD_PLACE_ASTEROID": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ASTEROID_BELT_PROBES",
+   "ImprovementType": "IMPROVEMENT_PLACE_ASTEROID",
+   "iTime": "2500",
+   "iCost": "30",
+   "bKill": "0",
+   "FeatureChange": "FEATURE_ASTEROIDS"
+  }
+ },
+ "BUILD_PLACE_GALAXY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GALACTIFORMING",
+   "ImprovementType": "IMPROVEMENT_PLACE_GALAXY",
+   "iTime": "2500",
+   "iCost": "30",
+   "bKill": "0",
+   "FeatureChange": "FEATURE_GALAXY"
+  }
+ },
+ "BUILD_SPACE_SOLAR_ARRAY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SOLAR_PROPULSION",
+   "ImprovementType": "IMPROVEMENT_SPACE_SOLAR_ARRAY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SOLAR_CONCENTRATOR": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SOLAR_ORDNANCE",
+   "ImprovementType": "IMPROVEMENT_SOLAR_CONCENTRATOR",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "400",
+   "bKill": "0"
+  }
+ },
+ "BUILD_DISTANT_PAST_CITY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TIME_REVERSAL",
+   "ImprovementType": "IMPROVEMENT_DISTANT_PAST_CITY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "400",
+   "bKill": "0"
+  }
+ },
+ "BUILD_DISTANT_FUTURE_CITY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TIME_REVERSAL",
+   "ImprovementType": "IMPROVEMENT_DISTANT_FUTURE_CITY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "400",
+   "bKill": "0"
+  }
+ },
+ "BUILD_ASTEROID_MINE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ASTEROID_MINING",
+   "ImprovementType": "IMPROVEMENT_ASTEROID_MINE",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_BRANE_FACTORY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_BRANE_CONSTRUCTION",
+   "ImprovementType": "IMPROVEMENT_BRANE_FACTORY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_BRANE_FARM": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_BRANE_CONSTRUCTION",
+   "ImprovementType": "IMPROVEMENT_BRANE_FARM",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SPIRITUAL_REALM": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SPIRITUAL_REALMS",
+   "ImprovementType": "IMPROVEMENT_SPIRITUAL_REALM",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_INTERSTELLAR_TRADING_POST": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_INTERSTELLAR_TRADE",
+   "ImprovementType": "IMPROVEMENT_INTERSTELLAR_TRADING_POST",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SOLAR_TRADING_POST": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MAGNETIC_SAILS",
+   "ImprovementType": "IMPROVEMENT_SOLAR_TRADING_POST",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SUN_SCOOP": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_STAR_LIFTING",
+   "ImprovementType": "IMPROVEMENT_SUN_SCOOP",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_JOVIAN_SCOOP": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COLONY_ARCOLOGY",
+   "ImprovementType": "IMPROVEMENT_JOVIAN_SCOOP",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_JOVIAN_FLOATING_CITY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COLONY_ARCOLOGY",
+   "ImprovementType": "IMPROVEMENT_JOVIAN_FLOATING_CITY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_JOVIAN_LUNAR_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_KUIPER_BELT_EXPLORATION",
+   "ObsoleteTech": "TECH_LUNAR_MEGASTRUCTURES",
+   "ImprovementType": "IMPROVEMENT_JOVIAN_LUNAR_BASE",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_JOVIAN_LUNAR_ARCOLOGY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MEGASTRUCTURES",
+   "ImprovementType": "IMPROVEMENT_JOVIAN_LUNAR_ARCOLOGY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_PARATERRAFORMED_ASTEROID": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PARATERRAFORMING",
+   "ImprovementType": "IMPROVEMENT_PARATERRAFORMED_ASTEROID",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SUPERNOVA_MINE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_INDUCED_SUPERNOVA",
+   "ImprovementType": "IMPROVEMENT_SUPERNOVA_MINE",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_TERRAFORMED_PLANET": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOSYNTHESIS",
+   "ImprovementType": "IMPROVEMENT_TERRAFORMED_PLANET",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_ARTIFICIAL_PLANET": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ARTIFICIAL_PLANETS",
+   "ImprovementType": "IMPROVEMENT_ARTIFICIAL_PLANET",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_STAR_SCOOP": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_STAR_LIFTING",
+   "ImprovementType": "IMPROVEMENT_STAR_SCOOP",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_BLUE_SUPERGIANT_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ARTIFICIAL_STARS",
+   "ImprovementType": "IMPROVEMENT_BLUE_SUPERGIANT_COLONY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_BIOTIC_NEUTRON_STAR": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GRAND_UNIFICATION_BIOLOGY",
+   "ImprovementType": "IMPROVEMENT_BIOTIC_NEUTRON_STAR",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_NEUTRON_STAR_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_NEUTRONIUM",
+   "ImprovementType": "IMPROVEMENT_NEUTRON_STAR_COLONY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_BIOTIC_GALAXY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GALACTIC_ECOLOGY",
+   "ImprovementType": "IMPROVEMENT_BIOTIC_GALAXY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_HELIOFORMED_BROWN_DWARF": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ARTIFICIAL_STARS",
+   "ImprovementType": "IMPROVEMENT_HELIOFORMED_BROWN_DWARF",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_CISLUNAR_EXPANSION_MODULE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ORBITAL_MEGASTRUCTURES",
+   "ImprovementType": "IMPROVEMENT_CISLUNAR_EXPANSION_MODULE",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SATELLITE_STATION": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COLONY_ARCOLOGY",
+   "ObsoleteTech": "TECH_PLANET_ENGINEERING",
+   "ImprovementType": "IMPROVEMENT_SATELLITE_STATION",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_ARCOLOGY_MOON": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANET_ENGINEERING",
+   "ImprovementType": "IMPROVEMENT_ARCOLOGY_MOON",
+   "RouteType": "NONE",
+   "iTime": "3000",
+   "iCost": "800",
+   "bKill": "0"
+  }
+ },
+ "BUILD_INTERSTELLAR_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ADVANCED_SEEDSHIPS",
+   "ImprovementType": "IMPROVEMENT_INTERSTELLAR_COLONY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_INTERGALACTIC_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_INTERGALACTIC_COLONIZATION",
+   "ImprovementType": "IMPROVEMENT_INTERGALACTIC_COLONY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SUPERCLUSTER_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COSMIC_ENGINEERING",
+   "ImprovementType": "IMPROVEMENT_SUPERCLUSTER_COLONY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_OBSERVABLE_UNIVERSE_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CONTROLLED_INFLATION",
+   "ImprovementType": "IMPROVEMENT_OBSERVABLE_UNIVERSE_COLONY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_PARALLEL_UNIVERSE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_EXPERIMENTAL_COSMOLOGY",
+   "ImprovementType": "IMPROVEMENT_PARALLEL_UNIVERSE",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_TIME_MANIFOLD": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MULTIDIMENSIONAL_TIME",
+   "ImprovementType": "IMPROVEMENT_TIME_MANIFOLD",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_MERCURY_SOLAR_ARRAY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_DEEP_SPACE_COLONIES",
+   "ImprovementType": "IMPROVEMENT_MERCURY_SOLAR_ARRAY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_MERCURY_COLONY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_THERMAL_NEGATION",
+   "ImprovementType": "IMPROVEMENT_MERCURY_COLONY",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_INTERSTELLAR_RESEARCH_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANET_SCOUTING",
+   "ImprovementType": "IMPROVEMENT_INTERSTELLAR_RESEARCH_BASE",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_INTERGALACTIC_RESEARCH_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_INTERGALACTIC_COLONIZATION",
+   "ImprovementType": "IMPROVEMENT_INTERGALACTIC_RESEARCH_BASE",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_DISTANT_RESEARCH_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ENDLESS_EXPLORATION",
+   "ImprovementType": "IMPROVEMENT_DISTANT_RESEARCH_BASE",
+   "RouteType": "NONE",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_LUNAR_BASE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_COLONIZATION",
+   "ObsoleteTech": "TECH_PLANETARY_MANUFACTURING",
+   "ImprovementType": "IMPROVEMENT_LUNAR_BASE",
+   "RouteType": "NONE",
+   "iTime": "1000",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_LUNAR_OUTPOST": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "ObsoleteTech": "TECH_PLANETARY_MANUFACTURING",
+   "ImprovementType": "IMPROVEMENT_LUNAR_OUTPOST",
+   "RouteType": "NONE",
+   "iTime": "1000",
+   "iCost": "1500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_LUNAR_HABITATION_COMPLEX": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANETARY_MANUFACTURING",
+   "ImprovementType": "IMPROVEMENT_LUNAR_HABITATION_COMPLEX",
+   "RouteType": "NONE",
+   "iTime": "1000",
+   "iCost": "3000",
+   "bKill": "0"
+  }
+ },
+ "BUILD_LUNAR_MINE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "ImprovementType": "IMPROVEMENT_LUNAR_MINE",
+   "RouteType": "NONE",
+   "iTime": "2000",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_LUNAR_MINING_OUTPOST": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_COLONIZATION",
+   "ObsoleteTech": "TECH_LUNAR_MANUFACTURING",
+   "ImprovementType": "IMPROVEMENT_LUNAR_MINING_OUTPOST",
+   "RouteType": "NONE",
+   "iTime": "2000",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_COLONY_HABITAT_SMALL": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_COLONIZATION",
+   "ObsoleteTech": "TECH_LUNAR_TRADE",
+   "ImprovementType": "IMPROVEMENT_COLONY_HABITAT_SMALL",
+   "iTime": "1000",
+   "iCost": "300",
+   "bKill": "0"
+  }
+ },
+ "BUILD_COLONY_HABITAT_MEDIUM": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "ObsoleteTech": "TECH_LUNAR_TRADE",
+   "ImprovementType": "IMPROVEMENT_COLONY_HABITAT_MEDIUM",
+   "iTime": "1500",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_COLONY_HABITAT_LARGE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANETARY_MANUFACTURING",
+   "ObsoleteTech": "TECH_LUNAR_TRADE",
+   "ImprovementType": "IMPROVEMENT_COLONY_HABITAT_LARGE",
+   "iTime": "2000",
+   "iCost": "1000",
+   "bKill": "0"
+  }
+ },
+ "BUILD_COLONY_HABITAT_HUGE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_TRADE",
+   "ImprovementType": "IMPROVEMENT_COLONY_HABITAT_HUGE",
+   "iTime": "3000",
+   "iCost": "1500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_COLONY_HYDROPONICS": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "ImprovementType": "IMPROVEMENT_COLONY_HYDROPONICS",
+   "iTime": "800",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_COLONY_EXTRACTION_FACILITY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "ImprovementType": "IMPROVEMENT_COLONY_EXTRACTION_FACILITY",
+   "iTime": "1200",
+   "iCost": "500",
+   "bKill": "0"
+  }
+ },
+ "BUILD_COLONY_SOLAR_ARRAY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "ImprovementType": "IMPROVEMENT_COLONY_SOLAR_ARRAY",
+   "iTime": "1000",
+   "iCost": "300",
+   "bKill": "0"
+  }
+ },
+ "BUILD_COLONY_MANUFACTORY": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_LUNAR_MANUFACTURING",
+   "ImprovementType": "IMPROVEMENT_COLONY_MANUFACTORY",
+   "iTime": "1500",
+   "iCost": "800",
+   "bKill": "0"
+  }
+ },
+ "BUILD_LISTENING_NODE": {
+  "files": [
+   "Modules\\Pepper2000\\P2K_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANETARY_DEFENSES",
+   "ImprovementType": "IMPROVEMENT_LISTENING_NODE",
+   "iTime": "1000",
+   "iCost": "200",
+   "bKill": "0"
+  }
+ },
+ "BUILD_MESOAMERICAN_TEMPLE": {
+  "files": [
+   "Modules\\zWIP\\Sacred_Sites\\SacredSites_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "ImprovementType": "IMPROVEMENT_MESOAMERICAN_TEMPLE",
+   "iTime": "400",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_STONE_CIRCLE": {
+  "files": [
+   "Modules\\zWIP\\Sacred_Sites\\SacredSites_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MEGALITH_CONSTRUCTION",
+   "ImprovementType": "IMPROVEMENT_STONE_CIRCLE",
+   "iTime": "200",
+   "iCost": "0",
+   "bKill": "0"
+  }
+ },
+ "BUILD_ASIAN_TEMPLE": {
+  "files": [
+   "Modules\\zWIP\\Sacred_Sites\\SacredSites_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "ImprovementType": "IMPROVEMENT_ASIAN_TEMPLE",
+   "iTime": "400",
+   "iCost": "100",
+   "bKill": "0"
+  }
+ },
+ "BUILD_PYRAMIDS": {
+  "files": [
+   "Modules\\zWIP\\Sacred_Sites\\SacredSites_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "ImprovementType": "IMPROVEMENT_PYRAMIDS",
+   "iTime": "500",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_ZIGGURAT": {
+  "files": [
+   "Modules\\zWIP\\Sacred_Sites\\SacredSites_CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "ImprovementType": "IMPROVEMENT_ZIGGURAT",
+   "iTime": "400",
+   "iCost": "150",
+   "bKill": "0"
+  }
+ },
+ "BUILD_JUMPLANE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TELEPORTATION",
+   "RouteType": "ROUTE_JUMPLANE",
+   "iTime": "1200",
+   "iCost": "150",
+   "bKill": "0"
+  }
+ },
+ "BUILD_GRAVITY_TRAIN": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_FRICTIONLESS_FLIGHT",
+   "RouteType": "ROUTE_GRAVITY_TRAIN",
+   "iTime": "1000",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_VACTRAIN": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SUPERSONIC_RAILS",
+   "RouteType": "ROUTE_VACTRAIN",
+   "iTime": "800",
+   "iCost": "50",
+   "bKill": "0",
+   "TerrainStructs": "TERRAIN_DUNES(TECH_SKYROADS) TERRAIN_ICE(TECH_SKYROADS) TERRAIN_PEAK(TECH_SKYROADS)"
+  }
+ },
+ "BUILD_MAGLEV": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MAGNETIC_LEVITATION",
+   "ObsoleteTech": "TECH_TELEPORTATION",
+   "RouteType": "ROUTE_MAGLEV",
+   "iTime": "600",
+   "iCost": "30",
+   "bKill": "0",
+   "TerrainStructs": "TERRAIN_DUNES(TECH_INDUSTRIAL_ECOLOGY) TERRAIN_ICE(TECH_3D_PRINTING)"
+  }
+ },
+ "BUILD_HIGHWAY": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_HIGHWAY_SYSTEMS",
+   "ObsoleteTech": "TECH_SUPERSONIC_RAILS",
+   "RouteType": "ROUTE_HIGHWAY",
+   "iTime": "300",
+   "iCost": "3",
+   "bKill": "0"
+  }
+ },
+ "BUILD_ELECTRIC_RAILROAD": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ELECTRONICS",
+   "ObsoleteTech": "TECH_FRICTIONLESS_FLIGHT",
+   "RouteType": "ROUTE_ELECTRIC_RAILROAD",
+   "iTime": "500",
+   "iCost": "10",
+   "bKill": "0"
+  }
+ },
+ "BUILD_RAILROAD": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_RAILROAD",
+   "ObsoleteTech": "TECH_MAGNETIC_LEVITATION",
+   "RouteType": "ROUTE_RAILROAD",
+   "iTime": "400",
+   "iCost": "5",
+   "bKill": "0",
+   "TerrainStructs": "TERRAIN_HILL(TECH_NITROGLYCERIN) TERRAIN_JAGGED(TECH_NITROGLYCERIN) TERRAIN_DUNES(TECH_REFRIGERATION) TERRAIN_ICE(TECH_COMBUSTION) TERRAIN_PEAK(TECH_NITROGLYCERIN)"
+  }
+ },
+ "BUILD_PAVED_ROAD": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PAVED_ROADS",
+   "ObsoleteTech": "TECH_ELECTRONICS",
+   "RouteType": "ROUTE_PAVED_ROAD",
+   "iTime": "250",
+   "iCost": "2",
+   "bKill": "0",
+   "TerrainStructs": "TERRAIN_BADLAND(TECH_EXPLOSIVES) TERRAIN_DESERT(TECH_WEATHER_FORECASTING) TERRAIN_SALT_FLATS(TECH_RAILROAD) TERRAIN_TUNDRA(TECH_RAILROAD) TERRAIN_MARSH(TECH_RAILROAD) TERRAIN_HILL(TECH_SURVEYING) TERRAIN_JAGGED(TECH_EXPLOSIVES) TERRAIN_DUNES(TECH_DUMMY) TERRAIN_PERMAFROST(TECH_WEATHER_FORECASTING) TERRAIN_ICE(TECH_DUMMY) TERRAIN_PEAK(TECH_MOUNTAINEERING)"
+  }
+ },
+ "BUILD_ROAD": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ROAD_BUILDING",
+   "RouteType": "ROUTE_ROAD",
+   "iTime": "200",
+   "iCost": "1",
+   "bKill": "0",
+   "TerrainStructs": "TERRAIN_BADLAND(TECH_PAVED_ROADS) TERRAIN_DESERT(TECH_PAVED_ROADS) TERRAIN_SALT_FLATS(TECH_PAVED_ROADS) TERRAIN_TUNDRA(TECH_PAVED_ROADS) TERRAIN_MARSH(TECH_PAVED_ROADS) TERRAIN_HILL(TECH_PAVED_ROADS) TERRAIN_JAGGED(TECH_PAVED_ROADS) TERRAIN_DUNES(TECH_PAVED_ROADS) TERRAIN_PERMAFROST(TECH_PAVED_ROADS) TERRAIN_ICE(TECH_PAVED_ROADS) TERRAIN_PEAK(TECH_PAVED_ROADS)"
+  }
+ },
+ "BUILD_PATH": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_THE_WHEEL",
+   "ObsoleteTech": "TECH_RAILROAD",
+   "RouteType": "ROUTE_PATH",
+   "iTime": "150",
+   "iCost": "1",
+   "bKill": "0",
+   "TerrainStructs": "TERRAIN_BADLAND(TECH_ROAD_BUILDING) TERRAIN_DESERT(TECH_ROAD_BUILDING) TERRAIN_SALT_FLATS(TECH_ROAD_BUILDING) TERRAIN_TUNDRA(TECH_ROAD_BUILDING) TERRAIN_MARSH(TECH_ROAD_BUILDING) TERRAIN_HILL(TECH_ROAD_BUILDING) TERRAIN_JAGGED(TECH_ROAD_BUILDING) TERRAIN_DUNES(TECH_ROAD_BUILDING) TERRAIN_PERMAFROST(TECH_ROAD_BUILDING) TERRAIN_ICE(TECH_ROAD_BUILDING) TERRAIN_PEAK(TECH_ROAD_BUILDING)"
+  }
+ },
+ "BUILD_TRAIL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TRAILS",
+   "ObsoleteTech": "TECH_PAVED_ROADS",
+   "RouteType": "ROUTE_TRAIL",
+   "iTime": "150",
+   "iCost": "0",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SANITIZE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GENE_MANIPULATION",
+   "iTime": "600",
+   "iCost": "150",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SANITIZE_WATER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_AQUACULTURE",
+   "ImprovementType": "IMPROVEMENT_SANITIZE_WATER",
+   "iTime": "600",
+   "iCost": "200",
+   "bKill": "0"
+  }
+ },
+ "BUILD_CLEAR_FALLOUT_FAST": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGICAL_ENGINEERING",
+   "iTime": "200",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SCRUB_FALLOUT": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "ObsoleteTech": "TECH_ECOLOGICAL_ENGINEERING",
+   "iTime": "1000",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_WILDLIFE_SANCTUARY": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TOURISM",
+   "ImprovementType": "IMPROVEMENT_WILDLIFE_SANCTUARY",
+   "iTime": "500",
+   "iCost": "20",
+   "bKill": "0"
+  }
+ },
+ "BUILD_HUNTING_PRESERVE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MONARCHY",
+   "ObsoleteTech": "TECH_INFORMATION_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_HUNTING_PRESERVE",
+   "iTime": "400",
+   "iCost": "10",
+   "bKill": "0"
+  }
+ },
+ "BUILD_HUNTING_CAMP": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_CLASSICAL_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_HUNTING_CAMP",
+   "iTime": "300",
+   "iCost": "3",
+   "bKill": "0"
+  }
+ },
+ "BUILD_PASTURE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_VERTICAL_FARMING",
+   "ImprovementType": "IMPROVEMENT_PASTURE",
+   "iTime": "400",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_NOMADIC_HERD_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CANINE_DOMESTICATION",
+   "ImprovementType": "IMPROVEMENT_NOMADIC_HERD",
+   "iTime": "300",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_SCAVENGING_CAMP_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SCAVENGING",
+   "ObsoleteTech": "TECH_CLASSICAL_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_SCAVENGING_CAMP",
+   "iTime": "200",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_WINERY": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_FERMENTATION",
+   "ObsoleteTech": "TECH_VERTICAL_FARMING",
+   "ImprovementType": "IMPROVEMENT_WINERY",
+   "iTime": "500",
+   "iCost": "20",
+   "bKill": "0"
+  }
+ },
+ "BUILD_GRAPE_PICKING_CAMP": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_FERMENTATION",
+   "ImprovementType": "IMPROVEMENT_GRAPE_PICKING_CAMP",
+   "iTime": "200",
+   "iCost": "3",
+   "bKill": "0"
+  }
+ },
+ "BUILD_GRAPE_GATHERING_CAMP_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GATHERING",
+   "ObsoleteTech": "TECH_CLASSICAL_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_GRAPE_GATHERING_CAMP",
+   "iTime": "200",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_ORCHARD": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ORCHARDS",
+   "ObsoleteTech": "TECH_VERTICAL_FARMING",
+   "ImprovementType": "IMPROVEMENT_ORCHARD",
+   "iTime": "500",
+   "iCost": "15",
+   "bKill": "0"
+  }
+ },
+ "BUILD_FRUIT_PICKING_CAMP": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_ORCHARDS",
+   "ImprovementType": "IMPROVEMENT_FRUIT_PICKING_CAMP",
+   "iTime": "200",
+   "iCost": "3",
+   "bKill": "0"
+  }
+ },
+ "BUILD_FRUIT_GATHERING_CAMP_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GATHERING",
+   "ObsoleteTech": "TECH_CLASSICAL_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_FRUIT_GATHERING_CAMP",
+   "iTime": "200",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_PLANTATION": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CALENDAR",
+   "ObsoleteTech": "TECH_VERTICAL_FARMING",
+   "ImprovementType": "IMPROVEMENT_PLANTATION",
+   "iTime": "500",
+   "iCost": "15",
+   "bKill": "0"
+  }
+ },
+ "BUILD_PLANT_PICKING_CAMP": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_CALENDAR",
+   "ImprovementType": "IMPROVEMENT_PLANT_PICKING_CAMP",
+   "iTime": "200",
+   "iCost": "3",
+   "bKill": "0"
+  }
+ },
+ "BUILD_PLANT_GATHERING_CAMP_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GATHERING",
+   "ObsoleteTech": "TECH_CLASSICAL_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_PLANT_GATHERING_CAMP",
+   "iTime": "200",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_MUSHROOM_GATHERER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_VERTICAL_FARMING",
+   "ImprovementType": "IMPROVEMENT_MUSHROOM_GATHERER",
+   "iTime": "200",
+   "iCost": "3",
+   "bKill": "0"
+  }
+ },
+ "BUILD_MUSHROOM_GATHERER_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GATHERING",
+   "ObsoleteTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_MUSHROOM_GATHERER",
+   "iTime": "200",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_SILK_FARM": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SERICULTURE",
+   "ObsoleteTech": "TECH_VERTICAL_FARMING",
+   "ImprovementType": "IMPROVEMENT_SILK_FARM",
+   "iTime": "500",
+   "iCost": "15",
+   "bKill": "0"
+  }
+ },
+ "BUILD_GEOTHERMAL_FACTORY": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_VOLCANOLOGY",
+   "ImprovementType": "IMPROVEMENT_GEOTHERMAL_FACTORY",
+   "iTime": "2000",
+   "iCost": "150",
+   "bKill": "0"
+  }
+ },
+ "BUILD_ARCHEOLOGICAL_SITE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SCIENTIFIC_METHOD",
+   "ImprovementType": "IMPROVEMENT_ARCHEOLOGICAL_SITE",
+   "iTime": "500",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_HYDROCARBON_WELL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_REFINING",
+   "ImprovementType": "IMPROVEMENT_HYDROCARBON_WELL",
+   "iTime": "1000",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_TAR_GATHERER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_REFINING",
+   "ImprovementType": "IMPROVEMENT_TAR_GATHERER",
+   "iTime": "200",
+   "iCost": "3",
+   "bKill": "0"
+  }
+ },
+ "BUILD_TAR_GATHERER_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ADHESIVES",
+   "ObsoleteTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_TAR_GATHERER",
+   "iTime": "200",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_NATURE_PRESERVE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TOURISM",
+   "ImprovementType": "IMPROVEMENT_NATURE_PRESERVE",
+   "iTime": "800",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_FOSSIL_DIG_SITE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PALEONTOLOGY",
+   "ImprovementType": "IMPROVEMENT_FOSSIL_DIG_SITE",
+   "iTime": "800",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SALT_GATHERER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_INFORMATION_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_SALT_GATHERER",
+   "iTime": "200",
+   "iCost": "3",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SALT_GATHERER_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_HARD_HAMMER_PERCUSSION",
+   "ObsoleteTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_SALT_GATHERER",
+   "iTime": "200",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_VERTICAL_FARM": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_VERTICAL_FARMING",
+   "ImprovementType": "IMPROVEMENT_VERTICAL_FARM",
+   "iTime": "1000",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_FARM": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_AGRICULTURE",
+   "ObsoleteTech": "TECH_TRANSHUMAN_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_FARM",
+   "iTime": "500",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SEED_CAMP": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_CLASSICAL_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_SEED_CAMP",
+   "iTime": "200",
+   "iCost": "3",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SEED_CAMP_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GATHERING",
+   "ObsoleteTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_SEED_CAMP",
+   "iTime": "202",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_MOUNTAIN_MINE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MOUNTAINEERING",
+   "ImprovementType": "IMPROVEMENT_MOUNTAIN_MINE",
+   "iTime": "1000",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_EARLY_MOUNTAIN_MINE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MINING",
+   "ObsoleteTech": "TECH_MOUNTAINEERING",
+   "ImprovementType": "IMPROVEMENT_EARLY_MOUNTAIN_MINE",
+   "iTime": "300",
+   "iCost": "15",
+   "bKill": "0"
+  }
+ },
+ "BUILD_CORE_MINE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_NANOMINING",
+   "ImprovementType": "IMPROVEMENT_CORE_MINE",
+   "iTime": "1600",
+   "iCost": "300",
+   "bKill": "0"
+  }
+ },
+ "BUILD_MODERN_MINE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MODERN_SEISMOLOGY",
+   "ObsoleteTech": "TECH_GALACTIC_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_MODERN_MINE",
+   "iTime": "1200",
+   "iCost": "40",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SHAFT_MINE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_EXPLOSIVES",
+   "ObsoleteTech": "TECH_INFORMATION_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_SHAFT_MINE",
+   "iTime": "800",
+   "iCost": "20",
+   "bKill": "0"
+  }
+ },
+ "BUILD_MINE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MINING",
+   "ObsoleteTech": "TECH_INDUSTRIAL_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_MINE",
+   "iTime": "400",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_QUARRY": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "ObsoleteTech": "TECH_GALACTIC_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_QUARRY",
+   "iTime": "600",
+   "iCost": "15",
+   "bKill": "0"
+  }
+ },
+ "BUILD_EARLY_QUARRY": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MINING",
+   "ObsoleteTech": "TECH_MASONRY",
+   "ImprovementType": "IMPROVEMENT_EARLY_QUARRY",
+   "iTime": "200",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_STONE_TOOLS_WORKSHOP": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_CLASSICAL_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_STONE_TOOLS_WORKSHOP",
+   "iTime": "200",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_STONE_TOOLS_WORKSHOP_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TOOL_MAKING",
+   "ObsoleteTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_STONE_TOOLS_WORKSHOP",
+   "iTime": "200",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_HYBRID_FOREST": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLANETARY_ECONOMICS",
+   "ImprovementType": "IMPROVEMENT_HYBRID_FOREST",
+   "iTime": "3000",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_TREEFARM": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "ObsoleteTech": "TECH_TRANSHUMAN_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_TREEFARM",
+   "iTime": "2000",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_LUMBERMILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MACHINERY",
+   "ObsoleteTech": "TECH_INFORMATION_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_LUMBERMILL",
+   "iTime": "600",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_LUMBERJACK": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_MEDIEVAL_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_LUMBERJACK",
+   "iTime": "200",
+   "iCost": "1",
+   "bKill": "0"
+  }
+ },
+ "BUILD_WOOD_GATHERER_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SIMPLE_WOOD_WORKING",
+   "ObsoleteTech": "TECH_CLASSICAL_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_WOOD_GATHERER",
+   "iTime": "200",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_SUBURBS": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GAS_LIGHTING",
+   "ImprovementType": "IMPROVEMENT_SUBURBS",
+   "iTime": "1200",
+   "iCost": "250",
+   "bKill": "0"
+  }
+ },
+ "BUILD_TOWN": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GUILDS",
+   "ObsoleteTech": "TECH_ATOMIC_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_TOWN",
+   "iTime": "1000",
+   "iCost": "150",
+   "bKill": "0"
+  }
+ },
+ "BUILD_VILLAGE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CITY_PLANNING",
+   "ObsoleteTech": "TECH_INDUSTRIAL_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_VILLAGE",
+   "iTime": "800",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_HAMLET": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "ObsoleteTech": "TECH_RENAISSANCE_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_HAMLET",
+   "iTime": "600",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_COTTAGE_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CARPENTRY",
+   "ObsoleteTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_COTTAGE",
+   "iTime": "401",
+   "iCost": "20",
+   "bKill": "1"
+  }
+ },
+ "BUILD_COTTAGE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_MEDIEVAL_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_COTTAGE",
+   "iTime": "400",
+   "iCost": "20",
+   "bKill": "0"
+  }
+ },
+ "BUILD_MANUFACTURING_COMPLEX": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MANUFACTURING",
+   "ImprovementType": "IMPROVEMENT_MANUFACTURING_COMPLEX",
+   "iTime": "1800",
+   "iCost": "100",
+   "bKill": "0"
+  }
+ },
+ "BUILD_FACTORY": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ASSEMBLY_LINE",
+   "ObsoleteTech": "TECH_INFORMATION_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_FACTORY",
+   "iTime": "1000",
+   "iCost": "30",
+   "bKill": "0",
+   "TerrainStructs": "TERRAIN_DESERT(TECH_REFRIGERATION) TERRAIN_ICE(TECH_REFRIGERATION) TERRAIN_PERMAFROST(TECH_REFRIGERATION) TERRAIN_TUNDRA(TECH_REFRIGERATION)"
+  }
+ },
+ "BUILD_WORKSHOP": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MACHINERY",
+   "ObsoleteTech": "TECH_ATOMIC_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_WORKSHOP",
+   "iTime": "600",
+   "iCost": "20",
+   "bKill": "0"
+  }
+ },
+ "BUILD_HYDRO_DAM": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_HYDROELECTRICITY",
+   "ImprovementType": "IMPROVEMENT_HYDRO_DAM",
+   "iTime": "1200",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_WATERMILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WATERWHEELS",
+   "ObsoleteTech": "TECH_ATOMIC_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_WATERMILL",
+   "iTime": "800",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_MODERN_WINDMILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "ImprovementType": "IMPROVEMENT_MODERN_WINDMILL",
+   "iTime": "1000",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_WINDMILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WINDMILLS",
+   "ObsoleteTech": "TECH_INFORMATION_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_WINDMILL",
+   "iTime": "500",
+   "iCost": "20",
+   "bKill": "0"
+  }
+ },
+ "BUILD_RADIO_TOWER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_RADIO",
+   "ImprovementType": "IMPROVEMENT_RADIO_TOWER",
+   "iTime": "600",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SOLAR_PANELS": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SOLAR_POWER",
+   "ImprovementType": "IMPROVEMENT_SOLAR_PANELS",
+   "iTime": "800",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_FOREST_PRESERVE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WILDLIFE_CONSERVATION",
+   "ImprovementType": "IMPROVEMENT_FOREST_PRESERVE",
+   "iTime": "800",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_GROUNDWATER_WELL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MODERN_SEISMOLOGY",
+   "ImprovementType": "IMPROVEMENT_GROUNDWATER_WELL",
+   "iTime": "1000",
+   "iCost": "15",
+   "bKill": "0"
+  }
+ },
+ "BUILD_PEAT_CUTTER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_IRON_WORKING",
+   "ObsoleteTech": "TECH_INFORMATION_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_PEAT_CUTTER",
+   "iTime": "200",
+   "iCost": "3",
+   "bKill": "0"
+  }
+ },
+ "BUILD_THATCH_CUTTER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_INFORMATION_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_THATCH_CUTTER",
+   "iTime": "200",
+   "iCost": "3",
+   "bKill": "0"
+  }
+ },
+ "BUILD_GEOGLYPH": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_STARGAZING",
+   "ImprovementType": "IMPROVEMENT_GEOGLYPH",
+   "iTime": "400",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_MACHU_PICCHU": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MOUNTAINEERING",
+   "ImprovementType": "IMPROVEMENT_MACHU_PICCHU",
+   "RouteType": "NONE",
+   "iTime": "400",
+   "iCost": "0",
+   "bKill": "0"
+  }
+ },
+ "BUILD_JUNGLE_CAMP": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_INFORMATION_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_JUNGLE_CAMP",
+   "iTime": "400",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_JUNGLE_CAMP_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_NATUROPATHY",
+   "ObsoleteTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_JUNGLE_CAMP",
+   "iTime": "405",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_DESERT_CAMP": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_INFORMATION_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_DESERT_CAMP",
+   "iTime": "400",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_DESERT_CAMP_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_NATUROPATHY",
+   "ObsoleteTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_DESERT_CAMP",
+   "iTime": "405",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_WETLANDS_CAMP": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_INFORMATION_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_WETLANDS_CAMP",
+   "iTime": "400",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_WETLANDS_CAMP_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_NATUROPATHY",
+   "ObsoleteTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_WETLANDS_CAMP",
+   "iTime": "405",
+   "iCost": "1",
+   "bKill": "1"
+  }
+ },
+ "BUILD_RECLAIM_LAND": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_INDUSTRIAL_ECOLOGY",
+   "iTime": "0",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_REMOVE_ROCK_FORMATION": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_EXPLOSIVES",
+   "ObsoleteTech": "TECH_INDUSTRIAL_ECOLOGY",
+   "iTime": "100",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_DRAIN_SWAMP": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CANAL_SYSTEMS",
+   "ObsoleteTech": "TECH_INDUSTRIAL_ECOLOGY",
+   "iTime": "0",
+   "iCost": "15",
+   "bKill": "0"
+  }
+ },
+ "BUILD_REMOVE_VEGETATION": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_BRONZE_WORKING",
+   "ObsoleteTech": "TECH_INDUSTRIAL_ECOLOGY",
+   "iTime": "0",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_BURN_VEGETATION": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SLASH_AND_BURN",
+   "ObsoleteTech": "TECH_INDUSTRIAL_ECOLOGY",
+   "iTime": "0",
+   "iCost": "0",
+   "bKill": "0"
+  }
+ },
+ "BUILD_RADAR_TOWER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_RADAR",
+   "ImprovementType": "IMPROVEMENT_RADAR_TOWER",
+   "iTime": "800",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_STEEL_WATCHTOWER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_STEEL",
+   "ObsoleteTech": "TECH_RADAR",
+   "ImprovementType": "IMPROVEMENT_STEEL_WATCHTOWER",
+   "iTime": "600",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_STONE_WATCHTOWER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MASONRY",
+   "ObsoleteTech": "TECH_STEEL",
+   "ImprovementType": "IMPROVEMENT_STONE_WATCHTOWER",
+   "iTime": "400",
+   "iCost": "5",
+   "bKill": "0"
+  }
+ },
+ "BUILD_WOODEN_WATCHTOWER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_MASONRY",
+   "ImprovementType": "IMPROVEMENT_WOODEN_WATCHTOWER",
+   "iTime": "200",
+   "iCost": "1",
+   "bKill": "0"
+  }
+ },
+ "BUILD_WOODEN_WATCHTOWER_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CARPENTRY",
+   "ObsoleteTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_WOODEN_WATCHTOWER",
+   "iTime": "205",
+   "iCost": "5",
+   "bKill": "1"
+  }
+ },
+ "BUILD_COMMAND_CENTER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_METAMATERIALS",
+   "ImprovementType": "IMPROVEMENT_COMMAND_CENTER",
+   "iTime": "2000",
+   "iCost": "700",
+   "bKill": "0"
+  }
+ },
+ "BUILD_COMMAND_BUNKER": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ELECTRICITY",
+   "ObsoleteTech": "TECH_METAMATERIALS",
+   "ImprovementType": "IMPROVEMENT_COMMAND_BUNKER",
+   "iTime": "1200",
+   "iCost": "300",
+   "bKill": "0"
+  }
+ },
+ "BUILD_FORT": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MATHEMATICS",
+   "ObsoleteTech": "TECH_ELECTRICITY",
+   "ImprovementType": "IMPROVEMENT_FORT",
+   "iTime": "1000",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_FORTIFIED_CAVE_WITH_CACHE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_POTTERY",
+   "ObsoleteTech": "TECH_MATHEMATICS",
+   "ImprovementType": "IMPROVEMENT_FORTIFIED_CAVE_WITH_CACHE",
+   "iTime": "300",
+   "iCost": "20",
+   "bKill": "0"
+  }
+ },
+ "BUILD_FORTIFIED_CAVE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_POTTERY",
+   "ImprovementType": "IMPROVEMENT_FORTIFIED_CAVE",
+   "iTime": "200",
+   "iCost": "15",
+   "bKill": "0"
+  }
+ },
+ "BUILD_FORTIFIED_CAVE_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SHELTER_BUILDING",
+   "ObsoleteTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_FORTIFIED_CAVE",
+   "iTime": "200",
+   "iCost": "5",
+   "bKill": "1"
+  }
+ },
+ "BUILD_WOODEN_PALISADE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ObsoleteTech": "TECH_MATHEMATICS",
+   "ImprovementType": "IMPROVEMENT_WOODEN_PALISADE",
+   "iTime": "400",
+   "iCost": "15",
+   "bKill": "0"
+  }
+ },
+ "BUILD_WOODEN_PALISADE_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CARPENTRY",
+   "ObsoleteTech": "TECH_SEDENTARY_LIFESTYLE",
+   "ImprovementType": "IMPROVEMENT_WOODEN_PALISADE",
+   "iTime": "400",
+   "iCost": "10",
+   "bKill": "1"
+  }
+ },
+ "BUILD_ABATIS_THORN_HEDGE_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SHELTER_BUILDING",
+   "ObsoleteTech": "TECH_CARPENTRY",
+   "ImprovementType": "IMPROVEMENT_ABATIS_THORN_HEDGE",
+   "iTime": "200",
+   "iCost": "5",
+   "bKill": "1"
+  }
+ },
+ "BUILD_YOUNG_FOREST": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_GUILDS",
+   "ImprovementType": "IMPROVEMENT_YOUNG_FOREST",
+   "iTime": "1000",
+   "iCost": "30",
+   "bKill": "0",
+   "FeatureChange": "FEATURE_FOREST_YOUNG"
+  }
+ },
+ "BUILD_GROW_FOREST": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "ImprovementType": "IMPROVEMENT_GROW_FOREST",
+   "iTime": "1000",
+   "iCost": "20",
+   "bKill": "0"
+  }
+ },
+ "BUILD_PLANT_BAMBOO": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "ImprovementType": "IMPROVEMENT_PLANT_BAMBOO",
+   "iTime": "2000",
+   "iCost": "30",
+   "bKill": "0",
+   "FeatureChange": "FEATURE_BAMBOO"
+  }
+ },
+ "BUILD_PLANT_SAVANNA": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "ImprovementType": "IMPROVEMENT_PLANT_SAVANNA",
+   "iTime": "2000",
+   "iCost": "30",
+   "bKill": "0",
+   "FeatureChange": "FEATURE_SAVANNA"
+  }
+ },
+ "BUILD_PLANT_JUNGLE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "ImprovementType": "IMPROVEMENT_PLANT_JUNGLE",
+   "iTime": "3000",
+   "iCost": "30",
+   "bKill": "0",
+   "FeatureChange": "FEATURE_JUNGLE"
+  }
+ },
+ "BUILD_TERRAFORM_LUSH": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_LUSH",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_LUSH"
+  }
+ },
+ "BUILD_TERRAFORM_GRASS": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_GRASS",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_GRASSLAND"
+  }
+ },
+ "BUILD_TERRAFORM_PLAINS": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_PLAINS",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_PLAINS"
+  }
+ },
+ "BUILD_TERRAFORM_ROCKY": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_ROCKY",
+   "iTime": "3000",
+   "iCost": "700",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_ROCKY"
+  }
+ },
+ "BUILD_TERRAFORM_MUDDY": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_MUDDY",
+   "iTime": "2500",
+   "iCost": "700",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_MUDDY"
+  }
+ },
+ "BUILD_TERRAFORM_TAIGA": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_TAIGA",
+   "iTime": "3000",
+   "iCost": "700",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_TAIGA"
+  }
+ },
+ "BUILD_TERRAFORM_TUNDRA": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_TUNDRA",
+   "iTime": "3000",
+   "iCost": "700",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_TUNDRA"
+  }
+ },
+ "BUILD_TERRAFORM_PERMAFROST": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_PERMAFROST",
+   "iTime": "3000",
+   "iCost": "700",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_PERMAFROST"
+  }
+ },
+ "BUILD_TERRAFORM_SCRUB": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_SCRUB",
+   "iTime": "3000",
+   "iCost": "700",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_SCRUB"
+  }
+ },
+ "BUILD_TERRAFORM_DESERT": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_DESERT",
+   "iTime": "3000",
+   "iCost": "700",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_DESERT"
+  }
+ },
+ "BUILD_TERRAFORM_DUNES": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_WEATHER_CONTROL",
+   "ImprovementType": "IMPROVEMENT_TERRAFORM_DUNES",
+   "iTime": "3000",
+   "iCost": "700",
+   "bKill": "0",
+   "TerrainChange": "TERRAIN_DUNES"
+  }
+ },
+ "BUILD_TUNNEL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_CIVIL_ENGINEERING",
+   "RouteType": "ROUTE_TUNNEL",
+   "iTime": "1000",
+   "iCost": "250",
+   "bKill": "0",
+   "TerrainStructs": "TERRAIN_COAST_DEEP(TECH_DEEP_SEA_EXPLORATION) TERRAIN_COAST_DEEP_POLAR(TECH_DEEP_SEA_EXPLORATION) TERRAIN_COAST_DEEP_TROPICAL(TECH_DEEP_SEA_EXPLORATION) TERRAIN_SEA(TECH_DEEP_SEA_EXPLORATION) TERRAIN_SEA_POLAR(TECH_DEEP_SEA_EXPLORATION) TERRAIN_SEA_TROPICAL(TECH_DEEP_SEA_EXPLORATION) TERRAIN_SEA_DEEP(TECH_MARINE_ARCHITECTURE) TERRAIN_SEA_DEEP_POLAR(TECH_MARINE_ARCHITECTURE) TERRAIN_SEA_DEEP_TROPICAL(TECH_MARINE_ARCHITECTURE) TERRAIN_OCEAN(TECH_MARINE_ARCHITECTURE) TERRAIN_OCEAN_POLAR(TECH_MARINE_ARCHITECTURE) TERRAIN_OCEAN_TROPICAL(TECH_MARINE_ARCHITECTURE) TERRAIN_TRENCH(TECH_DUMMY) TERRAIN_TRENCH_POLAR(TECH_DUMMY) TERRAIN_TRENCH_TROPICAL(TECH_DUMMY)"
+  }
+ },
+ "BUILD_BREAK_ICE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MACHINE_LEARNING",
+   "iTime": "200",
+   "iCost": "20",
+   "bKill": "0"
+  }
+ },
+ "BUILD_BREAK_ICE_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COMBUSTION",
+   "iTime": "200",
+   "iCost": "20",
+   "bKill": "1"
+  }
+ },
+ "BUILD_WHALING_SHIPS": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_COMMERCIAL_WHALING",
+   "ImprovementType": "IMPROVEMENT_WHALING_SHIPS",
+   "iTime": "100",
+   "iCost": "20",
+   "bKill": "1"
+  }
+ },
+ "BUILD_WHALING_BOATS": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_HARPOON_MAKING",
+   "ObsoleteTech": "TECH_COMMERCIAL_WHALING",
+   "ImprovementType": "IMPROVEMENT_WHALING_BOATS",
+   "iTime": "100",
+   "iCost": "10",
+   "bKill": "1"
+  }
+ },
+ "BUILD_FISHING_BOATS": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_FISHING",
+   "ImprovementType": "IMPROVEMENT_FISHING_BOATS",
+   "iTime": "100",
+   "iCost": "5",
+   "bKill": "1"
+  }
+ },
+ "BUILD_HARVEST_KELP": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SAILING",
+   "ImprovementType": "IMPROVEMENT_HARVEST_KELP",
+   "iTime": "200",
+   "iCost": "3",
+   "bKill": "0"
+  }
+ },
+ "BUILD_HARVEST_KELP_KILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_FISHING",
+   "ObsoleteTech": "TECH_SAILING",
+   "ImprovementType": "IMPROVEMENT_HARVEST_KELP",
+   "iTime": "250",
+   "iCost": "3",
+   "bKill": "1"
+  }
+ },
+ "BUILD_LIGHTHOUSE_CORAL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ENGINEERING",
+   "ImprovementType": "IMPROVEMENT_LIGHTHOUSE_CORAL",
+   "iTime": "200",
+   "iCost": "20",
+   "bKill": "0",
+   "FeatureChange": "FEATURE_CORAL_REEF_LIGHTHOUSE"
+  }
+ },
+ "BUILD_LIGHTHOUSE_REEF": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ENGINEERING",
+   "ImprovementType": "IMPROVEMENT_LIGHTHOUSE_REEF",
+   "iTime": "200",
+   "iCost": "20",
+   "bKill": "0",
+   "FeatureChange": "FEATURE_REEF_LIGHTHOUSE"
+  }
+ },
+ "BUILD_LIGHTHOUSE_GREAT_BARRIER_REEF": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ENGINEERING",
+   "ImprovementType": "IMPROVEMENT_LIGHTHOUSE_GREAT_BARRIER_REEF",
+   "iTime": "200",
+   "iCost": "25",
+   "bKill": "0",
+   "FeatureChange": "FEATURE_GREAT_BARRIER_REEF_LIGHTHOUSE"
+  }
+ },
+ "BUILD_BEACON_CORAL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SAILING",
+   "ObsoleteTech": "TECH_ENGINEERING",
+   "ImprovementType": "IMPROVEMENT_BEACON_CORAL",
+   "iTime": "600",
+   "iCost": "10",
+   "bKill": "0",
+   "FeatureChange": "FEATURE_CORAL_REEF_BEACON"
+  }
+ },
+ "BUILD_BEACON_REEF": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SAILING",
+   "ObsoleteTech": "TECH_ENGINEERING",
+   "ImprovementType": "IMPROVEMENT_BEACON_REEF",
+   "iTime": "600",
+   "iCost": "10",
+   "bKill": "0",
+   "FeatureChange": "FEATURE_REEF_BEACON"
+  }
+ },
+ "BUILD_BEACON_GREAT_BARRIER_REEF": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SAILING",
+   "ImprovementType": "IMPROVEMENT_BEACON_GREAT_BARRIER_REEF",
+   "iTime": "600",
+   "iCost": "15",
+   "bKill": "0",
+   "FeatureChange": "FEATURE_GREAT_BARRIER_REEF_BEACON"
+  }
+ },
+ "BUILD_MARINE_PRESERVE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_TOURISM",
+   "ImprovementType": "IMPROVEMENT_MARINE_PRESERVE",
+   "iTime": "800",
+   "iCost": "50",
+   "bKill": "0"
+  }
+ },
+ "BUILD_TIDAL_HARNESS": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "ImprovementType": "IMPROVEMENT_TIDAL_HARNESS",
+   "iTime": "1000",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_SEA_MILL": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ECOLOGY",
+   "ImprovementType": "IMPROVEMENT_SEA_MILL",
+   "iTime": "1000",
+   "iCost": "30",
+   "bKill": "0"
+  }
+ },
+ "BUILD_EXTRACTION_FACILITY": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SUPERSTRONG_ALLOYS",
+   "ImprovementType": "IMPROVEMENT_EXTRACTION_FACILITY",
+   "iTime": "300",
+   "iCost": "30",
+   "bKill": "1"
+  }
+ },
+ "BUILD_OFFSHORE_PLATFORM": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_PLASTICS",
+   "ImprovementType": "IMPROVEMENT_OFFSHORE_PLATFORM",
+   "iTime": "300",
+   "iCost": "15",
+   "bKill": "1"
+  }
+ },
+ "BUILD_SUBMERGED_TOWN": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_MARINE_ARCHITECTURE",
+   "ImprovementType": "IMPROVEMENT_SUBMERGED_TOWN",
+   "iTime": "300",
+   "iCost": "50",
+   "bKill": "1",
+   "TerrainStructs": "TERRAIN_COAST(TECH_MARINE_ARCHITECTURE) TERRAIN_COAST_POLAR(TECH_MARINE_ARCHITECTURE) TERRAIN_COAST_TROPICAL(TECH_MARINE_ARCHITECTURE) TERRAIN_SEA(TECH_MARINE_ARCHITECTURE) TERRAIN_SEA_POLAR(TECH_MARINE_ARCHITECTURE) TERRAIN_SEA_TROPICAL(TECH_MARINE_ARCHITECTURE) TERRAIN_LAKE_SHORE(TECH_MARINE_ARCHITECTURE) TERRAIN_LAKE(TECH_MARINE_ARCHITECTURE) TERRAIN_COAST_DEEP(TECH_SUPERSTRONG_ALLOYS) TERRAIN_COAST_DEEP_POLAR(TECH_SUPERSTRONG_ALLOYS) TERRAIN_COAST_DEEP_TROPICAL(TECH_SUPERSTRONG_ALLOYS) TERRAIN_SEA_DEEP(TECH_SUPERSTRONG_ALLOYS) TERRAIN_SEA_DEEP_POLAR(TECH_SUPERSTRONG_ALLOYS) TERRAIN_SEA_DEEP_TROPICAL(TECH_SUPERSTRONG_ALLOYS) TERRAIN_OCEAN(TECH_SUPERSTRONG_ALLOYS) TERRAIN_OCEAN_POLAR(TECH_SUPERSTRONG_ALLOYS) TERRAIN_OCEAN_TROPICAL(TECH_SUPERSTRONG_ALLOYS) TERRAIN_TRENCH(TECH_ABYSS_COLONIZATION) TERRAIN_TRENCH_POLAR(TECH_ABYSS_COLONIZATION) TERRAIN_TRENCH_TROPICAL(TECH_ABYSS_COLONIZATION)"
+  }
+ },
+ "BUILD_AQUATIC_ANTI_AIR_DEFENSE": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_ORBITAL_FLIGHT",
+   "ImprovementType": "IMPROVEMENT_AQUATIC_ANTI_AIR_DEFENSE",
+   "iTime": "2000",
+   "iCost": "300",
+   "bKill": "0"
+  }
+ },
+ "BUILD_AQUATIC_FORCEFIELD": {
+  "files": [
+   "XML\\Units\\CIV4BuildInfos.xml"
+  ],
+  "tags": {
+   "PrereqTech": "TECH_SHIELDING",
+   "ImprovementType": "IMPROVEMENT_AQUATIC_FORCEFIELD",
+   "iTime": "2000",
+   "iCost": "500",
+   "bKill": "0"
+  }
+ }
+}

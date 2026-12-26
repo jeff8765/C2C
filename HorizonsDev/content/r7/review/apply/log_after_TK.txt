@@ -1,0 +1,13 @@
+===== TK
+-- gen rc=0
+     REG HZ_TIME_SERVICE_OFFICE            TECH_HZ_STANDARD_TIME           800  +3 gold, +1 percent gold; needs a Telegraph Station or Telephone Network
+     WW  HZ_ROYAL_OBSERVATORY_GREENWICH    TECH_HZ_STANDARD_TIME          4800  +6 research, +3 culture (doubles), every Railroad Station +2 gold, Great Scientist points; needs pop 8 and an Observatory or a Harbor Time Ball
+     REG HZ_RADIO_TIME_STATION             TECH_HZ_ATOMIC_TIMEKEEPING     1280  +5 percent production, +2 research, +1 percent research; needs a Broadcast Tower or a later tower
+     WW  HZ_TEDDINGTON_CAESIUM_CLOCK       TECH_HZ_ATOMIC_TIMEKEEPING     7680  +10 percent research, every Atomic Clock +2 research, Great Scientist points; needs pop 10 and an Atomic Clock or a Radio Time Signal Station
+-- verify rc=0
+   verify_tk: 11 buildings (NW 1, REG 6, WW 4), 5 technologies, 0 problems
+-- validate rc=0
+   new buildings: 11 (WW 4, NW 1, regular 6); events: 0; triggers: 0; text keys: 53
+   other staged batches read for cross-batch references: 77 (2811 Types, 7005 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

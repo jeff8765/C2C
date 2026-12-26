@@ -1,0 +1,320 @@
+tag	member	read_line	getters	cityai_lines	city_lines	playerai_lines
+SpecialBuildingType	?	2132				
+Advisor	?	2135				
+bNoLimit	m_bNoLimit	2138	isNoLimit		2726,14432,22458	
+ArtDefineTag	m_szArtDefineTag	2140	getArtDefineTag			
+MovieDefineTag	m_szMovieDefineTag	2144	getMovieDefineTag			
+PrereqGameOption	?	2146				
+NotGameOption	?	2149				
+HolyCity	?	2152				
+ReligionType	?	2155				
+StateReligion	?	2158				
+PrereqReligion	?	2161				
+PrereqCorporation	?	2164				
+FoundsCorporation	?	2167				
+GlobalReligionCommerce	?	2170				
+GlobalCorporationCommerce	?	2173				
+VictoryPrereq	?	2176				
+FreeStartEra	?	2179				
+MaxStartEra	?	2182				
+PrereqTech	?	2185				
+TechTypes	m_piPrereqAndTechs	2188	getPrereqAndTechs			4251,5491,9293
+Bonus	?	2190				
+PrereqBonuses	m_aePrereqOrBonuses	2193	getPrereqOrBonuses	5371,13644	2846,20679	9062,9226,9459,9647,9665,27215
+PrereqOrHeritage	m_prereqOrHeritage	2194	getPrereqOrHeritage			
+PowerBonus	?	2196				
+CivicOption	?	2199				
+GreatPeopleUnitType	?	2202				
+DiploVoteType	?	2205				
+iGreatPeopleRateChange	m_iGreatPeopleRateChange	2208	getGreatPeopleRateChange	584,4924,5801,11459,13249,14073	5187,5193,5247,5250,7333,7349,7406,22010	
+bTeamShare	m_bTeamShare	2209	isTeamShare		5164,14513	
+bAutoBuild	m_bAutoBuild	2210	isAutoBuild	12651	1501	
+bWater	m_bWater	2211	isWater	6049,10596,10613,10624,10646,10720,10744,10790,10854,11661,11698,14284,15240,15262	1772,1789,6441,6492,18402	1240,2334,2359,2589,2647,2666,2786,2820,3029,3057,3694,3730,5716,9321,+8
+bRiver	m_bRiver	2212	isRiver	10798,10916,10923	10875,10956,18404,18409	2609,2764,24684,28576,32796
+bFreshWater	m_bFreshWater	2213	isFreshWater	6044,6050,10246,10252,10279,10720,10854,14279,14285	6450,8101,18418,20730	2332,2774,24684
+bPower	m_bPower	2214	isPower	6381,12685	4727,11085	
+bOrbital	m_bOrbital	2215	isOrbital		12060	
+bOrbitalInfrastructure	m_bOrbitalInfrastructure	2216	isOrbitalInfrastructure		4617,18945	
+bNoHolyCity	m_bNoHolyCity	2217	isNoHolyCity		2612	
+bBorderObstacle	m_bAreaBorderObstacle	2218	isAreaBorderObstacle	5113,5665,12819,13369,13941	14602,14607,14652	
+bForceTeamVoteEligible	m_bForceTeamVoteEligible	2219	isForceTeamVoteEligible			
+bCapital	m_bCapital	2220	isCapital	4198,4952,5678,12947,13166	14488	2924,3210,24505,24565,25940
+iDCMAirbombMission	m_iDCMAirbombMission	2221	getDCMAirbombMission			
+bGovernmentCenter	m_bGovernmentCenter	2222	isGovernmentCenter	5676,13954	2701,4728,7706	
+bGoldenAge	m_bGoldenAge	2223	isGoldenAge		7235,11847,14506,23429	20853,21442
+bAllowsNukes	m_bAllowsNukes	2224	isAllowsNukes	6407	14457	
+bMapCentering	m_bMapCentering	2225	isMapCentering	5682,13958		4476
+bNoUnhappiness	m_bNoUnhappiness	2226	isNoUnhappiness	5134,5154,12850,13401	4729,9059	
+bNoUnhealthyPopulation	m_bNoUnhealthyPopulation	2227	isNoUnhealthyPopulation	5248,12873	4730,8826,8840,9188,9725	14589,14607,14628,14640,14728,14742,14777,14855,25752,25833,25835
+bBuildingOnlyHealthy	m_bBuildingOnlyHealthy	2228	isBuildingOnlyHealthy	12874	4731,8830,8857,8892,9172,9754	14589,14611,14632,14645,14719,14733,14744,14782,14856,25752,25833,25835
+bNeverCapture	m_bNeverCapture	2229	isNeverCapture	12809		
+bNukeImmune	m_bNukeImmune	2230	isNukeImmune	12810		
+bCenterInCity	m_bCenterInCity	2231	isCenterInCity			
+bNeedStateReligionInCity	m_bStateReligionInCity	2232	needStateReligionInCity	6161,14381	2641,14445	
+iAIWeight	m_iAIWeight	2233	getAIWeight	4178,14458,14952,14957,14985,15103,15621	24046,24065,24144	5382,5633,10315,10843,13236,27895
+iCost	m_iProductionCost	2234	getProductionCost	3671,5904,5914,8731,8733,8774,12297,12301,12651,14144		5633,9718,9722,9726,9818,9822,9826,16044,16047,20774,20793,20811,21443,21452,+4
+iCostSizeModifier	m_iProductionCostSize	2235	getProductionCostSize			
+iCostCountModifier	m_iProductionCostCount	2236	getProductionCostCount			
+iCostMaterialsModifier	m_iProductionCostMaterials	2237	getProductionCostMaterials			
+iCostComplexityModifier	m_iProductionCostComplexity	2238	getProductionCostComplexity			
+iHurryCostModifier	m_iHurryCostModifier	2239	getHurryCostModifier	12734	6164,6169,6181	
+iHurryAngerModifier	m_iHurryAngerModifier	2240	getHurryAngerModifier	5176,13419	4700	
+iMinAreaSize	m_iMinAreaSize	2241	getMinAreaSize		18404,18409	
+iConquestProb	m_iConquestProbability	2242	getConquestProbability			
+iCitiesPrereq	m_iNumCitiesPrereq	2243	getNumCitiesPrereq			
+iTeamsPrereq	m_iNumTeamsPrereq	2244	getNumTeamsPrereq			
+iLevelPrereq	m_iUnitLevelPrereq	2245	getUnitLevelPrereq			
+iMinLatitude	m_iMinLatitude	2246	getMinLatitude		2807	
+iMaxLatitude	m_iMaxLatitude	2247	getMaxLatitude		2806	
+iGreatPeopleRateModifier	m_iGreatPeopleRateModifier	2248	getGreatPeopleRateModifier	613,5710,13990,13995,14001	4689,7228,7380	13253
+iGreatGeneralRateModifier	m_iGreatGeneralRateModifier	2249	getGreatGeneralRateModifier			13257
+iDomesticGreatGeneralRateModifier	m_iDomesticGreatGeneralRateModifier	2250	getDomesticGreatGeneralRateModifier	5660,5662,13935,13937		13258
+iGlobalGreatPeopleRateModifier	m_iGlobalGreatPeopleRateModifier	2251	getGlobalGreatPeopleRateModifier	5729,14005	7380	
+iAnarchyModifier	m_iAnarchyModifier	2252	getAnarchyModifier	5730,14006		
+iGoldenAgeModifier	m_iGoldenAgeModifier	2253	getGoldenAgeModifier			
+iGlobalHurryModifier	m_iGlobalHurryModifier	2254	getGlobalHurryModifier	5731,14007		
+iExperience	m_iFreeExperience	2255	getFreeExperience	5262,5493,12892,13505,13761	3227,4691	814,13282,13285
+iGlobalExperience	m_iGlobalFreeExperience	2256	getGlobalFreeExperience	5732,12893,14008		
+iFoodKept	m_iFoodKept	2257	getFoodKept	5736,6197,11594,12717,14012,14414,15698	4692	5599,5601
+iAirlift	m_iAirlift	2258	getAirlift	5111,5739,13367,14014	4693	5604
+iAirModifier	m_iAirModifier	2259	getAirModifier	5106,5741,13363,14016,14022	4694	
+iAirUnitCapacity	m_iAirUnitCapacity	2260	getAirUnitCapacity	5748,14024	4695,15790	
+iNukeModifier	m_iNukeModifier	2261	getNukeModifier	5107,5749,13364,14025	4696	
+iNukeExplosionRand	m_iNukeExplosionRand	2262	getNukeExplosionRand		16756	
+iFreeSpecialist	m_iFreeSpecialist	2263	getFreeSpecialist	4911,5750,12677,13235	4697,5861,7344,9095,9242,11042,12227,15048	14319
+iAreaFreeSpecialist	m_iAreaFreeSpecialist	2264	getAreaFreeSpecialist	5751,12678,14026		
+iGlobalFreeSpecialist	m_iGlobalFreeSpecialist	2265	getGlobalFreeSpecialist	5752,12679,14027		
+iMaintenanceModifier	m_iMaintenanceModifier	2266	getMaintenanceModifier	5532,12909,13799	4698,7512,7651	5609,5623,5649
+iGlobalMaintenanceModifier	m_iGlobalMaintenanceModifier	2267	getGlobalMaintenanceModifier	12910	7513	
+iAreaMaintenanceModifier	m_iAreaMaintenanceModifier	2268	getAreaMaintenanceModifier	12911	7514	
+iOtherAreaMaintenanceModifier	m_iOtherAreaMaintenanceModifier	2269	getOtherAreaMaintenanceModifier	12912	7615	
+iDistanceMaintenanceModifier	m_iDistanceMaintenanceModifier	2270	getDistanceMaintenanceModifier	12913	7546,7719,7726	13265
+iNumCitiesMaintenanceModifier	m_iNumCitiesMaintenanceModifier	2271	getNumCitiesMaintenanceModifier	12914	7568,7796	13272
+iCoastalDistanceMaintenanceModifier	m_iCoastalDistanceMaintenanceModifier	2272	getCoastalDistanceMaintenanceModifier	12915	7721	
+iConnectedCityMaintenanceModifier	m_iConnectedCityMaintenanceModifier	2273	getConnectedCityMaintenanceModifier	12916	7518,7655	
+iWarWearinessModifier	m_iWarWearinessModifier	2274	getWarWearinessModifier	5183,12851,13426,13432,13434	4699,5584,8664,8678,8683,8700,8705,9024,9045	14311,14431,14544,14549,25745,25819,25825
+iGlobalWarWearinessModifier	m_iGlobalWarWearinessModifier	2275	getGlobalWarWearinessModifier	5197,12852,13442	9024	
+iEnemyWarWearinessModifier	m_iEnemyWarWearinessModifier	2276	getEnemyWarWearinessModifier	5854,14097		
+iHealRateChange	m_iHealRateChange	2277	getHealRateChange	5809,14081	4701	
+iHealth	m_iHealth	2278	getHealth	12870	4388,4470,4704,4706,4708,8379,8394,9152,18714,18716,20845	4660,4664,5676,5678,9038,9696,12549,20921,20944
+iAreaHealth	m_iAreaHealth	2279	getAreaHealth	5254,12871,13498	9161	
+iGlobalHealth	m_iGlobalHealth	2280	getGlobalHealth	5255,6486,12872,13499	9164	
+iHappiness	m_iHappiness	2281	getHappiness	8029,8034,8036,12072,12846	4404,4493,4711,4713,4715,8516,8977,9396,20860	9037,9690,12550
+iAreaHappiness	m_iAreaHappiness	2282	getAreaHappiness	5193,12847,13438	8992	
+iGlobalHappiness	m_iGlobalHappiness	2283	getGlobalHappiness	5194,6485,12848,13439	8995	
+iStateReligionHappiness	m_iStateReligionHappiness	2284	getStateReligionHappiness	12849	4720,8527,8766,8774,9000,9493	14433,14562,15098,25746,25820,25826,25881
+iWorkerSpeedModifier	m_iWorkerSpeedModifier	2285	getWorkerSpeedModifier	5753,14028		4655,13297
+iMilitaryProductionModifier	m_iMilitaryProductionModifier	2286	getMilitaryProductionModifier	5755,12735,14030	4722,11098,15127	12551,13311
+iSpaceProductionModifier	m_iSpaceProductionModifier	2287	getSpaceProductionModifier	5791,12736,14064	4723,11099,18745,18747	21087
+iGlobalSpaceProductionModifier	m_iGlobalSpaceProductionModifier	2288	getGlobalSpaceProductionModifier	5792,12737,14065	11100	
+iTradeRoutes	m_iTradeRoutes	2289	getTradeRoutes	12638,14798,14845	4724,11033,15263,15264	4656,7394,14901,14905,14906,14907,14913,14917
+iCoastalTradeRoutes	m_iCoastalTradeRoutes	2290	getCoastalTradeRoutes	12639,14832,14848	11033,15268	
+iGlobalTradeRoutes	m_iGlobalTradeRoutes	2291	getGlobalTradeRoutes	12640,14833,14849	11033	
+iTradeRouteModifier	m_iTradeRouteModifier	2292	getTradeRouteModifier	12641,14837,14851	4725,10974,10996	
+iForeignTradeRouteModifier	m_iForeignTradeRouteModifier	2293	getForeignTradeRouteModifier	12642,14840,14854	4726,10974,10999,11452	
+iGlobalPopulationChange	m_iGlobalPopulationChange	2294	getGlobalPopulationChange	5844,5847,14095	14511,14521,14535	
+iFreeTechs	m_iFreeTechs	2295	getFreeTechs	5853,14096	14545,14550,14556	
+FreeSpecialTech	?	2297				
+iDefense	m_iDefenseModifier	2300	getDefenseModifier	5010,7974,8320,12806,13270	4894,4897,5184,18114,20503,20506,20507,20530	3117,4795
+iBombardDefense	m_iBombardDefenseModifier	2301	getBombardDefenseModifier	5061,12807,13319	5185,10047	
+iAllCityDefense	m_iAllCityDefenseModifier	2302	getAllCityDefenseModifier	5109,12808,13366	20516,20518,20538	
+iEspionageDefense	m_iEspionageDefenseModifier	2303	getEspionageDefenseModifier	5127,12935,13379	4683	
+iUnitUpgradePriceModifier	m_iUnitUpgradePriceModifier	2304	getUnitUpgradePriceModifier			
+iRevIdxLocal	m_iRevIdxLocal	2305	getRevIdxLocal	5211,5216,5218,5223,13456,13461,13463,13468		13419,13425,13427,13433,13439
+iRevIdxNational	m_iRevIdxNational	2306	getRevIdxNational	5225,5227,13470,13472		13447,13449,13454
+iRevIdxDistanceModifier	m_iRevIdxDistanceModifier	2307	getRevIdxDistanceModifier	5229,5236,13474,13481	4732	13463,13467
+iObsoletePopulation	m_iMaxPopAllowed	2309	getMaxPopAllowed		20754	
+iAsset	m_iAssetValue	2311	getAssetValue		5157	
+iPower	m_iPowerValue	2312	getPowerValue		5159,5160	
+fVisibilityPriority	m_fVisibilityPriority	2313	getVisibilityPriority		5357,18076,18078	
+RiverPlotYieldChanges	?	2316				
+GlobalSeaPlotYieldChanges	?	2328				
+YieldChanges	?	2340				
+YieldPerPopChanges	?	2352				
+YieldModifiers	?	2364				
+PowerYieldModifiers	?	2376				
+AreaYieldModifiers	?	2388				
+GlobalYieldModifiers	?	2400				
+CommerceChanges	?	2411				
+CommercePerPopChanges	?	2421				
+CommerceChangeDoubleTimes	?	2431				
+CommerceModifiers	?	2441				
+GlobalCommerceModifiers	?	2451				
+SpecialistExtraCommerces	?	2461				
+StateReligionCommerces	?	2471				
+CommerceHappinesses	?	2481				
+SpecialistCounts	m_piSpecialistCount	2491	getSpecialistCount	5570,5576,12923,13835,13841	4774	
+FreeSpecialistCounts	m_piFreeSpecialistCount	2492	getFreeSpecialistCount	5858,5860,12924,14101,14103	4775,7338,7340,11014,11016,12221,12223,14017,14018,14038,18815,18817	4648,4650,13817,13819,15897,16112,20907
+CommerceFlexibles	?	2494				
+ConstructSound	m_szConstructSound	2502	getConstructSound		16049	
+BonusHealthChanges	m_piBonusHealthChanges	2504	getBonusHealthChanges	12875	4394,4478,4998,9179	9283
+BonusHappinessChanges	m_piBonusHappinessChanges	2505	getBonusHappinessChanges	12854	4410,4419,4501,4516,5013,9004	9282
+BonusProductionModifiers	m_piBonusProductionModifier	2506	getBonusProductionModifier		3940,3960,3990	9079,9255,9373,9401
+UnitCombatFreeExperiences	m_aUnitCombatFreeExperience	2507	getUnitCombatFreeExperience	5264,5504,12894,12901,13507,13770	3246,3252,5117	817,821
+DomainFreeExperiences	m_piDomainFreeExperience	2508	getDomainFreeExperience,isAnyDomainFreeExperience	5292,5513,12884,12895,12902,13535,13779	5124	816
+DomainProductionModifiers	m_piDomainProductionModifier	2509	getDomainProductionModifier	5515,5871,5875,12738,12884,13781,14114,14118	5125,11105	
+SpecialistYieldChanges	?	2511				
+SpecialistYieldChange	?	2515				
+SpecialistType	?	2519				
+SpecialistCommerceChanges	?	2554				
+SpecialistCommerceChange	?	2558				
+LocalSpecialistYieldChanges	?	2598				
+LocalSpecialistYieldChange	?	2602				
+LocalSpecialistCommerceChanges	?	2641				
+LocalSpecialistCommerceChange	?	2645				
+BonusYieldModifiers	?	2684				
+BonusYieldModifier	?	2688				
+BonusType	?	2692				
+Flavors	m_piFlavorValue	2727	getFlavorValue	4667,5639,5646,13914,13921		379,5388,14190,19897,20836
+iRevolutionIndexModifier	m_iRevIdxLocal	2729	getRevIdxLocal	5211,5216,5218,5223,13456,13461,13463,13468		13419,13425,13427,13433,13439
+bApplyFreePromotionOnMove	m_bApplyFreePromotionOnMove	2730	isApplyFreePromotionOnMove	5306,12896,13551	20292	
+bNoEnemyPillagingIncome	m_bNoEnemyPillagingIncome	2731	isNoEnemyPillagingIncome			
+bProvidesFreshWater	m_bProvidesFreshWater	2732	isProvidesFreshWater	6044,14279	4987	
+bForceAllTradeRoutes	m_bForceAllTradeRoutes	2733	isForceAllTradeRoutes	5879,14122	12249	
+iPillageGoldModifier	m_iPillageGoldModifier	2734	getPillageGoldModifier			
+iWorldTradeRoutes	m_iWorldTradeRoutes	2735	getWorldTradeRoutes	6494		
+bPrereqPower	m_bPrereqPower	2736	isPrereqPower		2954,20722	16366
+bForceNoPrereqScaling	m_bForceNoPrereqScaling	2737	isForceNoPrereqScaling			
+bPrereqWar	m_bPrereqWar	2738	isPrereqWar		20706	
+bRequiresActiveCivics	m_bRequiresActiveCivics	2739	isRequiresActiveCivics		20714	
+bZoneOfControl	m_bZoneOfControl	2740	isZoneOfControl	5024,12811,13282	4972	31761,35170
+iGlobalPopulationgrowthratepercentage	m_iGlobalPopulationgrowthratepercentage	2741	getGlobalPopulationgrowthratepercentage	5942,5965,14176,14201		
+iPopulationgrowthratepercentage	m_iPopulationgrowthratepercentage	2742	getPopulationgrowthratepercentage	5926,5937,14167,14171	4685,6121,20251,20253	13668,13705
+iLineOfSight	m_iLineOfSight	2743	getLineOfSight	5027,12812,13284	4805	
+iInflationModifier	m_iInflationModifier	2744	getInflationModifier			13366,13369,21082,21084
+iAdjacentDamagePercent	m_iAdjacentDamagePercent	2745	getAdjacentDamagePercent	5045,12814,13304	4807	
+iPrereqPopulation	m_iPrereqPopulation	2746	getPrereqPopulation		2814,20741	
+iWorkableRadius	m_iWorkableRadius	2747	getWorkableRadius		4983,4985	
+iOccupationTimeModifier	m_iOccupationTimeModifier	2748	getOccupationTimeModifier	5050,12816,13308		
+iNoEntryDefenseLevel	m_iNoEntryDefenseLevel	2749	getNoEntryDefenseLevel	5052,5054,12817,13310,13312	4934,4960	
+iNumUnitFullHeal	m_iNumUnitFullHeal	2750	getNumUnitFullHeal	5056,5058,12818,13314,13316	4808	
+iNumPopulationEmployed	m_iNumPopulationEmployed	2751	getNumPopulationEmployed	4891,4893,13217,13219	2815,4809,7353,7360,9105,9112,9252,9259,11050,11057,12235,12242,20742	
+iHealthPercentPerPopulation	m_iHealthPercentPerPopulation	2752	getHealthPercentPerPopulation	12876	4810,8382,8397,9235,9237	
+iHappinessPercentPerPopulation	m_iHappinessPercentPerPopulation	2753	getHappinessPercentPerPopulation		4811,8518,9088,9090	
+bProtectedCulture	m_bProtectedCulture	2754	isProtectedCulture	5049,12815,13307	4979	
+PrereqCultureLevel	?	2756				
+VicinityBonus	?	2759				
+RawVicinityBonus	?	2762				
+PrereqOrTerrain	m_pbPrereqOrTerrain	2765	isPrereqOrTerrain		20320	
+PrereqAndTerrain	m_pbPrereqAndTerrain	2766	isPrereqAndTerrain		20354	
+PrereqOrFeature	m_pbPrereqOrFeature	2767	isPrereqOrFeature		20420	
+BonusDefenseChanges	m_piBonusDefenseChanges	2768	getBonusDefenseChanges	5016,13276	5206,5208,20513,20535	9284
+UnitCombatExtraStrengths	m_aUnitCombatExtraStrength	2769	getUnitCombatExtraStrength	5029,12813,13286	4798	
+BonusCommerceModifiers	?	2771				
+BonusCommerceModifier	?	2775				
+BonusCommercePercentChanges	?	2814				
+BonusCommercePercentChange	?	2818				
+CommercePercents	?	2835				
+BonusYieldChanges	?	2857				
+BonusYieldChange	?	2861				
+VicinityBonusYieldChanges	?	2900				
+PrereqOrCivics	?	2943				
+PrereqAndCivics	?	2974				
+PrereqVicinityBonuses	m_piPrereqOrVicinityBonuses	3005	getPrereqOrVicinityBonuses		2287,2988,20620	
+PrereqRawVicinityBonuses	m_aePrereqOrRawVicinityBonuses	3006	getPrereqOrRawVicinityBonuses		3007,20642	
+TechSpecialistChanges	?	3008				
+ImprovementYieldChanges	?	3047				
+ImprovementType	?	3056				
+ImprovementYields	?	3071				
+PropertiesAllCities	m_PropertiesAllCities	3093	getPropertiesAllCities		4626	
+PrereqMinProperties	m_PrereqMinProperties	3094	getPrereqMinProperties		2800,18588	
+PrereqMaxProperties	m_PrereqMaxProperties	3095	getPrereqMaxProperties		2799,18591	
+PrereqPlayerMinProperties	m_PrereqPlayerMinProperties	3096	getPrereqPlayerMinProperties			
+PrereqPlayerMaxProperties	m_PrereqPlayerMaxProperties	3097	getPrereqPlayerMaxProperties			
+NewCityFree	?	3101				
+ConstructCondition	?	3107				
+PropertySpawnUnit	?	3113				
+PropertySpawnProperty	?	3116				
+PromotionLineType	?	3119				
+iLinePriority	m_iLinePriority	3122	getLinePriority		23095,23170,23403	
+iOutbreakBase	m_iOutbreakBase	3123	getOutbreakBase		23138	
+iOvercomeBase	m_iOvercomeBase	3124	getOvercomeBase		23181	
+iTradeCommunicability	m_iTradeCommunicability	3125	getTradeCommunicability		23016	
+iFrontSupportPercentModifier	m_iFrontSupportPercentModifier	3127	getFrontSupportPercentModifier	5070,12796,13328	4823	
+iShortRangeSupportPercentModifier	m_iShortRangeSupportPercentModifier	3128	getShortRangeSupportPercentModifier	5071,12797,13329	4824	
+iMediumRangeSupportPercentModifier	m_iMediumRangeSupportPercentModifier	3129	getMediumRangeSupportPercentModifier	5072,12798,13330	4825	
+iLongRangeSupportPercentModifier	m_iLongRangeSupportPercentModifier	3130	getLongRangeSupportPercentModifier	5073,12799,13331	4826	
+iFlankSupportPercentModifier	m_iFlankSupportPercentModifier	3131	getFlankSupportPercentModifier	5074,12800,13332	4827	
+iNationalCaptureProbabilityModifier	m_iNationalCaptureProbabilityModifier	3133	getNationalCaptureProbabilityModifier	5312,12900,13562		
+iNationalCaptureResistanceModifier	m_iNationalCaptureResistanceModifier	3134	getNationalCaptureResistanceModifier	5086,12823,13343		
+iLocalCaptureProbabilityModifier	m_iLocalCaptureProbabilityModifier	3135	getLocalCaptureProbabilityModifier	5077,12821,13335	4882	
+iLocalCaptureResistanceModifier	m_iLocalCaptureResistanceModifier	3136	getLocalCaptureResistanceModifier	5078,12822,13336	4883	
+iLocalDynamicDefense	m_iLocalDynamicDefense	3137	getLocalDynamicDefense	5065,12820,13323	4890	
+iRiverDefensePenalty	m_iRiverDefensePenalty	3138	getRiverDefensePenalty	5079,5658,12825,13337,13362,13933	4891	
+iLocalRepel	m_iLocalRepel	3139	getLocalRepel	5080,12826,13338	4892	
+iMinDefense	m_iMinDefense	3140	getMinDefense	5081,12827,13339	4893	
+iBuildingDefenseRecoverySpeedModifier	m_iBuildingDefenseRecoverySpeedModifier	3141	getBuildingDefenseRecoverySpeedModifier	5082,12828,13340	4894,4896	
+iCityDefenseRecoverySpeedModifier	m_iCityDefenseRecoverySpeedModifier	3142	getCityDefenseRecoverySpeedModifier	5083,12829,13341	4899	
+iDamageAttackerChance	m_iDamageAttackerChance	3143	getDamageAttackerChance	5098,5103,12832,13355,13360		
+iDamageToAttacker	m_iDamageToAttacker	3144	getDamageToAttacker	5098,5103,12832,13355,13360		
+iMaxPopulationAllowed	m_iMaxPopulationAllowed	3145	getMaxPopulationAllowed			
+iMaxPopulationChange	m_iMaxPopulationChange	3146	getMaxPopulationChange			
+iInsidiousness	m_iInsidiousness	3147	getInsidiousness	772,4991,11464	4884,5301	11621
+iInvestigation	m_iInvestigation	3148	getInvestigation	771,4992,6222,6224,11463,13566,13568	4885,5302	10530,11615
+iPopulationChange	m_iPopulationChange	3149	getPopulationChange	5823,5825,5828,5838	14466,18638,18734,18736	20936,20950
+bDamageToAttackerIgnoresArmor	m_bDamageToAttackerIgnoresArmor	3150	isDamageToAttackerIgnoresArmor			
+bDamageAllAttackers	m_bDamageAllAttackers	3151	isDamageAllAttackers	5101,13358		
+bQuarantine	m_bQuarantine	3156	isQuarantine		4702	
+FreePromoTypes	?	3160				
+FreePromoType	?	3162				
+PromotionType	?	3172				
+FreePromotionCondition	?	3175				
+FreeTraitTypes	m_aiFreeTraitTypes	3188	getFreeTraitTypes	5631,13906	4659	
+Categories	m_aiCategories	3189	getCategory,getNumCategories,isCategory			
+PrereqInCityBuildings	m_aiPrereqInCityBuildings	3190	getNumPrereqInCityBuildings,getPrereqInCityBuilding,isPrereqInCityBuilding	4319,13129	2902,2904	
+PrereqNotInCityBuildings	m_vPrereqNotInCityBuildings	3191	getNumPrereqNotInCityBuildings,getPrereqNotInCityBuilding		2922,2924	
+PrereqOrBuildings	m_vPrereqOrBuilding	3192				
+ReplacementBuildings	m_vReplacementBuilding	3193				
+HealUnitCombatTypes	?	3195				
+HealUnitCombatType	?	3197				
+UnitCombatType	?	3207				
+iHeal	m_aHealUnitCombatTypes	3209	getHealUnitCombatType,getNumHealUnitCombatTypes	5805,5807,14077,14079	4786,4788,4790	10271,10276,10279,10280,10289,10290
+BonusAidModifiers	?	3218				
+BonusAidModifier	?	3220				
+PropertyType	?	3232				
+iModifier	m_aBonusAidModifiers	3234	getBonusAidModifier,getNumBonusAidModifiers	5814,5816,5818,14086,14088,14090	4837,4839,4840,4842	
+AidRateChanges	?	3243				
+AidRateChange	?	3245				
+iChange	m_aAidRateChanges	3257	getAidRateChange,getNumAidRateChanges	5810,5812,14082,14084	4815,4817,4818	
+EnabledCivilizationTypes	?	3266				
+EnabledCivilizationType	?	3268				
+CivilizationType	?	3278				
+UnitCombatRetrainTypes	m_aiUnitCombatRetrainTypes	3288	getNumUnitCombatRetrainTypes,getUnitCombatRetrainType,isUnitCombatRetrainType	5274,5506,12899,13517,13772		
+MayDamageAttackingUnitCombatTypes	m_aiMayDamageAttackingUnitCombatTypes	3289	getMayDamageAttackingUnitCombatType,getNumMayDamageAttackingUnitCombatTypes,isMayDamageAttackingUnitCombatType	5096,13353	4780	
+MapCategoryTypes	m_aeMapCategoryTypes	3290	getMapCategories			
+UnitCombatRepelModifiers	m_aUnitCombatRepelModifiers	3293	getNumUnitCombatRepelModifiers,getUnitCombatRepelModifier	5093,12824,13350	4873	
+UnitCombatRepelAgainstModifiers	m_aUnitCombatRepelAgainstModifiers	3295	getNumUnitCombatRepelAgainstModifiers,getUnitCombatRepelAgainstModifier	5094,12830,13351	4875	
+UnitCombatDefenseAgainstModifiers	m_aUnitCombatDefenseAgainstModifiers	3297	getNumUnitCombatDefenseAgainstModifiers,getUnitCombatDefenseAgainstModifier	5095,12831,13352	4876	
+UnitCombatProdModifiers	m_aUnitCombatProdModifiers	3299	getNumUnitCombatProdModifiers,getUnitCombatProdModifier	5757,5759,12739,14032,14034	4869	
+AfflictionOutbreakLevelChanges	m_aAfflictionOutbreakLevelChanges	3301	getAfflictionOutbreakLevelChange,getNumAfflictionOutbreakLevelChanges		4850	
+TechOutbreakLevelChanges	m_aTechOutbreakLevelChanges	3303	getNumTechOutbreakLevelChanges,getTechOutbreakLevelChange		22952	
+Hurrys	m_pabHurry	3306	isHurry	5653,13928		15214,15229,25788,25900
+iMaxGlobalInstances	m_iMaxGlobalInstances	3309	getMaxGlobalInstances		1513	
+iMaxTeamInstances	m_iMaxTeamInstances	3310	getMaxTeamInstances			16059,16075
+iMaxPlayerInstances	m_iMaxPlayerInstances	3311	getMaxPlayerInstances			
+iExtraPlayerInstances	m_iExtraPlayerInstances	3312	getExtraPlayerInstances	4155		
+VictoryThresholds	m_piVictoryThreshold	3314	getVictoryThreshold	6474		
+FreeBuilding	m_iFreeBuilding	3316	getFreeBuilding	4252		
+FreeAreaBuilding	m_iFreeAreaBuilding	3317	getFreeAreaBuilding	4336		
+ProductionContinueBuilding	m_iProductionContinueBuilding	3318	getProductionContinueBuilding		15846,16265	
+PrereqAnyoneBuilding	m_iPrereqAnyoneBuilding	3319	getPrereqAnyoneBuilding		2837	
+ExtendsBuilding	m_iExtendsBuilding	3320	getExtendsBuilding		2618,14356,22421	
+ObsoletesToBuilding	m_iObsoletesToBuilding	3321	getObsoletesToBuilding		22429,22442	
+BuildingHappinessChanges	m_aBuildingHappinessChanges	3323	getBuildingHappinessChanges	5204,12855,13449	8746,8983	14569
+UnitProductionModifiers	m_aUnitProductionModifier	3324	getUnitProductionModifiers	5890,14134	5128	
+BuildingProductionModifiers	m_aBuildingProductionModifier	3325	getBuildingProductionModifiers	5969,14205	5132	13632
+GlobalBuildingProductionModifiers	m_aGlobalBuildingProductionModifier	3326	getGlobalBuildingProductionModifiers	5988,14224		
+PrereqAmountBuildings	m_aPrereqNumOfBuilding	3327	getPrereqNumOfBuildings	4240	1516	
+GlobalBuildingCostModifiers	m_aGlobalBuildingCostModifier	3328	getGlobalBuildingCostModifiers	6009,14245		
+TechYieldChanges	m_techYieldChanges	3330	cyGetTechYieldChanges100,getTechYieldChanges100		5056,20084	5504,5846
+TechYield	m_techYieldChanges	3330	cyGetTechYieldChanges100,getTechYieldChanges100		5056,20084	5504,5846
+TechYieldModifiers	m_techYieldModifiers	3331	cyGetTechYieldModifiers,getTechYieldModifiers		5066,11116,20105	5512,5872
+TechCommerceChanges	m_techCommerceChanges	3332	cyGetTechCommerceChanges100,getTechCommerceChanges100		5076,12270,20042	5500,5835
+TechType	m_techCommerceChanges	3332	cyGetTechCommerceChanges100,getTechCommerceChanges100		5076,12270,20042	5500,5835
+TechCommerceModifiers	m_techCommerceModifiers	3333	cyGetTechCommerceModifiers,getTechCommerceModifiers		5086,12301,20063	5508,5857
+TechCommerce	m_techCommerceModifiers	3333	cyGetTechCommerceModifiers,getTechCommerceModifiers		5086,12301,20063	5508,5857
+TerrainYieldChanges	m_aTerrainYieldChanges	3334	cyGetTerrainYieldChanges,getTerrainYieldChanges	6332	5096	14176
+TerrainType	m_aTerrainYieldChanges	3334	cyGetTerrainYieldChanges,getTerrainYieldChanges	6332	5096	14176
+PlotYieldChanges	m_aPlotYieldChanges	3335	cyGetPlotYieldChanges,getPlotYieldChanges	6319	5106	
+PlotType	m_aPlotYieldChanges	3335	cyGetPlotYieldChanges,getPlotYieldChanges	6319	5106	
+Yields	m_aPlotYieldChanges	3335	cyGetPlotYieldChanges,getPlotYieldChanges	6319	5106	

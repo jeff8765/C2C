@@ -1,0 +1,45 @@
+## (a) cost: round-14 iCost / median iCost of the non-round-14 buildings of the same kind on columns col-1..col+1
+batchkind infill                   all  n 124  median ratio 1.00  mean 0.97  quartiles 1.00 / 1.00
+batchkind thread                   all  n 304  median ratio 1.00  mean 1.02  quartiles 1.00 / 1.00
+batchkind wonders                  all  n  48  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+national/capstone                  all  n  11  median ratio 1.00  mean 1.01  quartiles 1.00 / 1.00
+national/capstone                  5    n   6  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+national/capstone                  6    n   2  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+national/capstone                  8    n   1  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+national/capstone                  9    n   2  median ratio 1.04  mean 1.04  quartiles 1.04 / 1.04
+ordinary                           all  n 374  median ratio 1.00  mean 1.01  quartiles 1.00 / 1.00
+ordinary                           10   n  10  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+ordinary                           2    n  27  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+ordinary                           3    n  33  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+ordinary                           4    n  55  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+ordinary                           5    n  44  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+ordinary                           6    n 119  median ratio 1.00  mean 1.06  quartiles 1.00 / 1.00
+ordinary                           7    n  45  median ratio 0.95  mean 0.91  quartiles 0.92 / 0.96
+ordinary                           8    n  12  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+ordinary                           9    n  29  median ratio 1.00  mean 1.01  quartiles 1.00 / 1.02
+world wonder                       all  n  91  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+world wonder                       2    n   7  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+world wonder                       3    n  10  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+world wonder                       4    n  17  median ratio 1.00  mean 1.01  quartiles 1.00 / 1.00
+world wonder                       5    n  14  median ratio 1.00  mean 1.00  quartiles 1.00 / 1.00
+world wonder                       6    n  18  median ratio 1.00  mean 0.99  quartiles 1.00 / 1.00
+world wonder                       7    n  17  median ratio 1.00  mean 0.99  quartiles 0.98 / 1.00
+world wonder                       8    n   6  median ratio 1.02  mean 1.01  quartiles 0.99 / 1.04
+world wonder                       9    n   2  median ratio 0.99  mean 0.99  quartiles 0.99 / 1.00
+
+## (c) flavor sum per building (sum of iFlavor), number of flavors, iAIWeight; (d) share with a building prerequisite
+r14   ordinary           n  333  flavor sum mean 5.03 (median 5)  flavors 1.80  iAIWeight mean 0.00 (non-zero 0)  with building prereq 29 %
+r14   world wonder       n   92  flavor sum mean 9.49 (median 9.0)  flavors 1.98  iAIWeight mean 0.00 (non-zero 0)  with building prereq 59 %
+r14   national/capstone  n   21  flavor sum mean 7.29 (median 7)  flavors 2.10  iAIWeight mean 0.00 (non-zero 0)  with building prereq 100 %
+pack  ordinary           n  542  flavor sum mean 6.47 (median 6.0)  flavors 1.89  iAIWeight mean 0.00 (non-zero 0)  with building prereq 48 %
+pack  world wonder       n  487  flavor sum mean 10.24 (median 10)  flavors 1.91  iAIWeight mean 0.00 (non-zero 0)  with building prereq 78 %
+pack  national/capstone  n  117  flavor sum mean 9.15 (median 9)  flavors 1.97  iAIWeight mean 0.00 (non-zero 0)  with building prereq 82 %
+core  ordinary           n 1179  flavor sum mean 3.56 (median 0)  flavors 0.46  iAIWeight mean 0.00 (non-zero 0)  with building prereq 73 %
+core  world wonder       n  541  flavor sum mean 3.55 (median 0)  flavors 0.40  iAIWeight mean 0.00 (non-zero 0)  with building prereq 77 %
+core  national/capstone  n  118  flavor sum mean 4.88 (median 0.0)  flavors 0.61  iAIWeight mean 0.00 (non-zero 0)  with building prereq 75 %
+r14 thread   n 298  flavor sum 6.02  with building prereq 42 %
+r14 infill   n 108  flavor sum 4.39  with building prereq 41 %
+r14 wonders  n  40  flavor sum 10.82  with building prereq 5 %
+
+(d) T6: round-14 buildings of eras 2-7 never buildable anywhere in 209 turns: 204; with a building prerequisite: 136 (); without: 68
+    never-buildable without a building prerequisite: AGRIMENSORS_SCHOOL[JD], AIR_PUMP_LABORATORY[ZJ], AIR_RESCUE_BASE[JR], ALLOTMENT_COURT[JV], AL_QARAWIYYIN[ZP], AMBULANCE_DISPATCH_CENTRE[JR], ARCHIVE_OF_DEEDS[JD], ASSAY_OFFICE[ZJ], ASTROLABISTS_WORKSHOP[JI], BATTERY_SWAP_STATION[ZM], BOUNDARY_STONE_FIELD[JD], CHILLED_WATER_PLANT[ZK], CITIZEN_SCIENCE_HUB[ZM], COLOURMANS_SHOP[JO], COMPASS_MAKERS_SHOP[JI], COOL_ROOF_WORKS[ZL], DATA_TRUST_OFFICE[ZM], ELECTORS_CHAMBER[JV], ELECTRICAL_STANDARDS_LABORATORY[JM], ENVIRONMENTAL_TEST_CHAMBER[NK], FILMSETTING_BUREAU[JY], HARBOUR_TIDE_POLE[JH], HERITAGE_DATA_CENTRE[NM], HOT_CELL_LABORATORY[JG], HUE_AND_CRY_OFFICE[ZJ], HUMAN_CENTRIFUGE[NF], IMAGE_PROCESSING_LABORATORY[ZL], JOBBING_PRINTER[JY], LIFE_TEST_LABORATORY[NK], LINKED_DATA_REGISTRY[NX], MATHEMATICAL_TRIPOS_HALL[JQ], MONITORING_CENTRE[NP], MULETEERS_GUILD[JP], MYCOPROTEIN_WORKS[NH], OPTICIANS_SHOP[JI], PARCEL_DATABASE_CENTRE[JD], PARCEL_LOCKER_BANK[ZM], PARCEL_MAP_OFFICE[JD], PERMANENT_MAGNET_WORKS[ZM], PEST_HOUSE[ZI], PODCAST_STUDIO[ZM], PROGNOSTICS_CENTRE[NK], PRUSSIAN_BLUE_WORKS[JO], PUBLIC_WEIGHERS_POST[JM], PUNCHCUTTERS_BENCH[JY], QUANTUM_KEY_DISTRIBUTION_LINK[ZM], RECKONING_SCHOOL[JQ], REHEARSAL_ROOMS[ZL], ROAD_CUTTING_GANG[JP], ROCKET_TEST_STAND[ZL], SENSOR_RETROFIT_WORKS[NK], SINGLE_CELL_PROTEIN_PLANT[NH], SPACECRAFT_STERILIZATION_BAY[ZM], SPACE_RADIATION_LABORATORY[NF], STANDARD_MEASURES_SHRINE[JM], STATIONERS_SHOP[JE], STEELYARD_MAKER[JM], SUMMIT_SHRINE[JP], TABELLIONS_STALL[JD], TECHNICAL_TEXTILE_MILL[ZM], TELEVISION_ARCHIVE[ZL], TELEWORK_HUB[JE], TIDE_ALMANAC_PRINTER[JH], TYPE_FOUNDRY[JY], VITRIFICATION_PLANT[JG], VOTING_ENCLOSURE[JV], WATCH_HOUSE[ZJ], XRAY_TUBE_WORKS[ZK]

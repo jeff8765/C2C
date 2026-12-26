@@ -1,0 +1,5 @@
+r = HzSunward._peek()
+say("STATE turn %d: fields %d st %d key %s q %s; buildings %s" % (GC.getGame().getGameTurn(), HzSunward._counts(r)[1], r["st"], r["key"], r["q"], [b for b in ("BUILDING_HZ_SWARM_KEYSTONE", "BUILDING_HZ_SWARM_COORDINATOR") if capital().hasBuilding(T(b))]))
+say("STATS %s" % dict([(k, (v[0], round(v[1] * 1000, 1), round(v[2] * 1000, 1))) for k, v in HzSunward.STATS.items()]))
+GC.getGame().saveGame("C:/Program Files (x86)/Steam/steamapps/common/Sid Meier's Civilization IV Beyond the Sword/Beyond the Sword/Mods/Caveman2Cosmos/HorizonsDev/content/r16/research/save_copy_r16/w6a_stage_t78.CivBeyondSwordSave")
+say("SAVED %s" % "C:/Program Files (x86)/Steam/steamapps/common/Sid Meier's Civilization IV Beyond the Sword/Beyond the Sword/Mods/Caveman2Cosmos/HorizonsDev/content/r16/research/save_copy_r16/w6a_stage_t78.CivBeyondSwordSave")

@@ -1,0 +1,883 @@
+====================================================================================================
+QUESTION A - tags that make a building require OTHER buildings
+====================================================================================================
+usage among 5468 loaded building Types: PrereqInCityBuildings=2791, PrereqOrBuildings=960, PrereqNotInCityBuildings=96, PrereqAmountBuildings=196 ; ConstructCondition with GOM_BUILDING: 5 ; bForceNoPrereqScaling=1: 25
+
+--- <PrereqInCityBuildings>  example: BUILDING_ARXIV (ArXiv)  Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 1597-1600 ---
+<PrereqInCityBuildings>
+	<BuildingType>BUILDING_MATHEMATICS_DEPARTMENT</BuildingType>
+	<BuildingType>BUILDING_COMPUTER_NETWORK</BuildingType>
+</PrereqInCityBuildings>
+
+--- <PrereqOrBuildings>  example: BUILDING_VIA_APPIA (Via Appia)  Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 1187-1192 ---
+<PrereqOrBuildings>
+	<BuildingType>BUILDING_PAVED_ROADS</BuildingType>
+	<BuildingType>BUILDING_ASPHALT_ROADS</BuildingType>
+	<BuildingType>BUILDING_SKYROAD_CONTROL_TOWER</BuildingType>
+	<BuildingType>BUILDING_TELEPORT_BOOTH</BuildingType>
+</PrereqOrBuildings>
+
+--- <PrereqNotInCityBuildings>  example: BUILDING_GRAND_EARTH_FESTIVAL (Grand Earth Festival)  Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 6549-6553 ---
+<PrereqNotInCityBuildings>
+	<BuildingType>BUILDING_GRAND_SKY_FESTIVAL</BuildingType>
+	<BuildingType>BUILDING_GRAND_FIRE_FESTIVAL</BuildingType>
+	<BuildingType>BUILDING_GRAND_MARINE_FESTIVAL</BuildingType>
+</PrereqNotInCityBuildings>
+
+--- <PrereqAmountBuildings>  example: BUILDING_BAYREUTH_FESTSPIELHAUS (Bayreuth Festspielhaus)  Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 2128-2133 ---
+<PrereqAmountBuildings>
+	<PrereqBuilding>
+		<BuildingType>BUILDING_OPERA_HOUSE</BuildingType>
+		<iNumBuildingNeeded>3</iNumBuildingNeeded>
+	</PrereqBuilding>
+</PrereqAmountBuildings>
+
+--- <PrereqAmountBuildings> + <bForceNoPrereqScaling>  example: BUILDING_ASCENSION_GATE (Ascension Gate) Assets\Modules\Pepper2000\P2K_CIV4BuildingInfos.xml (entry lines 27-75) ---
+<bForceNoPrereqScaling>1</bForceNoPrereqScaling>
+<PrereqAmountBuildings>
+	<PrereqBuilding>
+		<BuildingType>BUILDING_INTERSTELLAR_UNOBTAINIUM_SOURCE</BuildingType>
+		<iNumBuildingNeeded>1</iNumBuildingNeeded>
+	</PrereqBuilding>
+	<PrereqBuilding>
+		<BuildingType>BUILDING_OMNIVERSE</BuildingType>
+		<iNumBuildingNeeded>1</iNumBuildingNeeded>
+	</PrereqBuilding>
+</PrereqAmountBuildings>
+
+--- BUILDING_DYSON_SWARM_COORDINATOR  Assets\Modules\Pepper2000\P2K_CIV4BuildingInfos.xml lines 31194-31241 : its building requirements, verbatim ---
+(lines 31219-31221)
+<PrereqInCityBuildings>
+	<BuildingType>BUILDING_SOLAR_DYSON_SPHERE</BuildingType>
+</PrereqInCityBuildings>
+(lines 31222-31231)
+<PrereqAmountBuildings>
+	<PrereqBuilding>
+		<BuildingType>BUILDING_SOLAR_MATRIOSHKA_BRAIN</BuildingType>
+		<iNumBuildingNeeded>1</iNumBuildingNeeded>
+	</PrereqBuilding>
+	<PrereqBuilding>
+		<BuildingType>BUILDING_DEEP_SPACE_MCKENDREE_CYLINDER</BuildingType>
+		<iNumBuildingNeeded>5</iNumBuildingNeeded>
+	</PrereqBuilding>
+</PrereqAmountBuildings>
+(entry has <bForceNoPrereqScaling>: False)
+
+--- BUILDING_DYSON_SWARM_COORDINATOR complete entry, verbatim ---
+<BuildingInfo><!-- endgame-redesign -->
+	<Type>BUILDING_DYSON_SWARM_COORDINATOR</Type>
+	<iMaxGlobalInstances>1</iMaxGlobalInstances>
+	<iConquestProb>0</iConquestProb>
+	<Description>TXT_KEY_BUILDING_DYSON_SWARM_COORDINATOR</Description>
+	<Civilopedia>TXT_KEY_BUILDING_DYSON_SWARM_COORDINATOR_PEDIA</Civilopedia>
+	<Help>TXT_KEY_BUILDING_DYSON_SWARM_COORDINATOR_HELP</Help>
+	<Advisor>ADVISOR_SCIENCE</Advisor>
+	<ArtDefineTag>ART_DEF_BUILDING_SOLAR_DYSON_SPHERE</ArtDefineTag>
+	<MovieDefineTag>ART_DEF_MOVIE_SOLAR_DYSON_SPHERE</MovieDefineTag>
+	<fVisibilityPriority>10000</fVisibilityPriority>
+	<VictoryPrereq>VICTORY_DYSON_SWARM</VictoryPrereq>
+	<PrereqTech>TECH_KARDASHEV_ASCENSION</PrereqTech>
+	<iCost>160000</iCost>
+	<iHurryCostModifier>10000</iHurryCostModifier>
+	<iPrereqPopulation>100</iPrereqPopulation>
+	<MapCategoryTypes>
+		<MapCategoryType>MAPCATEGORY_SOLAR_SYSTEM</MapCategoryType>
+	</MapCategoryTypes>
+	<VictoryThresholds>
+		<VictoryThreshold>
+			<VictoryType>VICTORY_DYSON_SWARM</VictoryType>
+			<iThreshold>1</iThreshold>
+		</VictoryThreshold>
+	</VictoryThresholds>
+	<PrereqInCityBuildings>
+		<BuildingType>BUILDING_SOLAR_DYSON_SPHERE</BuildingType>
+	</PrereqInCityBuildings>
+	<PrereqAmountBuildings>
+		<PrereqBuilding>
+			<BuildingType>BUILDING_SOLAR_MATRIOSHKA_BRAIN</BuildingType>
+			<iNumBuildingNeeded>1</iNumBuildingNeeded>
+		</PrereqBuilding>
+		<PrereqBuilding>
+			<BuildingType>BUILDING_DEEP_SPACE_MCKENDREE_CYLINDER</BuildingType>
+			<iNumBuildingNeeded>5</iNumBuildingNeeded>
+		</PrereqBuilding>
+	</PrereqAmountBuildings>
+	<iAsset>100</iAsset>
+	<iPower>100</iPower>
+	<bNukeImmune>1</bNukeImmune>
+	<Flavors>
+		<Flavor>
+			<FlavorType>FLAVOR_SCIENCE</FlavorType>
+			<iFlavor>10</iFlavor>
+		</Flavor>
+	</Flavors>
+</BuildingInfo>
+
+--- <ConstructCondition> with GOM_BUILDING (expression-system building requirement) ---
+BUILDING_FISH_PENS (Unit Reward - Fish Pens)  Assets\XML\Buildings\zAnimals_CIV4BuildingInfos.xml lines 1356-1391
+<ConstructCondition>
+	<And>
+		<Has>
+			<GOMType>GOM_BUILDING</GOMType>
+			<ID>BUILDING_FOLKLORE_T_FISH</ID>
+		</Has>
+		<Or>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_TOWN_HALL</ID>
+			</Has>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_CITY_COUNCIL</ID>
+			</Has>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_METROPOLITAN_ADMINISTRATION</ID>
+			</Has>
+		</Or>
+		<Or>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_FOLKLORE_COD</ID>
+			</Has>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_FOLKLORE_MACKEREL</ID>
+			</Has>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_FOLKLORE_TUNA</ID>
+			</Has>
+		</Or>
+	</And>
+</ConstructCondition>
+
+BUILDING_ENCLOSURE_EXOTIC_HERBIVORE (Enclosure - Exotic Herbivore)  Assets\XML\Buildings\zAnimals_CIV4BuildingInfos.xml lines 1269-1284
+<ConstructCondition>
+	<Or>
+		<Has>
+			<GOMType>GOM_BUILDING</GOMType>
+			<ID>BUILDING_FOLKLORE_T_FLIGHTLESS_BIRDS</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_BUILDING</GOMType>
+			<ID>BUILDING_FOLKLORE_T_ANTELOPE</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_BUILDING</GOMType>
+			<ID>BUILDING_FOLKLORE_T_RHINOCEROSES</ID>
+		</Has>
+	</Or>
+</ConstructCondition>
+
+====================================================================================================
+QUESTION B - <ConstructCondition> and the expression system in building files
+====================================================================================================
+<ConstructCondition>: 90 loaded buildings   files: {'GreatWonders_CIV4BuildingInfos.xml': 5, 'NationalWonders_CIV4BuildingInfos.xml': 10, 'Regular_CIV4BuildingInfos.xml': 55, 'SpecialBuildings_CIV4BuildingInfos.xml': 1, 'zAnimals_CIV4BuildingInfos.xml': 5, 'P2K_CIV4BuildingInfos.xml': 14}
+    element counts: Has=289, GOMType=289, ID=289, And=73, Or=25
+    GOMType values: GOM_BONUS=189, GOM_FEATURE=43, GOM_BUILDING=31, GOM_TECH=18, GOM_TERRAIN=8
+<NewCityFree>: 13 loaded buildings   files: {'Regular_CIV4BuildingInfos.xml': 13}
+    element counts: Has=13, GOMType=13, ID=13, And=4, Is=4
+    GOMType values: GOM_TECH=13
+    <Is> values: TAG_COASTAL=4
+<Active>: 67 loaded buildings   files: {'Regular_CIV4BuildingInfos.xml': 23, 'SpecialBuildings_CIV4BuildingInfos.xml': 1, 'zAnimals_CIV4BuildingInfos.xml': 12, 'zFolklore_CIV4BuildingInfos.xml': 31}
+    element counts: Has=98, GOMType=98, ID=98
+    GOMType values: GOM_TECH=98
+<FreePromotionCondition>: 24 loaded buildings   files: {'GroupWonders_CIV4BuildingInfos.xml': 12, 'NationalWonders_CIV4BuildingInfos.xml': 1, 'Regular_CIV4BuildingInfos.xml': 2, 'zAnimals_CIV4BuildingInfos.xml': 1, 'zCultures_CIV4BuildingInfos.xml': 8}
+    element counts: Has=24, GOMType=24, ID=24
+    GOMType values: GOM_UNITCOMBAT=24
+<ReplacementCondition>: not used with an expression in any loaded building
+<TargetCondition>: not used with an expression in any loaded building
+<iAmountPerTurn>: 6 loaded buildings   files: {'NationalWonders_CIV4BuildingInfos.xml': 1, 'SpecialBuildings_CIV4BuildingInfos.xml': 5}
+    element counts: Mult=6, AttributeType=6, Constant=6
+    AttributeType values: ATTRIBUTE_POPULATION=6
+
+ConstructCondition users by class: {'WW': 5, 'NW': 15, 'REG': 70}
+WW/NW that use ConstructCondition: BUILDING_CONFUCIAN_SCHOOL, BUILDING_MAUSOLEUM_OF_MAUSSOLLOS, BUILDING_CULTURE_NEANDERTHAL, BUILDING_NEUSCHWANSTEIN, BUILDING_QUANZHEN_SCHOOL, BUILDING_HOUSE_OF_PARLIAMENT, BUILDING_NATIONAL_SMELTER_ALUMINUM, BUILDING_NATIONAL_SMELTER_COPPER, BUILDING_NATIONAL_SMELTER_GOLD, BUILDING_NATIONAL_SMELTER_IRON, BUILDING_NATIONAL_SMELTER_LEAD, BUILDING_NATIONAL_SMELTER_PLATINUM, BUILDING_NATIONAL_SMELTER_SILVER, BUILDING_NATIONAL_SMELTER_TIN, BUILDING_NATIONAL_SMELTER_TITANIUM, BUILDING_HUMAN_MOD_ALIEN_HYBRID, BUILDING_CISLUNAR_ECONOMY, BUILDING_HUMAN_MOD_HIGH_DIMENSIONAL, BUILDING_HUMAN_MOD_METAPHYSICAL, BUILDING_HUMAN_MOD_NANOMORPHISM
+dedicated property prereq tags among loaded buildings: PrereqMinProperties=0, PrereqMaxProperties=0, PrereqPlayerMinProperties=0, PrereqPlayerMaxProperties=0
+
+--- BUILDING_NEUSCHWANSTEIN (Neuschwanstein, WW)  Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 15644-15659 ---
+<ConstructCondition>
+	<And>
+		<Has>
+			<GOMType>GOM_BONUS</GOMType>
+			<ID>BONUS_BRICKS</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_BONUS</GOMType>
+			<ID>BONUS_FURNITURE</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_BONUS</GOMType>
+			<ID>BONUS_GLASSWARE</ID>
+		</Has>
+	</And>
+</ConstructCondition>
+
+--- BUILDING_NATIONAL_SMELTER_ALUMINUM (National Smelter - Aluminum, NW)  Assets\XML\Buildings\NationalWonders_CIV4BuildingInfos.xml lines 5489-5500 ---
+<ConstructCondition>
+	<Or>
+		<Has>
+			<GOMType>GOM_TECH</GOMType>
+			<ID>TECH_ROAD_BUILDING</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_TECH</GOMType>
+			<ID>TECH_SHIP_BUILDING</ID>
+		</Has>
+	</Or>
+</ConstructCondition>
+
+--- BUILDING_HOUSE_OF_PARLIAMENT (House of Parliament, NW)  Assets\XML\Buildings\NationalWonders_CIV4BuildingInfos.xml lines 4029-4040 ---
+<ConstructCondition>
+	<Or>
+		<Has>
+			<GOMType>GOM_BONUS</GOMType>
+			<ID>BONUS_BRICKS</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_BONUS</GOMType>
+			<ID>BONUS_CEMENT</ID>
+		</Has>
+	</Or>
+</ConstructCondition>
+
+--- BUILDING_COASTAL_FISH_FARM (Unit Reward - Coastal Fish Farm, REG)  Assets\XML\Buildings\zAnimals_CIV4BuildingInfos.xml lines 872-911 ---
+<ConstructCondition>
+	<And>
+		<Has>
+			<GOMType>GOM_BUILDING</GOMType>
+			<ID>BUILDING_FOLKLORE_T_FISH</ID>
+		</Has>
+		<Or>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_FOLKLORE_COD</ID>
+			</Has>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_FOLKLORE_MACKEREL</ID>
+			</Has>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_FOLKLORE_TUNA</ID>
+			</Has>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_FOLKLORE_MARLIN</ID>
+			</Has>
+		</Or>
+		<Or>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_TOWN_HALL</ID>
+			</Has>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_CITY_COUNCIL</ID>
+			</Has>
+			<Has>
+				<GOMType>GOM_BUILDING</GOMType>
+				<ID>BUILDING_METROPOLITAN_ADMINISTRATION</ID>
+			</Has>
+		</Or>	
+	</And>
+</ConstructCondition>
+
+--- BUILDING_PRESENCE_OF_FIRE (Presence of Fire, REG)  Assets\XML\Buildings\zAnimals_CIV4BuildingInfos.xml lines 3624-3671 ---
+<ConstructCondition>
+	<Or>
+		<Has>
+			<GOMType>GOM_TERRAIN</GOMType>
+			<ID>TERRAIN_DUNES</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_TERRAIN</GOMType>
+			<ID>TERRAIN_DESERT</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_TERRAIN</GOMType>
+			<ID>TERRAIN_PLAINS</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_TERRAIN</GOMType>
+			<ID>TERRAIN_SCRUB</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_TERRAIN</GOMType>
+			<ID>TERRAIN_LUSH</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_FEATURE</GOMType>
+			<ID>FEATURE_JUNGLE</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_FEATURE</GOMType>
+			<ID>FEATURE_SAVANNA</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_FEATURE</GOMType>
+			<ID>FEATURE_FOREST</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_FEATURE</GOMType>
+			<ID>FEATURE_FOREST_ANCIENT</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_FEATURE</GOMType>
+			<ID>FEATURE_FOREST_YOUNG</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_FEATURE</GOMType>
+			<ID>FEATURE_FOREST_BURNT</ID>
+		</Has>
+	</Or>
+</ConstructCondition>
+
+--- BUILDING_CARRIAGE_BUILDER (Carriage Builder, REG)  Assets\XML\Buildings\Regular_CIV4BuildingInfos.xml lines 21788-21803 ---
+<ConstructCondition>
+	<Or>
+		<Has>
+			<GOMType>GOM_BONUS</GOMType>
+			<ID>BONUS_WOOD</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_BONUS</GOMType>
+			<ID>BONUS_PRIME_TIMBER</ID>
+		</Has>
+		<Has>
+			<GOMType>GOM_BONUS</GOMType>
+			<ID>BONUS_BAMBOO</ID>
+		</Has>
+	</Or>
+</ConstructCondition>
+
+--- <NewCityFree> example: BUILDING_FISHERMANS_HUT  Assets\XML\Buildings\Regular_CIV4BuildingInfos.xml lines 45669-45677 ---
+<NewCityFree>
+	<And>
+		<Is>TAG_COASTAL</Is>
+		<Has>
+			<GOMType>GOM_TECH</GOMType>
+			<ID>TECH_COLONIALISM</ID>
+		</Has>
+	</And>
+</NewCityFree>
+
+--- <FreePromotionCondition> example: BUILDING_EU_HARVARD_UNIVERSITY  Assets\XML\Buildings\GroupWonders_CIV4BuildingInfos.xml lines 1621-1626 ---
+<FreePromotionCondition>
+	<Has>
+		<GOMType>GOM_UNITCOMBAT</GOMType>
+		<ID>UNITCOMBAT_ADMINISTRATOR</ID>
+	</Has>
+</FreePromotionCondition>
+
+--- <Active> (tech-conditional PropertySource) example: BUILDING_WONDER_OF_NATURE_AUYANTEPUI  Assets\XML\Buildings\Regular_CIV4BuildingInfos.xml lines 81363-81373 ---
+<PropertySource>
+	<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+	<PropertyType>PROPERTY_TOURISM</PropertyType>
+	<iAmountPerTurn>3</iAmountPerTurn>
+	<Active>
+		<Has>
+			<GOMType>GOM_TECH</GOMType>
+			<ID>TECH_EXPLORATION</ID>
+		</Has>
+	</Active>
+</PropertySource>
+
+====================================================================================================
+QUESTION C - one complete, typical World Wonder entry per era (verbatim)
+====================================================================================================
+--- PREHISTORIC : BUILDING_STONEHENGE "Stonehenge"  (Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 20535-20587; PrereqTech TECH_MEGALITH_CONSTRUCTION gridX 18; iCost 624) ---
+<BuildingInfo>
+	<Type>BUILDING_STONEHENGE</Type>
+	<iMaxGlobalInstances>1</iMaxGlobalInstances>
+	<MapCategoryTypes>
+		<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+	</MapCategoryTypes>
+	<Description>TXT_KEY_BUILDING_STONEHENGE</Description>
+	<Civilopedia>TXT_KEY_BUILDING_STONEHENGE_PEDIA</Civilopedia>
+	<Advisor>ADVISOR_CULTURE</Advisor>
+	<ArtDefineTag>ART_DEF_BUILDING_STONEHENGE</ArtDefineTag>
+	<MovieDefineTag>ART_DEF_MOVIE_STONEHENGE</MovieDefineTag>
+	<ConstructSound>AS2D_BUILD_STONEHENGE</ConstructSound>
+	<fVisibilityPriority>1</fVisibilityPriority>
+	<PrereqTech>TECH_MEGALITH_CONSTRUCTION</PrereqTech>
+	<Bonus>BONUS_STONE</Bonus>
+	<ObsoleteTech>TECH_MODERN_SANITATION</ObsoleteTech>
+	<iCost>624</iCost>
+	<iCostSizeModifier>3</iCostSizeModifier>
+	<iCostCountModifier>0</iCostCountModifier>
+	<iCostMaterialsModifier>1</iCostMaterialsModifier>
+	<iCostComplexityModifier>2</iCostComplexityModifier>
+	<iHurryCostModifier>200</iHurryCostModifier>
+	<CommerceChanges>
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>8</iCommerce>
+	</CommerceChanges>
+	<CommerceChangeDoubleTimes>
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>1000</iCommerce>
+	</CommerceChangeDoubleTimes>
+	<GreatPeopleUnitType>UNIT_PROPHET</GreatPeopleUnitType>
+	<iGreatPeopleRateChange>2</iGreatPeopleRateChange>
+	<FreeBuilding>BUILDING_MONUMENT</FreeBuilding>
+	<iAsset>10</iAsset>
+	<Flavors>
+		<Flavor>
+			<FlavorType>FLAVOR_CULTURE</FlavorType>
+			<iFlavor>10</iFlavor>
+		</Flavor>
+	</Flavors>
+	<iConquestProb>100</iConquestProb>
+	<bTeamShare>1</bTeamShare>
+	<bNukeImmune>1</bNukeImmune>
+	<PropertyManipulators>
+		<PropertySource>
+			<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+			<PropertyType>PROPERTY_TOURISM</PropertyType>
+			<iAmountPerTurn>8</iAmountPerTurn>
+		</PropertySource>
+	</PropertyManipulators>
+</BuildingInfo>
+
+--- ANCIENT : BUILDING_THE_GREAT_PYRAMID "The Great Pyramid"  (Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 9757-9815; PrereqTech TECH_SCULPTURE gridX 26; iCost 960) ---
+<BuildingInfo>
+	<Type>BUILDING_THE_GREAT_PYRAMID</Type>
+	<iMaxGlobalInstances>1</iMaxGlobalInstances>
+	<MapCategoryTypes>
+		<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+	</MapCategoryTypes>
+	<Description>TXT_KEY_BUILDING_THE_GREAT_PYRAMID</Description>
+	<Civilopedia>TXT_KEY_BUILDING_THE_GREAT_PYRAMID_PEDIA</Civilopedia>
+	<Help>TXT_KEY_BUILDING_VALLEY_OF_THE_KINGS_HELP</Help>
+	<Advisor>ADVISOR_ECONOMY</Advisor>
+	<ArtDefineTag>ART_DEF_BUILDING_THE_GREAT_PYRAMID</ArtDefineTag>
+	<MovieDefineTag>ART_DEF_MOVIE_PYRAMIDS</MovieDefineTag>
+	<ConstructSound>AS2D_BUILD_PYRAMID</ConstructSound>
+	<fVisibilityPriority>100</fVisibilityPriority>
+	<PrereqTech>TECH_SCULPTURE</PrereqTech>
+	<iPrereqPopulation>3</iPrereqPopulation>
+	<Bonus>BONUS_SCULPTURES</Bonus>
+	<PrereqBonuses>
+		<Bonus>BONUS_STONE</Bonus>
+		<Bonus>BONUS_MARBLE</Bonus>
+		<Bonus>BONUS_BRICKS</Bonus>
+	</PrereqBonuses>
+	<iCost>960</iCost>
+	<iCostSizeModifier>3</iCostSizeModifier>
+	<iCostCountModifier>2</iCostCountModifier>
+	<iCostMaterialsModifier>2</iCostMaterialsModifier>
+	<iCostComplexityModifier>2</iCostComplexityModifier>
+	<BonusProductionModifiers>
+		<BonusProductionModifier>
+			<BonusType>BONUS_STONE</BonusType>
+			<iProductonModifier>100</iProductonModifier>
+		</BonusProductionModifier>
+	</BonusProductionModifiers>
+	<CommerceChanges>
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>6</iCommerce>
+	</CommerceChanges>
+	<CommerceChangeDoubleTimes>
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>1000</iCommerce>
+	</CommerceChangeDoubleTimes>
+	<GreatPeopleUnitType>UNIT_GREAT_ENGINEER</GreatPeopleUnitType>
+	<iGreatPeopleRateChange>2</iGreatPeopleRateChange>
+	<FreeBuilding>BUILDING_IRRIGATION_CANALS</FreeBuilding>
+	<iAsset>12</iAsset>
+	<iConquestProb>100</iConquestProb>
+	<iHurryCostModifier>100</iHurryCostModifier>
+	<bTeamShare>1</bTeamShare>
+	<bNukeImmune>1</bNukeImmune>
+	<PropertyManipulators>
+		<PropertySource>
+			<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+			<PropertyType>PROPERTY_TOURISM</PropertyType>
+			<iAmountPerTurn>6</iAmountPerTurn>
+		</PropertySource>
+	</PropertyManipulators>
+</BuildingInfo>
+
+--- CLASSICAL : BUILDING_PLATOS_ACADEMY "Plato's Academy"  (Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 17357-17422; PrereqTech TECH_MATHEMATICS gridX 33; iCost 1296) ---
+<BuildingInfo>
+	<Type>BUILDING_PLATOS_ACADEMY</Type>
+	<iMaxGlobalInstances>1</iMaxGlobalInstances>
+	<MapCategoryTypes>
+		<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+	</MapCategoryTypes>
+	<Description>TXT_KEY_BUILDING_PLATOS_ACADEMY</Description>
+	<Civilopedia>TXT_KEY_BUILDING_PLATOS_ACADEMY_PEDIA</Civilopedia>
+	<Advisor>ADVISOR_SCIENCE</Advisor>
+	<ArtDefineTag>ART_DEF_BUILDING_PLATOS_ACADEMY</ArtDefineTag>
+	<MovieDefineTag>ART_DEF_MOVIE_PLATO</MovieDefineTag>
+	<fVisibilityPriority>100</fVisibilityPriority>
+	<PrereqTech>TECH_MATHEMATICS</PrereqTech>
+	<iPrereqPopulation>3</iPrereqPopulation>
+	<PrereqOrBuildings>
+		<BuildingType>BUILDING_SCHOOL_OF_SCRIBES</BuildingType>
+		<BuildingType>BUILDING_LIBRARY</BuildingType>
+	</PrereqOrBuildings>
+	<ObsoleteTech>TECH_JOURNALISM</ObsoleteTech>
+	<iCost>1296</iCost>
+	<iCostSizeModifier>0</iCostSizeModifier>
+	<iCostCountModifier>0</iCostCountModifier>
+	<iCostMaterialsModifier>0</iCostMaterialsModifier>
+	<iCostComplexityModifier>2</iCostComplexityModifier>
+	<CommerceChanges>
+		<iCommerce>-20</iCommerce>
+		<iCommerce>25</iCommerce>
+		<iCommerce>4</iCommerce>
+	</CommerceChanges>
+	<CommerceChangeDoubleTimes>
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>1000</iCommerce>
+	</CommerceChangeDoubleTimes>
+	<SpecialistCounts>
+		<SpecialistCount>
+			<SpecialistType>SPECIALIST_SCIENTIST</SpecialistType>
+			<iSpecialistCount>3</iSpecialistCount>
+		</SpecialistCount>
+	</SpecialistCounts>
+	<GreatPeopleUnitType>UNIT_SCIENTIST</GreatPeopleUnitType>
+	<iGreatPeopleRateChange>1</iGreatPeopleRateChange>
+	<iAsset>8</iAsset>
+	<Flavors>
+		<Flavor>
+			<FlavorType>FLAVOR_SCIENCE</FlavorType>
+			<iFlavor>10</iFlavor>
+		</Flavor>
+	</Flavors>
+	<iConquestProb>100</iConquestProb>
+	<iHurryCostModifier>100</iHurryCostModifier>
+	<bTeamShare>1</bTeamShare>
+	<bNukeImmune>1</bNukeImmune>
+	<PropertyManipulators>
+		<PropertySource>
+			<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+			<PropertyType>PROPERTY_EDUCATION</PropertyType>
+			<iAmountPerTurn>25</iAmountPerTurn>
+		</PropertySource>
+		<PropertySource>
+			<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+			<PropertyType>PROPERTY_TOURISM</PropertyType>
+			<iAmountPerTurn>4</iAmountPerTurn>
+		</PropertySource>
+	</PropertyManipulators>
+</BuildingInfo>
+
+--- MEDIEVAL : BUILDING_NOTRE_DAME "Notre Dame"  (Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 16071-16133; PrereqTech TECH_STAINED_GLASS gridX 45; iCost 1992) ---
+<BuildingInfo>
+	<Type>BUILDING_NOTRE_DAME</Type>
+	<iMaxGlobalInstances>1</iMaxGlobalInstances>
+	<MapCategoryTypes>
+		<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+	</MapCategoryTypes>
+	<Description>TXT_KEY_BUILDING_NOTRE_DAME</Description>
+	<Civilopedia>TXT_KEY_BUILDING_NOTRE_DAME_PEDIA</Civilopedia>
+	<Advisor>ADVISOR_ECONOMY</Advisor>
+	<ArtDefineTag>ART_DEF_BUILDING_NOTRE_DAME</ArtDefineTag>
+	<MovieDefineTag>ART_DEF_MOVIE_NOTRE_DAME</MovieDefineTag>
+	<fVisibilityPriority>1</fVisibilityPriority>
+	<PrereqTech>TECH_STAINED_GLASS</PrereqTech>
+	<iPrereqPopulation>7</iPrereqPopulation>
+	<ObsoleteTech>TECH_MEGASTRUCTURE_ENGINEERING</ObsoleteTech>
+	<iCost>1992</iCost>
+	<iCostSizeModifier>3</iCostSizeModifier>
+	<iCostCountModifier>0</iCostCountModifier>
+	<iCostMaterialsModifier>1</iCostMaterialsModifier>
+	<iCostComplexityModifier>2</iCostComplexityModifier>
+	<BonusProductionModifiers>
+		<BonusProductionModifier>
+			<BonusType>BONUS_STONE</BonusType>
+			<iProductonModifier>100</iProductonModifier>
+		</BonusProductionModifier>
+	</BonusProductionModifiers>
+	<CommerceChanges>
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>10</iCommerce>
+	</CommerceChanges>
+	<CommerceChangeDoubleTimes>
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>1000</iCommerce>
+	</CommerceChangeDoubleTimes>
+	<iAreaHappiness>2</iAreaHappiness>
+	<GreatPeopleUnitType>UNIT_ARTIST</GreatPeopleUnitType>
+	<iGreatPeopleRateChange>2</iGreatPeopleRateChange>
+	<iAsset>14</iAsset>
+	<Flavors>
+		<Flavor>
+			<FlavorType>FLAVOR_GROWTH</FlavorType>
+			<iFlavor>10</iFlavor>
+		</Flavor>
+	</Flavors>
+	<iConquestProb>100</iConquestProb>
+	<iHurryCostModifier>100</iHurryCostModifier>
+	<bTeamShare>1</bTeamShare>
+	<bNukeImmune>1</bNukeImmune>
+	<PropertyManipulators>
+		<PropertySource>
+			<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+			<PropertyType>PROPERTY_EDUCATION</PropertyType>
+			<iAmountPerTurn>25</iAmountPerTurn>
+		</PropertySource>
+		<PropertySource>
+			<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+			<PropertyType>PROPERTY_TOURISM</PropertyType>
+			<iAmountPerTurn>10</iAmountPerTurn>
+		</PropertySource>
+	</PropertyManipulators>
+</BuildingInfo>
+
+--- RENAISSANCE : BUILDING_ISAAC_NEWTONS_COLLEGE "Isaac Newton's College"  (Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 15712-15781; PrereqTech TECH_PHYSICS gridX 57; iCost 3090) ---
+<BuildingInfo>
+	<Type>BUILDING_ISAAC_NEWTONS_COLLEGE</Type>
+	<iMaxGlobalInstances>1</iMaxGlobalInstances>
+	<MapCategoryTypes>
+		<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+	</MapCategoryTypes>
+	<Description>TXT_KEY_BUILDING_ISAAC_NEWTONS_COLLEGE</Description>
+	<Civilopedia>TXT_KEY_BUILDING_ISAAC_NEWTONS_COLLEGE_PEDIA</Civilopedia>
+	<Advisor>ADVISOR_SCIENCE</Advisor>
+	<ArtDefineTag>ART_DEF_BUILDING_NEWTON</ArtDefineTag>
+	<MovieDefineTag>ART_DEF_MOVIE_NEWTON</MovieDefineTag>
+	<ConstructSound>AS2D_BUILD_UNIVERSITY</ConstructSound>
+	<fVisibilityPriority>100</fVisibilityPriority>
+	<PrereqTech>TECH_PHYSICS</PrereqTech>
+	<iPrereqPopulation>7</iPrereqPopulation>
+	<PrereqInCityBuildings>
+		<BuildingType>BUILDING_UNIVERSITY</BuildingType>
+	</PrereqInCityBuildings>
+	<ObsoleteTech>TECH_QUANTUM_PHYSICS</ObsoleteTech>
+	<iCost>3090</iCost>
+	<iCostSizeModifier>2</iCostSizeModifier>
+	<iCostCountModifier>0</iCostCountModifier>
+	<iCostMaterialsModifier>1</iCostMaterialsModifier>
+	<iCostComplexityModifier>1</iCostComplexityModifier>
+	<CommerceChanges>
+		<iCommerce>-50</iCommerce>
+		<iCommerce>25</iCommerce>
+		<iCommerce>2</iCommerce>
+	</CommerceChanges>
+	<SpecialistCounts>
+		<SpecialistCount>
+			<SpecialistType>SPECIALIST_SCIENTIST</SpecialistType>
+			<iSpecialistCount>3</iSpecialistCount>
+		</SpecialistCount>
+	</SpecialistCounts>
+	<SpecialistYieldChanges>
+		<SpecialistYieldChange>
+			<SpecialistType>SPECIALIST_SCIENTIST</SpecialistType>
+			<YieldChanges>
+				<iYield>0</iYield>
+				<iYield>1</iYield>
+			</YieldChanges>
+		</SpecialistYieldChange>
+	</SpecialistYieldChanges>
+	<GreatPeopleUnitType>UNIT_SCIENTIST</GreatPeopleUnitType>
+	<iGreatPeopleRateChange>2</iGreatPeopleRateChange>
+	<iAsset>14</iAsset>
+	<Flavors>
+		<Flavor>
+			<FlavorType>FLAVOR_SCIENCE</FlavorType>
+			<iFlavor>10</iFlavor>
+		</Flavor>
+	</Flavors>
+	<iConquestProb>100</iConquestProb>
+	<iHurryCostModifier>100</iHurryCostModifier>
+	<bTeamShare>1</bTeamShare>
+	<bNukeImmune>1</bNukeImmune>
+	<PropertyManipulators>
+		<PropertySource>
+			<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+			<PropertyType>PROPERTY_EDUCATION</PropertyType>
+			<iAmountPerTurn>25</iAmountPerTurn>
+		</PropertySource>
+		<PropertySource>
+			<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+			<PropertyType>PROPERTY_TOURISM</PropertyType>
+			<iAmountPerTurn>2</iAmountPerTurn>
+		</PropertySource>
+	</PropertyManipulators>
+</BuildingInfo>
+
+--- INDUSTRIAL : BUILDING_EDISONS_WORKSHOP "Edison's Workshop"  (Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 6861-6925; PrereqTech TECH_INCANDESCENT_LIGHTING gridX 68; iCost 4800) ---
+<BuildingInfo>
+	<Type>BUILDING_EDISONS_WORKSHOP</Type>
+	<iMaxGlobalInstances>1</iMaxGlobalInstances>
+	<MapCategoryTypes>
+		<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+	</MapCategoryTypes>
+	<Description>TXT_KEY_BUILDING_EDISONS_WORKSHOP</Description>
+	<Civilopedia>TXT_KEY_BUILDING_EDISONS_WORKSHOP_PEDIA</Civilopedia>
+	<Advisor>ADVISOR_SCIENCE</Advisor>
+	<ArtDefineTag>ART_DEF_BUILDING_EDISONS_WORKSHOP</ArtDefineTag>
+	<MovieDefineTag>ART_DEF_MOVIE_EDISON</MovieDefineTag>
+	<ConstructSound>AS2D_BUILD_UNIVERSITY</ConstructSound>
+	<fVisibilityPriority>100</fVisibilityPriority>
+	<PrereqTech>TECH_INCANDESCENT_LIGHTING</PrereqTech>
+	<iPrereqPopulation>7</iPrereqPopulation>
+	<ObsoleteTech>TECH_MAGNETIC_LEVITATION</ObsoleteTech>
+	<iCost>4800</iCost>
+	<iCostSizeModifier>1</iCostSizeModifier>
+	<iCostCountModifier>0</iCostCountModifier>
+	<iCostMaterialsModifier>1</iCostMaterialsModifier>
+	<iCostComplexityModifier>2</iCostComplexityModifier>
+	<CommerceModifiers>
+		<iCommerce>0</iCommerce>
+		<iCommerce>25</iCommerce>
+	</CommerceModifiers>
+	<CommerceChanges>
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>2</iCommerce>
+	</CommerceChanges>
+	<CommerceChangeDoubleTimes>
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>1000</iCommerce>
+	</CommerceChangeDoubleTimes>
+	<SpecialistYieldChanges>
+		<SpecialistYieldChange>
+			<SpecialistType>SPECIALIST_ENGINEER</SpecialistType>
+			<YieldChanges>
+				<iYield>0</iYield>
+				<iYield>1</iYield>
+			</YieldChanges>
+		</SpecialistYieldChange>
+	</SpecialistYieldChanges>
+	<GreatPeopleUnitType>UNIT_SCIENTIST</GreatPeopleUnitType>
+	<iGreatPeopleRateChange>2</iGreatPeopleRateChange>
+	<iAsset>12</iAsset>
+	<Flavors>
+		<Flavor>
+			<FlavorType>FLAVOR_SCIENCE</FlavorType>
+			<iFlavor>10</iFlavor>
+		</Flavor>
+	</Flavors>
+	<iConquestProb>100</iConquestProb>
+	<iHurryCostModifier>100</iHurryCostModifier>
+	<bTeamShare>1</bTeamShare>
+	<bNukeImmune>1</bNukeImmune>
+	<PropertyManipulators>
+		<PropertySource>
+			<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+			<PropertyType>PROPERTY_TOURISM</PropertyType>
+			<iAmountPerTurn>2</iAmountPerTurn>
+		</PropertySource>
+	</PropertyManipulators>
+</BuildingInfo>
+
+--- ATOMIC : BUILDING_CERN_ACCELERATOR "CERN Accelerator"  (Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 4076-4127; PrereqTech TECH_LASER gridX 81; iCost 8460) ---
+<BuildingInfo>
+	<Type>BUILDING_CERN_ACCELERATOR</Type>
+	<iMaxGlobalInstances>1</iMaxGlobalInstances>
+	<MapCategoryTypes>
+		<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+	</MapCategoryTypes>
+	<Description>TXT_KEY_BUILDING_CERN_ACCELERATOR</Description>
+	<Civilopedia>TXT_KEY_BUILDING_CERN_ACCELERATOR_PEDIA</Civilopedia>
+	<Advisor>ADVISOR_SCIENCE</Advisor>
+	<ArtDefineTag>ART_DEF_BUILDING_CERN_ACCELERATOR</ArtDefineTag>
+	<MovieDefineTag>ART_DEF_MOVIE_CERN</MovieDefineTag>
+	<bCenterInCity>1</bCenterInCity>
+	<fVisibilityPriority>1</fVisibilityPriority>
+	<PrereqTech>TECH_LASER</PrereqTech>
+	<iPrereqPopulation>7</iPrereqPopulation>
+	<bPrereqPower>1</bPrereqPower>
+	<PrereqInCityBuildings>
+		<BuildingType>BUILDING_ACCELERATOR</BuildingType>
+	</PrereqInCityBuildings>
+	<iCost>8460</iCost>
+	<iCostSizeModifier>3</iCostSizeModifier>
+	<iCostCountModifier>0</iCostCountModifier>
+	<iCostMaterialsModifier>2</iCostMaterialsModifier>
+	<iCostComplexityModifier>2</iCostComplexityModifier>
+	<CommerceChanges>
+		<iCommerce>-35</iCommerce>
+		<iCommerce>10</iCommerce>
+	</CommerceChanges>
+	<SpecialistCounts>
+		<SpecialistCount>
+			<SpecialistType>SPECIALIST_ENGINEER</SpecialistType>
+			<iSpecialistCount>1</iSpecialistCount>
+		</SpecialistCount>
+		<SpecialistCount>
+			<SpecialistType>SPECIALIST_SCIENTIST</SpecialistType>
+			<iSpecialistCount>1</iSpecialistCount>
+		</SpecialistCount>
+	</SpecialistCounts>
+	<GreatPeopleUnitType>UNIT_SCIENTIST</GreatPeopleUnitType>
+	<iGreatPeopleRateChange>3</iGreatPeopleRateChange>
+	<FreeBuilding>BUILDING_ACCELERATOR</FreeBuilding>
+	<iAsset>10</iAsset>
+	<iConquestProb>100</iConquestProb>
+	<iHurryCostModifier>100</iHurryCostModifier>
+	<PropertyManipulators>
+		<PropertySource>
+			<PropertySourceType>PROPERTYSOURCE_CONSTANT</PropertySourceType>
+			<PropertyType>PROPERTY_EDUCATION</PropertyType>
+			<iAmountPerTurn>15</iAmountPerTurn>
+		</PropertySource>
+	</PropertyManipulators>
+</BuildingInfo>
+
+--- INFORMATION : BUILDING_SPECIES_RECOVERY_CENTER "Species Recovery Center"  (Assets\XML\Buildings\GreatWonders_CIV4BuildingInfos.xml lines 20253-20294; PrereqTech TECH_GENESIS_BIOLOGY gridX 98; iCost 17910) ---
+<BuildingInfo>
+	<Type>BUILDING_SPECIES_RECOVERY_CENTER</Type>
+	<iMaxGlobalInstances>1</iMaxGlobalInstances>
+	<MapCategoryTypes>
+		<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+	</MapCategoryTypes>
+	<Description>TXT_KEY_BUILDING_SPECIES_RECOVERY_CENTER</Description>
+	<Civilopedia>TXT_KEY_BUILDING_SPECIES_RECOVERY_CENTER_PEDIA</Civilopedia>
+	<Advisor>ADVISOR_CULTURE</Advisor>
+	<ArtDefineTag>ART_DEF_BUILDING_SPECIES_RECOVERY_CENTER</ArtDefineTag>
+	<MovieDefineTag>ART_DEF_MOVIE_SRC</MovieDefineTag>
+	<bCenterInCity>1</bCenterInCity>
+	<fVisibilityPriority>1</fVisibilityPriority>
+	<PrereqTech>TECH_GENESIS_BIOLOGY</PrereqTech>
+	<iPrereqPopulation>13</iPrereqPopulation>
+	<bPrereqPower>1</bPrereqPower>
+	<PrereqBonuses>
+		<Bonus>BONUS_COMPUTERS</Bonus>
+	</PrereqBonuses>
+	<PrereqAmountBuildings>
+		<PrereqBuilding>
+			<BuildingType>BUILDING_BIOINFORMATICS_LAB</BuildingType>
+			<iNumBuildingNeeded>10</iNumBuildingNeeded>
+		</PrereqBuilding>
+	</PrereqAmountBuildings>
+	<iCost>17910</iCost>
+	<iCostSizeModifier>2</iCostSizeModifier>
+	<iCostCountModifier>0</iCostCountModifier>
+	<iCostMaterialsModifier>1</iCostMaterialsModifier>
+	<iCostComplexityModifier>2</iCostComplexityModifier>
+	<iHappiness>3</iHappiness>
+	<CommerceChanges>
+		<iCommerce>0</iCommerce>
+		<iCommerce>0</iCommerce>
+		<iCommerce>8</iCommerce>
+	</CommerceChanges>
+	<GreatPeopleUnitType>UNIT_SCIENTIST</GreatPeopleUnitType>
+	<iGreatPeopleRateChange>2</iGreatPeopleRateChange>
+	<iAsset>10</iAsset>
+	<iConquestProb>100</iConquestProb>
+	<iHurryCostModifier>100</iHurryCostModifier>
+</BuildingInfo>
+
+====================================================================================================
+QUESTION D - MovieDefineTag / ArtDefineTag
+====================================================================================================
+GreatWonders_CIV4BuildingInfos.xml: 392 entries
+position (n-th child tag) of <ArtDefineTag>: [(6, 81), (7, 249), (8, 31), (9, 3), (15, 3), (16, 2), (24, 1), (25, 2), (26, 1), (27, 3), (28, 2), (29, 2)]
+position (n-th child tag) of <MovieDefineTag>: [(7, 53), (8, 272), (9, 31), (10, 4), (19, 1), (25, 1), (26, 2), (27, 1), (28, 3), (29, 2), (30, 2), (31, 3)] ...
+relative placement: {'Movie later than Art (+>5)': 1, 'Movie immediately after Art': 356, 'Movie later than Art (+2..5)': 27, 'no MovieDefineTag': 8}
+

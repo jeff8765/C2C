@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4CorporationInfo>
+  <CorporationInfos>
+    <CorporationInfo>
+      <Type>CORPORATION_HZ_FIX_GUILD</Type>
+      <Description>TXT_KEY_CORPORATION_HZ_FIX_GUILD</Description>
+      <Civilopedia>TXT_KEY_CORPORATION_HZ_FIX_GUILD_PEDIA</Civilopedia>
+      <TechPrereq>NONE</TechPrereq>
+      <iSpreadFactor>200</iSpreadFactor>
+      <iSpreadCost>50</iSpreadCost>
+      <iMaintenance>100</iMaintenance>
+      <iTGAIndex>23</iTGAIndex>
+      <PrereqBonuses>
+        <BonusType>BONUS_FUR</BonusType>
+      </PrereqBonuses>
+      <HeadquarterCommerces>
+        <iHeadquarterCommerce>4</iHeadquarterCommerce>
+        <iHeadquarterCommerce>0</iHeadquarterCommerce>
+        <iHeadquarterCommerce>0</iHeadquarterCommerce>
+      </HeadquarterCommerces>
+      <BonusProduced>NONE</BonusProduced>
+      <CommercesProduced>
+        <iCommerceProduced>100</iCommerceProduced>
+        <iCommerceProduced>0</iCommerceProduced>
+        <iCommerceProduced>0</iCommerceProduced>
+      </CommercesProduced>
+      <YieldsProduced>
+        <iYieldProduced>0</iYieldProduced>
+        <iYieldProduced>0</iYieldProduced>
+        <iYieldProduced>0</iYieldProduced>
+      </YieldsProduced>
+      <Button>Art/Interface/Buttons/Horizons/hz_corp_fix_guild.dds</Button>
+      <MovieFile>NONE</MovieFile>
+      <MovieSound>NONE</MovieSound>
+      <Sound>AS2D_BUILD_BANK</Sound>
+      <iSpread>60</iSpread>
+    </CorporationInfo>
+  </CorporationInfos>
+</Civ4CorporationInfo>

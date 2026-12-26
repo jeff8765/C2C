@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4SpawnInfos>
+  <SpawnInfos>
+    <SpawnInfo>
+      <Type>SPAWN_HZ_FIX_BEAST</Type>
+      <UnitType>UNIT_HZ_FIX_BEAST</UnitType>
+      <PlayerType>PREY_PLAYER</PlayerType>
+      <bNeutralOnly>0</bNeutralOnly>
+      <iTurns>300</iTurns>
+      <iMinAreaPlotsPerPlayerUnit>10</iMinAreaPlotsPerPlayerUnit>
+      <iMinAreaPlotsPerUnitType>20</iMinAreaPlotsPerUnitType>
+      <iMaxLocalDensity>5</iMaxLocalDensity>
+      <iStartDate>-200000</iStartDate>
+      <iMaxLatitude>2</iMaxLatitude>
+      <iMinLongitude>-60</iMinLongitude>
+      <iMaxLongitude>60</iMaxLongitude>
+      <rateOverrideDefineName>ANIMAL_SPAWN_MODIFIER</rateOverrideDefineName>
+      <FeatureTypes>
+        <FeatureType>FEATURE_FOREST</FeatureType>
+        <FeatureType>FEATURE_SWAMP</FeatureType>
+        <FeatureType>FEATURE_SAVANNA</FeatureType>
+      </FeatureTypes>
+    </SpawnInfo>
+  </SpawnInfos>
+</Civ4SpawnInfos>

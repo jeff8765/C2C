@@ -1,0 +1,197 @@
+===== HP BUILDING_HZ_LAETOLI_FOOTPRINTS Laetoli Footprints
+   PrereqTech=TECH_NOMADISM
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_GRASSLAND bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_PLAINS bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_SCRUB bPrereqTerrain=1
+   ObsoleteTech=TECH_SEDENTARY_LIFESTYLE
+   iCost=60
+   CommerceChanges: 0 0 1
+   UnitCombatFreeExperiences/UnitCombatFreeExperience: UnitCombatType=UNITCOMBAT_RECON iExperience=2
+   iPower=1
+  STRAT: Recon units trained in this city start with experience, and the site adds a little culture when your camp has almost none. Build it early if you mean to explore widely; it needs grassland, plains or scrub nearby and is lost at Sedentary Lifestyle.
+===== HP BUILDING_HZ_OLDUVAI_GORGE Olduvai Gorge
+   PrereqTech=TECH_CHOPPING
+   PrereqInCityBuildings: BuildingType=BUILDING_STONE_TOOL_MAKER
+   ObsoleteTech=TECH_COPPER_WORKING
+   iCost=210
+   YieldChanges: 0 2
+   iWorkerSpeedModifier=15
+  STRAT: Adds production to the city and lets every worker of your tribe finish improvements faster. It needs a Stone Tool Maker in the city and becomes obsolete with Copper Working.
+===== HP BUILDING_HZ_LION_MAN Lion-Man of Hohlenstein
+   PrereqTech=TECH_SCRAPING
+   PrereqInCityBuildings: BuildingType=BUILDING_STORYTELLER
+   ObsoleteTech=TECH_SCULPTURE
+   iCost=210
+   CommerceChanges: 0 0 2
+   TechCommerceChanges/TechCommerceChange/TechType=TECH_CARVING
+   TechCommerceChanges/TechCommerceChange/CommercePercents: 0 0 100
+   TechCommerceChanges/TechCommerceChange/TechType=TECH_PETROGLYPHS
+   TechCommerceChanges/TechCommerceChange/CommercePercents: 0 0 100
+   TechCommerceChanges/TechCommerceChange/TechType=TECH_PERSONAL_ADORNMENTS
+   TechCommerceChanges/TechCommerceChange/CommercePercents: 0 0 100
+   SpecialistCounts/SpecialistCount: SpecialistType=SPECIALIST_PRIEST iSpecialistCount=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_EDUCATION iAmountPerTurn=1
+  STRAT: A steady source of early culture that grows as you learn Carving, Petroglyphs and Personal Adornments, with room for one priest and a little education. It needs a Storyteller in the city.
+===== HP BUILDING_HZ_SCHONINGEN_SPEARS Schoningen Spears
+   PrereqTech=TECH_SHARPENING
+   PrereqOrBuildings: BuildingType=BUILDING_HUNTING_INSTRUCTIONS BuildingType=BUILDING_MASTER_HUNTER_TRADITION
+   ObsoleteTech=TECH_BRONZE_WORKING
+   iCost=240
+   YieldChanges: 1
+   UnitCombatFreeExperiences/UnitCombatFreeExperience: UnitCombatType=UNITCOMBAT_HUNTER iExperience=2
+   UnitCombatFreeExperiences/UnitCombatFreeExperience: UnitCombatType=UNITCOMBAT_THROWING iExperience=2
+   iPower=3
+  STRAT: Hunters and throwing units trained in this city start with extra experience, and the city gains a little food. It needs Hunting Instructions in the city and becomes obsolete with Bronze Working.
+===== HP BUILDING_HZ_DIVJE_BABE_FLUTE Divje Babe Flute
+   PrereqTech=TECH_PREHISTORIC_MUSIC
+   PrereqOrBuildings: BuildingType=BUILDING_MUSIC_HUT BuildingType=BUILDING_PERCUSSION_INSTRUMENT_MAKER
+   ObsoleteTech=TECH_MUSICAL_NOTATION
+   iCost=150
+   iHappiness=1
+   CommerceChanges: 0 0 2
+   FreeBuilding=BUILDING_MUSIC_HUT
+  STRAT: Makes the city happier and more cultured and puts a free Music Hut in every city you own. It needs a Music Hut or a Percussion Instrument Maker in the city.
+===== HP BUILDING_HZ_SIBUDU_CAVE Sibudu Cave
+   PrereqTech=TECH_COMPOSITE_TOOLS
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_HILL bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_PEAK bPrereqTerrain=1
+   ObsoleteTech=TECH_MASONRY
+   iCost=300
+   iHealth=2
+   CommerceChanges: 0 1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_DISEASE iAmountPerTurn=-5
+  STRAT: A health wonder: it makes the city healthier, steadily reduces disease there and adds a little research. It can only be built where hills or peaks lie within the city's reach.
+===== HP BUILDING_HZ_SAHUL_CROSSING The Sahul Crossing
+   PrereqTech=TECH_RAFT_BUILDING
+   bWater=1
+   iMinAreaSize=10
+   ObsoleteTech=TECH_SEAFARING
+   iCost=336
+   YieldChanges: 0 0 2
+   iTradeRoutes=1
+   iTradeRouteModifier=10
+   DomainFreeExperiences/DomainFreeExperience: DomainType=DOMAIN_SEA iExperience=2
+   iPower=2
+  STRAT: For a city on the sea coast: extra commerce, one more trade route with better income from all its routes, and experience for the water units built there. Build it in the seaside city that will be your first port.
+===== HP BUILDING_HZ_WONDERWERK_HEARTH Wonderwerk Hearth
+   PrereqTech=TECH_NOCTURNALISM
+   PrereqOrBuildings: BuildingType=BUILDING_FIRE_PIT BuildingType=BUILDING_BONFIRE BuildingType=BUILDING_IMU BuildingType=BUILDING_CHARCOAL_BURNER
+   ObsoleteTech=TECH_CUISINE
+   iCost=480
+   YieldChanges: 3
+   iGlobalHealth=1
+   Properties/Property: PropertyType=PROPERTY_FLAMMABILITY iPropertyValue=2
+  STRAT: Adds food to the city and health to every city you own. It needs a Fire Pit or one of the later fire buildings in the city, and is superseded when you learn Cuisine.
+===== HP BUILDING_HZ_DOLNI_VESTONICE Kilns of Dolni Vestonice
+   PrereqTech=TECH_EARTH_OVEN
+   PrereqBonuses: Bonus=BONUS_CLAY Bonus=BONUS_FINE_CLAY
+   ObsoleteTech=TECH_ORNAMENTATION
+   iCost=480
+   CommerceChanges: 1 0 3
+   SpecialistCounts/SpecialistCount: SpecialistType=SPECIALIST_ARTIST iSpecialistCount=1
+   GreatPeopleUnitType=UNIT_ARTIST
+   iGreatPeopleRateChange=2
+   Properties/Property: PropertyType=PROPERTY_FLAMMABILITY iPropertyValue=2
+  STRAT: A wonder for a city of artists: culture and a little gold, a place for one artist and great artist points. You must have Clay or Fine Clay to build it.
+===== HP BUILDING_HZ_NABTA_PLAYA Nabta Playa
+   ConstructSound=AS2D_BUILD_STONEHENGE
+   PrereqTech=TECH_ARITHMETIC
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_DESERT bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_DUNES bPrereqTerrain=1
+   PrereqOrTerrain/PrereqTerrain: TerrainType=TERRAIN_SCRUB bPrereqTerrain=1
+   ObsoleteTech=TECH_CALENDAR
+   iCost=444
+   CommerceChanges: 0 2 1
+   GreatPeopleUnitType=UNIT_SCIENTIST
+   iGreatPeopleRateChange=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_EDUCATION iAmountPerTurn=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: Your first source of great scientist points, with research and steadily rising education besides. It can only be raised where desert, dunes or scrub lie within the city's reach, and the Calendar makes it obsolete.
+===== HP BUILDING_HZ_CATALHOYUK Catalhoyuk
+   PrereqTech=TECH_MYSTICISM
+   iPrereqPopulation=6
+   ObsoleteTech=TECH_CITY_PLANNING
+   iCost=588
+   iFoodKept=20
+   iHappiness=1
+   CommerceChanges: 0 0 4
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_TOURISM iAmountPerTurn=3
+  STRAT: A wonder for your largest settlement: the city keeps part of its food store each time it grows, and gains happiness and culture. It needs a good-sized population, and City Planning makes it obsolete.
+===== HP BUILDING_HZ_TRAIL_CAIRN Trail Cairn
+   PrereqTech=TECH_NOMADISM
+   ObsoleteTech=TECH_CITY_PLANNING
+   ObsoletesToBuilding=BUILDING_ANCIENT_CUSTOMS
+   ReplacementBuildings: BuildingType=BUILDING_ANCIENT_CUSTOMS
+   iCost=10
+   YieldChanges: 0 0 1
+  STRAT: A cheap first building that adds a little commerce from the day your tribe starts to move about. Worth its small cost in any camp.
+===== HP BUILDING_HZ_HIDE_SCRAPING_RACK Hide Scraping Rack
+   PrereqTech=TECH_SCRAPING
+   ObsoleteTech=TECH_CITY_PLANNING
+   ObsoletesToBuilding=BUILDING_ANCIENT_CUSTOMS
+   ReplacementBuildings: BuildingType=BUILDING_ANCIENT_CUSTOMS
+   iCost=35
+   YieldChanges: 0 1
+   CommerceChanges: 1
+  STRAT: A simple workplace that adds a little production and gold. Build it once the more urgent food and storage buildings are in place.
+===== HP BUILDING_HZ_CHOPPING_GROUND Chopping Ground
+   PrereqTech=TECH_CHOPPING
+   ObsoleteTech=TECH_CITY_PLANNING
+   ObsoletesToBuilding=BUILDING_ANCIENT_CUSTOMS
+   ReplacementBuildings: BuildingType=BUILDING_ANCIENT_CUSTOMS
+   iCost=35
+   YieldChanges: 0 1
+   BonusYieldChanges/BonusYieldChange/BonusType=BONUS_WOOD
+   BonusYieldChanges/BonusYieldChange/YieldChanges: 0 1
+  STRAT: Adds production, and more if the city has Wood. A sound early build for any camp, best where timber is already being gathered.
+===== HP BUILDING_HZ_AWL_MAKERS_HEARTH Awl Maker's Hearth
+   PrereqTech=TECH_PIERCING
+   ObsoleteTech=TECH_CITY_PLANNING
+   ObsoletesToBuilding=BUILDING_ANCIENT_CUSTOMS
+   ReplacementBuildings: BuildingType=BUILDING_ANCIENT_CUSTOMS
+   iCost=35
+   CommerceChanges: 0 0 1
+   Properties/Property: PropertyType=PROPERTY_FLAMMABILITY iPropertyValue=1
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_EDUCATION iAmountPerTurn=1
+  STRAT: Adds a little culture and slowly raises education in the city. A cheap way to start your borders and your learning growing.
+===== HP BUILDING_HZ_SPEAR_HARDENING_PIT Spear Hardening Pit
+   PrereqTech=TECH_SHARPENING
+   ObsoleteTech=TECH_CITY_PLANNING
+   ObsoletesToBuilding=BUILDING_ANCIENT_CUSTOMS
+   ReplacementBuildings: BuildingType=BUILDING_ANCIENT_CUSTOMS
+   iCost=40
+   UnitCombatFreeExperiences/UnitCombatFreeExperience: UnitCombatType=UNITCOMBAT_MELEE iExperience=1
+   Properties/Property: PropertyType=PROPERTY_FLAMMABILITY iPropertyValue=1
+  STRAT: Melee units trained in the city start with a little experience. Build it in the camp that trains your warriors.
+===== HP BUILDING_HZ_HAFTING_BENCH Hafting Bench
+   PrereqTech=TECH_COMPOSITE_TOOLS
+   ObsoleteTech=TECH_CITY_PLANNING
+   ObsoletesToBuilding=BUILDING_ANCIENT_CUSTOMS
+   ReplacementBuildings: BuildingType=BUILDING_ANCIENT_CUSTOMS
+   iCost=50
+   UnitProductionModifiers/UnitProductionModifier: UnitType=UNIT_STONE_MACEMAN iProductionModifier=10
+   UnitProductionModifiers/UnitProductionModifier: UnitType=UNIT_STONE_AXEMAN iProductionModifier=10
+   UnitProductionModifiers/UnitProductionModifier: UnitType=UNIT_STONE_SPEARMAN iProductionModifier=10
+   UnitProductionModifiers/UnitProductionModifier: UnitType=UNIT_OBSIDIAN_MACEMAN iProductionModifier=10
+   UnitProductionModifiers/UnitProductionModifier: UnitType=UNIT_OBSIDIAN_AXEMAN iProductionModifier=10
+   UnitProductionModifiers/UnitProductionModifier: UnitType=UNIT_OBSIDIAN_SPEARMAN iProductionModifier=10
+   UnitProductionModifiers/UnitProductionModifier: UnitType=UNIT_OBSIDIAN_SWORDSMAN iProductionModifier=10
+  STRAT: Speeds the training of stone-headed and obsidian-edged macemen, axemen, spearmen and swordsmen in the city. Build it where you raise your fighters.
+===== HP BUILDING_HZ_RAFT_LANDING Raft Landing
+   PrereqTech=TECH_RAFT_BUILDING
+   bWater=1
+   bRiver=1
+   ObsoleteTech=TECH_CITY_PLANNING
+   iCost=56
+   YieldChanges: 1
+   DomainProductionModifiers/DomainProductionModifier: DomainType=DOMAIN_SEA iProductionModifier=10
+  STRAT: For a city on the coast or beside a river: adds a little food and speeds the building of water units. A useful first step toward the sea.
+===== HP BUILDING_HZ_NIGHT_WATCH_FIRE Night Watch Fire
+   PrereqTech=TECH_NOCTURNALISM
+   ObsoleteTech=TECH_LAW_ENFORCEMENT
+   iCost=80
+   CommerceChanges: -1
+   iInvestigation=5
+   Properties/Property: PropertyType=PROPERTY_FLAMMABILITY iPropertyValue=2
+   PropertyManipulators/PropertySource: PropertySourceType=PROPERTYSOURCE_CONSTANT PropertyType=PROPERTY_CRIME iAmountPerTurn=-5
+  STRAT: Lowers crime in the city and helps your law enforcement units catch criminals, at a small cost in gold. Build it when rogues and thieves begin to trouble a growing camp.

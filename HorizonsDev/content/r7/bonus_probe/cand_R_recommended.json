@@ -1,0 +1,937 @@
+[
+ {
+  "Type": "BONUS_HZ_SAFFRON",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_PLAINS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_ROCKY"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bFlatlands": 1,
+  "iMinLatitude": 3,
+  "iMaxLatitude": 8,
+  "iTilesPer": 43,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_PEPPER",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_LUSH"
+  ],
+  "features": [
+   "FEATURE_JUNGLE"
+  ],
+  "featterrains": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_MUDDY",
+   "TERRAIN_MARSH"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bFlatlands": 1,
+  "iMaxLatitude": 4,
+  "iTilesPer": 37,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_CINNAMON",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_LUSH"
+  ],
+  "features": [
+   "FEATURE_JUNGLE",
+   "FEATURE_FOREST",
+   "FEATURE_FOREST_ANCIENT"
+  ],
+  "featterrains": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_MUDDY"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bFlatlands": 1,
+  "iMaxLatitude": 4,
+  "iTilesPer": 67,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_GINSENG",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [],
+  "features": [
+   "FEATURE_FOREST",
+   "FEATURE_FOREST_ANCIENT"
+  ],
+  "featterrains": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_TAIGA",
+   "TERRAIN_ROCKY",
+   "TERRAIN_LUSH"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bFlatlands": 1,
+  "iMinLatitude": 5,
+  "iMaxLatitude": 10,
+  "iTilesPer": 35,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_SANDALWOOD",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [],
+  "features": [
+   "FEATURE_FOREST",
+   "FEATURE_FOREST_ANCIENT",
+   "FEATURE_SAVANNA",
+   "FEATURE_JUNGLE"
+  ],
+  "featterrains": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_LUSH"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bFlatlands": 1,
+  "iMaxLatitude": 5,
+  "iTilesPer": 93,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_COCHINEAL",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_SCRUB"
+  ],
+  "features": [
+   "FEATURE_CACTUS",
+   "FEATURE_SAVANNA"
+  ],
+  "featterrains": [
+   "TERRAIN_DESERT",
+   "TERRAIN_PLAINS",
+   "TERRAIN_DUNES"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bFlatlands": 1,
+  "iMaxLatitude": 6,
+  "iTilesPer": 23,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_LAPIS_LAZULI",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_JAGGED",
+   "TERRAIN_BADLAND",
+   "TERRAIN_BARREN",
+   "TERRAIN_TUNDRA"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bPeaks": 1,
+  "bFlatlands": 1,
+  "iTilesPer": 47,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_EMERALDS",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_SCRUB",
+   "TERRAIN_DUNES",
+   "TERRAIN_PLAINS",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_LUSH",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA",
+   "TERRAIN_PERMAFROST"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bPeaks": 1,
+  "iTilesPer": 105,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_OPALS",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_DESERT",
+   "TERRAIN_SCRUB",
+   "TERRAIN_BADLAND",
+   "TERRAIN_BARREN",
+   "TERRAIN_DUNES"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bFlatlands": 1,
+  "iTilesPer": 69,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_SALTPETER",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_DESERT",
+   "TERRAIN_DUNES",
+   "TERRAIN_SALT_FLATS",
+   "TERRAIN_BARREN",
+   "TERRAIN_SCRUB",
+   "TERRAIN_BADLAND"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bFlatlands": 1,
+  "iTilesPer": 88,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_GUANO",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_BARREN",
+   "TERRAIN_JAGGED",
+   "TERRAIN_DESERT",
+   "TERRAIN_SCRUB",
+   "TERRAIN_BADLAND"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bFlatlands": 1,
+  "bBonusCoastalOnly": 1,
+  "iTilesPer": 18,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_CINNABAR",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_BADLAND",
+   "TERRAIN_JAGGED",
+   "TERRAIN_BARREN",
+   "TERRAIN_DESERT",
+   "TERRAIN_SCRUB",
+   "TERRAIN_DUNES",
+   "TERRAIN_PLAINS",
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_LUSH",
+   "TERRAIN_TAIGA",
+   "TERRAIN_TUNDRA",
+   "TERRAIN_PERMAFROST"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bPeaks": 1,
+  "iTilesPer": 105,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_SORGHUM",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_PLAINS",
+   "TERRAIN_SCRUB"
+  ],
+  "features": [
+   "FEATURE_SAVANNA",
+   "FEATURE_FLOOD_PLAINS"
+  ],
+  "featterrains": [
+   "TERRAIN_DESERT",
+   "TERRAIN_GRASSLAND"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bFlatlands": 1,
+  "iMaxLatitude": 6,
+  "iTilesPer": 64,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_MILLET",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_PLAINS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_GRASSLAND"
+  ],
+  "features": [
+   "FEATURE_FLOOD_PLAINS"
+  ],
+  "featterrains": [
+   "TERRAIN_DESERT"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bFlatlands": 1,
+  "bHills": 1,
+  "iMaxLatitude": 8,
+  "iTilesPer": 287,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_TARO",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_MARSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_LUSH"
+  ],
+  "features": [
+   "FEATURE_JUNGLE",
+   "FEATURE_SWAMP"
+  ],
+  "featterrains": [
+   "TERRAIN_GRASSLAND"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bFlatlands": 1,
+  "iMaxLatitude": 4,
+  "iTilesPer": 49,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_CASSAVA",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_LUSH"
+  ],
+  "features": [
+   "FEATURE_JUNGLE",
+   "FEATURE_SAVANNA"
+  ],
+  "featterrains": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_MUDDY"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bFlatlands": 1,
+  "bHills": 1,
+  "iMaxLatitude": 4,
+  "iTilesPer": 52,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_SOYBEANS",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_LUSH"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bFlatlands": 1,
+  "iMinLatitude": 3,
+  "iMaxLatitude": 9,
+  "iTilesPer": 148,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_QUINOA",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_PLAINS",
+   "TERRAIN_TAIGA",
+   "TERRAIN_SCRUB"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "iTilesPer": 17,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_ORANGES",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_LUSH"
+  ],
+  "features": [
+   "FEATURE_FOREST",
+   "FEATURE_FOREST_ANCIENT",
+   "FEATURE_SAVANNA"
+  ],
+  "featterrains": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bFlatlands": 1,
+  "bHills": 1,
+  "iMinLatitude": 2,
+  "iMaxLatitude": 7,
+  "iTilesPer": 77,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_CHILI",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_PLAINS",
+   "TERRAIN_SCRUB",
+   "TERRAIN_GRASSLAND"
+  ],
+  "features": [
+   "FEATURE_SAVANNA"
+  ],
+  "featterrains": [
+   "TERRAIN_DESERT"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bFlatlands": 1,
+  "bHills": 1,
+  "iMaxLatitude": 6,
+  "iTilesPer": 263,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_GOATS",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_SCRUB",
+   "TERRAIN_BARREN",
+   "TERRAIN_BADLAND",
+   "TERRAIN_PLAINS"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "iTilesPer": 15,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_REINDEER",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_TUNDRA",
+   "TERRAIN_TAIGA",
+   "TERRAIN_PERMAFROST"
+  ],
+  "features": [
+   "FEATURE_FOREST"
+  ],
+  "featterrains": [
+   "TERRAIN_TAIGA"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bFlatlands": 1,
+  "iMinLatitude": 8,
+  "iTilesPer": 69,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_YAK",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_ROCKY",
+   "TERRAIN_TUNDRA",
+   "TERRAIN_TAIGA",
+   "TERRAIN_JAGGED",
+   "TERRAIN_BARREN"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bHills": 1,
+  "bFlatlands": 1,
+  "iMinLatitude": 4,
+  "iTilesPer": 63,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_WATER_BUFFALO",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 3,
+  "terrains": [
+   "TERRAIN_MARSH",
+   "TERRAIN_MUDDY",
+   "TERRAIN_LUSH"
+  ],
+  "features": [
+   "FEATURE_FLOOD_PLAINS",
+   "FEATURE_SWAMP"
+  ],
+  "featterrains": [
+   "TERRAIN_GRASSLAND",
+   "TERRAIN_PLAINS",
+   "TERRAIN_DESERT",
+   "TERRAIN_SCRUB"
+  ],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 4,
+  "bArea": 0,
+  "bFlatlands": 1,
+  "iMaxLatitude": 6,
+  "iTilesPer": 45,
+  "cls": "BONUSCLASS_MISC",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_OYSTERS",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 10,
+  "terrains": [
+   "TERRAIN_COAST",
+   "TERRAIN_COAST_POLAR",
+   "TERRAIN_COAST_TROPICAL",
+   "TERRAIN_LAKE_SHORE"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 3,
+  "bArea": 0,
+  "iMaxLatitude": 9,
+  "iTilesPer": 173,
+  "cls": "BONUSCLASS_SEAFOOD",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_COD",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 10,
+  "terrains": [
+   "TERRAIN_COAST",
+   "TERRAIN_COAST_POLAR",
+   "TERRAIN_COAST_TROPICAL",
+   "TERRAIN_SEA",
+   "TERRAIN_SEA_POLAR",
+   "TERRAIN_SEA_TROPICAL",
+   "TERRAIN_OCEAN",
+   "TERRAIN_OCEAN_POLAR",
+   "TERRAIN_OCEAN_TROPICAL"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 3,
+  "bArea": 0,
+  "iMinLatitude": 6,
+  "iTilesPer": 326,
+  "cls": "BONUSCLASS_SEAFOOD",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_TUNA",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 32,
+  "terrains": [
+   "TERRAIN_SEA",
+   "TERRAIN_SEA_POLAR",
+   "TERRAIN_SEA_TROPICAL",
+   "TERRAIN_OCEAN",
+   "TERRAIN_OCEAN_POLAR",
+   "TERRAIN_OCEAN_TROPICAL"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 5,
+  "bArea": 0,
+  "iMaxLatitude": 8,
+  "iTilesPer": 194,
+  "cls": "BONUSCLASS_SEAFOOD",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_SALMON",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 4,
+  "terrains": [
+   "TERRAIN_COAST",
+   "TERRAIN_COAST_POLAR",
+   "TERRAIN_COAST_TROPICAL",
+   "TERRAIN_LAKE_SHORE",
+   "TERRAIN_LAKE"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 2,
+  "bArea": 0,
+  "iMinLatitude": 7,
+  "iTilesPer": 130,
+  "cls": "BONUSCLASS_SEAFOOD",
+  "order": 9
+ },
+ {
+  "Type": "BONUS_HZ_SPONGES",
+  "const": 100,
+  "rands": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "iMinAreaSize": 10,
+  "terrains": [
+   "TERRAIN_COAST",
+   "TERRAIN_COAST_POLAR",
+   "TERRAIN_COAST_TROPICAL"
+  ],
+  "features": [],
+  "featterrains": [],
+  "mapcats": [
+   "MAPCATEGORY_EARTH"
+  ],
+  "iUniqueRange": 3,
+  "bArea": 0,
+  "iMaxLatitude": 5,
+  "iTilesPer": 108,
+  "cls": "BONUSCLASS_SEAFOOD",
+  "order": 9
+ }
+]

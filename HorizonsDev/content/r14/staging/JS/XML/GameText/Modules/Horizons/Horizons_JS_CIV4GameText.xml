@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../../../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HZ_BLOCK_SIGNALLING</Tag>
+		<English>Block Signalling</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HZ_BLOCK_SIGNALLING_PEDIA</Tag>
+		<English>The first railways kept trains apart by the clock: a train might follow another once five minutes had passed, and the driver was warned that the line ahead might not be clear. In 1842 William Fothergill Cooke proposed dividing a line into sections linked by the electric telegraph, with instruments that showed the state of each, and the railways took the idea up in the 1850s and 1860s. Under absolute block working only one train may be in a section at a time: the signalman offers it to the next box by bell code and may clear his signal only when the line is accepted as clear. In June 1856 John Saxby patented the interlocking of points and signals, so that no signal could show a route the points did not give. By 1872 the block system worked 44 percent of the lines in Britain. After eighty people died at Armagh on 12 June 1889, on a line still worked by the time interval, Parliament within two months empowered the Board of Trade to require block working, interlocking and continuous brakes on every passenger line.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HZ_BLOCK_SIGNALLING_QUOTE</Tag>
+		<English>"To change that signal, to trim those lights, and to turn this iron handle now and then, was all he had to do under that head." - Charles Dickens, The Signal-Man</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HZ_BLOCK_SIGNALLING_STRATEGY</Tag>
+		<English>Block Signalling brings the Signal Box, the Interlocking Tower and the other buildings that keep trains apart, and the great lever frame of Severn Bridge Junction.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HZ_AUTOMATIC_TRAIN_CONTROL</Tag>
+		<English>Automatic Train Control</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HZ_AUTOMATIC_TRAIN_CONTROL_PEDIA</Tag>
+		<English>A signal at danger only helps if the driver obeys it. In January 1906 the Great Western Railway laid ramps between the rails of its Henley branch that rang a bell in the cab at a clear signal and sounded a horn at a caution, though the driver still did the braking. Cab signalling brought the signal into the cab as a speed the train must keep. The Tokaido Shinkansen of 1964 ran too fast for a driver to read signals beside the track, so currents in the rails told each train the speed limit of its section, and the brakes were applied automatically if it went faster. Tokyo had run automatic operation on the Hibiya Line from 1961, and on 1 September 1968 the Victoria line in London opened with trains that drove themselves from station to station once the driver had closed the doors and pressed two start buttons. From the 1970s electronics and then computers took over both the safety and the driving, and in 1983 the light metro of Lille ran with no driver aboard.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HZ_AUTOMATIC_TRAIN_CONTROL_QUOTE</Tag>
+		<English>"All work will be done by living machines. Everybody will be free from worry and liberated from the degradation of labor." - Karel Capek, R.U.R.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HZ_AUTOMATIC_TRAIN_CONTROL_STRATEGY</Tag>
+		<English>Automatic Train Control brings the Power Signal Box, the Train Control Centre and the other buildings of a railway run by its own circuits, the VAL Metro of Lille and the Railway Signalling Works, the thread's crowning institution.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HZ_VIRTUAL_COUPLING</Tag>
+		<English>Virtual Coupling</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HZ_VIRTUAL_COUPLING_PEDIA</Tag>
+		<English>A block system wastes track: a following train must stay a whole braking distance plus a section behind, as if the train ahead could stop dead. Moving-block signalling, mostly built to the standard for communications-based train control of 1999, lets the protected space travel with the train, but it still leaves room for a full stop. Virtual coupling is the next proposal. Trains talk to each other by radio, share their speed and braking many times a second, and follow at a relative braking distance, like the cars of one long train that is held together by no coupling at all. Convoys could split at a junction and join again on the main line, and a line could carry many more trains without new track. Railway researchers have simulated it for metros, regional lines and high-speed lines alike; the open questions are the reliability of the radio link, braking that differs from train to train, and how to prove such a system safe.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HZ_VIRTUAL_COUPLING_QUOTE</Tag>
+		<English>"Virtual coupling is an emerging railroad technology that reduces the distance between trains to increase the capacity of the line." - A learning model predictive control for virtual coupling in railroads, 2025</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HZ_VIRTUAL_COUPLING_STRATEGY</Tag>
+		<English>Virtual Coupling brings the Convoy Control Centre, which takes over from the Train Control Centre and lets a railway city trade further.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_SIGNAL_BOX</Tag>
+		<English>Signal Box</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_SIGNAL_BOX_PEDIA</Tag>
+		<English>A signal box is the small raised cabin from which a signalman works one block of the line. Inside stand a row of tall levers, a diagram of the tracks above them, and on a shelf the block instruments and their bells, linked by telegraph wire to the boxes on either side. A train is offered by a code of rings, accepted, and only then may the signal be cleared; when it has passed, the train-out-of-section bell frees the line again. The first box, built in 1843 at Bricklayers Arms junction in south London, gathered the levers of a junction under one roof. Tens of thousands followed, each with its fire, its desk and its register of trains, and for a century the boxman was the guardian of every train that passed his windows.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_SIGNAL_BOX_STRATEGY</Tag>
+		<English>The signal box lets a railway city send more trains safely, adding gold, some production and a better yield from trade routes. The Power Signal Box replaces it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_INTERLOCKING_TOWER</Tag>
+		<English>Interlocking Tower</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_INTERLOCKING_TOWER_PEDIA</Tag>
+		<English>Interlocking is the rule that a signal cannot clear for a route unless every set of points along it lies the right way and is locked there. John Saxby patented a machine for it in June 1856: rods and tappets under the lever frame that make it physically impossible to pull a conflicting lever. In North America the building that housed such a frame was called an interlocking tower. By 1873 the London and North Western Railway alone worked 13,000 locking levers. Hydraulic and pneumatic machines followed in the 1880s, and in 1894 Siemens installed the first interlocking with electric point motors at Prerov in Moravia, so that one tower could command a whole station throat.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_INTERLOCKING_TOWER_STRATEGY</Tag>
+		<English>An interlocking tower lets a railway city work its junctions harder and adds production. The Relay Interlocking Room replaces it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_SEMAPHORE_GANTRY</Tag>
+		<English>Semaphore Gantry</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_SEMAPHORE_GANTRY_PEDIA</Tag>
+		<English>The railway semaphore gave a driver an order he could read from far away: a pivoted arm that stood level for danger and dropped or rose for clear, with coloured glasses before a lamp for the night. Charles Hutton Gregory put up the first one about 1842 at New Cross on the London and Croydon Railway, and by 1870 it had beaten every other kind of signal across Britain and North America. Where many tracks ran side by side, the arms were mounted on a gantry, an iron bridge over the line with a post above each track, so that every driver saw his own signal. British arms were red with a white band for stop and yellow with a black chevron for caution, most of them four feet long.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_SEMAPHORE_GANTRY_STRATEGY</Tag>
+		<English>A gantry of signals over a busy line adds commerce and gold to a railway city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_LEVEL_CROSSING_KEEPERS_HOUSE</Tag>
+		<English>Level Crossing Keeper's House</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_LEVEL_CROSSING_KEEPERS_HOUSE_PEDIA</Tag>
+		<English>Where a road crossed a railway on the level, the early companies built a small cottage beside the line and gave the family who lived there a pair of wide gates. When a train was due the keeper swung them across the road and stood guard until it had passed; at night a lamp hung on each gate. It was a dangerous post, and keepers and members of their families were killed when trains came with too little warning. Gated crossings kept straying cattle and wanderers off the line as well as keeping travellers off it. From the second quarter of the twentieth century barriers worked by hand or by electricity began to replace the gates, and later automatic half barriers and flashing lights made most keepers unnecessary.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_LEVEL_CROSSING_KEEPERS_HOUSE_STRATEGY</Tag>
+		<English>A keeper at the crossing saves lives on the roads of a railway city and makes it healthier.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_SIGNAL_WORKS</Tag>
+		<English>Signal Works</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_SIGNAL_WORKS_PEDIA</Tag>
+		<English>Signalling became an industry of its own. In 1861 John Saxby left the London Brighton and South Coast Railway to make signalling apparatus at Haywards Heath, and the next year John Stinson Farmer joined him. Their works at Kilburn in London came to employ 3,000 people, and further works followed at Brussels and, from 1878, at Creil near Paris. A signal works made lever frames and their locking, signals and lamps, and the signal boxes themselves to standard designs: Saxby and Farmer's Type 5 box was built from 1876 to 1898, and some still stand in service. The firm also built the first road traffic signal, in George Street in London in 1868, and much of the equipment it supplied stayed in use for most of the twentieth century.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_SIGNAL_WORKS_STRATEGY</Tag>
+		<English>A works that builds frames, signals and instruments adds production and a place for an engineer to a railway city. Two of them are needed for the Railway Signalling Works.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_SEVERN_BRIDGE_JUNCTION_SIGNAL_BOX</Tag>
+		<English>Severn Bridge Junction Signal Box</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_SEVERN_BRIDGE_JUNCTION_SIGNAL_BOX_PEDIA</Tag>
+		<English>Five main lines of two rival companies, the Great Western and the London and North Western, converge at Shrewsbury, and just south-east of the station they meet in a tight triangle south of the River Severn. To work it the two companies jointly built Severn Bridge Junction signal box from 1902, an enlarged version of a North Western design of 1876: two storeys of red brick under a timber and glass operating floor and a roof of Welsh slate. Its frame holds 180 levers in two sections. Since the 191-lever box at Spencer Street in Melbourne closed in 2011 it has been the largest mechanical signal box still at work anywhere. Two signallers still pull its levers around the clock for about 300 train movements a day, and the listed box was restored in 2020-21.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_SEVERN_BRIDGE_JUNCTION_SIGNAL_BOX_STRATEGY</Tag>
+		<English>The largest working lever frame in the world adds production, gold, a trade route and Great Engineers, and every Signal Box you own earns more. It needs a Signal Box in the city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_POWER_SIGNAL_BOX</Tag>
+		<English>Power Signal Box</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_POWER_SIGNAL_BOX_PEDIA</Tag>
+		<English>Once points and signals were worked by electric motors, one building could command a whole district. The power signal box of the mid-twentieth century replaced dozens of lever cabins with a single control room: the signaller set a route by pressing a button at its entrance and another at its exit on an illuminated diagram of the tracks, and lights showed every train as it moved. The first such entrance-exit panel in Britain was installed in 1937 at Brunswick on the Cheshire Lines. In the floors below, rooms of relays did the work of the old mechanical locking, like a telephone exchange. Power working stretched the reach of one control point from a few hundred yards to several miles, and the lever cabins it closed were demolished or passed to the heritage railways.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_POWER_SIGNAL_BOX_STRATEGY</Tag>
+		<English>A power signal box runs a whole district from one room, adding gold, trade route yield and lower upkeep. It replaces the Signal Box.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_RELAY_INTERLOCKING_ROOM</Tag>
+		<English>Relay Interlocking Room</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_RELAY_INTERLOCKING_ROOM_PEDIA</Tag>
+		<English>In an all-relay interlocking the safety rules of a station are built not in steel bars but in electric circuits. Thousands of relays, each a switch worked by a small electromagnet, sit in long racks and are wired into a logic that tests the state of every point, signal and track circuit before a route may be set. Before a lever or button can release anything else, the points must report back that they have really moved. The first all-relay interlocking was made in 1929, and from the 1930s such rooms replaced mechanical locking under the control panels of power signal boxes. From the late 1980s solid-state interlockings began to put the same logic into software on special control computers.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_RELAY_INTERLOCKING_ROOM_STRATEGY</Tag>
+		<English>Racks of relays that cannot clear a wrong route add production and research to a powered railway city. It replaces the Interlocking Tower.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_TRAIN_CONTROL_CENTRE</Tag>
+		<English>Train Control Centre</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_TRAIN_CONTROL_CENTRE_PEDIA</Tag>
+		<English>A train control centre runs a line whose trains drive themselves. On the Victoria line, opened in London in 1968, coded currents in the rails told each train how fast it might go, and equipment on the train started, ran and stopped it at the next platform once the driver had closed the doors. When the Bay Area Rapid Transit system opened in 1972 it used complex electronic circuits and computer control for its daily running. In the control room, timetables, train positions and alarms come together on one wall of screens, and the controllers step in only when something goes wrong. With fewer stops and automatic running the Victoria line ran faster trains than the older lines of the Underground, and the same equipment kept them a safe distance apart.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_TRAIN_CONTROL_CENTRE_STRATEGY</Tag>
+		<English>A centre that runs a line of self-driving trains adds gold and a bonus to gold in a powered railway city. The Convoy Control Centre replaces it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_MARSHALLING_YARD_TOWER</Tag>
+		<English>Marshalling Yard Tower</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_MARSHALLING_YARD_TOWER_PEDIA</Tag>
+		<English>Freight wagons arrive in mixed trains and must leave in new ones sorted by destination. In a hump yard a locomotive pushes a train slowly over a small artificial hill; the wagons are uncoupled at the crest and roll by gravity into the fan of sorting tracks below, each switched onto its own road. Germany built its first hump at Leipzig in 1858 and France at Saint-Etienne in 1863. In the twentieth century powered retarders gripping the wheels replaced the men who threw brake skates under them, and from the control tower above the hump an operator, later a computer, set the points and braked each cut. Such a yard can sort several thousand wagons a day.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_MARSHALLING_YARD_TOWER_STRATEGY</Tag>
+		<English>A tower that sorts the freight of a whole region adds a bonus to production and some gold to a powered railway city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_VAL_METRO_OF_LILLE</Tag>
+		<English>VAL Metro of Lille</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_VAL_METRO_OF_LILLE_PEDIA</Tag>
+		<English>In the 1970s the planners of Lille chose a new kind of light metro for their city: short rubber-tyred trains with no driver, run entirely by automatic train control, behind glass doors at every platform. The system was called VAL, for light automatic vehicle. Building began in 1978, and on 25 April 1983 the first section opened between Quatre Cantons and Republique, the first line of the VAL type anywhere; Kobe's Port Island Line had run without drivers since 1981. Line 1 was finished in 1984 and line 2, to Roubaix and Tourcoing, opened from 1989 and reached the Belgian border in 2000. Both lines have platform doors at every station, and at the busiest hours a train arrives every 66 seconds.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_VAL_METRO_OF_LILLE_STRATEGY</Tag>
+		<English>A driverless metro brings gold, research, a bonus to gold, contentment and Great Engineers, and every Train Control Centre you own earns more. It needs power and a Train Control Centre in the city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_CAPSTONE_SIGNAL_BOX</Tag>
+		<English>Railway Signalling Works</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_CAPSTONE_SIGNAL_BOX_PEDIA</Tag>
+		<English>For a century railway signals were made by a few specialist firms. Saxby and Farmer, the partnership John Saxby and John Stinson Farmer formed in 1862, grew into the largest of them, with works at Kilburn, Brussels and Creil, and from the 1860s to the 1880s it led the trade. In 1920 it was joined with the Westinghouse Brake Company and Evans O'Donnell in the Westinghouse Brake and Saxby Signal Company, whose works of about 35 acres at Chippenham in Wiltshire made brakes, signals and rectifiers for most of the twentieth century. A national signal works of this kind drew the standards of a whole railway system: the pattern of every lever, lamp and relay, the rules of every interlocking, and the engineers who carried them from the drawing office to the lineside.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_CAPSTONE_SIGNAL_BOX_STRATEGY</Tag>
+		<English>The national signal works makes every signal box, signal works and relay room you own more valuable and brings Great Engineers. It needs two Signal Works and two Semaphore Gantries in your empire.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_CONVOY_CONTROL_CENTRE</Tag>
+		<English>Convoy Control Centre</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_CONVOY_CONTROL_CENTRE_PEDIA</Tag>
+		<English>A convoy control centre would run a railway on which trains are coupled by radio, not by steel. Each train reports its position, speed and braking power to the trains around it many times a second, and the centre lets them close up to a relative braking distance, form convoys on the busy trunk and part again at the junctions without stopping. Its controllers watch the convoys as one moving map and judge when the radio link or the weather calls for wider gaps. Research groups have simulated such control for metros, regional lines and high-speed lines; no line yet runs this way, and the proof that it is safe is the hardest part of the proposal.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_HZ_CONVOY_CONTROL_CENTRE_STRATEGY</Tag>
+		<English>A centre that couples trains by radio lets a railway city carry far more traffic, adding gold, a bonus to gold, a trade route and better trade. It replaces the Train Control Centre.</English>
+	</TEXT>
+</Civ4GameText>

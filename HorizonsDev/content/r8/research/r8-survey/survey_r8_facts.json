@@ -1,0 +1,249 @@
+{
+ "art": {
+  "art\\Event_Images\\Horizons": {
+   ".dds": 326
+  },
+  "art\\Interface\\Buttons\\Horizons": {
+   ".dds": 1082
+  },
+  "art\\Interface\\TeamColor\\Horizons": {
+   ".dds": 40
+  },
+  "art\\LeaderHeads\\Horizons": {
+   ".dds": 58
+  },
+  "art\\Terrain\\Horizons": {
+   ".dds": 93,
+   ".nif": 63
+  },
+  "art\\movies\\Horizons": {
+   ".dds": 397
+  }
+ },
+ "cost_fit": {
+  "mod_eq_costcol": 3080,
+  "mod_eq_liveX": 762,
+  "mod_n": 4177,
+  "mod_within15_costcol": 3288,
+  "pack_eq_costcol": 551,
+  "pack_eq_liveX": 77,
+  "pack_n": 698,
+  "pack_within15_costcol": 591
+ },
+ "costcol": {
+  "bad": 0,
+  "missing": 0,
+  "ok": 965
+ },
+ "dead": {
+  "bonus/core": 13,
+  "bonus/modules": 2,
+  "building_NW/modules": 10,
+  "building_REG/core": 7,
+  "building_REG/modules": 306,
+  "building_WW/modules": 51,
+  "civic/core": 3,
+  "tech/core": 120,
+  "unit/modules": 20
+ },
+ "eras": [
+  [
+   "C2C_ERA_PREHISTORIC",
+   "Prehistoric"
+  ],
+  [
+   "C2C_ERA_ANCIENT",
+   "Ancient"
+  ],
+  [
+   "C2C_ERA_CLASSICAL",
+   "Classical"
+  ],
+  [
+   "C2C_ERA_MEDIEVAL",
+   "Medieval"
+  ],
+  [
+   "C2C_ERA_RENAISSANCE",
+   "Renaissance"
+  ],
+  [
+   "C2C_ERA_INDUSTRIAL",
+   "Industrial"
+  ],
+  [
+   "C2C_ERA_ATOMIC",
+   "Atomic"
+  ],
+  [
+   "C2C_ERA_INFORMATION",
+   "Information"
+  ],
+  [
+   "C2C_ERA_NANOTECH",
+   "Nanotech"
+  ],
+  [
+   "C2C_ERA_TRANSHUMAN",
+   "Transhuman"
+  ],
+  [
+   "C2C_ERA_GALACTIC",
+   "Stellar"
+  ],
+  [
+   "C2C_ERA_COSMIC",
+   "Cosmic"
+  ],
+  [
+   "C2C_ERA_TRANSCENDENT",
+   "Transcendent"
+  ],
+  [
+   "C2C_ERA_FUTURE",
+   "Future"
+  ]
+ ],
+ "max_live_x": 149,
+ "module_files": {
+  ".xml": 166
+ },
+ "names_kinds": {
+  "advisor": 6,
+  "attitude": 5,
+  "bonus": 936,
+  "build": 302,
+  "building": 6304,
+  "category": 56,
+  "citytab": 3,
+  "civic": 253,
+  "civicoption": 17,
+  "civilization": 74,
+  "civilization-adjective": 74,
+  "civilization-shortdescription": 74,
+  "climate": 5,
+  "command": 20,
+  "commerce": 4,
+  "concept": 235,
+  "concept-basic": 70,
+  "control": 58,
+  "corporation": 23,
+  "culturelevel": 18,
+  "denial": 29,
+  "domain": 4,
+  "emphasize": 8,
+  "era": 14,
+  "espionagemission": 29,
+  "event": 1607,
+  "eventtrigger": 854,
+  "feature": 147,
+  "forcecontrol": 7,
+  "gameoption": 95,
+  "gamespeed": 9,
+  "goody": 56,
+  "graphicoption": 12,
+  "greatperson-name": 1758,
+  "handicap": 10,
+  "heritage": 113,
+  "hurry": 2,
+  "idea": 2,
+  "ideaclass": 2,
+  "improvement": 271,
+  "interfacemode": 27,
+  "invisible": 14,
+  "leader": 148,
+  "map": 17,
+  "mapcategory": 17,
+  "memory": 43,
+  "mission": 172,
+  "month": 12,
+  "mpoption": 5,
+  "outcome": 136,
+  "playeroption": 23,
+  "process": 13,
+  "project": 35,
+  "promotion": 1203,
+  "promotionline": 334,
+  "property": 7,
+  "religion": 29,
+  "route": 21,
+  "saga-title": 6,
+  "sealevel": 4,
+  "season": 4,
+  "specialbuilding": 36,
+  "specialist": 39,
+  "specialunit": 7,
+  "tech": 1085,
+  "terrain": 102,
+  "trait": 327,
+  "turntimer": 6,
+  "unit": 2079,
+  "unitcombat": 1073,
+  "upkeep": 4,
+  "victory": 11,
+  "vote": 30,
+  "votesource": 3,
+  "worldsize": 8,
+  "yield": 3
+ },
+ "names_rows": 20649,
+ "pack_all": {
+  "bonus": 34,
+  "build": 4,
+  "building_NW": 50,
+  "building_REG": 461,
+  "building_WW": 265,
+  "civic": 70,
+  "civicoption": 2,
+  "civilization": 20,
+  "concept": 95,
+  "event": 1118,
+  "eventtrigger": 364,
+  "feature": 46,
+  "improvement": 4,
+  "leader": 29,
+  "mission": 3,
+  "outcome": 3,
+  "project": 10,
+  "tech": 141,
+  "unit": 44
+ },
+ "pack_live": {
+  "bonus": 34,
+  "build": 4,
+  "building_NW": 50,
+  "building_REG": 461,
+  "building_WW": 265,
+  "civic": 70,
+  "civicoption": 2,
+  "civilization": 20,
+  "concept": 95,
+  "event": 1118,
+  "eventtrigger": 364,
+  "feature": 46,
+  "improvement": 4,
+  "leader": 29,
+  "mission": 3,
+  "outcome": 3,
+  "project": 10,
+  "tech": 141,
+  "unit": 44
+ },
+ "pack_merges_into_others": {
+  "bonus/TX": 5,
+  "building/TX": 82,
+  "civilization/LD": 8,
+  "improvement/TR": 13,
+  "unit/AG": 7,
+  "unit/OG": 3,
+  "unit/OT": 3,
+  "unit/PJ": 12,
+  "unit/QG": 3,
+  "unit/SG": 4,
+  "unit/TX": 3,
+  "unit/TY": 10
+ },
+ "tech_all": 1085,
+ "tech_enabled": 965,
+ "text_keys": 7060
+}

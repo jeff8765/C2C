@@ -1,0 +1,26 @@
+type	batch	class	era	tech	col	icost	value_per_turn	value_per_1000	peer_p25	peer_median	peer_p75	peer_p95	pct	production	flags	related	parts
+BUILDING_HZ_FULLONICA	FL	REG	CLA	TECH_CLASSICAL_LIFESTYLE	35	208	4.40	21.15	10.00	17.70	27.43	68.77	62	yes			YieldChanges 2.20; CommerceChanges 1.60; BonusYieldModifiers 0.60
+BUILDING_HZ_HADRIANS_VILLA	FL	WW	CLA	TECH_CLASSICAL_LIFESTYLE	35	1248	21.67	17.36	3.75	14.20	17.72	32.19	72	yes			PropertyManipulators 5.77; CommerceChanges 5.20; iHappiness 4.20; iGreatPeopleRateChange 3.00; YieldChanges 2.20; CommerceChangeDoubleTimes 1.30
+BUILDING_HZ_LUDUS_LITTERARIUS	FL	REG	CLA	TECH_ALPHABET	36	216	4.48	20.74	10.00	17.70	27.43	68.77	62	no			CommerceChanges 3.20; PropertyManipulators 1.28
+BUILDING_HZ_GORTYN_CODE	FL	WW	CLA	TECH_ALPHABET	36	1296	27.55	21.26	3.75	14.20	17.72	32.19	86	no			PropertyManipulators 14.95; CommerceChanges 6.00; iGreatPeopleRateChange 3.00; iHappiness 2.10; CommerceChangeDoubleTimes 1.50
+BUILDING_HZ_ANDRON	FL	REG	CLA	TECH_ARISTOCRACY	36	216	5.76	26.67	10.00	17.70	27.43	68.77	73	no			iHappiness 2.10; CommerceChanges 1.80; iGreatPeopleRateChange 1.50; iTradeRouteModifier 0.36
+BUILDING_HZ_PALACE_OF_AIGAI	FL	WW	CLA	TECH_ARISTOCRACY	36	1296	20.17	15.56	3.75	14.20	17.72	32.19	60	no			PropertyManipulators 5.77; CommerceChanges 5.40; iHappiness 4.20; iGreatPeopleRateChange 3.00; CommerceChangeDoubleTimes 1.35; iMaintenanceModifier 0.45
+BUILDING_HZ_HIPPODROME_OF_CONSTANTINOPLE	FL	WW	CLA	TECH_ATHLETICS	37	1350	22.37	16.57	3.75	14.20	17.72	32.19	66	no			iHappiness 6.30; PropertyManipulators 5.77; CommerceChanges 5.60; iGreatPeopleRateChange 3.00; CommerceChangeDoubleTimes 1.40; UnitCombatFreeExperiences 0.30
+BUILDING_HZ_DIKASTERION	FL	REG	CLA	TECH_DEMOCRACY	38	234	5.16	22.06	10.00	17.70	27.43	68.77	63	no			PropertyManipulators 2.66; iHappiness 2.10; CommerceChanges 0.40
+BUILDING_HZ_PNYX	FL	WW	CLA	TECH_DEMOCRACY	38	1404	26.38	18.79	3.75	14.20	17.72	32.19	78	no			PropertyManipulators 9.58; iHappiness 6.30; CommerceChanges 4.80; iGreatPeopleRateChange 4.50; CommerceChangeDoubleTimes 1.20
+BUILDING_HZ_COMPOSITE_BOW_WORKSHOP	FL	REG	CLA	TECH_MOUNTED_ARCHERY	38	234	4.55	19.44	10.00	17.70	27.43	68.77	58	yes			YieldChanges 3.30; CommerceChanges 0.80; UnitCombatFreeExperiences 0.45
+BUILDING_HZ_ROYAL_STUD	FL	NW	CLA	TECH_MOUNTED_ARCHERY	38	468	10.45	22.33	11.43	20.98	24.37	66.65	60	yes			YieldChanges 6.30; iHappiness 2.10; CommerceChanges 1.60; UnitCombatFreeExperiences 0.45
+BUILDING_HZ_LORINERS_WORKSHOP	FL	REG	CLA	TECH_STIRRUP	38	234	4.40	18.80	10.00	17.70	27.43	68.77	52	yes			YieldChanges 3.30; CommerceChanges 0.80; UnitCombatFreeExperiences 0.30
+BUILDING_HZ_INK_STICK_WORKSHOP	FL	REG	CLA	TECH_CALLIGRAPHY	39	243	4.70	19.34	10.00	17.70	27.43	68.77	57	yes			CommerceChanges 3.60; YieldChanges 1.10
+BUILDING_HZ_EXEDRA	FL	REG	CLA	TECH_PHILOSOPHY	41	252	4.96	19.68	10.00	17.70	27.43	68.77	59	no			CommerceChanges 4.00; PropertyManipulators 0.96
+BUILDING_HZ_POZZOLANA_PIT	FL	REG	CLA	TECH_WATERPROOF_CONCRETE	41	252	4.90	19.44	10.00	17.70	27.43	68.77	58	yes			YieldChanges 3.30; CommerceChanges 1.60
+BUILDING_HZ_MILL_RACE	FL	REG	CLA	TECH_HZ_DIVERSION_WEIRS	42	261	5.18	19.85	10.00	17.70	27.43	68.77	59	yes			YieldChanges 3.20; YieldModifiers 1.98
+BUILDING_HZ_BOTTOMRY_OFFICE	FL	REG	CLA	TECH_INSURANCE	42	261	4.75	18.20	10.00	17.70	27.43	68.77	51	no			CommerceChanges 4.00; iTradeRouteModifier 0.54; PropertyManipulators 0.21
+BUILDING_HZ_BURIAL_CLUB	FL	REG	CLA	TECH_INSURANCE	42	261	6.32	24.20	10.00	17.70	27.43	68.77	71	no			PropertyManipulators 2.82; iHappiness 2.10; CommerceChanges 1.40
+BUILDING_HZ_TESSERAE_CUTTERS_YARD	FL	REG	CLA	TECH_MOSAIC_WORKING	43	270	5.30	19.63	10.00	17.70	27.43	68.77	59	yes			YieldChanges 3.30; CommerceChanges 2.00
+BUILDING_HZ_VILLA_ROMANA_DEL_CASALE	FL	WW	CLA	TECH_MOSAIC_WORKING	43	1620	26.32	16.25	3.75	14.20	17.72	32.19	65	no			CommerceChanges 7.80; iHappiness 6.30; PropertyManipulators 5.77; iGreatPeopleRateChange 4.50; CommerceChangeDoubleTimes 1.95
+BUILDING_HZ_FISHERMENS_LOOKOUT	FL	REG	CLA	TECH_WEATHER_LORE	43	270	5.69	21.07	10.00	17.70	27.43	68.77	62	no			YieldChanges 3.00; iHealth 1.50; CommerceChanges 0.80; PropertyManipulators 0.39
+BUILDING_HZ_CELESTIAL_GLOBE_WORKSHOP	FL	REG	CLA	TECH_GEOCENTRISM	44	280	5.34	19.07	10.00	17.70	27.43	68.77	55	yes			CommerceChanges 3.60; YieldChanges 1.10; PropertyManipulators 0.64
+BUILDING_HZ_HELIOCAMINUS	FL	REG	CLA	TECH_HZ_WINDOW_GLASS	44	280	5.70	20.36	10.00	17.70	27.43	68.77	62	no			iHealth 3.00; iHappiness 2.10; CommerceChanges 0.60
+BUILDING_HZ_SCHOOL_OF_OPTICS	FL	REG	CLA	TECH_HZ_CATOPTRICS	45	280	5.28	18.86	10.00	17.70	27.43	68.77	54	no			CommerceChanges 4.00; PropertyManipulators 1.28
+BUILDING_HZ_DECLAMATION_HALL	FL	REG	CLA	TECH_HZ_MEMORY_ARTS	45	280	5.56	19.86	10.00	17.70	27.43	68.77	59	no			CommerceChanges 4.60; PropertyManipulators 0.96

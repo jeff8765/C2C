@@ -1,0 +1,10 @@
+build  exit 0
+check  exit 0
+emit   exit 0
+SAME  TECH_PLAN_R12.tsv                             byte for byte
+SAME  columns.tsv                                   byte for byte
+SAME  Horizons_TX_CIV4TechInfos.xml                 all lines but the header comment
+SAME  apply_core_patch_techs.py                     byte for byte
+SAME  Horizons_TX_placeholder_CIV4GameText.xml      byte for byte
+SAME  core_patch_techs.json                         every key but "about"
+REGRESS R11 OK

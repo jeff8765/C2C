@@ -1,0 +1,254 @@
+{
+ "generated": "2026-11-28 07:59",
+ "cost_factor": 1.0,
+ "n_techs": 316,
+ "plan_sha256": "c3804bb87ad32965f4dbeae3008db0ef55977fb740549ca8297f0604eeb3fff3",
+ "core_source": "Assets\\XML\\Technologies\\CIV4TechInfos.xml.pre-horizons.bak",
+ "core_source_sha256": "0096880770744476648752d4abbb0894ae5b68b78ebfdee05877bdf1a14a98b3",
+ "n_existing_moved": 681,
+ "n_existing_lists_changed": 259,
+ "staging": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization IV Beyond the Sword\\Beyond the Sword\\Mods\\Caveman2Cosmos\\HorizonsDev\\staging",
+ "author_tables": {
+  "TL": "TL\\techs_TL.tsv",
+  "TH": "TH\\techs_TH.tsv",
+  "TN": "TN\\techs_TN.tsv",
+  "TC": "TC\\techs_TC.tsv",
+  "TK": "TK\\techs_TK.tsv",
+  "TQ": "TQ\\techs_TQ.tsv",
+  "TM": "TM\\techs_TM.tsv",
+  "TS": "TS\\techs_TS.tsv",
+  "TJ": "TJ\\techs_TJ.tsv",
+  "TP": "TP\\techs_TP.tsv",
+  "TA": "TA\\techs_TA.tsv",
+  "TF": "TF\\techs_TF.tsv",
+  "TG": "TG\\techs_TG.tsv",
+  "TW": "TW\\techs_TW.tsv",
+  "TU": "TU\\techs_TU.tsv",
+  "TB": "TB\\techs_TB.tsv",
+  "TE": "TE\\techs_TE.tsv",
+  "TO": "TO\\techs_TO.tsv",
+  "TD": "TD\\techs_TD.tsv",
+  "CA": "CA\\techs_CA.tsv",
+  "CB": "CB\\techs_CB.tsv",
+  "CS": "CS\\techs_CS.tsv",
+  "CT": "CT\\techs_CT.tsv",
+  "CI": "CI\\techs_CI.tsv",
+  "CL": "CL\\techs_CL.tsv",
+  "CF": "CF\\techs_CF.tsv",
+  "CM": "CM\\techs_CM.tsv",
+  "CW": "CW\\techs_CW.tsv",
+  "CV": "CV\\techs_CV.tsv",
+  "CD": "CD\\techs_CD.tsv",
+  "CH": "CH\\techs_CH.tsv",
+  "CR": "CR\\techs_CR.tsv",
+  "CU": "CU\\techs_CU.tsv",
+  "CP": "CP\\techs_CP.tsv",
+  "CZ": "CZ\\techs_CZ.tsv",
+  "CG": "CG\\techs_CG.tsv",
+  "CC": "CC\\techs_CC.tsv",
+  "CO": "CO\\techs_CO.tsv",
+  "CN": "CN\\techs_CN.tsv",
+  "DS": "DS\\techs_DS.tsv",
+  "DV": "DV\\techs_DV.tsv",
+  "DG": "DG\\techs_DG.tsv",
+  "DC": "DC\\techs_DC.tsv",
+  "DK": "DK\\techs_DK.tsv",
+  "DF": "DF\\techs_DF.tsv",
+  "FA": "FA\\techs_FA.tsv",
+  "FB": "FB\\techs_FB.tsv"
+ },
+ "techs_on_default_author_data": {},
+ "n_on_defaults": 0,
+ "rejected": [],
+ "warnings": [],
+ "effects_written": {
+  "TECH_HZ_SPINNING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_SYNTHETIC_FIBERS": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_SUGAR_REFINING": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_COLD_CHAIN": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_ABACUS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_POSITIONAL_NOTATION": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_WAYFINDING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_SATELLITE_NAVIGATION": [
+   "iWorkerSpeedModifier:10"
+  ],
+  "TECH_HZ_MARINE_CHRONOMETER": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_OUTRIGGER_CANOES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_CONTAINERIZATION": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_VACCINATION": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_GERM_THEORY": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_TREATIES": [
+   "iGlobalForeignTradeModifier:5"
+  ],
+  "TECH_HZ_LAW_OF_NATIONS": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_HUMAN_RIGHTS": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_CARAVAN_TRADE": [
+   "iTradeRoutes:1"
+  ],
+  "TECH_HZ_BILLS_OF_EXCHANGE": [
+   "iGlobalForeignTradeModifier:5"
+  ],
+  "TECH_HZ_BRICKMAKING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_CANAL_LOCKS": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_HORSE_COLLAR": [
+   "iWorkerSpeedModifier:10"
+  ],
+  "TECH_HZ_GREEN_REVOLUTION": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_CHARCOAL_BURNING": [
+   "iFeatureProductionModifier:10"
+  ],
+  "TECH_HZ_SIGNALING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_TOKENS_AND_SEALS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_SCRIBAL_SCHOOLS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_ACADEMIES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_PHYSIC_GARDENS": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_LAUNCH_LOOPS": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_PLANETARY_SUNSHADES": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_BALL_GAMES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_FIGURINES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_RITUAL_MASKS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_EPIC_POETRY": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_TRANSLATION_MOVEMENT": [
+   "iGlobalForeignTradeModifier:5"
+  ],
+  "TECH_HZ_PUBLIC_BATHS": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_MERCHANT_INNS": [
+   "iGlobalForeignTradeModifier:5"
+  ],
+  "TECH_HZ_CATOPTRICS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_PERFUMERY": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_FIRE_SETTING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_OPEN_PIT_MINING": [
+   "iWorkerSpeedModifier:10"
+  ],
+  "TECH_HZ_SLEDGES": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_TURNPIKE_ROADS": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_AIRLINES": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_CYCLER_ORBITS": [
+   "iGlobalTradeModifier:5"
+  ],
+  "TECH_HZ_INTERNATIONAL_ORGANIZATIONS": [
+   "iGlobalForeignTradeModifier:10"
+  ],
+  "TECH_HZ_FAMINE_RELIEF": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_TOLERATION": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_HONEY_HUNTING": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_DRAUGHT_ANIMALS": [
+   "iWorkerSpeedModifier:5"
+  ],
+  "TECH_HZ_PARADISE_GARDENS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_PUBLIC_PARKS": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_WIND_ROSE": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_ATMOSPHERIC_CHEMISTRY": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_WATER_CLOSETS": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_AIR_CONDITIONING": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_MEMORY_ARTS": [
+   "bGoodyTech:1"
+  ],
+  "TECH_HZ_EARTH_RESTORATION": [
+   "iHealth:1"
+  ],
+  "TECH_HZ_PERPETUAL_PEACE": [
+   "iHappiness:1"
+  ],
+  "TECH_HZ_LIVING_HERITAGE": [
+   "iHappiness:1"
+  ]
+ },
+ "placeholder_keys": 0,
+ "staged_tech_text_keys": 2118,
+ "files": {
+  "Horizons_TX_CIV4TechInfos.xml": "4f9fb7e113188cbda855baa370b90f61defc844a0320339b40008eee0dd2000f",
+  "core_patch_techs.json": "4f024ee20b37d793f006ca667da87a3da733e6bcf6521674cd6966c4b531c3f4",
+  "apply_core_patch_techs.py": "4e1a919feac8a85629e39fc14845dbc22962edfc4c18391df24e7c4072225b31",
+  "Horizons_TX_placeholder_CIV4GameText.xml": "c04d9567700bcca770d5f6d8d29e19bfba9a0baa8192c6c87d32ac6afcb6aba0"
+ }
+}

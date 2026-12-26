@@ -1,0 +1,1245 @@
+== HA BUILDING_HZ_PATHFINDERS_LODGE REG C2C_ERA_ANCIENT x23
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                2   n=34 med=1 p90=2 max=3
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                1   n=34 med=1 p90=2 max=3
+         iPower                                                                        2   n=34 med=2 p90=5 max=8
+== HA BUILDING_HZ_WAR_GALLEY_SLIP REG C2C_ERA_ANCIENT x23
+         bWater                                                                        1   n=12 med=1 p90=1 max=1
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                2   n=34 med=1 p90=2 max=3
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=28 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=28 med=10 p90=10 max=10
+         iPower                                                                        3   n=34 med=2 p90=5 max=8
+== HA BUILDING_HZ_SPECIMEN_HOUSE REG C2C_ERA_ANCIENT x21
+         CommerceChanges/iCommerce[0]                                                 -1   n=296 med=1 p90=2 max=10
+         CommerceChanges/iCommerce[1]                                                  1   n=39 med=1 p90=1 max=3
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        2   n=78 med=1 p90=3 max=8
+== HA BUILDING_HZ_TOWER_OF_JERICHO WW C2C_ERA_ANCIENT x19
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier         100   n=22 med=100 p90=100 max=100
+         CommerceChanges/iCommerce[2]                                                  3   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        1   n=35 med=2 p90=2 max=3
+         iDefense                                                                     40   n=3 med=50 p90=50 max=100
+  NOPREC iLineOfSight                                                                  1   NO same-era/class precedent; class-wide n=6; nearest: IND:2(PEARL_HARBOR), ATO:1(LONDON_EYE), ATO:2(TOKYO_TOWER), INF:3(TOKYO_SKY_TREE), TRA:2(FB10_SOLAR_POLAR_SENT), GAL:2(FB10_HELIOPAUSE_BEACO)
+         iPower                                                                        4   n=18 med=5 p90=5 max=8
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_NEWGRANGE WW C2C_ERA_ANCIENT x25
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier         100   n=22 med=100 p90=100 max=100
+         CommerceChanges/iCommerce[2]                                                  5   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=7 med=2 p90=2 max=2
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 1   n=4 med=1 p90=1 max=2
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          5   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_SKARA_BRAE WW C2C_ERA_ANCIENT x28
+         iHealth                                                                       2   n=2 med=2 p90=1 max=2
+         iHappiness                                                                    1   n=9 med=1 p90=2 max=2
+         CommerceChanges/iCommerce[2]                                                  4   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        1   n=35 med=2 p90=2 max=3
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_DISEASE}         -5   n=1 med=5 p90=5 max=5
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          4   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_STEP_PYRAMID WW C2C_ERA_ANCIENT x23
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier         100   n=22 med=100 p90=100 max=100
+         CommerceChanges/iCommerce[2]                                                  4   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=7 med=2 p90=2 max=2
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 1   n=4 med=1 p90=1 max=2
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          4   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_EXPEDITION_TO_PUNT WW C2C_ERA_ANCIENT x23
+         bWater                                                                        1   n=95 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[2]                                                  3   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         ExtraFreeBonuses/ExtraFreeBonus/iNumFreeBonuses                               1   n=148 med=1 p90=1 max=6
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         iTradeRoutes                                                                  1   n=1 med=2 p90=2 max=2
+         iTradeRouteModifier                                                          25   n=1 med=25 p90=25 max=25
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_SHIPSHEDS_OF_ZEA WW C2C_ERA_ANCIENT x23
+         bWater                                                                        1   n=95 med=1 p90=1 max=1
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier         100   n=22 med=100 p90=100 max=100
+         CommerceChanges/iCommerce[2]                                                  2   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        1   n=35 med=2 p90=2 max=3
+         DomainFreeExperiences/DomainFreeExperience/iExperience                        2   n=1 med=2 p90=2 max=2
+  NOPREC DomainProductionModifiers/DomainProductionModifier/iProductionModifier       10   NO same-era/class precedent; class-wide n=2; nearest: REN:10(VENETIAN_ARSENAL), ATO:10(WILLOW_RUN)
+  NOPREC HealUnitCombatTypes/HealUnitCombatType/iHeal                                  5   NO same-era/class precedent; class-wide n=7; nearest: CLA:5(ARCHIMEDES_WORKSHOP), CLA:5(FREYA_SANCTUARY), IND:10(PEARL_HARBOR), IND:10(PEARL_HARBOR), IND:10(SCAPA_FLOW), IND:10(SCAPA_FLOW)
+         iPower                                                                        6   n=18 med=5 p90=5 max=8
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          2   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_GARDEN_OF_THUTMOSE WW C2C_ERA_ANCIENT x21
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier         100   n=22 med=100 p90=100 max=100
+         iHealth                                                                       1   n=2 med=2 p90=1 max=2
+         CommerceChanges/iCommerce[1]                                                  2   n=4 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[2]                                                  3   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=7 med=2 p90=2 max=2
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=7 med=2 p90=2 max=2
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        5   n=15 med=3 p90=5 max=10
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_EPIC_OF_GILGAMESH WW C2C_ERA_ANCIENT x27
+         CommerceChanges/iCommerce[2]                                                  6   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         CommerceModifiers/iCommerce[2]                                               10   n=4 med=5 p90=5 max=12
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=7 med=2 p90=2 max=2
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        5   n=15 med=3 p90=5 max=10
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          4   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_TYRIAN_PURPLE WW C2C_ERA_ANCIENT x25
+         bWater                                                                        1   n=95 med=1 p90=1 max=1
+         iHealth                                                                      -1   n=2 med=2 p90=1 max=2
+         CommerceChanges/iCommerce[0]                                                  5   n=7 med=5 p90=6 max=10
+         CommerceChanges/iCommerce[2]                                                  2   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+  NOPREC BonusCommercePercentChanges/BonusCommercePercentChange/CommercePercents/iCommercePercent[0]      200   NO same-era/class precedent; class-wide n=30; nearest: PRE:100(GRAND_EARTH_FESTIVAL), PRE:100(GRAND_EARTH_FESTIVAL), PRE:100(GRAND_EARTH_FESTIVAL), PRE:100(GRAND_EARTH_FESTIVAL), PRE:100(GRAND_EARTH_FESTIVAL), PRE:100(GRAND_EARTH_FESTIVAL)
+         ExtraFreeBonuses/ExtraFreeBonus/iNumFreeBonuses                               2   n=148 med=1 p90=1 max=6
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=7 med=2 p90=2 max=2
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+  NOPREC PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_WATER_POLLUTION}        3   NO same-era/class precedent; class-wide n=6; nearest: INF:-50(GARDENS_BY_THE_BAY), NAN:-50(FUTURE_VENICE), TRA:-50(LEAN_LINEAR_CITY), GAL:-50(TERRAFORMED_LUNA), GAL:-20(EDEN), GAL:-50(ATLANTIS)
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          2   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_APIARY_OF_TEL_REHOV WW C2C_ERA_ANCIENT x22
+         iHealth                                                                       1   n=2 med=2 p90=1 max=2
+  NOPREC YieldChanges/iYield[0]                                                        2   NO same-era/class precedent; class-wide n=65; nearest: PRE:-2(GRAND_EARTH_FESTIVAL), PRE:-2(GRAND_FIRE_FESTIVAL), CLA:4(GREAT_ZIMBABWE), CLA:2(BARAY), PRE:-2(GRAND_MARINE_FESTIVAL), PRE:-2(GRAND_SKY_FESTIVAL)
+         CommerceChanges/iCommerce[2]                                                  2   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         ExtraFreeBonuses/ExtraFreeBonus/iNumFreeBonuses                               2   n=148 med=1 p90=1 max=6
+         ExtraFreeBonuses/ExtraFreeBonus/iNumFreeBonuses                               1   n=148 med=1 p90=1 max=6
+  NOPREC GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[0]        1   NO same-era/class precedent; class-wide n=71; nearest: MED:5(CHANGDEOKGUNG), MED:2(TROYES_TRADE_FAIR), MED:2(TROYES_TRADE_FAIR), MED:2(TROYES_TRADE_FAIR), MED:2(TROYES_TRADE_FAIR), MED:2(TROYES_TRADE_FAIR)
+         iGreatPeopleRateChange                                                        1   n=35 med=2 p90=2 max=3
+         bTeamShare                                                                    1   n=17 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          2   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_ROYAL_GAME_OF_UR WW C2C_ERA_ANCIENT x24
+         iHappiness                                                                    1   n=9 med=1 p90=2 max=2
+         iAreaHappiness                                                                1   n=2 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[2]                                                  3   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        1   n=35 med=2 p90=2 max=3
+         bTeamShare                                                                    1   n=17 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_NEBRA_SKY_DISC WW C2C_ERA_ANCIENT x30
+         CommerceChanges/iCommerce[1]                                                  2   n=4 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[2]                                                  4   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        1   n=2 med=2 p90=2 max=2
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        1   n=2 med=2 p90=2 max=2
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         bTeamShare                                                                    1   n=17 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        5   n=15 med=3 p90=5 max=10
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          4   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_STABLES_OF_KIKKULI WW C2C_ERA_ANCIENT x29
+         CommerceChanges/iCommerce[2]                                                  2   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        1   n=35 med=2 p90=2 max=3
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                3   n=4 med=3 p90=3 max=3
+         UnitCombatProdModifiers/UnitCombatProdModifier/iUnitCombatProdModifier       20   n=12 med=20 p90=20 max=20
+         iPower                                                                        6   n=18 med=5 p90=5 max=8
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          2   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_BABYLONIAN_KITCHEN WW C2C_ERA_ANCIENT x29
+         CommerceChanges/iCommerce[2]                                                  3   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+  NOPREC BonusHealthChanges/BonusHealthChange/iHealthChange                            1   NO same-era/class precedent; class-wide n=1; nearest: ATO:-1(WARHOLS_FACTORY)
+  NOPREC BonusHealthChanges/BonusHealthChange/iHealthChange                            1   NO same-era/class precedent; class-wide n=1; nearest: ATO:-1(WARHOLS_FACTORY)
+         iGlobalHealth                                                                 1   n=1 med=1 p90=1 max=1
+         iGreatPeopleRateChange                                                        1   n=35 med=2 p90=2 max=3
+         bTeamShare                                                                    1   n=17 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_LJUBLJANA_WHEEL WW C2C_ERA_ANCIENT x22
+         CommerceChanges/iCommerce[2]                                                  3   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        1   n=35 med=2 p90=2 max=3
+         bTeamShare                                                                    1   n=17 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=27 med=5 p90=6 max=8
+== HA BUILDING_HZ_DHOLAVIRA WW C2C_ERA_ANCIENT x26
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier         100   n=22 med=100 p90=100 max=100
+         iHealth                                                                       2   n=2 med=2 p90=1 max=2
+         CommerceChanges/iCommerce[2]                                                  3   n=177 med=1 p90=4 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=25 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+  NOPREC iFoodKept                                                                    15   NO same-era/class precedent; class-wide n=2; nearest: PRE:30(GRAND_MARINE_FESTIVAL), MED:20(PALACE_OF_POTALA)
+  NOPREC bProvidesFreshWater                                                           1   NO same-era/class precedent; class-wide n=0; nearest: 
+         bNukeImmune                                                                   1   n=170 med=1 p90=1 max=1
+  HIGH   Properties/Property/iPropertyValue{PROPERTY_FLAMMABILITY}                   -10   n=2 med=20 p90=3 max=20
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=27 med=5 p90=6 max=8
+== HC BUILDING_HZ_EUCLIDS_ELEMENTS WW C2C_ERA_CLASSICAL x34
+         CommerceChanges/iCommerce[1]                                                  4   n=7 med=7 p90=10 max=25
+         CommerceChanges/iCommerce[2]                                                  2   n=117 med=1 p90=6 max=20
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=39 med=1000 p90=1000 max=1000
+  NOPREC GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        2   NO same-era/class precedent; class-wide n=48; nearest: ANC:2(SERPENT_MOUND), ANC:2(SERPENT_MOUND), REN:3(ROSETTA_STONE), REN:3(ROSETTA_STONE), REN:3(ROSETTA_STONE), ATO:10(PROJECT_MERCURY)
+  NOPREC GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        2   NO same-era/class precedent; class-wide n=48; nearest: ANC:2(SERPENT_MOUND), ANC:2(SERPENT_MOUND), REN:3(ROSETTA_STONE), REN:3(ROSETTA_STONE), REN:3(ROSETTA_STONE), ATO:10(PROJECT_MERCURY)
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=24 med=2 p90=2 max=3
+         iGreatPeopleRateChange                                                        2   n=49 med=2 p90=3 max=4
+         bNukeImmune                                                                   1   n=88 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       10   n=20 med=3 p90=10 max=25
+== HC BUILDING_HZ_SPARTAN_SCYTALE WW C2C_ERA_CLASSICAL x34
+         CommerceChanges/iCommerce[2]                                                  2   n=117 med=1 p90=6 max=20
+  NOPREC CommerceChanges/iCommerce[3]                                                  6   NO same-era/class precedent; class-wide n=20; nearest: MED:8(BLARNEY_CASTLE), ANC:10(BRAZEN_BULL), MED:5(EDINBURGH_CASTLE), MED:5(MUIDERSLOT_CASTLE), REN:10(CONGRESS_OF_VIENNA), PRE:1(HAAMONGA_A_MAUI)
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=39 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=49 med=2 p90=3 max=4
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                2   n=3 med=3 p90=3 max=3
+  NOPREC iEspionageDefense                                                            20   NO same-era/class precedent; class-wide n=5; nearest: MED:25(EDINBURGH_CASTLE), MED:25(MUIDERSLOT_CASTLE), MED:25(PORCELAIN_TOWER), PRE:30(GRAND_SKY_FESTIVAL), IND:25(221B_BAKER_STREET)
+         iPower                                                                        2   n=18 med=5 p90=8 max=10
+         bNukeImmune                                                                   1   n=88 med=1 p90=1 max=1
+== HC BUILDING_HZ_HELEPOLIS WW C2C_ERA_CLASSICAL x36
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier          50   n=28 med=100 p90=100 max=100
+         iGreatPeopleRateChange                                                        1   n=49 med=2 p90=3 max=4
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                2   n=3 med=3 p90=3 max=3
+         UnitCombatProdModifiers/UnitCombatProdModifier/iUnitCombatProdModifier       25   n=14 med=20 p90=20 max=20
+         iPower                                                                        6   n=18 med=5 p90=8 max=10
+         bNukeImmune                                                                   1   n=88 med=1 p90=1 max=1
+== HC BUILDING_HZ_EXAMINATION_HALL WW C2C_ERA_CLASSICAL x36
+  HIGH   PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       3   n=2 med=3 p90=1 max=3
+         CommerceChanges/iCommerce[2]                                                  4   n=117 med=1 p90=6 max=20
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=39 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=49 med=2 p90=3 max=4
+         iGlobalGreatPeopleRateModifier                                               10   n=1 med=50 p90=50 max=50
+         iMaintenanceModifier                                                        -10   n=1 med=8 p90=8 max=8
+         bTeamShare                                                                    1   n=19 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=88 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       15   n=20 med=3 p90=10 max=25
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=43 med=4 p90=8 max=15
+== HC BUILDING_HZ_ROYAL_ROAD WW C2C_ERA_CLASSICAL x33
+         iCitiesPrereq                                                                 4   n=1 med=4 p90=4 max=4
+         CommerceChanges/iCommerce[2]                                                  2   n=117 med=1 p90=6 max=20
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=39 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=49 med=2 p90=3 max=4
+         iTradeRoutes                                                                  1   n=3 med=1 p90=1 max=1
+         iTradeRouteModifier                                                          25   n=4 med=50 p90=50 max=100
+  NOPREC iGlobalMaintenanceModifier                                                   -5   NO same-era/class precedent; class-wide n=7; nearest: MED:-10(EU_HARVARD_UNIVERSITY), MED:-10(EU_UNIVERSITY_OF_BOLO), MED:-10(EU_UNIVERSITY_OF_SALA), ATO:-25(PALACE_OF_THE_SOVIETS), TRA:-15(FB10_CLARKE_ORBITAL_R), TRA:-10(FB10_INTERPLANETARY_C)
+         bTeamShare                                                                    1   n=19 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=88 med=1 p90=1 max=1
+== HC BUILDING_HZ_PANTHEON WW C2C_ERA_CLASSICAL x36
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier          50   n=28 med=100 p90=100 max=100
+         CommerceChanges/iCommerce[2]                                                  8   n=117 med=1 p90=6 max=20
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=39 med=1000 p90=1000 max=1000
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 1   n=16 med=1 p90=2 max=2
+         iGreatPeopleRateChange                                                        2   n=49 med=2 p90=3 max=4
+         bNukeImmune                                                                   1   n=88 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          6   n=43 med=4 p90=8 max=15
+== HC BUILDING_HZ_SIGIRIYA WW C2C_ERA_CLASSICAL x40
+         CommerceChanges/iCommerce[2]                                                  6   n=117 med=1 p90=6 max=20
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=39 med=1000 p90=1000 max=1000
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=24 med=2 p90=2 max=3
+         iGreatPeopleRateChange                                                        2   n=49 med=2 p90=3 max=4
+         iDefense                                                                     50   n=2 med=100 p90=100 max=100
+         iPower                                                                        2   n=18 med=5 p90=8 max=10
+         bNukeImmune                                                                   1   n=88 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          8   n=43 med=4 p90=8 max=15
+== HC BUILDING_HZ_TOWER_OF_THE_WINDS WW C2C_ERA_CLASSICAL x39
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier         100   n=28 med=100 p90=100 max=100
+         CommerceChanges/iCommerce[1]                                                  4   n=7 med=7 p90=10 max=25
+         CommerceChanges/iCommerce[2]                                                  3   n=117 med=1 p90=6 max=20
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=39 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=49 med=2 p90=3 max=4
+         bTeamShare                                                                    1   n=19 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=88 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=43 med=4 p90=8 max=15
+== HC BUILDING_HZ_DUJIANGYAN WW C2C_ERA_CLASSICAL x37
+         bRiver                                                                        1   n=3 med=1 p90=1 max=1
+         iHealth                                                                       1   n=5 med=1 p90=2 max=2
+  NOPREC RiverPlotYieldChanges/iYield[0]                                               1   NO same-era/class precedent; class-wide n=0; nearest: 
+         CommerceChanges/iCommerce[2]                                                  2   n=117 med=1 p90=6 max=20
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=39 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=49 med=2 p90=3 max=4
+  NOPREC iFoodKept                                                                    15   NO same-era/class precedent; class-wide n=2; nearest: MED:20(PALACE_OF_POTALA), PRE:30(GRAND_MARINE_FESTIVAL)
+         bNukeImmune                                                                   1   n=88 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=43 med=4 p90=8 max=15
+== HC BUILDING_HZ_DERINKUYU WW C2C_ERA_CLASSICAL x37
+         iDefense                                                                     75   n=2 med=100 p90=100 max=100
+  NOPREC iBombardDefense                                                              25   NO same-era/class precedent; class-wide n=1; nearest: MED:25(BLARNEY_CASTLE)
+         iWarWearinessModifier                                                       -25   n=2 med=50 p90=25 max=50
+         iPower                                                                        6   n=18 med=5 p90=8 max=10
+         bNukeImmune                                                                   1   n=88 med=1 p90=1 max=1
+== HC BUILDING_HZ_BATHS_OF_CARACALLA WW C2C_ERA_CLASSICAL x39
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier          50   n=28 med=100 p90=100 max=100
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier          50   n=28 med=100 p90=100 max=100
+         iHealth                                                                       2   n=5 med=1 p90=2 max=2
+         iHappiness                                                                    1   n=12 med=2 p90=3 max=10
+         CommerceChanges/iCommerce[2]                                                  4   n=117 med=1 p90=6 max=20
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=39 med=1000 p90=1000 max=1000
+  NOPREC BuildingHappinessChanges/BuildingHappinessChange/iHappinessChange             1   NO same-era/class precedent; class-wide n=27; nearest: IND:1(BAYREUTH_FESTSPIELHAU), IND:1(GIVERNY), IND:1(GIVERNY), IND:1(KENTUCKY_DERBY), IND:2(ORIENT_EXPRESS), IND:2(ORIENT_EXPRESS)
+         iGreatPeopleRateChange                                                        2   n=49 med=2 p90=3 max=4
+         bTeamShare                                                                    1   n=19 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=88 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          4   n=43 med=4 p90=8 max=15
+== HC BUILDING_HZ_GEOMETERS_COURT REG C2C_ERA_CLASSICAL x34
+         CommerceChanges/iCommerce[1]                                                  2   n=9 med=2 p90=5 max=7
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        3   n=55 med=3 p90=5 max=15
+== HC BUILDING_HZ_CIPHER_OFFICE REG C2C_ERA_CLASSICAL x34
+         CommerceChanges/iCommerce[0]                                                 -1   n=119 med=1 p90=5 max=12
+         CommerceChanges/iCommerce[3]                                                  3   n=11 med=2 p90=4 max=4
+         iEspionageDefense                                                             3   n=2 med=4 p90=2 max=4
+== HC BUILDING_HZ_BALLISTA_RANGE REG C2C_ERA_CLASSICAL x36
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                2   n=16 med=2 p90=3 max=3
+         iPower                                                                        2   n=27 med=2 p90=5 max=8
+== HC BUILDING_HZ_MERIT_ROLL_OFFICE REG C2C_ERA_CLASSICAL x36
+         iMaintenanceModifier                                                         -5   n=7 med=5 p90=8 max=10
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_CRIME}           -3   n=18 med=5 p90=10 max=20
+== HC BUILDING_HZ_DOMESDAY_BOOK WW C2C_ERA_MEDIEVAL x43
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       3   n=23 med=4 p90=4 max=4
+         CommerceChanges/iCommerce[2]                                                  2   n=123 med=1 p90=6 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=48 med=1000 p90=1000 max=1000
+  HIGH   GlobalCommerceModifiers/iCommerce[0]                                          3   n=2 med=5 p90=1 max=5
+         iGreatPeopleRateChange                                                        2   n=54 med=2 p90=2 max=4
+         iMaintenanceModifier                                                        -15   n=3 med=25 p90=25 max=25
+         bTeamShare                                                                    1   n=21 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=104 med=1 p90=1 max=1
+== HC BUILDING_HZ_WINDMILLS_OF_NASHTIFAN WW C2C_ERA_MEDIEVAL x44
+  NOPREC iHealth                                                                       1   NO same-era/class precedent; class-wide n=19; nearest: CLA:2(FREYA_SANCTUARY), CLA:1(BARAY), CLA:1(HAMMAM), CLA:2(PIR_E_NARAKI), CLA:1(PONT_DU_GARD), ANC:-1(BRAZEN_BULL)
+  NOPREC YieldChanges/iYield[0]                                                        4   NO same-era/class precedent; class-wide n=65; nearest: CLA:4(GREAT_ZIMBABWE), CLA:2(BARAY), PRE:-2(GRAND_EARTH_FESTIVAL), PRE:-2(GRAND_FIRE_FESTIVAL), PRE:-2(GRAND_MARINE_FESTIVAL), PRE:-2(GRAND_SKY_FESTIVAL)
+  NOPREC YieldChanges/iYield[1]                                                        3   NO same-era/class precedent; class-wide n=67; nearest: CLA:5(HIERAPOLIS_SAWMILL), ANC:8(LAS_MEDULAS), PRE:1(ANIMAL_TRAINER_BISON), PRE:1(ANIMAL_TRAINER_DEER), PRE:1(ANIMAL_TRAINER_GIRAFF), PRE:1(ANIMAL_TRAINER_MAMMOT)
+         CommerceChanges/iCommerce[2]                                                  2   n=123 med=1 p90=6 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=48 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=54 med=2 p90=2 max=4
+         bNukeImmune                                                                   1   n=104 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=38 med=4 p90=8 max=10
+== HC BUILDING_HZ_BOOK_OF_OPTICS WW C2C_ERA_MEDIEVAL x45
+         CommerceChanges/iCommerce[1]                                                  4   n=5 med=4 p90=5 max=25
+         CommerceChanges/iCommerce[2]                                                  2   n=123 med=1 p90=6 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=48 med=1000 p90=1000 max=1000
+         CommerceModifiers/iCommerce[1]                                               10   n=18 med=10 p90=25 max=25
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 1   n=16 med=1 p90=1 max=1
+         iGreatPeopleRateChange                                                        2   n=54 med=2 p90=2 max=4
+         bNukeImmune                                                                   1   n=104 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       12   n=19 med=25 p90=30 max=30
+== HC BUILDING_HZ_LAZZARETTO_VECCHIO WW C2C_ERA_MEDIEVAL x46
+         bWater                                                                        1   n=40 med=1 p90=1 max=1
+  NOPREC iHealth                                                                       2   NO same-era/class precedent; class-wide n=19; nearest: CLA:2(FREYA_SANCTUARY), CLA:1(BARAY), CLA:1(HAMMAM), CLA:2(PIR_E_NARAKI), CLA:1(PONT_DU_GARD), ANC:-1(BRAZEN_BULL)
+         CommerceChanges/iCommerce[2]                                                  2   n=123 med=1 p90=6 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=48 med=1000 p90=1000 max=1000
+  NOPREC iGlobalHealth                                                                 1   NO same-era/class precedent; class-wide n=15; nearest: CLA:1(HIPPOCRATIC_OATH), REN:1(HUMAN_RIGHTS_DECLARAT), CLA:1(BARAY), CLA:2(KOTOKU_IN), CLA:1(HAMMAM), CLA:2(PIR_E_NARAKI)
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=34 med=2 p90=3 max=4
+         iGreatPeopleRateChange                                                        2   n=54 med=2 p90=2 max=4
+         bTeamShare                                                                    1   n=21 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=104 med=1 p90=1 max=1
+  HIGH   PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_DISEASE}        -40   n=3 med=10 p90=10 max=10
+== HC BUILDING_HZ_TABULA_ROGERIANA WW C2C_ERA_MEDIEVAL x47
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier          50   n=24 med=100 p90=100 max=100
+         CommerceChanges/iCommerce[1]                                                  3   n=5 med=4 p90=5 max=25
+         CommerceChanges/iCommerce[2]                                                  3   n=123 med=1 p90=6 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=48 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=54 med=2 p90=2 max=4
+  NOPREC DomainFreeExperiences/DomainFreeExperience/iExperience                        2   NO same-era/class precedent; class-wide n=11; nearest: CLA:3(EKAL_MASHARTI), REN:2(MAGELLANS_VOYAGE), REN:4(VENETIAN_ARSENAL), REN:2(ZHENG_HES_VOYAGE), REN:4(MA_EVELPIDON_MILITARY), REN:4(MA_IMPERIAL_NAVAL_ACA)
+         iTradeRoutes                                                                  1   n=3 med=2 p90=2 max=2
+  NOPREC iForeignTradeRouteModifier                                                   25   NO same-era/class precedent; class-wide n=5; nearest: REN:100(EAST_INDIA_COMPANY), REN:50(FEITORIA), IND:50(ORIENT_EXPRESS), IND:50(TSUKIJI_FISH_MARKET), TRA:25(FB10_INTERPLANETARY_C)
+         bNukeImmune                                                                   1   n=104 med=1 p90=1 max=1
+== HC BUILDING_HZ_DAMASCUS_FORGES WW C2C_ERA_MEDIEVAL x47
+         CommerceChanges/iCommerce[0]                                                  4   n=20 med=50 p90=100 max=100
+         CommerceChanges/iCommerce[2]                                                  2   n=123 med=1 p90=6 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=48 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=54 med=2 p90=2 max=4
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                3   n=6 med=4 p90=4 max=4
+         iPower                                                                        6   n=4 med=10 p90=10 max=10
+         bNukeImmune                                                                   1   n=104 med=1 p90=1 max=1
+== HC BUILDING_HZ_ALTHING WW C2C_ERA_MEDIEVAL x48
+  NOPREC iCitiesPrereq                                                                 4   NO same-era/class precedent; class-wide n=3; nearest: CLA:4(PONT_DU_GARD), ANC:8(APADANA_PALACE), ANC:3(CLEOPATRAS_NEEDLE)
+         iHappiness                                                                    2   n=4 med=1 p90=1 max=2
+         CommerceChanges/iCommerce[2]                                                  4   n=123 med=1 p90=6 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=48 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=54 med=2 p90=2 max=4
+         iGlobalWarWearinessModifier                                                 -20   n=2 med=75 p90=25 max=75
+         bTeamShare                                                                    1   n=21 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=104 med=1 p90=1 max=1
+  HIGH   iRevIdxNational                                                              -3   n=2 med=10 p90=1 max=10
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=38 med=4 p90=8 max=10
+== HC BUILDING_HZ_MAGNA_CARTA WW C2C_ERA_MEDIEVAL x48
+         CommerceChanges/iCommerce[2]                                                  4   n=123 med=1 p90=6 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=48 med=1000 p90=1000 max=1000
+  NOPREC iGlobalHappiness                                                              1   NO same-era/class precedent; class-wide n=17; nearest: REN:1(HUMAN_RIGHTS_DECLARAT), CLA:1(OLYMPIC_GAMES), IND:2(ALCATRAZ), ANC:1(ARK_OF_THE_COVENANT), ATO:1(SPUTNIK), ATO:1(AMNESTY_INTERNATIONAL)
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=34 med=2 p90=3 max=4
+         iGreatPeopleRateChange                                                        2   n=54 med=2 p90=2 max=4
+         bTeamShare                                                                    1   n=21 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=104 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_CRIME}          -20   n=3 med=10 p90=10 max=10
+== HC BUILDING_HZ_MONT_SAINT_MICHEL WW C2C_ERA_MEDIEVAL x44
+         bWater                                                                        1   n=40 med=1 p90=1 max=1
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier         100   n=24 med=100 p90=100 max=100
+         CommerceChanges/iCommerce[2]                                                  6   n=123 med=1 p90=6 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=48 med=1000 p90=1000 max=1000
+         CommerceModifiers/iCommerce[2]                                               10   n=2 med=15 p90=5 max=15
+         iGreatPeopleRateChange                                                        2   n=54 med=2 p90=2 max=4
+         iDefense                                                                     75   n=7 med=75 p90=100 max=100
+         iPower                                                                        4   n=4 med=10 p90=10 max=10
+         bNukeImmune                                                                   1   n=104 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          8   n=38 med=4 p90=8 max=10
+== HC BUILDING_HZ_QHAPAQ_NAN WW C2C_ERA_MEDIEVAL x48
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier          50   n=24 med=100 p90=100 max=100
+         CommerceChanges/iCommerce[2]                                                  2   n=123 med=1 p90=6 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=48 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=54 med=2 p90=2 max=4
+         iTradeRoutes                                                                  1   n=3 med=2 p90=2 max=2
+         iWorkerSpeedModifier                                                         25   n=1 med=50 p90=50 max=50
+         bTeamShare                                                                    1   n=21 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=104 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=38 med=4 p90=8 max=10
+== HC BUILDING_HZ_GRAND_CANAL WW C2C_ERA_MEDIEVAL x42
+         bWater                                                                        1   n=40 med=1 p90=1 max=1
+  NOPREC bRiver                                                                        1   NO same-era/class precedent; class-wide n=8; nearest: CLA:1(HIERAPOLIS_SAWMILL), CLA:1(SU_SONGS_WORKSHOP), CLA:1(WANG_ZHENS_WORKSHOP), IND:1(GIVERNY), IND:1(GOLDEN_GATE_BRIDGE), IND:1(THREE_GORGES_DAM)
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       4   n=23 med=4 p90=4 max=4
+  NOPREC YieldChanges/iYield[0]                                                        3   NO same-era/class precedent; class-wide n=65; nearest: CLA:4(GREAT_ZIMBABWE), CLA:2(BARAY), PRE:-2(GRAND_EARTH_FESTIVAL), PRE:-2(GRAND_FIRE_FESTIVAL), PRE:-2(GRAND_MARINE_FESTIVAL), PRE:-2(GRAND_SKY_FESTIVAL)
+         CommerceChanges/iCommerce[2]                                                  3   n=123 med=1 p90=6 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=48 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=54 med=2 p90=2 max=4
+         iTradeRoutes                                                                  2   n=3 med=2 p90=2 max=2
+         bNukeImmune                                                                   1   n=104 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=38 med=4 p90=8 max=10
+== HI BUILDING_HZ_NOBEL_FOUNDATION WW C2C_ERA_INDUSTRIAL x66
+  HIGH   CommerceChanges/iCommerce[1]                                                  8   n=2 med=15 p90=3 max=15
+         CommerceChanges/iCommerce[2]                                                  6   n=42 med=4 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+  NOPREC iGlobalGreatPeopleRateModifier                                               15   NO same-era/class precedent; class-wide n=4; nearest: MED:20(LEANING_TOWER_OF_PISA), CLA:50(THE_PARTHENON), TRA:10(FB10_FREE_FALL_OLYMPI), GAL:10(FB10_HELIOPAUSE_BEACO)
+         iGlobalWarWearinessModifier                                                 -10   n=2 med=25 p90=20 max=25
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       10   n=1 med=8 p90=8 max=8
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          4   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_SPRINGFIELD_ARMORY WW C2C_ERA_INDUSTRIAL x67
+         CommerceChanges/iCommerce[2]                                                  2   n=42 med=4 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=8 med=2 p90=3 max=3
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+  NOPREC UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                3   NO same-era/class precedent; class-wide n=31; nearest: REN:3(FEITORIA), REN:4(EU_JAGIELLONIAN_UNIVE), REN:4(EU_SORBONNE_UNIVERSIT), REN:4(EU_UNIVERSITY_OF_BASE), MED:4(EU_MONTPELLIER_UNIVER), MED:4(EU_OXFORD_UNIVERSITY)
+         iMilitaryProductionModifier                                                  15   n=1 med=15 p90=15 max=15
+         iPower                                                                        8   n=2 med=10 p90=8 max=10
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          2   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_SPERRY_GYROSCOPE_WORKS WW C2C_ERA_INDUSTRIAL x69
+         bPrereqPower                                                                  1   n=1 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[1]                                                  6   n=2 med=15 p90=3 max=15
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=8 med=2 p90=3 max=3
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+  NOPREC DomainFreeExperiences/DomainFreeExperience/iExperience                        3   NO same-era/class precedent; class-wide n=11; nearest: REN:2(MAGELLANS_VOYAGE), REN:4(VENETIAN_ARSENAL), REN:2(ZHENG_HES_VOYAGE), ATO:6(MA_ACCADEMIA_AERONAUT), REN:4(MA_EVELPIDON_MILITARY), REN:4(MA_IMPERIAL_NAVAL_ACA)
+  NOPREC DomainFreeExperiences/DomainFreeExperience/iExperience                        3   NO same-era/class precedent; class-wide n=11; nearest: REN:2(MAGELLANS_VOYAGE), REN:4(VENETIAN_ARSENAL), REN:2(ZHENG_HES_VOYAGE), ATO:6(MA_ACCADEMIA_AERONAUT), REN:4(MA_EVELPIDON_MILITARY), REN:4(MA_IMPERIAL_NAVAL_ACA)
+         iPower                                                                        8   n=2 med=10 p90=8 max=10
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+== HI BUILDING_HZ_BATEAU_LAVOIR WW C2C_ERA_INDUSTRIAL x70
+         CommerceModifiers/iCommerce[2]                                               10   n=2 med=12 p90=12 max=12
+         CommerceChanges/iCommerce[2]                                                  8   n=42 med=4 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 2   n=5 med=1 p90=2 max=5
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          6   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_SUEZ_CANAL WW C2C_ERA_INDUSTRIAL x69
+         bWater                                                                        1   n=14 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[0]                                                  8   n=8 med=10 p90=20 max=20
+         CommerceChanges/iCommerce[2]                                                  2   n=42 med=4 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         iTradeRoutes                                                                  1   n=1 med=1 p90=1 max=1
+         iForeignTradeRouteModifier                                                   50   n=2 med=50 p90=50 max=50
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_PANAMA_CANAL WW C2C_ERA_INDUSTRIAL x68
+         bWater                                                                        1   n=14 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[0]                                                  4   n=8 med=10 p90=20 max=20
+         CommerceChanges/iCommerce[2]                                                  2   n=42 med=4 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+  NOPREC iCoastalTradeRoutes                                                           1   NO same-era/class precedent; class-wide n=5; nearest: REN:1(BELL_ROCK_LIGHTHOUSE), ATO:1(BURJ_AL_ARAB), ATO:1(BURJ_KHALIFA), ATO:1(KINGDOM_CENTRE), ANC:2(THE_GREAT_LIGHTHOUSE)
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          4   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_BROOKLYN_BRIDGE WW C2C_ERA_INDUSTRIAL x66
+         bRiver                                                                        1   n=4 med=1 p90=1 max=1
+         YieldChanges/iYield[2]                                                       12   n=1 med=20 p90=20 max=20
+         BonusYieldModifiers/BonusYieldModifier/YieldModifiers/iYield[1]              10   n=6 med=10 p90=10 max=20
+         CommerceChanges/iCommerce[2]                                                  6   n=42 med=4 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         iTradeRoutes                                                                  1   n=1 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          8   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_LONDON_UNDERGROUND WW C2C_ERA_INDUSTRIAL x70
+         bPrereqPower                                                                  1   n=1 med=1 p90=1 max=1
+         iHappinessPercentPerPopulation                                               15   n=2 med=20 p90=20 max=20
+  NOPREC YieldModifiers/iYield[2]                                                     10   NO same-era/class precedent; class-wide n=0; nearest: 
+         CommerceChanges/iCommerce[2]                                                  4   n=42 med=4 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_AIR_POLLUTION}      -25   n=1 med=15 p90=15 max=15
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          6   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_YELLOWSTONE WW C2C_ERA_INDUSTRIAL x64
+         PrereqOrFeature/PrereqFeature/bPrereqFeature                                  1   n=1 med=1 p90=1 max=1
+         PrereqOrFeature/PrereqFeature/bPrereqFeature                                  1   n=1 med=1 p90=1 max=1
+         PrereqOrFeature/PrereqFeature/bPrereqFeature                                  1   n=1 med=1 p90=1 max=1
+         iHappiness                                                                    2   n=7 med=2 p90=3 max=4
+         iHealth                                                                       2   n=1 med=5 p90=5 max=5
+         CommerceChanges/iCommerce[2]                                                  6   n=42 med=4 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         BuildingHappinessChanges/BuildingHappinessChange/iHappinessChange             1   n=6 med=1 p90=2 max=2
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}         12   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_CHALLENGER_EXPEDITION WW C2C_ERA_INDUSTRIAL x62
+         bWater                                                                        1   n=14 med=1 p90=1 max=1
+  HIGH   CommerceChanges/iCommerce[1]                                                 10   n=2 med=15 p90=3 max=15
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=8 med=2 p90=3 max=3
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+  NOPREC GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        3   NO same-era/class precedent; class-wide n=48; nearest: ATO:10(PROJECT_MERCURY), ATO:10(PROJECT_MERCURY), REN:3(ROSETTA_STONE), REN:3(ROSETTA_STONE), REN:3(ROSETTA_STONE), ATO:5(WORLD_WIDE_FUND_FOR_N)
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        8   n=1 med=8 p90=8 max=8
+== HI BUILDING_HZ_BAZALGETTES_SEWERS WW C2C_ERA_INDUSTRIAL x66
+         BonusProductionModifiers/BonusProductionModifier/iProductonModifier          50   n=6 med=100 p90=100 max=100
+         iGlobalHealth                                                                 1   n=1 med=2 p90=2 max=2
+  NOPREC iHealthPercentPerPopulation                                                  15   NO same-era/class precedent; class-wide n=1; nearest: CLA:5(KOTOKU_IN)
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_DISEASE}        -25   n=1 med=15 p90=15 max=15
+  NOPREC PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_WATER_POLLUTION}      -50   NO same-era/class precedent; class-wide n=6; nearest: INF:-50(GARDENS_BY_THE_BAY), NAN:-50(FUTURE_VENICE), TRA:-50(LEAN_LINEAR_CITY), GAL:-50(TERRAFORMED_LUNA), GAL:-20(EDEN), GAL:-50(ATLANTIS)
+== HI BUILDING_HZ_SS_GREAT_BRITAIN WW C2C_ERA_INDUSTRIAL x63
+         bWater                                                                        1   n=14 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[2]                                                  3   n=42 med=4 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+  NOPREC DomainFreeExperiences/DomainFreeExperience/iExperience                        3   NO same-era/class precedent; class-wide n=11; nearest: REN:2(MAGELLANS_VOYAGE), REN:4(VENETIAN_ARSENAL), REN:2(ZHENG_HES_VOYAGE), ATO:6(MA_ACCADEMIA_AERONAUT), REN:4(MA_EVELPIDON_MILITARY), REN:4(MA_IMPERIAL_NAVAL_ACA)
+  NOPREC DomainProductionModifiers/DomainProductionModifier/iProductionModifier       10   NO same-era/class precedent; class-wide n=2; nearest: REN:10(VENETIAN_ARSENAL), ATO:10(WILLOW_RUN)
+         iTradeRouteModifier                                                          50   n=1 med=50 p90=50 max=50
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_TOUR_DE_FRANCE WW C2C_ERA_INDUSTRIAL x67
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       3   n=3 med=3 p90=3 max=3
+         iAreaHappiness                                                                1   n=2 med=2 p90=1 max=2
+         CommerceChanges/iCommerce[0]                                                  5   n=8 med=10 p90=20 max=20
+         CommerceChanges/iCommerce[2]                                                  5   n=42 med=4 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[0]        2   n=1 med=2 p90=2 max=2
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[2]        2   n=4 med=10 p90=10 max=10
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}         10   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_FLEET_STREET WW C2C_ERA_INDUSTRIAL x63
+         CommerceModifiers/iCommerce[3]                                               20   n=2 med=100 p90=15 max=100
+         CommerceChanges/iCommerce[2]                                                  6   n=42 med=4 p90=10 max=15
+         CommerceChanges/iCommerce[3]                                                  6   n=1 med=10 p90=10 max=10
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[2]        2   n=4 med=10 p90=10 max=10
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[3]        2   n=2 med=2 p90=2 max=2
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       12   n=1 med=8 p90=8 max=8
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_MAUDSLAYS_WORKSHOP WW C2C_ERA_INDUSTRIAL x64
+         YieldModifiers/iYield[1]                                                     25   n=1 med=40 p90=40 max=40
+         CommerceChanges/iCommerce[2]                                                  2   n=42 med=4 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 2   n=5 med=1 p90=2 max=5
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          2   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_HOOVER_DAM WW C2C_ERA_INDUSTRIAL x68
+         bRiver                                                                        1   n=4 med=1 p90=1 max=1
+  NOPREC YieldChanges/iYield[1]                                                       25   NO same-era/class precedent; class-wide n=67; nearest: ATO:4(CHURCH_TURING_THESIS), ATO:4(FOUR_COLOR_THEOREM), ATO:20(FRAUNHOFER_SOCIETY), INF:4(ARXIV), INF:5(DELHI_MUMBAI_INDUSTRI), NAN:50(LUNAR_SOLAR_ARRAY)
+  NOPREC RiverPlotYieldChanges/iYield[0]                                               1   NO same-era/class precedent; class-wide n=0; nearest: 
+         CommerceChanges/iCommerce[2]                                                  3   n=42 med=4 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=24 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=35 med=2 p90=2 max=3
+         bPower                                                                        1   n=1 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=41 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          6   n=29 med=6 p90=10 max=15
+== HI BUILDING_HZ_BLASTING_WORKS REG C2C_ERA_INDUSTRIAL x66
+         iHealth                                                                      -1   n=114 med=1 p90=2 max=10
+         YieldModifiers/iYield[1]                                                     10   n=6 med=20 p90=20 max=20
+         Properties/Property/iPropertyValue{PROPERTY_FLAMMABILITY}                    25   n=72 med=5 p90=25 max=30
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_AIR_POLLUTION}        3   n=49 med=5 p90=20 max=50
+== HI BUILDING_HZ_SMALL_ARMS_RANGE REG C2C_ERA_INDUSTRIAL x67
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                2   n=10 med=1 p90=2 max=2
+         iMilitaryProductionModifier                                                   5   n=3 med=10 p90=10 max=15
+         iPower                                                                        4   n=44 med=2 p90=20 max=35
+== HI BUILDING_HZ_NAVIGATION_INSTRUMENT_WORKS REG C2C_ERA_INDUSTRIAL x69
+         CommerceChanges/iCommerce[0]                                                  2   n=154 med=3 p90=10 max=85
+         DomainFreeExperiences/DomainFreeExperience/iExperience                        1   n=1 med=2 p90=2 max=2
+         DomainFreeExperiences/DomainFreeExperience/iExperience                        1   n=1 med=2 p90=2 max=2
+== HI BUILDING_HZ_AVANT_GARDE_SALON REG C2C_ERA_INDUSTRIAL x70
+         CommerceChanges/iCommerce[2]                                                  4   n=59 med=2 p90=5 max=70
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=40 med=1 p90=3 max=5
+== HN BUILDING_HZ_SKUNK_WORKS WW C2C_ERA_INFORMATION x87
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+  NOPREC CommerceChanges/iCommerce[3]                                                  8   NO same-era/class precedent; class-wide n=20; nearest: ATO:2(MIR), ATO:25(SPUTNIK), ATO:5(BAIKONUR_COSMODROME), ATO:25(BERLIN_WALL), NAN:2(ZURICH_ORBITAL), TRA:10(INTERSTELLAR_PROBE)
+  NOPREC DomainFreeExperiences/DomainFreeExperience/iExperience                        4   NO same-era/class precedent; class-wide n=11; nearest: ATO:6(MA_ACCADEMIA_AERONAUT), ATO:4(MA_ROYAL_AIR_FORCE_AC), REN:2(MAGELLANS_VOYAGE), REN:4(VENETIAN_ARSENAL), REN:2(ZHENG_HES_VOYAGE), REN:4(MA_EVELPIDON_MILITARY)
+  NOPREC UnitCombatProdModifiers/UnitCombatProdModifier/iUnitCombatProdModifier       20   NO same-era/class precedent; class-wide n=27; nearest: REN:50(EL_ESCORIAL), CLA:20(ASTROLOGICAL_INFLUENC), CLA:20(ASTROLOGICAL_INFLUENC), CLA:20(ASTROLOGICAL_INFLUENC), CLA:20(ASTROLOGICAL_INFLUENC), CLA:20(ASTROLOGICAL_INFLUENC)
+         iGreatPeopleRateChange                                                        2   n=9 med=2 p90=2 max=2
+         iPower                                                                        8   n=1 med=5 p90=5 max=5
+== HN BUILDING_HZ_NATIONAL_IGNITION_FACILITY WW C2C_ERA_INFORMATION x92
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       3   n=20 med=1 p90=10 max=10
+         CommerceChanges/iCommerce[0]                                                -20   n=20 med=8 p90=20 max=100
+         CommerceChanges/iCommerce[1]                                                 30   n=27 med=18 p90=50 max=60
+         GlobalBuildingProductionModifiers/BuildingProductionModifier/iProductionModifier       10   n=7 med=10 p90=10 max=10
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 2   n=12 med=2 p90=2 max=3
+         iGreatPeopleRateChange                                                        2   n=9 med=2 p90=2 max=2
+         iPower                                                                        6   n=1 med=5 p90=5 max=5
+== HN BUILDING_HZ_ROSLIN_INSTITUTE WW C2C_ERA_INFORMATION x88
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+         YieldChanges/iYield[0]                                                        4   n=1 med=4 p90=4 max=4
+         CommerceChanges/iCommerce[0]                                                -10   n=20 med=8 p90=20 max=100
+         CommerceChanges/iCommerce[1]                                                 15   n=27 med=18 p90=50 max=60
+  NOPREC BonusYieldModifiers/BonusYieldModifier/YieldModifiers/iYield[0]               5   NO same-era/class precedent; class-wide n=0; nearest: 
+  NOPREC BonusYieldModifiers/BonusYieldModifier/YieldModifiers/iYield[0]               5   NO same-era/class precedent; class-wide n=0; nearest: 
+  NOPREC BonusYieldModifiers/BonusYieldModifier/YieldModifiers/iYield[0]               5   NO same-era/class precedent; class-wide n=0; nearest: 
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=4 med=2 p90=2 max=5
+         iGreatPeopleRateChange                                                        2   n=9 med=2 p90=2 max=2
+== HN BUILDING_HZ_SHANGHAI_MAGLEV WW C2C_ERA_INFORMATION x88
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[0]        2   n=10 med=3 p90=20 max=20
+  NOPREC iTradeRoutes                                                                  1   NO same-era/class precedent; class-wide n=18; nearest: NAN:2(FB10_SKYHOOK_TERMINUS), ATO:3(ROUTE_66), NAN:1(TRANSATLANTIC_TUNNEL), TRA:2(FB10_CLARKE_ORBITAL_R), TRA:1(FB10_INTERPLANETARY_C), IND:1(GOLDEN_GATE_BRIDGE)
+  NOPREC iTradeRouteModifier                                                          25   NO same-era/class precedent; class-wide n=16; nearest: ATO:50(BANK_OF_CHINA_TOWER), ATO:50(EMPIRE_STATE_BUILDING), ATO:50(ROUTE_66), NAN:25(STARTRAM), TRA:25(FB10_CLARKE_ORBITAL_R), IND:50(GOLDEN_GATE_BRIDGE)
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          5   n=1 med=5 p90=5 max=5
+== HN BUILDING_HZ_TAT_8 WW C2C_ERA_INFORMATION x87
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+         bWater                                                                        1   n=4 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[0]                                                  8   n=20 med=8 p90=20 max=100
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[0]        2   n=10 med=3 p90=20 max=20
+  NOPREC iForeignTradeRouteModifier                                                   50   NO same-era/class precedent; class-wide n=5; nearest: TRA:25(FB10_INTERPLANETARY_C), IND:50(ORIENT_EXPRESS), IND:50(TSUKIJI_FISH_MARKET), REN:100(EAST_INDIA_COMPANY), REN:50(FEITORIA)
+         iGreatPeopleRateChange                                                        2   n=9 med=2 p90=2 max=2
+         bNukeImmune                                                                   1   n=2 med=1 p90=1 max=1
+== HN BUILDING_HZ_ALPHAGO_MATCH WW C2C_ERA_INFORMATION x91
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       3   n=20 med=1 p90=10 max=10
+         CommerceChanges/iCommerce[1]                                                 10   n=27 med=18 p90=50 max=60
+         CommerceChanges/iCommerce[2]                                                 10   n=15 med=8 p90=10 max=15
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        3   n=22 med=5 p90=10 max=20
+         bNukeImmune                                                                   1   n=2 med=1 p90=1 max=1
+== HN BUILDING_HZ_HUMAN_CONNECTOME WW C2C_ERA_INFORMATION x98
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       5   n=20 med=1 p90=10 max=10
+  NOPREC iHealth                                                                       2   NO same-era/class precedent; class-wide n=19; nearest: ATO:1(BIRDS_NEST_STADIUM), ATO:1(HUMPHREY_METRODOME), ATO:1(TAIPEI_101), ATO:-1(WARHOLS_FACTORY), ATO:-3(WILLOW_RUN), TRA:4(FB10_KESSLER_RECLAMAT)
+         CommerceChanges/iCommerce[0]                                                -10   n=20 med=8 p90=20 max=100
+         CommerceChanges/iCommerce[1]                                                 20   n=27 med=18 p90=50 max=60
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        5   n=22 med=5 p90=10 max=20
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        3   n=22 med=5 p90=10 max=20
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 2   n=12 med=2 p90=2 max=3
+         iGreatPeopleRateChange                                                        2   n=9 med=2 p90=2 max=2
+== HN BUILDING_HZ_SPACEPORT_AMERICA WW C2C_ERA_INFORMATION x91
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[0]                                                 20   n=20 med=8 p90=20 max=100
+         CommerceChanges/iCommerce[2]                                                  5   n=15 med=8 p90=10 max=15
+  NOPREC iSpaceProductionModifier                                                     15   NO same-era/class precedent; class-wide n=1; nearest: ATO:50(SETI_PROGRAM)
+         iGreatPeopleRateChange                                                        2   n=9 med=2 p90=2 max=2
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}         10   n=1 med=5 p90=5 max=5
+== HN BUILDING_HZ_REPRAP_PROJECT WW C2C_ERA_INFORMATION x91
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       3   n=20 med=1 p90=10 max=10
+         GlobalBuildingProductionModifiers/BuildingProductionModifier/iProductionModifier       10   n=7 med=10 p90=10 max=10
+         iGreatPeopleRateChange                                                        3   n=9 med=2 p90=2 max=2
+         bNukeImmune                                                                   1   n=2 med=1 p90=1 max=1
+== HN BUILDING_HZ_KALUNDBORG_SYMBIOSIS WW C2C_ERA_INFORMATION x94
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       4   n=20 med=1 p90=10 max=10
+  NOPREC iHealth                                                                       2   NO same-era/class precedent; class-wide n=19; nearest: ATO:1(BIRDS_NEST_STADIUM), ATO:1(HUMPHREY_METRODOME), ATO:1(TAIPEI_101), ATO:-1(WARHOLS_FACTORY), ATO:-3(WILLOW_RUN), TRA:4(FB10_KESSLER_RECLAMAT)
+         YieldChanges/iYield[1]                                                        5   n=2 med=5 p90=4 max=5
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 2   n=12 med=2 p90=2 max=3
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_AIR_POLLUTION}      -40   n=2 med=50 p90=20 max=50
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_WATER_POLLUTION}      -40   n=1 med=50 p90=50 max=50
+== HN BUILDING_HZ_OSIRIS_REX WW C2C_ERA_INFORMATION x96
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       1   n=20 med=1 p90=10 max=10
+         CommerceChanges/iCommerce[1]                                                 30   n=27 med=18 p90=50 max=60
+         CommerceChanges/iCommerce[2]                                                  5   n=15 med=8 p90=10 max=15
+         GlobalBuildingProductionModifiers/BuildingProductionModifier/iProductionModifier       10   n=7 med=10 p90=10 max=10
+         GlobalBuildingProductionModifiers/BuildingProductionModifier/iProductionModifier       10   n=7 med=10 p90=10 max=10
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 2   n=12 med=2 p90=2 max=3
+         bNukeImmune                                                                   1   n=2 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        5   n=6 med=10 p90=10 max=30
+== HN BUILDING_HZ_LIGO WW C2C_ERA_INFORMATION x91
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[0]                                                -15   n=20 med=8 p90=20 max=100
+         CommerceChanges/iCommerce[1]                                                 25   n=27 med=18 p90=50 max=60
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             3   n=4 med=2 p90=2 max=5
+  NOPREC iGreatPeopleRateModifier                                                     20   NO same-era/class precedent; class-wide n=12; nearest: TRA:20(TECHNOLOGICAL_CAPITAL), REN:10(GREAT_MOSQUE_OF_DESER), REN:15(INDEPENDENCE_HALL), MED:25(SULTAN_QABOOS_GRAND_M), MED:25(HOLY_SEE_LIBRARY), CLA:25(AKSHARDHAM)
+         iGreatPeopleRateChange                                                        3   n=9 med=2 p90=2 max=2
+== HN BUILDING_HZ_CRISPR_TOOLKIT WW C2C_ERA_INFORMATION x87
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+         iGlobalHealth                                                                 1   n=1 med=2 p90=2 max=2
+         YieldChanges/iYield[0]                                                        3   n=1 med=4 p90=4 max=4
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        3   n=22 med=5 p90=10 max=20
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        2   n=22 med=5 p90=10 max=20
+         iGreatPeopleRateChange                                                        2   n=9 med=2 p90=2 max=2
+         bNukeImmune                                                                   1   n=2 med=1 p90=1 max=1
+== HN BUILDING_HZ_WORLD_WIDE_WEB WW C2C_ERA_INFORMATION x89
+         bPrereqPower                                                                  1   n=13 med=1 p90=1 max=1
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       5   n=20 med=1 p90=10 max=10
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        2   n=22 med=5 p90=10 max=20
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[2]        2   n=1 med=5 p90=5 max=5
+         iGreatPeopleRateChange                                                        2   n=9 med=2 p90=2 max=2
+         bNukeImmune                                                                   1   n=2 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       20   n=6 med=10 p90=10 max=30
+== HN BUILDING_HZ_RADAR_SIGNATURE_RANGE REG C2C_ERA_INFORMATION x87
+         CommerceChanges/iCommerce[3]                                                  2   n=22 med=5 p90=10 max=20
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                3   n=24 med=2 p90=6 max=8
+         iPower                                                                        4   n=14 med=6 p90=30 max=50
+== HN BUILDING_HZ_PLASMA_PHYSICS_LAB REG C2C_ERA_INFORMATION x92
+         bPrereqPower                                                                  1   n=120 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[0]                                                 -8   n=161 med=5 p90=20 max=175
+         CommerceChanges/iCommerce[1]                                                  6   n=49 med=5 p90=10 max=20
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=39 med=1 p90=2 max=4
+         Properties/Property/iPropertyValue{PROPERTY_FLAMMABILITY}                    10   n=33 med=5 p90=15 max=50
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        4   n=20 med=5 p90=15 max=25
+== HN BUILDING_HZ_COILGUN_PROVING_GROUND REG C2C_ERA_INFORMATION x97
+         bPrereqPower                                                                  1   n=120 med=1 p90=1 max=1
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                2   n=24 med=2 p90=6 max=8
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                2   n=24 med=2 p90=6 max=8
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=18 med=10 p90=10 max=10
+         iPower                                                                        8   n=14 med=6 p90=30 max=50
+== HN BUILDING_HZ_LIFE_SUPPORT_DEMONSTRATOR REG C2C_ERA_NANOTECH x100
+         bPrereqPower                                                                  1   n=202 med=1 p90=1 max=1
+         iHealth                                                                       1   n=122 med=1 p90=5 max=45
+         CommerceChanges/iCommerce[0]                                                -10   n=279 med=10 p90=200 max=1000
+         CommerceChanges/iCommerce[1]                                                  5   n=79 med=15 p90=200 max=1000
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=57 med=1 p90=2 max=5
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_WATER_POLLUTION}       -5   n=18 med=10 p90=25 max=50
+== HP BUILDING_HZ_LAETOLI_FOOTPRINTS WW C2C_ERA_PREHISTORIC x1
+         CommerceChanges/iCommerce[2]                                                  1   n=63 med=1 p90=4 max=8
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                2   n=9 med=1 p90=3 max=3
+         iPower                                                                        1   n=10 med=2 p90=3 max=10
+         bNukeImmune                                                                   1   n=53 med=1 p90=1 max=1
+== HP BUILDING_HZ_OLDUVAI_GORGE WW C2C_ERA_PREHISTORIC x6
+         YieldChanges/iYield[1]                                                        2   n=17 med=3 p90=5 max=5
+         iWorkerSpeedModifier                                                         15   n=1 med=30 p90=30 max=30
+         bNukeImmune                                                                   1   n=53 med=1 p90=1 max=1
+== HP BUILDING_HZ_LION_MAN WW C2C_ERA_PREHISTORIC x6
+         CommerceChanges/iCommerce[2]                                                  2   n=63 med=1 p90=4 max=8
+         TechCommerceChanges/TechCommerceChange/CommercePercents/iCommercePercent[2]      100   n=24 med=200 p90=300 max=500
+         TechCommerceChanges/TechCommerceChange/CommercePercents/iCommercePercent[2]      100   n=24 med=200 p90=300 max=500
+         TechCommerceChanges/TechCommerceChange/CommercePercents/iCommercePercent[2]      100   n=24 med=200 p90=300 max=500
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=4 med=2 p90=2 max=2
+         bNukeImmune                                                                   1   n=53 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        1   n=4 med=1 p90=1 max=1
+== HP BUILDING_HZ_SCHONINGEN_SPEARS WW C2C_ERA_PREHISTORIC x7
+         YieldChanges/iYield[0]                                                        1   n=17 med=3 p90=3 max=5
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                2   n=9 med=1 p90=3 max=3
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                2   n=9 med=1 p90=3 max=3
+         iPower                                                                        3   n=10 med=2 p90=3 max=10
+         bNukeImmune                                                                   1   n=53 med=1 p90=1 max=1
+== HP BUILDING_HZ_DIVJE_BABE_FLUTE WW C2C_ERA_PREHISTORIC x4
+         iHappiness                                                                    1   n=8 med=3 p90=3 max=3
+         CommerceChanges/iCommerce[2]                                                  2   n=63 med=1 p90=4 max=8
+         bNukeImmune                                                                   1   n=53 med=1 p90=1 max=1
+== HP BUILDING_HZ_SIBUDU_CAVE WW C2C_ERA_PREHISTORIC x9
+         iHealth                                                                       2   n=2 med=1 p90=1 max=1
+  NOPREC CommerceChanges/iCommerce[1]                                                  1   NO same-era/class precedent; class-wide n=118; nearest: ANC:1(ANTIKYTHERA_MECHANISM), ANC:-1(BRAZEN_BULL), ANC:1(CHEOMSEONGDAE), ANC:1(MASADA), CLA:4(AKSHARDHAM), CLA:10(THE_GREAT_LIBRARY)
+         bNukeImmune                                                                   1   n=53 med=1 p90=1 max=1
+  NOPREC PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_DISEASE}         -5   NO same-era/class precedent; class-wide n=10; nearest: ANC:5(BRAZEN_BULL), CLA:-100(HIPPOCRATIC_OATH), CLA:-5(ASTROLOGICAL_INFLUENC), MED:-10(EU_MONTPELLIER_UNIVER), MED:-10(EU_UNIVERSITY_OF_BARC), MED:-10(EU_UNIVERSITY_OF_COIM)
+== HP BUILDING_HZ_SAHUL_CROSSING WW C2C_ERA_PREHISTORIC x10
+         bWater                                                                        1   n=22 med=1 p90=1 max=1
+         YieldChanges/iYield[2]                                                        2   n=2 med=1 p90=1 max=1
+         iTradeRoutes                                                                  1   n=4 med=1 p90=1 max=1
+  NOPREC iTradeRouteModifier                                                          10   NO same-era/class precedent; class-wide n=16; nearest: ANC:25(CHICHEN_ITZA), CLA:50(VIA_APPIA), CLA:100(TEMPLE_OF_ARTEMIS), CLA:50(PYRAMID_OF_THE_MAGICI), CLA:50(OLYMPIC_GAMES), MED:25(SULTAN_QABOOS_GRAND_M)
+  NOPREC DomainFreeExperiences/DomainFreeExperience/iExperience                        2   NO same-era/class precedent; class-wide n=11; nearest: ANC:2(LABYRINTH_OF_KNOSSOS), CLA:3(EKAL_MASHARTI), REN:2(MAGELLANS_VOYAGE), REN:4(VENETIAN_ARSENAL), REN:2(ZHENG_HES_VOYAGE), REN:4(MA_EVELPIDON_MILITARY)
+         iPower                                                                        2   n=10 med=2 p90=3 max=10
+         bNukeImmune                                                                   1   n=53 med=1 p90=1 max=1
+== HP BUILDING_HZ_WONDERWERK_HEARTH WW C2C_ERA_PREHISTORIC x14
+         YieldChanges/iYield[0]                                                        3   n=17 med=3 p90=3 max=5
+  NOPREC iGlobalHealth                                                                 1   NO same-era/class precedent; class-wide n=15; nearest: ANC:1(THE_HANGING_GARDENS), CLA:1(HIPPOCRATIC_OATH), CLA:1(BARAY), CLA:2(KOTOKU_IN), CLA:1(HAMMAM), CLA:2(PIR_E_NARAKI)
+         bNukeImmune                                                                   1   n=53 med=1 p90=1 max=1
+         Properties/Property/iPropertyValue{PROPERTY_FLAMMABILITY}                     2   n=1 med=5 p90=5 max=5
+== HP BUILDING_HZ_DOLNI_VESTONICE WW C2C_ERA_PREHISTORIC x14
+         CommerceChanges/iCommerce[0]                                                  1   n=17 med=3 p90=3 max=5
+         CommerceChanges/iCommerce[2]                                                  3   n=63 med=1 p90=4 max=8
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=4 med=2 p90=2 max=2
+         iGreatPeopleRateChange                                                        2   n=10 med=2 p90=3 max=3
+         bNukeImmune                                                                   1   n=53 med=1 p90=1 max=1
+         Properties/Property/iPropertyValue{PROPERTY_FLAMMABILITY}                     2   n=1 med=5 p90=5 max=5
+== HP BUILDING_HZ_NABTA_PLAYA WW C2C_ERA_PREHISTORIC x13
+  NOPREC CommerceChanges/iCommerce[1]                                                  2   NO same-era/class precedent; class-wide n=118; nearest: ANC:1(ANTIKYTHERA_MECHANISM), ANC:-1(BRAZEN_BULL), ANC:1(CHEOMSEONGDAE), ANC:1(MASADA), CLA:4(AKSHARDHAM), CLA:10(THE_GREAT_LIBRARY)
+         CommerceChanges/iCommerce[2]                                                  1   n=63 med=1 p90=4 max=8
+         iGreatPeopleRateChange                                                        1   n=10 med=2 p90=3 max=3
+         bNukeImmune                                                                   1   n=53 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        2   n=4 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=17 med=5 p90=8 max=8
+== HP BUILDING_HZ_CATALHOYUK WW C2C_ERA_PREHISTORIC x17
+         iFoodKept                                                                    20   n=1 med=30 p90=30 max=30
+         iHappiness                                                                    1   n=8 med=3 p90=3 max=3
+         CommerceChanges/iCommerce[2]                                                  4   n=63 med=1 p90=4 max=8
+         bNukeImmune                                                                   1   n=53 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=17 med=5 p90=8 max=8
+== HP BUILDING_HZ_TRAIL_CAIRN REG C2C_ERA_PREHISTORIC x1
+         YieldChanges/iYield[2]                                                        1   n=9 med=2 p90=3 max=3
+== HP BUILDING_HZ_HIDE_SCRAPING_RACK REG C2C_ERA_PREHISTORIC x6
+         YieldChanges/iYield[1]                                                        1   n=61 med=1 p90=3 max=3
+         CommerceChanges/iCommerce[0]                                                  1   n=182 med=1 p90=2 max=5
+== HP BUILDING_HZ_CHOPPING_GROUND REG C2C_ERA_PREHISTORIC x6
+         YieldChanges/iYield[1]                                                        1   n=61 med=1 p90=3 max=3
+  NOPREC BonusYieldChanges/BonusYieldChange/YieldChanges/iYield[1]                     1   NO same-era/class precedent; class-wide n=26; nearest: ANC:1(BURIAL_TRADITION_MUMM), IND:1(FACTORY_AUTOMOBILES), IND:1(CANNERY), IND:1(FUNERARY_SERVICES), ATO:1(FACTORY_AIRCRAFT), ATO:1(ELECTRONIC_WASTE_RECY)
+== HP BUILDING_HZ_AWL_MAKERS_HEARTH REG C2C_ERA_PREHISTORIC x6
+         CommerceChanges/iCommerce[2]                                                  1   n=106 med=1 p90=3 max=10
+         Properties/Property/iPropertyValue{PROPERTY_FLAMMABILITY}                     1   n=12 med=2 p90=5 max=5
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        1   n=67 med=1 p90=2 max=4
+== HP BUILDING_HZ_SPEAR_HARDENING_PIT REG C2C_ERA_PREHISTORIC x7
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                1   n=21 med=1 p90=3 max=4
+         Properties/Property/iPropertyValue{PROPERTY_FLAMMABILITY}                     1   n=12 med=2 p90=5 max=5
+== HP BUILDING_HZ_HAFTING_BENCH REG C2C_ERA_PREHISTORIC x9
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=20 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=20 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=20 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=20 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=20 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=20 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=20 med=10 p90=10 max=10
+== HP BUILDING_HZ_RAFT_LANDING REG C2C_ERA_PREHISTORIC x10
+         bWater                                                                        1   n=20 med=1 p90=1 max=1
+         bRiver                                                                        1   n=19 med=1 p90=1 max=1
+         YieldChanges/iYield[0]                                                        1   n=130 med=1 p90=2 max=5
+         DomainProductionModifiers/DomainProductionModifier/iProductionModifier       10   n=1 med=10 p90=10 max=10
+== HP BUILDING_HZ_NIGHT_WATCH_FIRE REG C2C_ERA_PREHISTORIC x14
+         CommerceChanges/iCommerce[0]                                                 -1   n=182 med=1 p90=2 max=5
+         iInvestigation                                                                5   n=2 med=10 p90=5 max=10
+         Properties/Property/iPropertyValue{PROPERTY_FLAMMABILITY}                     2   n=12 med=2 p90=5 max=5
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_CRIME}           -5   n=18 med=3 p90=5 max=10
+== HR BUILDING_HZ_WEATHER_GLASS_STATION REG C2C_ERA_RENAISSANCE x53
+         bWater                                                                        1   n=9 med=1 p90=1 max=1
+         YieldChanges/iYield[0]                                                        1   n=4 med=3 p90=3 max=20
+         CommerceChanges/iCommerce[1]                                                  3   n=38 med=2 p90=5 max=160
+== HR BUILDING_HZ_BALLOON_FIELD REG C2C_ERA_RENAISSANCE x59
+         iHappiness                                                                    1   n=45 med=1 p90=2 max=14
+         iLineOfSight                                                                  1   n=1 med=2 p90=2 max=2
+== HR BUILDING_HZ_GUTENBERGS_PRESS WW C2C_ERA_RENAISSANCE x51
+         CommerceChanges/iCommerce[2]                                                  4   n=94 med=1 p90=6 max=14
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=22 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       10   n=15 med=25 p90=30 max=30
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          2   n=28 med=6 p90=8 max=10
+== HR BUILDING_HZ_ACCADEMIA_DEL_CIMENTO WW C2C_ERA_RENAISSANCE x53
+         CommerceChanges/iCommerce[0]                                                -10   n=13 med=10 p90=100 max=100
+         CommerceChanges/iCommerce[1]                                                  8   n=7 med=10 p90=20 max=25
+         CommerceChanges/iCommerce[2]                                                  2   n=94 med=1 p90=6 max=14
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        1   n=3 med=3 p90=3 max=3
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        2   n=3 med=3 p90=3 max=3
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=28 med=1 p90=3 max=3
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       10   n=15 med=25 p90=30 max=30
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          2   n=28 med=6 p90=8 max=10
+== HR BUILDING_HZ_MONTGOLFIER_WORKSHOP WW C2C_ERA_RENAISSANCE x59
+         iHappiness                                                                    1   n=9 med=1 p90=2 max=3
+         CommerceChanges/iCommerce[2]                                                  4   n=94 med=1 p90=6 max=14
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=22 med=1000 p90=1000 max=1000
+         iGlobalHappiness                                                              1   n=1 med=1 p90=1 max=1
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         DomainFreeExperiences/DomainFreeExperience/iExperience                        2   n=7 med=4 p90=6 max=6
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          5   n=28 med=6 p90=8 max=10
+== HR BUILDING_HZ_VAN_EYCKS_STUDIO WW C2C_ERA_RENAISSANCE x51
+         CommerceModifiers/iCommerce[2]                                               15   n=5 med=5 p90=10 max=25
+         CommerceChanges/iCommerce[0]                                                  2   n=13 med=10 p90=100 max=100
+         CommerceChanges/iCommerce[2]                                                  5   n=94 med=1 p90=6 max=14
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=22 med=1000 p90=1000 max=1000
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 1   n=10 med=1 p90=1 max=2
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          4   n=28 med=6 p90=8 max=10
+== HR BUILDING_HZ_MINT_OF_POTOSI WW C2C_ERA_RENAISSANCE x52
+         CommerceChanges/iCommerce[0]                                                 10   n=13 med=10 p90=100 max=100
+         BonusCommercePercentChanges/BonusCommercePercentChange/CommercePercents/iCommercePercent[0]      200   n=2 med=100 p90=100 max=100
+         BonusCommercePercentChanges/BonusCommercePercentChange/CommercePercents/iCommercePercent[0]      200   n=2 med=100 p90=100 max=100
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=28 med=1 p90=3 max=3
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+  NOPREC PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_CRIME}            5   NO same-era/class precedent; class-wide n=16; nearest: IND:-75(ALCATRAZ), IND:-100(221B_BAKER_STREET), MED:-10(EU_HARVARD_UNIVERSITY), MED:-10(EU_UNIVERSITY_OF_BOLO), MED:-10(EU_UNIVERSITY_OF_SALA), ATO:10(CIRCUS_CIRCUS_CASINO)
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=28 med=6 p90=8 max=10
+== HR BUILDING_HZ_ROYAL_SOCIETY WW C2C_ERA_RENAISSANCE x54
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       3   n=13 med=4 p90=4 max=4
+         CommerceChanges/iCommerce[1]                                                  6   n=7 med=10 p90=20 max=25
+         CommerceChanges/iCommerce[2]                                                  2   n=94 med=1 p90=6 max=14
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 1   n=10 med=1 p90=1 max=2
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         iGreatPeopleRateModifier                                                     20   n=2 med=15 p90=10 max=15
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       15   n=15 med=25 p90=30 max=30
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          2   n=28 med=6 p90=8 max=10
+== HR BUILDING_HZ_ENCYCLOPEDIE WW C2C_ERA_RENAISSANCE x56
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       4   n=13 med=4 p90=4 max=4
+         CommerceChanges/iCommerce[2]                                                  4   n=94 med=1 p90=6 max=14
+  NOPREC GlobalCommerceModifiers/iCommerce[1]                                          5   NO same-era/class precedent; class-wide n=6; nearest: MED:1(THE_BRIHADEESWARAR_TE), MED:5(PORCELAIN_TOWER), CLA:5(CONFUCIAN_SCHOOL), ATO:5(SILICON_VALLEY), ANC:2(LIBRARY_OF_NINEVEH), ANC:5(TEMPLE_OF_TOTH)
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       20   n=15 med=25 p90=30 max=30
+== HR BUILDING_HZ_MANILA_GALLEON WW C2C_ERA_RENAISSANCE x54
+         bWater                                                                        1   n=41 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[0]                                                  4   n=13 med=10 p90=100 max=100
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         iTradeRoutes                                                                  2   n=1 med=2 p90=2 max=2
+         iForeignTradeRouteModifier                                                   50   n=2 med=100 p90=50 max=100
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+== HR BUILDING_HZ_AMSTERDAM_BOURSE WW C2C_ERA_RENAISSANCE x54
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       3   n=13 med=4 p90=4 max=4
+         CommerceModifiers/iCommerce[0]                                               15   n=1 med=25 p90=25 max=25
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=28 med=1 p90=3 max=3
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+  NOPREC PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_CRIME}            5   NO same-era/class precedent; class-wide n=16; nearest: IND:-75(ALCATRAZ), IND:-100(221B_BAKER_STREET), MED:-10(EU_HARVARD_UNIVERSITY), MED:-10(EU_UNIVERSITY_OF_BOLO), MED:-10(EU_UNIVERSITY_OF_SALA), ATO:10(CIRCUS_CIRCUS_CASINO)
+== HR BUILDING_HZ_TURTLE_SHIP_YARDS WW C2C_ERA_RENAISSANCE x55
+         bWater                                                                        1   n=41 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[2]                                                  2   n=94 med=1 p90=6 max=14
+         iGreatPeopleRateChange                                                        1   n=44 med=2 p90=2 max=6
+         DomainFreeExperiences/DomainFreeExperience/iExperience                        3   n=7 med=4 p90=6 max=6
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          2   n=28 med=6 p90=8 max=10
+== HR BUILDING_HZ_LEEUWENHOEKS_MICROSCOPES WW C2C_ERA_RENAISSANCE x56
+         CommerceChanges/iCommerce[1]                                                  6   n=7 med=10 p90=20 max=25
+         iGlobalHealth                                                                 1   n=1 med=1 p90=1 max=1
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=28 med=1 p90=3 max=3
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=28 med=1 p90=3 max=3
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+  HIGH   PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_DISEASE}        -15   n=1 med=5 p90=5 max=5
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        5   n=15 med=25 p90=30 max=30
+== HR BUILDING_HZ_LINNAEAN_GARDEN WW C2C_ERA_RENAISSANCE x57
+  NOPREC iHealth                                                                       2   NO same-era/class precedent; class-wide n=19; nearest: IND:-5(RIVER_ROUGE_COMPLEX), ATO:1(BIRDS_NEST_STADIUM), CLA:2(FREYA_SANCTUARY), ATO:1(HUMPHREY_METRODOME), CLA:1(BARAY), CLA:1(HAMMAM)
+         CommerceModifiers/iCommerce[1]                                               10   n=4 med=10 p90=10 max=12
+         CommerceChanges/iCommerce[2]                                                  3   n=94 med=1 p90=6 max=14
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=22 med=1000 p90=1000 max=1000
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=28 med=1 p90=3 max=3
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+  NOPREC PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_AIR_POLLUTION}       -5   NO same-era/class precedent; class-wide n=14; nearest: IND:15(RIVER_ROUGE_COMPLEX), ATO:10(WILLOW_RUN), INF:-50(ARCOSANTI), ANC:5(THE_GREAT_LIGHTHOUSE), ANC:-5(THE_HANGING_GARDENS), INF:-20(MASDAR_CITY)
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       10   n=15 med=25 p90=30 max=30
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=28 med=6 p90=8 max=10
+== HR BUILDING_HZ_KEW_GARDENS WW C2C_ERA_RENAISSANCE x58
+  NOPREC iHealth                                                                       3   NO same-era/class precedent; class-wide n=19; nearest: IND:-5(RIVER_ROUGE_COMPLEX), ATO:1(BIRDS_NEST_STADIUM), CLA:2(FREYA_SANCTUARY), ATO:1(HUMPHREY_METRODOME), CLA:1(BARAY), CLA:1(HAMMAM)
+  NOPREC YieldChanges/iYield[0]                                                        3   NO same-era/class precedent; class-wide n=65; nearest: CLA:4(GREAT_ZIMBABWE), CLA:2(BARAY), INF:4(BIOSPHERE_2), NAN:5(BIONIC_TOWER), PRE:-2(GRAND_EARTH_FESTIVAL), PRE:-2(GRAND_FIRE_FESTIVAL)
+         CommerceChanges/iCommerce[1]                                                  2   n=7 med=10 p90=20 max=25
+         CommerceChanges/iCommerce[2]                                                  4   n=94 med=1 p90=6 max=14
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=22 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+  NOPREC PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_AIR_POLLUTION}       -5   NO same-era/class precedent; class-wide n=14; nearest: IND:15(RIVER_ROUGE_COMPLEX), ATO:10(WILLOW_RUN), INF:-50(ARCOSANTI), ANC:5(THE_GREAT_LIGHTHOUSE), ANC:-5(THE_HANGING_GARDENS), INF:-20(MASDAR_CITY)
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          8   n=28 med=6 p90=8 max=10
+== HR BUILDING_HZ_PORTSMOUTH_BLOCK_MILLS WW C2C_ERA_RENAISSANCE x59
+         bWater                                                                        1   n=41 med=1 p90=1 max=1
+  NOPREC YieldModifiers/iYield[1]                                                     20   NO same-era/class precedent; class-wide n=7; nearest: MED:20(BIG_BEN), MED:25(KINGS_CRUSADE), IND:40(RIVER_ROUGE_COMPLEX), CLA:25(WANG_ZHENS_WORKSHOP), ATO:25(WILLOW_RUN), CLA:10(ASTROLOGICAL_INFLUENC)
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=28 med=1 p90=3 max=3
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         DomainProductionModifiers/DomainProductionModifier/iProductionModifier       10   n=1 med=10 p90=10 max=10
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+  NOPREC PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_AIR_POLLUTION}        5   NO same-era/class precedent; class-wide n=14; nearest: IND:15(RIVER_ROUGE_COMPLEX), ATO:10(WILLOW_RUN), INF:-50(ARCOSANTI), ANC:5(THE_GREAT_LIGHTHOUSE), ANC:-5(THE_HANGING_GARDENS), INF:-20(MASDAR_CITY)
+== HR BUILDING_HZ_URANIBORG WW C2C_ERA_RENAISSANCE x52
+         bWater                                                                        1   n=41 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[0]                                                -20   n=13 med=10 p90=100 max=100
+         CommerceChanges/iCommerce[1]                                                  8   n=7 med=10 p90=20 max=25
+         CommerceChanges/iCommerce[2]                                                  3   n=94 med=1 p90=6 max=14
+  NOPREC TechCommerceChanges/TechCommerceChange/CommercePercents/iCommercePercent[1]      300   NO same-era/class precedent; class-wide n=25; nearest: IND:700(METRIC_SYSTEM), IND:600(METRIC_SYSTEM), ATO:800(AMUNDSEN_SCOTT_SOUTH_), ATO:800(AMUNDSEN_SCOTT_SOUTH_), ATO:700(BELL_LABS), ATO:700(BELL_LABS)
+  NOPREC TechCommerceChanges/TechCommerceChange/CommercePercents/iCommercePercent[1]      300   NO same-era/class precedent; class-wide n=25; nearest: IND:700(METRIC_SYSTEM), IND:600(METRIC_SYSTEM), ATO:800(AMUNDSEN_SCOTT_SOUTH_), ATO:800(AMUNDSEN_SCOTT_SOUTH_), ATO:700(BELL_LABS), ATO:700(BELL_LABS)
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 1   n=10 med=1 p90=1 max=2
+         iGreatPeopleRateChange                                                        2   n=44 med=2 p90=2 max=6
+         bTeamShare                                                                    1   n=13 med=1 p90=1 max=1
+         bNukeImmune                                                                   1   n=77 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       10   n=15 med=25 p90=30 max=30
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          2   n=28 med=6 p90=8 max=10
+== HT BUILDING_HZ_SEAPLANE_BASE REG C2C_ERA_ATOMIC x73
+         bWater                                                                        1   n=12 med=1 p90=1 max=1
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=26 med=10 p90=10 max=10
+         iDCMAirbombMission                                                            2   n=44 med=2 p90=3 max=3
+         iAirUnitCapacity                                                              2   n=3 med=5 p90=5 max=6
+         iPower                                                                        2   n=38 med=4 p90=15 max=30
+== HT BUILDING_HZ_AIRSHIP_MOORING_MAST REG C2C_ERA_ATOMIC x73
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=26 med=10 p90=10 max=10
+         iTradeRouteModifier                                                           5   n=9 med=8 p90=14 max=20
+== HT BUILDING_HZ_SUBMARINE_PEN REG C2C_ERA_ATOMIC x74
+         bWater                                                                        1   n=12 med=1 p90=1 max=1
+         UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                2   n=40 med=2 p90=4 max=6
+         iDCMAirbombMission                                                            3   n=44 med=2 p90=3 max=3
+         iAirModifier                                                                -10   n=6 med=25 p90=25 max=30
+         iPower                                                                        4   n=38 med=4 p90=15 max=30
+== HT BUILDING_HZ_HYDROPHONE_STATION REG C2C_ERA_ATOMIC x76
+         bWater                                                                        1   n=12 med=1 p90=1 max=1
+         bPrereqPower                                                                  1   n=97 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[0]                                                 -2   n=209 med=3 p90=15 max=100
+         CommerceChanges/iCommerce[3]                                                  3   n=14 med=2 p90=6 max=8
+         iDCMAirbombMission                                                            2   n=44 med=2 p90=3 max=3
+         iEspionageDefense                                                             4   n=6 med=4 p90=4 max=6
+         iPower                                                                        2   n=38 med=4 p90=15 max=30
+== HT BUILDING_HZ_TABULATING_BUREAU REG C2C_ERA_ATOMIC x76
+         bPrereqPower                                                                  1   n=97 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[1]                                                  2   n=37 med=5 p90=10 max=20
+  HIGH   iMaintenanceModifier                                                         -5   n=2 med=5 p90=1 max=5
+== HT BUILDING_HZ_ZEPPELIN_WORKS WW C2C_ERA_ATOMIC x73
+         bWater                                                                        1   n=2 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[2]                                                  4   n=53 med=8 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=22 med=1000 p90=1000 max=1000
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=28 med=2 p90=2 max=3
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         iTradeRoutes                                                                  1   n=1 med=3 p90=3 max=3
+         iTradeRouteModifier                                                          25   n=3 med=50 p90=50 max=50
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+         Properties/Property/iPropertyValue{PROPERTY_FLAMMABILITY}                    20   n=2 med=25 p90=20 max=25
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          6   n=42 med=8 p90=10 max=15
+== HT BUILDING_HZ_CRADLE_OF_NAVAL_AVIATION WW C2C_ERA_ATOMIC x73
+         bWater                                                                        1   n=2 med=1 p90=1 max=1
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+         DomainFreeExperiences/DomainFreeExperience/iExperience                        2   n=2 med=6 p90=4 max=6
+         DomainFreeExperiences/DomainFreeExperience/iExperience                        3   n=2 med=6 p90=4 max=6
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         iPower                                                                        8   n=9 med=4 p90=8 max=8
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       10   n=5 med=15 p90=25 max=25
+== HT BUILDING_HZ_KEROMAN_SUBMARINE_BASE WW C2C_ERA_ATOMIC x74
+         bWater                                                                        1   n=2 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[2]                                                  2   n=53 med=8 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=22 med=1000 p90=1000 max=1000
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+  NOPREC UnitCombatFreeExperiences/UnitCombatFreeExperience/iExperience                4   NO same-era/class precedent; class-wide n=31; nearest: REN:3(FEITORIA), REN:4(EU_JAGIELLONIAN_UNIVE), REN:4(EU_SORBONNE_UNIVERSIT), REN:4(EU_UNIVERSITY_OF_BASE), MED:4(EU_MONTPELLIER_UNIVER), MED:4(EU_OXFORD_UNIVERSITY)
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+  NOPREC HealUnitCombatTypes/HealUnitCombatType/iHeal                                 10   NO same-era/class precedent; class-wide n=7; nearest: IND:10(PEARL_HARBOR), IND:10(PEARL_HARBOR), IND:10(SCAPA_FLOW), IND:10(SCAPA_FLOW), TRA:10(NANITE_DEFUSER), CLA:5(ARCHIMEDES_WORKSHOP)
+  NOPREC iAirModifier                                                                -25   NO same-era/class precedent; class-wide n=1; nearest: IND:-25(SCAPA_FLOW)
+         iPower                                                                        8   n=9 med=4 p90=8 max=8
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          2   n=42 med=8 p90=10 max=15
+== HT BUILDING_HZ_SOSUS_NETWORK WW C2C_ERA_ATOMIC x76
+         bWater                                                                        1   n=2 med=1 p90=1 max=1
+         bPrereqPower                                                                  1   n=26 med=1 p90=1 max=1
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       3   n=9 med=1 p90=4 max=6
+         CommerceChanges/iCommerce[3]                                                 12   n=4 med=25 p90=25 max=25
+  NOPREC GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[3]        3   NO same-era/class precedent; class-wide n=2; nearest: IND:2(ORIENT_EXPRESS), IND:2(ORIENT_EXPRESS)
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+         iPower                                                                        6   n=9 med=4 p90=8 max=8
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+== HT BUILDING_HZ_BLETCHLEY_PARK WW C2C_ERA_ATOMIC x76
+         bPrereqPower                                                                  1   n=26 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[0]                                                -10   n=15 med=10 p90=20 max=50
+         CommerceChanges/iCommerce[1]                                                  8   n=20 med=18 p90=25 max=25
+         CommerceChanges/iCommerce[3]                                                 15   n=4 med=25 p90=25 max=25
+  NOPREC CommerceModifiers/iCommerce[3]                                               25   NO same-era/class precedent; class-wide n=11; nearest: IND:100(ALCATRAZ), IND:15(221B_BAKER_STREET), NAN:25(ZURICH_ORBITAL), MED:25(ALAMUT), MED:50(HOLY_SEE_LIBRARY), MED:5(EU_HARVARD_UNIVERSITY)
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 1   n=18 med=1 p90=2 max=3
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 1   n=18 med=1 p90=2 max=3
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          4   n=42 med=8 p90=10 max=15
+== HT BUILDING_HZ_KITTY_HAWK WW C2C_ERA_ATOMIC x72
+         CommerceChanges/iCommerce[1]                                                 10   n=20 med=18 p90=25 max=25
+         CommerceChanges/iCommerce[2]                                                  4   n=53 med=8 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=22 med=1000 p90=1000 max=1000
+         TechCommerceChanges/TechCommerceChange/CommercePercents/iCommercePercent[1]      700   n=21 med=800 p90=800 max=1000
+         TechCommerceChanges/TechCommerceChange/CommercePercents/iCommercePercent[1]      700   n=21 med=800 p90=800 max=1000
+         TechCommerceChanges/TechCommerceChange/CommercePercents/iCommercePercent[1]      700   n=21 med=800 p90=800 max=1000
+         TechCommerceChanges/TechCommerceChange/CommercePercents/iCommercePercent[1]      700   n=21 med=800 p90=800 max=1000
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 2   n=18 med=1 p90=2 max=3
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          6   n=42 med=8 p90=10 max=15
+== HT BUILDING_HZ_MOUNT_WILSON WW C2C_ERA_ATOMIC x74
+         CommerceChanges/iCommerce[0]                                                -10   n=15 med=10 p90=20 max=50
+         CommerceChanges/iCommerce[1]                                                 16   n=20 med=18 p90=25 max=25
+         CommerceChanges/iCommerce[2]                                                  3   n=53 med=8 p90=10 max=15
+         CommerceChangeDoubleTimes/iCommerce[2]                                     1000   n=22 med=1000 p90=1000 max=1000
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[1]        2   n=6 med=5 p90=10 max=10
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=28 med=2 p90=2 max=3
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}       10   n=5 med=15 p90=25 max=25
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=42 med=8 p90=10 max=15
+== HT BUILDING_HZ_BRETTON_WOODS WW C2C_ERA_ATOMIC x75
+         PrereqAmountBuildings/PrereqBuilding/iNumBuildingNeeded                       4   n=9 med=1 p90=4 max=6
+         CommerceChanges/iCommerce[0]                                                  8   n=15 med=10 p90=20 max=50
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=28 med=2 p90=2 max=3
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+  NOPREC iGlobalTradeRoutes                                                            1   NO same-era/class precedent; class-wide n=8; nearest: NAN:2(FB10_SKYHOOK_TERMINUS), NAN:3(GLOBAL_STOCK_EXCHANGE), TRA:2(FB10_CLARKE_ORBITAL_R), TRA:2(FB10_INTERPLANETARY_C), MED:1(SULTAN_QABOOS_GRAND_M), CLA:1(BEHISTUN_INSCRIPTION)
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+== HT BUILDING_HZ_HABER_BOSCH_WORKS WW C2C_ERA_ATOMIC x75
+         bPrereqPower                                                                  1   n=26 med=1 p90=1 max=1
+         iHealth                                                                      -2   n=5 med=1 p90=1 max=3
+  NOPREC GlobalYieldModifiers/iYield[0]                                                5   NO same-era/class precedent; class-wide n=0; nearest: 
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+         Properties/Property/iPropertyValue{PROPERTY_FLAMMABILITY}                    15   n=2 med=25 p90=20 max=25
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_AIR_POLLUTION}       10   n=1 med=10 p90=10 max=10
+  NOPREC PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_WATER_POLLUTION}       15   NO same-era/class precedent; class-wide n=6; nearest: INF:-50(GARDENS_BY_THE_BAY), NAN:-50(FUTURE_VENICE), TRA:-50(LEAN_LINEAR_CITY), GAL:-50(TERRAFORMED_LUNA), GAL:-20(EDEN), GAL:-50(ATLANTIS)
+== HT BUILDING_HZ_CHAIN_HOME WW C2C_ERA_ATOMIC x77
+         bWater                                                                        1   n=2 med=1 p90=1 max=1
+         bPrereqPower                                                                  1   n=26 med=1 p90=1 max=1
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+         iPower                                                                        8   n=9 med=4 p90=8 max=8
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+== HT BUILDING_HZ_ARECIBO WW C2C_ERA_ATOMIC x79
+         bPrereqPower                                                                  1   n=26 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[1]                                                 12   n=20 med=18 p90=25 max=25
+         TechCommerceChanges/TechCommerceChange/CommercePercents/iCommercePercent[1]      800   n=21 med=800 p90=800 max=1000
+         TechCommerceChanges/TechCommerceChange/CommercePercents/iCommercePercent[1]      800   n=21 med=800 p90=800 max=1000
+         TechCommerceChanges/TechCommerceChange/CommercePercents/iCommercePercent[1]      800   n=21 med=800 p90=800 max=1000
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=28 med=2 p90=2 max=3
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        8   n=5 med=15 p90=25 max=25
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          3   n=42 med=8 p90=10 max=15
+== HT BUILDING_HZ_VEHICLE_ASSEMBLY_BUILDING WW C2C_ERA_ATOMIC x84
+         bPrereqPower                                                                  1   n=26 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[1]                                                  6   n=20 med=18 p90=25 max=25
+         CommerceChanges/iCommerce[2]                                                  4   n=53 med=8 p90=10 max=15
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             3   n=28 med=2 p90=2 max=3
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         UnitProductionModifiers/UnitProductionModifier/iProductionModifier           10   n=1 med=10 p90=10 max=10
+         iSpaceProductionModifier                                                     25   n=1 med=50 p90=50 max=50
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          6   n=42 med=8 p90=10 max=15
+== HT BUILDING_HZ_HOMEBREW_COMPUTER_CLUB WW C2C_ERA_ATOMIC x81
+         bPrereqPower                                                                  1   n=26 med=1 p90=1 max=1
+         CommerceChanges/iCommerce[0]                                                  5   n=15 med=10 p90=20 max=50
+         CommerceChanges/iCommerce[1]                                                 10   n=20 med=18 p90=25 max=25
+         FreeSpecialistCounts/FreeSpecialistCount/iFreeSpecialistCount                 1   n=18 med=1 p90=2 max=3
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+         ExtraFreeBonuses/ExtraFreeBonus/iNumFreeBonuses                               1   n=5 med=1 p90=1 max=6
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_EDUCATION}        5   n=5 med=15 p90=25 max=25
+== HT BUILDING_HZ_GUIDE_MICHELIN WW C2C_ERA_ATOMIC x80
+         CommerceChanges/iCommerce[2]                                                  6   n=53 med=8 p90=10 max=15
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[0]        2   n=20 med=2 p90=5 max=6
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[0]        2   n=20 med=2 p90=5 max=6
+         GlobalBuildingExtraCommerces/BuildingExtraCommerce/CommerceChanges/iCommerce[0]        2   n=20 med=2 p90=5 max=6
+         BuildingHappinessChanges/BuildingHappinessChange/iHappinessChange             1   n=17 med=1 p90=2 max=2
+         BuildingHappinessChanges/BuildingHappinessChange/iHappinessChange             1   n=17 med=1 p90=2 max=2
+         iGreatPeopleRateChange                                                        2   n=64 med=2 p90=2 max=6
+         bNukeImmune                                                                   1   n=43 med=1 p90=1 max=1
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}          8   n=42 med=8 p90=10 max=15
+== IG BUILDING_HZ_URANIAN_METHANOTROPH_VATS REG C2C_ERA_NANOTECH x109
+         iHealth                                                                       2   n=122 med=1 p90=5 max=45
+         YieldChanges/iYield[0]                                                       18   n=56 med=5 p90=36 max=175
+== IG BUILDING_HZ_RECONNECTION_OBSERVATORY REG C2C_ERA_TRANSHUMAN x112
+         CommerceChanges/iCommerce[1]                                                 30   n=112 med=20 p90=250 max=1600
+         CommerceModifiers/iCommerce[1]                                               15   n=9 med=15 p90=20 max=25
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=38 med=1 p90=3 max=15
+== IG BUILDING_HZ_TROPOPAUSE_SUPERCONDUCTOR_LOOP REG C2C_ERA_TRANSHUMAN x118
+         iMaintenanceModifier                                                        -20   n=24 med=10 p90=20 max=25
+         CommerceChanges/iCommerce[0]                                                 15   n=197 med=20 p90=200 max=2000
+         CommerceChanges/iCommerce[1]                                                 20   n=112 med=20 p90=250 max=1600
+== IG BUILDING_HZ_RING_SHEPHERD_STATION REG C2C_ERA_TRANSHUMAN x119
+         iHealth                                                                       2   n=105 med=2 p90=4 max=73
+         YieldChanges/iYield[1]                                                       25   n=122 med=25 p90=100 max=300
+         CommerceChanges/iCommerce[0]                                                 15   n=197 med=20 p90=200 max=2000
+== IG BUILDING_HZ_URANIAN_DEUTERIUM_TOWER REG C2C_ERA_GALACTIC x126
+         iTradeRoutes                                                                  1   n=11 med=3 p90=3 max=5
+         CommerceChanges/iCommerce[0]                                                 40   n=201 med=20 p90=200 max=1200
+         CommerceModifiers/iCommerce[0]                                               15   n=3 med=10 p90=10 max=25
+== IG BUILDING_HZ_OBERON_CRATER_DEPOT REG C2C_ERA_NANOTECH x109
+         iMaintenanceModifier                                                        -10   n=10 med=15 p90=20 max=20
+         iTradeRoutes                                                                  1   n=25 med=1 p90=2 max=5
+         YieldChanges/iYield[1]                                                       12   n=121 med=10 p90=50 max=250
+         CommerceChanges/iCommerce[0]                                                 20   n=279 med=10 p90=200 max=1000
+== IG BUILDING_HZ_UMBRIEL_CARBON_WORKS REG C2C_ERA_TRANSHUMAN x115
+         YieldChanges/iYield[1]                                                       30   n=122 med=25 p90=100 max=300
+         YieldModifiers/iYield[1]                                                     10   n=23 med=40 p90=200 max=200
+         CommerceChanges/iCommerce[0]                                                 15   n=197 med=20 p90=200 max=2000
+         ExtraFreeBonuses/ExtraFreeBonus/iNumFreeBonuses                               1   n=75 med=1 p90=1 max=1
+== IG BUILDING_HZ_MESSINA_CHASMATA_REDOUBT REG C2C_ERA_TRANSHUMAN x117
+         iNukeModifier                                                               -25   n=4 med=50 p90=50 max=50
+         iDefense                                                                     35   n=19 med=40 p90=200 max=400
+         iBombardDefense                                                              30   n=12 med=35 p90=50 max=50
+== IG BUILDING_HZ_ARIEL_CHASMA_CANOPY REG C2C_ERA_GALACTIC x124
+         iHealth                                                                       3   n=44 med=3 p90=6 max=20
+         iHappiness                                                                    3   n=54 med=2 p90=5 max=20
+         YieldChanges/iYield[0]                                                       15   n=79 med=7 p90=20 max=25
+         CommerceChanges/iCommerce[2]                                                 15   n=63 med=15 p90=50 max=1000
+== IG BUILDING_HZ_MIRANDA_CORONA_INSTITUTE REG C2C_ERA_GALACTIC x124
+         iGreatPeopleRateChange                                                        2   n=3 med=3 p90=3 max=3
+         CommerceChanges/iCommerce[1]                                                 50   n=92 med=30 p90=250 max=3000
+         CommerceModifiers/iCommerce[1]                                               15   n=6 med=25 p90=25 max=50
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=15 med=2 p90=4 max=4
+== IG BUILDING_HZ_WINTER_SOLETTA NW C2C_ERA_TRANSHUMAN x115
+         bNeverCapture                                                                 1   n=35 med=1 p90=1 max=1
+         iGlobalHealth                                                                 1   n=1 med=2 p90=2 max=2
+         iHealth                                                                       3   n=2 med=5 p90=3 max=5
+         iHappiness                                                                    3   n=9 med=4 p90=4 max=4
+  HIGH   YieldChanges/iYield[0]                                                       20   n=2 med=10 p90=5 max=10
+         CommerceChanges/iCommerce[2]                                                 20   n=9 med=10 p90=15 max=25
+== IG BUILDING_HZ_GLOBE_OF_MIRANDA WW C2C_ERA_GALACTIC x127
+         iGreatPeopleRateChange                                                        4   n=4 med=2 p90=2 max=2
+         iGlobalHappiness                                                              2   n=1 med=4 p90=4 max=4
+         CommerceChanges/iCommerce[2]                                                 60   n=18 med=40 p90=100 max=100
+  NOPREC CommerceModifiers/iCommerce[2]                                               20   NO same-era/class precedent; class-wide n=28; nearest: INF:25(TOKYO_SKY_TREE), ATO:12(CANNES_FILM_FESTIVAL), ATO:6(NATIONAL_NIGHT_OF_HOC), ATO:10(ROCK_N_ROLL), ATO:12(TOKYO_TOWER), ATO:10(X_GAMES)
+  NOPREC SpecialistCounts/SpecialistCount/iSpecialistCount                             2   NO same-era/class precedent; class-wide n=140; nearest: TRA:2(FB10_FREE_FALL_OLYMPI), TRA:2(FB10_SOLAR_POLAR_SENT), TRA:3(MISSION_TO_EARTHS_COR), INF:1(GARDENS_BY_THE_BAY), INF:2(GENOMIC_ENCYCLOPEDIA), INF:5(GREAT_FIREWALL)
+  HIGH   PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}         15   n=1 med=4 p90=4 max=4
+== IG BUILDING_HZ_SHEARWATER_GLIDER_ROOST REG C2C_ERA_NANOTECH x108
+         iMaintenanceModifier                                                        -10   n=10 med=15 p90=20 max=20
+         iTradeRoutes                                                                  1   n=25 med=1 p90=2 max=5
+         CommerceChanges/iCommerce[0]                                                 15   n=279 med=10 p90=200 max=1000
+== IG BUILDING_HZ_NEPTUNIAN_DIAMOND_WORKS REG C2C_ERA_NANOTECH x109
+         YieldChanges/iYield[1]                                                       20   n=121 med=10 p90=50 max=250
+         CommerceChanges/iCommerce[0]                                                 25   n=279 med=10 p90=200 max=1000
+         ExtraFreeBonuses/ExtraFreeBonus/iNumFreeBonuses                               1   n=138 med=1 p90=1 max=1
+== IG BUILDING_HZ_KUIPER_CHANDLERY REG C2C_ERA_TRANSHUMAN x112
+         iTradeRouteModifier                                                          15   n=5 med=15 p90=20 max=25
+         CommerceChanges/iCommerce[0]                                                 30   n=197 med=20 p90=200 max=2000
+         CommerceModifiers/iCommerce[0]                                               10   n=4 med=10 p90=10 max=15
+== IG BUILDING_HZ_DARK_VORTEX_SONDE_FLEET REG C2C_ERA_TRANSHUMAN x113
+         CommerceChanges/iCommerce[1]                                                 60   n=112 med=20 p90=250 max=1600
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=38 med=1 p90=3 max=15
+== IG BUILDING_HZ_ADAMS_ARC_CONSERVANCY REG C2C_ERA_GALACTIC x131
+         iHappiness                                                                    3   n=54 med=2 p90=5 max=20
+         CommerceChanges/iCommerce[2]                                                 35   n=63 med=15 p90=50 max=1000
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             1   n=15 med=2 p90=4 max=4
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}         15   n=7 med=5 p90=10 max=20
+== IG BUILDING_HZ_TRITON_CRYOSTASIS_VAULTS REG C2C_ERA_TRANSHUMAN x113
+         iHealth                                                                       4   n=105 med=2 p90=4 max=73
+         SpecialistCounts/SpecialistCount/iSpecialistCount                             2   n=38 med=1 p90=3 max=15
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_DISEASE}        -20   n=20 med=10 p90=50 max=350
+== IG BUILDING_HZ_PHAROS_CRATER_BEACON REG C2C_ERA_TRANSHUMAN x117
+         iTradeRoutes                                                                  1   n=13 med=1 p90=2 max=4
+         iTradeRouteModifier                                                          20   n=5 med=15 p90=20 max=25
+         iLineOfSight                                                                  1   n=5 med=2 p90=2 max=2
+         CommerceChanges/iCommerce[0]                                                 20   n=197 med=20 p90=200 max=2000
+== IG BUILDING_HZ_NEREID_PICKET_STATION REG C2C_ERA_TRANSHUMAN x119
+         iDefense                                                                     25   n=19 med=40 p90=200 max=400
+         iBombardDefense                                                              20   n=12 med=35 p90=50 max=50
+         iEspionageDefense                                                            10   n=3 med=50 p90=50 max=60
+         iLineOfSight                                                                  2   n=5 med=2 p90=2 max=2
+         CommerceChanges/iCommerce[3]                                                 15   n=20 med=10 p90=50 max=50
+== IG BUILDING_HZ_CANTALOUPE_TERRAIN_FARMS REG C2C_ERA_TRANSHUMAN x122
+         iHealth                                                                       2   n=105 med=2 p90=4 max=73
+         YieldChanges/iYield[0]                                                       25   n=88 med=5 p90=20 max=30
+== IG BUILDING_HZ_TRITON_PLUME_TERRACES REG C2C_ERA_GALACTIC x128
+         iHappiness                                                                    4   n=54 med=2 p90=5 max=20
+         CommerceChanges/iCommerce[0]                                                 15   n=201 med=20 p90=200 max=1200
+         CommerceChanges/iCommerce[2]                                                 30   n=63 med=15 p90=50 max=1000
+         PropertyManipulators/PropertySource/iAmountPerTurn{PROPERTY_TOURISM}         12   n=7 med=5 p90=10 max=20
+== IG BUILDING_HZ_LE_VERRIER_INSTITUTE NW C2C_ERA_TRANSHUMAN x114
+         bNeverCapture                                                                 1   n=35 med=1 p90=1 max=1
+         iGreatPeopleRateChange                                                        3   n=1 med=4 p90=4 max=4
+         CommerceChanges/iCommerce[1]                                                 50   n=3 med=400 p90=400 max=1000
+  NOPREC CommerceModifiers/iCommerce[1]                                               15   NO same-era/class precedent; class-wide n=11; nearest: NAN:15(FB10_HALO_ORBIT_OBSER), GAL:15(NOOSPHERE_ARCHIVE), GAL:15(FB6_TITAN_CRYOCHEMICA), NAN:25(COMPUTER_CENTER), INF:25(RESEARCH_INSTITUTE), INF:25(SUPERCOLLIDER)
+  NOPREC SpecialistCounts/SpecialistCount/iSpecialistCount                             2   NO same-era/class precedent; class-wide n=33; nearest: NAN:2(FB10_HALO_ORBIT_OBSER), GAL:2(FB6_TITAN_CRYOCHEMICA), INF:1(RESEARCH_INSTITUTE), INF:1(SUPERCOLLIDER), ATO:2(CENTERS_FOR_DISEASE_C), ATO:1(DEEP_SPACE_RESEARCH_I)
+== IG BUILDING_HZ_KUIPER_GATE WW C2C_ERA_GALACTIC x130
+  NOPREC iGlobalHealth                                                                 2   NO same-era/class precedent; class-wide n=15; nearest: TRA:3(FB10_KESSLER_RECLAMAT), TRA:1(FRIEDLANDER_SKYSHADE), NAN:-1(HUNGER_GAMES), INF:2(PROETOMIC_ENCYCLOPEDI), ATO:1(CARHENGE), IND:2(PENICILLIN)
+  NOPREC iTradeRoutes                                                                  2   NO same-era/class precedent; class-wide n=18; nearest: TRA:2(FB10_CLARKE_ORBITAL_R), TRA:1(FB10_INTERPLANETARY_C), NAN:2(FB10_SKYHOOK_TERMINUS), NAN:1(TRANSATLANTIC_TUNNEL), ATO:3(ROUTE_66), IND:1(GOLDEN_GATE_BRIDGE)
+  NOPREC iGlobalTradeRoutes                                                            1   NO same-era/class precedent; class-wide n=8; nearest: TRA:2(FB10_CLARKE_ORBITAL_R), TRA:2(FB10_INTERPLANETARY_C), NAN:2(FB10_SKYHOOK_TERMINUS), NAN:3(GLOBAL_STOCK_EXCHANGE), MED:1(SULTAN_QABOOS_GRAND_M), CLA:1(BEHISTUN_INSCRIPTION)
+  NOPREC iTradeRouteModifier                                                          25   NO same-era/class precedent; class-wide n=16; nearest: TRA:25(FB10_CLARKE_ORBITAL_R), NAN:25(STARTRAM), ATO:50(BANK_OF_CHINA_TOWER), ATO:50(EMPIRE_STATE_BUILDING), ATO:50(ROUTE_66), IND:50(GOLDEN_GATE_BRIDGE)
+         CommerceChanges/iCommerce[0]                                                 50   n=23 med=50 p90=150 max=2000
+         CommerceChanges/iCommerce[2]                                                 30   n=18 med=40 p90=100 max=100

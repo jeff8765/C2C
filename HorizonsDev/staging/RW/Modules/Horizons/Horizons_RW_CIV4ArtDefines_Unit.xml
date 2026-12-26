@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, round 11, batch RW: unit art defines. Every model, animation and shadow is a live one; new are the Type and the Button -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- Condottieri: clone of ART_DEF_UNIT_KNIGHT_ROME (model Art/Units/rome_sparth/knight/knight.nif) -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_CONDOTTIERI</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_condottieri.dds</Button>
+			<fScale>0.42</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/Units/rome_sparth/knight/knight.nif</NIF>
+			<KFM>Art/Units/scenario/companion_cavalry/companion_cavalry.kfm</KFM>
+			<SHADERNIF>Art/Units/rome_sparth/knight/knight.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/HorseShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

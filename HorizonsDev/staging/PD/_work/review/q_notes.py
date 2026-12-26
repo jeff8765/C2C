@@ -1,0 +1,23 @@
+import os, sys, re, io, contextlib
+W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, W)
+os.chdir(W)
+src = open(os.path.join(W, 'pd_check.py'), encoding='utf-8').read().replace('sys.exit(1 if FAILS else 0)', '')
+g = {'__name__': 'pd_check_exec', '__file__': os.path.join(W, 'pd_check.py')}
+buf = io.StringIO()
+with contextlib.redirect_stdout(buf):
+    exec(compile(src, 'pd_check.py', 'exec'), g)
+print('script terrains:', len(g['SCRIPT_TERR']))
+print('disc ratios:', g['ratios'])
+print('ladder bonuses:', sorted(g['ladder_bonuses']), 'solar only:', sorted(g['solar_only']))
+print('sol-only buildable:', len(g['sol_only']), 'locked:', g['locked'])
+print('earth hurry mods:', g['earth_mods'].most_common(5))
+print('jovian-only:', len(g['jov']), 'gated:', g['gated'])
+print('need_core:', g['need_core'], 'earth_only/any:', g['earth_only'], g['earth_any'])
+print('ice giant buildings:', len(g['ice']))
+print('feat users:', len(g['feat_users']))
+print('max other stellar cost:', max(g['others']))
+print('eats 50/100/200:', g['eats'](50), g['eats'](100), g['eats'](200))
+print('ratio_std: %.3f' % g['ratio_std'])
+print('gold per core:', g['gold'])
+print('fails:', len(g['FAILS']), 'ok:', g['N_OK'][0])

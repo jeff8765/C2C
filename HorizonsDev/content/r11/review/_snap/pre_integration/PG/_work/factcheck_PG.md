@@ -1,0 +1,38 @@
+# Batch PG - fact check (2026-11-28, r11-pg)
+
+Every date, number, place and name in the 24 pedias was checked against the sources in `notes_PG.md` section 4
+(web search, one or more pages each; a second source where one was found). "Corrected" = what the first draft said
+and what the text says now. "Kept cautious" = sources disagree, the text uses the safe form.
+
+| item | checked | corrected / kept cautious |
+|---|---|---|
+| Monte Alban | c. 500 BC levelling, 400 m above the valley (Wikipedia, History Hit, INAH); Danzantes c. 300 slabs; World Heritage 1987 (INAH, UNESCO); Tomb 7 / Caso 1932 (Britannica) | Danzantes: the Olmec attribution in one source is contested - the text names no carver. End date given as "decline in the centuries after AD 700" (sources: in use to c. AD 900) |
+| Newark Earthworks | Hopewell c. 100 BC - AD 500; Octagon lunar alignment, Hively and Horn 1982 (Ohio History Connection); leased to a country club since 1910 (Art and Object); inscribed 19 September 2023, eight sites, Ohio's first (NPS, DOI) | Great Circle diameter left out (sources give 1,054 to 1,490 ft for different circles); "physicists" -> "scholars" |
+| Puquios of Nasca | Cantalloc; dozens still working (36 or 43 by source); dating disputed, c. AD 500 (Wikipedia, Explorersweb); 2016 wind study (Lasaponara) | count -> "dozens"; date stated as disputed |
+| Nan Madol | ~92 islets (Wikipedia, Met: "more than ninety"); megalithic building 1180-1200; Saudeleur to c. 1628, Isokelekel; World Heritage July 2016 | "nearly a hundred islets"; the danger-list status left out (not confirmed by the search) |
+| Pueblo Bonito | great houses begun mid to late 800s (NPS); D-shaped, 4-5 storeys, 600+ rooms, ~40 kivas, two plazas (NPS); roads up to 30 ft (NPS); cacao 2009, 1,900 km; macaws (Wikipedia) | "850-1150" -> "began in the later 800s ... enlarged over some three centuries"; Great North Road not named |
+| Chan Chan | largest earthen city of pre-Columbian America (UNESCO wording); inscribed 1986; Inca conquest c. 1470 (Topa Inca); c. 850 foundation | "largest city" -> "largest city of earthen architecture"; "from the ninth century"; nine or ten ciudadelas -> no number |
+| Guarani missions | 30 missions, 141,182 people in 1732 (Wikipedia); 1767 expulsion; Mborore 11 March 1641 Guarani victory; World Heritage (UNESCO 275) | the printing press of the missions left out (not confirmed); 1609 start (San Ignacio Guazu) kept - Wikipedia's reduction article |
+| Erie Canal | 4 July 1817 at Rome; 26 October 1825 (one source 25th); 363 miles, 40 ft x 4 ft, 83 locks; cost about 7.1 million dollars | freight: sources give 4-10 dollars after against 90-100 before -> "about 100 ... about ten" (Britannica / Spokesman figure) |
+| Citadelle Laferriere | 1805-1820 (one source: begun 1804 by Dessalines); Henri Christophe, king 1811; Bonnet a l'Eveque 910-979 m; tens of thousands of workers; cannonballs (Art Newspaper 2026); National History Park 1982 | "20,000 workers" -> "tens of thousands"; "365 cannon" and wall heights left out; "never fired a shot" -> "never attacked" |
+| Central Andean Railway | Meiggs, Malinowski; begun 1870; Galera 4,781-4,783 m; Ticlio 1890, La Oroya 1893 (UNESCO tentative list); Oroya fever epidemic 1870/1871 among Chinese and Chilean workers (CDC, Arcadia) | tunnel / bridge counts (58-69) -> "dozens"; outbreak year -> "in the first years"; "second highest since 2006" -> "for more than a century the highest" |
+| Goldfields Water Supply Scheme | opened 24 January 1903 at Mount Charlotte; 760 mm steel pipe; eight steam pumping stations; longest freshwater pipeline when built (ASCE); O'Connor died March 1902 | length 530 km (one source) -> 560 km (ASCE / WA government: 566 km) |
+| Las Lajas | 1916-1949; first stone 1 January 1916; 1802 shrine and first bridge; minor basilica 1954; tradition of 1754, Maria Mueses de Quinones and Rosa | heights (50 m bridge / 100 m church) left out; Rosa's healing story left out (versions differ) |
+| Cathedral of Brasilia | 16 columns; cornerstone 12 September 1958; dedicated 31 May 1970; Marianne Peretti glass, 1990 | column weight (90 t, one source) left out |
+| Snowy Mountains Scheme | 17 October 1949, Adaminaby, McKell, Hudson; 16 major dams; 225 km of tunnels, pipelines, aqueducts; completed 1974; 100,000+ from 30+ countries; 121 deaths | "seven power stations" (sources: 7 or 9) -> "power stations"; "145 km of tunnels" -> "225 km of tunnels, pipelines and aqueducts" |
+| Vostok Station | founded 16 December 1957; minus 89.2 degrees Celsius (July 1983); 1998 core, four glacial cycles (Petit et al. 1999); lake reached 5 February 2012 (Nature) | core depth "3,623 m" -> "more than 3,600 metres" |
+| Rothko Chapel | de Menils; commission 1964; 14 paintings; opened February 1971 (the chapel's fact sheet); Rothko died 1970; Johnson, Barnstone, Aubry; Broken Obelisk for Martin Luther King Jr. | the "Oscar Romero Award" left out (the chapel's awards are the Rothko Chapel Awards for Commitment to Truth and Freedom, from 1981) - the text says only "honouring those who defend them" |
+| Potato Park | Pisac; Quechua communities with ANDES; area 9,200-15,000 ha by source; 1,345-1,460 varieties; 410 repatriated from the International Potato Center (FAO) | founding 1997 / 2000 / 2002 by source -> "around 2000"; area -> "more than 9,000 hectares"; "2004 agreement" -> "by an agreement" (year not confirmed) |
+| Itaipu Dam | treaty 26 April 1973 (Brasilia); reservoir filled October 1982, Guaira Falls drowned; first unit 5 May 1984 (one source 25 October 1984); 20 x 700 MW; 103 TWh in 2016 | "May 1984" kept; height 196 m from the Wikipedia article |
+| ALMA | inaugurated 13 March 2013; Chajnantor about 5,000 m; 66 dishes (50 at the inauguration); HL Tauri 2014, about 450 light-years; part of the Event Horizon Telescope (2019 image) | - |
+| Guiana Space Centre | Kourou announced March 1964; Veronique 9 April 1968; Ariane 1 on 24 December 1979 (first attempt 15 December aborted); James Webb launch 25 December 2021 | - |
+| Haudenosaunee Grand Council | the Peacemaker, Hiawatha, Tadodaho, Tree of Peace (white pine), fifty chiefs (Oneida Indian Nation); clan mothers, Jigonsaseh (NYSED unit); dating 12th-15th century; Tuscarora 18th century | the text tells the story as the Haudenosaunee tell it ("tell that") and gives the scholars' dating range; no single founding year |
+| Pu'uhonua o Honaunau | wall 965 ft (NPS; height 10-12 ft by NPS page - no height in the text); Hale o Keawe c. 1650, 23 chiefs; refuge for kapu breakers and defeated warriors; kapu ended 1819 | "about 1550" -> "more than four centuries ago"; park year left out |
+| Royal Botanical Expedition | 1783-1816; Mutis (Cadiz 1732, in New Granada from 1761, died 1808); Caldas adjunct botanist 1802, executed 1816; drawings in the Real Jardin Botanico, Madrid | plate count (sources: thousands) -> "thousands"; the move Mariquita -> Bogota kept without a year |
+| Aerial Medical Service | opened 15 May 1928 at Cloncurry; first flight 17 May, DH.50 Victory, Welch, Affleck, Julia Creek (NAA); pedal radio 1929; renamed Flying Doctor Service 1942, Royal 1955 (RFDS pages); Flynn on the 20-dollar note (RBA) | the airline that leased the plane is not named (a living company) |
+
+Living traditions (brief): the Haudenosaunee pedia follows the Oneida Indian Nation's own page and a curriculum
+written with Haudenosaunee educators; the Pu'uhonua pedia follows the National Park Service's interpretation, which
+was written with Hawaiian practitioners; Pueblo Bonito says only what the NPS says of Pueblo and Navajo ties; the
+Potato Park pedia follows ANDES and the FAO (the communities' own partners). No text claims a religious event as
+fact: Las Lajas is "by tradition".

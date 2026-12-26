@@ -1,0 +1,7 @@
+GC.getGame().setAIAutoPlay(0, 0)
+res = layTo(88)
+r = HzSunward._peek()
+say('LAY2 turn %d laid %s; st %d' % (GC.getGame().getGameTurn(), res, r['st']))
+look(ST['c'][0], ST['c'][1], 0.45)
+wait(2)
+do(autoplay, 4)

@@ -1,0 +1,267 @@
+--- 19b
++++ 20
+@@ -65,3 +65,8 @@
+ 
+-#define NUM_ALL_BUILDINGFOCUS_FLAGS				20
++// Horizons r20 P2 (NOTES_REBUILT20.md): the PROPERTY (1 << 18) and INVESTIGATION (1 << 19) flags lie
++// outside the 18 real indices; their values get indices of their own.
++#define BUILDINGFOCUSINDEX_PROPERTY			20
++#define BUILDINGFOCUSINDEX_INVESTIGATION	21
++
++#define NUM_ALL_BUILDINGFOCUS_FLAGS				22
+ 
+@@ -1647,4 +1652,38 @@
+ 
++	// Horizons r20 W2 (NOTES_REBUILT20.md): the wonder calls further down are reached only when every call
++	// before them fails, which the round-14 bench never saw; the rules of "opportunistic wonder build 3" below.
++	if (!isHuman() && iDangerValue < 3 && (!bLandWar || iWarSuccessRatio > -25)
++	&& iProductionRank <= (player.getNumCities() > 8 ? 3 : 2) && getPopulation() > 3)
++	{
++		int iHzWonderRand = 8 + GC.getGame().getSorenRandNum(player.getWonderConstructRand(), "Horizons r20 wonder rand");
++		iHzWonderRand = iHzWonderRand * (iNumCitiesInArea >= 3 ? 30 : 25) / 100;
++		if (bAggressiveAI)
++		{
++			iHzWonderRand = iHzWonderRand * 2 / 3;
++		}
++		int iHzWonderRoll = GC.getGame().getSorenRandNum(100, "Horizons r20 wonder roll");
++		if (iProductionRank == 1)
++		{
++			iHzWonderRoll /= 2;
++		}
++		if (iHzWonderRoll < iHzWonderRand)
++		{
++			int iHzWonderMaxTurns = 20 + (iHzWonderRand - iHzWonderRoll) * 2;
++			if (bLandWar)
++			{
++				iHzWonderMaxTurns /= 2;
++			}
++			if (AI_chooseBuilding(BUILDINGFOCUS_WORLDWONDER, iHzWonderMaxTurns))
++			{
++				if (gCityLogLevel >= 2) logBBAI("      City %S uses Horizons r20 wonder roll", getName().GetCString());
++				return;
++			}
++		}
++	}
++
+ 	//	Really easy production trumps everything
+-	if (AI_chooseBuilding(BUILDINGFOCUS_PRODUCTION, 2))
++	// Horizons r20 P1 (HorizonsDev\engine\NOTES_REBUILT20.md): for a computer player this call - the one that
++	// decides nearly every build - also counts the economy buckets (and lets cheap limited wonders in), still only
++	// for buildings of at most 2 turns; a human's governor keeps the production-only call.
++	if (AI_chooseBuilding(isHuman() ? BUILDINGFOCUS_PRODUCTION : (BUILDINGFOCUS_PRODUCTION | iEconomyFlags | BUILDINGFOCUS_WONDEROK), 2))
+ 	{
+@@ -4585,2 +4624,13 @@
+ 			iValueNoThreshold += valueCache->m_noThresholdSet.m_focusValues[BUILDINGFOCUSINDEX_GOLDANDMAINTENANCE];
++		}
++		// Horizons r20 P2: the loop above stops at bit 17, so these two flags counted nothing
++		if ((iFocusFlags & BUILDINGFOCUS_PROPERTY) != 0)
++		{
++			iValueThreshold += valueCache->m_thresholdSet.m_focusValues[BUILDINGFOCUSINDEX_PROPERTY];
++			iValueNoThreshold += valueCache->m_noThresholdSet.m_focusValues[BUILDINGFOCUSINDEX_PROPERTY];
++		}
++		if ((iFocusFlags & BUILDINGFOCUS_INVESTIGATION) != 0)
++		{
++			iValueThreshold += valueCache->m_thresholdSet.m_focusValues[BUILDINGFOCUSINDEX_INVESTIGATION];
++			iValueNoThreshold += valueCache->m_noThresholdSet.m_focusValues[BUILDINGFOCUSINDEX_INVESTIGATION];
+ 		}
+@@ -5977,4 +6027,4 @@
+ 							const int iOriginalCost = getHurryCost(eLoopBuilding);
+-							const int iNewCost = (iOriginalCost * (100 / (100 + iModifier)));
+-							iValue += (iOriginalCost - iNewCost) / 10;
++						const int iNewCost = iOriginalCost * 100 / (100 + iModifier); // Horizons r20 P7: was iOriginalCost * (100 / (100 + iModifier))
++						iValue += (iOriginalCost - iNewCost) / 10;
+ 						}
+@@ -5998,4 +6048,4 @@
+ 							const int iOriginalCost = getHurryCost(eLoopBuilding);
+-							const int iNewCost = (iOriginalCost * (100 / (100 + iModifier)));
+-							iValue += ((iOriginalCost - iNewCost) * iCount) / 10;
++						const int iNewCost = iOriginalCost * 100 / (100 + iModifier); // Horizons r20 P7: was iOriginalCost * (100 / (100 + iModifier))
++						iValue += ((iOriginalCost - iNewCost) * iCount) / 10;
+ 						}
+@@ -6378,2 +6428,8 @@
+ 				}
++				// Horizons r20 Y2: flat yield of a resource the city has, x8 as any flat yield; commerce is
++				// already counted in getBuildingCommerceValue
++				if (eYield != YIELD_COMMERCE)
++				{
++					iValue += kBuilding.getBonusYieldChanges(iI, eYield) * 8;
++				}
+ 			}
+@@ -6383,2 +6439,7 @@
+ 			iMod += getPowerYieldRateModifier(eYield);
++		}
++		// Horizons r20 Y1 (as CvCity::getAdditionalYieldRateModifierByBuilding): the building's own powered bonus
++		if (isPower())
++		{
++			iMod += kBuilding.getPowerYieldModifier(eYield);
+ 		}
+@@ -12681,2 +12742,7 @@
+ 		kBuilding.getProperties()->getNumProperties() > 0)
++	{
++		return true;
++	}
++	// Horizons r20 P2: a building whose only effect is investigation was never computed for the call that wants it
++	if ((iFocusFlags & BUILDINGFOCUS_INVESTIGATION) != 0 && kBuilding.getInvestigation() > 0)
+ 	{
+@@ -13257,3 +13323,4 @@
+ 
+-			if (isWorldWonder(eBuilding) && aiYieldRank[YIELD_PRODUCTION] <= 3)
++			// Horizons r20 W1 (NOTES_REBUILT20.md): national wonders scored 0 in every WORLDWONDER call
++			if ((isWorldWonder(eBuilding) || bIsLimitedWonder) && aiYieldRank[YIELD_PRODUCTION] <= 3)
+ 			{
+@@ -13563,15 +13630,18 @@
+ 
+-				if (iFocusFlags & BUILDINGFOCUS_INVESTIGATION)
+-				{
+-					iValue += kBuilding.getInvestigation() * 5;
+-				}
+-				else iValue += kBuilding.getInvestigation();
+-
+-				if (iFocusFlags & BUILDINGFOCUS_PROPERTY)
+-				{
+-					iValue += buildingPropertiesValue(kBuilding) * 10;
+-				}
+-				else
+-				{
+-					iValue += buildingPropertiesValue(kBuilding);
++				// Horizons r20 P2: the cache is filled once for all flags, so the old "x5 / x10 when the
++				// call that happens to fill the cache carries the flag" gave values that depended on call order and
++				// put them into EXPERIENCE.  Now: x5 / x10 in the flag's own threshold index, x1 in ANY (as before).
++				{
++					const int iHzInvestigation = kBuilding.getInvestigation();
++					if (iHzInvestigation != 0)
++					{
++						valuesCache->AccumulateTo(BUILDINGFOCUSINDEX_INVESTIGATION, iHzInvestigation * 5, true);
++						valuesCache->AccumulateToAny(iHzInvestigation, false);
++					}
++					const int iHzPropertyValue = buildingPropertiesValue(kBuilding);
++					if (iHzPropertyValue != 0)
++					{
++						valuesCache->AccumulateTo(BUILDINGFOCUSINDEX_PROPERTY, iHzPropertyValue * 10, true);
++						valuesCache->AccumulateToAny(iHzPropertyValue, false);
++					}
+ 				}
+@@ -13810,2 +13880,62 @@
+ 			}
++			// Horizons r20 P4 (NOTES_REBUILT20.md): maintenance modifiers were worth nothing (the MAINTENANCE
++			// bucket was never filled).  Value = the gold x 100 saved per turn, at the scale of the upkeep cost above;
++			// the city modifier of a building with its own upkeep is already in that cost.
++			{
++				const int iHzLocalMod = (kBuilding.getCommerceChange(COMMERCE_GOLD) < 0 && GC.getTREAT_NEGATIVE_GOLD_AS_MAINTENANCE()) ? 0 : kBuilding.getMaintenanceModifier();
++				const int iHzGlobalMod = kBuilding.getGlobalMaintenanceModifier();
++				const int iHzAreaMod = kBuilding.getAreaMaintenanceModifier();
++				const int iHzConnectedMod = kBuilding.getConnectedCityMaintenanceModifier();
++				const int iHzDistanceMod = kBuilding.getDistanceMaintenanceModifier();
++				const int iHzCoastalMod = kBuilding.getCoastalDistanceMaintenanceModifier();
++				const int iHzNumCitiesMod = kBuilding.getNumCitiesMaintenanceModifier();
++				int iHzSaved = 0;
++
++				if (iHzLocalMod != 0 && !isDisorder() && !isWeLoveTheKingDay())
++				{
++					const int iHzBase = calculateBaseMaintenanceTimes100();
++					const int iHzMod = getEffectiveMaintenanceModifier();
++					iHzSaved += getModifiedIntValue(iHzBase, iHzMod) - getModifiedIntValue(iHzBase, iHzMod + iHzLocalMod);
++				}
++				if (iHzGlobalMod != 0 || iHzAreaMod != 0 || iHzConnectedMod != 0 || iHzDistanceMod != 0 || iHzCoastalMod != 0 || iHzNumCitiesMod != 0)
++				{
++					foreach_(const CvCity * pHzCity, kOwner.cities())
++					{
++						if (pHzCity->isDisorder() || pHzCity->isWeLoveTheKingDay() || pHzCity->getPopulation() <= 0)
++						{
++							continue;
++						}
++						int iHzExtraMod = iHzGlobalMod;
++						if (pHzCity->area() == pArea)
++						{
++							iHzExtraMod += iHzAreaMod;
++						}
++						if (pHzCity->isConnectedToCapital() && !pHzCity->isCapital())
++						{
++							iHzExtraMod += iHzConnectedMod;
++						}
++						const int iHzMod = pHzCity->getEffectiveMaintenanceModifier();
++						const int iHzBase = pHzCity->calculateBaseMaintenanceTimes100();
++						int iHzNewBase = iHzBase;
++						if (iHzDistanceMod != 0 || iHzCoastalMod != 0)
++						{
++							iHzNewBase += pHzCity->calculateDistanceMaintenanceTimes100(iHzDistanceMod, iHzCoastalMod) - pHzCity->calculateDistanceMaintenanceTimes100();
++						}
++						if (iHzNumCitiesMod != 0)
++						{
++							iHzNewBase += pHzCity->calculateNumCitiesMaintenanceTimes100(iHzNumCitiesMod) - pHzCity->calculateNumCitiesMaintenanceTimes100();
++						}
++						iHzSaved += getModifiedIntValue(iHzBase, iHzMod) - getModifiedIntValue(iHzNewBase, iHzMod + iHzExtraMod);
++					}
++				}
++				if (iHzSaved != 0)
++				{
++					int iHzValue = iHzSaved * iGoldValueAssessmentModifier / 500;
++					if (bFinancialTrouble)
++					{
++						iHzValue *= 2;
++					}
++					valuesCache->Accumulate(BUILDINGFOCUSINDEX_GOLDANDMAINTENANCE, iHzValue);
++				}
++			}
+ 			{
+@@ -14213,4 +14343,4 @@
+ 							const int iOriginalCost = getHurryCost(eLoopBuilding);
+-							const int iNewCost = (iOriginalCost * (100 / (100 + iModifier)));
+-							iValue += (iOriginalCost - iNewCost) / 10;
++						const int iNewCost = iOriginalCost * 100 / (100 + iModifier); // Horizons r20 P7: was iOriginalCost * (100 / (100 + iModifier))
++						iValue += (iOriginalCost - iNewCost) / 10;
+ 						}
+@@ -14234,4 +14364,4 @@
+ 							const int iCount = count_if(kOwner.cities(), !CvCity::fn::hasBuilding(eLoopBuilding));
+-							const int iNewCost = (iOriginalCost * (100 / (100 + iModifier)));
+-							iValue += ((iOriginalCost - iNewCost) * iCount) / 10;
++						const int iNewCost = iOriginalCost * 100 / (100 + iModifier); // Horizons r20 P7: was iOriginalCost * (100 / (100 + iModifier))
++						iValue += ((iOriginalCost - iNewCost) * iCount) / 10;
+ 						}
+@@ -14938,9 +15068,25 @@
+ 	const CvPropertyInfo& kProperty = GC.getPropertyInfo(eProperty);
+-	const int iOperationalLow = kProperty.getOperationalRangeMin();
+-	const int iOperationalHigh = kProperty.getOperationalRangeMax();
++	const CvProperties* cityProperties = getPropertiesConst();
++	const int iCurrentValue = cityProperties->getValueByProperty(eProperty);
++
++	int iOperationalLow = kProperty.getOperationalRangeMin();
++	int iOperationalHigh = kProperty.getOperationalRangeMax();
++	// Horizons r20 P3 (NOTES_REBUILT20.md): a property with an era target level (PROPERTY_EDUCATION, operational range
++	// +-2,000,000) is normalised over a window of 8 x the target of the owner's era (at least 2,000) centred on the
++	// target, clipped to the operational range - over the whole range every education source was worth 1.
++	{
++		const int iHzEra = (int)GET_PLAYER(getOwner()).getCurrentEra();
++		const int iHzTarget = kProperty.isTargetLevelbyEraType(iHzEra) ? kProperty.getTargetLevelbyEraType(iHzEra) : kProperty.getTargetLevel();
++		if (iHzTarget > 0)
++		{
++			const int iHzWindow = std::max(2000, 8 * iHzTarget);
++			if (iHzWindow < iOperationalHigh - iOperationalLow)
++			{
++				iOperationalLow = std::max(iOperationalLow, iHzTarget - iHzWindow / 2);
++				iOperationalHigh = std::min(iOperationalHigh, iOperationalLow + iHzWindow);
++			}
++		}
++	}
+ 	const int iOperationalRange = (iOperationalHigh - iOperationalLow);
+ 	if (iOperationalRange == 0) return 0;
+-
+-	const CvProperties* cityProperties = getPropertiesConst();
+-	const int iCurrentValue = cityProperties->getValueByProperty(eProperty);
+ 	const int iWouldBeValue = iCurrentValue + iSourceValue;
+@@ -15705,3 +15851,4 @@
+ 			{
+-				foreach_(const CvCity * pLoopCity, GET_PLAYER((PlayerTypes)iI).cities())
++				// Horizons r20 P6: was GET_PLAYER((PlayerTypes)iI) with iI the yield index
++				foreach_(const CvCity * pLoopCity, kOwner.cities())
+ 				{
+@@ -15731,2 +15878,4 @@
+ 			iYieldValue += kBuilding.getSpecialistYieldChange(iJ, iI) * iTotalPopulation / 5;
++			// Horizons r20 Y3: extra yield per specialist of that type in this city, x4 per specialist it has
++			iYieldValue += kBuilding.getLocalSpecialistYieldChange(iJ, iI) * (getSpecialistCount((SpecialistTypes)iJ) + getFreeSpecialistCount((SpecialistTypes)iJ)) * 4;
+ 		}
+@@ -15816,2 +15965,4 @@
+ 			directCommerceValue += kBuilding.getSpecialistCommerceChange(iJ, iI) * iTotalPopulation / 6;
++			// Horizons r20 Y3: extra commerce per specialist of that type in this city, x4 per specialist it has
++			directCommerceValue += kBuilding.getLocalSpecialistCommerceChange(iJ, iI) * (getSpecialistCount((SpecialistTypes)iJ) + getFreeSpecialistCount((SpecialistTypes)iJ)) * 4;
+ 		}

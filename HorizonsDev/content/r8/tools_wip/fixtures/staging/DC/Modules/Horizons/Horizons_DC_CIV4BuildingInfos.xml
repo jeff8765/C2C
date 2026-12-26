@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4BuildingInfos>
+  <BuildingInfos>
+    <BuildingInfo>
+      <Type>BUILDING_HZ_SOL_ASSEMBLY</Type>
+      <MapCategoryTypes>
+        <MapCategoryType>MAPCATEGORY_SOLAR_SYSTEM</MapCategoryType>
+      </MapCategoryTypes>
+      <Description>TXT_KEY_BUILDING_HZ_SOL_ASSEMBLY</Description>
+      <Civilopedia>TXT_KEY_BUILDING_HZ_SOL_ASSEMBLY_PEDIA</Civilopedia>
+      <ArtDefineTag>ART_DEF_BUILDING_HZ_SOL_ASSEMBLY</ArtDefineTag>
+      <PrereqTech>TECH_HZ_STELLAR_COMMONS</PrereqTech>
+      <iMaxGlobalInstances>1</iMaxGlobalInstances>
+      <MovieDefineTag>ART_DEF_MOVIE_HZ_SOL_ASSEMBLY</MovieDefineTag>
+      <iConquestProb>100</iConquestProb>
+      <DiploVoteType>DIPLOVOTE_HZ_SOL_ASSEMBLY</DiploVoteType>
+      <bForceTeamVoteEligible>1</bForceTeamVoteEligible>
+      <iHurryCostModifier>10000</iHurryCostModifier>
+      <iCost>91530</iCost>
+    </BuildingInfo>
+  </BuildingInfos>
+</Civ4BuildingInfos>

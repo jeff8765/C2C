@@ -1,0 +1,716 @@
+type	name	era	col	tech	disabled	batch	cost	splash
+BUILDING_HZ_LAETOLI_FOOTPRINTS	Laetoli Footprints	PREHISTORIC	1	TECH_NOMADISM	0	HP	60	HZ\art\prod\splash\hz_laetoli_footprints.png
+BUILDING_HZ_MAKAPANSGAT_PEBBLE	Makapansgat Pebble	PREHISTORIC	2	TECH_GATHERING	0	QC	90	HZ\art\prod\splash\hz_makapansgat_pebble.png
+BUILDING_HZ_CUEVAS_DE_LA_ARANA	Cuevas de la Arana	PREHISTORIC	4	TECH_HZ_HONEY_HUNTING	0	CZ	150	HZ\art\prod\splash\hz_cuevas_de_la_arana.png
+BUILDING_HZ_DIVJE_BABE_FLUTE	Divje Babe Flute	PREHISTORIC	4	TECH_PREHISTORIC_MUSIC	0	HP	150	HZ\art\prod\splash\hz_divje_babe_flute.png
+BUILDING_HZ_OLDUVAI_GORGE	Olduvai Gorge	PREHISTORIC	6	TECH_CHOPPING	0	HP	210	HZ\art\prod\splash\hz_olduvai_gorge.png
+BUILDING_HZ_CULTURE_MIKMAQ	Culture (Mi'kmaq)	PREHISTORIC	7	TECH_BARK_WORKING	0	WC	240	(none) 
+BUILDING_HZ_SCHONINGEN_SPEARS	Schoningen Spears	PREHISTORIC	7	TECH_SHARPENING	0	HP	240	HZ\art\prod\splash\hz_schoningen_spears.png
+BUILDING_HZ_LION_MAN	Lion-Man of Hohlenstein	PREHISTORIC	9	TECH_HZ_FIGURINES	0	HP	210	HZ\art\prod\splash\hz_lion_man.png
+BUILDING_HZ_SHANIDAR_CAVE	Shanidar Cave	PREHISTORIC	9	TECH_NATUROPATHY	0	XA	300	HZ\art\prod\splash\hz_shanidar_cave.png
+BUILDING_HZ_SIBUDU_CAVE	Sibudu Cave	PREHISTORIC	9	TECH_COMPOSITE_TOOLS	0	HP	300	HZ\art\prod\splash\hz_sibudu_cave.png
+BUILDING_HZ_SAHUL_CROSSING	The Sahul Crossing	PREHISTORIC	10	TECH_RAFT_BUILDING	0	HP	336	HZ\art\prod\splash\hz_sahul_crossing.png
+BUILDING_HZ_COLOSSUS_OF_DJEHUTIHOTEP	Colossus of Djehutihotep	PREHISTORIC	12	TECH_HZ_SLEDGES	0	CW	408	HZ\art\prod\splash\hz_colossus_of_djehutihotep.png
+BUILDING_HZ_CULTURE_TLINGIT	Culture (Tlingit)	PREHISTORIC	12	TECH_CARPENTRY	0	WC	408	(none) 
+BUILDING_HZ_NABTA_PLAYA	Nabta Playa	PREHISTORIC	13	TECH_ARITHMETIC	0	HP	444	HZ\art\prod\splash\hz_nabta_playa.png
+BUILDING_HZ_BAIAMES_NGUNNHU	Baiame's Ngunnhu	PREHISTORIC	14	TECH_FISHING	0	FA	480	HZ\art\prod\splash\hz_baiames_ngunnhu.png
+BUILDING_HZ_DOLNI_VESTONICE	Kilns of Dolni Vestonice	PREHISTORIC	14	TECH_EARTH_OVEN	0	HP	480	HZ\art\prod\splash\hz_dolni_vestonice.png
+BUILDING_HZ_WONDERWERK_HEARTH	Wonderwerk Hearth	PREHISTORIC	14	TECH_NOCTURNALISM	0	HP	480	HZ\art\prod\splash\hz_wonderwerk_hearth.png
+BUILDING_HZ_CATALHOYUK	Catalhoyuk	PREHISTORIC	17	TECH_MYSTICISM	0	HP	588	HZ\art\prod\splash\hz_catalhoyuk.png
+BUILDING_HZ_CULTURE_NURAGIC	Culture (Nuragic)	PREHISTORIC	18	TECH_MEGALITH_CONSTRUCTION	0	WC	624	(none) 
+BUILDING_HZ_TOWER_OF_JERICHO	Tower of Jericho	ANCIENT	19	TECH_SEDENTARY_LIFESTYLE	0	HA	666	HZ\art\prod\splash\hz_tower_of_jericho.png
+BUILDING_HZ_CULTURE_ELAMITE	Culture (Elamite)	ANCIENT	20	TECH_IDEOGRAMS	0	WC	708	(none) 
+BUILDING_HZ_PHAISTOS_DISC	Phaistos Disc	ANCIENT	20	TECH_IDEOGRAMS	0	QC	708	HZ\art\prod\splash\hz_phaistos_disc.png
+BUILDING_HZ_CULTURE_LAPITA	Culture (Lapita)	ANCIENT	21	TECH_POTTERY	0	WC	750	(none) 
+BUILDING_HZ_GARDEN_OF_THUTMOSE	Botanical Garden of Thutmose	ANCIENT	21	TECH_TAXONOMY	0	HA	750	HZ\art\prod\splash\hz_garden_of_thutmose.png
+BUILDING_HZ_APIARY_OF_TEL_REHOV	Apiary of Tel Rehov	ANCIENT	22	TECH_APICULTURE	0	HA	792	HZ\art\prod\splash\hz_apiary_of_tel_rehov.png
+BUILDING_HZ_LJUBLJANA_WHEEL	Ljubljana Marshes Wheel	ANCIENT	22	TECH_THE_WHEEL	0	HA	792	HZ\art\prod\splash\hz_ljubljana_wheel.png
+BUILDING_HZ_CULTURE_MYCENAEAN	Culture (Mycenaean)	ANCIENT	23	TECH_CHARIOTRY	0	WC	834	(none) 
+BUILDING_HZ_ENNIGALDI_NANNAS_MUSEUM	Ennigaldi-Nanna's Museum	ANCIENT	23	TECH_HERITAGE	0	QC	834	HZ\art\prod\splash\hz_ennigaldi_nannas_museum.png
+BUILDING_HZ_EXPEDITION_TO_PUNT	Expedition to Punt	ANCIENT	23	TECH_EXPLORATION	0	HA	834	HZ\art\prod\splash\hz_expedition_to_punt.png
+BUILDING_HZ_SHIPSHEDS_OF_ZEA	Shipsheds of Zea	ANCIENT	23	TECH_NAVAL_WARFARE	0	HA	834	HZ\art\prod\splash\hz_shipsheds_of_zea.png
+BUILDING_HZ_STEP_PYRAMID	Step Pyramid of Djoser	ANCIENT	23	TECH_MUMMIFICATION	0	HA	834	HZ\art\prod\splash\hz_step_pyramid.png
+BUILDING_HZ_TAPUTAPUATEA	Taputapuatea	ANCIENT	23	TECH_HZ_WAYFINDING	0	TC	834	HZ\art\prod\splash\hz_taputapuatea.png
+BUILDING_HZ_MONTE_TESTACCIO	Monte Testaccio	ANCIENT	24	TECH_HZ_OIL_PRESSING	0	TH	876	HZ\art\prod\splash\hz_monte_testaccio.png
+BUILDING_HZ_ROYAL_GAME_OF_UR	Royal Game of Ur	ANCIENT	24	TECH_BOARD_GAMES	0	HA	876	HZ\art\prod\splash\hz_royal_game_of_ur.png
+BUILDING_HZ_CULTURE_IGBO	Culture (Igbo)	ANCIENT	25	TECH_METAL_CASTING	0	WC	918	(none) 
+BUILDING_HZ_CULTURE_MUSCOGEE	Culture (Muscogee)	ANCIENT	25	TECH_CEREMONY	0	WC	918	(none) 
+BUILDING_HZ_CULTURE_PARACAS	Culture (Paracas)	ANCIENT	25	TECH_TEXTILE_LOOM	0	WC	918	(none) 
+BUILDING_HZ_NEWGRANGE	Newgrange	ANCIENT	25	TECH_CEREMONY	0	HA	918	HZ\art\prod\splash\hz_newgrange.png
+BUILDING_HZ_TYRIAN_PURPLE	Tyrian Purple Dye Works	ANCIENT	25	TECH_TEXTILE_LOOM	0	HA	918	HZ\art\prod\splash\hz_tyrian_purple.png
+BUILDING_HZ_EANNA_ARCHIVE	Eanna Archive	ANCIENT	26	TECH_HZ_TOKENS_AND_SEALS	0	TW	918	HZ\art\prod\splash\hz_eanna_archive.png
+BUILDING_HZ_JINGDEZHEN_KILNS	Imperial Kilns of Jingdezhen	ANCIENT	26	TECH_HZ_GLAZING	0	TG	1566	HZ\art\prod\splash\hz_jingdezhen_kilns.png
+BUILDING_HZ_PARACAS_MANTLES	Paracas Mantles	ANCIENT	26	TECH_HZ_DYEING	0	TL	918	HZ\art\prod\splash\hz_paracas_mantles.png
+BUILDING_HZ_SAR_I_SANG_LAPIS_MINES	Lapis Mines of Sar-i Sang	ANCIENT	26	TECH_HZ_CARAVAN_TRADE	0	TR	918	HZ\art\prod\splash\hz_sar_i_sang_lapis_mines.png
+BUILDING_HZ_SULTAN_HAN	Sultan Han	ANCIENT	26	TECH_HZ_CARAVAN_TRADE	0	TP	918	HZ\art\prod\splash\hz_sultan_han.png
+BUILDING_HZ_AKROTIRI	Akrotiri	ANCIENT	27	TECH_HZ_FRESCO_PAINTING	0	CB	960	HZ\art\prod\splash\hz_akrotiri.png
+BUILDING_HZ_CULTURE_MARAJOARA	Culture (Marajoara)	ANCIENT	27	TECH_SCULPTURE	0	WC	960	(none) 
+BUILDING_HZ_CULTURE_TIWANAKU	Culture (Tiwanaku)	ANCIENT	27	TECH_IRRIGATION	0	WC	960	(none) 
+BUILDING_HZ_DHOLAVIRA	Reservoirs of Dholavira	ANCIENT	27	TECH_IRRIGATION	0	HA	960	HZ\art\prod\splash\hz_dholavira.png
+BUILDING_HZ_CLOACA_MAXIMA	Cloaca Maxima	ANCIENT	28	TECH_HZ_THE_ARCH	0	TA	1008	HZ\art\prod\splash\hz_cloaca_maxima.png
+BUILDING_HZ_CULTURE_KUBA	Culture (Kuba)	ANCIENT	28	TECH_ORNAMENTATION	0	WC	1008	(none) 
+BUILDING_HZ_EDWIN_SMITH_PAPYRUS	Edwin Smith Papyrus	ANCIENT	28	TECH_HZ_SURGERY	0	TM	1008	HZ\art\prod\splash\hz_edwin_smith_papyrus.png
+BUILDING_HZ_EPIC_OF_GILGAMESH	Epic of Gilgamesh	ANCIENT	28	TECH_ORATORY	0	HA	1008	HZ\art\prod\splash\hz_epic_of_gilgamesh.png
+BUILDING_HZ_IFUGAO_RICE_TERRACES	Ifugao Rice Terraces	ANCIENT	28	TECH_HZ_TERRACE_FARMING	0	TF	1008	HZ\art\prod\splash\hz_ifugao_rice_terraces.png
+BUILDING_HZ_AQUAE_SULIS	Aquae Sulis	ANCIENT	29	TECH_HZ_PUBLIC_BATHS	0	CI	1056	HZ\art\prod\splash\hz_aquae_sulis.png
+BUILDING_HZ_SKARA_BRAE	Skara Brae	ANCIENT	29	TECH_FURNITURE_MAKING	0	HA	1056	HZ\art\prod\splash\hz_skara_brae.png
+BUILDING_HZ_BABYLONIAN_KITCHEN	Babylonian Kitchen Tablets	ANCIENT	30	TECH_CUISINE	0	HA	1104	HZ\art\prod\splash\hz_babylonian_kitchen.png
+BUILDING_HZ_GREAT_BALL_COURT	Great Ball Court	ANCIENT	30	TECH_HZ_BALL_GAMES	0	CA	1104	HZ\art\prod\splash\hz_great_ball_court.png
+BUILDING_HZ_STABLES_OF_KIKKULI	Stables of Kikkuli	ANCIENT	30	TECH_VETERINARY_MEDICINE	0	HA	1104	HZ\art\prod\splash\hz_stables_of_kikkuli.png
+BUILDING_HZ_EDUBBA_OF_NIPPUR	Edubba of Nippur	ANCIENT	31	TECH_HZ_SCRIBAL_SCHOOLS	0	TU	1152	HZ\art\prod\splash\hz_edubba_of_nippur.png
+BUILDING_HZ_NEBRA_SKY_DISC	Nebra Sky Disc	ANCIENT	31	TECH_ASTROLOGY	0	HA	1152	HZ\art\prod\splash\hz_nebra_sky_disc.png
+BUILDING_HZ_CTESIBIUS_WATER_CLOCK	Water Clock of Ctesibius	ANCIENT	32	TECH_HZ_WATER_CLOCKS	0	TK	1200	HZ\art\prod\splash\hz_ctesibius_water_clock.png
+BUILDING_HZ_CULTURE_BUGANDA	Culture (Baganda)	ANCIENT	32	TECH_MONARCHY	0	WC	1200	(none) 
+BUILDING_HZ_CULTURE_SOGDIAN	Culture (Sogdian)	ANCIENT	32	TECH_LINGUISTICS	0	WC	1200	(none) 
+BUILDING_HZ_TREATY_OF_KADESH	Treaty of Kadesh	ANCIENT	32	TECH_HZ_TREATIES	0	TJ	1200	HZ\art\prod\splash\hz_treaty_of_kadesh.png
+BUILDING_HZ_BARABAR_CAVES	Barabar Caves	ANCIENT	33	TECH_HZ_ASCETICISM	0	CP	1200	HZ\art\prod\splash\hz_barabar_caves.png
+BUILDING_HZ_GOLD_REFINERY_OF_SARDIS	Gold Refinery of Sardis	ANCIENT	33	TECH_HZ_GOLDSMITHING	0	RJ	1200	HZ\art\prod\splash\hz_gold_refinery_of_sardis.png
+BUILDING_HZ_GREAT_COLONNADE_OF_PALMYRA	Great Colonnade of Palmyra	ANCIENT	33	TECH_HZ_CAMEL_SADDLES	0	RH	1200	HZ\art\prod\splash\hz_great_colonnade_of_palmyra.png
+BUILDING_HZ_PALERMO_STONE	Palermo Stone	ANCIENT	33	TECH_HZ_CENSUS	0	CD	1200	HZ\art\prod\splash\hz_palermo_stone.png
+BUILDING_HZ_SALTERIES_OF_BAELO_CLAUDIA	Salteries of Baelo Claudia	ANCIENT	33	TECH_HZ_FISH_SALTING	0	RN	1200	HZ\art\prod\splash\hz_salteries_of_baelo_claudia.png
+BUILDING_HZ_TOWER_MENAGERIE	Tower Menagerie	ANCIENT	33	TECH_HZ_MENAGERIES	0	CZ	1200	HZ\art\prod\splash\hz_tower_menagerie.png
+BUILDING_HZ_WALLS_OF_URUK	Walls of Uruk	ANCIENT	33	TECH_HZ_FORTIFICATION	0	CR	1200	HZ\art\prod\splash\hz_walls_of_uruk.png
+BUILDING_HZ_ARZHAN_KURGAN	Arzhan Kurgan	ANCIENT	34	TECH_HZ_PASTORAL_NOMADISM	0	RH	1200	HZ\art\prod\splash\hz_arzhan_kurgan.png
+BUILDING_HZ_AVENUE_OF_SPHINXES	Avenue of Sphinxes	ANCIENT	34	TECH_HZ_NEW_YEAR_FESTIVALS	0	RE	1200	HZ\art\prod\splash\hz_avenue_of_sphinxes.png
+BUILDING_HZ_VALLEY_OF_THE_TEMPLES	Valley of the Temples	ANCIENT	34	TECH_HZ_DAUGHTER_COLONIES	0	RM	1200	HZ\art\prod\splash\hz_valley_of_the_temples.png
+BUILDING_HZ_CULTURE_FRISIAN	Culture (Frisian)	CLASSICAL	36	TECH_CURRENCY	0	WC	1296	(none) 
+BUILDING_HZ_IRON_PILLAR_OF_DELHI	Iron Pillar of Delhi	CLASSICAL	36	TECH_IRON_WORKING	0	PB	1296	HZ\art\prod\splash\hz_iron_pillar_of_delhi.png
+BUILDING_HZ_MOGAO_CAVES	Mogao Caves	CLASSICAL	36	TECH_MEDITATION	0	PC	1296	HZ\art\prod\splash\hz_mogao_caves.png
+BUILDING_HZ_ROYAL_ROAD	The Royal Road	CLASSICAL	36	TECH_MAIL	0	HC	1296	HZ\art\prod\splash\hz_royal_road.png
+BUILDING_HZ_CULTURE_MOSSI	Culture (Mossi)	CLASSICAL	37	TECH_HORSE_BREEDING	0	WC	1350	(none) 
+BUILDING_HZ_EUCLIDS_ELEMENTS	Euclid's Elements	CLASSICAL	37	TECH_GEOMETRY	0	HC	1350	HZ\art\prod\splash\hz_euclids_elements.png
+BUILDING_HZ_SPARTAN_SCYTALE	Spartan Scytale	CLASSICAL	37	TECH_CRYPTOGRAPHY	0	HC	1350	HZ\art\prod\splash\hz_spartan_scytale.png
+BUILDING_HZ_STELAE_OF_AKSUM	Stelae of Aksum	CLASSICAL	37	TECH_GEOMETRY	0	PA	1350	HZ\art\prod\splash\hz_stelae_of_aksum.png
+BUILDING_HZ_ZHANG_HENG_SEISMOSCOPE	Zhang Heng's Seismoscope	CLASSICAL	37	TECH_ANCIENT_MACHINERY	0	PC	1350	HZ\art\prod\splash\hz_zhang_heng_seismoscope.png
+BUILDING_HZ_CHANKILLO	Thirteen Towers of Chankillo	CLASSICAL	38	TECH_CALENDAR	0	XA	1404	HZ\art\prod\splash\hz_chankillo.png
+BUILDING_HZ_CULTURE_SHAWNEE	Culture (Shawnee)	CLASSICAL	38	TECH_DIPLOMACY	0	WC	1404	(none) 
+BUILDING_HZ_MONTE_ALBAN	Monte Alban	CLASSICAL	38	TECH_CITY_PLANNING	0	PG	1404	HZ\art\prod\splash\hz_monte_alban.png
+BUILDING_HZ_NEWARK_EARTHWORKS	Newark Earthworks	CLASSICAL	38	TECH_CALENDAR	0	PG	1404	HZ\art\prod\splash\hz_newark_earthworks.png
+BUILDING_HZ_TRAJANS_BRIDGE	Trajan's Bridge	CLASSICAL	38	TECH_CONSTRUCTION	0	PF	1404	HZ\art\prod\splash\hz_trajans_bridge.png
+BUILDING_HZ_BRONZE_IMMORTAL	The Bronze Immortal	CLASSICAL	39	TECH_ANCIENT_MEDICINE	0	QF	1458	HZ\art\prod\splash\hz_bronze_immortal.png
+BUILDING_HZ_CULTURE_TANGUT	Culture (Tangut)	CLASSICAL	39	TECH_CALLIGRAPHY	0	WC	1458	(none) 
+BUILDING_HZ_EXAMINATION_HALL	Imperial Examination Hall	CLASSICAL	39	TECH_MERITOCRACY	0	HC	1458	HZ\art\prod\splash\hz_examination_hall.png
+BUILDING_HZ_HELEPOLIS	Helepolis of Rhodes	CLASSICAL	39	TECH_ANCIENT_BALLISTICS	0	HC	1458	HZ\art\prod\splash\hz_helepolis.png
+BUILDING_HZ_PANTHEON	Pantheon of Rome	CLASSICAL	39	TECH_CONCRETE	0	HC	1458	HZ\art\prod\splash\hz_pantheon.png
+BUILDING_HZ_PUQUIOS_OF_NASCA	Puquios of Nasca	CLASSICAL	39	TECH_HZ_QANATS	0	PG	1458	HZ\art\prod\splash\hz_puquios_of_nasca.png
+BUILDING_HZ_QANAT_OF_GONABAD	Qanat of Gonabad	CLASSICAL	39	TECH_HZ_QANATS	0	TA	1458	HZ\art\prod\splash\hz_qanat_of_gonabad.png
+BUILDING_HZ_TABULA_PEUTINGERIANA	Tabula Peutingeriana	CLASSICAL	39	TECH_HZ_GEOGRAPHY	0	TC	1458	HZ\art\prod\splash\hz_tabula_peutingeriana.png
+BUILDING_HZ_TOMB_OF_EURYSACES	Tomb of Eurysaces the Baker	CLASSICAL	39	TECH_CONCRETE	0	QF	1458	HZ\art\prod\splash\hz_tomb_of_eurysaces.png
+BUILDING_HZ_TOWER_OF_HERCULES	Tower of Hercules	CLASSICAL	39	TECH_HZ_WIND_ROSE	0	PF	1458	HZ\art\prod\splash\hz_tower_of_hercules.png
+BUILDING_HZ_TOWER_OF_THE_WINDS	Tower of the Winds	CLASSICAL	39	TECH_HZ_WIND_ROSE	0	HC	1620	HZ\art\prod\splash\hz_tower_of_the_winds.png
+BUILDING_HZ_BERENIKE	Berenike	CLASSICAL	40	TECH_HZ_MONSOON_SAILING	0	TQ	1458	HZ\art\prod\splash\hz_berenike.png
+BUILDING_HZ_GRAND_HISTORIAN	Office of the Grand Historian	CLASSICAL	40	TECH_HZ_HISTORIOGRAPHY	0	CT	1458	HZ\art\prod\splash\hz_grand_historian.png
+BUILDING_HZ_JIXIA_ACADEMY	Jixia Academy	CLASSICAL	40	TECH_HZ_ACADEMIES	0	TU	1458	HZ\art\prod\splash\hz_jixia_academy.png
+BUILDING_HZ_LINGTAI_OF_LUOYANG	Lingtai of Luoyang	CLASSICAL	40	TECH_HZ_STAR_CATALOGUES	0	RZ	1458	HZ\art\prod\splash\hz_lingtai_of_luoyang.png
+BUILDING_HZ_ST_CATHERINES_LIBRARY	Saint Catherine's Library	CLASSICAL	40	TECH_HZ_THE_CODEX	0	TW	1458	HZ\art\prod\splash\hz_st_catherines_library.png
+BUILDING_HZ_CULTURE_URARTIAN	Culture (Urartian)	CLASSICAL	41	TECH_CANAL_SYSTEMS	0	WC	1512	(none) 
+BUILDING_HZ_CURIA_JULIA	Curia Julia	CLASSICAL	41	TECH_HZ_MIXED_CONSTITUTION	0	RF	1512	HZ\art\prod\splash\hz_curia_julia.png
+BUILDING_HZ_DERINKUYU	Derinkuyu Underground City	CLASSICAL	41	TECH_SIEGE_WARFARE	0	HC	1512	HZ\art\prod\splash\hz_derinkuyu.png
+BUILDING_HZ_DUJIANGYAN	Dujiangyan Irrigation System	CLASSICAL	41	TECH_CANAL_SYSTEMS	0	HC	1512	HZ\art\prod\splash\hz_dujiangyan.png
+BUILDING_HZ_GRAND_ANICUT	Grand Anicut	CLASSICAL	41	TECH_CANAL_SYSTEMS	0	PB	1512	HZ\art\prod\splash\hz_grand_anicut.png
+BUILDING_HZ_LINGQU_CANAL	Lingqu Canal	CLASSICAL	41	TECH_CANAL_SYSTEMS	0	PC	1512	HZ\art\prod\splash\hz_lingqu_canal.png
+BUILDING_HZ_YERU_WENSAKHA	Yeru Wensakha	CLASSICAL	41	TECH_PHILOSOPHY	0	FA	1512	HZ\art\prod\splash\hz_yeru_wensakha.png
+BUILDING_HZ_AJANTA_CAVES	Ajanta Caves	CLASSICAL	42	TECH_AESTHETICS	0	PB	1566	HZ\art\prod\splash\hz_ajanta_caves.png
+BUILDING_HZ_ARISTOTLES_LAGOON	Aristotle's Lagoon	CLASSICAL	42	TECH_HZ_NATURAL_HISTORY	0	TB	1566	HZ\art\prod\splash\hz_aristotles_lagoon.png
+BUILDING_HZ_ARTHASHASTRA	The Arthashastra	CLASSICAL	42	TECH_HZ_SPYCRAFT	0	CH	1566	HZ\art\prod\splash\hz_arthashastra.png
+BUILDING_HZ_GARDENS_OF_PASARGADAE	Gardens of Pasargadae	CLASSICAL	42	TECH_HZ_PARADISE_GARDENS	0	CG	1566	HZ\art\prod\splash\hz_gardens_of_pasargadae.png
+BUILDING_HZ_PERSEPOLIS_FORTIFICATION_ARCHIVE	Persepolis Fortification Archive	CLASSICAL	42	TECH_HZ_PROVINCIAL_ADMINISTRATION	0	CD	1566	HZ\art\prod\splash\hz_persepolis_fortification_archive.png
+BUILDING_HZ_TWELVE_TABLES	The Twelve Tables	CLASSICAL	42	TECH_HZ_CITIZENSHIP	0	TJ	1566	HZ\art\prod\splash\hz_twelve_tables.png
+BUILDING_HZ_BATHS_OF_CARACALLA	Baths of Caracalla	CLASSICAL	43	TECH_SANITATION	0	HC	1620	HZ\art\prod\splash\hz_baths_of_caracalla.png
+BUILDING_HZ_MAMMISI_OF_DENDERA	Mammisi of Dendera	CLASSICAL	43	TECH_HZ_MIDWIFERY	0	RD	1620	HZ\art\prod\splash\hz_mammisi_of_dendera.png
+BUILDING_HZ_CAMPUS_MARTIUS	Campus Martius	CLASSICAL	44	TECH_HZ_MILITARY_TREATISES	0	RW	1680	HZ\art\prod\splash\hz_campus_martius.png
+BUILDING_HZ_CARNUNTUM_MITHRAEUM	Carnuntum Mithraeum	CLASSICAL	44	TECH_PAVED_ROADS	0	FA	1680	HZ\art\prod\splash\hz_carnuntum_mithraeum.png
+BUILDING_HZ_HORREA_GALBAE	Horrea Galbae	CLASSICAL	44	TECH_HZ_FAMINE_RELIEF	0	CU	1680	HZ\art\prod\splash\hz_horrea_galbae.png
+BUILDING_HZ_MAUSOLEUM_OF_AUGUSTUS	Mausoleum of Augustus	CLASSICAL	44	TECH_HZ_MAUSOLEA	0	RT	1680	HZ\art\prod\splash\hz_mausoleum_of_augustus.png
+BUILDING_HZ_PYRAMIDS_OF_MEROE	Pyramids of Meroe	CLASSICAL	44	TECH_HZ_MAUSOLEA	0	PA	1680	HZ\art\prod\splash\hz_pyramids_of_meroe.png
+BUILDING_HZ_REVOLVING_DINING_ROOM	Nero's Revolving Dining Room	CLASSICAL	44	TECH_WATERWHEELS	0	QF	1680	HZ\art\prod\splash\hz_revolving_dining_room.png
+BUILDING_HZ_SIGIRIYA	Sigiriya	CLASSICAL	44	TECH_POETRY	0	HC	1680	HZ\art\prod\splash\hz_sigiriya.png
+BUILDING_HZ_WATERWORKS_OF_SHUSHTAR	Waterworks of Shushtar	CLASSICAL	44	TECH_WATERWHEELS	0	PA	1680	HZ\art\prod\splash\hz_waterworks_of_shushtar.png
+BUILDING_HZ_COTHON_OF_CARTHAGE	Cothon of Carthage	CLASSICAL	45	TECH_HZ_ARTIFICIAL_HARBORS	0	RO	1680	HZ\art\prod\splash\hz_cothon_of_carthage.png
+BUILDING_HZ_HEROS_AUTOMATON_THEATRE	Hero's Automaton Theatre	CLASSICAL	45	TECH_HZ_AUTOMATA	0	QC	1350	HZ\art\prod\splash\hz_heros_automaton_theatre.png
+BUILDING_HZ_MAGNAURA	Magnaura	CLASSICAL	45	TECH_HZ_COURT_CEREMONIAL	0	RC	1680	HZ\art\prod\splash\hz_magnaura.png
+BUILDING_HZ_PIAZZALE_CORPORAZIONI	Piazzale delle Corporazioni	CLASSICAL	45	TECH_HZ_COLLEGIA	0	RG	1680	HZ\art\prod\splash\hz_piazzale_corporazioni.png
+BUILDING_HZ_SHUOWEN_JIEZI	Shuowen Jiezi	CLASSICAL	45	TECH_HZ_LEXICOGRAPHY	0	RL	1680	HZ\art\prod\splash\hz_shuowen_jiezi.png
+BUILDING_HZ_CATACOMB_OF_CALLIXTUS	Catacomb of Callixtus	CLASSICAL	46	TECH_HZ_CATACOMB_BURIAL	0	RT	1680	HZ\art\prod\splash\hz_catacomb_of_callixtus.png
+BUILDING_HZ_GYMNASIUM_OF_PERGAMON	Gymnasium of Pergamon	CLASSICAL	46	TECH_HZ_GYMNASIA	0	LM	1680	HZ\art\prod\splash\hz_gymnasium_of_pergamon.png
+BUILDING_HZ_PILLARS_OF_ASHOKA	Pillars of Ashoka	CLASSICAL	46	TECH_HZ_ALMSGIVING	0	RA	1680	HZ\art\prod\splash\hz_pillars_of_ashoka.png
+BUILDING_HZ_TRAJANS_MARKET	Trajan's Market	CLASSICAL	46	TECH_HZ_MARKET_WARDENS	0	RB	1680	HZ\art\prod\splash\hz_trajans_market.png
+BUILDING_HZ_UMAYYAD_MOSQUE	Umayyad Mosque	MEDIEVAL	47	TECH_MEDIEVAL_LIFESTYLE	0	PA	1740	HZ\art\prod\splash\hz_umayyad_mosque.png
+BUILDING_HZ_ALTHING	The Althing	MEDIEVAL	48	TECH_HZ_THING_ASSEMBLIES	0	HC	2208	HZ\art\prod\splash\hz_althing.png
+BUILDING_HZ_ANANDA_TEMPLE	Ananda Temple	MEDIEVAL	48	TECH_THEOLOGY	0	PB	1800	HZ\art\prod\splash\hz_ananda_temple.png
+BUILDING_HZ_CULTURE_AHOM	Culture (Ahom)	MEDIEVAL	48	TECH_CIVIL_SERVICE	0	WC	1800	(none) 
+BUILDING_HZ_CULTURE_MAJAPAHIT	Culture (Majapahit)	MEDIEVAL	48	TECH_VASSALAGE	0	WC	1800	(none) 
+BUILDING_HZ_GRAND_CANAL	The Grand Canal	MEDIEVAL	48	TECH_CIVIL_SERVICE	0	HC	1800	HZ\art\prod\splash\hz_grand_canal.png
+BUILDING_HZ_HUSUNI_KUBWA	Husuni Kubwa	MEDIEVAL	48	TECH_HZ_LATEEN_SAIL	0	PA	1800	HZ\art\prod\splash\hz_husuni_kubwa.png
+BUILDING_HZ_LIBER_ABACI	Liber Abaci	MEDIEVAL	48	TECH_HZ_POSITIONAL_NOTATION	0	TN	1800	HZ\art\prod\splash\hz_liber_abaci.png
+BUILDING_HZ_NAN_MADOL	Nan Madol	MEDIEVAL	48	TECH_ENGINEERING	0	PG	1800	HZ\art\prod\splash\hz_nan_madol.png
+BUILDING_HZ_RANI_KI_VAV	Rani ki Vav	MEDIEVAL	48	TECH_ENGINEERING	0	PB	1800	HZ\art\prod\splash\hz_rani_ki_vav.png
+BUILDING_HZ_RECKONING_OF_TIME	The Reckoning of Time	MEDIEVAL	48	TECH_THEOLOGY	0	XA	1800	HZ\art\prod\splash\hz_reckoning_of_time.png
+BUILDING_HZ_TEMPLE_OF_LITERATURE	Temple of Literature	MEDIEVAL	48	TECH_CIVIL_SERVICE	0	PB	1800	HZ\art\prod\splash\hz_temple_of_literature.png
+BUILDING_HZ_TYNWALD_HILL	Tynwald Hill	MEDIEVAL	48	TECH_HZ_THING_ASSEMBLIES	0	RF	1800	HZ\art\prod\splash\hz_tynwald_hill.png
+BUILDING_HZ_WALLS_OF_BENIN	Walls of Benin	MEDIEVAL	48	TECH_ENGINEERING	0	PA	1800	HZ\art\prod\splash\hz_walls_of_benin.png
+BUILDING_HZ_ZHAOZHOU_BRIDGE	Zhaozhou Bridge	MEDIEVAL	48	TECH_ENGINEERING	0	PC	1800	HZ\art\prod\splash\hz_zhaozhou_bridge.png
+BUILDING_HZ_DOMESDAY_BOOK	Domesday Book	MEDIEVAL	49	TECH_SURVEYING	0	HC	1860	HZ\art\prod\splash\hz_domesday_book.png
+BUILDING_HZ_IRON_LION_OF_CANGZHOU	Iron Lion of Cangzhou	MEDIEVAL	49	TECH_HZ_BLAST_FURNACE	0	TG	1860	HZ\art\prod\splash\hz_iron_lion_of_cangzhou.png
+BUILDING_HZ_CROOKED_SPIRE	The Crooked Spire	MEDIEVAL	50	TECH_ARCHITECTURE	0	QF	1920	HZ\art\prod\splash\hz_crooked_spire.png
+BUILDING_HZ_CULTURE_VIJAYANAGARA	Culture (Vijayanagara)	MEDIEVAL	50	TECH_ARCHITECTURE	0	WC	1920	(none) 
+BUILDING_HZ_KAILASA_TEMPLE	Kailasa Temple	MEDIEVAL	50	TECH_ARCHITECTURE	0	PB	1920	HZ\art\prod\splash\hz_kailasa_temple.png
+BUILDING_HZ_LALIBELA_CHURCHES	Rock-Hewn Churches of Lalibela	MEDIEVAL	50	TECH_HZ_PILGRIMAGE	0	PA	1920	HZ\art\prod\splash\hz_lalibela_churches.png
+BUILDING_HZ_MAGNA_CARTA	Magna Carta	MEDIEVAL	50	TECH_HZ_COMMON_LAW	0	HC	2208	HZ\art\prod\splash\hz_magna_carta.png
+BUILDING_HZ_MONT_SAINT_MICHEL	Mont-Saint-Michel	MEDIEVAL	50	TECH_ARCHITECTURE	0	HC	1920	HZ\art\prod\splash\hz_mont_saint_michel.png
+BUILDING_HZ_PUEBLO_BONITO	Great House of Pueblo Bonito	MEDIEVAL	50	TECH_ARCHITECTURE	0	PG	1920	HZ\art\prod\splash\hz_pueblo_bonito.png
+BUILDING_HZ_SAINT_SOPHIA_KYIV	Saint Sophia Cathedral of Kyiv	MEDIEVAL	50	TECH_ARCHITECTURE	0	PF	1920	HZ\art\prod\splash\hz_saint_sophia_kyiv.png
+BUILDING_HZ_UPPER_HARZ_WATER_SYSTEM	Upper Harz Water Management System	MEDIEVAL	50	TECH_HZ_MINE_DRAINAGE	0	CM	1920	HZ\art\prod\splash\hz_upper_harz_water_system.png
+BUILDING_HZ_VOYNICH_MANUSCRIPT	Voynich Manuscript	MEDIEVAL	50	TECH_ALCHEMY	0	QC	1920	HZ\art\prod\splash\hz_voynich_manuscript.png
+BUILDING_HZ_WESTMINSTER_HALL	Westminster Hall	MEDIEVAL	50	TECH_HZ_COMMON_LAW	0	TJ	1920	HZ\art\prod\splash\hz_westminster_hall.png
+BUILDING_HZ_WIELICZKA_SALT_MINE	Wieliczka Salt Mine	MEDIEVAL	50	TECH_HZ_MINE_DRAINAGE	0	PF	1920	HZ\art\prod\splash\hz_wieliczka_salt_mine.png
+BUILDING_HZ_WINDMILLS_OF_NASHTIFAN	Windmills of Nashtifan	MEDIEVAL	50	TECH_WINDMILLS	0	HC	1920	HZ\art\prod\splash\hz_windmills_of_nashtifan.png
+BUILDING_HZ_YASAWI_MAUSOLEUM	Mausoleum of Khoja Ahmed Yasawi	MEDIEVAL	50	TECH_HZ_PILGRIMAGE	0	PC	1920	HZ\art\prod\splash\hz_yasawi_mausoleum.png
+BUILDING_HZ_YINGXIAN_PAGODA	Yingxian Wooden Pagoda	MEDIEVAL	50	TECH_ARCHITECTURE	0	PC	1920	HZ\art\prod\splash\hz_yingxian_pagoda.png
+BUILDING_HZ_BOOK_OF_OPTICS	Book of Optics	MEDIEVAL	51	TECH_OPTICS	0	HC	1992	HZ\art\prod\splash\hz_book_of_optics.png
+BUILDING_HZ_CHAN_CHAN	Palaces of Chan Chan	MEDIEVAL	51	TECH_GUILDS	0	PG	1992	HZ\art\prod\splash\hz_chan_chan.png
+BUILDING_HZ_HANSEATIC_DIET_HALL	Hanseatic Diet Hall	MEDIEVAL	51	TECH_GUILDS	0	FC		(none) 
+BUILDING_HZ_MANSURI_BIMARISTAN	Mansuri Bimaristan	MEDIEVAL	51	TECH_HZ_INFIRMARIES	0	TM	1992	HZ\art\prod\splash\hz_mansuri_bimaristan.png
+BUILDING_HZ_PARAKRAMA_SAMUDRA	Parakrama Samudra	MEDIEVAL	51	TECH_AGRICULTURAL_TOOLS	0	PB	1992	HZ\art\prod\splash\hz_parakrama_samudra.png
+BUILDING_HZ_FONDACO_DEI_TEDESCHI	Fondaco dei Tedeschi	MEDIEVAL	52	TECH_HZ_MERCHANT_INNS	0	CI	1992	HZ\art\prod\splash\hz_fondaco_dei_tedeschi.png
+BUILDING_HZ_NALANDA_MAHAVIHARA	Nalanda Mahavihara	MEDIEVAL	52	TECH_HZ_MONASTICISM	0	TU	1992	HZ\art\prod\splash\hz_nalanda_mahavihara.png
+BUILDING_HZ_YORK_MYSTERY_PLAYS	York Mystery Plays	MEDIEVAL	52	TECH_HZ_MYSTERY_PLAYS	0	CS	1992	HZ\art\prod\splash\hz_york_mystery_plays.png
+BUILDING_HZ_YPRES_CLOTH_HALL	Ypres Cloth Hall	MEDIEVAL	52	TECH_HZ_SPINNING_WHEEL	0	TL	1992	HZ\art\prod\splash\hz_ypres_cloth_hall.png
+BUILDING_HZ_JOSEON_RAIN_GAUGE_NETWORK	Joseon Rain Gauge Network	MEDIEVAL	53	TECH_HZ_RAIN_GAUGES	0	CC	2064	HZ\art\prod\splash\hz_joseon_rain_gauge_network.png
+BUILDING_HZ_MAGNUS_LIBER_ORGANI	Magnus Liber Organi	MEDIEVAL	53	TECH_HZ_POLYPHONY	0	TS	2064	HZ\art\prod\splash\hz_magnus_liber_organi.png
+BUILDING_HZ_WHITE_DEER_GROTTO_ACADEMY	White Deer Grotto Academy	MEDIEVAL	53	TECH_HZ_SCHOLASTICISM	0	CP	2064	HZ\art\prod\splash\hz_white_deer_grotto_academy.png
+BUILDING_HZ_DAMASCUS_FORGES	Damascus Steel Forges	MEDIEVAL	54	TECH_CRUCIBLE_STEEL	0	HC	2136	HZ\art\prod\splash\hz_damascus_forges.png
+BUILDING_HZ_MEDICI_BANK	Medici Bank	MEDIEVAL	54	TECH_HZ_BILLS_OF_EXCHANGE	0	TP	2136	HZ\art\prod\splash\hz_medici_bank.png
+BUILDING_HZ_SILVER_TREE_KARAKORUM	Silver Tree of Karakorum	MEDIEVAL	54	TECH_CLOCKWORKS	0	PC	2136	HZ\art\prod\splash\hz_silver_tree_karakorum.png
+BUILDING_HZ_TABULA_ROGERIANA	Tabula Rogeriana	MEDIEVAL	54	TECH_CARTOGRAPHY	0	HC	2136	HZ\art\prod\splash\hz_tabula_rogeriana.png
+BUILDING_HZ_TRIPITAKA_KOREANA	Tripitaka Koreana	MEDIEVAL	54	TECH_HZ_WOODBLOCK_PRINTING	0	TW	2136	HZ\art\prod\splash\hz_tripitaka_koreana.png
+BUILDING_HZ_FAN_KUAN_TRAVELERS	Travelers among Mountains and Streams	MEDIEVAL	55	TECH_HZ_LANDSCAPE_PAINTING	0	CB	2208	HZ\art\prod\splash\hz_fan_kuan_travelers.png
+BUILDING_HZ_OSPEDALE_DEGLI_INNOCENTI	Ospedale degli Innocenti	MEDIEVAL	55	TECH_HZ_FOUNDLING_HOSPITALS	0	RD	2208	HZ\art\prod\splash\hz_ospedale_degli_innocenti.png
+BUILDING_HZ_PERUZZI_COUNTING_HOUSE	Peruzzi Counting House	MEDIEVAL	55	TECH_BANKING	0	JC	-1	(none) 
+BUILDING_HZ_QHAPAQ_NAN	Qhapaq Nan	MEDIEVAL	55	TECH_MOUNTAINEERING	0	HC	2208	HZ\art\prod\splash\hz_qhapaq_nan.png
+BUILDING_HZ_ARCHIVE_CROWN_OF_ARAGON	Archive of the Crown of Aragon	MEDIEVAL	56	TECH_HZ_CHANCERY	0	CD	2280	HZ\art\prod\splash\hz_archive_crown_of_aragon.png
+BUILDING_HZ_CULTURE_RYUKYUAN	Culture (Ryukyuan)	MEDIEVAL	56	TECH_COMPASS	0	WC	2280	(none) 
+BUILDING_HZ_KOLOSSI_SUGAR_WORKS	Kolossi Sugar Works	MEDIEVAL	56	TECH_HZ_SUGAR_REFINING	0	TH	2280	HZ\art\prod\splash\hz_kolossi_sugar_works.png
+BUILDING_HZ_TOLEDO_TRANSLATORS	Toledo School of Translators	MEDIEVAL	56	TECH_HZ_TRANSLATION_MOVEMENT	0	CT	2280	HZ\art\prod\splash\hz_toledo_translators.png
+BUILDING_HZ_FUGGEREI	Fuggerei	MEDIEVAL	57	TECH_HZ_PIOUS_ENDOWMENTS	0	RA	2280	HZ\art\prod\splash\hz_fuggerei.png
+BUILDING_HZ_LAZARETI_DUBROVNIK	Lazareti of Dubrovnik	MEDIEVAL	57	TECH_HZ_QUARANTINE	0	CU	2280	HZ\art\prod\splash\hz_lazareti_dubrovnik.png
+BUILDING_HZ_LAZZARETTO_VECCHIO	Lazzaretto Vecchio	MEDIEVAL	57	TECH_HZ_QUARANTINE	0	HC	2064	HZ\art\prod\splash\hz_lazzaretto_vecchio.png
+BUILDING_HZ_MALBORK_CASTLE	Malbork Castle	MEDIEVAL	57	TECH_HZ_CASTLE_BUILDING	0	PF	2280	HZ\art\prod\splash\hz_malbork_castle.png
+BUILDING_HZ_MARAGHEH_OBSERVATORY	Maragheh Observatory	MEDIEVAL	57	TECH_HZ_NAKED_EYE_OBSERVATORIES	0	RZ	2280	HZ\art\prod\splash\hz_maragheh_observatory.png
+BUILDING_HZ_REIMS_CATHEDRAL	Reims Cathedral	MEDIEVAL	57	TECH_HZ_CORONATION_RITES	0	RC	2280	HZ\art\prod\splash\hz_reims_cathedral.png
+BUILDING_HZ_TOWER_OF_LONDON	Tower of London	MEDIEVAL	57	TECH_HZ_CASTLE_BUILDING	0	CR	2280	HZ\art\prod\splash\hz_tower_of_london.png
+BUILDING_HZ_URANIBORG	Uraniborg	MEDIEVAL	57	TECH_HZ_NAKED_EYE_OBSERVATORIES	0	HR	2550	HZ\art\prod\splash\hz_uraniborg.png
+BUILDING_HZ_VISCONTI_SFORZA_TAROT	Visconti-Sforza Tarot	MEDIEVAL	57	TECH_HZ_PLAYING_CARDS	0	CA	2280	HZ\art\prod\splash\hz_visconti_sforza_tarot.png
+BUILDING_HZ_BIERTAN_FORTIFIED_CHURCH	Biertan Fortified Church	MEDIEVAL	58	TECH_HZ_FRONTIER_SETTLEMENT	0	RM	2280	HZ\art\prod\splash\hz_biertan_fortified_church.png
+BUILDING_HZ_ELEPHANT_CLOCK	Elephant Clock	MEDIEVAL	58	TECH_HZ_INGENIOUS_DEVICES	0	RR	2280	HZ\art\prod\splash\hz_elephant_clock.png
+BUILDING_HZ_GATTAMELATA	Equestrian Statue of Gattamelata	MEDIEVAL	58	TECH_HZ_FREE_COMPANIES	0	RW	2280	HZ\art\prod\splash\hz_gattamelata.png
+BUILDING_HZ_OUTLOOK_TOWER	Outlook Tower	MEDIEVAL	58	TECH_HZ_CAMERA_OBSCURA	0	RV	2280	HZ\art\prod\splash\hz_outlook_tower.png
+BUILDING_HZ_PALAZZO_DATINI	Palazzo Datini	MEDIEVAL	58	TECH_HZ_MERCHANT_COURIERS	0	RU	2280	HZ\art\prod\splash\hz_palazzo_datini.png
+BUILDING_HZ_PALA_D_ORO	Pala d'Oro	MEDIEVAL	58	TECH_HZ_ENAMELLING	0	RJ	2280	HZ\art\prod\splash\hz_pala_d_oro.png
+BUILDING_HZ_SCANIA_MARKET	Scania Market	MEDIEVAL	58	TECH_HZ_HERRING_FISHERY	0	RN	2280	HZ\art\prod\splash\hz_scania_market.png
+BUILDING_HZ_ST_GEORGES_CHAPEL	St George's Chapel	MEDIEVAL	58	TECH_HZ_ORDERS_OF_KNIGHTHOOD	0	RC	2280	HZ\art\prod\splash\hz_st_georges_chapel.png
+BUILDING_HZ_MONPAZIER	Monpazier	MEDIEVAL	59	TECH_HZ_PLANNED_TOWNS	0	RY	2280	HZ\art\prod\splash\hz_monpazier.png
+BUILDING_HZ_PEACOCK_THRONE	Peacock Throne	MEDIEVAL	59	TECH_HZ_GEM_CUTTING	0	RJ	2280	HZ\art\prod\splash\hz_peacock_throne.png
+BUILDING_HZ_RED_BAY_WHALING_STATION	Red Bay Whaling Station	MEDIEVAL	59	TECH_HZ_SALT_COD_TRADE	0	RN	2280	HZ\art\prod\splash\hz_red_bay_whaling_station.png
+BUILDING_HZ_LAVENHAM_GUILDHALL	Lavenham Guildhall	MEDIEVAL	60	TECH_HZ_PUTTING_OUT_SYSTEM	0	RG	2280	HZ\art\prod\splash\hz_lavenham_guildhall.png
+BUILDING_HZ_PORTUGUESE_SYNAGOGUE	Portuguese Synagogue	MEDIEVAL	60	TECH_HZ_DIASPORAS	0	RM	2280	HZ\art\prod\splash\hz_portuguese_synagogue.png
+BUILDING_HZ_ROTUNDA_HOSPITAL	Rotunda Hospital	MEDIEVAL	60	TECH_HZ_OBSTETRICS	0	RD	2280	HZ\art\prod\splash\hz_rotunda_hospital.png
+BUILDING_HZ_SCHOOL_OF_SALAMANCA	School of Salamanca	MEDIEVAL	60	TECH_HZ_PRICE_THEORY	0	LE	2280	HZ\art\prod\splash\hz_school_of_salamanca.png
+BUILDING_HZ_SELIMIYE_MOSQUE	Selimiye Mosque	RENAISSANCE	61	TECH_RENAISSANCE_LIFESTYLE	0	PA	2370	HZ\art\prod\splash\hz_selimiye_mosque.png
+BUILDING_HZ_CREMONA_VIOLIN_MAKERS	Cremona Violin Makers	RENAISSANCE	62	TECH_HUMANISM	0	XA	2460	HZ\art\prod\splash\hz_cremona_violin_makers.png
+BUILDING_HZ_DORPAT_REFRACTOR	Great Dorpat Refractor	RENAISSANCE	62	TECH_HZ_ACHROMATIC_LENSES	0	CL	2460	HZ\art\prod\splash\hz_dorpat_refractor.png
+BUILDING_HZ_GUTENBERGS_PRESS	Gutenberg's Press	RENAISSANCE	62	TECH_PRINTING_PRESS	0	HR	2460	HZ\art\prod\splash\hz_gutenbergs_press.png
+BUILDING_HZ_HOLYHEAD_ROAD	Holyhead Road	RENAISSANCE	62	TECH_HZ_TURNPIKE_ROADS	0	CW	2460	HZ\art\prod\splash\hz_holyhead_road.png
+BUILDING_HZ_JIKJI	Jikji	RENAISSANCE	62	TECH_PRINTING_PRESS	0	PC	2460	HZ\art\prod\splash\hz_jikji.png
+BUILDING_HZ_OFFICINA_PLANTINIANA	Officina Plantiniana	RENAISSANCE	62	TECH_PRINTING_PRESS	0	PF	2460	HZ\art\prod\splash\hz_officina_plantiniana.png
+BUILDING_HZ_PALAZZO_SAN_GIORGIO	Palazzo San Giorgio	RENAISSANCE	62	TECH_HZ_DOUBLE_ENTRY_BOOKKEEPING	0	TP	2460	HZ\art\prod\splash\hz_palazzo_san_giorgio.png
+BUILDING_HZ_REGISTAN	Registan of Samarkand	RENAISSANCE	62	TECH_HUMANISM	0	PC	2460	HZ\art\prod\splash\hz_registan.png
+BUILDING_HZ_RIBEIRA_DAS_NAUS	Ribeira das Naus	RENAISSANCE	62	TECH_HZ_FULL_RIGGED_SHIPS	0	TQ	2460	HZ\art\prod\splash\hz_ribeira_das_naus.png
+BUILDING_HZ_TEATRO_OLIMPICO	Teatro Olimpico	RENAISSANCE	62	TECH_HZ_STAGECRAFT	0	CS	2460	HZ\art\prod\splash\hz_teatro_olimpico.png
+BUILDING_HZ_VAN_EYCKS_STUDIO	Van Eyck's Studio	RENAISSANCE	62	TECH_OIL_PAINTING	0	HR	2460	HZ\art\prod\splash\hz_van_eycks_studio.png
+BUILDING_HZ_VESALIUS_FABRICA	Vesalius' Fabrica	RENAISSANCE	62	TECH_PRINTING_PRESS	0	XA	2460	HZ\art\prod\splash\hz_vesalius_fabrica.png
+BUILDING_HZ_CASA_DE_CONTRATACION	Casa de Contratacion	RENAISSANCE	63	TECH_HZ_MAP_PROJECTION	0	TC	2550	HZ\art\prod\splash\hz_casa_de_contratacion.png
+BUILDING_HZ_HELLBRUNN_TRICK_FOUNTAINS	Trick Fountains of Hellbrunn	RENAISSANCE	63	TECH_FREE_ARTISTRY	0	QF	2550	HZ\art\prod\splash\hz_hellbrunn_trick_fountains.png
+BUILDING_HZ_HWASEONG_FORTRESS	Hwaseong Fortress	RENAISSANCE	63	TECH_HZ_BASTION_FORTIFICATION	0	PC	2550	HZ\art\prod\splash\hz_hwaseong_fortress.png
+BUILDING_HZ_PALMANOVA	Palmanova	RENAISSANCE	63	TECH_HZ_BASTION_FORTIFICATION	0	CR	2550	HZ\art\prod\splash\hz_palmanova.png
+BUILDING_HZ_TEATRO_SAN_CASSIANO	Teatro San Cassiano	RENAISSANCE	63	TECH_HZ_OPERA	0	TS	2550	HZ\art\prod\splash\hz_teatro_san_cassiano.png
+BUILDING_HZ_ACCADEMIA_DEL_CIMENTO	Accademia del Cimento	RENAISSANCE	64	TECH_WEATHER_FORECASTING	0	HR	2640	HZ\art\prod\splash\hz_accademia_del_cimento.png
+BUILDING_HZ_CULTURE_BUGIS	Culture (Bugis)	RENAISSANCE	64	TECH_NAVIGATION	0	WC	2640	(none) 
+BUILDING_HZ_FASIL_GHEBBI	Royal Enclosure of Gondar	RENAISSANCE	64	TECH_DIVINE_RIGHT	0	PA	2640	HZ\art\prod\splash\hz_fasil_ghebbi.png
+BUILDING_HZ_PUNAKHA_DZONG	Punakha Dzong	RENAISSANCE	64	TECH_JURISPRUDENCE	0	PB	2640	HZ\art\prod\splash\hz_punakha_dzong.png
+BUILDING_HZ_SAINT_BASILS_CATHEDRAL	Saint Basil's Cathedral	RENAISSANCE	64	TECH_DIVINE_RIGHT	0	PF	2640	HZ\art\prod\splash\hz_saint_basils_cathedral.png
+BUILDING_HZ_AYUTTHAYA	Port of Ayutthaya	RENAISSANCE	65	TECH_HZ_RESIDENT_EMBASSIES	0	PB	2640	HZ\art\prod\splash\hz_ayutthaya.png
+BUILDING_HZ_BOTANICAL_GARDEN_OF_PADUA	Botanical Garden of Padua	RENAISSANCE	65	TECH_HZ_PHYSIC_GARDENS	0	TB	2640	HZ\art\prod\splash\hz_botanical_garden_of_padua.png
+BUILDING_HZ_CAFE_PROCOPE	Cafe Procope	RENAISSANCE	65	TECH_HZ_COFFEEHOUSES	0	TH	2640	HZ\art\prod\splash\hz_cafe_procope.png
+BUILDING_HZ_GUARANI_MISSIONS	Jesuit Missions of the Guarani	RENAISSANCE	65	TECH_HZ_REFORMATION	0	PG	2640	HZ\art\prod\splash\hz_guarani_missions.png
+BUILDING_HZ_MINT_OF_POTOSI	Mint of Potosi	RENAISSANCE	65	TECH_HZ_SILVER_AMALGAMATION	0	HR	2550	HZ\art\prod\splash\hz_mint_of_potosi.png
+BUILDING_HZ_VALENCIANA_MINE	Valenciana Mine	RENAISSANCE	65	TECH_HZ_SILVER_AMALGAMATION	0	CM	2640	HZ\art\prod\splash\hz_valenciana_mine.png
+BUILDING_HZ_AMSTERDAM_BOURSE	Amsterdam Bourse	RENAISSANCE	66	TECH_CORPORATION	0	HR	2730	HZ\art\prod\splash\hz_amsterdam_bourse.png
+BUILDING_HZ_DON_QUIXOTE	Don Quixote	RENAISSANCE	66	TECH_HZ_THE_NOVEL	0	CT	2730	HZ\art\prod\splash\hz_don_quixote.png
+BUILDING_HZ_IBADAT_KHANA	Ibadat Khana	RENAISSANCE	66	TECH_HZ_TOLERATION	0	CP	2730	HZ\art\prod\splash\hz_ibadat_khana.png
+BUILDING_HZ_LEVANT_COMPANY_HOUSE	Levant Company House	RENAISSANCE	66	TECH_MERCANTILISM	0	JC	-1	(none) 
+BUILDING_HZ_MANILA_GALLEON	Manila Galleon	RENAISSANCE	66	TECH_MERCANTILISM	0	HR	2730	HZ\art\prod\splash\hz_manila_galleon.png
+BUILDING_HZ_MUSEUM_WORMIANUM	Museum Wormianum	RENAISSANCE	66	TECH_CRITICAL_THOUGHT	0	QC	2730	HZ\art\prod\splash\hz_museum_wormianum.png
+BUILDING_HZ_NAQSH_E_JAHAN	Naqsh-e Jahan Square	RENAISSANCE	66	TECH_MERCANTILISM	0	PA	2730	HZ\art\prod\splash\hz_naqsh_e_jahan.png
+BUILDING_HZ_OOST_INDISCH_HUIS	Oost-Indisch Huis	RENAISSANCE	66	TECH_CORPORATION	0	FC		(none) 
+BUILDING_HZ_SHALIMAR_GARDENS	Shalimar Gardens	RENAISSANCE	66	TECH_HZ_LANDSCAPE_GARDENS	0	PB	2730	HZ\art\prod\splash\hz_shalimar_gardens.png
+BUILDING_HZ_STOWE_GARDENS	Stowe Gardens	RENAISSANCE	66	TECH_HZ_LANDSCAPE_GARDENS	0	CG	2730	HZ\art\prod\splash\hz_stowe_gardens.png
+BUILDING_HZ_CANAL_DU_MIDI	Canal du Midi	RENAISSANCE	67	TECH_HZ_CANAL_LOCKS	0	TA	2850	HZ\art\prod\splash\hz_canal_du_midi.png
+BUILDING_HZ_CRISTOFORI_PIANOFORTE	Cristofori's Pianoforte	RENAISSANCE	67	TECH_SCIENTIFIC_METHOD	0	XA	2850	HZ\art\prod\splash\hz_cristofori_pianoforte.png
+BUILDING_HZ_ERIE_CANAL	Erie Canal	RENAISSANCE	67	TECH_HZ_CANAL_LOCKS	0	PG	2850	HZ\art\prod\splash\hz_erie_canal.png
+BUILDING_HZ_STRASBOURG_ASTRONOMICAL_CLOCK	Strasbourg Astronomical Clock	RENAISSANCE	67	TECH_HZ_PENDULUM_CLOCK	0	TK	2850	HZ\art\prod\splash\hz_strasbourg_astronomical_clock.png
+BUILDING_HZ_TURTLE_SHIP_YARDS	Turtle Ship Yards	RENAISSANCE	67	TECH_NAVAL_TACTICS	0	HR	2850	HZ\art\prod\splash\hz_turtle_ship_yards.png
+BUILDING_HZ_BANK_OF_ENGLAND	Bank of England	RENAISSANCE	68	TECH_HZ_CENTRAL_BANKING	0	TP	2850	HZ\art\prod\splash\hz_bank_of_england.png
+BUILDING_HZ_DUYTSCHE_MATHEMATIQUE	Duytsche Mathematique	RENAISSANCE	68	TECH_HZ_MILITARY_DRILL	0	RW	2850	HZ\art\prod\splash\hz_duytsche_mathematique.png
+BUILDING_HZ_MAGDEBURG_HEMISPHERES	Magdeburg Hemispheres	RENAISSANCE	68	TECH_HZ_AIR_PRESSURE	0	LQ	2850	HZ\art\prod\splash\hz_magdeburg_hemispheres.png
+BUILDING_HZ_MUNSTER_HALL_OF_PEACE	Munster Hall of Peace	RENAISSANCE	68	TECH_HZ_LAW_OF_NATIONS	0	TJ	2850	HZ\art\prod\splash\hz_munster_hall_of_peace.png
+BUILDING_HZ_NAPIERS_BONES	Napier's Bones	RENAISSANCE	68	TECH_HZ_LOGARITHMS	0	TN	2850	HZ\art\prod\splash\hz_napiers_bones.png
+BUILDING_HZ_PASCALINE	Pascaline	RENAISSANCE	68	TECH_HZ_PROBABILITY	0	TN	2850	HZ\art\prod\splash\hz_pascaline.png
+BUILDING_HZ_ROYAL_SOCIETY	The Royal Society	RENAISSANCE	68	TECH_HZ_SCIENTIFIC_SOCIETIES	0	HR	2730	HZ\art\prod\splash\hz_royal_society.png
+BUILDING_HZ_ARSENAL_LABORATORY	Arsenal Laboratory	RENAISSANCE	69	TECH_CHEMISTRY	0	JC	-1	(none) 
+BUILDING_HZ_DOWN_SURVEY	Down Survey	RENAISSANCE	69	TECH_HZ_POLITICAL_ARITHMETIC	0	LE	2970	HZ\art\prod\splash\hz_down_survey.png
+BUILDING_HZ_HUNMINJEONGEUM	Hunminjeongeum	RENAISSANCE	69	TECH_HZ_STANDARD_LANGUAGES	0	RL	2970	HZ\art\prod\splash\hz_hunminjeongeum.png
+BUILDING_HZ_KEMPELENS_CHESS_TURK	Kempelen's Chess Turk	RENAISSANCE	69	TECH_ENLIGHTENMENT	0	QC	2970	HZ\art\prod\splash\hz_kempelens_chess_turk.png
+BUILDING_HZ_LEEUWENHOEKS_MICROSCOPES	Leeuwenhoek's Microscopes	RENAISSANCE	69	TECH_MICROBIOLOGY	0	HR	2970	HZ\art\prod\splash\hz_leeuwenhoeks_microscopes.png
+BUILDING_HZ_ROYAL_POLYTECHNIC_INSTITUTION	Royal Polytechnic Institution	RENAISSANCE	69	TECH_HZ_MAGIC_LANTERN	0	RV	2970	HZ\art\prod\splash\hz_royal_polytechnic_institution.png
+BUILDING_HZ_ENCYCLOPEDIE	The Encyclopedie	RENAISSANCE	70	TECH_HZ_ENCYCLOPEDISM	0	HR	2970	HZ\art\prod\splash\hz_encyclopedie.png
+BUILDING_HZ_LINNAEAN_GARDEN	Linnaean Garden	RENAISSANCE	70	TECH_BIOLOGY	0	HR	3090	HZ\art\prod\splash\hz_linnaean_garden.png
+BUILDING_HZ_SALPETRIERE	La Salpêtrière	RENAISSANCE	70	TECH_HZ_NEUROLOGY	0	CN	3090	HZ\art\prod\splash\hz_salpetriere.png
+BUILDING_HZ_ST_ROLLOX_CHEMICAL_WORKS	St Rollox Chemical Works	RENAISSANCE	70	TECH_HZ_HEAVY_CHEMICALS	0	CF	3090	HZ\art\prod\splash\hz_st_rollox_chemical_works.png
+BUILDING_HZ_CONSOO_HALL	Consoo Hall	RENAISSANCE	71	TECH_ECONOMICS	0	JC	-1	(none) 
+BUILDING_HZ_DUDLEY_CASTLE_ENGINE	Dudley Castle Engine	RENAISSANCE	71	TECH_HZ_ATMOSPHERIC_ENGINE	0	TE	3210	HZ\art\prod\splash\hz_dudley_castle_engine.png
+BUILDING_HZ_DUNMORE_PINEAPPLE	The Dunmore Pineapple	RENAISSANCE	71	TECH_BOTANY	0	QF	3210	HZ\art\prod\splash\hz_dunmore_pineapple.png
+BUILDING_HZ_KEW_GARDENS	Kew Gardens	RENAISSANCE	71	TECH_BOTANY	0	HR	3210	HZ\art\prod\splash\hz_kew_gardens.png
+BUILDING_HZ_ARTS_ET_METIERS	Conservatoire des Arts et Metiers	RENAISSANCE	72	TECH_REPLACEABLE_PARTS	0	XA	3330	HZ\art\prod\splash\hz_arts_et_metiers.png
+BUILDING_HZ_CITADELLE_LAFERRIERE	Citadelle Laferriere	RENAISSANCE	72	TECH_NATIONALISM	0	PG	3330	HZ\art\prod\splash\hz_citadelle_laferriere.png
+BUILDING_HZ_HOLKHAM_HALL	Holkham Hall	RENAISSANCE	72	TECH_HZ_SELECTIVE_BREEDING	0	TF	3330	HZ\art\prod\splash\hz_holkham_hall.png
+BUILDING_HZ_IRON_BRIDGE	The Iron Bridge	RENAISSANCE	72	TECH_HZ_COKE_SMELTING	0	TG	3330	HZ\art\prod\splash\hz_iron_bridge.png
+BUILDING_HZ_LAVOISIER_LABORATORY	Lavoisier's Laboratory	RENAISSANCE	72	TECH_HZ_PNEUMATIC_CHEMISTRY	0	CF	3330	HZ\art\prod\splash\hz_lavoisier_laboratory.png
+BUILDING_HZ_MONTGOLFIER_WORKSHOP	Montgolfier Workshop	RENAISSANCE	72	TECH_HOT_AIR_BALLOON	0	HR	3330	HZ\art\prod\splash\hz_montgolfier_workshop.png
+BUILDING_HZ_PNEUMATIC_INSTITUTION	Pneumatic Institution	RENAISSANCE	72	TECH_HZ_PNEUMATIC_CHEMISTRY	0	CF	3330	HZ\art\prod\splash\hz_pneumatic_institution.png
+BUILDING_HZ_PORTSMOUTH_BLOCK_MILLS	Portsmouth Block Mills	RENAISSANCE	72	TECH_REPLACEABLE_PARTS	0	HR	3330	HZ\art\prod\splash\hz_portsmouth_block_mills.png
+BUILDING_HZ_SALTAIRE	Saltaire	RENAISSANCE	72	TECH_HZ_WATER_CLOSETS	0	CO	3330	HZ\art\prod\splash\hz_saltaire.png
+BUILDING_HZ_STRUVE_GEODETIC_ARC	Struve Geodetic Arc	RENAISSANCE	72	TECH_HZ_GEODESY	0	TC	3330	HZ\art\prod\splash\hz_struve_geodetic_arc.png
+BUILDING_HZ_VOYAGE_OF_THE_BEAGLE	Voyage of the Beagle	RENAISSANCE	72	TECH_HZ_SCIENTIFIC_EXPEDITIONS	0	TB	3330	HZ\art\prod\splash\hz_voyage_of_the_beagle.png
+BUILDING_HZ_CHAPPE_TELEGRAPH_LINE	Chappe Telegraph Line	RENAISSANCE	73	TECH_HZ_SEMAPHORE_LINES	0	TW	3480	HZ\art\prod\splash\hz_chappe_telegraph_line.png
+BUILDING_HZ_LILIENTHALS_FLYING_HILL	Lilienthal's Flying Hill	RENAISSANCE	73	TECH_HZ_AERODYNAMICS	0	CV	3480	HZ\art\prod\splash\hz_lilienthals_flying_hill.png
+BUILDING_HZ_WINTER_RIDING_SCHOOL	Winter Riding School	RENAISSANCE	73	TECH_HZ_RIDING_ACADEMIES	0	RH	3480	HZ\art\prod\splash\hz_winter_riding_school.png
+BUILDING_HZ_BRITISH_MUSEUM	British Museum	RENAISSANCE	74	TECH_HZ_PUBLIC_MUSEUMS	0	CB	3480	HZ\art\prod\splash\hz_british_museum.png
+BUILDING_HZ_SOCIETAS_METEOROLOGICA_PALATINA	Societas Meteorologica Palatina	RENAISSANCE	74	TECH_HZ_CLIMATOLOGY	0	CC	3480	HZ\art\prod\splash\hz_societas_meteorologica_palatina.png
+BUILDING_HZ_THAMES_MARINE_POLICE_OFFICE	Thames Marine Police Office	RENAISSANCE	74	TECH_HZ_MODERN_POLICING	0	CH	3480	HZ\art\prod\splash\hz_thames_marine_police_office.png
+BUILDING_HZ_THOMASON_TRACTS	Thomason Tracts	RENAISSANCE	74	TECH_HZ_PAMPHLETEERING	0	RF	3480	HZ\art\prod\splash\hz_thomason_tracts.png
+BUILDING_HZ_TIERGARTEN_SCHOENBRUNN	Tiergarten Schoenbrunn	RENAISSANCE	74	TECH_HZ_ZOOLOGICAL_GARDENS	0	CZ	3480	HZ\art\prod\splash\hz_tiergarten_schoenbrunn.png
+BUILDING_HZ_TSAR_CANNON	Tsar Cannon	RENAISSANCE	74	TECH_HZ_CANNON_FOUNDING	0	RP	3480	HZ\art\prod\splash\hz_tsar_cannon.png
+BUILDING_HZ_YORK_RETREAT	York Retreat	RENAISSANCE	74	TECH_HZ_PSYCHIATRY	0	CN	3480	HZ\art\prod\splash\hz_york_retreat.png
+BUILDING_HZ_BARA_IMAMBARA	Bara Imambara	RENAISSANCE	75	TECH_HZ_POOR_RELIEF	0	RA	3480	HZ\art\prod\splash\hz_bara_imambara.png
+BUILDING_HZ_JEUNES_SOURDS	Institut National de Jeunes Sourds	RENAISSANCE	75	TECH_HZ_SIGN_LANGUAGES	0	CN	3480	HZ\art\prod\splash\hz_jeunes_sourds.png
+BUILDING_HZ_PRINCIPIA	Principia	RENAISSANCE	75	TECH_HZ_CELESTIAL_MECHANICS	0	RZ	3480	HZ\art\prod\splash\hz_principia.png
+BUILDING_HZ_ROYAL_ARTILLERY_COLLEGE	Royal Artillery College	RENAISSANCE	75	TECH_HZ_GUNNERY	0	RP	3480	HZ\art\prod\splash\hz_royal_artillery_college.png
+BUILDING_HZ_VAUXHALL_GARDENS	Vauxhall Gardens	RENAISSANCE	75	TECH_HZ_PLEASURE_GARDENS	0	RE	3480	HZ\art\prod\splash\hz_vauxhall_gardens.png
+BUILDING_HZ_GOBELINS_MANUFACTORY	Gobelins Manufactory	RENAISSANCE	76	TECH_HZ_ROYAL_MANUFACTORIES	0	RJ	3480	HZ\art\prod\splash\hz_gobelins_manufactory.png
+BUILDING_HZ_JAQUET_DROZ_AUTOMATA	Jaquet-Droz Automata	RENAISSANCE	76	TECH_HZ_PROGRAMMABLE_AUTOMATA	0	RR	3480	HZ\art\prod\splash\hz_jaquet_droz_automata.png
+BUILDING_HZ_LANTERNS_OF_LA_REYNIE	Lanterns of La Reynie	RENAISSANCE	76	TECH_HZ_STREET_LIGHTING	0	LB	3480	HZ\art\prod\splash\hz_lanterns_of_la_reynie.png
+BUILDING_HZ_MOUNT_AUBURN_CEMETERY	Mount Auburn Cemetery	RENAISSANCE	76	TECH_HZ_GARDEN_CEMETERIES	0	RT	3480	HZ\art\prod\splash\hz_mount_auburn_cemetery.png
+BUILDING_HZ_RAVENHEAD_CASTING_HALL	Ravenhead Casting Hall	RENAISSANCE	76	TECH_HZ_PLATE_GLASS	0	RK	3480	HZ\art\prod\splash\hz_ravenhead_casting_hall.png
+BUILDING_HZ_SOLDIERS_NATIONAL_CEMETERY	Soldiers' National Cemetery	RENAISSANCE	76	TECH_HZ_GARDEN_CEMETERIES	0	RT	3480	HZ\art\prod\splash\hz_soldiers_national_cemetery.png
+BUILDING_HZ_SRIRANGAPATNA_FORT	Srirangapatna Fort	RENAISSANCE	76	TECH_HZ_WAR_ROCKETS	0	RP	3480	HZ\art\prod\splash\hz_srirangapatna_fort.png
+BUILDING_HZ_CORDOUAN_LIGHTHOUSE	Cordouan Lighthouse	RENAISSANCE	77	TECH_HZ_LIGHTHOUSE_OPTICS	0	LB	3480	HZ\art\prod\splash\hz_cordouan_lighthouse.png
+BUILDING_HZ_CROMFORD_MILL	Cromford Mill	RENAISSANCE	77	TECH_HZ_FACTORY_SYSTEM	0	RG	3480	HZ\art\prod\splash\hz_cromford_mill.png
+BUILDING_HZ_ROYAL_SMALL_ARMS_FACTORY	Royal Small Arms Factory	RENAISSANCE	77	TECH_HZ_PERCUSSION_IGNITION	0	RP	3480	HZ\art\prod\splash\hz_royal_small_arms_factory.png
+BUILDING_HZ_MUHAMMAD_ALI_MOSQUE	Mosque of Muhammad Ali	INDUSTRIAL	78	TECH_INDUSTRIAL_LIFESTYLE	0	PA	3630	HZ\art\prod\splash\hz_muhammad_ali_mosque.png
+BUILDING_HZ_TOMIOKA_SILK_MILL	Tomioka Silk Mill	INDUSTRIAL	78	TECH_INDUSTRIAL_LIFESTYLE	0	PC	3630	HZ\art\prod\splash\hz_tomioka_silk_mill.png
+BUILDING_HZ_HUMBOLDT_UNIVERSITY	Humboldt University	INDUSTRIAL	79	TECH_HZ_RESEARCH_UNIVERSITIES	0	TU	3780	HZ\art\prod\splash\hz_humboldt_university.png
+BUILDING_HZ_SAGRADA_FAMILIA	Sagrada Familia	INDUSTRIAL	79	TECH_ROMANTICISM	0	PF	3780	HZ\art\prod\splash\hz_sagrada_familia.png
+BUILDING_HZ_BARNUMS_AMERICAN_MUSEUM	Barnum's American Museum	INDUSTRIAL	80	TECH_JOURNALISM	0	QC	3930	HZ\art\prod\splash\hz_barnums_american_museum.png
+BUILDING_HZ_CENTRAL_ANDEAN_RAILWAY	Central Andean Railway	INDUSTRIAL	80	TECH_RAILROAD	0	PG	3930	HZ\art\prod\splash\hz_central_andean_railway.png
+BUILDING_HZ_CHALLENGER_EXPEDITION	Challenger Expedition	INDUSTRIAL	80	TECH_HZ_OCEANOGRAPHY	0	HI	3780	HZ\art\prod\splash\hz_challenger_expedition.png
+BUILDING_HZ_CHHATRAPATI_SHIVAJI_TERMINUS	Chhatrapati Shivaji Terminus	INDUSTRIAL	80	TECH_RAILROAD	0	PB	3930	HZ\art\prod\splash\hz_chhatrapati_shivaji_terminus.png
+BUILDING_HZ_CROIX_ROUSSE	Croix-Rousse Silk Quarter	INDUSTRIAL	80	TECH_HZ_JACQUARD_LOOM	0	TL	3930	HZ\art\prod\splash\hz_croix_rousse.png
+BUILDING_HZ_FLEET_STREET	Fleet Street	INDUSTRIAL	80	TECH_JOURNALISM	0	HI	3930	HZ\art\prod\splash\hz_fleet_street.png
+BUILDING_HZ_HEJAZ_RAILWAY	Hejaz Railway	INDUSTRIAL	80	TECH_RAILROAD	0	PA	3930	HZ\art\prod\splash\hz_hejaz_railway.png
+BUILDING_HZ_OCEANOGRAPHIC_MUSEUM_MONACO	Oceanographic Museum of Monaco	INDUSTRIAL	80	TECH_HZ_OCEANOGRAPHY	0	TQ	3930	HZ\art\prod\splash\hz_oceanographic_museum_monaco.png
+BUILDING_HZ_ROYAL_INSTITUTION	Royal Institution	INDUSTRIAL	80	TECH_HZ_VOLTAIC_PILE	0	TE	3930	HZ\art\prod\splash\hz_royal_institution.png
+BUILDING_HZ_SS_GREAT_BRITAIN	SS Great Britain	INDUSTRIAL	80	TECH_SCREW_PROPELLER	0	HI	3930	HZ\art\prod\splash\hz_ss_great_britain.png
+BUILDING_HZ_MAUDSLAYS_WORKSHOP	Maudslay's Workshop	INDUSTRIAL	81	TECH_MACHINE_TOOLS	0	HI	4080	HZ\art\prod\splash\hz_maudslays_workshop.png
+BUILDING_HZ_PASTEUR_INSTITUTE	Pasteur Institute	INDUSTRIAL	81	TECH_HZ_GERM_THEORY	0	TM	4080	HZ\art\prod\splash\hz_pasteur_institute.png
+BUILDING_HZ_PICCADILLY_LIGHTS	Piccadilly Lights	INDUSTRIAL	81	TECH_HZ_ADVERTISING	0	TP	4620	HZ\art\prod\splash\hz_piccadilly_lights.png
+BUILDING_HZ_YELLOWSTONE	Yellowstone	INDUSTRIAL	81	TECH_WILDLIFE_CONSERVATION	0	HI	4080	HZ\art\prod\splash\hz_yellowstone.png
+BUILDING_HZ_CHINCHA_GUANO_WORKS	Chincha Islands Guano Works	INDUSTRIAL	82	TECH_HZ_MINERAL_FERTILIZERS	0	TR	4260	HZ\art\prod\splash\hz_chincha_guano_works.png
+BUILDING_HZ_ETHER_DOME	Ether Dome	INDUSTRIAL	82	TECH_HZ_ANESTHESIA	0	TM	4260	HZ\art\prod\splash\hz_ether_dome.png
+BUILDING_HZ_GREENFORD_DYE_WORKS	Greenford Dye Works	INDUSTRIAL	82	TECH_HZ_SYNTHETIC_DYES	0	TL	4260	HZ\art\prod\splash\hz_greenford_dye_works.png
+BUILDING_HZ_HENRY_DRAPER_CATALOGUE	Henry Draper Catalogue	INDUSTRIAL	82	TECH_HZ_SPECTROSCOPY	0	CL	4260	HZ\art\prod\splash\hz_henry_draper_catalogue.png
+BUILDING_HZ_ROTHAMSTED_EXPERIMENTAL_STATION	Rothamsted Experimental Station	INDUSTRIAL	82	TECH_HZ_MINERAL_FERTILIZERS	0	TF	4260	HZ\art\prod\splash\hz_rothamsted_experimental_station.png
+BUILDING_HZ_ASWAN_LOW_DAM	Aswan Low Dam	INDUSTRIAL	83	TECH_AGRICULTURAL_ENGINEERING	0	PA	4440	HZ\art\prod\splash\hz_aswan_low_dam.png
+BUILDING_HZ_BAZALGETTES_SEWERS	Bazalgette's Sewers	INDUSTRIAL	83	TECH_MODERN_SANITATION	0	HI	4440	HZ\art\prod\splash\hz_bazalgettes_sewers.png
+BUILDING_HZ_BROOKLYN_BRIDGE	Brooklyn Bridge	INDUSTRIAL	83	TECH_STEEL	0	HI	4440	HZ\art\prod\splash\hz_brooklyn_bridge.png
+BUILDING_HZ_GOLDFIELDS_PIPELINE	Goldfields Water Supply Scheme	INDUSTRIAL	83	TECH_MODERN_SANITATION	0	PG	4440	HZ\art\prod\splash\hz_goldfields_pipeline.png
+BUILDING_HZ_HOME_INSURANCE_BUILDING	Home Insurance Building	INDUSTRIAL	83	TECH_HZ_ELEVATORS	0	TA	4440	HZ\art\prod\splash\hz_home_insurance_building.png
+BUILDING_HZ_KAISERSWERTH_DEACONESS_INSTITUTE	Kaiserswerth Deaconess Institute	INDUSTRIAL	83	TECH_MODERN_SANITATION	0	PF	4440	HZ\art\prod\splash\hz_kaiserswerth_deaconess_institute.png
+BUILDING_HZ_NOBEL_FOUNDATION	Nobel Foundation	INDUSTRIAL	83	TECH_NITROGLYCERIN	0	HI	4440	HZ\art\prod\splash\hz_nobel_foundation.png
+BUILDING_HZ_ROCHDALE_PIONEERS	Rochdale Pioneers	INDUSTRIAL	84	TECH_LABOR_UNIONS	0	XA	4620	HZ\art\prod\splash\hz_rochdale_pioneers.png
+BUILDING_HZ_SPRINGFIELD_ARMORY	Springfield Armory	INDUSTRIAL	84	TECH_SEMI_AUTOMATIC_WEAPONS	0	HI	4620	HZ\art\prod\splash\hz_springfield_armory.png
+BUILDING_HZ_TOUR_DE_FRANCE	Tour de France	INDUSTRIAL	84	TECH_BICYCLES	0	HI	4620	HZ\art\prod\splash\hz_tour_de_france.png
+BUILDING_HZ_WINCHESTER_HOUSE	Sarah Winchester's House	INDUSTRIAL	84	TECH_ELECTRICITY	0	QF	4620	HZ\art\prod\splash\hz_winchester_house.png
+BUILDING_HZ_CHEVALS_IDEAL_PALACE	Cheval's Ideal Palace	INDUSTRIAL	85	TECH_IMPRESSIONISM	0	QF	4800	HZ\art\prod\splash\hz_chevals_ideal_palace.png
+BUILDING_HZ_CORINTH_CANAL	Corinth Canal	INDUSTRIAL	85	TECH_CIVIL_ENGINEERING	0	PF	4800	HZ\art\prod\splash\hz_corinth_canal.png
+BUILDING_HZ_GANGES_CANAL	Ganges Canal	INDUSTRIAL	85	TECH_CIVIL_ENGINEERING	0	PB	4800	HZ\art\prod\splash\hz_ganges_canal.png
+BUILDING_HZ_HOOVER_DAM	Hoover Dam	INDUSTRIAL	85	TECH_HYDROELECTRICITY	0	HI	4800	HZ\art\prod\splash\hz_hoover_dam.png
+BUILDING_HZ_LAS_LAJAS_SANCTUARY	Las Lajas Sanctuary	INDUSTRIAL	85	TECH_CIVIL_ENGINEERING	0	PG	4800	HZ\art\prod\splash\hz_las_lajas_sanctuary.png
+BUILDING_HZ_MAISON_DU_PEUPLE	Maison du Peuple	INDUSTRIAL	85	TECH_CIVIL_ENGINEERING	0	XA	4800	HZ\art\prod\splash\hz_maison_du_peuple.png
+BUILDING_HZ_PANAMA_CANAL	Panama Canal	INDUSTRIAL	85	TECH_CIVIL_ENGINEERING	0	HI	4800	HZ\art\prod\splash\hz_panama_canal.png
+BUILDING_HZ_TRANS_SIBERIAN_RAILWAY	Trans-Siberian Railway	INDUSTRIAL	85	TECH_CIVIL_ENGINEERING	0	PC	4800	HZ\art\prod\splash\hz_trans_siberian_railway.png
+BUILDING_HZ_ADAMS_POWER_PLANT	Adams Power Plant	INDUSTRIAL	86	TECH_HZ_ALTERNATING_CURRENT	0	TE	4800	HZ\art\prod\splash\hz_adams_power_plant.png
+BUILDING_HZ_PEACE_PALACE	The Peace Palace	INDUSTRIAL	86	TECH_HZ_HUMANITARIAN_LAW	0	TJ	4800	HZ\art\prod\splash\hz_peace_palace.png
+BUILDING_HZ_RADIUM_INSTITUTE	Radium Institute	INDUSTRIAL	86	TECH_HZ_XRAYS	0	TM	4800	HZ\art\prod\splash\hz_radium_institute.png
+BUILDING_HZ_ROYAL_OBSERVATORY_GREENWICH	Royal Observatory, Greenwich	INDUSTRIAL	86	TECH_HZ_STANDARD_TIME	0	TK	4800	HZ\art\prod\splash\hz_royal_observatory_greenwich.png
+BUILDING_HZ_ROYAL_EXHIBITION_BUILDING	Royal Exhibition Building	INDUSTRIAL	87	TECH_HZ_WORLD_EXHIBITIONS	0	RE	4980	HZ\art\prod\splash\hz_royal_exhibition_building.png
+BUILDING_HZ_SPERRY_GYROSCOPE_WORKS	Sperry Gyroscope Works	INDUSTRIAL	87	TECH_GYROCOMPASS	0	HI	4980	HZ\art\prod\splash\hz_sperry_gyroscope_works.png
+BUILDING_HZ_SUEZ_CANAL	Suez Canal	INDUSTRIAL	87	TECH_FOREIGN_POLICY	0	HI	4980	HZ\art\prod\splash\hz_suez_canal.png
+BUILDING_HZ_WORLDS_COLUMBIAN_EXPOSITION	World's Columbian Exposition	INDUSTRIAL	87	TECH_HZ_WORLD_EXHIBITIONS	0	CI	5220	HZ\art\prod\splash\hz_worlds_columbian_exposition.png
+BUILDING_HZ_BATEAU_LAVOIR	Le Bateau-Lavoir	INDUSTRIAL	88	TECH_CUBISM	0	HI	5220	HZ\art\prod\splash\hz_bateau_lavoir.png
+BUILDING_HZ_DIFFERENCE_ENGINE	Difference Engine	INDUSTRIAL	88	TECH_HZ_MECHANICAL_COMPUTATION	0	TN	5220	HZ\art\prod\splash\hz_difference_engine.png
+BUILDING_HZ_LONDON_UNDERGROUND	London Underground	INDUSTRIAL	88	TECH_MASS_TRANSIT	0	HI	5220	HZ\art\prod\splash\hz_london_underground.png
+BUILDING_HZ_MOSCOW_METRO	Moscow Metro	INDUSTRIAL	88	TECH_MASS_TRANSIT	0	PF	5220	HZ\art\prod\splash\hz_moscow_metro.png
+BUILDING_HZ_PAVILLON_DE_BRETEUIL	Pavillon de Breteuil	INDUSTRIAL	88	TECH_HZ_INTERNATIONAL_ORGANIZATIONS	0	CD	5220	HZ\art\prod\splash\hz_pavillon_de_breteuil.png
+BUILDING_HZ_BERGGASSE_19	Berggasse 19	INDUSTRIAL	89	TECH_HZ_PSYCHOANALYSIS	0	CN	5220	HZ\art\prod\splash\hz_berggasse_19.png
+BUILDING_HZ_CENTRAL_PARK	Central Park	INDUSTRIAL	89	TECH_HZ_PUBLIC_PARKS	0	CG	5220	HZ\art\prod\splash\hz_central_park.png
+BUILDING_HZ_DRAKE_WELL	Drake Well	INDUSTRIAL	89	TECH_HZ_OIL_DRILLING	0	CM	5220	HZ\art\prod\splash\hz_drake_well.png
+BUILDING_HZ_LEVITTOWN	Levittown	INDUSTRIAL	89	TECH_HZ_SUBURBIA	0	CO	5220	HZ\art\prod\splash\hz_levittown.png
+BUILDING_HZ_LE_CHAT_NOIR	Le Chat Noir	INDUSTRIAL	89	TECH_HZ_VARIETY_THEATRE	0	CS	5220	HZ\art\prod\splash\hz_le_chat_noir.png
+BUILDING_HZ_MEIJI_JINGU	Meiji Jingu	INDUSTRIAL	89	TECH_HZ_PUBLIC_PARKS	0	PC	5220	HZ\art\prod\splash\hz_meiji_jingu.png
+BUILDING_HZ_RICHMOND_UNION_PASSENGER_RAILWAY	Richmond Union Passenger Railway	INDUSTRIAL	89	TECH_HZ_STREETCARS	0	CW	5220	HZ\art\prod\splash\hz_richmond_union_passenger_railway.png
+BUILDING_HZ_VILLA_DIODATI	Villa Diodati	INDUSTRIAL	89	TECH_HZ_SCIENCE_FICTION	0	CT	5220	HZ\art\prod\splash\hz_villa_diodati.png
+BUILDING_HZ_GREAT_FIRE_MONUMENT	Monument to the Great Fire of London	INDUSTRIAL	90	TECH_HZ_BUILDING_CODES	0	CU	5220	HZ\art\prod\splash\hz_great_fire_monument.png
+BUILDING_HZ_JURONG_ISLAND	Jurong Island	INDUSTRIAL	90	TECH_HZ_PETROCHEMICALS	0	CF	5220	HZ\art\prod\splash\hz_jurong_island.png
+BUILDING_HZ_KUTHODAW_PAGODA	Kuthodaw Pagoda	INDUSTRIAL	90	TECH_HZ_COMPARATIVE_RELIGION	0	PB	5220	HZ\art\prod\splash\hz_kuthodaw_pagoda.png
+BUILDING_HZ_PANATHENAIC_STADIUM	Panathenaic Stadium	INDUSTRIAL	90	TECH_HZ_SPORTS_FEDERATIONS	0	CA	5220	HZ\art\prod\splash\hz_panathenaic_stadium.png
+BUILDING_HZ_RINGSTRASSE	Ringstrasse	INDUSTRIAL	90	TECH_HZ_BOULEVARD_PLANNING	0	RY	5220	HZ\art\prod\splash\hz_ringstrasse.png
+BUILDING_HZ_BINGHAM_CANYON_MINE	Bingham Canyon Mine	INDUSTRIAL	91	TECH_HZ_OPEN_PIT_MINING	0	CM	5220	HZ\art\prod\splash\hz_bingham_canyon_mine.png
+BUILDING_HZ_BLACKPOOL_TOWER	Blackpool Tower	INDUSTRIAL	91	TECH_HZ_SEASIDE_RESORTS	0	CI	5220	HZ\art\prod\splash\hz_blackpool_tower.png
+BUILDING_HZ_FRANKFURT_KITCHEN	Frankfurt Kitchen	INDUSTRIAL	91	TECH_HZ_HOME_APPLIANCES	0	CO	5220	HZ\art\prod\splash\hz_frankfurt_kitchen.png
+BUILDING_HZ_FRUNZE_ACADEMY	Frunze Military Academy	INDUSTRIAL	91	TECH_HZ_GENERAL_STAFF	0	RW	5220	HZ\art\prod\splash\hz_frunze_academy.png
+BUILDING_HZ_WAT_PHO	Wat Pho	INDUSTRIAL	91	TECH_HZ_PHYSICAL_CULTURE	0	LM	5220	HZ\art\prod\splash\hz_wat_pho.png
+BUILDING_HZ_ALTAR_OF_THE_FATHERLAND	Altar of the Fatherland	INDUSTRIAL	92	TECH_HZ_NATIONAL_SYMBOLS	0	RC	5220	HZ\art\prod\splash\hz_altar_of_the_fatherland.png
+BUILDING_HZ_HULL_HOUSE	Hull House	INDUSTRIAL	92	TECH_HZ_PHILANTHROPY	0	RA	5220	HZ\art\prod\splash\hz_hull_house.png
+BUILDING_HZ_PATEE_HOUSE	Patee House	INDUSTRIAL	92	TECH_HZ_POSTAL_REFORM	0	JC	-1	(none) 
+BUILDING_HZ_TSIOLKOVSKY_HOUSE	Tsiolkovsky House	INDUSTRIAL	92	TECH_HZ_COSMISM	0	CP	5220	HZ\art\prod\splash\hz_tsiolkovsky_house.png
+BUILDING_HZ_UPU_MONUMENT	Universal Postal Union Monument	INDUSTRIAL	92	TECH_HZ_POSTAL_REFORM	0	RU	5220	HZ\art\prod\splash\hz_upu_monument.png
+BUILDING_HZ_WINCHESTER_CATHEDRAL	Winchester Diving Works	INDUSTRIAL	92	TECH_HZ_HELMET_DIVING	0	LA	5220	HZ\art\prod\splash\hz_winchester_cathedral.png
+BUILDING_HZ_CAPANNA_REGINA_MARGHERITA	Capanna Regina Margherita	INDUSTRIAL	93	TECH_HZ_PRESSURE_PHYSIOLOGY	0	RQ	5220	HZ\art\prod\splash\hz_capanna_regina_margherita.png
+BUILDING_HZ_HEEIA_FISHPOND	He'eia Fishpond	INDUSTRIAL	93	TECH_HZ_FISH_HATCHERIES	0	RN	5220	HZ\art\prod\splash\hz_heeia_fishpond.png
+BUILDING_HZ_ICE_HOUSE_OF_MADRAS	Ice House of Madras	INDUSTRIAL	93	TECH_HZ_ICE_TRADE	0	LF	5220	HZ\art\prod\splash\hz_ice_house_of_madras.png
+BUILDING_HZ_VALENTIA_CABLE_STATION	Valentia Cable Station	INDUSTRIAL	93	TECH_HZ_SUBMARINE_CABLES	0	JC	-1	(none) 
+BUILDING_HZ_VIRCHOW_PATHOLOGICAL_MUSEUM	Virchow's Pathological Museum	INDUSTRIAL	93	TECH_HZ_CELL_THEORY	0	RX	5220	HZ\art\prod\splash\hz_virchow_pathological_museum.png
+BUILDING_HZ_WANAMAKERS_GRAND_DEPOT	Wanamaker's Grand Depot	INDUSTRIAL	93	TECH_HZ_DEPARTMENT_STORES	0	RB	5220	HZ\art\prod\splash\hz_wanamakers_grand_depot.png
+BUILDING_HZ_YERKES_OBSERVATORY	Yerkes Observatory	INDUSTRIAL	93	TECH_HZ_ASTROPHOTOGRAPHY	0	RZ	5220	HZ\art\prod\splash\hz_yerkes_observatory.png
+BUILDING_HZ_BENEDIKTBEUERN_GLASS_HUT	Glass Hut of Benediktbeuern	INDUSTRIAL	94	TECH_HZ_OPTICAL_GLASS	0	RK	5220	HZ\art\prod\splash\hz_benediktbeuern_glass_hut.png
+BUILDING_HZ_CAVENDISH_LABORATORY	Cavendish Laboratory	INDUSTRIAL	94	TECH_HZ_FIELD_THEORY	0	LQ	5220	HZ\art\prod\splash\hz_cavendish_laboratory.png
+BUILDING_HZ_DOWN_HOUSE	Down House	INDUSTRIAL	94	TECH_HZ_NATURAL_SELECTION	0	RX	5220	HZ\art\prod\splash\hz_down_house.png
+BUILDING_HZ_ESPERANTO_MUSEUM	Esperanto Museum	INDUSTRIAL	94	TECH_HZ_CONSTRUCTED_LANGUAGES	0	RL	5220	HZ\art\prod\splash\hz_esperanto_museum.png
+BUILDING_HZ_FRAM	Fram	INDUSTRIAL	94	TECH_HZ_POLAR_EXPLORATION	0	RQ	5220	HZ\art\prod\splash\hz_fram.png
+BUILDING_HZ_ROYAL_WELSH_WAREHOUSE	Royal Welsh Warehouse	INDUSTRIAL	94	TECH_HZ_MAIL_ORDER	0	RB	5220	HZ\art\prod\splash\hz_royal_welsh_warehouse.png
+BUILDING_HZ_UNION_STOCK_YARDS	Union Stock Yards	INDUSTRIAL	94	TECH_HZ_RANCHING	0	RH	5220	HZ\art\prod\splash\hz_union_stock_yards.png
+BUILDING_HZ_DOM_SIEROT	Dom Sierot	INDUSTRIAL	95	TECH_HZ_CHILD_PROTECTION	0	RD	5220	HZ\art\prod\splash\hz_dom_sierot.png
+BUILDING_HZ_KAMERLINGH_ONNES_LABORATORY	Kamerlingh Onnes Laboratory	INDUSTRIAL	95	TECH_HZ_GAS_LIQUEFACTION	0	LF	5220	HZ\art\prod\splash\hz_kamerlingh_onnes_laboratory.png
+BUILDING_HZ_MENDELS_GARDEN	Mendel's Garden	INDUSTRIAL	95	TECH_HZ_MENDELIAN_INHERITANCE	0	RX	5220	HZ\art\prod\splash\hz_mendels_garden.png
+BUILDING_HZ_MOONLIGHT_TOWERS	Moonlight Towers	INDUSTRIAL	95	TECH_HZ_ARC_LIGHTING	0	LB	5220	HZ\art\prod\splash\hz_moonlight_towers.png
+BUILDING_HZ_PORTO_MEDICEO	Porto Mediceo	INDUSTRIAL	95	TECH_HZ_FREE_PORTS	0	RO	5220	HZ\art\prod\splash\hz_porto_mediceo.png
+BUILDING_HZ_GREAT_MOSQUE_OF_TOUBA	Great Mosque of Touba	ATOMIC	96	TECH_ATOMIC_LIFESTYLE	0	PA	5460	HZ\art\prod\splash\hz_great_mosque_of_touba.png
+BUILDING_HZ_KITTY_HAWK	Kitty Hawk	ATOMIC	97	TECH_FLIGHT	0	HT	5700	HZ\art\prod\splash\hz_kitty_hawk.png
+BUILDING_HZ_PRESERVATION_HALL	Preservation Hall	ATOMIC	97	TECH_HZ_JAZZ	0	TS	5700	HZ\art\prod\splash\hz_preservation_hall.png
+BUILDING_HZ_ROOM_40	Room 40	ATOMIC	97	TECH_HZ_SIGNALS_INTELLIGENCE	0	CH	5700	HZ\art\prod\splash\hz_room_40.png
+BUILDING_HZ_RUNGIS_MARKET	Rungis Market	ATOMIC	97	TECH_HZ_COLD_CHAIN	0	TH	5700	HZ\art\prod\splash\hz_rungis_market.png
+BUILDING_HZ_AKOSOMBO_DAM	Akosombo Dam	ATOMIC	98	TECH_ADVANCED_METALLURGY	0	PA	5940	HZ\art\prod\splash\hz_akosombo_dam.png
+BUILDING_HZ_CRADLE_OF_NAVAL_AVIATION	Cradle of Naval Aviation	ATOMIC	98	TECH_NAVAL_FLIGHT	0	HT	5940	HZ\art\prod\splash\hz_cradle_of_naval_aviation.png
+BUILDING_HZ_HABER_BOSCH_WORKS	Haber-Bosch Works	ATOMIC	98	TECH_HZ_NITROGEN_FIXATION	0	HT	6480	HZ\art\prod\splash\hz_haber_bosch_works.png
+BUILDING_HZ_ZEPPELIN_WORKS	Zeppelin Works of Friedrichshafen	ATOMIC	98	TECH_ZEPPELINS	0	HT	5940	HZ\art\prod\splash\hz_zeppelin_works.png
+BUILDING_HZ_KEROMAN_SUBMARINE_BASE	Keroman Submarine Base	ATOMIC	99	TECH_SUBMARINE_WARFARE	0	HT	6180	HZ\art\prod\splash\hz_keroman_submarine_base.png
+BUILDING_HZ_MOUNT_WILSON	Mount Wilson Observatory	ATOMIC	99	TECH_COSMOLOGY	0	HT	6180	HZ\art\prod\splash\hz_mount_wilson.png
+BUILDING_HZ_BERKELEY_RADIATION_LABORATORY	Berkeley Radiation Laboratory	ATOMIC	100	TECH_HZ_BIG_SCIENCE	0	TU	6480	HZ\art\prod\splash\hz_berkeley_radiation_laboratory.png
+BUILDING_HZ_BRASILIA_CATHEDRAL	Cathedral of Brasilia	ATOMIC	100	TECH_MODERN_ART	0	PG	6480	HZ\art\prod\splash\hz_brasilia_cathedral.png
+BUILDING_HZ_BRETTON_WOODS	Bretton Woods	ATOMIC	100	TECH_APPLIED_ECONOMICS	0	HT	6480	HZ\art\prod\splash\hz_bretton_woods.png
+BUILDING_HZ_THUMBA_ROCKET_STATION	Thumba Rocket Station	ATOMIC	100	TECH_ROCKETRY	0	PB	6480	HZ\art\prod\splash\hz_thumba_rocket_station.png
+BUILDING_HZ_BLETCHLEY_PARK	Bletchley Park	ATOMIC	101	TECH_EARLY_COMPUTING	0	HT	6780	HZ\art\prod\splash\hz_bletchley_park.png
+BUILDING_HZ_BOSPHORUS_BRIDGE	Bosphorus Bridge	ATOMIC	101	TECH_HIGHWAY_SYSTEMS	0	PA	6780	HZ\art\prod\splash\hz_bosphorus_bridge.png
+BUILDING_HZ_SOSUS_NETWORK	SOSUS Listening Network	ATOMIC	101	TECH_SONAR	0	HT	6780	HZ\art\prod\splash\hz_sosus_network.png
+BUILDING_HZ_PORT_OF_ROTTERDAM	Port of Rotterdam	ATOMIC	102	TECH_HZ_CONTAINERIZATION	0	TQ	6780	HZ\art\prod\splash\hz_port_of_rotterdam.png
+BUILDING_HZ_SUN_STUDIO	Sun Studio	ATOMIC	102	TECH_HZ_ROCK_AND_ROLL	0	TS	6780	HZ\art\prod\splash\hz_sun_studio.png
+BUILDING_HZ_CHAIN_HOME	Chain Home	ATOMIC	103	TECH_RADAR	0	HT	7080	HZ\art\prod\splash\hz_chain_home.png
+BUILDING_HZ_SNOWY_MOUNTAINS_SCHEME	Snowy Mountains Scheme	ATOMIC	103	TECH_GLOBALIZATION	0	PG	7080	HZ\art\prod\splash\hz_snowy_mountains_scheme.png
+BUILDING_HZ_COVENTRY_CATHEDRAL	Coventry Cathedral	ATOMIC	104	TECH_HZ_HUMAN_RIGHTS	0	PF	7380	HZ\art\prod\splash\hz_coventry_cathedral.png
+BUILDING_HZ_INTERNATIONAL_RICE_RESEARCH_INSTITUTE	International Rice Research Institute	ATOMIC	104	TECH_HZ_GREEN_REVOLUTION	0	TF	7380	HZ\art\prod\splash\hz_international_rice_research_institute.png
+BUILDING_HZ_ISTIQLAL_MOSQUE	Istiqlal Mosque	ATOMIC	104	TECH_HZ_HUMAN_RIGHTS	0	PB	7380	HZ\art\prod\splash\hz_istiqlal_mosque.png
+BUILDING_HZ_ARECIBO	Arecibo Observatory	ATOMIC	105	TECH_RADIO_ASTRONOMY	0	HT	7680	HZ\art\prod\splash\hz_arecibo.png
+BUILDING_HZ_OBNINSK_NUCLEAR_POWER_PLANT	Obninsk Nuclear Power Plant	ATOMIC	105	TECH_NUCLEAR_POWER	0	PF	7680	HZ\art\prod\splash\hz_obninsk_nuclear_power_plant.png
+BUILDING_HZ_STOKE_MANDEVILLE_GAMES	Stoke Mandeville Games	ATOMIC	105	TECH_MODERN_HEALTH_CARE	0	PF	7680	HZ\art\prod\splash\hz_stoke_mandeville_games.png
+BUILDING_HZ_TEDDINGTON_CAESIUM_CLOCK	Teddington Caesium Clock	ATOMIC	105	TECH_HZ_ATOMIC_TIMEKEEPING	0	TK	7680	HZ\art\prod\splash\hz_teddington_caesium_clock.png
+BUILDING_HZ_GROOTE_SCHUUR_HOSPITAL	Groote Schuur Hospital	ATOMIC	106	TECH_HZ_ORGAN_TRANSPLANTATION	0	TM	8070	HZ\art\prod\splash\hz_groote_schuur_hospital.png
+BUILDING_HZ_GUIDE_MICHELIN	Guide Michelin	ATOMIC	106	TECH_GASTRONOMY	0	HT	8070	HZ\art\prod\splash\hz_guide_michelin.png
+BUILDING_HZ_HOMEBREW_COMPUTER_CLUB	Homebrew Computer Club	ATOMIC	107	TECH_PERSONAL_COMPUTERS	0	HT	8460	HZ\art\prod\splash\hz_homebrew_computer_club.png
+BUILDING_HZ_HQ_GEOSTATIONARY_RELAY	Geostationary Relay Company Headquarters	ATOMIC	107	TECH_SATELLITES	0	JC	-1	(none) 
+BUILDING_HZ_TANEGASHIMA_SPACE_CENTER	Tanegashima Space Center	ATOMIC	107	TECH_SATELLITES	0	PC	8460	HZ\art\prod\splash\hz_tanegashima_space_center.png
+BUILDING_HZ_AKASHI_KAIKYO_BRIDGE	Akashi Kaikyo Bridge	ATOMIC	108	TECH_HZ_EARTHQUAKE_ENGINEERING	0	PC	8460	HZ\art\prod\splash\hz_akashi_kaikyo_bridge.png
+BUILDING_HZ_ARPANET	ARPANET	ATOMIC	108	TECH_HZ_PACKET_SWITCHING	0	TW	8460	HZ\art\prod\splash\hz_arpanet.png
+BUILDING_HZ_LAMONT_GEOLOGICAL_OBSERVATORY	Lamont Geological Observatory	ATOMIC	108	TECH_HZ_PLATE_TECTONICS	0	TB	8460	HZ\art\prod\splash\hz_lamont_geological_observatory.png
+BUILDING_HZ_TORRE_LATINOAMERICANA	Torre Latinoamericana	ATOMIC	108	TECH_HZ_EARTHQUAKE_ENGINEERING	0	TA	8460	HZ\art\prod\splash\hz_torre_latinoamericana.png
+BUILDING_HZ_ROCK_GARDEN_CHANDIGARH	Rock Garden of Chandigarh	ATOMIC	109	TECH_RECYCLING	0	QF	8850	HZ\art\prod\splash\hz_rock_garden_chandigarh.png
+BUILDING_HZ_VOSTOK_STATION	Vostok Station	ATOMIC	109	TECH_LONG_RANGE_FORECASTING	0	PG	8850	HZ\art\prod\splash\hz_vostok_station.png
+BUILDING_HZ_COLOGNE_ELECTRONIC_STUDIO	Cologne Studio for Electronic Music	ATOMIC	111	TECH_HZ_ELECTRONIC_MUSIC	0	TS	9630	HZ\art\prod\splash\hz_cologne_electronic_studio.png
+BUILDING_HZ_VEHICLE_ASSEMBLY_BUILDING	Vehicle Assembly Building	ATOMIC	111	TECH_LUNAR_EXPLORATION	0	HT	9630	HZ\art\prod\splash\hz_vehicle_assembly_building.png
+BUILDING_HZ_CHANNEL_TUNNEL	Channel Tunnel	ATOMIC	112	TECH_HZ_HIGH_SPEED_RAIL	0	PF	10110	HZ\art\prod\splash\hz_channel_tunnel.png
+BUILDING_HZ_TENNIS_FOR_TWO	Tennis for Two	ATOMIC	112	TECH_HZ_ELECTRONIC_GAMES	0	CA	10110	HZ\art\prod\splash\hz_tennis_for_two.png
+BUILDING_HZ_TOKAIDO_SHINKANSEN	Tokaido Shinkansen	ATOMIC	112	TECH_HZ_HIGH_SPEED_RAIL	0	CW	10110	HZ\art\prod\splash\hz_tokaido_shinkansen.png
+BUILDING_HZ_CROYDON_AIRPORT	Croydon Airport	ATOMIC	113	TECH_HZ_AIRLINES	0	CV	10110	HZ\art\prod\splash\hz_croydon_airport.png
+BUILDING_HZ_GOMBE_STREAM_RESEARCH_CENTRE	Gombe Stream Research Centre	ATOMIC	113	TECH_HZ_ETHOLOGY	0	CZ	10110	HZ\art\prod\splash\hz_gombe_stream_research_centre.png
+BUILDING_HZ_LABYRINTH_PAVILION	Labyrinth Pavilion	ATOMIC	113	TECH_HZ_IMMERSIVE_CINEMA	0	CS	10110	HZ\art\prod\splash\hz_labyrinth_pavilion.png
+BUILDING_HZ_MAUNA_LOA_OBSERVATORY	Mauna Loa Observatory	ATOMIC	113	TECH_HZ_ATMOSPHERIC_CHEMISTRY	0	CC	10110	HZ\art\prod\splash\hz_mauna_loa_observatory.png
+BUILDING_HZ_SANGER_CENTRE	The Sanger Centre	ATOMIC	113	TECH_HZ_DNA_SEQUENCING	0	RX	10110	HZ\art\prod\splash\hz_sanger_centre.png
+BUILDING_HZ_SHAKEY	Shakey the Robot	ATOMIC	113	TECH_HZ_ARTIFICIAL_INTELLIGENCE	0	CN	10110	HZ\art\prod\splash\hz_shakey.png
+BUILDING_HZ_SOLAR_FURNACE_OF_ODEILLO	Solar Furnace of Odeillo	ATOMIC	113	TECH_HZ_TECHNICAL_CERAMICS	0	RK	10110	HZ\art\prod\splash\hz_solar_furnace_of_odeillo.png
+BUILDING_HZ_FROZEN_ZOO	Frozen Zoo	ATOMIC	114	TECH_HZ_CRYOPRESERVATION	0	LF	10110	HZ\art\prod\splash\hz_frozen_zoo.png
+BUILDING_HZ_TEMPELHOF_AIRPORT	Tempelhof Airport	ATOMIC	114	TECH_HZ_AIR_TRAFFIC_CONTROL	0	CV	10110	HZ\art\prod\splash\hz_tempelhof_airport.png
+BUILDING_HZ_OIL_ROCKS	Oil Rocks	ATOMIC	115	TECH_HZ_OFFSHORE_ENGINEERING	0	LA	10110	HZ\art\prod\splash\hz_oil_rocks.png
+BUILDING_HZ_VAVILOV_INSTITUTE	Vavilov Institute	ATOMIC	115	TECH_HZ_GENE_BANKS	0	CG	10110	HZ\art\prod\splash\hz_vavilov_institute.png
+BUILDING_HZ_AFSLUITDIJK	Afsluitdijk	ATOMIC	116	TECH_HZ_COASTAL_ENGINEERING	0	RO	10110	HZ\art\prod\splash\hz_afsluitdijk.png
+BUILDING_HZ_BATHYSPHERE	Bathysphere	ATOMIC	116	TECH_HZ_BATHYSCAPHES	0	RQ	10110	HZ\art\prod\splash\hz_bathysphere.png
+BUILDING_HZ_DELTA_WORKS	Delta Works	ATOMIC	116	TECH_HZ_COASTAL_ENGINEERING	0	CU	9630	HZ\art\prod\splash\hz_delta_works.png
+BUILDING_HZ_DOMINICA_SPERM_WHALE_RESERVE	Dominica Sperm Whale Reserve	ATOMIC	116	TECH_HZ_MACHINE_TRANSLATION	0	RL	10110	HZ\art\prod\splash\hz_dominica_sperm_whale_reserve.png
+BUILDING_HZ_PHILLIPS_MACHINE	Phillips Machine	ATOMIC	116	TECH_HZ_NATIONAL_ACCOUNTS	0	LE	10110	HZ\art\prod\splash\hz_phillips_machine.png
+BUILDING_HZ_SERVOMECHANISMS_LABORATORY	Servomechanisms Laboratory	ATOMIC	116	TECH_HZ_NUMERICAL_CONTROL	0	RR	10110	HZ\art\prod\splash\hz_servomechanisms_laboratory.png
+BUILDING_HZ_BAWDSEY_MANOR	Bawdsey Manor	ATOMIC	117	TECH_HZ_OPERATIONS_RESEARCH	0	RU	10110	HZ\art\prod\splash\hz_bawdsey_manor.png
+BUILDING_HZ_BRASILIA_PILOT_PLAN	Pilot Plan of Brasilia	ATOMIC	117	TECH_HZ_NEW_TOWNS	0	RY	10110	HZ\art\prod\splash\hz_brasilia_pilot_plan.png
+BUILDING_HZ_FINE_HALL	Fine Hall	ATOMIC	117	TECH_HZ_GAME_THEORY	0	LE	10110	HZ\art\prod\splash\hz_fine_hall.png
+BUILDING_HZ_INTERNATIONAL_LABOUR_OFFICE	International Labour Office	ATOMIC	117	TECH_HZ_OCCUPATIONAL_SAFETY	0	RG	10110	HZ\art\prod\splash\hz_international_labour_office.png
+BUILDING_HZ_QUEENS_HOSPITAL_SIDCUP	Queen's Hospital, Sidcup	ATOMIC	117	TECH_HZ_PLASTIC_SURGERY	0	LM	10110	HZ\art\prod\splash\hz_queens_hospital_sidcup.png
+BUILDING_HZ_TOWER_OF_THE_SUN	Tower of the Sun	ATOMIC	117	TECH_HZ_MEGA_EVENTS	0	RE	10110	HZ\art\prod\splash\hz_tower_of_the_sun.png
+BUILDING_HZ_EROS_DATA_CENTER	EROS Data Center	ATOMIC	118	TECH_HZ_OVERVIEW_IMAGERY	0	RV	10110	HZ\art\prod\splash\hz_eros_data_center.png
+BUILDING_HZ_SAN_MARCO_PLATFORM	San Marco Platform	ATOMIC	118	TECH_HZ_OCEAN_LAUNCH_PLATFORMS	0	RO	10110	HZ\art\prod\splash\hz_san_marco_platform.png
+BUILDING_HZ_TALLINN_SONG_FESTIVAL_GROUNDS	Tallinn Song Festival Grounds	ATOMIC	118	TECH_HZ_SELF_DETERMINATION	0	PF	10110	HZ\art\prod\splash\hz_tallinn_song_festival_grounds.png
+BUILDING_HZ_AQUARIUS_REEF_BASE	Aquarius Reef Base	ATOMIC	119	TECH_HZ_UNDERWATER_HABITATS	0	LA	10110	HZ\art\prod\splash\hz_aquarius_reef_base.png
+BUILDING_HZ_SEALAB_II	Sealab II	ATOMIC	119	TECH_HZ_SATURATION_DIVING	0	LA	10110	HZ\art\prod\splash\hz_sealab_ii.png
+BUILDING_HZ_HASSAN_II_MOSQUE	Hassan II Mosque	INFORMATION	120	TECH_INFORMATION_LIFESTYLE	0	PA	10590	HZ\art\prod\splash\hz_hassan_ii_mosque.png
+BUILDING_HZ_JATIYA_SANGSAD_BHABAN	Jatiya Sangsad Bhaban	INFORMATION	120	TECH_INFORMATION_LIFESTYLE	0	PB	10590	HZ\art\prod\splash\hz_jatiya_sangsad_bhaban.png
+BUILDING_HZ_ROTHKO_CHAPEL	Rothko Chapel	INFORMATION	120	TECH_INFORMATION_LIFESTYLE	0	PG	10590	HZ\art\prod\splash\hz_rothko_chapel.png
+BUILDING_HZ_SPRING_TEMPLE_BUDDHA	Spring Temple Buddha	INFORMATION	120	TECH_INFORMATION_LIFESTYLE	0	PC	10590	HZ\art\prod\splash\hz_spring_temple_buddha.png
+BUILDING_HZ_CRISPR_TOOLKIT	CRISPR Toolkit	INFORMATION	121	TECH_GENE_MANIPULATION	0	HN	11070	HZ\art\prod\splash\hz_crispr_toolkit.png
+BUILDING_HZ_SKUNK_WORKS	Skunk Works	INFORMATION	121	TECH_STEALTH	0	HN	11070	HZ\art\prod\splash\hz_skunk_works.png
+BUILDING_HZ_TAT_8	TAT-8	INFORMATION	121	TECH_FIBER_OPTICS	0	HN	11070	HZ\art\prod\splash\hz_tat_8.png
+BUILDING_HZ_BAYAN_OBO	Bayan Obo Mines	INFORMATION	122	TECH_HZ_RARE_EARTH_PROCESSING	0	TG	11070	HZ\art\prod\splash\hz_bayan_obo.png
+BUILDING_HZ_POTATO_PARK	Potato Park	INFORMATION	122	TECH_HZ_CONSERVATION_BIOLOGY	0	PG	11070	HZ\art\prod\splash\hz_potato_park.png
+BUILDING_HZ_RED_LIST	Red List of Threatened Species	INFORMATION	122	TECH_HZ_CONSERVATION_BIOLOGY	0	TB	11070	HZ\art\prod\splash\hz_red_list.png
+BUILDING_HZ_WORLD_WIDE_WEB	World Wide Web	INFORMATION	122	TECH_HZ_HYPERTEXT	0	HN	12030	HZ\art\prod\splash\hz_world_wide_web.png
+BUILDING_HZ_ALMA_OBSERVATORY	Atacama Large Millimeter Array	INFORMATION	123	TECH_EXOPLANET_DISCOVERY	0	PG	11550	HZ\art\prod\splash\hz_alma_observatory.png
+BUILDING_HZ_ITAIPU_DAM	Itaipu Dam	INFORMATION	123	TECH_RENEWABLE_ENERGY	0	PG	11550	HZ\art\prod\splash\hz_itaipu_dam.png
+BUILDING_HZ_ROSLIN_INSTITUTE	Roslin Institute	INFORMATION	123	TECH_CLONING	0	HN	11550	HZ\art\prod\splash\hz_roslin_institute.png
+BUILDING_HZ_SHANGHAI_MAGLEV	Shanghai Maglev	INFORMATION	123	TECH_MAGNETIC_LEVITATION	0	HN	11550	HZ\art\prod\splash\hz_shanghai_maglev.png
+BUILDING_HZ_VINDEBY_OFFSHORE_WIND_FARM	Vindeby Offshore Wind Farm	INFORMATION	123	TECH_RENEWABLE_ENERGY	0	PF	11550	HZ\art\prod\splash\hz_vindeby_offshore_wind_farm.png
+BUILDING_HZ_ESTONIAN_DATA_EMBASSY	Estonian Data Embassy	INFORMATION	124	TECH_HZ_E_GOVERNMENT	0	CD	12030	HZ\art\prod\splash\hz_estonian_data_embassy.png
+BUILDING_HZ_ALPHAGO_MATCH	The AlphaGo Match	INFORMATION	125	TECH_HZ_GAME_PLAYING_MACHINES	0	HN	13230	HZ\art\prod\splash\hz_alphago_match.png
+BUILDING_HZ_HQ_CLEAN_ROOM_FOUNDRIES	Clean Room Foundries Headquarters	INFORMATION	125	TECH_FLASH_MEMORY	0	FC		(none) 
+BUILDING_HZ_MARINA_BARRAGE	Marina Barrage	INFORMATION	125	TECH_ECOLOGICAL_ENGINEERING	0	PB	12630	HZ\art\prod\splash\hz_marina_barrage.png
+BUILDING_HZ_SOUTH_NORTH_WATER_TRANSFER	South-North Water Transfer	INFORMATION	125	TECH_ECOLOGICAL_ENGINEERING	0	PC	12630	HZ\art\prod\splash\hz_south_north_water_transfer.png
+BUILDING_HZ_OPEN_ENCYCLOPEDIA	The Open Encyclopedia	INFORMATION	126	TECH_HZ_OPEN_KNOWLEDGE	0	TU	12630	HZ\art\prod\splash\hz_open_encyclopedia.png
+BUILDING_HZ_BIBLIOTHECA_ALEXANDRINA	Bibliotheca Alexandrina	INFORMATION	127	TECH_DIGITIZATION	0	PA	13230	HZ\art\prod\splash\hz_bibliotheca_alexandrina.png
+BUILDING_HZ_DRESDEN_FRAUENKIRCHE	Dresden Frauenkirche	INFORMATION	127	TECH_DIGITIZATION	0	PF	13230	HZ\art\prod\splash\hz_dresden_frauenkirche.png
+BUILDING_HZ_LIGO	LIGO	INFORMATION	127	TECH_IMAGINARY_PHYSICS	0	HN	13230	HZ\art\prod\splash\hz_ligo.png
+BUILDING_HZ_MINITEL	Minitel	INFORMATION	127	TECH_HZ_ELECTRONIC_COMMERCE	0	RB	13230	HZ\art\prod\splash\hz_minitel.png
+BUILDING_HZ_REPRAP_PROJECT	RepRap Project	INFORMATION	127	TECH_3D_PRINTING	0	HN	13230	HZ\art\prod\splash\hz_reprap_project.png
+BUILDING_HZ_SPACEPORT_AMERICA	Spaceport America	INFORMATION	127	TECH_SPACE_TOURISM	0	HN	13230	HZ\art\prod\splash\hz_spaceport_america.png
+BUILDING_HZ_SPACE_FENCE	Space Fence	INFORMATION	127	TECH_HZ_SPACE_DOMAIN_AWARENESS	0	CH	13230	HZ\art\prod\splash\hz_space_fence.png
+BUILDING_HZ_JOINT_EUROPEAN_TORUS	Joint European Torus	INFORMATION	128	TECH_CONTROLLED_PLASMA	0	PF	13830	HZ\art\prod\splash\hz_joint_european_torus.png
+BUILDING_HZ_NATIONAL_IGNITION_FACILITY	National Ignition Facility	INFORMATION	128	TECH_CONTROLLED_PLASMA	0	HN	13830	HZ\art\prod\splash\hz_national_ignition_facility.png
+BUILDING_HZ_DINORWIG_POWER_STATION	Dinorwig Power Station	INFORMATION	129	TECH_HZ_GRID_STORAGE	0	TE	13830	HZ\art\prod\splash\hz_dinorwig_power_station.png
+BUILDING_HZ_GREAT_MAN_MADE_RIVER	Great Man-Made River	INFORMATION	129	TECH_HZ_PRECISION_AGRICULTURE	0	PA	13830	HZ\art\prod\splash\hz_great_man_made_river.png
+BUILDING_HZ_NOOR_OUARZAZATE	Noor Ouarzazate	INFORMATION	129	TECH_HZ_GRID_STORAGE	0	PA	13830	HZ\art\prod\splash\hz_noor_ouarzazate.png
+BUILDING_HZ_STASI_RECORDS_AGENCY	Stasi Records Agency	INFORMATION	129	TECH_HZ_DIGITAL_RIGHTS	0	PF	13830	HZ\art\prod\splash\hz_stasi_records_agency.png
+BUILDING_HZ_CYBERNETIC_SERENDIPITY	Cybernetic Serendipity	INFORMATION	130	TECH_HZ_GENERATIVE_ART	0	CB	14430	HZ\art\prod\splash\hz_cybernetic_serendipity.png
+BUILDING_HZ_GUIANA_SPACE_CENTRE	Guiana Space Centre	INFORMATION	130	TECH_COMMERCIAL_SPACEFLIGHT	0	PG	14430	HZ\art\prod\splash\hz_guiana_space_centre.png
+BUILDING_HZ_HALLE_FREYSSINET	Halle Freyssinet	INFORMATION	130	TECH_VIRTUAL_SOCIETY	0	XA	14430	HZ\art\prod\splash\hz_halle_freyssinet.png
+BUILDING_HZ_KALUNDBORG_SYMBIOSIS	Kalundborg Symbiosis	INFORMATION	131	TECH_INDUSTRIAL_ECOLOGY	0	HN	15030	HZ\art\prod\splash\hz_kalundborg_symbiosis.png
+BUILDING_HZ_DELHI_METRO	Delhi Metro	INFORMATION	132	TECH_MEGACITIES	0	PB	15750	HZ\art\prod\splash\hz_delhi_metro.png
+BUILDING_HZ_FAST_TELESCOPE	FAST Radio Telescope	INFORMATION	132	TECH_HZ_MULTI_MESSENGER_ASTRONOMY	0	PC	15750	HZ\art\prod\splash\hz_fast_telescope.png
+BUILDING_HZ_GLOBAL_VIPASSANA_PAGODA	Global Vipassana Pagoda	INFORMATION	132	TECH_PERSONALIZED_HEALTH	0	PB	15750	HZ\art\prod\splash\hz_global_vipassana_pagoda.png
+BUILDING_HZ_SHANGHAI_TOWER	Shanghai Tower	INFORMATION	132	TECH_MEGACITIES	0	PC	15750	HZ\art\prod\splash\hz_shanghai_tower.png
+BUILDING_HZ_VERY_LARGE_TELESCOPE	Very Large Telescope	INFORMATION	132	TECH_HZ_ADAPTIVE_OPTICS	0	CL	15750	HZ\art\prod\splash\hz_very_large_telescope.png
+BUILDING_HZ_HQ_ASTEROID_PROSPECTING	Asteroid Prospecting Company Headquarters	INFORMATION	133	TECH_ASTEROID_MINING	0	JC	-1	(none) 
+BUILDING_HZ_OSIRIS_REX	OSIRIS-REx	INFORMATION	133	TECH_ASTEROID_MINING	0	HN	16470	HZ\art\prod\splash\hz_osiris_rex.png
+BUILDING_HZ_PALAIS_DIENA	Palais d'Iena	INFORMATION	133	TECH_HZ_CITIZENS_ASSEMBLIES	0	RF	16470	HZ\art\prod\splash\hz_palais_diena.png
+BUILDING_HZ_HONG_KONG_ZHUHAI_MACAO_BRIDGE	Hong Kong-Zhuhai-Macao Bridge	INFORMATION	134	TECH_MARINE_ARCHITECTURE	0	PC	17190	HZ\art\prod\splash\hz_hong_kong_zhuhai_macao_bridge.png
+BUILDING_HZ_KILOBOT_SWARM	Kilobot Swarm	INFORMATION	135	TECH_HZ_MICROELECTROMECHANICAL_SYSTEMS	0	RR	17910	HZ\art\prod\splash\hz_kilobot_swarm.png
+BUILDING_HZ_MICIUS_SATELLITE	Micius Satellite	INFORMATION	136	TECH_HZ_QUANTUM_ENTANGLEMENT	0	LQ	17910	HZ\art\prod\splash\hz_micius_satellite.png
+BUILDING_HZ_ARC_JET_COMPLEX	Arc Jet Complex	INFORMATION	137	TECH_HZ_THERMAL_PROTECTION	0	RK	17910	HZ\art\prod\splash\hz_arc_jet_complex.png
+BUILDING_HZ_DOOMSDAY_CLOCK	Doomsday Clock	INFORMATION	137	TECH_HZ_EXISTENTIAL_RISK_STUDIES	0	CU	17910	HZ\art\prod\splash\hz_doomsday_clock.png
+BUILDING_HZ_LIGHT_STAGE	Light Stage	INFORMATION	137	TECH_HZ_VOLUMETRIC_CAPTURE	0	RV	17910	HZ\art\prod\splash\hz_light_stage.png
+BUILDING_HZ_METROCABLE_MEDELLIN	Metrocable of Medellin	INFORMATION	137	TECH_HZ_SLUM_UPGRADING	0	RY	17910	HZ\art\prod\splash\hz_metrocable_medellin.png
+BUILDING_HZ_BERING_STRAIT_CROSSING	Bering Strait Crossing	NANOTECH	139	TECH_AUTOMATED_TRAFFIC	0	FW	19470	HZ\art\prod\splash\hz_bering_strait_crossing.png
+BUILDING_HZ_DESTINATION_EARTH	Destination Earth	NANOTECH	139	TECH_UBIQUITOUS_COMPUTING	0	FW	19470	HZ\art\prod\splash\hz_destination_earth.png
+BUILDING_HZ_FUSION_PROVING_GROUND	Fusion Drive Proving Ground	NANOTECH	139	TECH_FUSION	0	BX	19470	HZ\art\prod\splash\hz_fusion_proving_ground.png
+BUILDING_HZ_LUNAR_LIQUID_MIRROR	The Lunar Liquid-Mirror Telescope	NANOTECH	139	TECH_LIQUID_METALS	0	PH	19470	HZ\art\prod\splash\hz_lunar_liquid_mirror.png
+BUILDING_HZ_RESCUE_ACCORD	The Rescue Accord	NANOTECH	139	TECH_AUTOMATED_TRAFFIC	0	BX	19470	HZ\art\prod\splash\hz_rescue_accord.png
+BUILDING_HZ_HQ_SHACKLETON_ICE	Shackleton Ice Company Headquarters	NANOTECH	140	TECH_HZ_IN_SITU_RESOURCES	0	FC		(none) 
+BUILDING_HZ_HUMAN_CONNECTOME	Human Connectome Project	NANOTECH	140	TECH_HZ_CONNECTOMICS	0	HN	17910	HZ\art\prod\splash\hz_human_connectome.png
+BUILDING_HZ_KONDRATYUK_STATION	Kondratyuk Station	NANOTECH	140	TECH_LUNAR_COLONIZATION	0	BX	20310	HZ\art\prod\splash\hz_kondratyuk_station.png
+BUILDING_HZ_MASS_DRIVER_TUG	The Mass-Driver Tug	NANOTECH	140	TECH_MASS_DRIVER	0	BX	20310	HZ\art\prod\splash\hz_mass_driver_tug.png
+BUILDING_HZ_SELENOPOLIS	Selenopolis	NANOTECH	140	TECH_HZ_IN_SITU_RESOURCES	0	TO	20310	HZ\art\prod\splash\hz_selenopolis.png
+BUILDING_HZ_CLOCKWORK_VENUS_ROVER	The Clockwork Venus Rover	NANOTECH	141	TECH_AUTOMATED_ROBOTICS	0	PH	21150	HZ\art\prod\splash\hz_clockwork_venus_rover.png
+BUILDING_HZ_PIRQUET_STATION	Pirquet Station	NANOTECH	141	TECH_PLANETARY_COLONIZATION	0	BX	21150	HZ\art\prod\splash\hz_pirquet_station.png
+BUILDING_HZ_FALLEN_ASTRONAUT_MEMORIAL	The Fallen Astronaut Memorial	NANOTECH	142	TECH_LUNAR_TOURISM	0	BX	21990	HZ\art\prod\splash\hz_fallen_astronaut_memorial.png
+BUILDING_HZ_MOHOLE	Mohole to the Mantle	NANOTECH	142	TECH_ACOUSTOPHORESIS	0	FW	21990	HZ\art\prod\splash\hz_mohole.png
+BUILDING_HZ_GLASERS_POWERSAT	Glaser's Powersat	NANOTECH	143	TECH_HZ_ORBITAL_SOLAR_POWER	0	BX	34155	HZ\art\prod\splash\hz_glasers_powersat.png
+BUILDING_HZ_GREAT_ORBITAL_EXPOSITION	The Great Orbital Exposition	NANOTECH	143	TECH_PLANETARY_MANUFACTURING	0	BX	22830	HZ\art\prod\splash\hz_great_orbital_exposition.png
+BUILDING_HZ_KALPANA_ONE	Kalpana One	NANOTECH	143	TECH_AUTOMATED_URBANIZATION	0	OW	27755	HZ\art\prod\splash\hz_kalpana_one.png
+BUILDING_HZ_TRANQUILLITY_HELIUM_WORKS	Tranquillity Helium Works	NANOTECH	143	TECH_HZ_HELIUM3_MINING	0	TO	22830	HZ\art\prod\splash\hz_tranquillity_helium_works.png
+BUILDING_HZ_CONJUNCTION_RELAYS	The Conjunction Relays	NANOTECH	144	TECH_HZ_INTERPLANETARY_INTERNET	0	BX	23850	HZ\art\prod\splash\hz_conjunction_relays.png
+BUILDING_HZ_NOORDUNGS_WHEEL	Noordung's Wheel	NANOTECH	144	TECH_HZ_SPIN_GRAVITY	0	OW	27255	HZ\art\prod\splash\hz_noordungs_wheel.png
+BUILDING_HZ_TSIOLKOVSKYS_GREENHOUSE	Tsiolkovsky's Greenhouse	NANOTECH	144	TECH_VERTICAL_FARMING	0	OW	28255	HZ\art\prod\splash\hz_tsiolkovskys_greenhouse.png
+BUILDING_HZ_WARDENCLYFFE	Wardenclyffe World System	NANOTECH	144	TECH_WIRELESS_ELECTRICITY	0	FW	23850	HZ\art\prod\splash\hz_wardenclyffe.png
+BUILDING_HZ_ARAGOSCOPE	The Aragoscope	NANOTECH	145	TECH_AMPLIFIED_WAVELENGTHS	0	BX	24870	HZ\art\prod\splash\hz_aragoscope.png
+BUILDING_HZ_ISLAND_ONE	Island One	NANOTECH	145	TECH_SUPERSTRONG_ALLOYS	0	OW	28755	HZ\art\prod\splash\hz_island_one.png
+BUILDING_HZ_LUNAR_ARK	The Lunar Ark	NANOTECH	145	TECH_HZ_CIVILIZATIONAL_REFUGES	0	AO	30255	HZ\art\prod\splash\hz_lunar_ark.png
+BUILDING_HZ_LUNAR_CRATER_RADIO_TELESCOPE	The Lunar Crater Radio Telescope	NANOTECH	145	TECH_DROIDS	0	PH	24870	HZ\art\prod\splash\hz_lunar_crater_radio_telescope.png
+BUILDING_HZ_OBERTHS_MIRROR	Oberth's Mirror	NANOTECH	145	TECH_PHOTON_THERMODYNAMICS	0	BX	37255	HZ\art\prod\splash\hz_oberths_mirror.png
+BUILDING_HZ_GIGATON_AIR_CAPTURE	Gigaton Air Capture	NANOTECH	146	TECH_HZ_CARBON_CAPTURE	0	FW	22830	HZ\art\prod\splash\hz_gigaton_air_capture.png
+BUILDING_HZ_ROBOCUP_2050	RoboCup 2050	NANOTECH	146	TECH_HZ_ROBOT_LEAGUES	0	FW	21150	HZ\art\prod\splash\hz_robocup_2050.png
+BUILDING_HZ_CLOUD_BRIGHTENING_FLEET	Cloud-Brightening Fleet	NANOTECH	147	TECH_HZ_SOLAR_GEOENGINEERING	0	CC	25890	HZ\art\prod\splash\hz_cloud_brightening_fleet.png
+BUILDING_HZ_L1_SUNSHADE	The L1 Sunshade	NANOTECH	147	TECH_HZ_SOLAR_GEOENGINEERING	0	BX	38755	HZ\art\prod\splash\hz_l1_sunshade.png
+BUILDING_HZ_QUANTUM_INTERNET	Quantum Internet	NANOTECH	147	TECH_QUANTUM_COMPUTING	0	FW	25890	HZ\art\prod\splash\hz_quantum_internet.png
+BUILDING_HZ_UMBRELLA_SHIPS	The Umbrella Ships	NANOTECH	147	TECH_ION_BEAMS	0	PH	25890	HZ\art\prod\splash\hz_umbrella_ships.png
+BUILDING_HZ_ELECTRIC_SAIL_FLEET	The Electric Sail Fleet	NANOTECH	148	TECH_ELECTROMAGNETIC_VOLTAGE	0	PH	26910	HZ\art\prod\splash\hz_electric_sail_fleet.png
+BUILDING_HZ_GRAN_SASSO_UNDERGROUND_LABORATORY	Gran Sasso Underground Laboratory	NANOTECH	148	TECH_HZ_DARK_MATTER_SEARCHES	0	LQ	26910	HZ\art\prod\splash\hz_gran_sasso_underground_laboratory.png
+BUILDING_HZ_HABITAT_PRIZE	The Habitat Prize	NANOTECH	148	TECH_PLANETARY_ECONOMICS	0	BX	26910	HZ\art\prod\splash\hz_habitat_prize.png
+BUILDING_HZ_HUNDRED_DAYS_MISSION	100 Days Mission	NANOTECH	148	TECH_CYBERIMMUNOLOGY	0	FW	26910	HZ\art\prod\splash\hz_hundred_days_mission.png
+BUILDING_HZ_LUNAR_FLOAT_RAILWAY	The Lunar Float Railway	NANOTECH	148	TECH_LEVITATION	0	PH	26910	HZ\art\prod\splash\hz_lunar_float_railway.png
+BUILDING_HZ_VON_BRAUNS_WHEEL	Von Braun's Wheel	NANOTECH	148	TECH_ORBITAL_FLIGHT	0	BX	26910	HZ\art\prod\splash\hz_von_brauns_wheel.png
+BUILDING_HZ_COMMON_HERITAGE_FUND	The Common Heritage Fund	NANOTECH	149	TECH_LUNAR_TRADE	0	PH	27930	HZ\art\prod\splash\hz_common_heritage_fund.png
+BUILDING_HZ_HABITABLE_WORLDS_OBSERVATORY	Habitable Worlds Observatory	NANOTECH	149	TECH_HZ_EXO_EARTH_IMAGING	0	CL	27930	HZ\art\prod\splash\hz_habitable_worlds_observatory.png
+BUILDING_HZ_OCEAN_CLEANUP	The Ocean Cleanup	NANOTECH	149	TECH_DESIGNER_MICROBIOLOGY	0	FW	27930	HZ\art\prod\splash\hz_ocean_cleanup.png
+BUILDING_HZ_STARSHADE_FLOTILLA	Starshade Flotilla	NANOTECH	149	TECH_HZ_EXO_EARTH_IMAGING	0	AO	30755	HZ\art\prod\splash\hz_starshade_flotilla.png
+BUILDING_HZ_CANADARM	Canadarm	NANOTECH	150	TECH_HZ_IN_SPACE_ASSEMBLY	0	CV	27930	HZ\art\prod\splash\hz_canadarm.png
+BUILDING_HZ_HABITAT_COMPACT	The Habitat Compact	NANOTECH	150	TECH_HZ_COMMONS_GOVERNANCE	0	BX	27930	HZ\art\prod\splash\hz_habitat_compact.png
+BUILDING_HZ_DEEP_TIME_BEACON	The Deep-Time Beacon	NANOTECH	151	TECH_HZ_DEEP_TIME_ARCHIVES	0	BX	27930	HZ\art\prod\splash\hz_deep_time_beacon.png
+BUILDING_HZ_LIVING_ROOT_BRIDGES	Living Root Bridges	NANOTECH	151	TECH_HZ_GROWN_ARCHITECTURE	0	CO	27930	HZ\art\prod\splash\hz_living_root_bridges.png
+BUILDING_HZ_ROSETTA_PROJECT	Rosetta Project	NANOTECH	151	TECH_HZ_DEEP_TIME_ARCHIVES	0	FW	26910	HZ\art\prod\splash\hz_rosetta_project.png
+BUILDING_HZ_ENCELADUS_ABYSSAL_OBSERVATORY	Enceladus Abyssal Observatory	TRANSHUMAN	153	TECH_HZ_OCEAN_WORLDS	0	TD	30330	HZ\art\prod\splash\hz_enceladus_abyssal_observatory.png
+BUILDING_HZ_FUTURE_CIRCULAR_COLLIDER	Future Circular Collider	TRANSHUMAN	153	TECH_UNIFICATION_PHYSICS	0	FW	30330	HZ\art\prod\splash\hz_future_circular_collider.png
+BUILDING_HZ_RUBBLE_PILE_CYLINDER	The Rubble-Pile Cylinder	TRANSHUMAN	153	TECH_DEEP_SPACE_COLONIES	0	BY	37855	HZ\art\prod\splash\hz_rubble_pile_cylinder.png
+BUILDING_HZ_SAHARA_FOREST_PROJECT	Sahara Forest Project	TRANSHUMAN	153	TECH_ARTIFICIAL_PHOTOSYNTHESIS	0	FW	30330	HZ\art\prod\splash\hz_sahara_forest_project.png
+BUILDING_HZ_ALDRIN_CYCLERS	The Aldrin Cyclers	TRANSHUMAN	154	TECH_HZ_CYCLER_ORBITS	0	OW	29255	HZ\art\prod\splash\hz_aldrin_cyclers.png
+BUILDING_HZ_EARTH_BIOGENOME_PROJECT	Earth BioGenome Project	TRANSHUMAN	154	TECH_QUADRUPLE_HELIX	0	FW	31530	HZ\art\prod\splash\hz_earth_biogenome_project.png
+BUILDING_HZ_VOYAGER_RENDEZVOUS	The Voyager Rendezvous	TRANSHUMAN	154	TECH_KUIPER_BELT_EXPLORATION	0	BY	31530	HZ\art\prod\splash\hz_voyager_rendezvous.png
+BUILDING_HZ_HQ_LAGRANGE_HABITAT	Lagrange Habitat Company Headquarters	TRANSHUMAN	155	TECH_MEGASTRUCTURE_ENGINEERING	0	FC		(none) 
+BUILDING_HZ_MANHATTAN_DOME	Manhattan Dome	TRANSHUMAN	155	TECH_SYNERGETICS	0	FW	32730	HZ\art\prod\splash\hz_manhattan_dome.png
+BUILDING_HZ_PROJECT_CYBERSYN	Project Cybersyn	TRANSHUMAN	155	TECH_SOCIAL_CALCULUS	0	FW	32730	HZ\art\prod\splash\hz_project_cybersyn.png
+BUILDING_HZ_SLEEPERS_TRUST	The Sleepers' Trust	TRANSHUMAN	155	TECH_CRYONICS	0	BY	32730	HZ\art\prod\splash\hz_sleepers_trust.png
+BUILDING_HZ_STARWISP	Starwisp	TRANSHUMAN	155	TECH_SMART_DUST	0	BY	32730	HZ\art\prod\splash\hz_starwisp.png
+BUILDING_HZ_TITAN_MONTGOLFIERE	The Titan Montgolfiere	TRANSHUMAN	155	TECH_WEIGHTLESS_FLIGHT	0	PH	32730	HZ\art\prod\splash\hz_titan_montgolfiere.png
+BUILDING_HZ_C4_RICE_PROJECT	C4 Rice Project	TRANSHUMAN	156	TECH_BOTANICAL_ALCHEMY	0	FW	33930	HZ\art\prod\splash\hz_c4_rice_project.png
+BUILDING_HZ_HQ_CYCLER_LINES	Cycler Lines Headquarters	TRANSHUMAN	156	TECH_ASTROGATION_CONSTELLATION	0	JC	-1	(none) 
+BUILDING_HZ_LIGHTCAST_TERMINAL	The Lightcast Terminal	TRANSHUMAN	156	TECH_MIND_UPLOADING	0	BY	33930	HZ\art\prod\splash\hz_lightcast_terminal.png
+BUILDING_HZ_MARTIAN_MAGNETIC_SHIELD	The Martian Magnetic Shield	TRANSHUMAN	156	TECH_HZ_ARTIFICIAL_MAGNETOSPHERES	0	PH	33930	HZ\art\prod\splash\hz_martian_magnetic_shield.png
+BUILDING_HZ_MYCELIUM_HULL	The Mycelium Hull	TRANSHUMAN	156	TECH_EVOLVED_CONSTRUCTION	0	PH	33930	HZ\art\prod\splash\hz_mycelium_hull.png
+BUILDING_HZ_TRANSIT_OF_EARTH_EXPEDITION	The Transit of Earth Expedition	TRANSHUMAN	156	TECH_ASTROGATION_CONSTELLATION	0	BY	33930	HZ\art\prod\splash\hz_transit_of_earth_expedition.png
+BUILDING_HZ_CALLISTO_EXPEDITION	The Callisto Expedition	TRANSHUMAN	157	TECH_ABYSS_COLONIZATION	0	BY	35430	HZ\art\prod\splash\hz_callisto_expedition.png
+BUILDING_HZ_ENCLOSURE_DAM	Northern European Enclosure Dam	TRANSHUMAN	157	TECH_ABYSS_COLONIZATION	0	FW	35430	HZ\art\prod\splash\hz_enclosure_dam.png
+BUILDING_HZ_LANDSCAPE_OF_THORNS	The Landscape of Thorns	TRANSHUMAN	157	TECH_HZ_DEEP_TIME_SEMIOTICS	0	DK	35430	HZ\art\prod\splash\hz_landscape_of_thorns.png
+BUILDING_HZ_DAISYWORLD_HABITAT	The Daisyworld Habitat	TRANSHUMAN	158	TECH_GAIA_ECOLOGY	0	BY	36930	HZ\art\prod\splash\hz_daisyworld_habitat.png
+BUILDING_HZ_FISSION_FRAGMENT_YARD	The Fission-Fragment Drive Yard	TRANSHUMAN	158	TECH_ARTIFICIAL_NUCLEOSYNTHESIS	0	PH	36930	HZ\art\prod\splash\hz_fission_fragment_yard.png
+BUILDING_HZ_HALF_EARTH	Half-Earth	TRANSHUMAN	158	TECH_GAIA_ECOLOGY	0	FW	36930	HZ\art\prod\splash\hz_half_earth.png
+BUILDING_HZ_TATLINS_TOWER	Tatlin's Tower	TRANSHUMAN	158	TECH_ANIMAMATERIALS	0	FW	36930	HZ\art\prod\splash\hz_tatlins_tower.png
+BUILDING_HZ_GREAT_LIGHTSAIL_REGATTA	The Great Lightsail Regatta	TRANSHUMAN	159	TECH_PHOTONIC_SATELLITES	0	OW	31755	HZ\art\prod\splash\hz_great_lightsail_regatta.png
+BUILDING_HZ_HELIOGYRO_FLEET	The Heliogyro Fleet	TRANSHUMAN	159	TECH_PHOTONIC_SATELLITES	0	BY	38430	HZ\art\prod\splash\hz_heliogyro_fleet.png
+BUILDING_HZ_INTERSTELLAR_INTERCEPTOR	The Interstellar Interceptor	TRANSHUMAN	159	TECH_HZ_COMET_HARVESTING	0	PH	38430	HZ\art\prod\splash\hz_interstellar_interceptor.png
+BUILDING_HZ_VERNADSKY_BIOSPHERE	Vernadsky Biosphere	TRANSHUMAN	159	TECH_HZ_CLOSED_ECOSYSTEMS	0	TD	38430	HZ\art\prod\splash\hz_vernadsky_biosphere.png
+BUILDING_HZ_WHIPPLE_ICE_HARBOR	Whipple Ice Harbor	TRANSHUMAN	159	TECH_HZ_COMET_HARVESTING	0	TO	38430	HZ\art\prod\splash\hz_whipple_ice_harbor.png
+BUILDING_HZ_DE_STAR_ARRAY	DE-STAR Array	TRANSHUMAN	160	TECH_HZ_DIRECTED_ENERGY_DEFLECTION	0	CR	39930	HZ\art\prod\splash\hz_de_star_array.png
+BUILDING_HZ_DROPLET_CURTAIN	The Droplet Curtain	TRANSHUMAN	160	TECH_THERMAL_NEGATION	0	OW	32255	HZ\art\prod\splash\hz_droplet_curtain.png
+BUILDING_HZ_GREAT_FRESNEL_LENS	The Great Fresnel Lens	TRANSHUMAN	160	TECH_HZ_BEAMED_PROPULSION	0	BY	59855	HZ\art\prod\splash\hz_great_fresnel_lens.png
+BUILDING_HZ_SAILBEAM_ARRAY	Sailbeam Array	TRANSHUMAN	160	TECH_HZ_BEAMED_PROPULSION	0	AO	33255	HZ\art\prod\splash\hz_sailbeam_array.png
+BUILDING_HZ_TRIBUNAL_OF_MINDS	The Tribunal of Minds	TRANSHUMAN	160	TECH_HZ_VALUE_ALIGNMENT	0	BY	39930	HZ\art\prod\splash\hz_tribunal_of_minds.png
+BUILDING_HZ_BUBBLEWORLD	Bubbleworld	TRANSHUMAN	161	TECH_ASTEROID_EXTRACTION	0	OW	32755	HZ\art\prod\splash\hz_bubbleworld.png
+BUILDING_HZ_EARTH_EMBASSY	The Earth Embassy	TRANSHUMAN	161	TECH_SENTIENT_EARTH	0	BY	41430	HZ\art\prod\splash\hz_earth_embassy.png
+BUILDING_HZ_GRAVITY_TRACTOR	The Gravity Tractor	TRANSHUMAN	161	TECH_PLANETARY_DEFENSES	0	PH	41430	HZ\art\prod\splash\hz_gravity_tractor.png
+BUILDING_HZ_PLANETARY_WEATHER_SERVICE	Planetary Weather Service	TRANSHUMAN	161	TECH_WEATHER_CONTROL	0	FW	41430	HZ\art\prod\splash\hz_planetary_weather_service.png
+BUILDING_HZ_MARTIAN_POLAR_MIRROR	The Martian Polar Mirror	TRANSHUMAN	162	TECH_HZ_PLANETARY_CLIMATE_ENGINEERING	0	BY	53955	HZ\art\prod\splash\hz_martian_polar_mirror.png
+BUILDING_HZ_PROJECT_LONGSHOT	Project Longshot	TRANSHUMAN	162	TECH_HZ_INTERSTELLAR_PRECURSORS	0	BY	43230	HZ\art\prod\splash\hz_project_longshot.png
+BUILDING_HZ_TAU_MISSION	TAU Mission	TRANSHUMAN	162	TECH_HZ_INTERSTELLAR_PRECURSORS	0	DV	43230	HZ\art\prod\splash\hz_tau_mission.png
+BUILDING_HZ_ASTROCHICKEN_HATCHERY	The Astrochicken Hatchery	TRANSHUMAN	163	TECH_HZ_SELF_REPLICATING_MACHINES	0	BY	45030	HZ\art\prod\splash\hz_astrochicken_hatchery.png
+BUILDING_HZ_LUNETTA	Lunetta	TRANSHUMAN	163	TECH_HZ_ORBITAL_REFLECTORS	0	LB	45030	HZ\art\prod\splash\hz_lunetta.png
+BUILDING_HZ_PEARSONS_LUNAR_ELEVATOR	Pearson's Lunar Elevator	TRANSHUMAN	163	TECH_LUNAR_MEGASTRUCTURES	0	BY	56255	HZ\art\prod\splash\hz_pearsons_lunar_elevator.png
+BUILDING_HZ_UNIVERSAL_CONSTRUCTOR	The Universal Constructor	TRANSHUMAN	163	TECH_HZ_SELF_REPLICATING_MACHINES	0	TD	45030	HZ\art\prod\splash\hz_universal_constructor.png
+BUILDING_HZ_MEDUSA	Medusa	TRANSHUMAN	164	TECH_NUCLEAR_PULSE_PROPULSION	0	BY	46830	HZ\art\prod\splash\hz_medusa.png
+BUILDING_HZ_MERCURY_QUARRY	The Mercury Quarry	TRANSHUMAN	164	TECH_HZ_MERCURY_DISASSEMBLY	0	BY	70155	HZ\art\prod\splash\hz_mercury_quarry.png
+BUILDING_HZ_PROJECT_DAEDALUS	Project Daedalus	TRANSHUMAN	164	TECH_NUCLEAR_PULSE_PROPULSION	0	AO	33755	HZ\art\prod\splash\hz_project_daedalus.png
+BUILDING_HZ_PROJECT_ORION	Project Orion	TRANSHUMAN	164	TECH_NUCLEAR_PULSE_PROPULSION	0	PH	46830	HZ\art\prod\splash\hz_project_orion.png
+BUILDING_HZ_BROADACRE_CITY	Broadacre City	GALACTIC	167	TECH_GALACTIC_LIFESTYLE	0	FW	48630	HZ\art\prod\splash\hz_broadacre_city.png
+BUILDING_HZ_FIFTEEN_HOUR_WEEK	The Fifteen-Hour Week	GALACTIC	167	TECH_GALACTIC_LIFESTYLE	0	BQ	48630	HZ\art\prod\splash\hz_fifteen_hour_week.png
+BUILDING_HZ_ANTARCTIC_WORLD_PARK	Antarctic World Park	GALACTIC	168	TECH_ASTROECOLOGY	0	FW	50430	HZ\art\prod\splash\hz_antarctic_world_park.png
+BUILDING_HZ_BOREALIS_SEA	Borealis Sea	GALACTIC	168	TECH_HZ_VOLATILE_IMPORT	0	DG	50430	HZ\art\prod\splash\hz_borealis_sea.png
+BUILDING_HZ_CERES_MEGASATELLITE	Ceres Megasatellite	GALACTIC	168	TECH_COLONY_ARCOLOGY	0	OW	34255	HZ\art\prod\splash\hz_ceres_megasatellite.png
+BUILDING_HZ_CHAMBER_OF_HULLS	The Chamber of Hulls	GALACTIC	168	TECH_HZ_WEIGHTED_REPRESENTATION	0	BQ	50430	HZ\art\prod\splash\hz_chamber_of_hulls.png
+BUILDING_HZ_SNOW_LINE_AQUEDUCT	The Snow Line Aqueduct	GALACTIC	168	TECH_HZ_VOLATILE_IMPORT	0	BQ	50430	HZ\art\prod\splash\hz_snow_line_aqueduct.png
+BUILDING_HZ_SOL_ASSEMBLY	General Assembly of Sol	GALACTIC	168	TECH_HZ_WEIGHTED_REPRESENTATION	0	DC	50430	HZ\art\prod\splash\hz_sol_assembly.png
+BUILDING_HZ_ASILOMAR_COMPACT	The Asilomar Compact	GALACTIC	169	TECH_HZ_REPLICATOR_SAFEGUARDS	0	BQ	52530	HZ\art\prod\splash\hz_asilomar_compact.png
+BUILDING_HZ_EARTH_SHEPHERDS	The Earth Shepherds	GALACTIC	169	TECH_HZ_EARTH_RESTORATION	0	BQ	65655	HZ\art\prod\splash\hz_earth_shepherds.png
+BUILDING_HZ_HELIOCENTRIC_POWER_GRID	The Heliocentric Power Grid	GALACTIC	169	TECH_HZ_INTERPLANETARY_POWER_BEAMING	0	DS	52530	HZ\art\prod\splash\hz_heliocentric_power_grid.png
+BUILDING_HZ_HOKULEA	Hokule'a	GALACTIC	169	TECH_HZ_LIVING_HERITAGE	0	DK	52530	HZ\art\prod\splash\hz_hokulea.png
+BUILDING_HZ_HQ_SUNWARD_POWER	Sunward Power Company Headquarters	GALACTIC	169	TECH_HZ_STATITES	0	FC		(none) 
+BUILDING_HZ_INTERPLANETARY_MONITORING_SYSTEM	Interplanetary Monitoring System	GALACTIC	169	TECH_HZ_VERIFICATION_REGIMES	0	DC	52530	HZ\art\prod\splash\hz_interplanetary_monitoring_system.png
+BUILDING_HZ_LONG_REHEARSAL	The Long Rehearsal	GALACTIC	169	TECH_HZ_WORLDSHIP_SOCIETIES	0	DV	52530	HZ\art\prod\splash\hz_long_rehearsal.png
+BUILDING_HZ_MAMMOTH_STEPPE_RESERVE	Mammoth Steppe Reserve	GALACTIC	169	TECH_HZ_EARTH_RESTORATION	0	DG	52530	HZ\art\prod\splash\hz_mammoth_steppe_reserve.png
+BUILDING_HZ_POLAR_STATITE	The Polar Statite	GALACTIC	169	TECH_HZ_STATITES	0	BQ	52530	HZ\art\prod\splash\hz_polar_statite.png
+BUILDING_HZ_STATITE_POWER_CONSTELLATION	Statite Power Constellation	GALACTIC	169	TECH_HZ_STATITES	0	TD	52530	HZ\art\prod\splash\hz_statite_power_constellation.png
+BUILDING_HZ_SUPER_GREENHOUSE_WORKS	The Super-Greenhouse Works	GALACTIC	169	TECH_PLANETARY_TERRAFORMING	0	PH	52530	HZ\art\prod\splash\hz_super_greenhouse_works.png
+BUILDING_HZ_TRANSAQUA	Transaqua	GALACTIC	169	TECH_PLANETARY_TERRAFORMING	0	FW	52530	HZ\art\prod\splash\hz_transaqua.png
+BUILDING_HZ_ATOMIC_LIBRARY	The Atomic Library	GALACTIC	170	TECH_ATOMIC_SCALE_ENGINEERING	0	BQ	54630	HZ\art\prod\splash\hz_atomic_library.png
+BUILDING_HZ_EARTH_RING	The Earth Ring	GALACTIC	170	TECH_HZ_PLANETARY_SUNSHADES	0	PH	68255	HZ\art\prod\splash\hz_earth_ring.png
+BUILDING_HZ_GARDEN_FINALE	The Garden of Worlds	GALACTIC	170	TECH_HZ_GUIDED_SUCCESSION	0	DG	150000	HZ\art\prod\splash\hz_garden_finale.png
+BUILDING_HZ_HQ_OUTER_VOLATILES	Outer System Volatiles Headquarters	GALACTIC	170	TECH_FUSION_SPACECRAFT	0	FC		(none) 
+BUILDING_HZ_JEZERO_SUCCESSION_RESERVE	Jezero Succession Reserve	GALACTIC	170	TECH_HZ_GUIDED_SUCCESSION	0	DG	54630	HZ\art\prod\splash\hz_jezero_succession_reserve.png
+BUILDING_HZ_LAST_MINE	The Last Mine	GALACTIC	170	TECH_CLOSED_ECONOMIES	0	BQ	54630	HZ\art\prod\splash\hz_last_mine.png
+BUILDING_HZ_OORT_RELAY_CHAIN	Oort Relay Chain	GALACTIC	170	TECH_FUSION_SPACECRAFT	0	AO	34755	HZ\art\prod\splash\hz_oort_relay_chain.png
+BUILDING_HZ_SWARM_ORBIT_DIRECTORATE	Swarm Orbit Directorate	GALACTIC	170	TECH_HZ_SWARM_ORCHESTRATION	0	DS	54630	HZ\art\prod\splash\hz_swarm_orbit_directorate.png
+BUILDING_HZ_VENUS_SUNSHADE	Venus Sunshade	GALACTIC	170	TECH_HZ_PLANETARY_SUNSHADES	0	TD	54630	HZ\art\prod\splash\hz_venus_sunshade.png
+BUILDING_HZ_VOYAGE_FINALE	Beacon of the Daughter Worlds	GALACTIC	170	TECH_HZ_INTERSTELLAR_LASER_LINKS	0	DV	150000	HZ\art\prod\splash\hz_voyage_finale.png
+BUILDING_HZ_CAPITAL_HULL	The Capital Hull	GALACTIC	171	TECH_COLONY_GOVERNANCE	0	BQ	56730	HZ\art\prod\splash\hz_capital_hull.png
+BUILDING_HZ_GLOBE_OF_MIRANDA	The Globe of Miranda	GALACTIC	171	TECH_CULTURAL_EVOLUTION	0	IG	35255	HZ\art\prod\splash\hz_globe_of_miranda.png
+BUILDING_HZ_HQ_DEEP_SPACE_SHIPWRIGHTS	Deep Space Shipwrights Headquarters	GALACTIC	171	TECH_HZ_GENERATION_SHIPS	0	FC		(none) 
+BUILDING_HZ_MONUMENT_TO_THE_FIRST_BILLION	Monument to the First Billion	GALACTIC	171	TECH_COLONY_GOVERNANCE	0	OW	35255	HZ\art\prod\splash\hz_monument_to_the_first_billion.png
+BUILDING_HZ_MOON_MUSEUM	The Moon Museum	GALACTIC	171	TECH_CULTURAL_EVOLUTION	0	PH	56730	HZ\art\prod\splash\hz_moon_museum.png
+BUILDING_HZ_MUNDANEUM	Mundaneum	GALACTIC	171	TECH_CULTURAL_EVOLUTION	0	FW	56730	HZ\art\prod\splash\hz_mundaneum.png
+BUILDING_HZ_SOLAR_POSTAL_UNION	The Solar Postal Union	GALACTIC	171	TECH_HZ_INTERPLANETARY_FEDERALISM	0	BQ	56730	HZ\art\prod\splash\hz_solar_postal_union.png
+BUILDING_HZ_GREAT_WHIPPLE_SHIELD	The Great Whipple Shield	GALACTIC	172	TECH_NANOMORPHIC_TROIDS	0	BQ	58830	HZ\art\prod\splash\hz_great_whipple_shield.png
+BUILDING_HZ_HALBERSTADT_ORGAN	The Halberstadt Organ	GALACTIC	172	TECH_HZ_MILLENNIAL_INSTITUTIONS	0	DK	58830	HZ\art\prod\splash\hz_halberstadt_organ.png
+BUILDING_HZ_PANSPERMIA_SAILS	The Panspermia Sails	GALACTIC	172	TECH_HZ_EMBRYO_COLONIZATION	0	PH	58830	HZ\art\prod\splash\hz_panspermia_sails.png
+BUILDING_HZ_RENDEZVOUS_LASER	Rendezvous Laser Array	GALACTIC	172	TECH_HZ_INTERSTELLAR_DECELERATION	0	DV	58830	HZ\art\prod\splash\hz_rendezvous_laser.png
+BUILDING_HZ_RUSSELLS_TEAPOT	Russell's Teapot	GALACTIC	172	TECH_COSMIC_PERSPECTIVE	0	QF	35755	HZ\art\prod\splash\hz_russells_teapot.png
+BUILDING_HZ_SUNLIGHT_COMMONS	The Sunlight Commons	GALACTIC	172	TECH_COSMIC_PERSPECTIVE	0	OW	35755	HZ\art\prod\splash\hz_sunlight_commons.png
+BUILDING_HZ_CONCORD_FINALE	The Concord of Sol	GALACTIC	173	TECH_HZ_PERPETUAL_PEACE	0	DC	150000	HZ\art\prod\splash\hz_concord_finale.png
+BUILDING_HZ_GREAT_ASSEMBLER	The Great Assembler	GALACTIC	173	TECH_MOLECULAR_ASSEMBLY	0	BQ	60930	HZ\art\prod\splash\hz_great_assembler.png
+BUILDING_HZ_PLOUGHSHARE_FOUNDRY	Ploughshare Foundry	GALACTIC	173	TECH_HZ_PERPETUAL_PEACE	0	DC	60930	HZ\art\prod\splash\hz_ploughshare_foundry.png
+BUILDING_HZ_SOLAR_COMMONS_AUTHORITY	Solar Commons Authority	GALACTIC	173	TECH_HZ_STELLAR_COMMONS	0	DC	60930	HZ\art\prod\splash\hz_solar_commons_authority.png
+BUILDING_HZ_SOLAR_GRAVITATIONAL_LENS	Solar Gravitational Lens Telescope	GALACTIC	173	TECH_HZ_GRAVITATIONAL_LENSING	0	AO	37755	HZ\art\prod\splash\hz_solar_gravitational_lens.png
+BUILDING_HZ_TRIBUNAL_OF_THE_COMMONS	The Tribunal of the Commons	GALACTIC	173	TECH_HZ_STELLAR_COMMONS	0	BQ	60930	HZ\art\prod\splash\hz_tribunal_of_the_commons.png
+BUILDING_HZ_BOOK_OF_ALL_WHO_LIVED	The Book of All Who Lived	GALACTIC	174	TECH_HZ_ANCESTRAL_RECONSTRUCTION	0	DK	63330	HZ\art\prod\splash\hz_book_of_all_who_lived.png
+BUILDING_HZ_CALDERA_COOLING_WELLS	Caldera Cooling Wells	GALACTIC	174	TECH_PLANET_CRACKING	0	FW	63330	HZ\art\prod\splash\hz_caldera_cooling_wells.png
+BUILDING_HZ_CHRONICLE_FINALE	The Long Chronicle	GALACTIC	174	TECH_HZ_ANCESTRAL_RECONSTRUCTION	0	DK	150000	HZ\art\prod\splash\hz_chronicle_finale.png
+BUILDING_HZ_DYSON_TREE_GROVE	The Dyson Tree Grove	GALACTIC	174	TECH_ADAPTIVE_RADIATION	0	OW	36755	HZ\art\prod\splash\hz_dyson_tree_grove.png
+BUILDING_HZ_KUIPER_GATE	The Kuiper Gate	GALACTIC	174	TECH_PLANET_SCOUTING	0	IG	37255	HZ\art\prod\splash\hz_kuiper_gate.png
+BUILDING_HZ_OVERVIEW_INSTITUTE	The Overview Institute	GALACTIC	174	TECH_PLANET_SCOUTING	0	FW	63330	HZ\art\prod\splash\hz_overview_institute.png
+BUILDING_HZ_PSYCHE_WORKS	The Psyche Works	GALACTIC	174	TECH_PLANET_CRACKING	0	BQ	79155	HZ\art\prod\splash\hz_psyche_works.png
+BUILDING_HZ_SHACKLETON_RIM_GARDENS	Shackleton Rim Gardens	GALACTIC	174	TECH_ADAPTIVE_RADIATION	0	WT	63330	HZ\art\prod\splash\hz_shackleton_rim_gardens.png
+BUILDING_HZ_FOLDED_CITY	The Folded City	GALACTIC	175	TECH_ADAPTIVE_ARCHITECTURE	0	BQ	65730	HZ\art\prod\splash\hz_folded_city.png
+BUILDING_HZ_HYPERTELESCOPE	The Hypertelescope	GALACTIC	175	TECH_HZ_HYPERTELESCOPES	0	BQ	63330	HZ\art\prod\splash\hz_hypertelescope.png
+BUILDING_HZ_NEWTONS_CENOTAPH	Newton's Cenotaph	GALACTIC	175	TECH_GRAVITY_CONTROL	0	FW	65730	HZ\art\prod\splash\hz_newtons_cenotaph.png
+BUILDING_HZ_CAPLAN_THRUSTER	Caplan Thruster	GALACTIC	176	TECH_STAR_LIFTING	0	BQ	85155	HZ\art\prod\splash\hz_caplan_thruster.png
+BUILDING_HZ_HELLAS_LAKE_DISTRICT	Hellas Lake District	GALACTIC	176	TECH_ECOSYNTHESIS	0	WT	68130	HZ\art\prod\splash\hz_hellas_lake_district.png
+BUILDING_HZ_PHOTON_ROCKET	Sänger's Photon Rocket	GALACTIC	176	TECH_ANTIMATTER_ROCKETS	0	PH	68130	HZ\art\prod\splash\hz_photon_rocket.png
+BUILDING_HZ_RODEN_CRATER	Roden Crater	GALACTIC	176	TECH_PLANET_SCANNING	0	FW	68130	HZ\art\prod\splash\hz_roden_crater.png
+BUILDING_HZ_SPACEGUARD	Spaceguard	GALACTIC	176	TECH_WEAPONIZED_GRAVITY_FIELDS	0	FW	68130	HZ\art\prod\splash\hz_spaceguard.png
+BUILDING_HZ_VENUS_SPIN_WORKS	The Venus Spin Works	GALACTIC	176	TECH_PLANET_ENGINEERING	0	BQ	85155	HZ\art\prod\splash\hz_venus_spin_works.png
+BUILDING_HZ_GARDEN_EARTH	Garden Earth	GALACTIC	177	TECH_ORBITAL_ENGINEERING	0	FW	70530	HZ\art\prod\splash\hz_garden_earth.png
+BUILDING_HZ_SUPRAMUNDANE_SHELL	The Supramundane Shell	GALACTIC	177	TECH_ARTIFICIAL_PLANETS	0	BQ	105755	HZ\art\prod\splash\hz_supramundane_shell.png
+BUILDING_HZ_TOPOPOLIS	The Topopolis	GALACTIC	177	TECH_ORBITAL_ENGINEERING	0	OW	60255	HZ\art\prod\splash\hz_topopolis.png
+BUILDING_HZ_CIRCUMLUNAR_COLLIDER	The Circumlunar Collider	GALACTIC	178	TECH_PICOTECHNOLOGY	0	PH	72930	HZ\art\prod\splash\hz_circumlunar_collider.png
+BUILDING_HZ_GREAT_STAR_LIFT	The Great Star Lift	GALACTIC	178	TECH_HZ_STELLAR_HUSBANDRY	0	DS	72930	HZ\art\prod\splash\hz_great_star_lift.png
+BUILDING_HZ_KUIPER_LANTERN	The Kuiper Lantern	GALACTIC	178	TECH_ARTIFICIAL_STARS	0	BQ	91155	HZ\art\prod\splash\hz_kuiper_lantern.png
+BUILDING_HZ_SHKADOV_THRUSTER	Shkadov Thruster	GALACTIC	179	TECH_STELLAR_ENGINE	0	BQ	113855	HZ\art\prod\splash\hz_shkadov_thruster.png

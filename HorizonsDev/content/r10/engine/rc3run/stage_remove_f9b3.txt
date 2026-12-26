@@ -1,0 +1,36 @@
+  engine unit: back to rebuilt7g
+    in use now: rebuilt7g  (10326016 bytes, sha1 e8f88e9b500d)
+  core patch staging\GU\_work\apply_core_patch_gu.py: revert
+    mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+    Assets/XML/GameText/Global_CIV4GameText.xml: original line(s) back
+        backup identical to the reverted file: removed
+    Assets/XML/GameText/Improvements_CIV4GameText.xml: original line(s) back
+        backup identical to the reverted file: removed
+    Assets/XML/GameText/Build_CIV4GameText.xml: original line(s) back
+        backup identical to the reverted file: removed
+  core patch tools\apply_core_patch_r10.py: revert
+    mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+        python  reverted  Assets/Python/Contrib/HzAtlas.py: 1 lines
+        python  reverted  Assets/Python/CvGameUtils.py: 1 lines
+        python  reverted  Assets/Python/EntryPoints/CvRandomEventInterface.py: 9 lines
+        python  Assets/Python/Contrib/HzAtlas.py: backup identical to the reverted file: removed
+        python  Assets/Python/CvGameUtils.py: backup identical to the reverted file: removed
+    Assets/XML/Buildings/CIV4PlotLSystem.xml: the original is back (from CIV4PlotLSystem.xml.pre-horizons.bak)
+    Assets/XML/GameInfo/CIV4GameOptionInfos.xml: the option block removed
+        backup identical to the reverted file: removed
+  core patch staging\GX\_work\apply_core_patch_gx.py: revert
+    mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos
+    Assets/XML/Schema/C2C_CIV4TerrainSchema.xml: 2 blocks removed
+        backup identical to the reverted file: removed
+  Assets\CvGameCoreDLL.dll: byte-identical to before the test install
+  Assets\CvGameCoreDLL.pdb: byte-identical to before the test install
+  Assets\Python\Contrib\HzAtlas.py: byte-identical to before the test install
+  Assets\Python\CvGameUtils.py: byte-identical to before the test install
+  Assets\Python\EntryPoints\CvRandomEventInterface.py: byte-identical to before the test install
+  Assets\XML\Buildings\CIV4PlotLSystem.xml: byte-identical to before the test install
+  Assets\XML\GameInfo\CIV4GameOptionInfos.xml: byte-identical to before the test install
+  Assets\XML\GameText\Build_CIV4GameText.xml: byte-identical to before the test install
+  Assets\XML\GameText\Global_CIV4GameText.xml: byte-identical to before the test install
+  Assets\XML\GameText\Improvements_CIV4GameText.xml: byte-identical to before the test install
+  Assets\XML\Schema\C2C_CIV4TerrainSchema.xml: byte-identical to before the test install
+test install removed: 83 files, 16 empty art folders, 11 changed mod files checked

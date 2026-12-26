@@ -1,0 +1,55 @@
+# memwatch11 r17_T1c start 2026-12-19 22:30:43
+22:30:57 +14.0 game pid 47884 (handle True)
+22:30:57 +14.0 ws 34 private 20 virtual 181 largest-free 2046 free 3914
+22:30:59 +16.0 ws 33 private 21 virtual 175 largest-free 2046 free 3920
+22:31:01 +18.0 ws 34 private 22 virtual 177 largest-free 2046 free 3918
+22:31:03 +20.0 ws 34 private 23 virtual 181 largest-free 2046 free 3914
+22:31:05 +22.0 ws 34 private 22 virtual 181 largest-free 2046 free 3914
+22:31:07 +24.0 ws 35 private 23 virtual 181 largest-free 2046 free 3914
+22:31:09 +26.0 ws 36 private 24 virtual 181 largest-free 2046 free 3914
+22:31:11 +28.1 ws 37 private 25 virtual 181 largest-free 2046 free 3914
+22:31:13 +30.1 ws 36 private 24 virtual 190 largest-free 2046 free 3905
+22:31:15 +32.1 ws 36 private 24 virtual 191 largest-free 2046 free 3904
+22:31:17 +34.1 ws 45 private 34 virtual 519 largest-free 2046 free 3576
+22:31:19 +36.1 ws 59 private 42 virtual 1453 largest-free 1790 free 2642
+22:31:21 +38.1 ws 111 private 70 virtual 1517 largest-free 1790 free 2578
+22:31:23 +40.1 ws 359 private 338 virtual 1787 largest-free 1790 free 2308
+22:31:25 +42.1 ws 368 private 334 virtual 1804 largest-free 1790 free 2291
+22:31:27 +44.1 ws 491 private 468 virtual 1926 largest-free 1790 free 2169
+22:31:29 +46.1 ws 500 private 469 virtual 1957 largest-free 1790 free 2138
+22:31:31 +48.1 ws 470 private 436 virtual 1899 largest-free 1790 free 2196
+22:31:33 +50.2 ws 607 private 579 virtual 2041 largest-free 1790 free 2054
+22:31:35 +52.2 ws 616 private 648 virtual 2183 largest-free 1703 free 1912
+22:31:37 +54.2 ws 612 private 599 virtual 2052 largest-free 1790 free 2043
+22:31:39 +56.2 ws 626 private 672 virtual 2320 largest-free 1614 free 1775
+22:31:41 +58.3 ws 665 private 733 virtual 2430 largest-free 1540 free 1665
+22:31:43 +60.3 ws 687 private 748 virtual 2445 largest-free 1540 free 1650
+22:31:45 +62.3 ws 686 private 746 virtual 2445 largest-free 1540 free 1650
+22:31:47 +64.4 LOG INIT 2026-12-19 22:31:47
+22:31:47 +64.4 ws 850 private 912 virtual 2600 largest-free 1413 free 1495
+22:31:49 +66.4 ws 850 private 913 virtual 2600 largest-free 1413 free 1495
+22:31:51 +68.4 ws 853 private 914 virtual 2600 largest-free 1413 free 1495
+22:31:53 +70.5 ws 853 private 914 virtual 2600 largest-free 1413 free 1495
+22:31:55 +72.5 ws 853 private 914 virtual 2600 largest-free 1413 free 1495
+22:31:57 +74.5 ws 853 private 914 virtual 2600 largest-free 1413 free 1495
+22:31:59 +76.6 ws 853 private 914 virtual 2600 largest-free 1413 free 1495
+22:32:01 +78.6 ws 853 private 914 virtual 2600 largest-free 1413 free 1495
+22:32:03 +80.6 ws 853 private 914 virtual 2600 largest-free 1413 free 1495
+22:32:05 +82.7 ws 853 private 914 virtual 2599 largest-free 1413 free 1496
+22:32:07 +84.7 ws 856 private 917 virtual 2599 largest-free 1413 free 1496
+22:32:09 +86.7 ws 1044 private 1046 virtual 2746 largest-free 1325 free 1349
+22:32:11 +88.8 LOG START NEW turn=0 map=C2C_Sol 132x112 plots=14784 world=WORLDSIZE_SMALL speed=GAMESPEED_NORMAL era=C2C_ERA_PREHISTORIC players=12 cities=0 units=12 buildings=8775 unitTypes=2418
+22:32:11 +88.8 LOG SCENARIO loaded C:\Users\jeffr\Downloads\Caveman2Cosmos\HorizonsDev\content\r17\bench\scenarios\r17_T12.py
+22:32:11 +88.8 ws 1076 private 1072 virtual 2764 largest-free 1306 free 1331
+22:32:14 +90.8 ws 1077 private 1073 virtual 2764 largest-free 1306 free 1331
+22:32:16 +92.9 LOG DONE R17C done
+22:32:16 +92.9 LOG SCENARIO onStart done in 4.65 s
+22:32:16 +92.9 ws 1079 private 1075 virtual 2763 largest-free 1306 free 1332
+22:32:18 +94.9 ws 786 private 824 virtual 0 largest-free 0 free 0
+22:32:20 +96.9 game process ended
+SUMMARY run r17_T1c
+SUMMARY markers (s after watcher start): game process 14, INIT 64, START NEW 89, DONE 93
+SUMMARY watcher start -> INIT (main menu: XML + Python loaded): 64 s
+SUMMARY INIT -> START NEW: 24 s; LOADFILE request -> START LOAD (save load): -; START LOAD -> LOADED: -
+SUMMARY memory at the last sample (+95 s): working set 786 MB, private 824 MB, VIRTUAL 0 MB, largest free 0 MB, free 0 MB
+SUMMARY peak virtual 2764 MB (+89 s); smallest largest-free block 0 MB (+95 s); 41 samples

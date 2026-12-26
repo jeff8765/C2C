@@ -1,0 +1,28 @@
+PASS  R1 a click on each of the 12 rows, its name cut by the exe at the first digit, opens that row's card
+PASS  R2 a click on each of the 12 star labels (exe-cut name) opens that star's card
+PASS  R3 no clickable widget of the page (WIDGET_GENERAL text) has a digit in its name; the old form 'HzLORow3' arrives as 'HzLORow' and is ignored (False)
+PASS  R4 the letter index codes 0-799 and back, never cut by the exe; lower case / digits / empty refused
+PASS  R5 12 ships of 7 owners (own, 2 met, a team mate, 3 never met): 12 rows, 12 dots, no fault, no edge off the page
+PASS  R6 nothing of the three unmet owners on the page: no adjective, no player colour; the met ones and the team mate named
+PASS  R7 rivals' rows: never the next word nor what the colony gives (no pedia widget), also for met rivals and the team mate whose next word is due (2 such rows); unknown powers: 'an unknown power', no stage name, arrival '?'
+PASS  R8 rivals' cards: no stage timer, no own-stage text, nothing of an unmet owner - not even that it is gone (the orphan line of an unknown power's ship)
+PASS  R9 the Alt Ctrl V popup of the same world: 12 lines, nothing of the unmet owners
+PASS  R10 130 drawings (10 screen sizes at the font scale the game gives them, summary + each card, 12 ships of 7 owners): no negative or off-screen position, no estimated right / bottom edge past the screen, chart labels inside the canvas
+PASS  R11 40-character star names and owner adjective: every cell inside its column, every star label inside the canvas (labels forced onto others: [8, 0, 8] - legible overlap only at such lengths), no edge off the screen
+PASS  R12 turn 0 (ships launched on turn 0, no end turn known): two rows 'under way 0%', card drawn, popup text, no error, no fault
+PASS  R13 turn 0 without a ledger: the empty text, no fault
+PASS  R14 a ledger row (own / met / unknown) without any one of 16 keys: the page, its card or summary and the popup still draw - never the 'could not be drawn' notice; rows without L / arrive / key left out
+PASS  R15 a row without its relation fails closed: shown as an unknown power's (owner '?', no stage name, grey)
+PASS  R16 a stored entry for a star the data file does not know: left out by the ledger, the 12 others drawn, no error
+PASS  R17 a ledger row whose star is in neither the data file nor the chart: its row drawn, no dot, a click on it opens nothing and breaks nothing
+PASS  R18 a 13th star in a later data file but not in the chart's table: not drawn on the chart, its card opens with its name and no raw text key
+PASS  R19 LV's class + register twice and again after a reload: one Voyages tab (code 3) beside the World tab, holding the NEW module's page and input; one Book source
+PASS  R20 without the History registry: Alt Ctrl V bound once; a second register and one after a reload raise no 'already assigned' and leave the NEW module's handler bound
+PASS  R21 Alt Ctrl V already taken by another module: left to it, no error
+PASS  R22 nothing runs while the tab is closed: importing makes no engine call, register only reads the tab's label (one call) and adds no event handler
+PASS  R23 the module uses only WIDGET_GENERAL and WIDGET_PEDIA_JUMP_TO_BUILDING and only screen calls with live uses (HzHistory, HzDeepTime, CvInfoScreen, CvMainInterface)
+PASS  R24 the cost of a drawing, 12 ships (width, calls for the page, calls for a click with its card, chart lines): [(1024, 721, 740, 293), (2560, 617, 740, 293)] - paid only on opening the tab and on a click
+interpreter: Python 2.4.1
+RESULT: 24 checks, 0 failed
+
+--- stderr of the modules (first 40 lines) ---

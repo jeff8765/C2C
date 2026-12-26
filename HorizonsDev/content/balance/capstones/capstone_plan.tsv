@@ -1,0 +1,16 @@
+type	era	investment	value_before	target	value_after	note	edits
+BUILDING_HZ_LEGACY_CRADLE	PREHISTORIC	670	12.4	40.7	41.2	capped at x6; filled +7 spread over YieldChanges[0]/CommerceChanges[1]/CommerceChanges[2]/CommerceChanges[0]	YieldChanges [2]->[14]; CommerceChanges [0, 0, 1]->[1, 2, 8]; iGlobalHappiness 1->2
+BUILDING_HZ_LEGACY_TABLETS	ANCIENT	3060	4.0	57.1	57.5	capped at x6; filled +47 spread over YieldChanges[1]/CommerceChanges[1]/CommerceChanges[2]/CommerceChanges[0]	CommerceChanges [0, 0, 2]->[11, 12, 24]; iGreatPeopleRateChange 1->6; YieldChanges []->[0, 12]
+BUILDING_HZ_LEGACY_MEGALITHS	ANCIENT	2292	32.3	42.8	43.9		CommerceChanges [0, 0, 3]->[0, 0, 14]; iGreatPeopleRateChange 1->5
+BUILDING_HZ_LEGACY_ROME	CLASSICAL	5318	7.8	63.6	64.6	capped at x6; filled +29 spread over YieldChanges[0]/CommerceChanges[1]/CommerceChanges[2]/CommerceChanges[0]	YieldChanges [0, 2]->[8, 12]; CommerceChanges [0, 0, 3]->[7, 7, 25]; iGreatPeopleRateChange 1->6; iWorkerSpeedModifier 30->90
+BUILDING_HZ_LEGACY_LETTERS	RENAISSANCE	9820	18.2	60.0	60.2		CommerceChanges [0, 0, 3]->[0, 0, 13]; iGreatPeopleRateChange 2->9; iGlobalGreatPeopleRateModifier 15->45
+BUILDING_HZ_KUNSTKAMMER	RENAISSANCE	8610	36.5	52.6	53.2		CommerceChanges [0, 0, 4]->[0, 0, 13]; iGreatPeopleRateChange 2->7
+BUILDING_HZ_LEGACY_IRON	INDUSTRIAL	13930	12.2	117.6	118.7	capped at x6; filled +69 spread over YieldChanges[1]/CommerceChanges[1]/CommerceChanges[2]/CommerceChanges[0]	YieldModifiers [0, 10]->[0, 30]; CommerceChanges [0, 0, 2]->[17, 17, 29]; iGreatPeopleRateChange 2->12; YieldChanges []->[0, 18]
+BUILDING_HZ_LEGACY_CANALS	INDUSTRIAL	11440	37.2	96.6	97.6		CommerceChanges [6, 0, 2]->[23, 0, 8]; iGreatPeopleRateChange 2->8; iGlobalTradeRoutes 1->2
+BUILDING_HZ_LEGACY_FLIGHT	ATOMIC	21870	22.6	171.9	172.4	capped at x6; filled +89 spread over CommerceChanges[2]/CommerceChanges[1]/CommerceChanges[0]	CommerceChanges [0, 0, 6]->[29, 30, 66]; GlobalCommerceModifiers [0, 0, 3]->[0, 0, 13]; iGreatPeopleRateChange 2->12
+BUILDING_HZ_LEGACY_COMPUTING	ATOMIC	24240	27.9	190.5	190.8	capped at x6; filled +72 spread over CommerceChanges[1]/CommerceChanges[2]/CommerceChanges[0]	CommerceChanges [0, 5, 2]->[24, 54, 36]; GlobalCommerceModifiers [0, 4]->[0, 14]; iGreatPeopleRateChange 2->12
+BUILDING_HZ_LEGACY_OBSERVATORIES	INFORMATION	29260	55.0	153.2	153.6	capped at x6; filled +1 spread over CommerceChanges[1]/CommerceChanges[2]/CommerceChanges[0]	CommerceChanges [0, 0, 3]->[0, 1, 18]; CommerceModifiers [0, 25]->[0, 75]; iGreatPeopleRateChange 2->12
+BUILDING_HZ_LEGACY_CONSERVATION	INFORMATION	20130	89.8	105.4	130.4		CommerceChanges [0, 0, 3]->[0, 0, 4]; iGlobalHealth 2->3; iGreatPeopleRateChange 2->3
+BUILDING_HZ_SWARM_FOUNDRY	TRANSHUMAN	17890	83.0	147.6	149.5		YieldChanges [0, 60]->[0, 105]; iGreatPeopleRateChange 2->4
+BUILDING_HZ_GARDEN_INSTITUTE	TRANSHUMAN	18420	101.8	152.0	152.4		CommerceChanges [0, 60, 20]->[0, 95, 32]; iHealth 2->3
+BUILDING_HZ_VOYAGE_FINALE	GALACTIC	173720	1303.8	1602.6	1603.0		CommerceChanges [0, 0, 500, 0]->[0, 0, 819, 0]; iGlobalHappiness 3->4

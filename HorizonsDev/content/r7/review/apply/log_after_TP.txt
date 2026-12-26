@@ -1,0 +1,16 @@
+===== TP
+-- gen rc=0
+     ORD HZ_DISPLAY_WINDOWS         TECH_HZ_ADVERTISING                   680  pedia 126 w
+     WW  HZ_PICCADILLY_LIGHTS       TECH_HZ_ADVERTISING                  4620  pedia 132 w
+     ORD HZ_PROVENANCE_LEDGER       TECH_HZ_DISTRIBUTED_LEDGERS          2105  pedia 135 w
+   written: techs_TP.tsv, building XML, game text, art_TP.tsv (26 rows), rehome, gp names, hints
+-- verify rc=0
+     TECH_HZ_CENTRAL_BANKING            col 55  ORD CLEARING_HOUSE, WW BANK_OF_ENGLAND
+     TECH_HZ_ADVERTISING                col 64  ORD TRADE_MARK_REGISTRY, ORD DISPLAY_WINDOWS, WW PICCADILLY_LIGHTS
+     TECH_HZ_DISTRIBUTED_LEDGERS        col 90  ORD PROVENANCE_LEDGER
+   verify_tp: 0 problems
+-- validate rc=0
+   new buildings: 14 (WW 5, NW 1, regular 8); events: 0; triggers: 0; text keys: 66
+   other staged batches read for cross-batch references: 77 (2808 Types, 6992 text keys)
+   round 7: plan 141 technologies (141 final, 0 draft only); cost columns: frozen file; civics: 0 (+0 options); technologies in this run: 0
+   ERRORS: 0   WARNINGS: 0

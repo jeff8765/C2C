@@ -1,0 +1,1 @@
+P8CAM = 'capital'

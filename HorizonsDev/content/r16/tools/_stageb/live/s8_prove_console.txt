@@ -1,0 +1,176 @@
+
+== prove_r16 2026-12-08 01:25  sandbox C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r16\tools\_stageb\sbx\game  dll rebuilt18
+    sandbox game: 8744 files (HorizonsDev aside); tech unit r15 installed
+PASS  the sandbox holds the round-15 unit, installed
+--- A1 check (before): exit 0 (748 lines)
+    |   generation installed: r15; final/ carries: r15 (round-7 archive ok)
+    |   tech unit preflight ok (scratch copy): check, apply, apply again, revert; 661 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 580 of them; core file 1106602 -> 1138231 bytes; every prerequisite resolves; revert = original bytes
+    |   installed core file = what final/ gives; installed module tech file = final's
+    | great-person names (installed): 750 unique names; each with its name text and its _PEDIA text
+    | game fonts (resource glyph cells):
+    |   GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak); = the assembled texture
+    |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak); = the assembled texture
+    | victories (installed):
+    |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+    |   VICTORY_HZ_GARDEN: 5 threshold buildings
+    |   VICTORY_HZ_CONCORD: 5 threshold buildings
+    |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+PASS  check before the install: exit 0, plan printed
+--- A2 install: exit 0 (119 lines)
+    |     AQ CIVILIZATION_HZ_GEORGIA            in block
+    |     AQ CIVILIZATION_HZ_HUNGARY            in block
+    |     AQ CIVILIZATION_HZ_VENICE             in block
+    |     AQ CIVILIZATION_HZ_HUNS               in block
+    |     AQ CIVILIZATION_HZ_MAPUCHE            in block
+    |     AQ CIVILIZATION_HZ_SHAWNEE            in block
+    |     AQ CIVILIZATION_HZ_HAITI              in block
+    |     AQ CIVILIZATION_HZ_GRAN_COLOMBIA      in block
+    | Assets/Python/Contrib/DynamicCivNames.py  (LF)  unchanged
+    |     AP LEADER_HZ_TRUNG_TRAC               in block
+    |     AP LEADER_HZ_AMANIRENAS               in block
+    |     AQ LEADER_HZ_TAMAR                    in block
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1138231 bytes, sha256 6c4e992b203f; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 7824 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 661 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install exit 0
+PASS  installed: all 75 round-16 module / text / Python / model files (missing: none)
+PASS  installed: the 19 painted pictures at the paths the XML names (missing: none)
+PASS  installed: DY's zDepend_Horizons_DY_CIV4TechInfos.xml in Modules\Horizons
+PASS  installed: the sunward fence once in each file, after the voyages fence (voyages once)
+PASS  installed: the tech unit stays round 15's, installed
+PASS  installed: the core tech file and Horizons_TX_CIV4TechInfos.xml byte-unchanged
+--- A3 check --deep: exit 0 (748 lines)
+    |   installed core file = what final/ gives; installed module tech file = final's
+    | great-person names (installed): 750 unique names; each with its name text and its _PEDIA text
+    | game fonts (resource glyph cells):
+    |   GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak); = the assembled texture
+    |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak); = the assembled texture
+    | victories (installed):
+    |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+    |   VICTORY_HZ_GARDEN: 5 threshold buildings
+    |   VICTORY_HZ_CONCORD: 5 threshold buildings
+    |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+PASS  check --deep exit 0, no "!!!"
+--- A4 install again: exit 0 (119 lines)
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1138231 bytes, sha256 6c4e992b203f; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 7824 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 661 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install again: 0 files
+--- A5 remove ST alone: exit 1 (3 lines)
+    | remove REFUSED: round 16 goes as ONE unit - name every installed round-16 batch:
+    |   python tools/integrate.py remove SW SU ST MF DY SF
+    | Nothing was changed.
+PASS  remove one round-16 batch alone: REFUSED
+--- A6 remove LV (round 15) while round 16 stays: exit 1 (3 lines)
+    | remove REFUSED: round 16 is installed (6 batches) - remove round 16 first:
+    |   python tools/integrate.py remove SW SU ST MF DY SF
+    | then the earlier round. Nothing was changed.
+PASS  remove a round-15 batch while round 16 is installed: REFUSED
+--- A7 remove the 6: exit 0 (38 lines)
+    |   removed Assets\XML\GameText\Modules\Horizons\Horizons_SU_CIV4GameText.xml
+    |   removed Assets\XML\GameText\Modules\Horizons\Horizons_SW_CIV4GameText.xml
+    |   Horizons_CIV4ArtDefines_Building.xml: 1 entries of the removed batches taken out
+    |   removed 67 pictures and models that only the removed batches used
+    | core patch SW (apply_core_patch_sw.py): revert
+    | mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r16\tools\_stageb\sbx\game
+    | Assets/Python/EntryPoints/CvRandomEventInterface.py: SW blocks removed
+    |     backup kept (it differs from the reverted file: other patches of the pack)
+    | Assets/Config/init.xml: SW blocks removed
+    |     backup kept (it differs from the reverted file: other patches of the pack)
+    | Assets/Python/Contrib/HzHistory.py: nothing to revert
+    |   removed Assets\Python\Contrib\HzSunward.py
+    |   removed Assets\Python\Contrib\HzSunwardData.py
+    |   removed Assets\Python\Contrib\HzSunwardScreen.py
+    | removed 24 files of batches SW SU ST MF DY SF, 1 art-define entries, 67 pictures (start a new game afterwards)
+    | NOTE: saves made while round 16 was installed hold round-16 building, unit, feature and event Types and CANNOT be loaded after this removal (the sunward record in a save is left unread). Saves from before the round-16 install and new games are fine.
+PASS  remove the 6: exit 0
+PASS  after remove: the unit is round 15's, installed
+PASS  after remove: no sunward fence, the voyages fence once
+    fingerprint: added 0, removed 0, changed 0, unchanged 8744
+PASS  fingerprint after install + remove = the start, byte for byte (records aside)
+--- C1 test_stage install --r16-unit: exit 0 (10 lines)
+    |   48 art files copied from the batches' Assets/art folders
+    |   painted pictures of the staged round-8 / round-9 batches: 19 packed as the art build packs them (stand-ins only where none is painted yet)
+    |   Python/Contrib/HzSunward.py copied
+    |   Python/Contrib/HzSunwardData.py copied
+    |   Python/Contrib/HzSunwardScreen.py copied
+    |   core patch tools\apply_core_patch_sw.py: apply
+    |     mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r16\tools\_stageb\sbx\game
+    |     Assets/Python/EntryPoints/CvRandomEventInterface.py: patched (existing backup kept)
+    |     Assets/Config/init.xml: patched (existing backup kept)
+    | test install: 95 files (19 pictures: 19 painted, 0 stand-ins copied from existing pictures; generated art defines: 1 buildings, 0 resources, 0 splashes - 1 of them with their painted picture); 2 mod files changed (copies kept)
+PASS  test_stage install --r16-unit exit 0
+PASS  stage: all 75 round-16 module / text / Python / model files (missing: none)
+PASS  stage: the 19 painted pictures at the paths the XML names (missing: none)
+PASS  stage: DY's zDepend_Horizons_DY_CIV4TechInfos.xml in Modules\Horizons
+PASS  stage: the sunward fence once in each file, after the voyages fence (voyages once)
+PASS  stage: the tech unit stays round 15's, installed
+PASS  stage: the core tech file and Horizons_TX_CIV4TechInfos.xml byte-unchanged
+--- C2 test_stage status: exit 0 (5 lines)
+    | batches: SW SU ST MF DY SF
+    | state: complete
+    | files created: 95 (still present: 95)
+    | changed: Assets\Config\init.xml (as installed)
+    | changed: Assets\Python\EntryPoints\CvRandomEventInterface.py (as installed)
+PASS  test_stage status exit 0
+--- C3 test_stage remove: exit 0 (10 lines)
+    |   core patch tools\apply_core_patch_sw.py: revert
+    |     mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r16\tools\_stageb\sbx\game
+    |     Assets/Python/EntryPoints/CvRandomEventInterface.py: SW blocks removed
+    |         backup kept (it differs from the reverted file: other patches of the pack)
+    |     Assets/Config/init.xml: SW blocks removed
+    |         backup kept (it differs from the reverted file: other patches of the pack)
+    |     Assets/Python/Contrib/HzHistory.py: nothing to revert
+    |   Assets\Config\init.xml: byte-identical to before the test install
+    |   Assets\Python\EntryPoints\CvRandomEventInterface.py: byte-identical to before the test install
+    | test install removed: 95 files, 1 empty art folders, 2 changed mod files checked
+PASS  test_stage remove exit 0
+PASS  after the stage: the unit is round 15's, installed; no sunward fence
+    fingerprint: added 0, removed 0, changed 0, unchanged 8744
+PASS  fingerprint = before the stage
+--- D1 install again (after the remove): exit 0 (119 lines)
+    |     AP LEADER_HZ_AMANIRENAS               in block
+    |     AQ LEADER_HZ_TAMAR                    in block
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1138231 bytes, sha256 6c4e992b203f; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 7824 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 661 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install again exit 0
+PASS  installed again: all 75 round-16 module / text / Python / model files (missing: none)
+PASS  installed again: the 19 painted pictures at the paths the XML names (missing: none)
+PASS  installed again: DY's zDepend_Horizons_DY_CIV4TechInfos.xml in Modules\Horizons
+PASS  installed again: the sunward fence once in each file, after the voyages fence (voyages once)
+PASS  installed again: the tech unit stays round 15's, installed
+PASS  installed again: the core tech file and Horizons_TX_CIV4TechInfos.xml byte-unchanged
+--- D2 check --deep: exit 0 (748 lines)
+    |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak); = the assembled texture
+    | victories (installed):
+    |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+    |   VICTORY_HZ_GARDEN: 5 threshold buildings
+    |   VICTORY_HZ_CONCORD: 5 threshold buildings
+    |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+PASS  check --deep exit 0, no "!!!"
+--- D3 python24 import: exit 0 | embedded interpreter: Python 2.4.1 (#65, Mar 30 2005, 09:13:57) [MSC v.1310 32 bit (Intel)] | PyRun_SimpleString returned 0
+    | interpreter: Python 2.4.1
+    | PASS  import HzSunwardData from the sandbox game (Python/Contrib/HzSunwardData.py)
+    | PASS  import HzSunward from the sandbox game (Python/Contrib/HzSunward.py)
+    | PASS  import HzSunwardScreen from the sandbox game (Python/Contrib/HzSunwardScreen.py)
+    | PASS  HzSunwardData.pyc: none left behind by this run
+    | PASS  HzSunward.pyc: none left behind by this run
+    | PASS  HzSunwardScreen.pyc: none left behind by this run
+    | PASS  HzSunward.py installed = staging/SW copy (71044 bytes)
+    | PASS  HzSunwardData.py installed = staging/SW copy (11002 bytes)
+    | PASS  HzSunwardScreen.py installed = staging/SU copy (28334 bytes)
+    | PASS  CvRandomEventInterface.py holds the sunward fence once
+    | PASS  CvRandomEventInterface.py (with the sunward block) compiles under Python 2.4
+    | PASS  init.xml loads HzSunward once
+    | PASS  round 15 untouched: the voyages fence still once in CvRandomEventInterface.py and in init.xml
+    | PASS  the sunward block comes after the voyages block in both files
+    | RESULT: 14 checks, 0 failed
+    | --- stderr while importing (first 20 lines) ---
+PASS  python24: the three modules import from the installed sandbox, 0 failed
+
+ALL PASS (37 checks)
+EXIT 0

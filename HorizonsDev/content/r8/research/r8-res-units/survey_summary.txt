@@ -1,0 +1,64 @@
+unit files (load order):
+  Assets\XML\Units\CIV4UnitInfos.xml
+  Assets\XML\Units\U_Air_CIV4UnitInfos.xml
+  Assets\XML\Units\U_Animals_CIV4UnitInfos.xml
+  Assets\XML\Units\U_Animals_Subdued_CIV4UnitInfos.xml
+  Assets\XML\Units\U_LandFly_CIV4UnitInfos.xml
+  Assets\XML\Units\U_Land_CIV4UnitInfos.xml
+  Assets\XML\Units\U_Neanderthals_CIV4UnitInfos.xml
+  Assets\XML\Units\U_Sea_CIV4UnitInfos.xml
+  Assets\XML\Units\U_Workers_CIV4UnitInfos.xml
+  Assets\XML\Units\zU_Animals_Tamed_CIV4UnitInfos.xml
+  Assets\Modules\Alt_Timelines\Lara_Croft\LaraCroft_CIV4UnitInfos.xml
+  Assets\Modules\Alt_Timelines\Megafauna\Megafauna_CIV4UnitInfos.xml
+  Assets\Modules\Cultures\Cultures_Cultural_CIV4UnitInfos.xml
+  Assets\Modules\Cultures\Cultures_Heroes_CIV4UnitInfos.xml
+  Assets\Modules\Pepper2000\P2K_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\Horizons_AX_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\Horizons_OU_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\Horizons_QP_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\Horizons_UA_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\Horizons_UN_CIV4UnitInfos.xml
+  Assets\Modules\NotSoGood\AnimalPlacing\AnimalPlacing_CIV4UnitInfos.xml
+  Assets\Modules\Alt_Timelines\Megafauna\zDepend_Megafauna_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\zDepend_Horizons_AG_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\zDepend_Horizons_OG_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\zDepend_Horizons_OT_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\zDepend_Horizons_PJ_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\zDepend_Horizons_QG_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\zDepend_Horizons_SG_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\zDepend_Horizons_TX_CIV4UnitInfos.xml
+  Assets\Modules\Horizons\zDepend_Horizons_TY_CIV4UnitInfos.xml
+total merged unit Types: 2053
+by kind/status: ["animal/live=47", "animal/unbuildable(cost-1)=198", "culture/live=404", "general/DEAD=20", "general/live=516", "general/notech=56", "general/unbuildable(cost-1)=70", "hero/live=404", "neanderthal/live=32", "neanderthal/unbuildable(cost-1)=2", "pack/live=44", "subdued/live=43", "subdued/unbuildable(cost-1)=217"]
+LIVE general per era: Prehistoric 42, Ancient 39, Classical 36, Medieval 42, Renaissance 51, Industrial 35, Atomic 126, Information 42, Nanotech 66, Transhuman 26, Stellar(GALACTIC) 11
+LIVE pack per era: Prehistoric 3, Ancient 3, Classical 3, Medieval 3, Renaissance 3, Industrial 3, Atomic 3, Information 2, Nanotech 2, Transhuman 8, Stellar(GALACTIC) 11
+LIVE culture per era: Prehistoric 39, Ancient 93, Classical 55, Medieval 88, Renaissance 77, Industrial 13, Atomic 37, Information 1, Transhuman 1
+LIVE hero per era: Prehistoric 6, Ancient 45, Classical 72, Medieval 89, Renaissance 122, Industrial 35, Atomic 35
+LIVE subdued per era: Ancient 42, Renaissance 1
+LIVE neanderthal per era: Prehistoric 30,  2
+LIVE animal per era: Prehistoric 12, Ancient 4, Classical 10, Medieval 5, Renaissance 9, Industrial 3, Atomic 2, Transhuman 2
+
+GENERAL+PACK live: 560
+  by Combat: SIEGE 39, MOUNTED 33, MELEE 31, WOODEN_SHIPS 27, GUN 26, SPACE_WORKER 26, SETTLER 23, ROBOT 21, HEALTH_CARE 20, TRADE 19, LAW_ENFORCEMENT 17, WORKER 16, ENTERTAINER 15, CRIMINAL 14, DIESEL_SHIPS 13, NUCLEAR_SHIPS 13, DOOM 11, RECON 11, HITECH 11, STEAM_SHIPS 11, HELICOPTER 10, STRIKE_TEAM 10, TRACKED 9, HUNTER 8, WHEELED 8, SEA_WORKER 8, JET_FIGHTERS 7, ARCHER 7, THROWING 7, SUBMARINE 7, STEALTH 6, SPY 6, ROCKET_LAUNCHER 6, CLONES 5, DREADNOUGHT 5, RUFFIAN 5, BOMBERS 4, MISSILE 4, BALLOON 4, ASSAULT_MECH 4, NANITE 4, CAPTAIN 4, EARLY_FIGHTERS 3, AIR_RECON 3, HOVERCRAFT 3, NUCLEAR_SPACESHIP 3, ORBITAL_AIRCRAFT 2, SUPERSONIC_PLANES 2, EARLY_BOMBERS 2, ADMINISTRATOR 2,  1, MISSIONARY 1, HERO 1, EARLY_SPACESHIP 1, ANTIMATTER_SPACESHIP 1
+  by Domain: LAND 425, SEA 85, AIR 45, IMMOBILE 5
+  by AI: ATTACK 85, ATTACK_CITY 55, WORKER 42, CITY_DEFENSE 40, PROPERTY_CONTROL 40, MERCHANT 33, COUNTER 27, RESERVE_SEA 24, ATTACK_SEA 19, HEALER 18, DEFENSE_AIR 17, EXPLORE 15, SETTLE 14, ATTACK_AIR 13, INFILTRATOR 13, ICBM 12, GENERAL 12, ASSAULT_SEA 11, EXPLORE_SEA 11, CITY_SPECIAL 9, HUNTER 8, WORKER_SEA 8, SPY 7, PIRATE_SEA 6, PILLAGE 5, MISSILE_AIR 4, CARRIER_SEA 4, PARADROP 3, CITY_COUNTER 2, RESERVE 2, HEALER_SEA 1
+
+GENERAL+PACK live, era x domain:
+  era	AIR	IMMOBILE	LAND	SEA
+  Prehistoric	0	0	39	6
+  Ancient	0	0	37	5
+  Classical	0	0	34	5
+  Medieval	0	0	37	8
+  Renaissance	0	0	44	10
+  Industrial	0	0	29	9
+  Atomic	29	1	74	25
+  Information	8	0	26	10
+  Nanotech	6	1	56	5
+  Transhuman	2	1	29	2
+  Stellar(GALACTIC)	0	2	20	0
+  Cosmic	0	0	0	0
+  Transcendent	0	0	0	0
+  Future	0	0	0	0
+
+DEAD units (gated on disabled tech / TECH_DUMMY / unknown): 20 -> general/COSMIC 7, general/GALACTIC 7, general/TRANSCENDENT 6

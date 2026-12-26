@@ -1,0 +1,339 @@
+thread	kind	type	name	tech	tech_name	x_new	cost_col	date	what	chain	source
+JD	NW	BUILDING_HZ_CAPSTONE_DEED	Land Registry Court	TECH_HZ_CADASTRAL_SURVEY	Cadastral Survey	80	60		the registrar who guarantees title: every parcel mapped, every right entered (HM Land Registry 1862, the Grundbuch)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JD	WW	BUILDING_HZ_CADASTRE_OF_ORANGE	Cadastre of Orange	TECH_HZ_CENTURIATION	Centuriation	46	40	AD 77	the marble maps of the centuriated land of Arausio, set up in public	-	new in this plan
+JD	WW	BUILDING_HZ_NAPOLEONIC_CADASTRE	Napoleonic Cadastre	TECH_HZ_CADASTRAL_SURVEY	Cadastral Survey	80	60	1807	the parcel survey of all France, model of the continental cadastres	-	theme anchor (research\theme_candidates_r14.tsv)
+JD	REG	BUILDING_HZ_BOUNDARY_STONE_FIELD	Boundary Stone Field	TECH_HZ_CENTURIATION	Centuriation	46	40		+food on farms of the city, small culture; fewer border quarrels (stability)	-> Parcel Map Office	
+JD	REG	BUILDING_HZ_AGRIMENSORS_SCHOOL	Agrimensor's School	TECH_HZ_CENTURIATION	Centuriation	46	40		surveyors: +research, cheaper improvements built from the city	-> Cadastral Office	
+JD	REG	BUILDING_HZ_ARCHIVE_OF_DEEDS	Archive of Deeds	TECH_HZ_PROPERTY_REGISTERS	Property Registers	47	40		+gold, -maintenance: rights on record	-> Land Registry	
+JD	REG	BUILDING_HZ_TABELLIONS_STALL	Tabellion's Stall	TECH_HZ_PROPERTY_REGISTERS	Property Registers	47	40		the public scribe of contracts: +gold, +trade	-> Notary's Office	
+JD	REG	BUILDING_HZ_NOTARYS_OFFICE	Notary's Office	TECH_HZ_NOTARIAL_REGISTERS	Notarial Registers	62	49		the registered act: +gold, +commerce %, less crime (fraud)	<- Tabellion's Stall	
+JD	REG	BUILDING_HZ_PARCEL_DATABASE_CENTRE	Parcel Database Centre	TECH_HZ_LAND_INFORMATION_SYSTEMS	Land Information Systems	125	85		the cadastre on a computer, open to every office: -maintenance, +gold	<- Parcel Map Office	
+JD	REG	BUILDING_HZ_CADASTRAL_OFFICE	Cadastral Office	TECH_HZ_CADASTRAL_SURVEY	Cadastral Survey	80	60		parcel maps: +tax gold per population, +food from consolidated holdings	<- Agrimensor's School	
+JD	REG	BUILDING_HZ_PARCEL_MAP_OFFICE	Parcel Map Office	TECH_HZ_CADASTRAL_SURVEY	Cadastral Survey	80	60		printed plans for sale and planning: +research, cheaper buildings	<- Boundary Stone Field	
+JD	REG	BUILDING_HZ_LAND_REGISTRY	Land Registry	TECH_HZ_TITLE_REGISTRATION	Title Registration	99	70		guaranteed title: +gold %, +trade route yield (land as collateral)	<- Archive of Deeds	
+JD	REG	BUILDING_HZ_LAND_CONSOLIDATION_BOARD	Land Consolidation Board	TECH_HZ_LAND_CONSOLIDATION	Land Consolidation	122	85		redrawn fields and farm roads: +food %, +hammer on farms	-	
+JM	NW	BUILDING_HZ_CAPSTONE_MEASURE	National Standards Laboratory	TECH_HZ_ASSIZE_OF_MEASURES	Assize of Measures	62	49		the house of the primary standards (PTB 1887, NPL 1900, NBS 1901): every instrument in the land traceable to it	capstone: needs the thread's ordinary buildings (form of round 11)	
+JM	WW	BUILDING_HZ_MENSA_PONDERARIA_OF_POMPEII	Mensa Ponderaria of Pompeii	TECH_HZ_STANDARD_MEASURES	Standard Measures	46	40	c. 20 BC	the public measuring table of the forum, its cavities recut to Roman standard	-	new in this plan
+JM	WW	BUILDING_HZ_KIBBLE_BALANCE	Kibble Balance	TECH_HZ_QUANTUM_STANDARDS	Quantum Standards	141	97	2019	the watt balance that replaced the last artefact of the SI, the kilogram of 1889	-	theme anchor (research\theme_candidates_r14.tsv)
+JM	REG	BUILDING_HZ_STANDARD_MEASURES_SHRINE	Standard Measures Shrine	TECH_HZ_STANDARD_MEASURES	Standard Measures	46	40		sealed bronze measures kept in a temple: +gold, +trade	-> Weights and Measures Office	
+JM	REG	BUILDING_HZ_PULSAR_TIMING_ARRAY	Pulsar Timing Array	TECH_HZ_PULSAR_TIMESCALE	Pulsar Timescale	183	132		a clock kept by forty millisecond pulsars: +research, deep-space craft navigate by it	-	
+JM	REG	BUILDING_HZ_STEELYARD_MAKER	Steelyard Maker	TECH_HZ_STEELYARD_BALANCE	Steelyard Balance	47	40		balances for every stall: +hammer, +gold	-> Scale Works	
+JM	REG	BUILDING_HZ_PUBLIC_WEIGHERS_POST	Public Weigher's Post	TECH_HZ_STEELYARD_BALANCE	Steelyard Balance	47	40		sworn weighing at the gate: +gold from trade routes	-> Weigh House	
+JM	REG	BUILDING_HZ_WEIGH_HOUSE	Weigh House	TECH_HZ_ASSIZE_OF_MEASURES	Assize of Measures	62	49		the Waag: +gold %, +trade, merchants trust the city	<- Public Weigher's Post	
+JM	REG	BUILDING_HZ_HALLMARKING_HALL	Hallmarking Hall	TECH_HZ_ASSIZE_OF_MEASURES	Assize of Measures	62	49		hallmarks on silver and gold: +gold, +great merchant points	-	
+JM	REG	BUILDING_HZ_WEIGHTS_AND_MEASURES_OFFICE	Weights and Measures Office	TECH_HZ_ASSIZE_OF_MEASURES	Assize of Measures	62	49		inspectors and stamped measures: less crime, +stability	<- Standard Measures Shrine	
+JM	REG	BUILDING_HZ_SCALE_WORKS	Scale Works	TECH_HZ_ASSIZE_OF_MEASURES	Assize of Measures	62	49		precision balances for trade and laboratory: +hammer, +research	<- Steelyard Maker	
+JM	REG	BUILDING_HZ_ELECTRICAL_STANDARDS_LABORATORY	Electrical Standards Laboratory	TECH_HZ_QUANTUM_STANDARDS	Quantum Standards	141	97		the quantum volt and ohm: +research %, +hammer % in electronics	-	
+JM	REG	BUILDING_HZ_OPTICAL_CLOCK_NETWORK	Optical Clock Network	TECH_HZ_RELATIVISTIC_GEODESY	Relativistic Geodesy	171	122		clocks linked by fibre that measure height: +research, better surveying (cheaper terraforming works)	-	
+JV	NW	BUILDING_HZ_CAPSTONE_BALLOT	Hall of the Great Council	TECH_HZ_SECRET_BALLOT	Secret Ballot	99	70		the chamber where a republic votes by rule (Venice, Sala del Maggior Consiglio): ballots, urns, scrutineers	capstone: needs the thread's ordinary buildings (form of round 11)	
+JV	WW	BUILDING_HZ_KLEROTERION_OF_THE_ATHENIAN_AGORA	Kleroterion of the Athenian Agora	TECH_HZ_SORTITION	Sortition	46	40	c. 350 BC	the allotment machine that picked the jurors of Athens each morning	-	theme anchor (research\theme_candidates_r14.tsv)
+JV	WW	BUILDING_HZ_DOGES_PALACE	Doge's Palace	TECH_HZ_ELECTORAL_COLLEGES	Electoral Colleges	62	49	1340	seat of the ducal election in ten rounds of lot and vote	-	research\wonder_candidates_r14.tsv
+JV	REG	BUILDING_HZ_ALLOTMENT_COURT	Allotment Court	TECH_HZ_SORTITION	Sortition	46	40		juries drawn by lot: +stability, less corruption	-> Electoral Office	
+JV	REG	BUILDING_HZ_OSTRAKA_PIT	Ostraka Pit	TECH_HZ_SORTITION	Sortition	46	40		the yearly vote of banishment: fewer revolts, small unhappiness	-	
+JV	REG	BUILDING_HZ_VOTING_ENCLOSURE	Voting Enclosure	TECH_HZ_BALLOT_TABLETS	Ballot Tablets	47	40		the saepta: pens and bridges for the tribes: +culture, +stability	-> Polling Station	
+JV	REG	BUILDING_HZ_BALLOT_URN_MAKER	Ballot Urn Maker	TECH_HZ_BALLOT_TABLETS	Ballot Tablets	47	40		tablets, urns, counters: +hammer, +gold	-	
+JV	REG	BUILDING_HZ_ELECTORS_CHAMBER	Electors' Chamber	TECH_HZ_ELECTORAL_COLLEGES	Electoral Colleges	62	49		the sworn college: +great statesman points, +culture	-> Electoral Office	
+JV	REG	BUILDING_HZ_CONCLAVE_HALL	Conclave Hall	TECH_HZ_ELECTORAL_COLLEGES	Electoral Colleges	62	49		locked in until they choose: shorter anarchy, +religion yield	-	
+JV	REG	BUILDING_HZ_POLLING_STATION	Polling Station	TECH_HZ_SECRET_BALLOT	Secret Ballot	99	70		booth and sealed box: +happiness under elected governments, less crime (bribery)	<- Voting Enclosure	
+JV	REG	BUILDING_HZ_ELECTORAL_OFFICE	Electoral Office	TECH_HZ_SECRET_BALLOT	Secret Ballot	99	70		the register of voters: +stability, -maintenance	<- Allotment Court; <- Electors' Chamber	
+JV	REG	BUILDING_HZ_COUNTING_HALL	Counting Hall	TECH_HZ_PROPORTIONAL_REPRESENTATION	Proportional Representation	122	85		seats by quota: +happiness with many cultures in the city	-	
+JV	REG	BUILDING_HZ_ELECTION_OBSERVERS_MISSION	Election Observers' Mission	TECH_HZ_ELECTION_OBSERVATION	Election Observation	126	85		invited witnesses: +diplomatic standing, +stability in recently conquered cities	-	
+JT	NW	BUILDING_HZ_CAPSTONE_TILE	Roofers' Guildhall	TECH_HZ_LEAD_ROOFING	Lead Roofing	61	49		tilers, slaters, plumbers and carpenters under one roof (the Compagnons couvreurs, the Worshipful Company of Tylers and Bricklayers)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JT	WW	BUILDING_HZ_BASILICA_ULPIA	Basilica Ulpia	TECH_HZ_ROOF_TRUSSES	Roof Trusses	47	40	AD 112	Trajan's hall: timber trusses of 25 m under a roof of gilded bronze tiles	-	new in this plan
+JT	WW	BUILDING_HZ_HOSPICES_DE_BEAUNE	Hospices de Beaune	TECH_HZ_LEAD_ROOFING	Lead Roofing	61	49	1443	the great hall of the poor under its roof of glazed tile in four colours	-	new in this plan
+JT	REG	BUILDING_HZ_TILE_KILN	Tile Kiln	TECH_HZ_ROOF_TILES	Roof Tiles	46	40		tegulae and imbrices: +hammer, fewer fires	-> Roofing Tile Works	
+JT	REG	BUILDING_HZ_TILERS_YARD	Tiler's Yard	TECH_HZ_ROOF_TILES	Roof Tiles	46	40		roofs that last: buildings cheaper to maintain, +health (dry houses)	-> Slater's Yard	
+JT	REG	BUILDING_HZ_ANTEFIX_WORKSHOP	Antefix Workshop	TECH_HZ_ROOF_TILES	Roof Tiles	46	40		painted terracotta along the eaves: +culture	-	
+JT	REG	BUILDING_HZ_CARPENTERS_FRAMING_YARD	Carpenter's Framing Yard	TECH_HZ_ROOF_TRUSSES	Roof Trusses	47	40		trusses cut and numbered on the ground: cheaper large buildings	-	
+JT	REG	BUILDING_HZ_GREAT_BARN	Great Barn	TECH_HZ_ROOF_TRUSSES	Roof Trusses	47	40		the aisled tithe barn: +food stored	-	
+JT	REG	BUILDING_HZ_PLUMBERY	Plumbery	TECH_HZ_LEAD_ROOFING	Lead Roofing	61	49		cast sheet, gutters, cisterns: +health, +hammer; some lead sickness	-	
+JT	REG	BUILDING_HZ_SPIRE_WRIGHTS_LODGE	Spire Wrights' Lodge	TECH_HZ_LEAD_ROOFING	Lead Roofing	61	49		leaded spires and fleches: +culture, cheaper cathedrals	-	
+JT	REG	BUILDING_HZ_SLATE_QUARRY	Slate Quarry	TECH_HZ_SLATE_QUARRYING	Slate Quarrying	79	60		split slate by the million: +hammer, +gold (needs hills or peaks nearby)	-	
+JT	REG	BUILDING_HZ_SLATERS_YARD	Slater's Yard	TECH_HZ_SLATE_QUARRYING	Slate Quarrying	79	60		slate roofs for a whole quarter: fewer fires, +health	<- Tiler's Yard	
+JT	REG	BUILDING_HZ_ROOFING_TILE_WORKS	Roofing Tile Works	TECH_HZ_SLATE_QUARRYING	Slate Quarrying	79	60		pressed interlocking tiles: +hammer, cheaper housing	<- Tile Kiln	
+JL	NW	BUILDING_HZ_CAPSTONE_CARILLON	Royal Carillon School	TECH_HZ_CHANGE_RINGING	Change Ringing	79	60		where the players of the tower instrument are trained (Mechelen, Jef Denyn, 1922)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JL	WW	BUILDING_HZ_BELFRY_OF_BRUGES	Belfry of Bruges	TECH_HZ_CLOCK_CHIMES	Clock Chimes	62	49	1240-1486	the city's bell tower, its charter chest and its carillon	-	theme anchor (research\theme_candidates_r14.tsv)
+JL	WW	BUILDING_HZ_TSAR_BELL	Tsar Bell	TECH_HZ_TUNED_CARILLONS	Tuned Carillons	80	60	1735	202 tonnes of bronze, cast in the Kremlin and never rung	-	theme anchor (research\theme_candidates_r14.tsv)
+JL	REG	BUILDING_HZ_BELL_FOUNDRY	Bell Foundry	TECH_HZ_BELL_FOUNDING	Bell Founding	61	49		the casting pit: +hammer, +culture; bronze guns come cheaper	-> Tuning Foundry	
+JL	REG	BUILDING_HZ_CHURCH_BELL_TOWER	Church Bell Tower	TECH_HZ_BELL_FOUNDING	Bell Founding	61	49		the hours and the alarm: +happiness, +defence warning (less surprise damage)	-> Chiming Tower	
+JL	REG	BUILDING_HZ_CURFEW_BELL	Curfew Bell	TECH_HZ_BELL_FOUNDING	Bell Founding	61	49		cover the fires: fewer fires, less crime at night	-	
+JL	REG	BUILDING_HZ_BELLFOUNDERS_LOAM_YARD	Bellfounders' Loam Yard	TECH_HZ_BELL_FOUNDING	Bell Founding	61	49		moulds of loam and horse dung: cheaper bells and statues	-	
+JL	REG	BUILDING_HZ_CHIMING_TOWER	Chiming Tower	TECH_HZ_CLOCK_CHIMES	Clock Chimes	62	49		quarters struck on tuned bells: +gold (the working day), +culture	<- Church Bell Tower	
+JL	REG	BUILDING_HZ_CLOCK_JACK_HOUSE	Clock Jack House	TECH_HZ_CLOCK_CHIMES	Clock Chimes	62	49		jacquemarts that strike the hour: +happiness, +tourism	-	
+JL	REG	BUILDING_HZ_RINGING_CHAMBER	Ringing Chamber	TECH_HZ_CHANGE_RINGING	Change Ringing	79	60		the band and its peal boards: +culture, +happiness	-	
+JL	REG	BUILDING_HZ_RINGERS_SOCIETY	Ringers' Society	TECH_HZ_CHANGE_RINGING	Change Ringing	79	60		clubs of ringers: +stability, +great artist points	-	
+JL	REG	BUILDING_HZ_TUNING_FOUNDRY	Tuning Foundry	TECH_HZ_TUNED_CARILLONS	Tuned Carillons	80	60		bells turned on the lathe to five partials: +culture %, +hammer	<- Bell Foundry	
+JL	REG	BUILDING_HZ_CITY_CARILLON	City Carillon	TECH_HZ_TUNED_CARILLONS	Tuned Carillons	80	60		forty-seven bells and a keyboard: +culture, +happiness in all weathers	-	
+JI	NW	BUILDING_HZ_CAPSTONE_INSTRUMENT	Instrument Makers' Quarter	TECH_HZ_DIVIDING_ENGINE	Dividing Engine	80	60		a street of precision workshops (Nuremberg, Fleet Street, the Strand; later Jena and Gottingen)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JI	WW	BUILDING_HZ_REGIOMONTANUSS_WORKSHOP	Regiomontanus's Workshop	TECH_HZ_INSTRUMENT_WORKSHOPS	Instrument Workshops	61	49	1471	Nuremberg: the first workshop set up to build astronomical instruments and print the tables to use them	-	new in this plan
+JI	WW	BUILDING_HZ_DOLLOND_OPTICAL_SHOP	Dollond Optical Shop	TECH_HZ_DIVIDING_ENGINE	Dividing Engine	80	60	1758	the London shop of the achromatic lens, instrument maker to every observatory of Europe	-	theme anchor (research\theme_candidates_r14.tsv)
+JI	REG	BUILDING_HZ_ASTROLABISTS_WORKSHOP	Astrolabist's Workshop	TECH_HZ_INSTRUMENT_WORKSHOPS	Instrument Workshops	61	49		engraved brass: +research, +navigation (sea trade)	-> Precision Instrument Works	
+JI	REG	BUILDING_HZ_SUNDIAL_MAKER	Sundial Maker	TECH_HZ_INSTRUMENT_WORKSHOPS	Instrument Workshops	61	49		dials for church and pocket: +gold, +culture	-	
+JI	REG	BUILDING_HZ_COMPASS_MAKERS_SHOP	Compass Maker's Shop	TECH_HZ_INSTRUMENT_WORKSHOPS	Instrument Workshops	61	49		needles and cards: +trade by sea	-> Precision Instrument Works	
+JI	REG	BUILDING_HZ_OPTICIANS_SHOP	Optician's Shop	TECH_HZ_DIVIDING_ENGINE	Dividing Engine	80	60		spectacles, telescopes, the achromat: +research, +health	-	
+JI	REG	BUILDING_HZ_DIVIDING_ROOM	Dividing Room	TECH_HZ_DIVIDING_ENGINE	Dividing Engine	80	60		circles cut by engine: +research %, cheaper observatories and survey units	-	
+JI	REG	BUILDING_HZ_BALANCE_MAKER	Balance Maker	TECH_HZ_DIVIDING_ENGINE	Dividing Engine	80	60		the assay and the analytical balance: +research, +gold	-	
+JI	REG	BUILDING_HZ_PRECISION_INSTRUMENT_WORKS	Precision Instrument Works	TECH_HZ_DIVIDING_ENGINE	Dividing Engine	80	60		theodolites and sextants in series: +hammer, +research	<- Astrolabist's Workshop; <- Compass Maker's Shop	
+JI	REG	BUILDING_HZ_MASS_SPECTROMETRY_LABORATORY	Mass Spectrometry Laboratory	TECH_HZ_MASS_SPECTROMETRY	Mass Spectrometry	106	76		isotopes weighed: +research, better dating and forensics	-	
+JI	REG	BUILDING_HZ_CHROMATOGRAPHY_LABORATORY	Chromatography Laboratory	TECH_HZ_CHROMATOGRAPHY	Chromatography	112	81		mixtures taken apart: +research, +health (drug purity)	-	
+JI	REG	BUILDING_HZ_PROBE_MICROSCOPY_SUITE	Probe Microscopy Suite	TECH_HZ_SCANNING_PROBE_MICROSCOPY	Scanning Probe Microscopy	129	87		atoms imaged and placed: +research % in nanotechnology	-	
+JP	NW	BUILDING_HZ_CAPSTONE_PASS	Pass Road Administration	TECH_HZ_CARRIAGE_PASSES	Carriage Passes	80	60		the office that keeps a mountain crossing open in every season (the Swiss pass administrations, the Corps des Ponts in the Alps)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JP	WW	BUILDING_HZ_GREAT_ST_BERNARD_HOSPICE	Great St Bernard Hospice	TECH_HZ_ALPINE_HOSPICES	Alpine Hospices	55	47	c. 1050	shelter at 2,469 m, open without a break for a thousand years	-	theme anchor (research\theme_candidates_r14.tsv)
+JP	WW	BUILDING_HZ_SEMMERING_RAILWAY	Semmering Railway	TECH_HZ_ALPINE_TUNNELS	Alpine Tunnels	99	70	1854	the first mountain railway: 41 km, 16 viaducts, 14 tunnels	-	research\wonder_candidates_r14.tsv
+JP	REG	BUILDING_HZ_ROAD_CUTTING_GANG	Road Cutting Gang	TECH_HZ_PASS_ROADS	Pass Roads	46	40		rock cut, galleries, retaining walls: cheaper roads on hills and peaks	-> Mountain Road Depot	
+JP	REG	BUILDING_HZ_SUMMIT_SHRINE	Summit Shrine	TECH_HZ_PASS_ROADS	Pass Roads	46	40		votive tablets to the god of the pass: +culture, +gold from travellers	-> Pass Hospice	
+JP	REG	BUILDING_HZ_MANSIO_OF_THE_PASS	Mansio of the Pass	TECH_HZ_PASS_ROADS	Pass Roads	46	40		the posting station below the climb: +trade route yield	-> Coaching Inn of the Pass	
+JP	REG	BUILDING_HZ_PASS_HOSPICE	Pass Hospice	TECH_HZ_ALPINE_HOSPICES	Alpine Hospices	55	47		bed, bread and a search party: +health, +trade, units heal in the city	<- Summit Shrine	
+JP	REG	BUILDING_HZ_MULETEERS_GUILD	Muleteers' Guild	TECH_HZ_ALPINE_HOSPICES	Alpine Hospices	55	47		pack trains under sworn carriers: +gold, +food brought in	-> Mountain Road Depot	
+JP	REG	BUILDING_HZ_RESCUE_DOG_KENNEL	Rescue Dog Kennel	TECH_HZ_ALPINE_HOSPICES	Alpine Hospices	55	47		the dogs of the hospice: fewer losses to cold	-	
+JP	REG	BUILDING_HZ_COACHING_INN_OF_THE_PASS	Coaching Inn of the Pass	TECH_HZ_CARRIAGE_PASSES	Carriage Passes	80	60		horses changed at the foot of the hairpins: +gold, +tourism	<- Mansio of the Pass	
+JP	REG	BUILDING_HZ_MOUNTAIN_ROAD_DEPOT	Mountain Road Depot	TECH_HZ_CARRIAGE_PASSES	Carriage Passes	80	60		roadmen, snow clearing, avalanche watch: movement on peaks, +trade	<- Road Cutting Gang; <- Muleteers' Guild	
+JP	REG	BUILDING_HZ_TUNNEL_PORTAL_WORKS	Tunnel Portal Works	TECH_HZ_ALPINE_TUNNELS	Alpine Tunnels	99	70		drills, ventilation, the spiral approach: +hammer, +trade route yield	-	
+JP	REG	BUILDING_HZ_TRANSFER_PLANNING_OFFICE	Transfer Planning Office	TECH_HZ_LOW_ENERGY_TRANSFERS	Low-Energy Transfers	179	128		freight sent by the slow cheap routes between worlds: -cost of interplanetary supply	-	
+JF	NW	BUILDING_HZ_CAPSTONE_FLEECE	Wool Exchange	TECH_HZ_WORSTED_WEAVING	Worsted Weaving	62	49		where the clip of a nation is sold by sample (Bradford 1867, Sydney, Melbourne)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JF	WW	BUILDING_HZ_HONRADO_CONCEJO_DE_LA_MESTA	Honrado Concejo de la Mesta	TECH_HZ_WOOL_STAPLE	Wool Staple	62	49	1273	the council of the sheep owners of Castile and its royal drove roads	-	theme anchor (research\theme_candidates_r14.tsv)
+JF	WW	BUILDING_HZ_PIECE_HALL_OF_HALIFAX	Piece Hall of Halifax	TECH_HZ_MERINO_BREEDING	Merino Breeding	79	60	1779	315 rooms round a court, built for the sale of cloth pieces	-	new in this plan
+JF	REG	BUILDING_HZ_DROVE_ROAD_STATION	Drove Road Station	TECH_HZ_TRANSHUMANCE	Transhumance	47	40		pens and wells on the sheep walk: +food, +commerce from pastures (needs sheep)	-> Shearing Shed	
+JF	REG	BUILDING_HZ_SHEEPCOTE	Sheepcote	TECH_HZ_TRANSHUMANCE	Transhumance	47	40		the winter fold: +food, +health of herds	-	
+JF	REG	BUILDING_HZ_SHEARING_SHED	Shearing Shed	TECH_HZ_TRANSHUMANCE	Transhumance	47	40		the clip of the year: +hammer, +gold with sheep	<- Drove Road Station	
+JF	REG	BUILDING_HZ_STAPLE_HALL	Staple Hall	TECH_HZ_WOOL_STAPLE	Wool Staple	62	49		the one lawful market: +gold %, +trade routes	-> Wool Warehouse	
+JF	REG	BUILDING_HZ_WOOLMENS_HALL	Woolmen's Hall	TECH_HZ_WOOL_STAPLE	Wool Staple	62	49		merchants of the staple: +great merchant points, +culture	-	
+JF	REG	BUILDING_HZ_COMBING_SHOP	Combing Shop	TECH_HZ_WORSTED_WEAVING	Worsted Weaving	62	49		long wool combed by hand: +hammer, +gold	-> Worsted Mill	
+JF	REG	BUILDING_HZ_CLOTH_HALL	Cloth Hall	TECH_HZ_WORSTED_WEAVING	Worsted Weaving	62	49		sealed cloths sold by the piece: +gold, +culture	-	
+JF	REG	BUILDING_HZ_STUD_FLOCK_FARM	Stud Flock Farm	TECH_HZ_MERINO_BREEDING	Merino Breeding	79	60		rams of the fine fleece: +commerce from sheep, +food	-	
+JF	REG	BUILDING_HZ_WOOL_WAREHOUSE	Wool Warehouse	TECH_HZ_MERINO_BREEDING	Merino Breeding	79	60		bales classed and stored: +gold, +trade	<- Staple Hall	
+JF	REG	BUILDING_HZ_WORSTED_MILL	Worsted Mill	TECH_HZ_MACHINE_COMBING	Machine Combing	99	70		combs, frames and looms under one roof: +hammer %, +gold; pollution	<- Combing Shop	
+JY	NW	BUILDING_HZ_CAPSTONE_TYPE	National Printing Office	TECH_HZ_HOT_METAL_TYPESETTING	Hot Metal Typesetting	99	70		the state press with its own punches and exotic founts (Imprimerie nationale, the Government Printing Office)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JY	WW	BUILDING_HZ_IMPRIMERIE_ROYALE	Imprimerie Royale	TECH_HZ_PUNCHCUTTING	Punchcutting	78	60	1640	Richelieu's press in the Louvre and its romain du roi	-	theme anchor (research\theme_candidates_r14.tsv)
+JY	WW	BUILDING_HZ_SHAKESPEARE_FIRST_FOLIO	Shakespeare First Folio	TECH_HZ_PUNCHCUTTING	Punchcutting	78	60	1623	thirty-six plays set by hand in Jaggard's shop	-	research\wonder_candidates_r14.tsv
+JY	REG	BUILDING_HZ_PUNCHCUTTERS_BENCH	Punchcutter's Bench	TECH_HZ_PUNCHCUTTING	Punchcutting	78	60		letters cut in steel: +culture, +research	-> Type Design Studio	
+JY	REG	BUILDING_HZ_TYPE_FOUNDRY	Type Foundry	TECH_HZ_PUNCHCUTTING	Punchcutting	78	60		founts cast and sold by weight: +hammer, +gold, cheaper printing buildings	-> Matrix Works	
+JY	REG	BUILDING_HZ_SPECIMEN_ROOM	Specimen Room	TECH_HZ_PUNCHCUTTING	Punchcutting	78	60		the printed specimen sheet: +culture, +trade	-	
+JY	REG	BUILDING_HZ_JOBBING_PRINTER	Jobbing Printer	TECH_HZ_PUNCHCUTTING	Punchcutting	78	60		bills, forms and tickets: +gold, +commerce	-> Composing Room	
+JY	REG	BUILDING_HZ_STEREOTYPE_FOUNDRY	Stereotype Foundry	TECH_HZ_HOT_METAL_TYPESETTING	Hot Metal Typesetting	99	70		whole pages cast as plates: cheaper books, +research	-	
+JY	REG	BUILDING_HZ_COMPOSING_ROOM	Composing Room	TECH_HZ_HOT_METAL_TYPESETTING	Hot Metal Typesetting	99	70		a row of casting machines: +hammer, +culture (the daily paper)	<- Jobbing Printer	
+JY	REG	BUILDING_HZ_MATRIX_WORKS	Matrix Works	TECH_HZ_HOT_METAL_TYPESETTING	Hot Metal Typesetting	99	70		matrices by the million: +hammer, +gold	<- Type Foundry	
+JY	REG	BUILDING_HZ_FILMSETTING_BUREAU	Filmsetting Bureau	TECH_HZ_PHOTOTYPESETTING	Phototypesetting	124	85		type on film: +commerce %, cheaper publishing	-> Font Foundry	
+JY	REG	BUILDING_HZ_TYPE_DESIGN_STUDIO	Type Design Studio	TECH_HZ_PHOTOTYPESETTING	Phototypesetting	124	85		faces drawn for the new machines: +culture, +great artist points	<- Punchcutter's Bench	
+JY	REG	BUILDING_HZ_FONT_FOUNDRY	Font Foundry	TECH_HZ_DIGITAL_TYPOGRAPHY	Digital Typography	125	85		outlines for every script: +culture %, +commerce	<- Filmsetting Bureau	
+JQ	NW	BUILDING_HZ_CAPSTONE_PROOF	Mathematical Research Institute	TECH_HZ_SET_THEORY	Set Theory	99	70		a house where mathematicians do nothing but mathematics (Mittag-Leffler 1916, Gottingen 1929, Oberwolfach 1944, IHES 1958)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JQ	WW	BUILDING_HZ_DISQUISITIONES_ARITHMETICAE	Disquisitiones Arithmeticae	TECH_HZ_NUMBER_THEORY	Number Theory	80	60	1801	Gauss at twenty-four: congruences, quadratic reciprocity, the 17-gon	-	new in this plan
+JQ	WW	BUILDING_HZ_INSTITUTE_FOR_ADVANCED_STUDY	Institute for Advanced Study	TECH_HZ_SET_THEORY	Set Theory	99	70	1930	Princeton's house without students or laboratories: Einstein, Godel, von Neumann, Weyl	-	new in this plan
+JQ	REG	BUILDING_HZ_RECKONING_SCHOOL	Reckoning School	TECH_HZ_SYMBOLIC_ALGEBRA	Symbolic Algebra	79	60		the Rechenmeister and the abacus master: +research, +gold (commercial arithmetic)	-> Mathematical Seminar	
+JQ	REG	BUILDING_HZ_COSSISTS_STUDY	Cossist's Study	TECH_HZ_SYMBOLIC_ALGEBRA	Symbolic Algebra	79	60		the art of the unknown thing: +research, +great scientist points	-	
+JQ	REG	BUILDING_HZ_PROBLEM_CHALLENGE_BOARD	Problem Challenge Board	TECH_HZ_SYMBOLIC_ALGEBRA	Symbolic Algebra	79	60		public challenges between mathematicians: +culture, +research	-	
+JQ	REG	BUILDING_HZ_MATHEMATICAL_TRIPOS_HALL	Mathematical Tripos Hall	TECH_HZ_NUMBER_THEORY	Number Theory	80	60		the competitive examination: +research %, +education	-> Mathematical Seminar	
+JQ	REG	BUILDING_HZ_ACADEMY_PRIZE_COMMITTEE	Academy Prize Committee	TECH_HZ_NUMBER_THEORY	Number Theory	80	60		prize questions set by the academies: +great scientist points	-	
+JQ	REG	BUILDING_HZ_MATHEMATICAL_SEMINAR	Mathematical Seminar	TECH_HZ_SET_THEORY	Set Theory	99	70		the research seminar of the university: +research %, +education	<- Reckoning School; <- Mathematical Tripos Hall	
+JQ	REG	BUILDING_HZ_MATHEMATICAL_SOCIETY	Mathematical Society	TECH_HZ_SET_THEORY	Set Theory	99	70		journals and meetings: +research in every city with a university	-	
+JQ	REG	BUILDING_HZ_FOUNDATIONS_SEMINAR	Foundations Seminar	TECH_HZ_SET_THEORY	Set Theory	99	70		logic and the axioms: +research, +philosophy (culture)	-	
+JQ	REG	BUILDING_HZ_FORMAL_PROOF_LIBRARY	Formal Proof Library	TECH_HZ_PROOF_ASSISTANTS	Proof Assistants	130	88		theorems checked line by line: +research, fewer software failures (+hammer % in computing)	-	
+JQ	REG	BUILDING_HZ_THEOREM_FOUNDRY	Theorem Foundry	TECH_HZ_AUTOMATED_MATHEMATICS	Automated Mathematics	170	121		machines that conjecture and prove: +research %, +great scientist points	<- Formal Proof Library	
+JH	NW	BUILDING_HZ_CAPSTONE_TIDE	Hydrographic Office	TECH_HZ_HYDROGRAPHIC_SURVEY	Hydrographic Survey	80	60		the national chart maker and its tide tables (Depot des cartes et plans 1720, the Admiralty Hydrographic Office 1795)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JH	WW	BUILDING_HZ_KELVIN_TIDE_PREDICTING_MACHINE	Kelvin Tide-Predicting Machine	TECH_HZ_HYDROGRAPHIC_SURVEY	Hydrographic Survey	80	60	1872	ten pulleys and a pen: a year of tides for any port in four hours	-	theme anchor (research\theme_candidates_r14.tsv)
+JH	WW	BUILDING_HZ_TOPEX_POSEIDON	TOPEX/Poseidon	TECH_HZ_SATELLITE_ALTIMETRY	Satellite Altimetry	124	85	1992	the radar altimeter that mapped the level of every ocean to three centimetres, every ten days for thirteen years	-	new in this plan
+JH	REG	BUILDING_HZ_TIDE_ALMANAC_PRINTER	Tide Almanac Printer	TECH_HZ_TIDE_TABLES	Tide Tables	67	53		the pilot's table of high water: +trade by sea, fewer ships lost	-> Tidal Institute	
+JH	REG	BUILDING_HZ_HARBOUR_TIDE_POLE	Harbour Tide Pole	TECH_HZ_TIDE_TABLES	Tide Tables	67	53		the marked staff and the watchman: +gold in a port	-> Harbour Datum Office	
+JH	REG	BUILDING_HZ_BAR_PILOTS_LOOKOUT	Bar Pilots' Lookout	TECH_HZ_TIDE_TABLES	Tide Tables	67	53		sworn pilots wait for the tide over the bar: +trade route yield by sea	-	
+JH	REG	BUILDING_HZ_CHART_DEPOT	Chart Depot	TECH_HZ_HYDROGRAPHIC_SURVEY	Hydrographic Survey	80	60		surveys engraved and sold: +research, +naval experience	-	
+JH	REG	BUILDING_HZ_SURVEY_SLOOP_YARD	Survey Sloop Yard	TECH_HZ_HYDROGRAPHIC_SURVEY	Hydrographic Survey	80	60		small ships with lead and sextant: cheaper exploration ships	-	
+JH	REG	BUILDING_HZ_HARBOUR_DATUM_OFFICE	Harbour Datum Office	TECH_HZ_HYDROGRAPHIC_SURVEY	Hydrographic Survey	80	60		the self-recording gauge and the chart datum: +research, +flood warning	<- Harbour Tide Pole	
+JH	REG	BUILDING_HZ_TIDAL_INSTITUTE	Tidal Institute	TECH_HZ_HYDROGRAPHIC_SURVEY	Hydrographic Survey	80	60		harmonic constants for every port: +trade by sea %, +research	<- Tide Almanac Printer	
+JH	REG	BUILDING_HZ_ECHO_SOUNDING_SURVEY_BASE	Echo Sounding Survey Base	TECH_HZ_ECHO_SOUNDING	Echo Sounding	106	76		the sea floor in profile: +research, +fishing yield, cable and pipeline work cheaper	-	
+JH	REG	BUILDING_HZ_STORM_SURGE_WARNING_CENTRE	Storm Surge Warning Centre	TECH_HZ_ECHO_SOUNDING	Echo Sounding	106	76		tide plus weather: less flood damage on the coast	-	
+JH	REG	BUILDING_HZ_ALTIMETRY_DATA_CENTRE	Altimetry Data Centre	TECH_HZ_SATELLITE_ALTIMETRY	Satellite Altimetry	124	85		sea level from orbit: +research %, +food from ocean plots	-	
+JO	NW	BUILDING_HZ_CAPSTONE_PALETTE	National Colour Laboratory	TECH_HZ_COLORIMETRY	Colorimetry	90	69		where colour is defined and kept (the CIE of 1931, the national colour reference collections)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JO	WW	BUILDING_HZ_THEORY_OF_COLOURS	Theory of Colours	TECH_HZ_COLOUR_THEORY	Colour Theory	80	60	1810	Goethe's Farbenlehre: 1,400 pages on how colour is seen	-	theme anchor (research\theme_candidates_r14.tsv)
+JO	WW	BUILDING_HZ_MUNSELL_COLOR_SYSTEM	Munsell Color System	TECH_HZ_COLORIMETRY	Colorimetry	90	69	1905	hue, value and chroma: the first atlas of colour built on measured steps	-	new in this plan
+JO	REG	BUILDING_HZ_COLOURMANS_SHOP	Colourman's Shop	TECH_HZ_COLOUR_THEORY	Colour Theory	80	60		ground pigments and bladders of paint: +culture, +gold	-> Artists' Colour Works	
+JO	REG	BUILDING_HZ_DYERS_COLOUR_ACADEMY	Dyers' Colour Academy	TECH_HZ_COLOUR_THEORY	Colour Theory	80	60		contrast and harmony taught to weavers and dyers: +gold from cloth, +culture	-	
+JO	REG	BUILDING_HZ_PRISM_CABINET	Prism Cabinet	TECH_HZ_COLOUR_THEORY	Colour Theory	80	60		the spectrum shown to the public: +research, +education	-	
+JO	REG	BUILDING_HZ_PRUSSIAN_BLUE_WORKS	Prussian Blue Works	TECH_HZ_SYNTHETIC_PIGMENTS	Synthetic Pigments	80	60		the first made blue: +hammer, +gold	-> Pigment Works	
+JO	REG	BUILDING_HZ_ARTISTS_COLOUR_WORKS	Artists' Colour Works	TECH_HZ_SYNTHETIC_PIGMENTS	Synthetic Pigments	80	60		tube colours for painters: +culture %, +great artist points	<- Colourman's Shop	
+JO	REG	BUILDING_HZ_PIGMENT_WORKS	Pigment Works	TECH_HZ_SYNTHETIC_PIGMENTS	Synthetic Pigments	80	60		chrome yellow, viridian, zinc white by the tonne: +hammer, +gold; pollution	<- Prussian Blue Works	
+JO	REG	BUILDING_HZ_COLOUR_STANDARDS_OFFICE	Colour Standards Office	TECH_HZ_COLORIMETRY	Colorimetry	90	69		atlases, charts and matched swatches: +commerce %, +trade	-	
+JO	REG	BUILDING_HZ_COLORIMETRY_LABORATORY	Colorimetry Laboratory	TECH_HZ_COLORIMETRY	Colorimetry	90	69		the standard observer: +research, better printing and screens (+culture)	-	
+JO	REG	BUILDING_HZ_COLOUR_PROOFING_HOUSE	Colour Proofing House	TECH_HZ_COLOUR_MANAGEMENT	Colour Management	136	92		the proof that matches the press: +commerce, +culture	-	
+JO	REG	BUILDING_HZ_PHOTONIC_PIGMENT_PLANT	Photonic Pigment Plant	TECH_HZ_STRUCTURAL_COLOUR	Structural Colour	153	106		colour that never fades and holds no dye: +hammer, +health (less pollution)	<- Pigment Works	
+JE	NW	BUILDING_HZ_CAPSTONE_DESK	Central Records Office	TECH_HZ_OFFICE_MANAGEMENT	Office Management	124	85		the registry of a state or a great firm: every paper numbered, filed and found again	capstone: needs the thread's ordinary buildings (form of round 11)	
+JE	WW	BUILDING_HZ_SOMERSET_HOUSE	Somerset House	TECH_HZ_DOCUMENT_COPYING	Document Copying	79	60	1776	the first great purpose-built block of public offices: Navy Board, Stamp Office, Tax Office	-	new in this plan
+JE	WW	BUILDING_HZ_LARKIN_ADMINISTRATION_BUILDING	Larkin Administration Building	TECH_HZ_VERTICAL_FILING	Vertical Filing	99	70	1906	Wright's office of 1,800 clerks under one roof-lit court: built-in files, air conditioning	-	theme anchor (research\theme_candidates_r14.tsv)
+JE	REG	BUILDING_HZ_SCRIVENERS_OFFICE	Scrivener's Office	TECH_HZ_DOCUMENT_COPYING	Document Copying	79	60		high desks, fair copies and ledgers: +gold, +trade	-> Clerical Office	
+JE	REG	BUILDING_HZ_COPYING_ROOM	Copying Room	TECH_HZ_DOCUMENT_COPYING	Document Copying	79	60		every letter pressed into the copy book: -maintenance, less fraud	-> Duplicating Room	
+JE	REG	BUILDING_HZ_STATIONERS_SHOP	Stationer's Shop	TECH_HZ_DOCUMENT_COPYING	Document Copying	79	60		paper, ink, ruled books: +gold, +commerce	-	
+JE	REG	BUILDING_HZ_CLERICAL_OFFICE	Clerical Office	TECH_HZ_VERTICAL_FILING	Vertical Filing	99	70		rows of desks and typewriters: +gold %, +commerce	<- Scrivener's Office	
+JE	REG	BUILDING_HZ_FILING_REGISTRY	Filing Registry	TECH_HZ_VERTICAL_FILING	Vertical Filing	99	70		cabinets and card indexes: -maintenance, +research	-> Records Centre	
+JE	REG	BUILDING_HZ_DUPLICATING_ROOM	Duplicating Room	TECH_HZ_VERTICAL_FILING	Vertical Filing	99	70		stencil and carbon: cheaper administration buildings	<- Copying Room	
+JE	REG	BUILDING_HZ_STENOGRAPHERS_BUREAU	Stenographers' Bureau	TECH_HZ_OFFICE_MANAGEMENT	Office Management	124	85		dictation in, clean copy out: +commerce, +happiness (work for women)	-	
+JE	REG	BUILDING_HZ_OFFICE_TOWER	Office Tower	TECH_HZ_OFFICE_MANAGEMENT	Office Management	124	85		the managed open floor: +gold %, +commerce %; needs power	<- Clerical Office	
+JE	REG	BUILDING_HZ_RECORDS_CENTRE	Records Centre	TECH_HZ_OFFICE_MANAGEMENT	Office Management	124	85		retention schedules and microfilm: -maintenance %	<- Filing Registry	
+JE	REG	BUILDING_HZ_TELEWORK_HUB	Telework Hub	TECH_HZ_TELEWORK	Telework	125	85		desks by the hour near home: +commerce, -traffic unhealthiness	-	
+JN	NW	BUILDING_HZ_CAPSTONE_FIELD_NOTE	Institute of Ethnology	TECH_HZ_CROSS_CULTURAL_SURVEY	Cross-Cultural Survey	125	85		the research house of the science of peoples (Institut d'Ethnologie, Paris 1925; the Bureau of American Ethnology 1879)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JN	WW	BUILDING_HZ_PITT_RIVERS_MUSEUM	Pitt Rivers Museum	TECH_HZ_ETHNOGRAPHY	Ethnography	89	68	1884	twenty thousand objects arranged by what they do, not where they come from	-	theme anchor (research\theme_candidates_r14.tsv)
+JN	WW	BUILDING_HZ_MUSEE_DE_LHOMME	Musee de l'Homme	TECH_HZ_PARTICIPANT_OBSERVATION	Participant Observation	106	76	1937	Rivet's museum-laboratory of humankind on the Trocadero	-	theme anchor (research\theme_candidates_r14.tsv)
+JN	REG	BUILDING_HZ_ETHNOGRAPHIC_MUSEUM	Ethnographic Museum	TECH_HZ_ETHNOGRAPHY	Ethnography	89	68		the peoples of the world in cases: +culture, +research	-> Museum of World Cultures	
+JN	REG	BUILDING_HZ_ETHNOLOGICAL_SOCIETY	Ethnological Society	TECH_HZ_ETHNOGRAPHY	Ethnography	89	68		papers, questionnaires, Notes and Queries: +research, +great scientist points	-	
+JN	REG	BUILDING_HZ_EXPEDITION_OUTFITTER	Expedition Outfitter	TECH_HZ_ETHNOGRAPHY	Ethnography	89	68		crates, cameras and trade goods: cheaper explorers and expeditions	-	
+JN	REG	BUILDING_HZ_FIELD_STATION	Field Station	TECH_HZ_PARTICIPANT_OBSERVATION	Participant Observation	106	76		a house in the village for two years: +research, +relations with minor peoples	-	
+JN	REG	BUILDING_HZ_PHONOGRAM_ARCHIVE	Phonogram Archive	TECH_HZ_PARTICIPANT_OBSERVATION	Participant Observation	106	76		songs and speech on wax cylinders: +culture, +research	-	
+JN	REG	BUILDING_HZ_DEPARTMENT_OF_ANTHROPOLOGY	Department of Anthropology	TECH_HZ_PARTICIPANT_OBSERVATION	Participant Observation	106	76		the taught discipline: +research %, +education	-	
+JN	REG	BUILDING_HZ_AREA_FILES_CENTRE	Area Files Centre	TECH_HZ_CROSS_CULTURAL_SURVEY	Cross-Cultural Survey	125	85		every culture coded on cards: +research %, +diplomacy	-	
+JN	REG	BUILDING_HZ_ETHNOGRAPHIC_FILM_UNIT	Ethnographic Film Unit	TECH_HZ_CROSS_CULTURAL_SURVEY	Cross-Cultural Survey	125	85		daily life filmed and kept: +culture, +education	-	
+JN	REG	BUILDING_HZ_MUSEUM_OF_WORLD_CULTURES	Museum of World Cultures	TECH_HZ_CULTURAL_REPATRIATION	Cultural Repatriation	125	85		collections shown with their owners' consent: +culture %, +happiness of minorities	<- Ethnographic Museum	
+JN	REG	BUILDING_HZ_COMMUNITY_HERITAGE_CENTRE	Community Heritage Centre	TECH_HZ_CULTURAL_REPATRIATION	Cultural Repatriation	125	85		returned things at home: +culture, +stability in cities of foreign culture	-	
+JU	NW	BUILDING_HZ_CAPSTONE_LAMP_BEARER	College of Nursing	TECH_HZ_INTENSIVE_CARE	Intensive Care	124	85		the body that trains, examines and registers the profession (the Royal College of Nursing 1916, state registration 1919)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JU	WW	BUILDING_HZ_SCUTARI_BARRACK_HOSPITAL	Scutari Barrack Hospital	TECH_HZ_TRAINED_NURSING	Trained Nursing	99	70	1854	where the death rate fell from 42 to 2 in a hundred, and a profession began	-	research\wonder_candidates_r14.tsv
+JU	WW	BUILDING_HZ_ST_CHRISTOPHERS_HOSPICE	St Christopher's Hospice	TECH_HZ_PALLIATIVE_CARE	Palliative Care	125	85	1967	the first modern hospice: pain control, research and teaching in one house	-	new in this plan
+JU	REG	BUILDING_HZ_NURSING_SCHOOL	Nursing School	TECH_HZ_TRAINED_NURSING	Trained Nursing	99	70		probationers on the wards: +health, hospitals work better	-> Faculty of Nursing	
+JU	REG	BUILDING_HZ_DEACONESS_HOUSE	Deaconess House	TECH_HZ_TRAINED_NURSING	Trained Nursing	99	70		the motherhouse of nursing sisters: +health, +religion yield	-	
+JU	REG	BUILDING_HZ_NURSES_HOME	Nurses' Home	TECH_HZ_TRAINED_NURSING	Trained Nursing	99	70		board and lodging by the hospital: +health, cheaper hospitals	-	
+JU	REG	BUILDING_HZ_DISTRICT_NURSES_STATION	District Nurses' Station	TECH_HZ_TRAINED_NURSING	Trained Nursing	99	70		the nurse on her round: +health in a large city, less disease	-> Community Health Centre	
+JU	REG	BUILDING_HZ_SCHOOL_NURSES_ROOM	School Nurse's Room	TECH_HZ_TRAINED_NURSING	Trained Nursing	99	70		inspection and first care: +health, +education	-	
+JU	REG	BUILDING_HZ_INTENSIVE_CARE_WARD	Intensive Care Ward	TECH_HZ_INTENSIVE_CARE	Intensive Care	124	85		one nurse to one bed: +health, fewer deaths from plague and war	-	
+JU	REG	BUILDING_HZ_COMMUNITY_HEALTH_CENTRE	Community Health Centre	TECH_HZ_INTENSIVE_CARE	Intensive Care	124	85		clinic, visiting nurses, midwives: +health %	<- District Nurses' Station	
+JU	REG	BUILDING_HZ_FACULTY_OF_NURSING	Faculty of Nursing	TECH_HZ_INTENSIVE_CARE	Intensive Care	124	85		nursing as a degree: +health, +research	<- Nursing School	
+JU	REG	BUILDING_HZ_HOSPICE	Hospice	TECH_HZ_PALLIATIVE_CARE	Palliative Care	125	85		a good death: +happiness, +stability	-	
+JU	REG	BUILDING_HZ_ASSISTED_LIVING_WING	Assisted Living Wing	TECH_HZ_CARE_ROBOTICS	Care Robotics	149	103		lifting and fetching machines beside the nurse: +health, +happiness of the old	-	
+JS	NW	BUILDING_HZ_CAPSTONE_SIGNAL_BOX	Railway Signalling Works	TECH_HZ_AUTOMATIC_TRAIN_CONTROL	Automatic Train Control	115	84		the national maker of frames, relays and train control (the works of Saxby and Farmer 1863 and their successors)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JS	WW	BUILDING_HZ_SEVERN_BRIDGE_JUNCTION_SIGNAL_BOX	Severn Bridge Junction Signal Box	TECH_HZ_BLOCK_SIGNALLING	Block Signalling	99	70	1903	Shrewsbury: 180 levers, the largest mechanical box still at work	-	new in this plan
+JS	WW	BUILDING_HZ_VAL_METRO_OF_LILLE	VAL Metro of Lille	TECH_HZ_AUTOMATIC_TRAIN_CONTROL	Automatic Train Control	115	84	1983	the first metro without drivers: trains a minute apart, run by the track itself	-	new in this plan
+JS	REG	BUILDING_HZ_SIGNAL_BOX	Signal Box	TECH_HZ_BLOCK_SIGNALLING	Block Signalling	99	70		levers, bells and the block instrument: +trade on railways, fewer accidents	-> Power Signal Box	
+JS	REG	BUILDING_HZ_INTERLOCKING_TOWER	Interlocking Tower	TECH_HZ_BLOCK_SIGNALLING	Block Signalling	99	70		no signal clears against a set of points: +hammer, railways carry more	-> Relay Interlocking Room	
+JS	REG	BUILDING_HZ_SEMAPHORE_GANTRY	Semaphore Gantry	TECH_HZ_BLOCK_SIGNALLING	Block Signalling	99	70		arms and lamps over the tracks: +commerce	-	
+JS	REG	BUILDING_HZ_LEVEL_CROSSING_KEEPERS_HOUSE	Level Crossing Keeper's House	TECH_HZ_BLOCK_SIGNALLING	Block Signalling	99	70		gates across the road: +health (fewer deaths), small gold cost	-	
+JS	REG	BUILDING_HZ_SIGNAL_WORKS	Signal Works	TECH_HZ_BLOCK_SIGNALLING	Block Signalling	99	70		frames and instruments built: +hammer, cheaper stations	-	
+JS	REG	BUILDING_HZ_POWER_SIGNAL_BOX	Power Signal Box	TECH_HZ_AUTOMATIC_TRAIN_CONTROL	Automatic Train Control	115	84		a panel for a hundred kilometres: +trade %, -maintenance	<- Signal Box	
+JS	REG	BUILDING_HZ_RELAY_INTERLOCKING_ROOM	Relay Interlocking Room	TECH_HZ_AUTOMATIC_TRAIN_CONTROL	Automatic Train Control	115	84		logic in racks of relays: +hammer, +commerce	<- Interlocking Tower	
+JS	REG	BUILDING_HZ_TRAIN_CONTROL_CENTRE	Train Control Centre	TECH_HZ_AUTOMATIC_TRAIN_CONTROL	Automatic Train Control	115	84		automatic operation of a whole line: +commerce %, faster rail movement	-	
+JS	REG	BUILDING_HZ_MARSHALLING_YARD_TOWER	Marshalling Yard Tower	TECH_HZ_AUTOMATIC_TRAIN_CONTROL	Automatic Train Control	115	84		the hump and the retarders: +hammer %, +trade	-	
+JS	REG	BUILDING_HZ_CONVOY_CONTROL_CENTRE	Convoy Control Centre	TECH_HZ_VIRTUAL_COUPLING	Virtual Coupling	153	106		trains coupled by radio: railway capacity doubled, +trade route yield	<- Train Control Centre	
+NP	NW	BUILDING_HZ_CAPSTONE_BLUE_HELMET	Peacekeeping Training Centre	TECH_HZ_PEACEBUILDING	Peacebuilding	125	85		where soldiers learn not to fight (the Pearson Centre 1994, the Kofi Annan Centre 2004)	capstone: needs the thread's ordinary buildings (form of round 11)	
+NP	WW	BUILDING_HZ_UNTSO_OBSERVER_MISSION	UNTSO Observer Mission	TECH_HZ_PEACEKEEPING	Peacekeeping	124	85	1948	the first observers, still at their posts	-	theme anchor (research\theme_candidates_r14.tsv)
+NP	WW	BUILDING_HZ_UNTAG_NAMIBIA_MISSION	UNTAG Namibia Mission	TECH_HZ_PEACEBUILDING	Peacebuilding	125	85	1989	eight thousand soldiers, police and election staff who saw a country from war to its first vote in one year	-	new in this plan
+NP	REG	BUILDING_HZ_TRUCE_OBSERVERS_POST	Truce Observers' Post	TECH_HZ_PEACEKEEPING	Peacekeeping	124	85		white vehicles on the armistice line: fewer border incidents, +diplomacy	-> Monitoring Centre	
+NP	REG	BUILDING_HZ_PEACEKEEPERS_BARRACKS	Peacekeepers' Barracks	TECH_HZ_PEACEKEEPING	Peacekeeping	124	85		a contingent ready to go: +diplomatic standing, small upkeep	-	
+NP	REG	BUILDING_HZ_MIXED_ARMISTICE_COMMISSION	Mixed Armistice Commission	TECH_HZ_PEACEKEEPING	Peacekeeping	124	85		both sides at one table: war weariness falls faster	-	
+NP	REG	BUILDING_HZ_BUFFER_ZONE_HEADQUARTERS	Buffer Zone Headquarters	TECH_HZ_PEACEKEEPING	Peacekeeping	124	85		the line between the armies: +stability in border cities	-	
+NP	REG	BUILDING_HZ_DISARMAMENT_DEPOT	Disarmament Depot	TECH_HZ_PEACEBUILDING	Peacebuilding	125	85		weapons handed in and cut up: less crime, less rebellion	-	
+NP	REG	BUILDING_HZ_TRANSITIONAL_ADMINISTRATION_OFFICE	Transitional Administration Office	TECH_HZ_PEACEBUILDING	Peacebuilding	125	85		courts, police and schools restarted: conquered cities settle faster	-	
+NP	REG	BUILDING_HZ_TRUTH_COMMISSION	Truth Commission	TECH_HZ_PEACEBUILDING	Peacebuilding	125	85		the record of what was done: +stability, +culture	-	
+NP	REG	BUILDING_HZ_MONITORING_CENTRE	Monitoring Centre	TECH_HZ_PEACEBUILDING	Peacebuilding	125	85		cameras, sensors and patrols report together: +espionage defence, +diplomacy	<- Truce Observers' Post	
+NP	REG	BUILDING_HZ_DEMINING_CENTRE	Demining Centre	TECH_HZ_HUMANITARIAN_DEMINING	Humanitarian Demining	126	85		fields returned to the plough: +food, pillaged plots recover	-	
+NP	REG	BUILDING_HZ_MINE_DETECTION_KENNEL	Mine Detection Kennel	TECH_HZ_HUMANITARIAN_DEMINING	Humanitarian Demining	126	85		dogs and rats that smell explosive: cheaper clearance, +health	-	
+NM	NW	BUILDING_HZ_CAPSTONE_MEND	Monuments Commission	TECH_HZ_DIGITAL_HERITAGE	Digital Heritage	133	90		the inventory and guardianship of a nation's monuments (Commission des monuments historiques 1837, the Royal Commissions of 1908)	capstone: needs the thread's ordinary buildings (form of round 11)	
+NM	WW	BUILDING_HZ_SKANSEN	Skansen	TECH_HZ_MONUMENT_PROTECTION	Monument Protection	124	85	1891	Hazelius's open-air museum: 150 farmsteads and workshops moved to a hill in Stockholm	-	theme anchor (research\theme_candidates_r14.tsv)
+NM	WW	BUILDING_HZ_WARSAW_OLD_TOWN_RECONSTRUCTION	Warsaw Old Town Reconstruction	TECH_HZ_MONUMENT_PROTECTION	Monument Protection	124	85	1953	a destroyed city rebuilt from paintings, measured drawings and memory	-	theme anchor (research\theme_candidates_r14.tsv)
+NM	REG	BUILDING_HZ_MONUMENTS_OFFICE	Monuments Office	TECH_HZ_MONUMENT_PROTECTION	Monument Protection	124	85		the list and the inspector: +culture from old buildings	-> Heritage Agency	
+NM	REG	BUILDING_HZ_RESTORATION_WORKSHOP	Restoration Workshop	TECH_HZ_MONUMENT_PROTECTION	Monument Protection	124	85		stone, timber and fresco repaired in kind: +culture, wonders keep their culture when obsolete	-	
+NM	REG	BUILDING_HZ_OPEN_AIR_MUSEUM	Open-Air Museum	TECH_HZ_MONUMENT_PROTECTION	Monument Protection	124	85		farmsteads saved and lived in: +culture, +tourism	-	
+NM	REG	BUILDING_HZ_ANTIQUITIES_GUARD_POST	Antiquities Guard Post	TECH_HZ_MONUMENT_PROTECTION	Monument Protection	124	85		wardens against looting: less crime, +culture	-	
+NM	REG	BUILDING_HZ_BUILDING_ARCHIVE	Building Archive	TECH_HZ_MONUMENT_PROTECTION	Monument Protection	124	85		measured drawings of every monument: +research, cheaper rebuilding after war	-> Heritage Data Centre	
+NM	REG	BUILDING_HZ_HERITAGE_AGENCY	Heritage Agency	TECH_HZ_DIGITAL_HERITAGE	Digital Heritage	133	90		grants, lists and planning power: +culture %	<- Monuments Office	
+NM	REG	BUILDING_HZ_HERITAGE_DATA_CENTRE	Heritage Data Centre	TECH_HZ_DIGITAL_HERITAGE	Digital Heritage	133	90		point clouds of every monument: +research, +culture	<- Building Archive	
+NM	REG	BUILDING_HZ_REPLICA_GALLERY	Replica Gallery	TECH_HZ_DIGITAL_HERITAGE	Digital Heritage	133	90		exact copies to touch: +culture, +tourism	-	
+NM	REG	BUILDING_HZ_UNDERWATER_HERITAGE_STATION	Underwater Heritage Station	TECH_HZ_DIGITAL_HERITAGE	Digital Heritage	133	90		wrecks surveyed and left in place: +culture in coastal cities	-	
+NM	REG	BUILDING_HZ_LANDING_SITE_RESERVE	Landing Site Reserve	TECH_HZ_OFF_WORLD_HERITAGE	Off-World Heritage	178	127		the first tracks under a no-go rule: +culture %, +tourism in space cities	-	
+NX	NW	BUILDING_HZ_CAPSTONE_INDEX	National Bibliographic Centre	TECH_HZ_INFORMATION_RETRIEVAL	Information Retrieval	124	85		the union catalogue of everything a nation has printed (the national bibliographies; shared cataloguing from 1901)	capstone: needs the thread's ordinary buildings (form of round 11)	
+NX	WW	BUILDING_HZ_INDEX_MEDICUS	Index Medicus	TECH_HZ_DECIMAL_CLASSIFICATION	Decimal Classification	123	85	1879	Billings's monthly index of the world's medical journals, kept up for 125 years	-	new in this plan
+NX	WW	BUILDING_HZ_NATIONAL_UNION_CATALOG	National Union Catalog	TECH_HZ_INFORMATION_RETRIEVAL	Information Retrieval	124	85	1968	754 folio volumes: every book printed before 1956 and the libraries that hold it	-	new in this plan
+NX	REG	BUILDING_HZ_CARD_CATALOGUE_HALL	Card Catalogue Hall	TECH_HZ_DECIMAL_CLASSIFICATION	Decimal Classification	123	85		a drawer for every subject: +research in libraries	-> Online Catalogue Centre	
+NX	REG	BUILDING_HZ_CLASSIFIED_READING_ROOM	Classified Reading Room	TECH_HZ_DECIMAL_CLASSIFICATION	Decimal Classification	123	85		open shelves in subject order: +research, +education	-	
+NX	REG	BUILDING_HZ_BIBLIOGRAPHIC_INSTITUTE	Bibliographic Institute	TECH_HZ_DECIMAL_CLASSIFICATION	Decimal Classification	123	85		the universal repertory on cards: +research, +culture	-> Documentation Centre	
+NX	REG	BUILDING_HZ_LIBRARY_SCHOOL	Library School	TECH_HZ_DECIMAL_CLASSIFICATION	Decimal Classification	123	85		librarianship as a trained profession: cheaper libraries, +education	-	
+NX	REG	BUILDING_HZ_ABSTRACTING_SERVICE	Abstracting Service	TECH_HZ_DECIMAL_CLASSIFICATION	Decimal Classification	123	85		every paper in a paragraph: +research %	-> Citation Index Office	
+NX	REG	BUILDING_HZ_DOCUMENTATION_CENTRE	Documentation Centre	TECH_HZ_INFORMATION_RETRIEVAL	Information Retrieval	124	85		reports found by subject on request: +research, +hammer (industry informed)	<- Bibliographic Institute	
+NX	REG	BUILDING_HZ_CITATION_INDEX_OFFICE	Citation Index Office	TECH_HZ_INFORMATION_RETRIEVAL	Information Retrieval	124	85		follow a paper forward in time: +research %, +great scientist points	<- Abstracting Service	
+NX	REG	BUILDING_HZ_ONLINE_CATALOGUE_CENTRE	Online Catalogue Centre	TECH_HZ_INFORMATION_RETRIEVAL	Information Retrieval	124	85		the catalogue on a terminal: +research, -maintenance	<- Card Catalogue Hall	
+NX	REG	BUILDING_HZ_LINKED_DATA_REGISTRY	Linked Data Registry	TECH_HZ_LINKED_DATA	Linked Data	133	90		one identifier for each thing: +research %, +commerce	-	
+NX	REG	BUILDING_HZ_KNOWLEDGE_GRAPH_INSTITUTE	Knowledge Graph Institute	TECH_HZ_LINKED_DATA	Linked Data	133	90		collections that answer each other: +research, +culture	-	
+JR	NW	BUILDING_HZ_CAPSTONE_AMBULANCE	National Blood Service	TECH_HZ_PARAMEDICINE	Paramedicine	124	85		voluntary donors, typed and stored blood for every hospital (the wartime transfusion services of 1938-46)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JR	WW	BUILDING_HZ_LARREYS_FLYING_AMBULANCES	Larrey's Flying Ambulances	TECH_HZ_BLOOD_BANKING	Blood Banking	122	85	1797	light carriages that fetched the wounded during the battle, friend or foe by need	-	theme anchor (research\theme_candidates_r14.tsv)
+JR	WW	BUILDING_HZ_ROYAL_FLYING_DOCTOR_SERVICE	Royal Flying Doctor Service	TECH_HZ_PARAMEDICINE	Paramedicine	124	85	1928	a doctor by aeroplane and pedal radio for the Australian outback	-	new in this plan
+JR	REG	BUILDING_HZ_BLOOD_BANK	Blood Bank	TECH_HZ_BLOOD_BANKING	Blood Banking	122	85		typed, citrated, cold: +health, fewer deaths in war	-> Regional Transfusion Centre	
+JR	REG	BUILDING_HZ_BLOOD_DONOR_HALL	Blood Donor Hall	TECH_HZ_BLOOD_BANKING	Blood Banking	122	85		the mobile session in the town hall: +health, +happiness	-	
+JR	REG	BUILDING_HZ_PLASMA_FRACTIONATION_PLANT	Plasma Fractionation Plant	TECH_HZ_BLOOD_BANKING	Blood Banking	122	85		albumin and clotting factors: +health %, +gold	-	
+JR	REG	BUILDING_HZ_CASUALTY_DEPARTMENT	Casualty Department	TECH_HZ_BLOOD_BANKING	Blood Banking	122	85		the hospital door that never shuts: +health	-> Trauma Centre	
+JR	REG	BUILDING_HZ_AMBULANCE_DISPATCH_CENTRE	Ambulance Dispatch Centre	TECH_HZ_PARAMEDICINE	Paramedicine	124	85		one number, the nearest crew: +health, less plague spread	-	
+JR	REG	BUILDING_HZ_PARAMEDIC_SCHOOL	Paramedic School	TECH_HZ_PARAMEDICINE	Paramedicine	124	85		treatment begins at the roadside: +health, units heal faster in the city	-	
+JR	REG	BUILDING_HZ_AIR_RESCUE_BASE	Air Rescue Base	TECH_HZ_PARAMEDICINE	Paramedicine	124	85		the helicopter with a doctor: +health on hills and coast, +happiness	-	
+JR	REG	BUILDING_HZ_REGIONAL_TRANSFUSION_CENTRE	Regional Transfusion Centre	TECH_HZ_PARAMEDICINE	Paramedicine	124	85		components for a whole province: +health in nearby cities	<- Blood Bank	
+JR	REG	BUILDING_HZ_TRAUMA_CENTRE	Trauma Centre	TECH_HZ_TRAUMA_SYSTEMS	Trauma Systems	125	85		a surgeon in the house at any hour: +health %, war weariness lower	<- Casualty Department	
+JR	REG	BUILDING_HZ_EMERGENCY_PRESERVATION_UNIT	Emergency Preservation Unit	TECH_HZ_EMERGENCY_PRESERVATION	Emergency Preservation	170	121		the bleeding patient cooled to buy an hour: +health, fewer losses of great people	-	
+JG	NW	BUILDING_HZ_CAPSTONE_VAULT	Waste Management Agency	TECH_HZ_GEOLOGICAL_DISPOSAL	Geological Disposal	170	121		the public body that owns the waste and the timetable (SKB 1972, Andra 1979, Nagra 1972, Posiva 1995)	capstone: needs the thread's ordinary buildings (form of round 11)	
+JG	WW	BUILDING_HZ_ONKALO_SPENT_FUEL_REPOSITORY	Onkalo Spent-Fuel Repository	TECH_HZ_GEOLOGICAL_DISPOSAL	Geological Disposal	170	121	2025	copper canisters in 1.9-billion-year-old bedrock, 430 m under Olkiluoto	-	research\wonder_candidates_r14.tsv
+JG	WW	BUILDING_HZ_WASTE_ISOLATION_PILOT_PLANT	Waste Isolation Pilot Plant	TECH_HZ_DECOMMISSIONING	Decommissioning	126	85	1999	rooms mined in a salt bed 655 m down, with a marker plan for ten thousand years	-	theme anchor (research\theme_candidates_r14.tsv)
+JG	REG	BUILDING_HZ_VITRIFICATION_PLANT	Vitrification Plant	TECH_HZ_VITRIFICATION	Vitrification	125	85		waste cast into glass logs: less pollution from nuclear plants	-	
+JG	REG	BUILDING_HZ_INTERIM_STORAGE_HALL	Interim Storage Hall	TECH_HZ_VITRIFICATION	Vitrification	125	85		casks in rows for fifty years: nuclear plants safer, small upkeep	-> Encapsulation Plant	
+JG	REG	BUILDING_HZ_HOT_CELL_LABORATORY	Hot Cell Laboratory	TECH_HZ_VITRIFICATION	Vitrification	125	85		work behind a metre of lead glass: +research	-	
+JG	REG	BUILDING_HZ_COOLING_POND_HALL	Cooling Pond Hall	TECH_HZ_VITRIFICATION	Vitrification	125	85		spent fuel under seven metres of water: fewer accidents	-	
+JG	REG	BUILDING_HZ_DECOMMISSIONING_WORKS	Decommissioning Works	TECH_HZ_DECOMMISSIONING	Decommissioning	126	85		reactors cut up by remote tools: land returned, -pollution, +hammer	-	
+JG	REG	BUILDING_HZ_LOW_LEVEL_WASTE_VAULT	Low-Level Waste Vault	TECH_HZ_DECOMMISSIONING	Decommissioning	126	85		concrete vaults near the surface: -unhealthiness of industry	-	
+JG	REG	BUILDING_HZ_UNDERGROUND_ROCK_LABORATORY	Underground Rock Laboratory	TECH_HZ_GEOLOGICAL_DISPOSAL	Geological Disposal	170	121		a test mine in the host rock: +research, repositories cheaper	-	
+JG	REG	BUILDING_HZ_ENCAPSULATION_PLANT	Encapsulation Plant	TECH_HZ_GEOLOGICAL_DISPOSAL	Geological Disposal	170	121		fuel welded into copper: -pollution	<- Interim Storage Hall	
+JG	REG	BUILDING_HZ_TRANSMUTATION_REACTOR	Transmutation Reactor	TECH_HZ_WASTE_TRANSMUTATION	Waste Transmutation	173	122		an accelerator-driven core that burns the long-lived part: +power, -pollution %	-	
+JG	REG	BUILDING_HZ_STEWARDSHIP_CHAPTER_HOUSE	Stewardship Chapter House	TECH_HZ_ROLLING_STEWARDSHIP	Rolling Stewardship	179	128		each generation hands the record to the next: +stability, +culture	-	
+NF	NW	BUILDING_HZ_CAPSTONE_LONG_FLIGHT	Institute of Aerospace Medicine	TECH_HZ_SPACE_MEDICINE	Space Medicine	112	81		the national school of the flight surgeon (the School of Aviation Medicine 1918, the DLR institute, Farnborough)	capstone: needs the thread's ordinary buildings (form of round 11)	
+NF	WW	BUILDING_HZ_INSTITUTE_OF_BIOMEDICAL_PROBLEMS	Institute of Biomedical Problems	TECH_HZ_SPACE_MEDICINE	Space Medicine	112	81	1963	Moscow: the year-long bed rests, the Mars-500 isolation, every long flight since Salyut	-	theme anchor (research\theme_candidates_r14.tsv)
+NF	WW	BUILDING_HZ_JOHNSVILLE_CENTRIFUGE	Johnsville Centrifuge	TECH_HZ_AVIATION_MEDICINE	Aviation Medicine	111	81	1950	a 15-metre arm and 40 g: where the first astronauts and the X-15 pilots were spun	-	new in this plan
+NF	REG	BUILDING_HZ_ALTITUDE_CHAMBER	Altitude Chamber	TECH_HZ_AVIATION_MEDICINE	Aviation Medicine	111	81		a steel room pumped down to 12,000 m: air units train better	-	
+NF	REG	BUILDING_HZ_FLIGHT_SURGEONS_OFFICE	Flight Surgeon's Office	TECH_HZ_AVIATION_MEDICINE	Aviation Medicine	111	81		fit to fly: +health, air units recover faster	-> Flight Medicine Clinic	
+NF	REG	BUILDING_HZ_HUMAN_CENTRIFUGE	Human Centrifuge	TECH_HZ_AVIATION_MEDICINE	Aviation Medicine	111	81		g-tolerance and the anti-g suit: +experience for aircraft	-	
+NF	REG	BUILDING_HZ_EJECTION_TEST_TRACK	Ejection Test Track	TECH_HZ_AVIATION_MEDICINE	Aviation Medicine	111	81		rocket sleds and volunteers: fewer pilots lost, +research	-	
+NF	REG	BUILDING_HZ_FLIGHT_MEDICINE_CLINIC	Flight Medicine Clinic	TECH_HZ_SPACE_MEDICINE	Space Medicine	112	81		selection and care of crews: +health, cheaper crewed spacecraft	<- Flight Surgeon's Office	
+NF	REG	BUILDING_HZ_BED_REST_FACILITY	Bed Rest Facility	TECH_HZ_SPACE_MEDICINE	Space Medicine	112	81		ninety days head down: +research, +health	-	
+NF	REG	BUILDING_HZ_ISOLATION_STUDY_MODULE	Isolation Study Module	TECH_HZ_SPACE_MEDICINE	Space Medicine	112	81		six people behind a hatch for a year: +research, stations more stable	-	
+NF	REG	BUILDING_HZ_SPACE_RADIATION_LABORATORY	Space Radiation Laboratory	TECH_HZ_SPACE_MEDICINE	Space Medicine	112	81		heavy ions on cells and circuits: +research, +health in space cities	-	
+NF	REG	BUILDING_HZ_TORPOR_WARD	Torpor Ward	TECH_HZ_SYNTHETIC_TORPOR	Synthetic Torpor	171	122		crews cooled and slowed for the long legs: -food need of ships and outposts, +health	-	
+NF	REG	BUILDING_HZ_RADIORESISTANCE_CLINIC	Radioresistance Clinic	TECH_HZ_ENGINEERED_RADIORESISTANCE	Engineered Radioresistance	183	132		repair genes for those who work in the belts: +health % in space cities	-	
+NH	NW	BUILDING_HZ_CAPSTONE_AIR_HARVEST	Institute of Microbial Food	TECH_HZ_GAS_FERMENTATION	Gas Fermentation	170	121		the national pilot plant and strain collection of single-cell protein (the programmes of the 1960s-70s)	capstone: needs the thread's ordinary buildings (form of round 11)	
+NH	WW	BUILDING_HZ_PRUTEEN_PLANT	Pruteen Plant	TECH_HZ_SINGLE_CELL_PROTEIN	Single-Cell Protein	124	85	1979	Billingham: the largest continuous fermenter ever built, 1,500 cubic metres, 50,000 tonnes a year	-	theme anchor (research\theme_candidates_r14.tsv)
+NH	WW	BUILDING_HZ_MELISSA_PILOT_PLANT	MELiSSA Pilot Plant	TECH_HZ_GAS_FERMENTATION	Gas Fermentation	170	121	2009	Barcelona: five linked compartments that turn a crew's waste back into air, water and food	-	new in this plan
+NH	REG	BUILDING_HZ_SINGLE_CELL_PROTEIN_PLANT	Single-Cell Protein Plant	TECH_HZ_SINGLE_CELL_PROTEIN	Single-Cell Protein	124	85		bacteria on methanol: +food, needs oil or gas	-> Gas-Fermentation Plant	
+NH	REG	BUILDING_HZ_MYCOPROTEIN_WORKS	Mycoprotein Works	TECH_HZ_SINGLE_CELL_PROTEIN	Single-Cell Protein	124	85		a fungus grown in towers: +food, +health	-	
+NH	REG	BUILDING_HZ_YEAST_FEED_FACTORY	Yeast Feed Factory	TECH_HZ_SINGLE_CELL_PROTEIN	Single-Cell Protein	124	85		fodder yeast from paraffin and molasses: +food for herds	-	
+NH	REG	BUILDING_HZ_CULTURE_COLLECTION	Culture Collection	TECH_HZ_SINGLE_CELL_PROTEIN	Single-Cell Protein	124	85		strains kept alive and catalogued: +research	-	
+NH	REG	BUILDING_HZ_GAS_FERMENTATION_PLANT	Gas-Fermentation Plant	TECH_HZ_GAS_FERMENTATION	Gas Fermentation	170	121		hydrogen, carbon dioxide and air: +food without farmland	<- Single-Cell Protein Plant	
+NH	REG	BUILDING_HZ_HYDROGEN_BACTERIA_FARM	Hydrogen Bacteria Farm	TECH_HZ_GAS_FERMENTATION	Gas Fermentation	170	121		protein flour beside the electrolyser: +food, needs power	-	
+NH	REG	BUILDING_HZ_FLUE_GAS_FEED_PLANT	Flue Gas Feed Plant	TECH_HZ_GAS_FERMENTATION	Gas Fermentation	170	121		captured carbon made into feed: +food, -pollution	-	
+NH	REG	BUILDING_HZ_ELECTROSYNTHESIS_CELL_HALL	Electrosynthesis Cell Hall	TECH_HZ_MICROBIAL_ELECTROSYNTHESIS	Microbial Electrosynthesis	171	122		microbes on cathodes: +food %, +hammer (chemicals)	-	
+NH	REG	BUILDING_HZ_ACETATE_PLANT	Acetate Plant	TECH_HZ_ELECTRO_AGRICULTURE	Electro-Agriculture	179	128		electrolysis to acetate, the feed of dark crops: +food, needs power	-	
+NH	REG	BUILDING_HZ_DARK_FARM	Dark Farm	TECH_HZ_ELECTRO_AGRICULTURE	Electro-Agriculture	179	128		crops grown without sunlight: +food % in space cities and under ice	<- Hydrogen Bacteria Farm	
+NL	NW	BUILDING_HZ_CAPSTONE_SECOND_LIFE_OF_THINGS	Secondary Materials Exchange	TECH_HZ_MATERIAL_PASSPORTS	Material Passports	171	122		the national market for used materials, by grade and by passport	capstone: needs the thread's ordinary buildings (form of round 11)	
+NL	WW	BUILDING_HZ_FRESHKILLS_PARK	Freshkills Park	TECH_HZ_LANDFILL_MINING	Landfill Mining	172	122	2036	the largest dump on Earth capped, drained of its gas and made into 890 hectares of park	-	new in this plan
+NL	WW	BUILDING_HZ_TOKYO_URBAN_MINE_MEDALS	Tokyo Urban Mine Medals	TECH_HZ_URBAN_MINING	Urban Mining	126	85	2019	five thousand Olympic medals from 79,000 tonnes of donated telephones and small devices	-	new in this plan
+NL	REG	BUILDING_HZ_SCRAP_SORTING_HALL	Scrap Sorting Hall	TECH_HZ_URBAN_MINING	Urban Mining	126	85		magnets, eddy currents, hand picking: +hammer, -pollution	-> Materials Recovery Works	
+NL	REG	BUILDING_HZ_ELECTRONICS_DISMANTLING_WORKS	Electronics Dismantling Works	TECH_HZ_URBAN_MINING	Urban Mining	126	85		gold, copper and rare earths from circuit boards: +gold, +hammer	-	
+NL	REG	BUILDING_HZ_REPAIR_CAFE	Repair Cafe	TECH_HZ_URBAN_MINING	Urban Mining	126	85		volunteers and a soldering iron: +happiness, -maintenance	-	
+NL	REG	BUILDING_HZ_REMANUFACTURING_PLANT	Remanufacturing Plant	TECH_HZ_URBAN_MINING	Urban Mining	126	85		engines and machines rebuilt to as-new: +hammer %	-	
+NL	REG	BUILDING_HZ_DEMOLITION_AUDIT_OFFICE	Demolition Audit Office	TECH_HZ_URBAN_MINING	Urban Mining	126	85		what is in a building before it comes down: cheaper buildings in old cities	-> Material Passport Registry	
+NL	REG	BUILDING_HZ_MATERIALS_RECOVERY_WORKS	Materials Recovery Works	TECH_HZ_MATERIAL_PASSPORTS	Material Passports	171	122		sorted by composition: +hammer %, -pollution	<- Scrap Sorting Hall	
+NL	REG	BUILDING_HZ_MATERIAL_PASSPORT_REGISTRY	Material Passport Registry	TECH_HZ_MATERIAL_PASSPORTS	Material Passports	171	122		every beam and pane on record: cheaper buildings, +commerce	<- Demolition Audit Office	
+NL	REG	BUILDING_HZ_COMPONENT_BANK	Component Bank	TECH_HZ_MATERIAL_PASSPORTS	Material Passports	171	122		beams, facades and lifts stored for reuse: +hammer	-	
+NL	REG	BUILDING_HZ_LANDFILL_MINE	Landfill Mine	TECH_HZ_LANDFILL_MINING	Landfill Mining	172	122		the old dump excavated: +hammer, +gold, +health when it closes	-	
+NL	REG	BUILDING_HZ_BIOLEACHING_HEAP	Bioleaching Heap	TECH_HZ_LANDFILL_MINING	Landfill Mining	172	122		microbes that eat metal out of ash and slag: +hammer, -pollution	-	
+NK	NW	BUILDING_HZ_CAPSTONE_CLOCKWORK_ARK	Institute of Reliability	TECH_HZ_SELF_HEALING_MATERIALS	Self-Healing Materials	153	106		the test house where things are run until they fail, and the failure is written down	capstone: needs the thread's ordinary buildings (form of round 11)	
+NK	WW	BUILDING_HZ_OXFORD_ELECTRIC_BELL	Oxford Electric Bell	TECH_HZ_RELIABILITY_ENGINEERING	Reliability Engineering	110	80	1840	two dry piles and a clapper that has rung some ten billion times without attention	-	new in this plan
+NK	WW	BUILDING_HZ_FUTURE_LIBRARY	Future Library	TECH_HZ_PREDICTIVE_MAINTENANCE	Predictive Maintenance	141	97	2014	a forest near Oslo planted for the paper of a hundred manuscripts to be printed in 2114	-	theme anchor (research\theme_candidates_r14.tsv)
+NK	REG	BUILDING_HZ_LIFE_TEST_LABORATORY	Life Test Laboratory	TECH_HZ_RELIABILITY_ENGINEERING	Reliability Engineering	110	80		a thousand parts run to failure: +hammer, -maintenance	-> Prognostics Centre	
+NK	REG	BUILDING_HZ_FAILURE_ANALYSIS_LABORATORY	Failure Analysis Laboratory	TECH_HZ_RELIABILITY_ENGINEERING	Reliability Engineering	110	80		every broken part explained: +research, fewer accidents	-	
+NK	REG	BUILDING_HZ_ENVIRONMENTAL_TEST_CHAMBER	Environmental Test Chamber	TECH_HZ_RELIABILITY_ENGINEERING	Reliability Engineering	110	80		heat, cold, vibration, vacuum: cheaper spacecraft and aircraft	-	
+NK	REG	BUILDING_HZ_STANDARDS_AND_DERATING_OFFICE	Standards and Derating Office	TECH_HZ_RELIABILITY_ENGINEERING	Reliability Engineering	110	80		never run a part at its limit: -maintenance %	-	
+NK	REG	BUILDING_HZ_PROGNOSTICS_CENTRE	Prognostics Centre	TECH_HZ_PREDICTIVE_MAINTENANCE	Predictive Maintenance	141	97		the part is changed before it fails: -maintenance %, +hammer	<- Life Test Laboratory	
+NK	REG	BUILDING_HZ_SENSOR_RETROFIT_WORKS	Sensor Retrofit Works	TECH_HZ_PREDICTIVE_MAINTENANCE	Predictive Maintenance	141	97		old machines made to report on themselves: +hammer	-	
+NK	REG	BUILDING_HZ_SELF_HEALING_MATERIALS_WORKS	Self-Healing Materials Works	TECH_HZ_SELF_HEALING_MATERIALS	Self-Healing Materials	153	106		polymers and concrete that close their own cracks: -maintenance %, buildings resist damage	-	
+NK	REG	BUILDING_HZ_BRIDGE_HOSPITAL	Bridge Hospital	TECH_HZ_SELF_HEALING_MATERIALS	Self-Healing Materials	153	106		structures inspected and mended in place: +trade (roads and bridges last)	-	
+NK	REG	BUILDING_HZ_MILLENNIAL_WORKSHOP	Millennial Workshop	TECH_HZ_DEEP_TIME_ENGINEERING	Deep-Time Engineering	180	129		slow gears, dissimilar metals, no part that cannot be made by hand: +culture, +hammer	-	
+NK	REG	BUILDING_HZ_LONG_LIFE_FOUNDRY	Long-Life Foundry	TECH_HZ_DEEP_TIME_ENGINEERING	Deep-Time Engineering	180	129		components rated in centuries: -maintenance % in space cities	<- Self-Healing Materials Works	
+NR	NW	BUILDING_HZ_CAPSTONE_REEF	Marine Restoration Institute	TECH_HZ_ASSISTED_EVOLUTION	Assisted Evolution	173	122		the national centre of reef and shore restoration (the tropical marine laboratories and their nurseries)	capstone: needs the thread's ordinary buildings (form of round 11)	
+NR	WW	BUILDING_HZ_HARRIS_CREEK_OYSTER_SANCTUARY	Harris Creek Oyster Sanctuary	TECH_HZ_REEF_RESTORATION	Reef Restoration	140	96	2015	Chesapeake Bay: 142 hectares and two billion planted oysters, the largest oyster reef restoration	-	new in this plan
+NR	WW	BUILDING_HZ_VIRGINIA_EELGRASS_MEADOWS	Virginia Eelgrass Meadows	TECH_HZ_REEF_RESTORATION	Reef Restoration	140	96	2001	seventy million seeds sown in empty lagoons, now 3,600 hectares of meadow	-	new in this plan
+NR	REG	BUILDING_HZ_CORAL_NURSERY	Coral Nursery	TECH_HZ_REEF_RESTORATION	Reef Restoration	140	96		fragments grown on frames and planted out: +food and +commerce from coast and ocean plots	-> Coral Breeding Station	
+NR	REG	BUILDING_HZ_OYSTER_HATCHERY_REEF	Oyster Hatchery Reef	TECH_HZ_REEF_RESTORATION	Reef Restoration	140	96		spat on shell: +food, cleaner water (+health)	-	
+NR	REG	BUILDING_HZ_SEAGRASS_SEED_STATION	Seagrass Seed Station	TECH_HZ_REEF_RESTORATION	Reef Restoration	140	96		seed collected and sown: +food from coast, shore protected	-	
+NR	REG	BUILDING_HZ_MANGROVE_PLANTING_CAMP	Mangrove Planting Camp	TECH_HZ_REEF_RESTORATION	Reef Restoration	140	96		a living sea wall: less storm and flood damage	-	
+NR	REG	BUILDING_HZ_ARTIFICIAL_REEF_YARD	Artificial Reef Yard	TECH_HZ_REEF_RESTORATION	Reef Restoration	140	96		reef modules cast and sunk: +fishing yield	-	
+NR	REG	BUILDING_HZ_CORAL_BREEDING_STATION	Coral Breeding Station	TECH_HZ_ASSISTED_EVOLUTION	Assisted Evolution	173	122		spawn crossed for heat tolerance: reefs survive warm epochs	<- Coral Nursery	
+NR	REG	BUILDING_HZ_CORAL_CRYOBANK	Coral Cryobank	TECH_HZ_ASSISTED_EVOLUTION	Assisted Evolution	173	122		sperm and larvae in liquid nitrogen: +research, insurance against bleaching	-> Lunar Cell Vault	
+NR	REG	BUILDING_HZ_ALKALINITY_WORKS	Alkalinity Works	TECH_HZ_OCEAN_ALKALINITY_ENHANCEMENT	Ocean Alkalinity Enhancement	166	117		ground lime and olivine spread at sea: -global warming, +food from ocean	-	
+NR	REG	BUILDING_HZ_OCEAN_CHEMISTRY_FLEET_BASE	Ocean Chemistry Fleet Base	TECH_HZ_OCEAN_ALKALINITY_ENHANCEMENT	Ocean Alkalinity Enhancement	166	117		dosing ships and their monitors: -pollution %	-	
+NR	REG	BUILDING_HZ_LUNAR_CELL_VAULT	Lunar Cell Vault	TECH_HZ_LUNAR_BIOREPOSITORY	Lunar Biorepository	181	130		living cells at 25 kelvin in a shadowed crater, no power needed: +culture, +research	<- Coral Cryobank	

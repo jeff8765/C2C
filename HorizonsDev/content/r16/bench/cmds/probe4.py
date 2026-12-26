@@ -1,0 +1,5 @@
+say([n for n in dir(CyGameTextMgr()) if n.find('Unit') >= 0 or n.find('Train') >= 0])
+c = capital()
+say([n for n in dir(c) if n.find('Order') >= 0 or n.find('Production') >= 0 or n.find('Train') >= 0][:40])
+say([n for n in dir(GC.getGame()) if n.find('Control') >= 0 or n.find('EndTurn') >= 0 or n.find('Turn') >= 0][:30])
+say([n for n in dir(ControlTypes) if n.find('END') >= 0])

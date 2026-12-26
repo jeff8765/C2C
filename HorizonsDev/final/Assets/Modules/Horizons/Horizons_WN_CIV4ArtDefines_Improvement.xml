@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Horizons module, batch WN: improvement art defines. Each entry is the art define of a LIVE primary -->
+<!-- improvement (named in its comment) copied tag for tag in the donor's order: same NIF, same KFM (or no -->
+<!-- KFM where the donor has none), same scales. Only Type and Button differ. No new model, no plot-art -->
+<!-- production (the round-10 KFM rule is kept by construction). Generated: gen_wn.py. -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<ImprovementArtInfos>
+		<!-- Summer Pasture: copy of ART_DEF_IMPROVEMENT_NOMADIC_HERD (IMPROVEMENT_NOMADIC_HERD, XML/Art/CIV4ArtDefines_Improvement.xml) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_SUMMER_PASTURE</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/Camp/Camp.nif</NIF>
+			<KFM>Art/Structures/Improvements/Camp/Camp.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_summer_pasture.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Cattle Ranch: copy of ART_DEF_IMPROVEMENT_HZ_STEPPE_FARMSTEAD (IMPROVEMENT_HZ_STEPPE_FARMSTEAD, Modules/Horizons/Horizons_WT_CIV4ArtDefines_Improvement.xml) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_CATTLE_RANCH</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_steppe_farmstead/hz_impr_steppe_farmstead.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_cattle_ranch.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Tuntian Farm Colony: copy of ART_DEF_IMPROVEMENT_WOODEN_PALISADE (IMPROVEMENT_WOODEN_PALISADE, XML/Art/CIV4ArtDefines_Improvement.xml) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_TUNTIAN</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1</fScale>
+			<fInterfaceScale>1</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/Palisade/Palisade.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_tuntian.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Breakwater: copy of ART_DEF_IMPROVEMENT_HZ_SALT_PANS (IMPROVEMENT_HZ_SALT_PANS, Modules/Horizons/Horizons_WI_CIV4ArtDefines_Improvement.xml) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_BREAKWATER</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>0.6</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_salt_pans/hz_impr_salt_pans.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_breakwater.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Polder: copy of ART_DEF_IMPROVEMENT_HZ_OPEN_SKY_FIELDS (IMPROVEMENT_HZ_OPEN_SKY_FIELDS, Modules/Horizons/Horizons_WT_CIV4ArtDefines_Improvement.xml) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_POLDER</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_open_sky_fields/hz_impr_open_sky_fields.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_polder.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Village Tank: copy of ART_DEF_IMPROVEMENT_HZ_CRATER_LAKE (IMPROVEMENT_HZ_CRATER_LAKE, Modules/Horizons/Horizons_WT_CIV4ArtDefines_Improvement.xml) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_VILLAGE_TANK</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>0.75</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_crater_lake/hz_impr_crater_lake.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_village_tank.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Saltpetre Beds: copy of ART_DEF_IMPROVEMENT_STONE_TOOLS_WORKSHOP (IMPROVEMENT_SALT_GATHERER, XML/Art/CIV4ArtDefines_Improvement.xml) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_SALTPETRE_BEDS</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.6</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/RockGatherer/camp_fx.nif</NIF>
+			<KFM>Art/Structures/Improvements/RockGatherer/Camp.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_saltpetre_beds.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Hydrophone Array: copy of ART_DEF_IMPROVEMENT_OFFSHORE_PLATFORM (IMPROVEMENT_OFFSHORE_PLATFORM, XML/Art/CIV4ArtDefines_Improvement.xml) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_HYDROPHONE_ARRAY</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>0.4</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/OilRig/OilRig.nif</NIF>
+			<KFM>Art/Structures/Improvements/OilRig/OilRig.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_hydrophone_array.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Rodwell: copy of ART_DEF_IMPROVEMENT_HZ_ICE_BOREHOLE (IMPROVEMENT_HZ_ICE_BOREHOLE, Modules/Horizons/Horizons_WI_CIV4ArtDefines_Improvement.xml) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_RODWELL</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.2</fScale>
+			<fInterfaceScale>0.7</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/OilWell/OilWell.nif</NIF>
+			<KFM>Art/Structures/Improvements/OilWell/OilWell.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_rodwell.dds</Button>
+		</ImprovementArtInfo>
+	</ImprovementArtInfos>
+</Civ4ArtDefines>

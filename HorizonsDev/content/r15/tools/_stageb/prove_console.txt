@@ -1,0 +1,204 @@
+
+== prove_r15 2026-12-06 13:04  sandbox C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game  dll rebuilt18
+    sandbox game: 8655 files (HorizonsDev aside); tech unit r14 installed
+PASS  the sandbox holds the round-14 unit (archived as tools/tech_units/r14), installed
+--- A1 check (before): exit 1 (726 lines)
+    |     Assets/Python/Contrib/DynamicCivNames.py  (LF)  unchanged
+    |     AP LEADER_HZ_TRUNG_TRAC               in block
+    |     AP LEADER_HZ_AMANIRENAS               in block
+    |     AQ LEADER_HZ_TAMAR                    in block
+    | tech unit (module tech file + patch of the core tech file):
+    |   installed: 944 core technologies + 652 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+    | round 9: final/ carries 15 batches (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); installed 15 (BS BL BM BI BE BH BC BG BZ BR BX BY BQ BA BK); round-8 state archive: 6 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\backups_r8_state
+    | round 10: final/ carries 8 batches (GX GW GS GL GO GE GU GK); installed 8 (GX GW GS GL GO GE GU GK); round-9 state archive: 71 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\backups_r9_state
+    |   engine unit: in use rebuilt18 (sha1 436ee9b6258d); record before round 10 rebuilt7g, round 10 uses rebuilt16 (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\backups_r10_engine.json)
+    |   final/strata: plot-art file 1060044 bytes, 45 Types drawn, made from the original e18e3b563e17 (Assets/XML/Buildings/CIV4PlotLSystem.xml.pre-horizons.bak)
+    |   art-define overrides (decision 40): Horizons_GX_ArtOverrides_CIV4ArtDefines_Improvement.xml, 5 entries
+    |   !!! round 10: the DLL in use is rebuilt18, the round-10 record says rebuilt16
+    | round 11: final/ carries 58 batches (RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC EA EB EC WM WN LG KZ); installed 58 (RW RP RH RC RF RM RG RB RU RJ RK RO RD RA RT RE RL RY RN RZ RX RR RV RQ LB LF LQ LE LM LA UB UC UD UE UM UR NA NB PA PB PC PF PG PH IA IB IC ID IE JB JC EA EB EC WM WN LG KZ); round-10 state archive: 23 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\backups_r10_state
+    |   technology plan: final; archived round-8 unit (tools/tech_units/r8): ok; fingerprint of the round-10 game (tools/fingerprint_before_install_r11.json): present
+    | round 12 Act I: final/ carries KA KB KT KS KE KP KX; installed KA KB KT KS KE KP KX
+    | round 12 Act II: final/ carries VK VL; installed VK VL
+    | round 12 Act III: final/ carries JK; installed JK
+    |   round-11 state archive: 27 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\backups_r11_state; archived round-11 unit (tools/tech_units/r11): ok; fingerprint of the round-11 game (tools/fingerprint_before_install_r12.json): present; Act I engine record: before rebuilt14, Act I uses rebuilt16
+    |   generation installed: r14; final/ carries: r15 (round-7 archive ok)
+    |   tech unit preflight ok (scratch copy): check, apply, apply again, revert; 661 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 580 of them; core file 1106602 -> 1138231 bytes; every prerequisite resolves; revert = original bytes
+    |   installed core file DIFFERS from what final/ gives; installed module tech file DIFFERS from final's - install takes the old patch off, copies, patches again
+    | great-person names (installed): 750 unique names; each with its name text and its _PEDIA text
+    | game fonts (resource glyph cells):
+    |   GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak); = the assembled texture
+    |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak); = the assembled texture
+    | victories (installed):
+    |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+    |   VICTORY_HZ_GARDEN: 5 threshold buildings
+    |   VICTORY_HZ_CONCORD: 5 threshold buildings
+    |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+PASS  check before the install: plan printed, "final/ carries: r15"
+--- A2 install: exit 0 (116 lines)
+    | Assets/Python/EntryPoints/CvCultureLinkInterface.py  (LF)  unchanged
+    |     AP CIVILIZATION_HZ_VIETNAM            in block
+    |     AP CIVILIZATION_HZ_MAJAPAHIT          in block
+    |     AP CIVILIZATION_HZ_CHOLA              in block
+    |     AP CIVILIZATION_HZ_NUBIA              in block
+    |     AP CIVILIZATION_HZ_SWAHILI            in block
+    |     AP CIVILIZATION_HZ_KONGO              in block
+    |     AP CIVILIZATION_HZ_PHOENICIA          in block
+    |     AP CIVILIZATION_HZ_ARMENIA            in block
+    |     AQ CIVILIZATION_HZ_GEORGIA            in block
+    |     AQ CIVILIZATION_HZ_HUNGARY            in block
+    |     AQ CIVILIZATION_HZ_VENICE             in block
+    |     AQ CIVILIZATION_HZ_HUNS               in block
+    |     AQ CIVILIZATION_HZ_MAPUCHE            in block
+    |     AQ CIVILIZATION_HZ_SHAWNEE            in block
+    |     AQ CIVILIZATION_HZ_HAITI              in block
+    |     AQ CIVILIZATION_HZ_GRAN_COLOMBIA      in block
+    | Assets/Python/Contrib/DynamicCivNames.py  (LF)  unchanged
+    |     AP LEADER_HZ_TRUNG_TRAC               in block
+    |     AP LEADER_HZ_AMANIRENAS               in block
+    |     AQ LEADER_HZ_TAMAR                    in block
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1138231 bytes, sha256 6c4e992b203f; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 7730 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 661 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install exit 0
+PASS  the unit is round 15's, installed
+PASS  all 23 round-15 module / text / Python files in the sandbox (missing: none)
+PASS  the voyages fence once in CvRandomEventInterface.py and in init.xml
+--- A3 check --deep: exit 0 (723 lines)
+    | round 12 Act III: final/ carries JK; installed JK
+    |   round-11 state archive: 27 files in C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\backups_r11_state; archived round-11 unit (tools/tech_units/r11): ok; fingerprint of the round-11 game (tools/fingerprint_before_install_r12.json): present; Act I engine record: before rebuilt14, Act I uses rebuilt18
+    |   generation installed: r15; final/ carries: r15 (round-7 archive ok)
+    |   tech unit preflight ok (scratch copy): check, apply, apply again, revert; 661 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 580 of them; core file 1106602 -> 1138231 bytes; every prerequisite resolves; revert = original bytes
+    |   installed core file = what final/ gives; installed module tech file = final's
+    | great-person names (installed): 750 unique names; each with its name text and its _PEDIA text
+    | game fonts (resource glyph cells):
+    |   GameFont.tga: patched (original kept as GameFont.tga.pre-horizons.bak); = the assembled texture
+    |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak); = the assembled texture
+    | victories (installed):
+    |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+    |   VICTORY_HZ_GARDEN: 5 threshold buildings
+    |   VICTORY_HZ_CONCORD: 5 threshold buildings
+    |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+PASS  check --deep exit 0, no "!!!"
+--- A4 install again: exit 0 (114 lines)
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1138231 bytes, sha256 6c4e992b203f; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 7730 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 661 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install again: 0 files
+--- A5 remove LS alone: exit 1 (3 lines)
+    | remove REFUSED: round 15 goes as ONE unit (DECISIONS_R15 9) - name every installed round-15 batch:
+    |   python tools/integrate.py remove LV LO LT LH LW LK LS LP
+    | Nothing was changed.
+PASS  remove one round-15 batch alone: REFUSED
+--- A6 remove JD (round 14) while round 15 stays: exit 1 (3 lines)
+    | remove REFUSED: round 15 is installed (8 batches) - remove round 15 first:
+    |   python tools/integrate.py remove LV LO LT LH LW LK LS LP
+    | then the earlier round. Nothing was changed.
+PASS  remove a round-14 batch while round 15 is installed: REFUSED
+--- A7 remove the 8: exit 0 (42 lines)
+    | mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game
+    | Assets/Python/EntryPoints/CvRandomEventInterface.py: LV blocks removed
+    |     backup kept (it differs from the reverted file: other patches of the pack)
+    | Assets/Config/init.xml: LV blocks removed
+    |     backup kept (it differs from the reverted file: other patches of the pack)
+    | Assets/Python/Contrib/HzHistory.py: nothing to revert
+    |   removed Assets\Python\Contrib\HzVoyages.py
+    |   removed Assets\Python\Contrib\HzVoyagesData.py
+    |   removed Assets\Python\Contrib\HzVoyagesScreen.py
+    | tech unit: the archived round-14 unit comes back (C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\HorizonsDev\tools\tech_units\r14)
+    |   tech unit preflight ok (scratch copy): check, apply, apply again, revert; 652 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 577 of them; core file 1106602 -> 1138059 bytes; every prerequisite resolves; revert = original bytes
+    |   module tech file Horizons_TX_CIV4TechInfos.xml replaced by the unit's (652 technologies)
+    |   core tech file patched (1138059 bytes, sha256 8b3a1a795875; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    |   tech unit swapped: r14 (652 technologies), core tech file sha 8b3a1a795875
+    | removed 20 files of batches LV LO LT LH LW LK LS LP, 20 art-define entries, 57 pictures (start a new game afterwards)
+    | NOTE: saves made while round 15 was installed hold round-15 technology, building, project and event Types and CANNOT be loaded after this removal (the voyages record in a save is left unread). Saves from before the round-15 install and new games are fine.
+PASS  remove the 8: exit 0
+PASS  the unit is the archived round-14 one, installed
+PASS  no voyages fence left
+    fingerprint: added 0, removed 0, changed 2, unchanged 8653; allowed records: 2
+PASS  fingerprint after install + remove = the start, byte for byte (records aside)
+--- C1 test_stage install --r15-unit: exit 0 (15 lines)
+    |   tech unit: weave output C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\HorizonsDev\content\r15\weave\out - SWAPPED for the installed round-14 unit
+    |   tech unit preflight ok (scratch copy): check, apply, apply again, revert; 661 new technologies in Horizons_TX_CIV4TechInfos.xml; the patch makes core technologies require 580 of them; core file 1106602 -> 1138231 bytes; every prerequisite resolves; revert = original bytes
+    |   painted pictures of the staged round-8 / round-9 batches: 232 packed as the art build packs them (stand-ins only where none is painted yet)
+    |   placeholder texts of the weave: 0 keys installed
+    |   Python/Contrib/HzVoyages.py copied
+    |   Python/Contrib/HzVoyagesData.py copied
+    |   Python/Contrib/HzVoyagesScreen.py copied
+    |   core patch tools\apply_core_patch_lv.py: apply
+    |     mod root: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game
+    |     Assets/Python/EntryPoints/CvRandomEventInterface.py: patched (existing backup kept)
+    |     Assets/Config/init.xml: patched (existing backup kept)
+    |   tech unit: core patch (apply_core_patch_techs.py apply)
+    |     core tech file patched (1138231 bytes, sha256 6c4e992b203f; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | test install: 82 files (57 pictures: 57 painted, 0 stand-ins copied from existing pictures; generated art defines: 15 buildings, 0 resources, 5 splashes - 20 of them with their painted picture); 3 mod files changed (copies kept)
+    |   tech unit: installed: 944 core technologies + 661 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  test_stage install exit 0
+PASS  stage: the unit is round 15's
+PASS  stage: all 23 round-15 files (missing: none)
+PASS  stage: the voyages fence once in each file
+PASS  stage: LO's screen plate packed into the stage
+--- C2 test_stage status: exit 0 (9 lines)
+    | state: complete
+    | files created: 82 (still present: 82)
+    | changed: Assets\Config\init.xml (as installed)
+    | changed: Assets\Python\EntryPoints\CvRandomEventInterface.py (as installed)
+    | changed: Assets\XML\Technologies\CIV4TechInfos.xml (as installed)
+    | changed: Assets\XML\Technologies\CIV4TechInfos.xml.pre-horizons.bak (as installed)
+    | tech unit (weave output C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Caveman2Cosmos\HorizonsDev\content\r15\tools\_stageb\sbx\game\HorizonsDev\content\r15\weave\out):
+    |   installed: 944 core technologies + 661 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  test_stage status exit 0
+--- C3 test_stage remove: exit 0 (17 lines)
+    |         backup kept (it differs from the reverted file: other patches of the pack)
+    |     Assets/Config/init.xml: LV blocks removed
+    |         backup kept (it differs from the reverted file: other patches of the pack)
+    |     Assets/Python/Contrib/HzHistory.py: nothing to revert
+    |   Assets\Config\init.xml: byte-identical to before the test install
+    |   Assets\Python\EntryPoints\CvRandomEventInterface.py: byte-identical to before the test install
+    |   Assets\XML\Technologies\CIV4TechInfos.xml: the revert left differences - RESTORED from the copy taken at install (now byte-identical)
+    |   Assets\XML\Technologies\CIV4TechInfos.xml.pre-horizons.bak: the revert left differences - RESTORED from the copy taken at install (now byte-identical)
+    |   tech unit: the round-14 module tech file is back (VERIFIED byte-identical)
+    |   tech unit: = the archived round-14 unit in tools/tech_units/r14 (module and core file): VERIFIED
+    |   core tech file: VERIFIED byte-identical to before the test install (1138059 bytes, sha256 8b3a1a795875dfb8)
+    | test install removed: 82 files, 2 empty art folders, 4 changed mod files checked
+PASS  test_stage remove exit 0
+PASS  after the stage: the unit is round 14's, installed
+    fingerprint: added 0, removed 0, changed 0, unchanged 8655
+PASS  fingerprint = before the stage
+--- D1 install again (after the remove): exit 0 (116 lines)
+    |     AP LEADER_HZ_AMANIRENAS               in block
+    |     AQ LEADER_HZ_TAMAR                    in block
+    | tech unit: core patch (apply_core_patch_techs.py apply):
+    |   core tech file patched (1138231 bytes, sha256 6c4e992b203f; backup CIV4TechInfos.xml.pre-horizons.bak kept)
+    | verified: all 7730 files of final/Assets are installed byte for byte, the pack's own folders hold nothing else; model files equal their staged copies
+    | verified: tech unit whole - installed: 944 core technologies + 661 in Horizons_TX_CIV4TechInfos.xml; every prerequisite resolves; core file patched (backup present)
+PASS  install again exit 0, unit r15
+--- D2 check --deep: exit 0 (723 lines)
+    |   GameFont_75.tga: patched (original kept as GameFont_75.tga.pre-horizons.bak); = the assembled texture
+    | victories (installed):
+    |   VICTORY_HZ_VOYAGE: 5 threshold buildings
+    |   VICTORY_HZ_GARDEN: 5 threshold buildings
+    |   VICTORY_HZ_CONCORD: 5 threshold buildings
+    |   VICTORY_HZ_CHRONICLE: 4 threshold buildings
+PASS  check --deep exit 0, no "!!!"
+--- D3 python24 import: exit 0 | embedded interpreter: Python 2.4.1 (#65, Mar 30 2005, 09:13:57) [MSC v.1310 32 bit (Intel)] | PyRun_SimpleString returned 0
+    | interpreter: Python 2.4.1
+    | PASS  import HzVoyagesData from the sandbox game (Python/Contrib/HzVoyagesData.py)
+    | PASS  import HzVoyages from the sandbox game (Python/Contrib/HzVoyages.py)
+    | PASS  import HzVoyagesScreen from the sandbox game (Python/Contrib/HzVoyagesScreen.py)
+    | PASS  HzVoyages.py installed = staging/LV copy (52672 bytes)
+    | PASS  HzVoyagesData.py installed = staging/LV copy (9224 bytes)
+    | PASS  HzVoyagesScreen.py installed = staging/LO copy (36421 bytes)
+    | PASS  CvRandomEventInterface.py holds the voyages fence once
+    | PASS  CvRandomEventInterface.py (with the voyages block) compiles under Python 2.4
+    | PASS  init.xml loads HzVoyages once
+    | RESULT: 9 checks, 0 failed
+    | --- stderr while importing (first 20 lines) ---
+PASS  python24: the three modules import from the installed sandbox, 0 failed
+
+ALL PASS (26 checks)
+
+real	13m0.924s
+user	0m0.062s
+sys	0m0.172s

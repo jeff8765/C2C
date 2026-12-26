@@ -1,0 +1,1131 @@
+diff --git a/Sources/CvCity.cpp b/Sources/CvCity.cpp
+index 97903a43a..dfb3470b8 100644
+--- a/Sources/CvCity.cpp
++++ b/Sources/CvCity.cpp
+@@ -1457,6 +1457,8 @@ void CvCity::doTurn()
+ 		setWeLoveTheKingDay(false);
+ 	}
+ 
++	cacheAllRawVicinityBonuses(); // Horizons performance patch: one pass over the plots for all bonuses
++
+ 	for (int iI = 0; iI < GC.getNumBonusInfos(); iI++)
+ 	{
+ 		m_pabHadVicinityBonus[iI] = hasVicinityBonus((BonusTypes)iI);
+@@ -5715,9 +5717,16 @@ int CvCity::unhappyLevel(int iExtra) const
+ 	iAngerPercent += getRevRequestPercentAnger(iExtra);
+ 	iAngerPercent += getRevIndexPercentAnger();
+ 
+-	for (int iI = 0; iI < GC.getNumCivicInfos(); iI++)
++	// Horizons performance patch (2026-11): getCivicPercentAnger() is 0 unless the civic is the one the owner runs in
++	// its own civic option, so only those civics are visited (was: every civic info, on every call).
++	for (int iI = 0; iI < GC.getNumCivicOptionInfos(); iI++)
+ 	{
+-		iAngerPercent += GET_PLAYER(getOwner()).getCivicPercentAnger((CivicTypes)iI);
++		const CivicTypes eCivic = GET_PLAYER(getOwner()).getCivics((CivicOptionTypes)iI);
++
++		if (eCivic != NO_CIVIC && GC.getCivicInfo(eCivic).getCivicOptionType() == iI)
++		{
++			iAngerPercent += GET_PLAYER(getOwner()).getCivicPercentAnger(eCivic);
++		}
+ 	}
+ 
+ 	iUnhappiness = ((iAngerPercent * (getPopulation() + iExtra)) / GC.getPERCENT_ANGER_DIVISOR());
+@@ -6006,7 +6015,10 @@ int CvCity::getFoodConsumedPerPopulation100(const int iExtra) const
+ 
+ int CvCity::getFoodConsumedByPopulation(const int iExtra) const
+ {
+-	return getPopulationPlusProgress100(iExtra) * getFoodConsumedPerPopulation100() / 10000;
++	// Horizons round 8 (2026-11): the product in 64 bits.  In 32 bits, 100 P x (360 + 20 P) passed 2^31 at 1,028
++	// citizens and such a city "ate" a negative amount.  Identical results wherever the 32-bit product fitted.
++	const int64_t iEaten = static_cast<int64_t>(getPopulationPlusProgress100(iExtra)) * getFoodConsumedPerPopulation100() / 10000;
++	return iEaten > MAX_INT ? MAX_INT : static_cast<int>(iEaten);
+ }
+ 
+ int CvCity::foodConsumption(const bool bNoAngry, const int iExtra, const bool bIncludeWastage) const
+@@ -12276,9 +12288,12 @@ void CvCity::updateBuildingCommerce()
+ 			const CommerceTypes eType = static_cast<CommerceTypes>(iI);
+ 			int iNewBuildingCommerce = 0;
+ 
+-			for (int iJ = 0; iJ < GC.getNumBuildingInfos(); iJ++)
++			// Horizons performance patch (2026-11): getBuildingCommerceByBuilding() returns 0 for a building that is
++			// not active, and only a building the city has can be active - so summing over the city's own buildings
++			// gives the same total as summing over every building info (which this did, four times per call).
++			for (std::vector<BuildingTypes>::const_iterator it = m_hasBuildings.begin(); it != m_hasBuildings.end(); ++it)
+ 			{
+-				iNewBuildingCommerce += getBuildingCommerceByBuilding(eType, (BuildingTypes)iJ);
++				iNewBuildingCommerce += getBuildingCommerceByBuilding(eType, *it);
+ 			}
+ 
+ 			if (getBuildingCommerce(eType) != iNewBuildingCommerce)
+@@ -20781,31 +20796,36 @@ int CvCity::calculateBonusCommerceRateModifier(CommerceTypes eIndex) const
+ 	return iMod;
+ }
+ 
+-static bool bonusAvailableFromBuildings(BonusTypes eBonus)
++// Horizons performance patch (2026-11): for every bonus, the buildings that can provide it as a free bonus.
++// Built once on first use (the same lifetime as the availability table it replaces).  The old code scanned ALL
++// building infos for every bonus, in every city, every turn; on a 160-city empire that scan was the largest single
++// cost of the turn.  Checking only the few providers gives exactly the same answer.
++static const std::vector<BuildingTypes>& buildingsProvidingBonus(BonusTypes eBonus)
+ {
+ 	PROFILE_EXTRA_FUNC();
+-	static bool* bBonusAvailability = NULL;
++	static std::vector< std::vector<BuildingTypes> >* pProviders = NULL;
+ 
+ 	FASSERT_BOUNDS(0, GC.getNumBonusInfos(), eBonus);
+ 
+-	if (bBonusAvailability == NULL)
++	if (pProviders == NULL)
+ 	{
+-		CvXMLLoadUtility::InitList<bool>(&bBonusAvailability, GC.getNumBonusInfos(), false);
++		pProviders = new std::vector< std::vector<BuildingTypes> >(GC.getNumBonusInfos());
+ 
+-		for (int iI = 0; iI < GC.getNumBonusInfos(); iI++)
++		for (int iI = 0; iI < GC.getNumBuildingInfos(); iI++)
+ 		{
+-			foreach_(const CvBuildingInfo* pBuilding, GC.getBuildingInfos())
++			const IDValueMap<BonusTypes, int>& freeBonuses = GC.getBuildingInfo((BuildingTypes)iI).getFreeBonuses();
++
++			for (IDValueMap<BonusTypes, int>::const_iterator it = freeBonuses.begin(); it != freeBonuses.end(); ++it)
+ 			{
+-				if (pBuilding->getFreeBonuses().hasValue((BonusTypes)iI))
++				if (it->first >= 0 && it->first < GC.getNumBonusInfos())
+ 				{
+-					bBonusAvailability[iI] = true;
+-					break;
++					(*pProviders)[it->first].push_back((BuildingTypes)iI);
+ 				}
+ 			}
+ 		}
+ 	}
+ 
+-	return bBonusAvailability[eBonus];
++	return (*pProviders)[eBonus];
+ }
+ 
+ void CvCity::clearVicinityBonusCache(BonusTypes eBonus)
+@@ -20866,11 +20886,13 @@ bool CvCity::hasVicinityBonus(BonusTypes eBonus) const
+ 			}
+ 		}
+ 
+-		if (!bResult && bonusAvailableFromBuildings(eBonus))
++		if (!bResult)
+ 		{
+-			for (int iI = 0; iI < GC.getNumBuildingInfos(); iI++)
++			const std::vector<BuildingTypes>& providers = buildingsProvidingBonus(eBonus);
++
++			for (size_t iI = 0; iI < providers.size(); iI++)
+ 			{
+-				if (GC.getBuildingInfo((BuildingTypes)iI).getFreeBonuses().hasValue(eBonus) && isActiveBuilding((BuildingTypes)iI))
++				if (isActiveBuilding(providers[iI]))
+ 				{
+ 					bResult = true;
+ 					break;
+@@ -20942,11 +20964,13 @@ bool CvCity::hasRawVicinityBonus(BonusTypes eBonus) const
+ 		}
+ 	}
+ 
+-	if (!bResult && bonusAvailableFromBuildings(eBonus))
++	if (!bResult)
+ 	{
+-		for (int iI = 0; iI < GC.getNumBuildingInfos(); iI++)
++		const std::vector<BuildingTypes>& providers = buildingsProvidingBonus(eBonus);
++
++		for (size_t iI = 0; iI < providers.size(); iI++)
+ 		{
+-			if (GC.getBuildingInfo((BuildingTypes)iI).getFreeBonuses().hasValue(eBonus) && isActiveBuilding((BuildingTypes)iI))
++			if (isActiveBuilding(providers[iI]))
+ 			{
+ 				bResult = true;
+ 				break;
+@@ -20963,6 +20987,77 @@ bool CvCity::hasRawVicinityBonus(BonusTypes eBonus) const
+ 	return bResult;
+ }
+ 
++// Horizons performance patch (2026-11): fill the raw-vicinity cache for EVERY bonus with one pass over the plots of
++// the city, instead of one pass per bonus (about 900 bonuses, every city, every turn).  Entries that are already
++// cached are left alone; the others get exactly the value hasRawVicinityBonus() would compute.
++void CvCity::cacheAllRawVicinityBonuses() const
++{
++	PROFILE_FUNC();
++
++	if (GC.getGame().isMPOption(MPOPTION_SIMULTANEOUS_TURNS))
++	{
++		return; // hasRawVicinityBonus() does not cache in that mode
++	}
++	const int iNumBonuses = GC.getNumBonusInfos();
++
++	if (m_pabHasRawVicinityBonusCached == NULL)
++	{
++		m_pabHasRawVicinityBonusCached = new bool[iNumBonuses];
++		SAFE_DELETE_ARRAY(m_pabHasRawVicinityBonus);
++		m_pabHasRawVicinityBonus = new bool[iNumBonuses];
++
++		for (int iI = 0; iI < iNumBonuses; iI++)
++		{
++			m_pabHasRawVicinityBonusCached[iI] = false;
++		}
++	}
++	std::vector<char> found(iNumBonuses, 0);
++
++	const BonusTypes eCityBonus = plot()->getBonusType();
++	if (eCityBonus > NO_BONUS && eCityBonus < iNumBonuses)
++	{
++		found[eCityBonus] = 1;
++	}
++	for (int iI = 0; iI < getNumCityPlots(); iI++)
++	{
++		const CvPlot* pLoopPlot = plotCity(getX(), getY(), iI);
++
++		if (pLoopPlot != NULL && pLoopPlot->getOwner() == getOwner())
++		{
++			const BonusTypes eLoopBonus = pLoopPlot->getBonusType();
++
++			if (eLoopBonus > NO_BONUS && eLoopBonus < iNumBonuses)
++			{
++				found[eLoopBonus] = 1;
++			}
++		}
++	}
++	for (int iI = 0; iI < iNumBonuses; iI++)
++	{
++		if (m_pabHasRawVicinityBonusCached[iI])
++		{
++			continue;
++		}
++		bool bResult = (found[iI] != 0);
++
++		if (!bResult)
++		{
++			const std::vector<BuildingTypes>& providers = buildingsProvidingBonus((BonusTypes)iI);
++
++			for (size_t iJ = 0; iJ < providers.size(); iJ++)
++			{
++				if (isActiveBuilding(providers[iJ]))
++				{
++					bResult = true;
++					break;
++				}
++			}
++		}
++		m_pabHasRawVicinityBonus[iI] = bResult;
++		m_pabHasRawVicinityBonusCached[iI] = true;
++	}
++}
++
+ bool CvCity::isDevelopingCity() const
+ {
+ 	return
+@@ -21880,12 +21975,21 @@ int CvCity::getMintedCommerceTimes100() const
+ {
+ 	PROFILE_EXTRA_FUNC();
+ 	int iCommerceTimes100 = 0;
++	const CvPlayer& kOwner = GET_PLAYER(getOwner());
++
+ 	for (int iI = 0; iI < GC.getNumBonusInfos(); iI++)
+ 	{
+-		int iBonusCount = getNumBonuses((BonusTypes)iI);
+-		if (iBonusCount != 0)
++		// Horizons performance patch (2026-11): the minted percent is 0 for nearly every bonus, and then the product
++		// is 0 whatever the bonus count is - so ask for the percent first and count the bonus only when it matters.
++		const int iMintedPercent = kOwner.getBonusMintedPercent((BonusTypes)iI);
++
++		if (iMintedPercent != 0)
+ 		{
+-			iCommerceTimes100 += iBonusCount * GET_PLAYER(getOwner()).getBonusMintedPercent((BonusTypes)iI);
++			const int iBonusCount = getNumBonuses((BonusTypes)iI);
++			if (iBonusCount != 0)
++			{
++				iCommerceTimes100 += iBonusCount * iMintedPercent;
++			}
+ 		}
+ 	}
+ 	return iCommerceTimes100;
+@@ -23371,6 +23475,39 @@ void CvCity::changeDamageAttackingUnitCombatCount(UnitCombatTypes eUnitCombat, i
+ }
+ 
+ 
++// Horizons performance patch (2026-11): the sum, over the technologies a team knows, of a specialist's per-technology
++// values.  It visits only the entries the specialist lists (most list none) instead of asking for the value of every
++// technology, each of which was a linear search of that list.  getValue() answers with the FIRST entry for a key, so
++// a later duplicate of a key is skipped here as well; keys outside the technology range were never asked for.
++static int sumValuesOfKnownTechs(const CvTeam& kTeam, const IDValueMap<TechTypes, int>& values)
++{
++	int iTotal = 0;
++	const int iNumTechs = GC.getNumTechInfos();
++
++	for (IDValueMap<TechTypes, int>::const_iterator it = values.begin(); it != values.end(); ++it)
++	{
++		if (it->first < 0 || it->first >= iNumTechs || !kTeam.isHasTech(it->first))
++		{
++			continue;
++		}
++		bool bFirstEntry = true;
++
++		for (IDValueMap<TechTypes, int>::const_iterator it2 = values.begin(); it2 != it; ++it2)
++		{
++			if (it2->first == it->first)
++			{
++				bFirstEntry = false;
++				break;
++			}
++		}
++		if (bFirstEntry)
++		{
++			iTotal += it->second;
++		}
++	}
++	return iTotal;
++}
++
+ void CvCity::updateExtraTechSpecialistHappiness()
+ {
+ 	PROFILE_EXTRA_FUNC();
+@@ -23381,13 +23518,11 @@ void CvCity::updateExtraTechSpecialistHappiness()
+ 		const SpecialistTypes eSpecialist = static_cast<SpecialistTypes>(iI);;
+ 		const int iSpecificSpecialistCount = specialistCount(eSpecialist);
+ 
+-		for (int iJ = GC.getNumTechInfos() - 1; iJ > -1; iJ--)
++		if (iSpecificSpecialistCount == 0)
+ 		{
+-			if (GET_TEAM(getTeam()).isHasTech(static_cast<TechTypes>(iJ)))
+-			{
+-				iRunningTotal += iSpecificSpecialistCount * GC.getSpecialistInfo(eSpecialist).getTechHappiness(static_cast<TechTypes>(iJ));
+-			}
++			continue; // Horizons performance patch: nothing to add for a specialist type the city does not employ
+ 		}
++		iRunningTotal += iSpecificSpecialistCount * sumValuesOfKnownTechs(GET_TEAM(getTeam()), GC.getSpecialistInfo(eSpecialist).getTechHappinessTypes());
+ 	}
+ 	m_iExtraTechSpecialistHappiness = iRunningTotal;
+ }
+@@ -23467,13 +23602,11 @@ void CvCity::updateExtraTechSpecialistHealth()
+ 		const SpecialistTypes eSpecialist = static_cast<SpecialistTypes>(iI);
+ 		const int iSpecificSpecialistCount = specialistCount(eSpecialist);
+ 
+-		for (int iJ = GC.getNumTechInfos() - 1; iJ > -1; iJ--)
++		if (iSpecificSpecialistCount == 0)
+ 		{
+-			if (GET_TEAM(getTeam()).isHasTech(static_cast<TechTypes>(iJ)))
+-			{
+-				iRunningTotal += iSpecificSpecialistCount * GC.getSpecialistInfo(eSpecialist).getTechHealth(static_cast<TechTypes>(iJ));
+-			}
++			continue; // Horizons performance patch: nothing to add for a specialist type the city does not employ
+ 		}
++		iRunningTotal += iSpecificSpecialistCount * sumValuesOfKnownTechs(GET_TEAM(getTeam()), GC.getSpecialistInfo(eSpecialist).getTechHealthTypes());
+ 	}
+ 	m_iExtraTechSpecialistHealth = iRunningTotal;
+ }
+diff --git a/Sources/CvCity.h b/Sources/CvCity.h
+index 505e5ee05..2bdbd2d35 100644
+--- a/Sources/CvCity.h
++++ b/Sources/CvCity.h
+@@ -1296,6 +1296,7 @@ public:
+ 	void clearVicinityBonusCache(BonusTypes eBonus);
+ 	bool hasVicinityBonus(BonusTypes eBonus) const;
+ 	void clearRawVicinityBonusCache(BonusTypes eBonus);
++	void cacheAllRawVicinityBonuses() const; // Horizons performance patch
+ 	bool hasRawVicinityBonus(BonusTypes eBonus) const;
+ 	void checkBuildings(bool bAlertOwner = true);
+ 	void doVicinityBonus();
+diff --git a/Sources/CvCityAI.cpp b/Sources/CvCityAI.cpp
+index f3b2d9355..5e4fd0c74 100644
+--- a/Sources/CvCityAI.cpp
++++ b/Sources/CvCityAI.cpp
+@@ -12357,7 +12357,9 @@ void CvCityAI::CalculateAllBuildingValues(int iFocusFlags)
+ 				for (int iJ = 0; iJ < iNumBuildings; iJ++)
+ 				{
+ 					const BuildingTypes eType = static_cast<BuildingTypes>(iJ);
+-					if (algo::none_of_equal(buildingsToCalculate, eType) && !hasBuilding(eType))
++					// Horizons performance patch (2026-11): the same test, with the cheap array lookup first and the
++					// set searched with find() instead of being scanned from end to end.
++					if (!hasBuilding(eType) && buildingsToCalculate.find(eType) == buildingsToCalculate.end())
+ 					{
+ 						// check if this building enables the construct condition of another building
+ 						bool bEnablesCondition = GC.getBuildingInfo(eType).isPrereqInCityBuilding(iBuilding) || GC.getBuildingInfo(eType).isPrereqOrBuilding(iBuilding);
+diff --git a/Sources/CvDLLWidgetData.cpp b/Sources/CvDLLWidgetData.cpp
+index 6daa4d1a5..da19e6182 100644
+--- a/Sources/CvDLLWidgetData.cpp
++++ b/Sources/CvDLLWidgetData.cpp
+@@ -1814,7 +1814,28 @@ void CvDLLWidgetData::parseCityNameHelp(CvWidgetDataStruct &widgetDataStruct, Cv
+ 		szBuffer.append(pHeadSelectedCity->getName());
+ 
+ 		szBuffer.append(NEWLINE);
+-		szBuffer.append(gDLL->getText("TXT_KEY_CITY_POPULATION", pHeadSelectedCity->getRealPopulation()));
++		{
++			// Horizons round 5 (2026-11): the number is 64-bit and passes two billion at about 300 citizens, but the
++			// text formatter reads 32-bit arguments.  Below that nothing changes; above it the localized line is built
++			// with 0 and the full number is put in the place of that 0 (the number ends the line in every language).
++			const int64_t iRealPopulation = pHeadSelectedCity->getRealPopulation();
++			if (iRealPopulation <= MAX_INT)
++			{
++				szBuffer.append(gDLL->getText("TXT_KEY_CITY_POPULATION", (int)iRealPopulation));
++			}
++			else
++			{
++				CvWString szLine = gDLL->getText("TXT_KEY_CITY_POPULATION", 0);
++				if (!szLine.empty() && szLine[szLine.length() - 1] == L'0')
++				{
++					szLine.erase(szLine.length() - 1);
++				}
++				CvWString szNumber;
++				szNumber.Format(L"%I64d", iRealPopulation);
++				szBuffer.append(szLine);
++				szBuffer.append(szNumber);
++			}
++		}
+ 
+ 		GAMETEXT.setTimeStr(szTempBuffer, pHeadSelectedCity->getGameTurnFounded(), false);
+ 		szBuffer.append(NEWLINE);
+diff --git a/Sources/CvEnums.h b/Sources/CvEnums.h
+index f0331b615..1c2d8d1d4 100644
+--- a/Sources/CvEnums.h
++++ b/Sources/CvEnums.h
+@@ -1614,6 +1614,7 @@ enum AutomateTypes
+ 	AUTOMATE_PROMOTIONS,
+ 	AUTOMATE_CANCEL_PROMOTIONS,
+ 	AUTOMATE_SHADOW,
++	AUTOMATE_PERFORM, // Horizons round 6 (2026-11): travelling players tour by themselves (Horizons_QP_CIV4AutomateInfos.xml)
+ /************************************************************************************************/
+ /* Afforess	                     END                                                            */
+ /************************************************************************************************/
+diff --git a/Sources/CvGameCoreUtils.cpp b/Sources/CvGameCoreUtils.cpp
+index d3450884a..b90ef41f0 100644
+--- a/Sources/CvGameCoreUtils.cpp
++++ b/Sources/CvGameCoreUtils.cpp
+@@ -921,8 +921,8 @@ float getCombatOddsSpecific(const CvUnit* pAttacker, const CvUnit* pDefender, in
+ 	const int AttFSC = pDefender->immuneToFirstStrikes() ? 0 : pAttacker->chanceFirstStrikes();
+ 	const int DefFSC = (pAttacker->immuneToFirstStrikes()) ? 0 : (pDefender->chanceFirstStrikes());
+ 
+-	const float P_A = ((float)iAttackerOdds) / GC.getDefineINT("COMBAT_DIE_SIDES");
+-	const float P_D = ((float)iDefenderOdds) / GC.getDefineINT("COMBAT_DIE_SIDES");
++	const float P_A = ((float)iAttackerOdds) / GC.getCOMBAT_DIE_SIDES();
++	const float P_D = ((float)iDefenderOdds) / GC.getCOMBAT_DIE_SIDES();
+ 	float answer = 0.0f;
+ 	// (1) Defender dies or is taken to combat limit
+ 	if (n_A < N_A && n_D == iNeededRoundsAttacker)
+@@ -4306,7 +4306,7 @@ int calcBaseExpNeeded(const int iLevel, const PlayerTypes ePlayer)
+ 
+ 	if (GC.getGame().isOption(GAMEOPTION_UNIT_MORE_XP_TO_LEVEL))
+ 	{
+-		iThreshold *= GC.getDefineINT("MORE_XP_TO_LEVEL_MODIFIER");
++		iThreshold *= GC.getMORE_XP_TO_LEVEL_MODIFIER();
+ 		iThreshold /= 100;
+ 	}
+ 	return iThreshold / 100;
+diff --git a/Sources/CvGameTextMgr.cpp b/Sources/CvGameTextMgr.cpp
+index a5e4fa94a..198f8a080 100644
+--- a/Sources/CvGameTextMgr.cpp
++++ b/Sources/CvGameTextMgr.cpp
+@@ -20927,7 +20927,9 @@ void CvGameTextMgr::setBuildingHelp(CvWStringBuffer &szBuffer, const BuildingTyp
+ 		{
+ 			aiYields[iI] = kBuilding.getYieldPerPopChange(iI);
+ 		}
+-		setYieldPerPopChangeHelp(szBuffer, L", ", L"", L"", aiYields, false, true);
++		// Horizons round 5 (2026-11): on a line of its own this text must not begin with the ", " separator
++		// (no building used YieldPerPopChanges before the Orbitals round, so the stray comma was never seen).
++		setYieldPerPopChangeHelp(szBuffer, L"", L"", L"", aiYields, false, true);
+ 
+ 		if (kBuilding.getCommercePerPopChangeArray())
+ 		{
+diff --git a/Sources/CvInitCore.cpp b/Sources/CvInitCore.cpp
+index 7c1798d34..ee7f1a8e8 100644
+--- a/Sources/CvInitCore.cpp
++++ b/Sources/CvInitCore.cpp
+@@ -1749,6 +1749,21 @@ void CvInitCore::read(FDataStreamBase* pStream)
+ 		m_abVictories = new bool[m_iNumVictories];
+ 		WRAPPER_READ_ARRAY(wrapper, "CvInitCore", m_iNumVictories, m_abVictories);
+ 	}
++	// Horizons round 8 (2026-11): the switches are saved as a plain count + array.  A victory appended to the XML after
++	// the save was made lies beyond the saved count, and getVictory() reads that as "off", so it could never be won in
++	// that save.  Extend the array to the victories of the XML and switch the new ones ON, as a new game does
++	// (refreshVictories).  A save with as many or more victories than the XML is read exactly as before.
++	if (m_iNumVictories < GC.getNumVictoryInfos())
++	{
++		bool* abVictories = new bool[GC.getNumVictoryInfos()];
++		for (int iI = 0; iI < GC.getNumVictoryInfos(); ++iI)
++		{
++			abVictories[iI] = (iI < m_iNumVictories) ? m_abVictories[iI] : true;
++		}
++		SAFE_DELETE_ARRAY(m_abVictories);
++		m_abVictories = abVictories;
++		m_iNumVictories = GC.getNumVictoryInfos();
++	}
+ 
+ 	if (bugSaveFlag)
+ 	{
+diff --git a/Sources/CvPlayer.cpp b/Sources/CvPlayer.cpp
+index cac235e0c..12a058ff1 100644
+--- a/Sources/CvPlayer.cpp
++++ b/Sources/CvPlayer.cpp
+@@ -3790,8 +3790,14 @@ void CvPlayer::doTurn()
+ //	AI_doCentralizedProduction();
+ //#endif
+ 
+-	//Clear the cache each turn.
+-	recalculateAllResourceConsumption();
++	// Horizons performance patch (2026-11): the consumption figures are read in exactly one place, the bonus depletion
++	// roll (CvPlot::doBonusDepletion), which only runs with the Resource Depletion option.  Without that option this
++	// recalculation (every bonus x every city x every building, every turn) was pure overhead - about a fifth of the
++	// turn time of a 160-city empire.
++	if (GC.getGame().isModderGameOption(MODDERGAMEOPTION_RESOURCE_DEPLETION))
++	{
++		recalculateAllResourceConsumption();
++	}
+ 
+ 	if (GC.getGame().isOption(GAMEOPTION_ADVANCED_REALISTIC_CORPORATIONS))
+ 	{
+@@ -7283,7 +7289,7 @@ int CvPlayer::getProductionNeeded(ProjectTypes eProject) const
+ 	iProductionNeeded *= iModifier;
+ 	iProductionNeeded /= 100;
+ 
+-	iModifier = GC.getDefineINT("BUILDING_PRODUCTION_PERCENT");
++	iModifier = GC.getBUILDING_PRODUCTION_PERCENT();
+ 	iProductionNeeded *= iModifier;
+ 	iProductionNeeded /= 100;
+ 
+@@ -7723,7 +7729,7 @@ int CvPlayer::getBuildCost(const CvPlot* pPlot, BuildTypes eBuild) const
+ 	int iCost = GC.getBuildInfo(eBuild).getCost();
+ 	if (iCost != 0)
+ 	{
+-		if (GC.getBuildInfo(eBuild).getRoute() != NO_ROUTE && pPlot->getRouteType() != NO_ROUTE && GC.getDefineINT("ROUTES_UPGRADE") > 0)
++		if (GC.getBuildInfo(eBuild).getRoute() != NO_ROUTE && pPlot->getRouteType() != NO_ROUTE && GC.getROUTES_UPGRADE() > 0)
+ 		{
+ 			for (int iI = 0; iI < GC.getNumBuildInfos(); iI++)
+ 			{
+@@ -8018,9 +8024,9 @@ int CvPlayer::calculateUnitSupply() const
+ 
+ int CvPlayer::calculateUnitSupply(int& iPaidUnits, int& iBaseSupplyCost) const
+ {
+-	iPaidUnits = std::max(0, getNumOutsideUnits() - GC.getDefineINT("INITIAL_FREE_OUTSIDE_UNITS"));
++	iPaidUnits = std::max(0, getNumOutsideUnits() - GC.getINITIAL_FREE_OUTSIDE_UNITS());
+ 
+-	iBaseSupplyCost = iPaidUnits * GC.getDefineINT("INITIAL_OUTSIDE_UNIT_GOLD_PERCENT");
++	iBaseSupplyCost = iPaidUnits * GC.getINITIAL_OUTSIDE_UNIT_GOLD_PERCENT();
+ 	iBaseSupplyCost /= 100;
+ 
+ 	int iSupply = iBaseSupplyCost;
+@@ -8301,11 +8307,11 @@ int CvPlayer::calculateBaseNetResearch(TechTypes eTech) const
+ 
+ 		if (eTech == NO_TECH)
+ 		{
+-			return GC.getDefineINT("BASE_RESEARCH_RATE") + getCommerceRate(COMMERCE_RESEARCH);
++			return GC.getBASE_RESEARCH_RATE() + getCommerceRate(COMMERCE_RESEARCH);
+ 		}
+ 	}
+ 	return (
+-		GC.getDefineINT("BASE_RESEARCH_RATE")
++		GC.getBASE_RESEARCH_RATE()
+ 		+
+ 		getModifiedIntValue(
+ 			getCommerceRate(COMMERCE_RESEARCH),
+@@ -14386,9 +14392,9 @@ int CvPlayer::getSingleCivicUpkeep(CivicTypes eCivic, bool bIgnoreAnarchy) const
+ 	}
+ 	int iUpkeep =
+ 	(
+-		std::max(0, (getTotalPopulation() + GC.getDefineINT("UPKEEP_POPULATION_OFFSET")) * GC.getUpkeepInfo((UpkeepTypes)GC.getCivicInfo(eCivic).getUpkeep()).getPopulationPercent() / 100)
++		std::max(0, (getTotalPopulation() + GC.getUPKEEP_POPULATION_OFFSET()) * GC.getUpkeepInfo((UpkeepTypes)GC.getCivicInfo(eCivic).getUpkeep()).getPopulationPercent() / 100)
+ 		+
+-		std::max(0, (getNumCities() + GC.getDefineINT("UPKEEP_CITY_OFFSET")) * GC.getUpkeepInfo((UpkeepTypes)GC.getCivicInfo(eCivic).getUpkeep()).getCityPercent() / 100)
++		std::max(0, (getNumCities() + GC.getUPKEEP_CITY_OFFSET()) * GC.getUpkeepInfo((UpkeepTypes)GC.getCivicInfo(eCivic).getUpkeep()).getCityPercent() / 100)
+ 	);
+ 	iUpkeep = getModifiedIntValue(iUpkeep, getUpkeepModifier());
+ 
+@@ -24572,11 +24578,11 @@ int CvPlayer::getNewCityProductionValue() const
+ 
+ int CvPlayer::getGrowthThreshold(int iPopulation) const
+ {
+-	int iThreshold = GC.getDefineINT("BASE_CITY_GROWTH_THRESHOLD");
++	int iThreshold = GC.getBASE_CITY_GROWTH_THRESHOLD();
+ 
+ 	if (iPopulation > 1)
+ 	{
+-		iThreshold += (iPopulation - 1) * GC.getDefineINT("CITY_GROWTH_MULTIPLIER");
++		iThreshold += (iPopulation - 1) * GC.getCITY_GROWTH_MULTIPLIER();
+ 	}
+ 	iThreshold *= GC.getGameSpeedInfo(GC.getGame().getGameSpeedType()).getSpeedPercent();
+ 	iThreshold /= 100;
+@@ -24599,7 +24605,7 @@ int CvPlayer::getGrowthThreshold(int iPopulation) const
+ 	}
+ 	if (isGoldenAge())
+ 	{
+-		iThreshold = getModifiedIntValue(iThreshold, GC.getDefineINT("GOlDEN_AGE_PERCENT_LESS_FOOD_FOR_GROWTH"));
++		iThreshold = getModifiedIntValue(iThreshold, GC.getGOlDEN_AGE_PERCENT_LESS_FOOD_FOR_GROWTH());
+ 	}
+ 	return std::max(1, iThreshold);
+ }
+diff --git a/Sources/CvPlayerAI.cpp b/Sources/CvPlayerAI.cpp
+index 8055034e8..f464b33b1 100644
+--- a/Sources/CvPlayerAI.cpp
++++ b/Sources/CvPlayerAI.cpp
+@@ -3768,7 +3768,7 @@ bool CvPlayerAI::AI_avoidScience() const
+ 
+ short CvPlayerAI::AI_safeFunding() const
+ {
+-	short iSafePercent = GC.getDefineINT("SAFE_PROFIT_MARGIN_BASE_PERCENT");
++	short iSafePercent = GC.getSAFE_PROFIT_MARGIN_BASE_PERCENT();
+ 
+ 	if (GC.getGame().isOption(GAMEOPTION_UNSUPPORTED_REVOLUTION))
+ 	{
+diff --git a/Sources/CvPlot.cpp b/Sources/CvPlot.cpp
+index c650f48d6..f9bd14de1 100644
+--- a/Sources/CvPlot.cpp
++++ b/Sources/CvPlot.cpp
+@@ -3140,6 +3140,31 @@ bool CvPlot::hasCachedCanBuildEntry(int iX, int iY, BuildTypes eBuild, PlayerTyp
+ 	return false;
+ }
+ 
++// Horizons performance patch, round 3 (2026-11).  The Python callback canBuild() of this build of the mod
++// (Assets/Python/CvGameUtils.py; no other handler is registered) reads:
++//     plot has no bonus and is not water, and the build's type starts with "BUILD_BONUS_"  ->  1 or 0
++//     anything else                                                                       ->  -1 ("no opinion")
++// An automated worker asks it for every route build on every plot its owner has (CvUnitAI::AI_routeTerritory ->
++// CvPlayer::getBestRoute): millions of calls a turn that all answer -1.  The same answer is now given here, without
++// the call, for every build that is not a bonus-placing build and for every plot that has a bonus or is water.
++// If that script is ever changed to have an opinion on other builds, this shortcut has to go.
++static bool isBonusPlacingBuild(BuildTypes eBuild)
++{
++	static std::vector<char>* pFlags = NULL;
++
++	if (pFlags == NULL)
++	{
++		pFlags = new std::vector<char>(GC.getNumBuildInfos(), 0);
++
++		for (int iI = 0; iI < GC.getNumBuildInfos(); iI++)
++		{
++			const char* szType = GC.getBuildInfo((BuildTypes)iI).getType();
++			(*pFlags)[iI] = (szType != NULL && strncmp(szType, "BUILD_BONUS_", 12) == 0) ? 1 : 0;
++		}
++	}
++	return eBuild >= 0 && eBuild < (int)pFlags->size() && (*pFlags)[eBuild] != 0;
++}
++
+ long CvPlot::canBuildFromPython(BuildTypes eBuild, PlayerTypes ePlayer) const
+ {
+ 	PROFILE_FUNC();
+@@ -3157,6 +3182,12 @@ long CvPlot::canBuildFromPython(BuildTypes eBuild, PlayerTypes ePlayer) const
+ 		return 0L;
+ 	}
+ 
++	// Horizons performance patch, round 3: the answer Python would give, without asking (see isBonusPlacingBuild)
++	if (!isBonusPlacingBuild(eBuild) || getBonusType() != NO_BONUS || isWater())
++	{
++		return -1L;
++	}
++
+ 	struct canBuildCacheEntry* entry;
+ 
+ 	if ( hasCachedCanBuildEntry(getX(), getY(), eBuild, ePlayer, entry) )
+@@ -3448,14 +3479,14 @@ int CvPlot::getBuildTime(BuildTypes eBuild) const
+ 
+ 	if (isAsPeak())
+ 	{
+-		iTime *= std::max(0, (GC.getDefineINT("PEAK_BUILD_TIME_MODIFIER") + 100));
++		iTime *= std::max(0, (GC.getPEAK_BUILD_TIME_MODIFIER() + 100));
+ 		iTime /= 100;
+ 	}
+ 
+ 	if (kBuild.getRoute() != NO_ROUTE)
+ 	{
+ 		const RouteTypes eCurrentRoute = getRouteType();
+-		if (eCurrentRoute != NO_ROUTE && GC.getDefineINT("ROUTES_UPGRADE") > 0)
++		if (eCurrentRoute != NO_ROUTE && GC.getROUTES_UPGRADE() > 0)
+ 		{
+ 			for (int iI = 0; iI < GC.getNumBuildInfos(); iI++)
+ 			{
+@@ -8186,12 +8217,12 @@ int CvPlot::calculateYield(YieldTypes eYield, bool bDisplay) const
+ 
+ 		if (GET_PLAYER(ePlayer).getExtraYieldThreshold(eYield) > 0 && iYield >= GET_PLAYER(ePlayer).getExtraYieldThreshold(eYield))
+ 		{
+-			iYield += GC.getDefineINT("EXTRA_YIELD");
++			iYield += GC.getEXTRA_YIELD();
+ 		}
+ 
+ 		if (GET_PLAYER(ePlayer).getLessYieldThreshold(eYield) > 0 && iYield >= GET_PLAYER(ePlayer).getLessYieldThreshold(eYield))
+ 		{
+-			iYield -= GC.getDefineINT("EXTRA_YIELD");
++			iYield -= GC.getEXTRA_YIELD();
+ 		}
+ 
+ 		if (GET_PLAYER(ePlayer).isGoldenAge() && iYield >= GC.getYieldInfo(eYield).getGoldenAgeYieldThreshold())
+@@ -11887,7 +11918,7 @@ int CvPlot::calculateMaxYield(YieldTypes eYield) const
+ 	}
+ 	if (iExtraYieldThreshold > 0 && iMaxYield > iExtraYieldThreshold)
+ 	{
+-		iMaxYield += GC.getDefineINT("EXTRA_YIELD");
++		iMaxYield += GC.getEXTRA_YIELD();
+ 	}
+ 
+ 	return iMaxYield;
+diff --git a/Sources/CvPythonEnumLoader.cpp b/Sources/CvPythonEnumLoader.cpp
+index 4ceb38935..089b43f94 100644
+--- a/Sources/CvPythonEnumLoader.cpp
++++ b/Sources/CvPythonEnumLoader.cpp
+@@ -1047,6 +1047,7 @@ void CvPythonEnumLoader::CyEnumsPythonInterface()
+ 		.value("AUTOMATE_PROMOTIONS", AUTOMATE_PROMOTIONS)
+ 		.value("AUTOMATE_CANCEL_PROMOTIONS", AUTOMATE_CANCEL_PROMOTIONS)
+ 		.value("AUTOMATE_SHADOW", AUTOMATE_SHADOW)
++		.value("AUTOMATE_PERFORM", AUTOMATE_PERFORM) // Horizons round 6
+ 
+ 		.value("NUM_AUTOMATE_TYPES", NUM_AUTOMATE_TYPES)
+ 	;
+diff --git a/Sources/CvTeam.cpp b/Sources/CvTeam.cpp
+index 77846d516..d68143d77 100644
+--- a/Sources/CvTeam.cpp
++++ b/Sources/CvTeam.cpp
+@@ -4780,13 +4780,16 @@ int CvTeam::changeResearchProgressPercent(TechTypes eIndex, int iPercent, Player
+ 
+ 	if (0 != iPercent && !isHasTech(eIndex))
+ 	{
++		// Horizons round 5 (2026-11): cost x percent in 64 bits.  The 32-bit product wrapped for the 6,000,000
++		// capstone tech (180 million beakers at Normal speed) and an event could then take research away.
++		const int iShare = (int)(((int64_t)getResearchCost(eIndex) * iPercent) / 100);
+ 		if (iPercent > 0)
+ 		{
+-			iBeakers = std::min(getResearchLeft(eIndex), (getResearchCost(eIndex) * iPercent) / 100);
++			iBeakers = std::min(getResearchLeft(eIndex), iShare);
+ 		}
+ 		else
+ 		{
+-			iBeakers = std::max(getResearchLeft(eIndex) - getResearchCost(eIndex), (getResearchCost(eIndex) * iPercent) / 100);
++			iBeakers = std::max(getResearchLeft(eIndex) - getResearchCost(eIndex), iShare);
+ 		}
+ 		changeResearchProgress(eIndex, iBeakers, ePlayer);
+ 	}
+diff --git a/Sources/CvUnit.cpp b/Sources/CvUnit.cpp
+index 6ac72d23a..83aa32d97 100644
+--- a/Sources/CvUnit.cpp
++++ b/Sources/CvUnit.cpp
+@@ -6643,6 +6643,16 @@ bool CvUnit::canAutomate(AutomateTypes eAutomate) const
+ 			return false;
+ 		}
+ 		break;
++	case AUTOMATE_PERFORM:
++	{
++		// Horizons round 6 (2026-11): the travelling players of the Horizons pack (an <Action> with MISSION_HZ_PERFORM)
++		const int iPerform = GC.getInfoTypeForString("MISSION_HZ_PERFORM", true);
++		if (iPerform < 0 || m_pUnitInfo->getActionOutcomeListByMission((MissionTypes)iPerform) == NULL)
++		{
++			return false;
++		}
++		break;
++	}
+ /************************************************************************************************/
+ /* Afforess	                     END                                                            */
+ /************************************************************************************************/
+@@ -13859,7 +13869,7 @@ int CvUnit::fortifyModifier() const
+ 	{
+ 		return 0;
+ 	}
+-	return range(getFortifyTurns(), 0, GC.getDefineINT("MAX_FORTIFY_TURNS")) * GC.getFORTIFY_MODIFIER_PER_TURN();
++	return range(getFortifyTurns(), 0, GC.getMAX_FORTIFY_TURNS()) * GC.getFORTIFY_MODIFIER_PER_TURN();
+ }
+ 
+ 
+@@ -16374,7 +16384,7 @@ int CvUnit::getFortifyTurns() const
+ 
+ void CvUnit::setFortifyTurns(int iNewValue)
+ {
+-	const int iMaxFortify = GC.getDefineINT("MAX_FORTIFY_TURNS");
++	const int iMaxFortify = GC.getMAX_FORTIFY_TURNS();
+ 
+ 	iNewValue = range(iNewValue, 0, iMaxFortify);
+ 
+@@ -24915,8 +24925,8 @@ void CvUnit::getDefenderCombatValues(const CvUnit& kDefender, const CvPlot* pPlo
+ 	int iAttackerArmor = (100 - iModifiedAttackerArmor);
+ 	// UncutDragon
+ /* original code
+-	iOurDamage = std::max(1, ((GC.getDefineINT("COMBAT_DAMAGE") * (iTheirFirepower + iStrengthFactor)) / (iOurFirepower + iStrengthFactor)));
+-	iTheirDamage = std::max(1, ((GC.getDefineINT("COMBAT_DAMAGE") * (iOurFirepower + iStrengthFactor)) / (iTheirFirepower + iStrengthFactor)));
++	iOurDamage = std::max(1, ((GC.getCOMBAT_DAMAGE() * (iTheirFirepower + iStrengthFactor)) / (iOurFirepower + iStrengthFactor)));
++	iTheirDamage = std::max(1, ((GC.getCOMBAT_DAMAGE() * (iOurFirepower + iStrengthFactor)) / (iTheirFirepower + iStrengthFactor)));
+ */	// modified by both UncutDragon and TB
+ 	int iDefendDamageModifierTotal = kDefender.damageModifierTotal();
+ 	int iAttackDamageModifierTotal = damageModifierTotal();
+diff --git a/Sources/CvUnitAI.cpp b/Sources/CvUnitAI.cpp
+index 2522256c4..e8f2ded52 100644
+--- a/Sources/CvUnitAI.cpp
++++ b/Sources/CvUnitAI.cpp
+@@ -404,6 +404,11 @@ bool CvUnitAI::AI_update()
+ 			}
+ 			break;
+ 		}
++		case AUTOMATE_PERFORM:
++		{
++			AI_performAutomated(); // Horizons round 6
++			break;
++		}
+ 		default: FErrorMsg("error");
+ 		}
+ 		// if no longer automated, then we want to bail
+@@ -14703,6 +14708,234 @@ bool CvUnitAI::AI_outcomeMission()
+ }
+ 
+ 
++// Horizons round 6 (2026-11): "Automate Tour" for the travelling players of the Horizons pack (AUTOMATE_PERFORM).
++namespace
++{
++	struct HzTourCandidate
++	{
++		int iEstimate;			// value / (1 + plot distance in turns of straight movement): order of examination
++		int iValue;				// worth of a show there
++		int iOrder;				// order of discovery: a deterministic tie-break
++		const CvCity* pCity;
++	};
++
++	bool hzTourBefore(const HzTourCandidate& a, const HzTourCandidate& b)
++	{
++		if (a.iEstimate != b.iEstimate)
++		{
++			return a.iEstimate > b.iEstimate;
++		}
++		return a.iOrder < b.iOrder;
++	}
++
++	bool hzTourScoreBefore(const std::pair<int, CvPlot*>& a, const std::pair<int, CvPlot*>& b)
++	{
++		return a.first < b.first;	// stable sort: equal scores keep the order in which the cities were examined
++	}
++
++	// Perform when the group stands on the target, otherwise set off for it (the whole way in one order; the order is
++	// dropped by the engine when danger blocks the way, and the group then chooses again).
++	bool hzTourGo(CvSelectionGroup* pGroup, CvPlot* pHere, CvPlot* pTarget, MissionTypes eMission, int iFlags)
++	{
++		if (pHere == pTarget)
++		{
++			return pGroup->pushMissionInternal(eMission);
++		}
++		if (!pGroup->generatePath(pHere, pTarget, iFlags, false, NULL, 40))
++		{
++			return false;
++		}
++		return pGroup->pushMissionInternal(MISSION_MOVE_TO, pTarget->getX(), pTarget->getY(), iFlags, false, false, MISSIONAI_GREAT_WORK, pTarget);
++	}
++}
++
++// The group looks for the city where its troupe's Perform action (MISSION_HZ_PERFORM) is worth most, travels there and
++// performs.  Whether a show is possible in a city is decided by the action's own rules (its Python isPossible: one show
++// per city at a time, no city in disorder or under occupation, no NPC city, no city of a civilization at war with us).
++// Own cities come first; a foreign city counts when its ruler can still be won over (the attitude bonus of a show
++// abroad), and for its ticket money only at a low value.  A target, once chosen, is kept while a show there is still
++// possible; no two automated troupe groups head for the same city.  A group of several troupes stays together and
++// stages one show per city; units without the action (an escort) travel along.  When no city can host a show the group
++// waits in a city.  Every decision is written to HorizonsTour.log (only when the game's logging is switched on).
++void CvUnitAI::AI_performAutomated()
++{
++	PROFILE_FUNC();
++
++	const MissionTypes eMission = (MissionTypes)GC.getInfoTypeForString("MISSION_HZ_PERFORM", true);
++	CvUnit* pTroupe = NULL;
++	const CvOutcomeList* pOutcomes = NULL;
++	if (eMission > NO_MISSION)
++	{
++		foreach_(CvUnit* pLoopUnit, getGroup()->units())
++		{
++			pOutcomes = pLoopUnit->getUnitInfo().getActionOutcomeListByMission(eMission);
++			if (pOutcomes != NULL)
++			{
++				pTroupe = pLoopUnit;
++				break;
++			}
++		}
++	}
++	if (pTroupe == NULL)
++	{
++		// no troupe left in the group (or the Horizons pack was removed): hand the group back to the player
++		getGroup()->setAutomateType(NO_AUTOMATE);
++		return;
++	}
++
++	const PlayerTypes eOwner = getOwner();
++	const CvPlayerAI& kOwner = GET_PLAYER(eOwner);
++	const TeamTypes eTeam = getTeam();
++	const CvTeam& kTeam = GET_TEAM(eTeam);
++	CvSelectionGroup* pGroup = getGroup();
++	CvPlot* pHere = plot();
++	const int iTurn = GC.getGame().getGameTurn();
++	const int iFlags = MOVE_NO_ENEMY_TERRITORY | MOVE_WITH_CAUTION | MOVE_AVOID_ENEMY_UNITS;
++
++	// 0. a target chosen on an earlier turn is kept while a show there is still possible and the way is open
++	CvPlot* pKept = (pGroup->AI_getMissionAIType() == MISSIONAI_GREAT_WORK) ? pGroup->AI_getMissionAIPlot() : NULL;
++	pGroup->AI_setMissionAI(NO_MISSIONAI, NULL, NULL);
++	if (pKept != NULL && pKept->getPlotCity() != NULL && pOutcomes->isPossibleInPlot(*pTroupe, *pKept))
++	{
++		if (hzTourGo(pGroup, pHere, pKept, eMission, iFlags))
++		{
++			logging::logMsg("HorizonsTour.log", "turn %d, unit %d at (%d,%d): keeps its target (%d,%d) - %s",
++				iTurn, getID(), getX(), getY(), pKept->getX(), pKept->getY(), pHere == pKept ? "performs" : "travels on");
++			return;
++		}
++		logging::logMsg("HorizonsTour.log", "turn %d, unit %d at (%d,%d): no way to its target (%d,%d) - chooses again",
++			iTurn, getID(), getX(), getY(), pKept->getX(), pKept->getY());
++	}
++
++	// cities other automated troupe groups of ours are heading for
++	std::vector<const CvPlot*> aTaken;
++	foreach_(const CvSelectionGroup* pLoopGroup, kOwner.groups())
++	{
++		if (pLoopGroup != pGroup && pLoopGroup->getAutomateType() == AUTOMATE_PERFORM
++		&& pLoopGroup->AI_getMissionAIType() == MISSIONAI_GREAT_WORK && pLoopGroup->AI_getMissionAIPlot() != NULL)
++		{
++			aTaken.push_back(pLoopGroup->AI_getMissionAIPlot());
++		}
++	}
++
++	const int iMoves = std::max(1, pTroupe->maxMoves() / GC.getMOVE_DENOMINATOR());
++	const SpecialistTypes eArtist = (SpecialistTypes)GC.getInfoTypeForString("SPECIALIST_ARTIST", true);
++	const SpecialistTypes eCelebrity = (SpecialistTypes)GC.getInfoTypeForString("SPECIALIST_CELEBRITY", true);
++
++	// 1. candidate cities with a first guess of their worth (cheap tests only; the show's own rules come in step 2)
++	std::vector<HzTourCandidate> aCandidates;
++	for (int iPlayer = 0; iPlayer < MAX_PC_PLAYERS; iPlayer++)
++	{
++		const CvPlayerAI& kHost = GET_PLAYER((PlayerTypes)iPlayer);
++		if (!kHost.isAlive() || kHost.isNPC())
++		{
++			continue;
++		}
++		const bool bHome = (iPlayer == eOwner);
++		int iForeignValue = 0;
++		if (!bHome)
++		{
++			if (!kTeam.isHasMet(kHost.getTeam()) || kTeam.isAtWar(kHost.getTeam()))
++			{
++				continue;
++			}
++			// a show abroad wins the host's goodwill up to +1 (the troupes' own cap) and always brings ticket money
++			iForeignValue = (kHost.AI_getAttitudeExtra(eOwner) < 1) ? 140 : 40;
++		}
++		foreach_(const CvCity* pCity, kHost.cities())
++		{
++			if (pCity->getHappinessTimer() > 0 || pCity->isDisorder())
++			{
++				continue; // already celebrating, or cannot host a show
++			}
++			if (!bHome && !pCity->isRevealed(eTeam, false))
++			{
++				continue;
++			}
++			const CvPlot* pCityPlot = pCity->plot();
++			if (std::find(aTaken.begin(), aTaken.end(), pCityPlot) != aTaken.end())
++			{
++				continue; // another of our troupes is already on its way there
++			}
++			int iValue = iForeignValue;
++			if (bHome)
++			{
++				int iResidents = 0;
++				if (eArtist > NO_SPECIALIST)
++				{
++					iResidents += pCity->getAddedFreeSpecialistCount(eArtist);
++				}
++				if (eCelebrity > NO_SPECIALIST)
++				{
++					iResidents += pCity->getAddedFreeSpecialistCount(eCelebrity);
++				}
++				iValue = 100;
++				iValue += 20 * std::max(0, 3 - iResidents);							// spread the resident players
++				if (pCity->angryPopulation() > 0)
++				{
++					iValue += 50;													// the festival helps an unhappy city most
++				}
++				iValue += 10 * std::max(0, 4 - (int)pCity->getCultureLevel());		// a young city lights up
++			}
++			HzTourCandidate kCandidate;
++			kCandidate.iValue = iValue;
++			kCandidate.iEstimate = iValue * 100 / (1 + plotDistance(pHere->getX(), pHere->getY(), pCity->getX(), pCity->getY()) / iMoves);
++			kCandidate.iOrder = (int)aCandidates.size();
++			kCandidate.pCity = pCity;
++			aCandidates.push_back(kCandidate);
++		}
++	}
++	std::sort(aCandidates.begin(), aCandidates.end(), hzTourBefore);
++
++	// 2. the most promising cities: is a show possible there (the action's own rules), and how many turns away is it?
++	std::vector<std::pair<int, CvPlot*> > aReached;	// (-score, plot): sorted, the best first
++	int iAsked = 0;
++	int iPossible = 0;
++	for (std::vector<HzTourCandidate>::const_iterator it = aCandidates.begin(); it != aCandidates.end() && iAsked < 24 && (int)aReached.size() < 8; ++it)
++	{
++		CvPlot* pCityPlot = it->pCity->plot();
++		iAsked++;
++		if (!pOutcomes->isPossibleInPlot(*pTroupe, *pCityPlot))
++		{
++			continue;
++		}
++		iPossible++;
++		int iTurns = 0;
++		if (pCityPlot != pHere && !pGroup->generatePath(pHere, pCityPlot, iFlags, false, &iTurns, 40))
++		{
++			logging::logMsg("HorizonsTour.log", "turn %d, unit %d at (%d,%d):   no way to (%d,%d) [worth %d]",
++				iTurn, getID(), getX(), getY(), pCityPlot->getX(), pCityPlot->getY(), it->iValue);
++			continue;
++		}
++		aReached.push_back(std::make_pair(-(it->iValue * 100 / (1 + iTurns)), pCityPlot));
++	}
++	std::stable_sort(aReached.begin(), aReached.end(), hzTourScoreBefore);
++
++	// 3. perform here or set off for the best city that can still be reached
++	for (std::vector<std::pair<int, CvPlot*> >::const_iterator it = aReached.begin(); it != aReached.end(); ++it)
++	{
++		if (hzTourGo(pGroup, pHere, it->second, eMission, iFlags))
++		{
++			logging::logMsg("HorizonsTour.log", "turn %d, unit %d at (%d,%d): %d candidates, %d asked, %d possible, %d reachable; %s (%d,%d), score %d",
++				iTurn, getID(), getX(), getY(), (int)aCandidates.size(), iAsked, iPossible, (int)aReached.size(),
++				pHere == it->second ? "performs at" : "sets off for", it->second->getX(), it->second->getY(), -it->first);
++			return;
++		}
++	}
++
++	// 4. nothing to do now: wait in one of our cities until a show becomes possible again
++	logging::logMsg("HorizonsTour.log", "turn %d, unit %d at (%d,%d): %d candidates, %d asked, %d possible, %d reachable; waits",
++		iTurn, getID(), getX(), getY(), (int)aCandidates.size(), iAsked, iPossible, (int)aReached.size());
++	if (pHere->getPlotCity() == NULL || pHere->getOwner() != eOwner)
++	{
++		if (AI_retreatToCity())
++		{
++			return;
++		}
++	}
++	pGroup->pushMission(MISSION_SKIP);
++}
++
+ // Returns true if a mission was pushed...
+ bool CvUnitAI::AI_switchHurry()
+ {
+@@ -26962,14 +27195,42 @@ bool CvUnitAI::AI_returnToBorders()
+ 	const CvPlot* pBestPlot = NULL;
+ 	CvReachablePlotSet plotSet(getGroup(), 0, MAX_INT);
+ 
++	// Horizons performance patch, round 4 (2026-11) - changes behaviour slightly, see engine\apply_perf_patches4.py.
++	// The old loop ran a path search to every plot of ours in this area (thousands for a big empire, about a second
++	// per unit per turn).  Now: our plots nearest first (ties by plot number, so the order is the same on every
++	// machine), path searches in that order until six have succeeded and one destination has been accepted, at
++	// most sixty in all; among those the old rule decides (fewest turns, end-of-turn plot not exposed to danger).
++	std::vector< std::pair<int, int> > candidates; // (step distance from here, plot number)
++
+ 	for (CvReachablePlotSet::const_iterator itr = plotSet.begin(); itr != plotSet.end(); ++itr)
+ 	{
+ 		const CvPlot* plotX = itr.plot();
+ 		if (plotX->area() == area()
+ 		&& plotX->getOwner() == getOwner()
+-		&& !plotX->isVisibleEnemyUnit(this)
+-		&& generatePath(plotX, 0, true, &iPathTurns))
++		&& !plotX->isVisibleEnemyUnit(this))
++		{
++			candidates.push_back(std::make_pair(
++				stepDistance(getX(), getY(), plotX->getX(), plotX->getY()),
++				GC.getMap().plotNum(plotX->getX(), plotX->getY())));
++		}
++	}
++	std::sort(candidates.begin(), candidates.end());
++
++	const int iMaxPathsFound = 6;
++	const int iMaxPathsTried = 60;
++	int iPathsFound = 0;
++
++	for (int iI = 0; iI < (int)candidates.size() && iI < iMaxPathsTried; iI++)
++	{
++		if (iPathsFound >= iMaxPathsFound && pBestPlot != NULL)
++		{
++			break;
++		}
++		const CvPlot* plotX = GC.getMap().plotByIndex(candidates[iI].second);
++
++		if (plotX != NULL && generatePath(plotX, 0, true, &iPathTurns))
+ 		{
++			iPathsFound++;
+ 			const int iValue = 1000 / (iPathTurns + 1);
+ 
+ 			if (iValue > iBestValue)
+diff --git a/Sources/CvUnitAI.h b/Sources/CvUnitAI.h
+index d796ac16e..1202eab48 100644
+--- a/Sources/CvUnitAI.h
++++ b/Sources/CvUnitAI.h
+@@ -400,6 +400,7 @@ public:
+ 	bool AI_airBombCities();
+ 	bool AI_moveToTarget(const CvUnit* pTarget);
+ 	void AI_shadowMove();
++	void AI_performAutomated(); // Horizons round 6: AUTOMATE_PERFORM
+ 	bool AI_protectTarget(const CvUnit* pTarget);
+ 	bool AI_joinMilitaryCity(bool bNaval = false);
+ 	bool AI_isPlotWellDefended(const CvPlot* pPlot, bool bIncludeAdjacent, int iOddsOfDefeat) const;
+diff --git a/Sources/CvXMLLoadUtilitySet.cpp b/Sources/CvXMLLoadUtilitySet.cpp
+index 281e90284..2b9a6589f 100644
+--- a/Sources/CvXMLLoadUtilitySet.cpp
++++ b/Sources/CvXMLLoadUtilitySet.cpp
+@@ -546,6 +546,13 @@ bool CvXMLLoadUtility::SetGlobalTypes()
+ 		SetGlobalStringArray(&GC.getDiplomacyPowerTypes(), L"/Civ4Types/DiplomacyPowerTypes/DiplomacyPowerType", &iEnumVal, true);
+ 		iEnumVal = NUM_AUTOMATE_TYPES;
+ 		SetGlobalStringArray(&GC.getAutomateTypes(), L"/Civ4Types/AutomateTypes/AutomateType", &iEnumVal, true);
++		// Horizons round 6 (2026-11): the last automation type is not listed in the core GlobalTypes.xml; register its
++		// name here so that the module AutomateInfo (Modules\Horizons) can refer to it.
++		if (GC.getInfoTypeForString("AUTOMATE_PERFORM", true) < 0)
++		{
++			GC.setInfoTypeFromString("AUTOMATE_PERFORM", AUTOMATE_PERFORM);
++			GC.getAutomateTypes()[AUTOMATE_PERFORM] = "AUTOMATE_PERFORM";
++		}
+ 		iEnumVal = NUM_DIRECTION_TYPES;
+ 		SetGlobalStringArray(&GC.getDirectionTypes(), L"/Civ4Types/DirectionTypes/DirectionType", &iEnumVal, true);
+ 		SetGlobalStringArray(&GC.getFootstepAudioTypes(), L"/Civ4Types/FootstepAudioTypes/FootstepAudioType", &GC.getNumFootstepAudioTypes());
+diff --git a/Sources/CyCity.cpp b/Sources/CyCity.cpp
+index 896e97d42..57f38dc67 100644
+--- a/Sources/CyCity.cpp
++++ b/Sources/CyCity.cpp
+@@ -594,7 +594,8 @@ void CyCity::changePopulation(int iChange)
+ 	m_pCity->changePopulation(iChange);
+ }
+ 
+-int CyCity::getRealPopulation() const
++// Horizons round 5 (2026-11): the value is 64-bit in CvCity and passes two billion at about 300 citizens.
++int64_t CyCity::getRealPopulation() const
+ {
+ 	return m_pCity->getRealPopulation();
+ }
+diff --git a/Sources/CyCity.h b/Sources/CyCity.h
+index c7f2953e4..c87880958 100644
+--- a/Sources/CyCity.h
++++ b/Sources/CyCity.h
+@@ -156,7 +156,7 @@ public:
+ 	int getPopulation() const;
+ 	void setPopulation(int iNewValue);
+ 	void changePopulation(int iChange);
+-	int getRealPopulation() const;
++	int64_t getRealPopulation() const; // Horizons round 5: was int, wrapped negative from about 300 citizens
+ 
+ 	int getHighestPopulation() const;
+ 	void setHighestPopulation(int iNewValue);
+diff --git a/Sources/CyEnumsInterface.cpp b/Sources/CyEnumsInterface.cpp
+index 1e9926ed1..d945eac5c 100644
+--- a/Sources/CyEnumsInterface.cpp
++++ b/Sources/CyEnumsInterface.cpp
+@@ -1046,6 +1046,7 @@ void CyEnumsPythonInterface()
+ 		.value("AUTOMATE_PROMOTIONS", AUTOMATE_PROMOTIONS)
+ 		.value("AUTOMATE_CANCEL_PROMOTIONS", AUTOMATE_CANCEL_PROMOTIONS)
+ 		.value("AUTOMATE_SHADOW", AUTOMATE_SHADOW)
++		.value("AUTOMATE_PERFORM", AUTOMATE_PERFORM) // Horizons round 6
+ 
+ 		.value("NUM_AUTOMATE_TYPES", NUM_AUTOMATE_TYPES)
+ 	;
+diff --git a/Sources/GlobalDefines.h b/Sources/GlobalDefines.h
+index d57825513..356600a23 100644
+--- a/Sources/GlobalDefines.h
++++ b/Sources/GlobalDefines.h
+@@ -261,6 +261,18 @@
+ 	DO(int, HISTORICAL_ACCURATE_ERA_RANGE_TRANSCENDENT_END) \
+ 	DO(int, HISTORICAL_ACCURATE_ERA_RANGE_FUTURE_START) \
+ 	DO(int, HISTORICAL_ACCURATE_ERA_RANGE_FUTURE_END) \
++	DO(int, UPKEEP_POPULATION_OFFSET) /* Horizons performance patch: these three were string lookups in hot loops */ \
++	DO(int, UPKEEP_CITY_OFFSET) \
++	DO(int, ROUTES_UPGRADE) \
++	DO(int, BASE_CITY_GROWTH_THRESHOLD) /* Horizons performance patch, round 2: more string lookups in hot paths */ \
++	DO(int, CITY_GROWTH_MULTIPLIER) \
++	DO(int, GOlDEN_AGE_PERCENT_LESS_FOOD_FOR_GROWTH) \
++	DO(int, SAFE_PROFIT_MARGIN_BASE_PERCENT) \
++	DO(int, INITIAL_FREE_OUTSIDE_UNITS) \
++	DO(int, INITIAL_OUTSIDE_UNIT_GOLD_PERCENT) \
++	DO(int, EXTRA_YIELD) \
++	DO(int, PEAK_BUILD_TIME_MODIFIER) \
++	DO(int, BASE_RESEARCH_RATE) \
+ 	DO_FOR_EACH_EXPOSED_INT_GLOBAL_DEFINE(DO)
+ 
+ #define DO_FOR_EACH_BOOL_GLOBAL_DEFINE(DO) \

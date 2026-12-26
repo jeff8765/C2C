@@ -1,0 +1,25 @@
+﻿    | mod root: C:/Users/jeffr/AppData/Local/Temp/claude/7acef40f1dccca9d/b9025dca-9203-468d-bbb2-3606a3ab452b/scratchpad/kp
+    | Assets/Python/EntryPoints/CvRandomEventInterface.py: patched (existing backup kept)
+    | Assets/Config/init.xml: patched (backup init.xml.pre-horizons.bak created)
+PASS  KP apply exit 0
+    CvRandomEventInterface.py block order: crescendo, firmament, grandeur, worldwright, tapestry, atlas
+PASS  the wrapper stands after grandeur (LG) and before tapestry (TX) / atlas (AY)
+PASS  init.xml: the events line right after WoodlandCycle (CRLF anchor kept)
+PASS  KP check: applied
+PASS  tools\apply_core_patch_da.py check after KP: exit 0, nothing pending
+PASS  staging\BA\_work\apply_core_patch_ba.py check after KP: exit 0, nothing pending
+PASS  staging\LG\_work\apply_core_patch_lg.py check after KP: exit 0, nothing pending
+PASS  staging\TX\_work\apply_core_patch_tx.py check after KP: exit 0, nothing pending
+PASS  staging\AY\_work\apply_core_patch_ay.py check after KP: exit 0, nothing pending
+PASS  KP revert: both files byte-identical to the start, no new backup left
+== JK then KP, revert JK first
+PASS  init.xml order: JK block, then KP block
+PASS  after JK revert: = the KP-only state
+PASS  after KP revert: = the start
+== KP then JK, revert KP first
+PASS  KP check with JK in: applied
+PASS  JK check with KP in: applied
+PASS  after KP revert: JK still applied
+PASS  after JK revert: = the start
+
+ALL PASS
