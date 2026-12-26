@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons round 12, Act III (batch JK): the History screen's main-interface button (HzHistory._buttonArt looks it up;
+     without this define the button falls back to the Writing technology's icon). Picture: art\icons_r12_jk.py hz_history_button. -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\XML\Schema\Caveman2Cosmos.xsd">
+	<InterfaceArtInfos>
+		<InterfaceArtInfo>
+			<Type>INTERFACE_HZ_HISTORY_BUTTON</Type>
+			<Path>Art/Interface/Buttons/Horizons/hz_history_button.dds</Path>
+		</InterfaceArtInfo>
+	</InterfaceArtInfos>
+</Civ4ArtDefines>

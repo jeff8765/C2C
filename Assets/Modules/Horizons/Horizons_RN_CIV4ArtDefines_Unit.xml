@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, batch RN: unit art defines. Every model, animation and shadow is an existing one; new are the Type, the Button and fScale (a re-scale of the donor) -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- Gaditan Hippos: clone of ART_DEF_UNIT_WORKBOAT_CLASSIC (model Art/Units/ships/workboat_classic/ee2_papyrusboat.nif), fScale 0.19 x 0.90 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_GADITAN_HIPPOS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_gaditan_hippos.dds</Button>
+			<fScale>0.171</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/ships/workboat_classic/ee2_papyrusboat.nif</NIF>
+			<KFM>Art/Units/ships/workboat_classic/ee2_papyrusboat.kfm</KFM>
+			<SHADERNIF>Art/Units/ships/workboat_classic/ee2_papyrusboat.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/WorkboatShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<TrailDefinition>
+				<Texture>Art/Shared/water_ship_wake.dds</Texture>
+				<fWidth>1</fWidth>
+				<fLength>180.0</fLength>
+				<fTaper>1</fTaper>
+				<fFadeStartTime>.2</fFadeStartTime>
+				<fFadeFalloff>0.35</fFadeFalloff>
+			</TrailDefinition>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>.3</fBankRate>
+			<fExchangeAngle>25.0</fExchangeAngle>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_OCEAN1</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_OCEAN1</AudioRunTypeEnd>
+			</AudioRunSounds>
+			<SelectionSound>AS3D_UN_WRK_BOAT_ANC_FORT</SelectionSound>
+			<ActionSound>AS3D_UN_WRK_BOAT_ANC_FORT</ActionSound>
+		</UnitArtInfo>
+		<!-- Steam Trawler: clone of ART_DEF_UNIT_WORKBOAT_MODERN (model Art/Units/Workboat_Modern/Workboat_Modern.nif), fScale 0.28 x 1.05 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_STEAM_TRAWLER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_steam_trawler.dds</Button>
+			<fScale>0.294</fScale>
+			<fInterfaceScale>0.9</fInterfaceScale>
+			<NIF>Art/Units/Workboat_Modern/Workboat_Modern.nif</NIF>
+			<KFM>Art/Units/Workboat_Modern/Workboat_Modern.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/WorkboatShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<TrailDefinition>
+				<Texture>Art/Shared/water_ship_wake.dds</Texture>
+				<fWidth>1</fWidth>
+				<fLength>180.0</fLength>
+				<fTaper>1</fTaper>
+				<fFadeStartTime>.2</fFadeStartTime>
+				<fFadeFalloff>0.35</fFadeFalloff>
+			</TrailDefinition>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>.3</fBankRate>
+			<fExchangeAngle>25.0</fExchangeAngle>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_TRANSPORT</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_TRANSPORT</AudioRunTypeEnd>
+			</AudioRunSounds>
+			<SelectionSound>AS3D_UN_WRK_BOAT_MOD_FORT</SelectionSound>
+			<ActionSound>AS3D_UN_WRK_BOAT_MOD_FORT</ActionSound>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons module, batch GX (round 10 "Strata", decision 24 item 9): the live BUILD_LISTENING_NODE (Pepper2000,
+     P2K_CIV4BuildInfos.xml 1540) had no builder. Given to the three space workers that carry BUILD_HZ_HABITAT_OUTPOST.
+     Each entry re-declares the unit with nothing but Builds (CvUnitInfo::copyNonDefaults unites the lists, as
+     batches OT, WI, BR do); FormationType restated on purpose (memory c2c-merge-entry-losses). Needs rebuilt8: under
+     rebuilt7g the node is a primary and the build would replace a habitat. -->
+<Civ4UnitInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4UnitSchema.xml">
+	<UnitInfos>
+		<UnitInfo>
+			<Type>UNIT_SOLARSAIL_WORKER</Type>
+			<Builds>
+				<BuildType>BUILD_LISTENING_NODE</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_MAGSAIL_WORKER</Type>
+			<Builds>
+				<BuildType>BUILD_LISTENING_NODE</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_NANOWORKER</Type>
+			<Builds>
+				<BuildType>BUILD_LISTENING_NODE</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+	</UnitInfos>
+</Civ4UnitInfos>

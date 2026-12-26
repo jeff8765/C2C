@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!-- Horizons module, batch QP: the two outcomes of MISSION_HZ_PERFORM. The territory flags are read by CvOutcome::isPossible (CvOutcome.cpp:415-454): HOME only in friendly territory (own team or a vassal), TOUR in friendly or neutral territory, never at war, never in NPC territory (bBarbarianTerritory defaults to 0). The Python of each troupe splits own city / other owner. -->
+<Civ4OutcomeInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4GameInfoSchema.xml">
+	<OutcomeInfos>
+		<OutcomeInfo>
+			<Type>OUTCOME_HZ_PERFORM_HOME</Type>
+			<Description>TXT_KEY_OUTCOME_HZ_PERFORM_HOME</Description>
+			<Message>TXT_KEY_OUTCOME_HZ_PERFORM_HOME_MESSAGE</Message>
+			<bFriendlyTerritory>1</bFriendlyTerritory>
+			<bNeutralTerritory>0</bNeutralTerritory>
+			<bHostileTerritory>0</bHostileTerritory>
+			<bCity>1</bCity>
+		</OutcomeInfo>
+		<OutcomeInfo>
+			<Type>OUTCOME_HZ_PERFORM_TOUR</Type>
+			<Description>TXT_KEY_OUTCOME_HZ_PERFORM_TOUR</Description>
+			<Message>TXT_KEY_OUTCOME_HZ_PERFORM_TOUR_MESSAGE</Message>
+			<bFriendlyTerritory>1</bFriendlyTerritory>
+			<bNeutralTerritory>1</bNeutralTerritory>
+			<bHostileTerritory>0</bHostileTerritory>
+			<bCity>1</bCity>
+		</OutcomeInfo>
+	</OutcomeInfos>
+</Civ4OutcomeInfos>

@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, round 11, batch UE: unit art defines. Every model, animation and shadow is a live one; new are the Type, the Button and fScale (a re-scale of the donor) -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- Nanomedic Team: clone of ART_DEF_UNIT_MEDICAL_LAB_TECH (model Art/Units/medical_lab_technician/ModernScientist_FX.nif), fScale 0.44 x 1.00 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_NANOMEDIC_TEAM</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_nanomedic_team.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/medical_lab_technician/ModernScientist_FX.nif</NIF>
+			<KFM>Art/Units/greatpeople/modernscientist/ModernScientist.kfm</KFM>
+			<SHADERNIF>Art/Units/medical_lab_technician/ModernScientist_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Coilgun Battery: clone of ART_DEF_UNIT_LEVITATION_ARTILLERY (model Art/Units/scifi/levitation_artillery/levart.nif), fScale 0.40 x 1.10 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_COILGUN_BATTERY</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_coilgun_battery.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/scifi/levitation_artillery/levart.nif</NIF>
+			<KFM>Art/Units/MobileArtillery/MobileArtillery.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/MechInfantryShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>.8</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.12</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_TANK</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_TANK</AudioRunTypeEnd>
+			</AudioRunSounds>
+		</UnitArtInfo>
+		<!-- Free-Electron Laser Battery: clone of ART_DEF_UNIT_LEVITATION_ARTILLERY (model Art/Units/scifi/levitation_artillery/levart.nif), fScale 0.40 x 1.25 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_FREE_ELECTRON_LASER_BATTERY</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_free_electron_laser_battery.dds</Button>
+			<fScale>0.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/scifi/levitation_artillery/levart.nif</NIF>
+			<KFM>Art/Units/MobileArtillery/MobileArtillery.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/MechInfantryShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>.8</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.12</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_TANK</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_TANK</AudioRunTypeEnd>
+			</AudioRunSounds>
+		</UnitArtInfo>
+		<!-- Laser Point-Defence Battery: clone of ART_DEF_UNIT_EMP_SAM_INFANTRY (model Art/Units/scifi/space_sam/SAMInfantry_FX.nif), fScale 0.44 x 1.10 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_LASER_POINT_DEFENCE</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_laser_point_defence.dds</Button>
+			<fScale>0.484</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/scifi/space_sam/SAMInfantry_FX.nif</NIF>
+			<KFM>Art/Units/SAMInfantry/SAMInfantry.kfm</KFM>
+			<SHADERNIF>Art/Units/scifi/space_sam/SAMInfantry_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Assault Drone Swarm: clone of ART_DEF_UNIT_DROID_HELICOPTER (model Art/units/DroidCopter/AHK.nif), fScale 0.30 x 0.85 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_ASSAULT_DRONE_SWARM</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_assault_drone_swarm.dds</Button>
+			<fScale>0.255</fScale>
+			<fInterfaceScale>1.05</fInterfaceScale>
+			<NIF>Art/units/DroidCopter/AHK.nif</NIF>
+			<KFM>Art/units/DroidCopter/AHK.kfm</KFM>
+			<SHADERNIF>Art/units/DroidCopter/AHK.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/GunshipShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.75</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.5</fBattleDistance>
+			<fRangedDeathTime>0.12</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_GUNSHIP</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_GUNSHIP</AudioRunTypeEnd>
+			</AudioRunSounds>
+			<SelectionSound>AS3D_UN_GUNSHIP_FORT</SelectionSound>
+			<ActionSound>AS3D_UN_GUNSHIP_FORT</ActionSound>
+		</UnitArtInfo>
+		<!-- Smart Dust Sensor Cloud: clone of ART_DEF_UNIT_HZ_QUADRUPED_SCOUT (model Art/Units/scifi/scout_droid/Mech.nif), fScale 0.70 x 0.80 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_SMART_DUST_CLOUD</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_smart_dust_cloud.dds</Button>
+			<fScale>0.56</fScale>
+			<fInterfaceScale>0.6</fInterfaceScale>
+			<NIF>Art/Units/scifi/scout_droid/Mech.nif</NIF>
+			<KFM>Art/Units/scifi/scout_droid/Mech.kfm</KFM>
+			<SHADERNIF>Art/Units/scifi/scout_droid/Mech_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_MECH_SERVO</SelectionSound>
+			<ActionSound>AS3D_UN_MECH_SERVO</ActionSound>
+		</UnitArtInfo>
+		<!-- Swarm Builders: clone of ART_DEF_UNIT_HZ_ROBOTIC_WORK_CREW (model Art/Units/mechanic/modernworker_FX.nif), fScale 0.44 x 0.90 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_SWARM_BUILDERS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_swarm_builders.dds</Button>
+			<fScale>0.396</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/mechanic/modernworker_FX.nif</NIF>
+			<KFM>Art/Units/ModernWorker/ModernWorker.kfm</KFM>
+			<SHADERNIF>Art/Units/mechanic/modernworker_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Utility Fog Crew: clone of ART_DEF_UNIT_WORKER_ANDROID (model Art/Units/scifi/worker_android/ModernWorker_FX.nif), fScale 0.44 x 1.00 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_UTILITY_FOG_CREW</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_utility_fog_crew.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/scifi/worker_android/ModernWorker_FX.nif</NIF>
+			<KFM>Art/Units/modernworker/ModernWorker.kfm</KFM>
+			<SHADERNIF>Art/Units/scifi/worker_android/ModernWorker_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Nanofactory Crew: clone of ART_DEF_UNIT_WORKER_ANDROID (model Art/Units/scifi/worker_android/ModernWorker_FX.nif), fScale 0.44 x 1.15 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_NANOFACTORY_CREW</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_nanofactory_crew.dds</Button>
+			<fScale>0.506</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/scifi/worker_android/ModernWorker_FX.nif</NIF>
+			<KFM>Art/Units/modernworker/ModernWorker.kfm</KFM>
+			<SHADERNIF>Art/Units/scifi/worker_android/ModernWorker_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Planetary Constabulary: clone of ART_DEF_UNIT_SENTINEL (model Art/Units/Sentinel/Sentinel.nif), fScale 0.50 x 1.10 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_PLANETARY_CONSTABULARY</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_planetary_constabulary.dds</Button>
+			<fScale>0.55</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/Sentinel/Sentinel.nif</NIF>
+			<KFM>Art/Units/Afterworld_Sentinel/Sentinel.kfm</KFM>
+			<SHADERNIF>Art/Units/Sentinel/Sentinel.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_TANK_FORT</SelectionSound>
+			<ActionSound>AS3D_UN_TANK_FORT</ActionSound>
+		</UnitArtInfo>
+		<!-- Verification Inspectors: clone of ART_DEF_UNIT_NANITE_SPY (model Art/Units/scifi/nanite_spy/Afterworld_Boss.nif), fScale 0.10 x 1.20 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_VERIFICATION_INSPECTORS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_verification_inspectors.dds</Button>
+			<fScale>0.12</fScale>
+			<fInterfaceScale>0.55</fInterfaceScale>
+			<NIF>Art/Units/scifi/nanite_spy/Afterworld_Boss.nif</NIF>
+			<KFM>Art/Units/Afterworld_Boss/Afterworld_Boss.kfm</KFM>
+			<SHADERNIF>Art/Units/scifi/nanite_spy/Afterworld_Boss.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>1.0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIQUE_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_FERAL_FORT_VOX</SelectionSound>
+			<ActionSound>AS3D_UN_FERAL_FORT_VOX</ActionSound>
+		</UnitArtInfo>
+		<!-- Autonomous Infantry Carrier: clone of ART_DEF_UNIT_SHOCKWAVE_APC (model Art/units/ShockwaveAPC/mechanizedinfantry_fx.nif), fScale 0.56 x 1.10 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_AUTONOMOUS_INFANTRY_CARRIER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_autonomous_infantry_carrier.dds</Button>
+			<fScale>0.616</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/units/ShockwaveAPC/mechanizedinfantry_fx.nif</NIF>
+			<KFM>Art/Units/MechanizedInfantry/MechanizedInfantry.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/MechInfantryShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.5</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<TrailDefinition>
+				<Texture>Art/Shared/tanktread.dds</Texture>
+				<fWidth>0.9</fWidth>
+				<fLength>180.0</fLength>
+				<fTaper>0.0</fTaper>
+				<fFadeStartTime>0.2</fFadeStartTime>
+				<fFadeFalloff>0.35</fFadeFalloff>
+			</TrailDefinition>
+			<fBattleDistance>0.5</fBattleDistance>
+			<fRangedDeathTime>0.12</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<AudioRunSounds>
+				<AudioRunTypeLoop>LOOPSTEP_DREAD</AudioRunTypeLoop>
+				<AudioRunTypeEnd>ENDSTEP_DREAD</AudioRunTypeEnd>
+			</AudioRunSounds>
+			<SelectionSound>AS3D_UN_DREAD_FORT</SelectionSound>
+			<ActionSound>AS3D_UN_DREAD_FORT</ActionSound>
+		</UnitArtInfo>
+		<!-- Coilgun Marksmen: clone of ART_DEF_UNIT_HITECH_SNIPER (model Art/Units/NextWar_Cyborg/NextWar_Cyborg.nif), fScale 0.44 x 1.05 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_COILGUN_MARKSMEN</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_coilgun_marksmen.dds</Button>
+			<fScale>0.462</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/NextWar_Cyborg/NextWar_Cyborg.nif</NIF>
+			<KFM>Art/Units/NextWar_Cyborg/NextWar_Cyborg.kfm</KFM>
+			<SHADERNIF>Art/Units/NextWar_Cyborg/NextWar_Cyborg_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_GASMASK_FORT_VOX</SelectionSound>
+			<ActionSound>AS3D_UN_GASMASK_FORT_VOX</ActionSound>
+		</UnitArtInfo>
+		<!-- Space Guard Cutter: clone of ART_DEF_UNIT_HZ_PATROL_CORVETTE (model Art/Units/FinalFrontier_StealthShip/StealthShip.nif), fScale 0.55 x 0.85 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_SPACE_GUARD_CUTTER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_space_guard_cutter.dds</Button>
+			<fScale>0.468</fScale>
+			<fInterfaceScale>0.7</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_StealthShip/StealthShip.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_StealthShip/StealthShip.kfm</KFM>
+			<SHADERNIF>Art/Units/FinalFrontier_StealthShip/StealthShip_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/BattleshipShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.55</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>0.2</fBankRate>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_SPACESHIP_FORTIFY</SelectionSound>
+			<ActionSound>AS3D_UN_SPACESHIP_FORTIFY</ActionSound>
+		</UnitArtInfo>
+		<!-- Station Defence Troops: clone of ART_DEF_UNIT_AUTOM_INFANTRY (model Art/Units/AutomInfantry/protectron.nif), fScale 0.44 x 1.10 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_STATION_DEFENCE_TROOPS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_station_defence_troops.dds</Button>
+			<fScale>0.484</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/AutomInfantry/protectron.nif</NIF>
+			<KFM>Art/Units/AutomInfantry/commando.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Habitat Defence Corps: clone of ART_DEF_UNIT_AUTOM_INFANTRY (model Art/Units/AutomInfantry/protectron.nif), fScale 0.44 x 1.20 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_HABITAT_DEFENCE_CORPS</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_habitat_defence_corps.dds</Button>
+			<fScale>0.528</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/AutomInfantry/protectron.nif</NIF>
+			<KFM>Art/Units/AutomInfantry/commando.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- Vacuum Assault Infantry: clone of ART_DEF_UNIT_HZ_BOARDING_MARINES (model Art/Units/FinalFrontier_InvasionShip/II/InvasionShip.nif), fScale 0.50 x 0.85 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_VACUUM_ASSAULT_INFANTRY</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_vacuum_assault_infantry.dds</Button>
+			<fScale>0.425</fScale>
+			<fInterfaceScale>0.8</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_InvasionShip/II/InvasionShip.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_InvasionShip/II/InvasionShip.kfm</KFM>
+			<SHADERNIF>Art/Units/FinalFrontier_InvasionShip/II/InvasionShip_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/GunshipShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.5</fBattleDistance>
+			<fRangedDeathTime>0.12</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>0.2</fBankRate>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_SPACESHIP_FORTIFY</SelectionSound>
+			<ActionSound>AS3D_UN_SPACESHIP_FORTIFY</ActionSound>
+		</UnitArtInfo>
+		<!-- Outer-Planet Expedition Ship: clone of ART_DEF_UNIT_HZ_ORBITAL_SURVEYOR (model Art/Units/FinalFrontier_Scout/II/Scout.nif), fScale 0.55 x 1.15 -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_OUTER_PLANET_EXPEDITION_SHIP</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_outer_planet_expedition_ship.dds</Button>
+			<fScale>0.632</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_Scout/II/Scout.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_Scout/II/Scout.kfm</KFM>
+			<SHADERNIF>Art/Units/FinalFrontier_Scout/II/Scout_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/FighterShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>0.2</fBankRate>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_SPACESHIP_FORTIFY</SelectionSound>
+			<ActionSound>AS3D_UN_SPACESHIP_FORTIFY</ActionSound>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

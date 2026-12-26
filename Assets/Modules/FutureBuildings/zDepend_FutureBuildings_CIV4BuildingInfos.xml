@@ -1,0 +1,340 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- FutureBuildings module: sparse patches re-homing salvage content off the
+     Kardashev Ascension capstone (researched ~20 turns before victory) onto
+     enabled Stellar techs so it is buildable during actual play. -->
+<Civ4BuildingInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4BuildingsSchema.xml">
+	<BuildingInfos>
+		<BuildingInfo>
+			<Type>BUILDING_ANIMAL_SUFFERING_PREVENTION</Type>
+			<PrereqTech>TECH_POSTHUMANISM</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_ASCENDED_CITY</Type>
+			<PrereqTech>TECH_POSTHUMANISM</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_ASCENSION_STUDIO</Type>
+			<PrereqTech>TECH_POSTHUMANISM</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_ATLANTIS</Type>
+			<PrereqTech>TECH_GEOSCULPTING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_BIZARRO_WORLD</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_CISLUNAR_METAMORPHIC_STATION</Type>
+			<PrereqTech>TECH_ADAPTIVE_ARCHITECTURE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_CISLUNAR_QUANTUM_THRUSTERS</Type>
+			<PrereqTech>TECH_ACNP_PROPULSION</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_CLOSED_TIMELIKE_CURVE_COMPUTER</Type>
+			<PrereqTech>TECH_SINGULARITY_STABILIZATION</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_DEEP_SPACE_ASCENDED_PLANET</Type>
+			<PrereqTech>TECH_POSTHUMANISM</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_DEEP_SPACE_EXOTIC_ARCHITECTURE</Type>
+			<PrereqTech>TECH_ADAPTIVE_ARCHITECTURE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_DEEP_SPACE_QUANTUM_THRUSTERS</Type>
+			<PrereqTech>TECH_ACNP_PROPULSION</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_DEEP_SPACE_TEMPERATURE_REGULATOR</Type>
+			<PrereqTech>TECH_ECOSYNTHESIS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_DEEP_THOUGHT</Type>
+			<PrereqTech>TECH_STELLAR_COMPUTING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_DE_MAT_POLICE_FORCE</Type>
+			<PrereqTech>TECH_POSTHUMANISM</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_EFFECT_COSMIC_EXPANSION_POWER_PLANT</Type>
+			<PrereqTech>TECH_ARTIFICIAL_STARS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_EFFECT_UNIVERSAL_ECONOMY</Type>
+			<PrereqTech>TECH_CLOSED_ECONOMIES</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_ELECTROWEAK_FORGE</Type>
+			<PrereqTech>TECH_ARTIFICIAL_STARS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_EXOTIC_PARTICLE_LAB</Type>
+			<PrereqTech>TECH_ARTIFICIAL_STARS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_EXTREME_FORCE_CONCENTRATOR</Type>
+			<PrereqTech>TECH_ARTIFICIAL_STARS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_FIELD_GENERATOR</Type>
+			<PrereqTech>TECH_ARTIFICIAL_STARS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_FIRE_REVERSAL</Type>
+			<PrereqTech>TECH_ARTIFICIAL_STARS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_FLATLAND</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_FORMAL_REASONING_CENTER</Type>
+			<PrereqTech>TECH_STELLAR_COMPUTING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_GIGAVERSE_PORTAL</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_GLITCH_IN_THE_MATRIX</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_GN_DRIVE</Type>
+			<PrereqTech>TECH_ARTIFICIAL_STARS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_HISTORY_REPAIR_CENTER</Type>
+			<PrereqTech>TECH_SINGULARITY_STABILIZATION</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_HUMAN_MOD_ARCHAILECT</Type>
+			<PrereqTech>TECH_STELLAR_COMPUTING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_HUMAN_MOD_ATEMPORAL</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_HUMAN_MOD_HIGH_DIMENSIONAL</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_HUMAN_MOD_METAPHYSICAL</Type>
+			<PrereqTech>TECH_POSTHUMANISM</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_HUMAN_MOD_NON_SPATIAL</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_HUMAN_MOD_PURE_ENERGY</Type>
+			<PrereqTech>TECH_ARTIFICIAL_STARS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_HYPERINTELLIGENT_ORACLE</Type>
+			<PrereqTech>TECH_STELLAR_COMPUTING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_INTERTEMPORAL_CONSTRUCTION_FIRM</Type>
+			<PrereqTech>TECH_SINGULARITY_STABILIZATION</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_INTERTEMPORAL_STOCK_MARKET</Type>
+			<PrereqTech>TECH_SINGULARITY_STABILIZATION</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_INVERSE_CITY</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_MAGITEK_COMBAT_ARENA</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_MARTIAN_MONUMENT</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_MATERIALIZATION_COMPLEX</Type>
+			<PrereqTech>TECH_MOLECULAR_ASSEMBLY</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_MATERIALIZER</Type>
+			<PrereqTech>TECH_MOLECULAR_ASSEMBLY</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_MEGAVERSE_PORTAL</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_METAVERSE_EDUCATION_CENTER</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_METAVERSE_ENTERTAINMENT_CENTER</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_METAVERSE_VR_CENTER</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_MITHRIL_FOUNDRY</Type>
+			<PrereqTech>TECH_MEGASTRONG_ALLOYS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_MITHRIL_IMPORTER</Type>
+			<PrereqTech>TECH_MEGASTRONG_ALLOYS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+			<GreatPeopleUnitType>UNIT_ARTIST</GreatPeopleUnitType> <!-- restated 2026-11-14: a sparse merge entry drops this tag -->
+			<iGreatPeopleRateChange>2</iGreatPeopleRateChange>
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_MONOLITH</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_NATURE_GODDESS</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_ORICHALCUM_FORGE</Type>
+			<PrereqTech>TECH_MEGASTRONG_ALLOYS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+			<GreatPeopleUnitType>UNIT_GREAT_ENGINEER</GreatPeopleUnitType> <!-- restated 2026-11-14: a sparse merge entry drops this tag -->
+			<iGreatPeopleRateChange>2</iGreatPeopleRateChange>
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_PETAVERSE_PORTAL</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_POCKET_UNIVERSE_HOTEL</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_POCKET_UNIVERSE_MAKER</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_POCKET_UNIVERSE_STORAGE</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_QUANTUM_ASSEMBLER</Type>
+			<PrereqTech>TECH_PICOTECHNOLOGY</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_QUANTUM_DATA_STORAGE</Type>
+			<PrereqTech>TECH_STELLAR_COMPUTING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_REALM_OF_ENLIGHTENMENT</Type>
+			<PrereqTech>TECH_POSTHUMANISM</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_REALM_OF_TORMENT</Type>
+			<PrereqTech>TECH_POSTHUMANISM</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_REALM_OF_TRANQUILITY</Type>
+			<PrereqTech>TECH_POSTHUMANISM</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_REMOTE_VIEWING</Type>
+			<PrereqTech>TECH_STELLAR_COMPUTING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_SEA_GOD</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_SHAPESHIFTING_ARCHITECTURE</Type>
+			<PrereqTech>TECH_ADAPTIVE_ARCHITECTURE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_SKY_GOD</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_SOUL_REPLICATOR</Type>
+			<PrereqTech>TECH_POSTHUMANISM</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_SPELLCASTERS_HUT</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_STRINGWORKS</Type>
+			<PrereqTech>TECH_ARTIFICIAL_STARS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_SUPERHERO_GUILD</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_SUPERSYMMETRIC_PARTICLE_REINFORCEMENT</Type>
+			<PrereqTech>TECH_ARTIFICIAL_STARS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_TECHNOALCHEMIST</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_TESSERACT_PATHWAYS</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_TIMELINE_SWITCHING_STATION</Type>
+			<PrereqTech>TECH_SINGULARITY_STABILIZATION</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_TIME_MACHINE</Type>
+			<PrereqTech>TECH_SINGULARITY_STABILIZATION</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_TIME_SHIP</Type>
+			<PrereqTech>TECH_SINGULARITY_STABILIZATION</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_TIME_TOURIST_AGENCY</Type>
+			<PrereqTech>TECH_SINGULARITY_STABILIZATION</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_TRANSFINITE_ORACLE</Type>
+			<PrereqTech>TECH_STELLAR_COMPUTING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_UBIQUITOUS_SUBDIMENSIONAL_UNIVERSE</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_UNDERWORLD_GODDESS</Type>
+			<PrereqTech>TECH_COSMIC_PERSPECTIVE</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_UNIVERSAL_ECONOMY</Type>
+			<PrereqTech>TECH_CLOSED_ECONOMIES</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_UNIVERSE_PORTAL</Type>
+			<PrereqTech>TECH_PHASING</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_UTOPIA</Type>
+			<PrereqTech>TECH_POSTHUMANISM</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_ZERO_POINT_MAKER</Type>
+			<PrereqTech>TECH_ARTIFICIAL_STARS</PrereqTech> <!-- endgame-salvage: spread from TECH_KARDASHEV_ASCENSION -->
+		</BuildingInfo>
+		<BuildingInfo>
+			<Type>BUILDING_ENCYCLOPEDIA_GALACTICA</Type>
+			<PrereqTech>TECH_DATA_ARCHIVAL</PrereqTech> <!-- stranded-sweep: was TECH_GALACTIC_FEDERATION (knowledge-compendium Great Wonder; nothing FTL in its mechanics) -->
+		</BuildingInfo>
+	</BuildingInfos>
+</Civ4BuildingInfos>

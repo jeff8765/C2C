@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Horizons module, batch GW: improvement art defines. FALLBACK models: every NIF here is a LIVE model until
+     the model makers deliver the ids of CONTENT_PLAN_R10.md section 7 (art_GW.tsv); buttons are live buttons
+     to be repainted. The plot-art file (R10\engine\gfx\make_layer_lsystem.py) takes the NIF / KFM from here. -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<ImprovementArtInfos>
+		<!-- Navigation Buoy: model C4; fallback = ART_DEF_IMPROVEMENT_LIGHTHOUSE -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_NAVIGATION_BUOY</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.3</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Structures/buildings/Lighthouse/Lighthouse.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/builds/Tower.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Fish Haven: model LIVE; fallback = FEATURE_CORAL (coral.nif) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_ARTIFICIAL_REEF</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.25</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/terrain/features/coral/coral.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_kelp_farm.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Offshore Wind Farm: model LIVE; delivered model (one NIF, its texture beside it) -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_OFFSHORE_WIND_FARM</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_offshore_turbine/hz_impr_offshore_turbine.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Builds/BuildWindgenerator.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Floating Solar: model C5; fallback = ART_DEF_IMPROVEMENT_SOLAR_PANELS -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_FLOATING_SOLAR</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.8</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/Solar/soltown.nif</NIF>
+			<KFM/>
+			<Button>Art/electricity/Art/solarvoltplant.dds</Button>
+		</ImprovementArtInfo>
+		<!-- Wave-Energy Converter: model C6; fallback = ART_DEF_IMPROVEMENT_TIDAL_HARNESS -->
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_WAVE_CONVERTER</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.6</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/Tidal Harness/Tidal.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Builds/Tidal_Harness.dds</Button>
+		</ImprovementArtInfo>
+	</ImprovementArtInfos>
+</Civ4ArtDefines>

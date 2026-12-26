@@ -1,0 +1,622 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons module, batch OU: round 3 "Orbitals" - three seed ships (found an orbital city with a head start) and two liners (carry population from Earth to an orbital city) -->
+<Civ4UnitInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4UnitSchema.xml">
+	<UnitInfos>
+		<!-- Habitat Seedship: UNIT_ONEILLSETTLER; founds in cislunar / inner / outer space only (it may cross trans-Neptunian space with Solar Ordnance, as the live settler, but cannot found there); city starts at population 20 with four habitat buildings (Bernal Sphere, Stanford Torus, Slag Shield Shell and Radiator Vane Array) -->
+		<UnitInfo>
+			<Type>UNIT_HZ_HABITAT_SEEDSHIP</Type>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_SETTLER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_SOLAR_SAIL_SPACESHIP</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_PILOTING</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_SOLO</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_HUGE</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_SPACECRAFT</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_CISLUNAR</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_LUNAR</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_MARTIAN</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_VENUSIAN</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_JOVIAN</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_SOLAR_SYSTEM</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_TITANIC</MapCategoryType>
+			</MapCategoryTypes>
+			<TerrainImpassableTypes>
+				<TerrainType>TERRAIN_SUN</TerrainType>
+				<TerrainType>TERRAIN_TITAN</TerrainType>
+				<TerrainType>TERRAIN_TRANSNEPTUNIAN_SPACE</TerrainType>
+			</TerrainImpassableTypes>
+			<TerrainPassableTechs>
+				<TerrainPassableTech>
+					<TerrainType>TERRAIN_TITAN</TerrainType>
+					<PassableTech>TECH_ABYSS_COLONIZATION</PassableTech>
+				</TerrainPassableTech>
+				<TerrainPassableTech>
+					<TerrainType>TERRAIN_TRANSNEPTUNIAN_SPACE</TerrainType>
+					<PassableTech>TECH_SOLAR_ORDNANCE</PassableTech>
+				</TerrainPassableTech>
+			</TerrainPassableTechs>
+			<DefaultUnitAI>UNITAI_SETTLE</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_HABITAT_SEEDSHIP</Description>
+			<Help>TXT_KEY_UNIT_HZ_HABITAT_SEEDSHIP_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_HABITAT_SEEDSHIP_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_GROWTH</Advisor>
+			<bCanMoveAllTerrain>1</bCanMoveAllTerrain>
+			<bCanMoveImpassable>1</bCanMoveImpassable>
+			<bFood>1</bFood>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_SETTLE</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_CISLUNAR_SPACEPORT</BuildingType>
+				<BuildingType>BUILDING_DEEP_SPACE_DOCKING_BAY</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_ORBITAL_MEGASTRUCTURES</PrereqTech>
+			<iCost>9000</iCost>
+			<iHurryCostModifier>10000</iHurryCostModifier>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>11</iBaseUpkeep>
+			<iMoves>24</iMoves>
+			<iAsset>1</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>1</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>1</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_HABITAT_SEEDSHIP</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_PLANET_LAND</MissionType>
+					<iCost>
+						<Adapt>
+							<ID>ADAPT_DEFAULT</ID>
+							<Constant>0</Constant>
+						</Adapt>
+					</iCost>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_UPGRADE_TO_PLANET_SETTLER</OutcomeType>
+							<iChance>100</iChance>
+							<PythonName>HzSeedHabitat</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def isPossible(unit,plot):
+									try:
+										gc = CyGlobalContext()
+										iTerrain = plot.getTerrainType()
+										if iTerrain == -1:
+											return False
+										if iTerrain not in [gc.getInfoTypeForString('TERRAIN_'+t) for t in ['CISLUNAR_SPACE','INNER_SOLAR_SYSTEM','OUTER_SOLAR_SYSTEM']]:
+											return False
+										return gc.getPlayer(unit.getOwner()).canFound(plot.getX(),plot.getY())
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										gc = CyGlobalContext()
+										player = gc.getPlayer(unit.getOwner())
+										iCities = player.getNumCities()
+										player.found(plot.getX(),plot.getY())
+										city = plot.getPlotCity()
+										if city is None or player.getNumCities() == iCities or city.getOwner() != unit.getOwner():
+											return
+										if 20 > city.getPopulation():
+											city.setPopulation(20)
+										for szBuilding in ['BUILDING_HZ_BERNAL_SPHERE','BUILDING_HZ_STANFORD_TORUS','BUILDING_HZ_SLAG_SHIELD_SHELL','BUILDING_HZ_RADIATOR_VANE_ARRAY']:
+											iBuilding = gc.getInfoTypeForString(szBuilding)
+											if iBuilding != -1 and not city.hasBuilding(iBuilding):
+												city.changeHasBuilding(iBuilding, True)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									return u"an orbital city with 20 population and four habitat buildings"
+								def getAIValue(unit, plot):
+									return 1
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+		<!-- Colony Ark: UNIT_ONEILLSETTLER; also founds in trans-Neptunian space (passable with Solar Ordnance, as for the live settler); population 50 and eight habitat buildings (Bernal Sphere, Stanford Torus, Slag Shield Shell, Radiator Vane Array, Cylinder Archipelago, Comet Cistern, Spindle Workshops and Ring Colleges) -->
+		<UnitInfo>
+			<Type>UNIT_HZ_COLONY_ARK</Type>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_SETTLER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_NUCLEAR_SPACESHIP</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_PILOTING</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_SOLO</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_HUGE</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_SPACECRAFT</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_CISLUNAR</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_LUNAR</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_MARTIAN</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_VENUSIAN</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_JOVIAN</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_SOLAR_SYSTEM</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_TITANIC</MapCategoryType>
+			</MapCategoryTypes>
+			<TerrainImpassableTypes>
+				<TerrainType>TERRAIN_SUN</TerrainType>
+				<TerrainType>TERRAIN_TITAN</TerrainType>
+				<TerrainType>TERRAIN_TRANSNEPTUNIAN_SPACE</TerrainType>
+			</TerrainImpassableTypes>
+			<TerrainPassableTechs>
+				<TerrainPassableTech>
+					<TerrainType>TERRAIN_TITAN</TerrainType>
+					<PassableTech>TECH_ABYSS_COLONIZATION</PassableTech>
+				</TerrainPassableTech>
+				<TerrainPassableTech>
+					<TerrainType>TERRAIN_TRANSNEPTUNIAN_SPACE</TerrainType>
+					<PassableTech>TECH_SOLAR_ORDNANCE</PassableTech>
+				</TerrainPassableTech>
+			</TerrainPassableTechs>
+			<DefaultUnitAI>UNITAI_SETTLE</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_COLONY_ARK</Description>
+			<Help>TXT_KEY_UNIT_HZ_COLONY_ARK_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_COLONY_ARK_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_GROWTH</Advisor>
+			<bCanMoveAllTerrain>1</bCanMoveAllTerrain>
+			<bCanMoveImpassable>1</bCanMoveImpassable>
+			<bFood>1</bFood>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_SETTLE</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_CISLUNAR_SPACEPORT</BuildingType>
+				<BuildingType>BUILDING_DEEP_SPACE_DOCKING_BAY</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_COLONY_ARCOLOGY</PrereqTech>
+			<iCost>16000</iCost>
+			<iHurryCostModifier>10000</iHurryCostModifier>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>11</iBaseUpkeep>
+			<iMoves>24</iMoves>
+			<iAsset>1</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>1</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>1</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_COLONY_ARK</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_PLANET_LAND</MissionType>
+					<iCost>
+						<Adapt>
+							<ID>ADAPT_DEFAULT</ID>
+							<Constant>0</Constant>
+						</Adapt>
+					</iCost>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_UPGRADE_TO_PLANET_SETTLER</OutcomeType>
+							<iChance>100</iChance>
+							<PythonName>HzSeedArk</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def isPossible(unit,plot):
+									try:
+										gc = CyGlobalContext()
+										iTerrain = plot.getTerrainType()
+										if iTerrain == -1:
+											return False
+										if iTerrain not in [gc.getInfoTypeForString('TERRAIN_'+t) for t in ['CISLUNAR_SPACE','INNER_SOLAR_SYSTEM','OUTER_SOLAR_SYSTEM','TRANSNEPTUNIAN_SPACE']]:
+											return False
+										return gc.getPlayer(unit.getOwner()).canFound(plot.getX(),plot.getY())
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										gc = CyGlobalContext()
+										player = gc.getPlayer(unit.getOwner())
+										iCities = player.getNumCities()
+										player.found(plot.getX(),plot.getY())
+										city = plot.getPlotCity()
+										if city is None or player.getNumCities() == iCities or city.getOwner() != unit.getOwner():
+											return
+										if 50 > city.getPopulation():
+											city.setPopulation(50)
+										for szBuilding in ['BUILDING_HZ_BERNAL_SPHERE','BUILDING_HZ_STANFORD_TORUS','BUILDING_HZ_SLAG_SHIELD_SHELL','BUILDING_HZ_RADIATOR_VANE_ARRAY','BUILDING_HZ_CYLINDER_ARCHIPELAGO','BUILDING_HZ_COMET_CISTERN','BUILDING_HZ_SPINDLE_WORKSHOPS','BUILDING_HZ_RING_COLLEGES']:
+											iBuilding = gc.getInfoTypeForString(szBuilding)
+											if iBuilding != -1 and not city.hasBuilding(iBuilding):
+												city.changeHasBuilding(iBuilding, True)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									return u"an orbital city with 50 population and eight habitat buildings"
+								def getAIValue(unit, plot):
+									return 1
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+		<!-- Swarm Seeder: UNIT_ONEILLSETTLER; four open-space terrains; population 100 and twelve habitat buildings (Bernal Sphere, Stanford Torus, Slag Shield Shell, Radiator Vane Array, Cylinder Archipelago, Comet Cistern, Spindle Workshops, Ring Colleges, Ring Bazaar, Zero-G Assembly Halls, Freefall Institutes and Inter-Habitat Exchange) -->
+		<UnitInfo>
+			<Type>UNIT_HZ_SWARM_SEEDER</Type>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_SETTLER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_NUCLEAR_SPACESHIP</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_PILOTING</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_SOLO</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_HUGE</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_SPACECRAFT</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_CISLUNAR</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_LUNAR</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_MARTIAN</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_VENUSIAN</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_JOVIAN</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_SOLAR_SYSTEM</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_TITANIC</MapCategoryType>
+			</MapCategoryTypes>
+			<TerrainImpassableTypes>
+				<TerrainType>TERRAIN_SUN</TerrainType>
+				<TerrainType>TERRAIN_TITAN</TerrainType>
+				<TerrainType>TERRAIN_TRANSNEPTUNIAN_SPACE</TerrainType>
+			</TerrainImpassableTypes>
+			<TerrainPassableTechs>
+				<TerrainPassableTech>
+					<TerrainType>TERRAIN_TITAN</TerrainType>
+					<PassableTech>TECH_ABYSS_COLONIZATION</PassableTech>
+				</TerrainPassableTech>
+				<TerrainPassableTech>
+					<TerrainType>TERRAIN_TRANSNEPTUNIAN_SPACE</TerrainType>
+					<PassableTech>TECH_SOLAR_ORDNANCE</PassableTech>
+				</TerrainPassableTech>
+			</TerrainPassableTechs>
+			<DefaultUnitAI>UNITAI_SETTLE</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_SWARM_SEEDER</Description>
+			<Help>TXT_KEY_UNIT_HZ_SWARM_SEEDER_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_SWARM_SEEDER_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_GROWTH</Advisor>
+			<bCanMoveAllTerrain>1</bCanMoveAllTerrain>
+			<bCanMoveImpassable>1</bCanMoveImpassable>
+			<bFood>1</bFood>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_SETTLE</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_CISLUNAR_SPACEPORT</BuildingType>
+				<BuildingType>BUILDING_DEEP_SPACE_DOCKING_BAY</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_ASTROENGINEERING</PrereqTech>
+			<iCost>28000</iCost>
+			<iHurryCostModifier>10000</iHurryCostModifier>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>11</iBaseUpkeep>
+			<iMoves>24</iMoves>
+			<iAsset>1</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>1</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>1</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_SWARM_SEEDER</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_PLANET_LAND</MissionType>
+					<iCost>
+						<Adapt>
+							<ID>ADAPT_DEFAULT</ID>
+							<Constant>0</Constant>
+						</Adapt>
+					</iCost>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_UPGRADE_TO_PLANET_SETTLER</OutcomeType>
+							<iChance>100</iChance>
+							<PythonName>HzSeedSwarm</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def isPossible(unit,plot):
+									try:
+										gc = CyGlobalContext()
+										iTerrain = plot.getTerrainType()
+										if iTerrain == -1:
+											return False
+										if iTerrain not in [gc.getInfoTypeForString('TERRAIN_'+t) for t in ['CISLUNAR_SPACE','INNER_SOLAR_SYSTEM','OUTER_SOLAR_SYSTEM','TRANSNEPTUNIAN_SPACE']]:
+											return False
+										return gc.getPlayer(unit.getOwner()).canFound(plot.getX(),plot.getY())
+									except:
+										return False
+								def doOutcome(unit,plot,eDefPlayer, eDefUnitType):
+									try:
+										gc = CyGlobalContext()
+										player = gc.getPlayer(unit.getOwner())
+										iCities = player.getNumCities()
+										player.found(plot.getX(),plot.getY())
+										city = plot.getPlotCity()
+										if city is None or player.getNumCities() == iCities or city.getOwner() != unit.getOwner():
+											return
+										if 100 > city.getPopulation():
+											city.setPopulation(100)
+										for szBuilding in ['BUILDING_HZ_BERNAL_SPHERE','BUILDING_HZ_STANFORD_TORUS','BUILDING_HZ_SLAG_SHIELD_SHELL','BUILDING_HZ_RADIATOR_VANE_ARRAY','BUILDING_HZ_CYLINDER_ARCHIPELAGO','BUILDING_HZ_COMET_CISTERN','BUILDING_HZ_SPINDLE_WORKSHOPS','BUILDING_HZ_RING_COLLEGES','BUILDING_HZ_RING_BAZAAR','BUILDING_HZ_ZERO_G_ASSEMBLY_HALLS','BUILDING_HZ_FREEFALL_INSTITUTES','BUILDING_HZ_INTER_HABITAT_EXCHANGE']:
+											iBuilding = gc.getInfoTypeForString(szBuilding)
+											if iBuilding != -1 and not city.hasBuilding(iBuilding):
+												city.changeHasBuilding(iBuilding, True)
+									except:
+										try:
+											import traceback
+											traceback.print_exc()
+										except:
+											pass
+								def getDisplay(unit,plot):
+									return u"an orbital city with 100 population and twelve habitat buildings"
+								def getAIValue(unit, plot):
+									return 1
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+		<!-- Emigrant Liner: hull of UNIT_CISLUNARSETTLER, action of UNIT_IMMIGRANT (iPopulationBoost) with a Python test for "own orbital city, not in disorder"; Earth-built -->
+		<UnitInfo>
+			<Type>UNIT_HZ_EMIGRANT_LINER</Type>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_SETTLER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_SOLAR_SAIL_SPACESHIP</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_PILOTING</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_SOLO</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_HUGE</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_SPACECRAFT</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_CISLUNAR</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_SOLAR_SYSTEM</MapCategoryType>
+			</MapCategoryTypes>
+			<TerrainImpassableTypes>
+				<TerrainType>TERRAIN_SUN</TerrainType>
+			</TerrainImpassableTypes>
+			<DefaultUnitAI>UNITAI_MERCHANT</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_EMIGRANT_LINER</Description>
+			<Help>TXT_KEY_UNIT_HZ_EMIGRANT_LINER_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_EMIGRANT_LINER_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_GROWTH</Advisor>
+			<bCanMoveAllTerrain>1</bCanMoveAllTerrain>
+			<bCanMoveImpassable>1</bCanMoveImpassable>
+			<bIgnoreTerrainCost>1</bIgnoreTerrainCost>
+			<bFood>1</bFood>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_MERCHANT</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_COMMERCIAL_SPACEPORT</BuildingType>
+				<BuildingType>BUILDING_SPACE_STATION</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_PLANETARY_TRADE</PrereqTech>
+			<iCost>7000</iCost>
+			<iHurryCostModifier>10000</iHurryCostModifier>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>11</iBaseUpkeep>
+			<iMoves>24</iMoves>
+			<iAsset>1</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>1</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>1</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_EMIGRANT_LINER</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_HZ_SETTLE_PASSENGERS</MissionType>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_JOIN_CITY_POPULATION</OutcomeType>
+							<iChance>100</iChance>
+							<iPopulationBoost>3</iPopulationBoost>
+							<PythonName>HzLinerEmigrant</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return False
+										if city.isDisorder() or city.isOccupation():
+											return False
+										if city.foodConsumption(False, 3) > city.getYieldRate(0):
+											return False
+										iTerrain = plot.getTerrainType()
+										if iTerrain == -1:
+											return False
+										gc = CyGlobalContext()
+										return iTerrain in [gc.getInfoTypeForString('TERRAIN_'+t) for t in ['CISLUNAR_SPACE','INNER_SOLAR_SYSTEM','OUTER_SOLAR_SYSTEM','TRANSNEPTUNIAN_SPACE']]
+									except:
+										return False
+								def getDisplay(unit,plot):
+									return u"3 population settle in this orbital city"
+								def getAIValue(unit, plot):
+									return 150
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+		<!-- Exodus Fleet: as the Emigrant Liner, 10 population, three ships (mesh group of UNIT_SPACE_SHUTTLE) -->
+		<UnitInfo>
+			<Type>UNIT_HZ_EXODUS_FLEET</Type>
+			<Capture>UNIT_CAPTIVE_CIVILIAN</Capture>
+			<Combat>UNITCOMBAT_SETTLER</Combat>
+			<SubCombatTypes>
+				<SubCombatType>UNITCOMBAT_NUCLEAR_SPACESHIP</SubCombatType>
+				<SubCombatType>UNITCOMBAT_CIVILIAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_PACIFIST</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SPECIES_HUMAN</SubCombatType>
+				<SubCombatType>UNITCOMBAT_MOTILITY_PILOTING</SubCombatType>
+				<SubCombatType>UNITCOMBAT_QUALITY_INFERIOR</SubCombatType>
+				<SubCombatType>UNITCOMBAT_GROUP_SOLO</SubCombatType>
+				<SubCombatType>UNITCOMBAT_SIZE_HUGE</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_PEOPLE</SubCombatType>
+				<SubCombatType>UNITCOMBAT_HEALS_AS_SPACECRAFT</SubCombatType>
+			</SubCombatTypes>
+			<Domain>DOMAIN_LAND</Domain>
+			<MapCategoryTypes>
+				<MapCategoryType>MAPCATEGORY_EARTH</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_CISLUNAR</MapCategoryType>
+				<MapCategoryType>MAPCATEGORY_SOLAR_SYSTEM</MapCategoryType>
+			</MapCategoryTypes>
+			<TerrainImpassableTypes>
+				<TerrainType>TERRAIN_SUN</TerrainType>
+			</TerrainImpassableTypes>
+			<DefaultUnitAI>UNITAI_MERCHANT</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_HZ_EXODUS_FLEET</Description>
+			<Help>TXT_KEY_UNIT_HZ_EXODUS_FLEET_HELP</Help>
+			<Civilopedia>TXT_KEY_UNIT_HZ_EXODUS_FLEET_PEDIA</Civilopedia>
+			<Advisor>ADVISOR_GROWTH</Advisor>
+			<bCanMoveAllTerrain>1</bCanMoveAllTerrain>
+			<bCanMoveImpassable>1</bCanMoveImpassable>
+			<bIgnoreTerrainCost>1</bIgnoreTerrainCost>
+			<bFood>1</bFood>
+			<UnitAIs>
+				<UnitAI>
+					<UnitAIType>UNITAI_MERCHANT</UnitAIType>
+					<bUnitAI>1</bUnitAI>
+				</UnitAI>
+			</UnitAIs>
+			<PrereqOrBuildings>
+				<BuildingType>BUILDING_COMMERCIAL_SPACEPORT</BuildingType>
+				<BuildingType>BUILDING_SPACE_STATION</BuildingType>
+			</PrereqOrBuildings>
+			<PrereqTech>TECH_FUSION_SPACECRAFT</PrereqTech>
+			<iCost>20000</iCost>
+			<iHurryCostModifier>10000</iHurryCostModifier>
+			<iAdvancedStartCost>-1</iAdvancedStartCost>
+			<iBaseUpkeep>11</iBaseUpkeep>
+			<iMoves>24</iMoves>
+			<iAsset>1</iAsset>
+			<UnitMeshGroups>
+				<iGroupSize>3</iGroupSize>
+				<fMaxSpeed>1.75</fMaxSpeed>
+				<fPadTime>1</fPadTime>
+				<iMeleeWaveSize>3</iMeleeWaveSize>
+				<iRangedWaveSize>0</iRangedWaveSize>
+				<UnitMeshGroup>
+					<iRequired>1</iRequired>
+					<EarlyArtDefineTag>ART_DEF_UNIT_HZ_EXODUS_FLEET</EarlyArtDefineTag>
+				</UnitMeshGroup>
+			</UnitMeshGroups>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+			<Actions>
+				<Action>
+					<MissionType>MISSION_HZ_SETTLE_PASSENGERS</MissionType>
+					<ActionOutcomes>
+						<Outcome>
+							<OutcomeType>OUTCOME_JOIN_CITY_POPULATION</OutcomeType>
+							<iChance>100</iChance>
+							<iPopulationBoost>10</iPopulationBoost>
+							<PythonName>HzLinerExodus</PythonName>
+							<Python>
+								from CvPythonExtensions import CyGlobalContext
+								def isPossible(unit,plot):
+									try:
+										city = plot.getPlotCity()
+										if city is None or city.getOwner() != unit.getOwner():
+											return False
+										if city.isDisorder() or city.isOccupation():
+											return False
+										if city.foodConsumption(False, 10) > city.getYieldRate(0):
+											return False
+										iTerrain = plot.getTerrainType()
+										if iTerrain == -1:
+											return False
+										gc = CyGlobalContext()
+										return iTerrain in [gc.getInfoTypeForString('TERRAIN_'+t) for t in ['CISLUNAR_SPACE','INNER_SOLAR_SYSTEM','OUTER_SOLAR_SYSTEM','TRANSNEPTUNIAN_SPACE']]
+									except:
+										return False
+								def getDisplay(unit,plot):
+									return u"10 population settle in this orbital city"
+								def getAIValue(unit, plot):
+									return 500
+							</Python>
+						</Outcome>
+					</ActionOutcomes>
+				</Action>
+			</Actions>
+		</UnitInfo>
+	</UnitInfos>
+</Civ4UnitInfos>

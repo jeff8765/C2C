@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizons module, batch UN: unit art defines. Every model is an existing one (base-game Final Frontier ships, or models that live C2C units already use); only the buttons are new -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<UnitArtInfos>
+		<!-- element set of ART_DEF_UNIT_CISLUNAR_WORKER (P2K); model: Final Frontier Scout, scale / shadow as in that mod's own define -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_CARGO_TUG</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_cargo_tug.dds</Button>
+			<fScale>0.55</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_Scout/Scout.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_Scout/Scout.kfm</KFM>
+			<SHADERNIF>Art/Units/FinalFrontier_Scout/Scout_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/FighterShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>0.2</fBankRate>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_SPACESHIP_FORTIFY</SelectionSound>
+			<ActionSound>AS3D_UN_SPACESHIP_FORTIFY</ActionSound>
+		</UnitArtInfo>
+		<!-- clone of ART_DEF_UNIT_SEEDSHIP (core); model paths point at the base-game Final Frontier Colony Ship the seedship was derived from -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_BULK_FREIGHTER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_bulk_freighter.dds</Button>
+			<fScale>0.65</fScale>
+			<fInterfaceScale>.52</fInterfaceScale>
+			<bActAsAir>1</bActAsAir>
+			<NIF>Art/Units/FinalFrontier_ColonyShip/ColonyShip.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_ColonyShip/ColonyShip.kfm</KFM>
+			<SHADERNIF>Art/Units/FinalFrontier_ColonyShip/ColonyShip_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/TransportShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>0.2</fBankRate>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_SPACESHIP_FORTIFY</SelectionSound>
+			<ActionSound>AS3D_UN_SPACESHIP_FORTIFY</ActionSound>
+		</UnitArtInfo>
+		<!-- clone of ART_DEF_UNIT_SEEDSHIP (core), same model -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_TORCH_FREIGHTER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_torch_freighter.dds</Button>
+			<fScale>0.65</fScale>
+			<fInterfaceScale>.52</fInterfaceScale>
+			<bActAsAir>1</bActAsAir>
+			<NIF>Art/Units/Seedship/ColonyShip.nif</NIF>
+			<KFM>Art/Units/Seedship/ColonyShip.kfm</KFM>
+			<SHADERNIF>Art/Units/Seedship/ColonyShip.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/TransportShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>0.2</fBankRate>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_SPACESHIP_FORTIFY</SelectionSound>
+			<ActionSound>AS3D_UN_SPACESHIP_FORTIFY</ActionSound>
+		</UnitArtInfo>
+		<!-- element set of ART_DEF_UNIT_CISLUNAR_WORKER (P2K); model: Final Frontier Carrier, scale / shadow / battle distance as in that mod's own define -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_VOLATILES_TANKER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_volatiles_tanker.dds</Button>
+			<fScale>0.21</fScale>
+			<fInterfaceScale>0.48</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_Carrier/Carrier.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_Carrier/Carrier.kfm</KFM>
+			<SHADERNIF>Art/Units/FinalFrontier_Carrier/Carrier_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/CarrierShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>1.30</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>0.2</fBankRate>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_SPACESHIP_FORTIFY</SelectionSound>
+			<ActionSound>AS3D_UN_SPACESHIP_FORTIFY</ActionSound>
+		</UnitArtInfo>
+		<!-- clone of ART_DEF_UNIT_AUTOM_INFANTRY (core), the model every live space infantry uses -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_TITAN_INFANTRY</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_titan_infantry.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/AutomInfantry/protectron.nif</NIF>
+			<KFM>Art/Units/AutomInfantry/commando.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- clone of ART_DEF_UNIT_SENTROID_INFANTRY (core), a later robot infantry model with the same mesh group and formation -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_SWARM_GUARDIAN</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_swarm_guardian.dds</Button>
+			<fScale>0.44</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Units/SentroidInfantry/marines_fx.nif</NIF>
+			<KFM>Art/Units/Marine/Marines.kfm</KFM>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/UnitShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0.9</fShadowScale>
+			</ShadowDef>
+			<fBattleDistance>0.35</fBattleDistance>
+			<fRangedDeathTime>0.05</fRangedDeathTime>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+		</UnitArtInfo>
+		<!-- element set of ART_DEF_UNIT_CISLUNAR_WORKER (P2K) plus iDamageStates; model: Final Frontier Invasion Ship, values as ART_DEF_UNIT_FUSION_TRANSPORT (core, same model) without its water wake -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_ASSAULT_LANDER</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_assault_lander.dds</Button>
+			<fScale>0.5</fScale>
+			<fInterfaceScale>.8</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_InvasionShip/InvasionShip.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_InvasionShip/InvasionShip.kfm</KFM>
+			<SHADERNIF>Art/Units/FinalFrontier_InvasionShip/InvasionShip_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/GunshipShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.5</fBattleDistance>
+			<fRangedDeathTime>0.12</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>0.2</fBankRate>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_SPACESHIP_FORTIFY</SelectionSound>
+			<ActionSound>AS3D_UN_SPACESHIP_FORTIFY</ActionSound>
+		</UnitArtInfo>
+		<!-- element set of ART_DEF_UNIT_CISLUNAR_WORKER (P2K) plus iDamageStates; model: Final Frontier Stealth Ship, scale / shadow / battle distance as in that mod's own define -->
+		<UnitArtInfo>
+			<Type>ART_DEF_UNIT_HZ_PATROL_CORVETTE</Type>
+			<Button>Art/Interface/Buttons/Horizons/hz_patrol_corvette.dds</Button>
+			<fScale>0.55</fScale>
+			<fInterfaceScale>0.7</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_StealthShip/StealthShip.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_StealthShip/StealthShip.kfm</KFM>
+			<SHADERNIF>Art/Units/FinalFrontier_StealthShip/StealthShip_FX.nif</SHADERNIF>
+			<ShadowDef>
+				<ShadowNIF>Art/Units/01_UnitShadows/BattleshipShadow.nif</ShadowNIF>
+				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
+				<fShadowScale>0</fShadowScale>
+			</ShadowDef>
+			<iDamageStates>4</iDamageStates>
+			<fBattleDistance>0.55</fBattleDistance>
+			<fRangedDeathTime>0.31</fRangedDeathTime>
+			<bSmoothMove>1</bSmoothMove>
+			<fAngleInterpRate>720.0</fAngleInterpRate>
+			<fBankRate>0.2</fBankRate>
+			<bActAsRanged>1</bActAsRanged>
+			<TrainSound>AS2D_UNIT_BUILD_UNIT</TrainSound>
+			<SelectionSound>AS3D_UN_SPACESHIP_FORTIFY</SelectionSound>
+			<ActionSound>AS3D_UN_SPACESHIP_FORTIFY</ActionSound>
+		</UnitArtInfo>
+	</UnitArtInfos>
+</Civ4ArtDefines>

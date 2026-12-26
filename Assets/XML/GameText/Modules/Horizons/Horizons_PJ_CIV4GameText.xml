@@ -1,0 +1,907 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons module, batch PJ: text for 10 projects, additional great-person names and 40 loading-screen hints -->
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../../../Schema/Civ4Gametext.xsd">
+	<!-- projects -->
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_TRANSIT_OF_VENUS</Tag>
+		<English>Transit of Venus Expeditions</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_TRANSIT_OF_VENUS_PEDIA</Tag>
+		<English>In 1716 Edmond Halley showed that timing Venus as it crossed the face of the Sun, from places far apart on the Earth, would reveal the distance to the Sun. He did not live to see the next transits, in 1761 and 1769, but they became the first great international undertaking of science. Observers from Britain, France, Russia, Sweden and other nations travelled to Siberia, Hudson Bay, the Cape of Good Hope and the islands of the Indian Ocean and the Pacific. James Cook sailed the Endeavour to Tahiti to watch the transit of 1769, while the Frenchman Guillaume Le Gentil spent eleven years abroad only to miss both. Combining the timings, astronomers placed the Sun close to 150 million kilometres away and gave the solar system its true scale.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_CASSINI_SURVEY</Tag>
+		<English>Cassini Survey</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_CASSINI_SURVEY_PEDIA</Tag>
+		<English>The map of France begun under Louis XV was the first map of a whole country built on a network of measured triangles. In the 1730s and 1740s the astronomers Jacques Cassini and his son Cesar-Francois Cassini de Thury carried chains of triangles across the kingdom, and in 1747 the king ordered a complete topographic map. Survey teams sighted from church towers and hilltops from one station to the next, then drew every village, road, mill and wood in between at a scale of 1 to 86,400. The work passed from father to son and took more than four decades; the Revolution took the map over as national property in 1793. It showed governments what an exact survey could do for taxation, roads and defence, and became the model for national surveys across Europe.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_PRIME_MERIDIAN_CONFERENCE</Tag>
+		<English>Prime Meridian Conference</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_PRIME_MERIDIAN_CONFERENCE_PEDIA</Tag>
+		<English>By the 1880s railways and telegraphs had made local solar time a nuisance, and seafaring nations still counted longitude from their own capitals. In October 1884 delegates of 25 nations met in Washington at the invitation of President Chester Arthur to choose a single prime meridian for the world. They voted 22 to 1, with France and Brazil abstaining, for the meridian through the transit instrument of the Royal Observatory at Greenwich, already used on the charts of most of the world's shipping. The conference also proposed a universal day beginning at midnight at Greenwich. Its resolutions bound no one, and France kept the Paris meridian until 1911, but the standard time zones championed by the Canadian engineer Sandford Fleming spread steadily around the globe.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_TRANSCONTINENTAL_TELEGRAPH</Tag>
+		<English>Transcontinental Telegraph</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_TRANSCONTINENTAL_TELEGRAPH_PEDIA</Tag>
+		<English>In 1860 the United States Congress offered a subsidy for a telegraph line from the Missouri River to California. Western Union crews under Edward Creighton built west from Omaha while a California company built east from Carson City, hauling poles across plains and deserts where timber was scarce. The two lines met at Salt Lake City, and on 24 October 1861 the first message crossed the continent: a pledge of California's loyalty to the Union, sent to President Lincoln. News that had taken the Pony Express about ten days now arrived within hours, and the Pony Express closed two days later. Australia followed in 1872 with the Overland Telegraph from Adelaide to Darwin, which joined the continent to the world's undersea cable network.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_SMALLPOX_ERADICATION</Tag>
+		<English>Smallpox Eradication Programme</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_SMALLPOX_ERADICATION_PEDIA</Tag>
+		<English>Smallpox killed perhaps 300 million people in the twentieth century alone. In 1967 the World Health Organization began an intensified campaign to wipe it out, led by the American epidemiologist Donald Henderson, with both the United States and the Soviet Union supplying vaccine in the middle of the Cold War. Freeze-dried vaccine and the cheap bifurcated needle let local teams vaccinate millions, but the decisive method was surveillance and containment: find every case and vaccinate everyone around it. The last natural case of the deadlier form was a Bangladeshi girl, Rahima Banu, in 1975; the very last was Ali Maow Maalin, a hospital cook in Somalia, in 1977. In 1980 the World Health Assembly declared smallpox the first human disease ever eradicated.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_NUBIAN_MONUMENTS_CAMPAIGN</Tag>
+		<English>Nubian Monuments Campaign</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_NUBIAN_MONUMENTS_CAMPAIGN_PEDIA</Tag>
+		<English>When Egypt began the Aswan High Dam, the lake rising behind it threatened to drown the temples of ancient Nubia. In 1960 UNESCO appealed to the world, and some fifty countries sent money, engineers and archaeologists. The most famous rescue was Abu Simbel: between 1964 and 1968 the two rock-cut temples of Ramesses II were sawn into more than a thousand blocks and rebuilt about 65 metres higher, inside an artificial hill. The temples of Philae were moved stone by stone to the nearby island of Agilkia, and Egypt thanked its helpers with whole temples, among them Dendur, now in New York, and Debod, now in Madrid. The campaign, completed in 1980, helped inspire the World Heritage Convention of 1972.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_GEOPHYSICAL_YEAR</Tag>
+		<English>International Geophysical Year</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_GEOPHYSICAL_YEAR_PEDIA</Tag>
+		<English>From July 1957 to December 1958 scientists of 67 countries studied the Earth as a single system. Proposed by the physicist Lloyd Berkner in 1950 and modelled on the earlier International Polar Years, the Geophysical Year coordinated observations of the aurora, cosmic rays, the upper atmosphere, glaciers, oceans and earthquakes while the Sun was near the peak of its cycle. Twelve nations set up stations in Antarctica, including the first permanent base at the South Pole. The Soviet Union and the United States both pledged satellites to the programme: Sputnik 1 flew in October 1957, and Explorer 1 discovered the radiation belts named after James Van Allen. The cooperation it built led to the Antarctic Treaty of 1959, which set the continent aside for peaceful science.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_SUBMARINE_CABLE_RING</Tag>
+		<English>Submarine Cable Ring</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_SUBMARINE_CABLE_RING_PEDIA</Tag>
+		<English>The first telegraph cable across the Atlantic worked for only a few weeks in 1858; a lasting link followed in 1866. A century later light replaced electric current, and TAT-8, the first transatlantic fiber-optic cable, entered service in 1988. In 1997 the FLAG cable, some 28,000 kilometres long, ran from Cornwall through the Mediterranean, the Red Sea and the Indian Ocean to Japan, and in 2000 a consortium of telecommunications companies completed SEA-ME-WE 3, about 39,000 kilometres of cable joining Western Europe, the Middle East, Asia and Australia. Laid by specialised ships and buried by ploughs near the shore, several hundred such cables now ring the planet and carry the great bulk of the world's intercontinental data.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_SEED_BANK_PARTNERSHIP</Tag>
+		<English>Millennium Seed Bank Partnership</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_SEED_BANK_PARTNERSHIP_PEDIA</Tag>
+		<English>Opened in 2000 at Wakehurst in Sussex by the Royal Botanic Gardens, Kew, the Millennium Seed Bank set out to save the seeds of the world's wild plants from extinction. With partner institutions in around a hundred countries, collectors gather seed in the field; at the bank it is cleaned, X-rayed, dried and stored at minus 20 degrees Celsius, where the seeds of many species can survive for centuries. Samples are germinated at intervals to check that they are still alive, and duplicates stay in the countries where they were collected. By 2009 the partnership had banked seed from ten percent of the world's wild plant species, and it has kept growing into the largest store of wild plant diversity on Earth, drawn on for research and for restoring damaged land.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_SPACEGUARD_SURVEY</Tag>
+		<English>Spaceguard Survey</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROJECT_HZ_SPACEGUARD_SURVEY_PEDIA</Tag>
+		<English>The name comes from Arthur C. Clarke's 1973 novel Rendezvous with Rama, in which an unseen asteroid strike leads humanity to keep watch on the sky. In 1992 a NASA workshop chaired by the astronomer David Morrison turned the fiction into a plan: a Spaceguard Survey of wide-field telescopes to find nine in ten of the near-Earth asteroids larger than a kilometre, the size whose impact could wreck civilization. The crash of comet Shoemaker-Levy 9 into Jupiter in 1994 made the danger vivid, and in 1998 the United States Congress asked NASA to reach the goal within ten years. Automated telescopes such as LINEAR in New Mexico and the Catalina Sky Survey in Arizona did most of the work; by 2011 more than nine in ten of the roughly 980 kilometre-sized bodies had been found, and none is known to threaten the Earth in the coming century. The search has since turned to smaller objects.</English>
+	</TEXT>
+	<!-- great-person names -->
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_RABIA_AL_ADAWIYYA</Tag>
+		<English>Rabia al-Adawiyya</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_RAMANUJA</Tag>
+		<English>Ramanuja</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_RASHI</Tag>
+		<English>Rashi</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_NICHIREN</Tag>
+		<English>Nichiren</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_LAL_DED</Tag>
+		<English>Lal Ded</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JULIAN_OF_NORWICH</Tag>
+		<English>Julian of Norwich</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KABIR</Tag>
+		<English>Kabir</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MIRABAI</Tag>
+		<English>Mirabai</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KIMPA_VITA</Tag>
+		<English>Kimpa Vita</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HANDSOME_LAKE</Tag>
+		<English>Handsome Lake</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ANN_LEE</Tag>
+		<English>Ann Lee</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_WOVOKA</Tag>
+		<English>Wovoka</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SIMON_KIMBANGU</Tag>
+		<English>Simon Kimbangu</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ENHEDUANNA</Tag>
+		<English>Enheduanna</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MURASAKI_SHIKIBU</Tag>
+		<English>Murasaki Shikibu</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_LI_QINGZHAO</Tag>
+		<English>Li Qingzhao</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ARTEMISIA_GENTILESCHI</Tag>
+		<English>Artemisia Gentileschi</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SOR_JUANA_INES_DE_LA_CRUZ</Tag>
+		<English>Sor Juana Ines de la Cruz</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ALEIJADINHO</Tag>
+		<English>Aleijadinho</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_CAMILLE_CLAUDEL</Tag>
+		<English>Camille Claudel</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_RUBEN_DARIO</Tag>
+		<English>Ruben Dario</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_THOMAS_MOFOLO</Tag>
+		<English>Thomas Mofolo</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_DIEGO_RIVERA</Tag>
+		<English>Diego Rivera</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_UMM_KULTHUM</Tag>
+		<English>Umm Kulthum</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_FRIDA_KAHLO</Tag>
+		<English>Frida Kahlo</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_THABIT_IBN_QURRA</Tag>
+		<English>Thabit ibn Qurra</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_AL_BIRUNI</Tag>
+		<English>Al-Biruni</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_BHASKARA_II</Tag>
+		<English>Bhaskara II</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_NASIR_AL_DIN_AL_TUSI</Tag>
+		<English>Nasir al-Din al-Tusi</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SEKI_TAKAKAZU</Tag>
+		<English>Seki Takakazu</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MARIA_SIBYLLA_MERIAN</Tag>
+		<English>Maria Sibylla Merian</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_CAROLINE_HERSCHEL</Tag>
+		<English>Caroline Herschel</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_WANG_ZHENYI</Tag>
+		<English>Wang Zhenyi</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MARY_ANNING</Tag>
+		<English>Mary Anning</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ADA_LOVELACE</Tag>
+		<English>Ada Lovelace</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SOFIA_KOVALEVSKAYA</Tag>
+		<English>Sofia Kovalevskaya</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_GEORGE_WASHINGTON_CARVER</Tag>
+		<English>George Washington Carver</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HENRIETTA_SWAN_LEAVITT</Tag>
+		<English>Henrietta Swan Leavitt</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_LISE_MEITNER</Tag>
+		<English>Lise Meitner</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_EMMY_NOETHER</Tag>
+		<English>Emmy Noether</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SRINIVASA_RAMANUJAN</Tag>
+		<English>Srinivasa Ramanujan</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KHADIJA_BINT_KHUWAYLID</Tag>
+		<English>Khadija bint Khuwaylid</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JACQUES_COEUR</Tag>
+		<English>Jacques Coeur</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JAKOB_FUGGER</Tag>
+		<English>Jakob Fugger</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_VIRJI_VORA</Tag>
+		<English>Virji Vora</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MITSUI_TAKATOSHI</Tag>
+		<English>Mitsui Takatoshi</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MAYER_AMSCHEL_ROTHSCHILD</Tag>
+		<English>Mayer Amschel Rothschild</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_WU_BINGJIAN</Tag>
+		<English>Wu Bingjian</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_BARBE_NICOLE_CLICQUOT</Tag>
+		<English>Barbe-Nicole Clicquot</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_IRINEU_EVANGELISTA_DE_SOUSA</Tag>
+		<English>Irineu Evangelista de Sousa</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_EFUNROYE_TINUBU</Tag>
+		<English>Efunroye Tinubu</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HETTY_GREEN</Tag>
+		<English>Hetty Green</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JAMSETJI_TATA</Tag>
+		<English>Jamsetji Tata</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_OMU_OKWEI</Tag>
+		<English>Omu Okwei</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MADAM_C_J_WALKER</Tag>
+		<English>Madam C. J. Walker</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HEMIUNU</Tag>
+		<English>Hemiunu</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_LI_CHUN</Tag>
+		<English>Li Chun</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SU_SONG</Tag>
+		<English>Su Song</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ISMAIL_AL_JAZARI</Tag>
+		<English>Ismail al-Jazari</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_TANAKA_HISASHIGE</Tag>
+		<English>Tanaka Hisashige</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_VLADIMIR_SHUKHOV</Tag>
+		<English>Vladimir Shukhov</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_EMILY_WARREN_ROEBLING</Tag>
+		<English>Emily Warren Roebling</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ELIJAH_MCCOY</Tag>
+		<English>Elijah McCoy</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_GRANVILLE_WOODS</Tag>
+		<English>Granville Woods</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MOKSHAGUNDAM_VISVESVARAYA</Tag>
+		<English>Mokshagundam Visvesvaraya</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ALBERTO_SANTOS_DUMONT</Tag>
+		<English>Alberto Santos-Dumont</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_LILLIAN_GILBRETH</Tag>
+		<English>Lillian Gilbreth</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_EDITH_CLARKE</Tag>
+		<English>Edith Clarke</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HEDY_LAMARR</Tag>
+		<English>Hedy Lamarr</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_FU_HAO</Tag>
+		<English>Fu Hao</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_BAI_QI</Tag>
+		<English>Bai Qi</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_LAUTARO</Tag>
+		<English>Lautaro</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_QIN_LIANGYU</Tag>
+		<English>Qin Liangyu</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_TECUMSEH</Tag>
+		<English>Tecumseh</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ANTONIO_MACEO</Tag>
+		<English>Antonio Maceo</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JUANA_AZURDUY</Tag>
+		<English>Juana Azurduy</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ABD_AL_QADIR</Tag>
+		<English>Abd al-Qadir</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_RANI_LAKSHMIBAI</Tag>
+		<English>Rani Lakshmibai</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SAMORI_TOURE</Tag>
+		<English>Samori Toure</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_YAA_ASANTEWAA</Tag>
+		<English>Yaa Asantewaa</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_CHING_SHIH</Tag>
+		<English>Ching Shih</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_LASKARINA_BOUBOULINA</Tag>
+		<English>Laskarina Bouboulina</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ANDREAS_MIAOULIS</Tag>
+		<English>Andreas Miaoulis</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_GRACE_O_MALLEY</Tag>
+		<English>Grace O'Malley</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HAYREDDIN_BARBAROSSA</Tag>
+		<English>Hayreddin Barbarossa</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KANHOJI_ANGRE</Tag>
+		<English>Kanhoji Angre</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MALAHAYATI</Tag>
+		<English>Malahayati</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_THOMAS_COCHRANE</Tag>
+		<English>Thomas Cochrane</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_WILLIAM_BROWN</Tag>
+		<English>William Brown</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MIGUEL_GRAU</Tag>
+		<English>Miguel Grau</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MAARTEN_TROMP</Tag>
+		<English>Maarten Tromp</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KUKI_YOSHITAKA</Tag>
+		<English>Kuki Yoshitaka</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JEAN_BART</Tag>
+		<English>Jean Bart</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JIM_CORBETT</Tag>
+		<English>Jim Corbett</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KENNETH_ANDERSON</Tag>
+		<English>Kenneth Anderson</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_FREDERICK_SELOUS</Tag>
+		<English>Frederick Selous</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_DELIA_AKELEY</Tag>
+		<English>Delia Akeley</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ANNIE_OAKLEY</Tag>
+		<English>Annie Oakley</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SACAGAWEA</Tag>
+		<English>Sacagawea</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HUGH_GLASS</Tag>
+		<English>Hugh Glass</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JIM_BRIDGER</Tag>
+		<English>Jim Bridger</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_DERSU_UZALA</Tag>
+		<English>Dersu Uzala</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_USAMA_IBN_MUNQIDH</Tag>
+		<English>Usama ibn Munqidh</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_GASTON_PHOEBUS</Tag>
+		<English>Gaston Phoebus</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_NOOR_INAYAT_KHAN</Tag>
+		<English>Noor Inayat Khan</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_VIRGINIA_HALL</Tag>
+		<English>Virginia Hall</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HARRIET_TUBMAN</Tag>
+		<English>Harriet Tubman</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JUAN_PUJOL_GARCIA</Tag>
+		<English>Juan Pujol Garcia</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_RICHARD_SORGE</Tag>
+		<English>Richard Sorge</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KRYSTYNA_SKARBEK</Tag>
+		<English>Krystyna Skarbek</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_NANCY_WAKE</Tag>
+		<English>Nancy Wake</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ELIZABETH_VAN_LEW</Tag>
+		<English>Elizabeth Van Lew</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_CHEVALIER_D_EON</Tag>
+		<English>Chevalier d'Eon</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SARAH_AARONSOHN</Tag>
+		<English>Sarah Aaronsohn</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JAMES_ARMISTEAD_LAFAYETTE</Tag>
+		<English>James Armistead Lafayette</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ROSE_O_NEAL_GREENHOW</Tag>
+		<English>Rose O'Neal Greenhow</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_AKASHI_MOTOJIRO</Tag>
+		<English>Akashi Motojiro</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_POLICARPA_SALAVARRIETA</Tag>
+		<English>Policarpa Salavarrieta</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KAWASHIMA_YOSHIKO</Tag>
+		<English>Kawashima Yoshiko</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_CLARA_BARTON</Tag>
+		<English>Clara Barton</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MARY_SEACOLE</Tag>
+		<English>Mary Seacole</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ELIZABETH_GARRETT_ANDERSON</Tag>
+		<English>Elizabeth Garrett Anderson</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ANANDIBAI_JOSHI</Tag>
+		<English>Anandibai Joshi</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_REBECCA_LEE_CRUMPLER</Tag>
+		<English>Rebecca Lee Crumpler</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KITASATO_SHIBASABURO</Tag>
+		<English>Kitasato Shibasaburo</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HIDEYO_NOGUCHI</Tag>
+		<English>Hideyo Noguchi</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_WU_LIEN_TEH</Tag>
+		<English>Wu Lien-teh</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_CARLOS_FINLAY</Tag>
+		<English>Carlos Finlay</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_OSWALDO_CRUZ</Tag>
+		<English>Oswaldo Cruz</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_EUGENIO_ESPEJO</Tag>
+		<English>Eugenio Espejo</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JAMES_AFRICANUS_HORTON</Tag>
+		<English>James Africanus Horton</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HUNAYN_IBN_ISHAQ</Tag>
+		<English>Hunayn ibn Ishaq</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HUA_TUO</Tag>
+		<English>Hua Tuo</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_TROTA_OF_SALERNO</Tag>
+		<English>Trota of Salerno</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_CHANAKYA</Tag>
+		<English>Chanakya</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SOLON</Tag>
+		<English>Solon</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_WEI_ZHENG</Tag>
+		<English>Wei Zheng</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ZHANG_JUZHENG</Tag>
+		<English>Zhang Juzheng</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_CHARLES_MAURICE_DE_TALLEYRAND</Tag>
+		<English>Charles-Maurice de Talleyrand</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KLEMENS_VON_METTERNICH</Tag>
+		<English>Klemens von Metternich</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ITO_HIROBUMI</Tag>
+		<English>Ito Hirobumi</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MIDHAT_PASHA</Tag>
+		<English>Midhat Pasha</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_DADABHAI_NAOROJI</Tag>
+		<English>Dadabhai Naoroji</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_GOPAL_KRISHNA_GOKHALE</Tag>
+		<English>Gopal Krishna Gokhale</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ANDRES_BELLO</Tag>
+		<English>Andres Bello</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JOSE_MARTI</Tag>
+		<English>Jose Marti</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KHAMA_III</Tag>
+		<English>Khama III</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ELEANOR_ROOSEVELT</Tag>
+		<English>Eleanor Roosevelt</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_FRANCES_PERKINS</Tag>
+		<English>Frances Perkins</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ALEXANDRA_KOLLONTAI</Tag>
+		<English>Alexandra Kollontai</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_EUGENE_FRANCOIS_VIDOCQ</Tag>
+		<English>Eugene Francois Vidocq</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KATE_WARNE</Tag>
+		<English>Kate Warne</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SONG_CI</Tag>
+		<English>Song Ci</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ALPHONSE_BERTILLON</Tag>
+		<English>Alphonse Bertillon</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_EDMOND_LOCARD</Tag>
+		<English>Edmond Locard</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JONATHAN_WHICHER</Tag>
+		<English>Jonathan Whicher</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JOSEPH_PETROSINO</Tag>
+		<English>Joseph Petrosino</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ISABELLA_GOODWIN</Tag>
+		<English>Isabella Goodwin</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JUAN_VUCETICH</Tag>
+		<English>Juan Vucetich</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_AZIZUL_HAQUE</Tag>
+		<English>Azizul Haque</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HEM_CHANDRA_BOSE</Tag>
+		<English>Hem Chandra Bose</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_OOKA_TADASUKE</Tag>
+		<English>Ooka Tadasuke</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_DI_RENJIE</Tag>
+		<English>Di Renjie</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_BAO_ZHENG</Tag>
+		<English>Bao Zheng</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HANS_GROSS</Tag>
+		<English>Hans Gross</English>
+	</TEXT>
+	<!-- loading-screen hints -->
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_1</Tag>
+		<English>Every citizen adds a point of disease, air pollution and water pollution to its city each turn, so the bigger a city grows, the more it needs buildings that clean up after it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_2</Tag>
+		<English>Named crimes, illnesses and pollution effects cannot be demolished: they move in by themselves when a city's crime, disease or pollution passes their threshold, and stay until that level falls back or a technology or building retires them.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_3</Tag>
+		<English>Tourism pays in gold, culture and happiness at every level, but the visitors also bring crime, disease and both kinds of pollution with them.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_4</Tag>
+		<English>Each tourism level after the first needs the lifestyle technology of its era: Classical Lifestyle for the second, Medieval Lifestyle for the third, and so on up to Galactic Lifestyle for the tenth.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_5</Tag>
+		<English>Every level of air or water pollution drives tourists away from a city, and most of them breed disease as well; many crimes keep tourists away too.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_6</Tag>
+		<English>Coastal pollution and Red Tide cut the food and commerce of a city's water tiles, and river pollution does the same to its river tiles, so clean water matters most to fishing and river towns.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_7</Tag>
+		<English>When crime runs high, hideouts and certain crimes such as Gangs start spawning hostile criminals inside the city, more often the higher the crime climbs, and many crimes make those criminals more experienced.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_8</Tag>
+		<English>Two crimes fight crime: Vigilantism and Armed Communities can appear in a lawless city and push its crime back down, although they still cost happiness.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_9</Tag>
+		<English>Late pollution has cures: a Deacidification Station ends Acid Rain in its city, an Ozone Generator ends Ozone Depletion and Climate Geoengineering ends Global Warming.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_10</Tag>
+		<English>Taming animals has a price: Animal Husbandry exposes disease-ridden cities to Anthrax and Smallpox, and Poultry Domestication to Bird Flu, unless the Outbreaks and Afflictions option is on.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_11</Tag>
+		<English>Most named illnesses stay with your cities until Smart Drugs in the Nanotech era; Antibiotics ends Smallpox much earlier, and Modern Health Care ends Diphtheria and Scurvy.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_12</Tag>
+		<English>Education has a hidden cost: the higher a city's education level, the more production, research and great people it gains but the more slowly it grows, while an ignorant city grows faster and produces less.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_13</Tag>
+		<English>The education of your capital changes how long anarchy lasts: a well-educated Palace city makes every change of civics or religion take longer, an ignorant one makes it shorter.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_14</Tag>
+		<English>Hunter promotions make a unit more likely to capture an animal alive, while Combat promotions do the opposite and make a kill more likely.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_15</Tag>
+		<English>The food and production from a hunt go to your nearest city, so hunting around a small city helps it grow.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_16</Tag>
+		<English>Before Sedentary Lifestyle a subdued animal appears beside its captor and has to be walked home; afterwards it is delivered straight to your nearest city (the Teleport Hunting Awards option does this from the start).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_17</Tag>
+		<English>From Canine Domestication on, killing certain wild animals has a small chance of leaving a resource such as Pig, Poultry or Deer on the tile, if the land suits it and the same resource is not next to it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_18</Tag>
+		<English>At sea, defeated creatures at first yield only Tales of them; small sea animals can be captured from Commercial Whaling and large ones from Marine Biology, and both go to your nearest coastal city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_19</Tag>
+		<English>Many subdued animals can be sent to fight in the games of one of your cities for gold, culture and a few turns of extra happiness; an Arena, Colosseum or stadium in that city raises the gold.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_20</Tag>
+		<English>A Subdued Aurochs or Subdued Horse released on open flat land inside your borders can found a Cow or Horse resource there: from Trade on it works half the time, and from Iron Working on it always works and comes with a Pasture.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_21</Tag>
+		<English>Each of the roughly four hundred cultures can be founded only once in the world; a culture does not use up one of its city's wonder slots, and it stays in the city if the city is captured.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_22</Tag>
+		<English>A culture needs its resource on a tile its city owns within its radius - the Ainu culture needs Beavers, for example - but that tile does not have to be improved or connected.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_23</Tag>
+		<English>Founding a culture gives you its culture resource, which unlocks that culture's units and heroes: the Aborigine culture allows Boomerang Throwers and the one-of-a-kind hero Mungo Man.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_24</Tag>
+		<English>Culture also sets how many National Wonders a city can hold, from two in a city without culture to more than thirty at the highest level, and twice as many in a One-City Challenge, unless wonder limits are disabled.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_25</Tag>
+		<English>Specialists also train troops: each Doctor gives health care units trained in its city extra experience, each Investigator does the same for law enforcement units and each Celebrity for entertainers.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_26</Tag>
+		<English>Doctor specialists add research and health, lower disease and earn points toward a Great Doctor; Lawyers add commerce, lower crime a little and earn points toward a Great Statesman.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_27</Tag>
+		<English>A Great Doctor can found Universal Health Care, which adds health in every city and fills each city's food box once, so all your cities grow at the same time.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_28</Tag>
+		<English>A Great Hunter can settle in a city as a specialist that adds five food every turn and gives explorer units trained there extra experience.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_29</Tag>
+		<English>Most Great People can abolish Slavery, Cannibalism or Human Sacrifice for your whole civilization; ending Slavery turns every settled slave into a free unit such as a Healer, a Story Teller or a Supply Merchant.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_30</Tag>
+		<English>Supply Merchants, Caravans, Trains and Freight can be spent in one of your cities to add production to whatever it is building.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_31</Tag>
+		<English>Food Merchants, Food Caravans, Food Trains and Food Freight can be spent in one of your cities to add food, though never more than the city still needs to grow.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_32</Tag>
+		<English>Buildings that employ citizens need staff: a city cannot start one unless its population is larger than what its buildings already employ plus what the new one needs.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_33</Tag>
+		<English>A city with Influential culture can build a Metropolitan Administration once you know Social Contract and then work a third ring of tiles; one game option grants that ring at Influential culture without the building.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_34</Tag>
+		<English>A military captive brought into one of your cities can be freed, sold once you know Trade, or retrained for gold: with a Fletcher's Hut it can become an Archer, with Barracks an Axeman or Spearman, once you have the technology.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_35</Tag>
+		<English>A captured Neanderthal can be turned, for a little gold and inside your own borders, into a Neanderthal Gatherer, Tracker or Spiked Clubman that fights and works for you.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_36</Tag>
+		<English>With the Fixed Borders option, civics such as Despotism, Monarchy or Closed Borders let your military units claim unowned tiles within reach of a city, and in war enemy tiles that do not touch an enemy city.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_37</Tag>
+		<English>With the Surround and Destroy option, a defender loses strength for every side on which your other units stand ready to attack it, so encircle a stack before you strike.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_38</Tag>
+		<English>With the Advanced Espionage option your spies gain new missions, among them cutting a city's power, sabotaging research, stirring up war weariness and even bribing a whole city to change sides.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_39</Tag>
+		<English>Investigator specialists add espionage points, lower their city's crime every turn and earn points toward a Great Detective.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_PJ_HINT_40</Tag>
+		<English>A Great Detective can found Scotland Yard: it cuts crime sharply in its city, doubles that city's espionage output and trains more experienced spies and law enforcement units.</English>
+	</TEXT>
+</Civ4GameText>

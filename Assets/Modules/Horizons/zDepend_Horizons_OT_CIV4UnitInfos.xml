@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons module, batch OT: gives the four OT builds to the three live space workers. -->
+<!-- Each entry re-declares an existing P2K unit with nothing but Builds; the modular loader merges it into the live entry -->
+<!-- (CvXMLLoadUtilitySet.cpp SetGlobalClassInfo, case 5-2: read, then copyNonDefaults from the existing entry). -->
+<!-- CvUnitInfo::copyNonDefaults unites the two Builds lists (CvUnitInfo.cpp 5334, CopyNonDefaultsFromVector adds every -->
+<!-- old build the new list lacks) and takes every other tag these three units use from the P2K entry. -->
+<!-- FormationType is restated on purpose: read() leaves it empty when the tag is absent and copyNonDefaults restores it -->
+<!-- only when it equals FORMATION_TYPE_DEFAULT (CvUnitInfo.cpp 4362 and 5854); all three units use that value. -->
+<!-- Do not add other tags here: a restated tag replaces the P2K value. -->
+<Civ4UnitInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4UnitSchema.xml">
+	<UnitInfos>
+		<UnitInfo>
+			<Type>UNIT_SOLARSAIL_WORKER</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_HABITAT_OUTPOST</BuildType>
+				<BuildType>BUILD_HZ_HABITAT_CLUSTER</BuildType>
+				<BuildType>BUILD_HZ_HABITAT_ARCHIPELAGO</BuildType>
+				<BuildType>BUILD_HZ_MIRROR_SWARM</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_MAGSAIL_WORKER</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_HABITAT_OUTPOST</BuildType>
+				<BuildType>BUILD_HZ_HABITAT_CLUSTER</BuildType>
+				<BuildType>BUILD_HZ_HABITAT_ARCHIPELAGO</BuildType>
+				<BuildType>BUILD_HZ_MIRROR_SWARM</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+		<UnitInfo>
+			<Type>UNIT_NANOWORKER</Type>
+			<Builds>
+				<BuildType>BUILD_HZ_HABITAT_OUTPOST</BuildType>
+				<BuildType>BUILD_HZ_HABITAT_CLUSTER</BuildType>
+				<BuildType>BUILD_HZ_HABITAT_ARCHIPELAGO</BuildType>
+				<BuildType>BUILD_HZ_MIRROR_SWARM</BuildType>
+			</Builds>
+			<FormationType>FORMATION_TYPE_DEFAULT</FormationType>
+		</UnitInfo>
+	</UnitInfos>
+</Civ4UnitInfos>

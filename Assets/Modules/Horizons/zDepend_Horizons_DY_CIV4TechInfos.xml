@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Horizons module, batch DY (round 16 "sunward"): sparse cost entry for a live technology. Engine merge
+     (CvXMLLoadUtilitySet.cpp 1640-1670): only iCost changes; every other tag keeps the core value. -->
+<Civ4TechInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4TechnologiesSchema.xml">
+	<TechInfos>
+		<TechInfo>
+			<Type>TECH_KARDASHEV_ASCENSION</Type>
+			<iCost>650000</iCost>
+		</TechInfo>
+	</TechInfos>
+</Civ4TechInfos>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Horizons module, batch OT: improvement art defines. Header and element order as in P2K_CIV4ArtDefines_Improvement.xml. -->
+<!-- Every model is one a live improvement art define already uses; only the buttons are new (painted by the art step). -->
+<!-- Habitat line: the Starbase model of the live Space Station (scale 1.0) and Satellite Station (scale 0.25), at three -->
+<!-- clearly different scales so that growth shows on the map. Mirror swarm: the solar array model, larger than the live -->
+<!-- Space Solar Array / Solar Concentrator (scale 1.0) that can stand on the neighbouring tile. -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<ImprovementArtInfos>
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_HABITAT_OUTPOST</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.15</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_Starbase/Starbase.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_Starbase/Starbase.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_habitat_outpost.dds</Button>
+		</ImprovementArtInfo>
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_HABITAT_CLUSTER</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.4</fScale>
+			<fInterfaceScale>0.5</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_Starbase/Starbase.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_Starbase/Starbase.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_habitat_cluster.dds</Button>
+		</ImprovementArtInfo>
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_HABITAT_ARCHIPELAGO</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>0.7</fScale>
+			<fInterfaceScale>0.75</fInterfaceScale>
+			<NIF>Art/Units/FinalFrontier_Starbase/Starbase.nif</NIF>
+			<KFM>Art/Units/FinalFrontier_Starbase/Starbase.kfm</KFM>
+			<Button>Art/Interface/Buttons/Horizons/hz_habitat_archipelago.dds</Button>
+		</ImprovementArtInfo>
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_MIRROR_SWARM</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.35</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Structures/Improvements/Solar/soltown.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Horizons/hz_mirror_swarm.dds</Button>
+		</ImprovementArtInfo>
+	</ImprovementArtInfos>
+</Civ4ArtDefines>

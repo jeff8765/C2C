@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../../../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_TRIGGER_HZ_GREAT_SURVEY_1</Tag>
+		<English>Travellers come home with tales of marvels in the wild places: stone that stands like towers above the plain, water that thunders over a cliff, ground that steams and smokes, colours no painter has mixed. No two tellers agree on where these places lie, and some are said to be in lands none of our people has ever seen. Shall our chroniclers gather every account and set these wonders on the maps? Whatever we decide holds for the whole world: no other nation will be asked.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_GREAT_SURVEY_1</Tag>
+		<English>Commission the survey - new natural wonders appear on wild, unimproved plots of this world, some in lands not yet explored.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_GREAT_SURVEY_3</Tag>
+		<English>Commission the Great Survey, and set worked land aside as reserves.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_GREAT_SURVEY_2</Tag>
+		<English>Leave the maps as they are.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_GREAT_SURVEY_HELP</Tag>
+		<English>Natural wonders the survey can chart: up to %d1, each on a wild plot with no resource, city, road or improvement and no other natural wonder within two plots. Those in lands we have not explored show themselves when our explorers find them.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_HZ_GREAT_SURVEY_3_HELP</Tag>
+		<English>Natural wonders the survey can chart: up to %d1. Where no open land is left, a worked or wooded plot - in our land or another nation's - becomes a reserve: its improvement is removed and its woods are cleared; roads stay. Never a resource, a city or an occupied plot.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_ATLAS_SURVEY_DONE_RESERVES</Tag>
+		<English>The Great Survey is complete. New natural wonders on the maps: %d1 (%d2 in lands we know). Set aside as reserves: %d3 plots of worked land and %d4 of woodland. The others wait for our explorers.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_ATLAS_SURVEY_DONE</Tag>
+		<English>The Great Survey is complete. New natural wonders on the maps: %d1 (%d2 in lands we know); the others wait for our explorers.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_ATLAS_SURVEY_NONE</Tag>
+		<English>The Great Survey is complete, but the surveyors found no wild place left to chart.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_ATLAS_CHARTED</Tag>
+		<English>Set on our maps by the Great Survey: %s1.</English>
+	</TEXT>
+</Civ4GameText>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Horizons module, batch GS: improvement art defines. Models of plan section 7 (A1-A4 by r10-art-a, E8 by r10-art-e)
+     at Art/Terrain/Horizons/hz_impr_<name>/hz_impr_<name>.nif once delivered in staging\GS\Assets\art (re-run gen_gs.py);
+     until then the live model (solar: soltown.nif, the live Solar Panels model; wind: the Wind Turbine). Buttons: live
+     ones until the painted buttons exist (PAINTED_BUTTONS in gen_gs.py). -->
+<Civ4ArtDefines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\..\Xml\Schema\Caveman2Cosmos.xsd">
+	<ImprovementArtInfos>
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_SOLAR_PANELS</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_solar_panels/hz_impr_solar_panels.nif</NIF>
+			<KFM/>
+			<Button>Art/electricity/Art/solarvoltplant.dds</Button>
+		</ImprovementArtInfo>
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_PHOTOVOLTAIC_PARK</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_photovoltaic_park/hz_impr_photovoltaic_park.nif</NIF>
+			<KFM/>
+			<Button>Art/electricity/Art/solarvoltplant.dds</Button>
+		</ImprovementArtInfo>
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_TANDEM_SOLAR_PARK</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_tandem_solar_park/hz_impr_tandem_solar_park.nif</NIF>
+			<KFM/>
+			<Button>Art/electricity/Art/solarvoltplant.dds</Button>
+		</ImprovementArtInfo>
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_COLONY_SOLAR_ARRAY</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_colony_solar_array/hz_impr_colony_solar_array.nif</NIF>
+			<KFM/>
+			<Button>Art/electricity/Art/solarvoltplant.dds</Button>
+		</ImprovementArtInfo>
+		<ImprovementArtInfo>
+			<Type>ART_DEF_IMPROVEMENT_HZ_AIRBORNE_WIND</Type>
+			<bExtraAnimations>0</bExtraAnimations>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<NIF>Art/Terrain/Horizons/hz_impr_airborne_wind/hz_impr_airborne_wind.nif</NIF>
+			<KFM/>
+			<Button>Art/Interface/Buttons/Builds/BuildWindgenerator.dds</Button>
+		</ImprovementArtInfo>
+	</ImprovementArtInfos>
+</Civ4ArtDefines>

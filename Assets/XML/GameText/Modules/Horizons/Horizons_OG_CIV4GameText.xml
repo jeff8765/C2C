@@ -1,0 +1,195 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../../../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_ORBITAL_OVERVIEW</Tag>
+		<English>Orbital 1 - Cities in Orbit</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_ORBITAL_OVERVIEW_PEDIA</Tag>
+		<English>Most of the light of the Sun never falls on a planet. A city that floats free in space can take as much of it as it can build mirrors for, and so, late in the game, far more people can live in orbit than on any world. The "Orbitals" part of the Horizons pack is about those cities.[PARAGRAPH:2][BOLD]Which cities are orbital[\BOLD][NEWLINE][ICON_BULLET]Cislunar habitats: cities founded in the open space around Earth and the Moon.[NEWLINE][ICON_BULLET]Deep-space colonies: cities in the open space of the inner and outer system and beyond Neptune, and the colonies on the small bodies (Mercury, asteroids, the cloud tops and moons of the giant planets, Kuiper objects), which are orbital stations in all but name.[NEWLINE][ICON_BULLET]Not orbital: cities on Earth and the surface colonies on the Moon, Mars, Venus and Titan. They keep what they had.[PARAGRAPH:2][BOLD]People are the resource[\BOLD][NEWLINE]An orbital city has no fields and no mines. What it has is room that it builds for itself, and people. Its new buildings pay in proportion to its population: production, research, gold and culture for every citizen, happiness and health as a share of the population. A habitat of fifty gets little from them; a city of four hundred gets eight times as much. So the way to make an orbital city strong is to make it large: [LINK=CONCEPT_HZ_ORBITAL_HULLS]hulls and life support[\LINK] first, then the [LINK=CONCEPT_HZ_ORBITAL_DISTRICTS]districts[\LINK].[PARAGRAPH:2][BOLD]How large[\BOLD][NEWLINE]A city eats 3.6 food per citizen and 0.2 more per citizen for every citizen it has, so each doubling of the population costs four times the food. The colony core that every space city receives carries a city to about 200 citizens late in the Stellar era. The six hulls add about 15,130 food on top (and 10,000 more with the last technology): a ceiling of about 340 citizens, and 450 at the very end. A city nears its ceiling slowly: the last thirty citizens take longer than the first two hundred. Earth cities stand at 120 to 150 by then.[PARAGRAPH:2][BOLD]Where to read on[\BOLD][NEWLINE][ICON_BULLET][LINK=CONCEPT_HZ_ORBITAL_HULLS]Orbital 2[\LINK] - hulls, life support, and why a large city needs both.[NEWLINE][ICON_BULLET][LINK=CONCEPT_HZ_ORBITAL_DISTRICTS]Orbital 3[\LINK] - the districts that pay per citizen.[NEWLINE][ICON_BULLET][LINK=CONCEPT_HZ_ORBITAL_FOUNDING]Orbital 4[\LINK] - founding new orbital cities late and filling them quickly; the space around the city.[NEWLINE][ICON_BULLET][LINK=CONCEPT_HZ_ORBITAL_WONDERS]Orbital 5[\LINK] - wonders, power beamed to the planets, and events.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_ORBITAL_HULLS</Tag>
+		<English>Orbital 2 - Hulls and Life Support</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_ORBITAL_HULLS_PEDIA</Tag>
+		<English>Two chains of buildings decide how many people an orbital city can hold. Each building needs the one before it in the same city.[PARAGRAPH:2][BOLD]The hull chain - food, room and happiness[\BOLD][NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_BERNAL_SPHERE]Bernal Sphere[\LINK] ([LINK=TECH_PLANETARY_MANUFACTURING]Planetary Manufacturing[\LINK]): +40 food.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_STANFORD_TORUS]Stanford Torus[\LINK] ([LINK=TECH_ORBITAL_FLIGHT]Orbital Flight[\LINK]): +90 food; happiness worth 4 percent of the population.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_CYLINDER_ARCHIPELAGO]Cylinder Archipelago[\LINK] ([LINK=TECH_ASTEROID_EXTRACTION]Asteroid Extraction[\LINK]): +500 food; +500 more with [LINK=TECH_EXTRATERRESTRIAL_AGRICULTURE]Extraterrestrial Agriculture[\LINK]; happiness worth 6 percent of the population.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_HABITAT_CONSTELLATION]Habitat Constellation[\LINK] ([LINK=TECH_COLONY_ARCOLOGY]Colony Arcology[\LINK]): +2,500 food; happiness worth 8 percent of the population; the city must have more than 100 citizens while it is being built.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_HABITAT_BELT]Habitat Belt[\LINK] ([LINK=TECH_PLANET_CRACKING]Planet Cracking[\LINK]): +4,500 food; happiness worth 10 percent of the population; the city must have more than 160 citizens while it is being built.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_SUNWARD_HABITAT_SHELL]Sunward Habitat Shell[\LINK] ([LINK=TECH_ASTROENGINEERING]Astroengineering[\LINK]): +4,000 food; +3,000 more with [LINK=TECH_STELLAR_ENGINE]Stellar Engine[\LINK]; +10,000 more with [LINK=TECH_KARDASHEV_ASCENSION]Kardashev Ascension[\LINK]; happiness worth 12 percent of the population; the city must have more than 220 citizens while it is being built.[NEWLINE]The population needed for the three largest hulls must be held until the hull is finished; if the city falls back to the line while building, the hull leaves the queue and the work done is kept. A finished hull never switches off, however far the city shrinks. A city that has just grown past the line sees the hull in its list on the following turn.[PARAGRAPH:2][BOLD]The life-support chain - health and clean air[\BOLD][NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_SLAG_SHIELD_SHELL]Slag Shield Shell[\LINK] ([LINK=TECH_PLANETARY_EXTRACTION]Planetary Extraction[\LINK]): health worth 4 percent of the population.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_RADIATOR_VANE_ARRAY]Radiator Vane Array[\LINK] ([LINK=TECH_PHOTON_THERMODYNAMICS]Photon Thermodynamics[\LINK]): health worth 6 percent of the population; removes 1 air pollution per citizen each turn.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_COMET_CISTERN]Comet Cistern[\LINK] ([LINK=TECH_KUIPER_BELT_EXPLORATION]Kuiper Belt Exploration[\LINK]): health worth 8 percent of the population; removes 1 water pollution per citizen each turn.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_WILDERNESS_CYLINDER]Wilderness Cylinder[\LINK] ([LINK=TECH_ASTROECOLOGY]Astroecology[\LINK]): health worth 10 percent of the population; removes 1 disease per citizen each turn.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_ECOPOIESIS_CORE]Ecopoiesis Core[\LINK] ([LINK=TECH_HZ_ECOPOIESIS]Ecopoiesis[\LINK]): health worth 12 percent of the population; removes 1 disease per citizen each turn; removes 1 air pollution per citizen each turn; removes 1 water pollution per citizen each turn.[NEWLINE][PARAGRAPH:2][BOLD]Why both[\BOLD][NEWLINE]Every citizen brings about one point of unhappiness and one of ill health, and in this game every citizen also adds one point of disease, one of air pollution and one of water pollution to the city each turn. In a city of four hundred that would mean every plague in the book. The whole hull chain gives happiness worth 40 percent of the population and the whole life-support chain health worth 40 percent, and the life-support buildings remove pollution and disease at the rate the citizens make them. Build them in step with the hulls.[PARAGRAPH:2][BOLD]Crime and schooling[\BOLD][NEWLINE]Crime rises and education falls with every citizen too, faster on higher difficulty levels (at Noble 2.5 crime and 1.5 education per citizen each turn). [LINK=BUILDING_HZ_HABITAT_ASSEMBLY_HALL]Habitat Council Hall[\LINK], [LINK=BUILDING_HZ_HULL_WARDEN_NETWORK]Hull Warden Network[\LINK], [LINK=BUILDING_HZ_HABITAT_LEAGUE_CHAMBER]Habitat League Chamber[\LINK] each remove 1 crime per citizen every turn; [LINK=BUILDING_HZ_FREEFALL_INSTITUTES]Freefall Institutes[\LINK] and [LINK=BUILDING_HZ_SWARM_ACADEMY]Swarm Academy[\LINK] each add 1 education per citizen. On the highest difficulty levels that is not enough alone: keep building the ordinary police and school buildings of space cities as well.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_ORBITAL_DISTRICTS</Tag>
+		<English>Orbital 3 - Districts (People Are the Resource)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_ORBITAL_DISTRICTS_PEDIA</Tag>
+		<English>Districts turn citizens into output. Each of the four lines has three buildings; the work, minds and market lines run through the last three eras, the culture line begins in the Transhuman era. In the work, minds and market lines each building needs the one before it; the Festival of a Thousand Hulls needs the Sunward Promenade, and the Axial Park stands alone. The numbers are per citizen of the city.[PARAGRAPH:2][BOLD]Work - production[\BOLD][NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_SPINDLE_WORKSHOPS]Spindle Workshops[\LINK] ([LINK=TECH_AUTOMATED_ROBOTICS]Automated Robotics[\LINK]): +1 production per citizen.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_ZERO_G_ASSEMBLY_HALLS]Zero-G Assembly Halls[\LINK] ([LINK=TECH_MEGASTRUCTURE_ENGINEERING]Megastructure Engineering[\LINK]): +3 production per citizen.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_SWARM_FABRICATION_COMMONS]Swarm Fabrication Commons[\LINK] ([LINK=TECH_MOLECULAR_ASSEMBLY]Molecular Assembly[\LINK]): +6 production per citizen.[NEWLINE]Together +10 production per citizen: about 3,400 in a city of 340.[PARAGRAPH:2][BOLD]Minds - research[\BOLD][NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_RING_COLLEGES]Ring Colleges[\LINK] ([LINK=TECH_ADVANCED_COMPUTERS]Advanced Computers[\LINK]): +1 research per citizen.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_FREEFALL_INSTITUTES]Freefall Institutes[\LINK] ([LINK=TECH_WHOLE_BRAIN_EMULATION]Whole Brain Emulation[\LINK]): +2 research per citizen.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_SWARM_ACADEMY]Swarm Academy[\LINK] ([LINK=TECH_STELLAR_COMPUTING]Stellar Computing[\LINK]): +4 research per citizen.[NEWLINE]Together +7 research per citizen: about 2,380 in a city of 340.[PARAGRAPH:2][BOLD]Markets - gold[\BOLD][NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_RING_BAZAAR]Ring Bazaar[\LINK] ([LINK=TECH_MEGACORPORATIONS]Megacorporations[\LINK]): +1 gold per citizen.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_INTER_HABITAT_EXCHANGE]Inter-Habitat Exchange[\LINK] ([LINK=TECH_KNOWLEDGE_MERCANTILISM]Knowledge Mercantilism[\LINK]): +2 gold per citizen.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_SWARM_BOURSE]Swarm Bourse[\LINK] ([LINK=TECH_CLOSED_ECONOMIES]Closed Economies[\LINK]): +4 gold per citizen.[NEWLINE]Together +7 gold per citizen: about 2,380 in a city of 340.[PARAGRAPH:2][BOLD]Culture[\BOLD][NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_SUNWARD_PROMENADE]Sunward Promenade[\LINK] ([LINK=TECH_TRANSHUMAN_LIFESTYLE]Transhuman Lifestyle[\LINK]): +1 culture per citizen.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_AXIAL_PARK]Axial Park[\LINK] ([LINK=TECH_WEIGHTLESS_FLIGHT]Weightless Flight[\LINK]): +1.5 culture per citizen.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_FESTIVAL_OF_A_THOUSAND_HULLS]Festival of a Thousand Hulls[\LINK] ([LINK=TECH_CULTURAL_EVOLUTION]Cultural Evolution[\LINK]): +3 culture per citizen.[NEWLINE]Together +5.5 culture per citizen: about 1,870 in a city of 340.[PARAGRAPH:2]Production per citizen is added as it stands. Research, gold and culture per citizen are multiplied by the city's own percentage bonuses, like any building commerce.[PARAGRAPH:2][BOLD]Government of a large city[\BOLD][NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_HABITAT_ASSEMBLY_HALL]Habitat Council Hall[\LINK] ([LINK=TECH_BINARY_LEGISLATION]Binary Legislation[\LINK]): maintenance -15 percent; removes 1 crime per citizen each turn.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_HULL_WARDEN_NETWORK]Hull Warden Network[\LINK] ([LINK=TECH_MOLECULAR_SCANNING]Molecular Scanning[\LINK]): +1 espionage per citizen; removes 1 crime per citizen each turn.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_HABITAT_LEAGUE_CHAMBER]Habitat League Chamber[\LINK] ([LINK=TECH_COLONY_GOVERNANCE]Colony Governance[\LINK]): maintenance -20 percent; removes 1 crime per citizen each turn; +3 happiness; +25 percent Great People.[NEWLINE][PARAGRAPH:2][BOLD]Specialists and guilds[\BOLD][NEWLINE]In a city of hundreds nearly everyone is a specialist: there are a few dozen tiles to work at most, and late civics open the specialist posts to all. Three buildings make every one of them count: [LINK=BUILDING_HZ_OPEN_WORKSHOPS]Open Workshops[\LINK], [LINK=BUILDING_HZ_VOCATION_EXCHANGE]Vocation Exchange[\LINK], [LINK=BUILDING_HZ_POSTHUMAN_GUILDS]Posthuman Guilds[\LINK]. With Open Workshops every Engineer working in this city gives one more production; the Vocation Exchange pays half a gold and half a research for every citizen, and with it every Scientist gives one more research, every Merchant one more gold and every Artist one more culture; the Posthuman Guilds give each of the four one more again. A city governor left to itself makes nearly everyone an Engineer. Open Workshops also give one production for every ordinary Citizen, for the cities that still have people without a post.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_ORBITAL_FOUNDING</Tag>
+		<English>Orbital 4 - New Cities and the Space Around Them</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_ORBITAL_FOUNDING_PEDIA</Tag>
+		<English>A city founded in the Stellar era should not start as a Nanotech outpost. Three things help.[PARAGRAPH:2][BOLD]Standard hulls for new cities[\BOLD][NEWLINE]Once a later technology is known, these buildings are placed in every NEW orbital city on the day it is founded, by any settler:[NEWLINE][ICON_BULLET]with [LINK=TECH_ORBITAL_MEGASTRUCTURES]Orbital Megastructures[\LINK]: [LINK=BUILDING_HZ_BERNAL_SPHERE]Bernal Sphere[\LINK], [LINK=BUILDING_HZ_SLAG_SHIELD_SHELL]Slag Shield Shell[\LINK].[NEWLINE][ICON_BULLET]with [LINK=TECH_COLONY_ARCOLOGY]Colony Arcology[\LINK]: [LINK=BUILDING_HZ_STANFORD_TORUS]Stanford Torus[\LINK], [LINK=BUILDING_HZ_RADIATOR_VANE_ARRAY]Radiator Vane Array[\LINK].[NEWLINE][ICON_BULLET]with [LINK=TECH_PLANET_CRACKING]Planet Cracking[\LINK]: [LINK=BUILDING_HZ_SPINDLE_WORKSHOPS]Spindle Workshops[\LINK], [LINK=BUILDING_HZ_RING_COLLEGES]Ring Colleges[\LINK], [LINK=BUILDING_HZ_RING_BAZAAR]Ring Bazaar[\LINK].[NEWLINE][PARAGRAPH:2][BOLD]Seed ships and liners[\BOLD][NEWLINE][ICON_BULLET][LINK=UNIT_HZ_HABITAT_SEEDSHIP]Habitat Seedship[\LINK] ([LINK=TECH_ORBITAL_MEGASTRUCTURES]Orbital Megastructures[\LINK], 9,000 production): Can found a city in open space: Cislunar Space, the Inner Solar System or the Outer Solar System (not on a planet, moon or asteroid, and not in Transneptunian Space, which it cannot enter before Solar Ordnance). The new city starts with 20 population and four habitat buildings: Bernal Sphere, Stanford Torus, Slag Shield Shell and Radiator Vane Array. The ship is used up. Build it in a city with a Cislunar Spaceport or a Deep Space Docking Bay.[NEWLINE][ICON_BULLET][LINK=UNIT_HZ_COLONY_ARK]Colony Ark[\LINK] ([LINK=TECH_COLONY_ARCOLOGY]Colony Arcology[\LINK], 16,000 production): Can found a city in open space: Cislunar Space, the Inner Solar System, the Outer Solar System or Transneptunian Space (not on a planet, moon or asteroid). The new city starts with 50 population and eight habitat buildings: Bernal Sphere, Stanford Torus, Slag Shield Shell, Radiator Vane Array, Cylinder Archipelago, Comet Cistern, Spindle Workshops and Ring Colleges. Cannot enter Transneptunian Space before Solar Ordnance. The ship is used up. Build it in a city with a Cislunar Spaceport or a Deep Space Docking Bay.[NEWLINE][ICON_BULLET][LINK=UNIT_HZ_SWARM_SEEDER]Swarm Seeder[\LINK] ([LINK=TECH_ASTROENGINEERING]Astroengineering[\LINK], 28,000 production): Can found a city in open space: Cislunar Space, the Inner Solar System, the Outer Solar System or Transneptunian Space (not on a planet, moon or asteroid). The new city starts with 100 population and twelve habitat buildings: Bernal Sphere, Stanford Torus, Slag Shield Shell, Radiator Vane Array, Cylinder Archipelago, Comet Cistern, Spindle Workshops, Ring Colleges, Ring Bazaar, Zero-G Assembly Halls, Freefall Institutes and Inter-Habitat Exchange. Cannot enter Transneptunian Space before Solar Ordnance. The ship is used up. Build it in a city with a Cislunar Spaceport or a Deep Space Docking Bay.[NEWLINE][ICON_BULLET][LINK=UNIT_HZ_EMIGRANT_LINER]Emigrant Liner[\LINK] ([LINK=TECH_PLANETARY_TRADE]Planetary Trade[\LINK], 7,000 production): Can settle its passengers in one of your own cities in open space (Cislunar Space, the Inner Solar System, the Outer Solar System or Transneptunian Space): the city gains 3 population and the ship is used up. Not possible while that city is in disorder or occupied, or when it could not feed the newcomers, and not in cities on a planet, moon or asteroid. Can be built only in Earth cities with a Commercial Spaceport or a Space Station.[NEWLINE][ICON_BULLET][LINK=UNIT_HZ_EXODUS_FLEET]Exodus Fleet[\LINK] ([LINK=TECH_FUSION_SPACECRAFT]Fusion Spacecraft[\LINK], 20,000 production): Can settle its passengers in one of your own cities in open space (Cislunar Space, the Inner Solar System, the Outer Solar System or Transneptunian Space): the city gains 10 population and the ship is used up. Not possible while that city is in disorder or occupied, or when it could not feed the newcomers, and not in cities on a planet, moon or asteroid. Can be built only in Earth cities with a Commercial Spaceport or a Space Station.[NEWLINE][PARAGRAPH:2][BOLD]The space around the city[\BOLD][NEWLINE]Open space yields one commerce and nothing else until it is improved. Besides the solar arrays, space workers can now build:[NEWLINE][ICON_BULLET][LINK=IMPROVEMENT_HZ_HABITAT_OUTPOST]Habitat Outpost[\LINK]: 1 food, 0 production, 3 commerce to begin with, more with later technologies; grows into Habitat Cluster while a city works it, once [LINK=TECH_ORBITAL_MEGASTRUCTURES]Orbital Megastructures[\LINK] is known.[NEWLINE][ICON_BULLET][LINK=IMPROVEMENT_HZ_HABITAT_CLUSTER]Habitat Cluster[\LINK]: 3 food, 0 production, 5 commerce to begin with, more with later technologies; grows into Habitat Flotilla while a city works it, once [LINK=TECH_COLONY_ARCOLOGY]Colony Arcology[\LINK] is known.[NEWLINE][ICON_BULLET][LINK=IMPROVEMENT_HZ_HABITAT_ARCHIPELAGO]Habitat Flotilla[\LINK]: 6 food, 1 production, 8 commerce to begin with, more with later technologies.[NEWLINE][ICON_BULLET][LINK=IMPROVEMENT_HZ_MIRROR_SWARM]Statite Mirror Swarm[\LINK]: 0 food, 11 production, 4 commerce to begin with, more with later technologies.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_TETHER_COMMONS]Tether Commons[\LINK] ([LINK=TECH_COLONY_GOVERNANCE]Colony Governance[\LINK]): Gives the city a free specialist for every Habitat Flotilla inside its work radius, whether the tile is worked or not, with a little happiness and culture; outposts and clusters do not count, and it can only be built once a flotilla lies within the city's reach. Automated workers judge a tile by its yield alone and will build over habitats unless Automated Workers Leave Old Improvements is switched on.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_MIRROR_FURNACE_WORKS]Mirror Furnace Works[\LINK] ([LINK=TECH_ASTEROID_EXTRACTION]Asteroid Extraction[\LINK]): Adds production and engineer slots, and raises the production of the tiles the city works. It needs a Statite Mirror Swarm within the city's work radius, so only cities with inner-system space around them can build it; it pays best in a city ringed with mirror swarms.[NEWLINE][PARAGRAPH:2][BOLD]Order of work in a new city[\BOLD][NEWLINE]Hull, shield, radiators first: food, happiness and health. Then the work district, so that the next buildings come quickly. Research, market and culture districts pay in proportion to size, so they are worth more the later they come - but they cost the same.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_ORBITAL_WONDERS</Tag>
+		<English>Orbital 5 - Wonders, Power and Events</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_HZ_ORBITAL_WONDERS_PEDIA</Tag>
+		<English>[BOLD]Wonders of the orbital age[\BOLD][NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_SPACE_STUDIES_INSTITUTE]Space Studies Institute[\LINK] - National Wonder, built on Earth, [LINK=TECH_LUNAR_BASES]Lunar Bases[\LINK]. The Earth-side root of the orbital age: research and scientist slots here, and Slag Shield Shells and Bernal Spheres are built faster in all your habitats. The city must have at least 12 citizens to build it.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_ORBITAL_HERITAGE_TRUST]Orbital Heritage Trust[\LINK] - National Wonder, cislunar habitats, [LINK=TECH_LUNAR_TOURISM]Lunar Tourism[\LINK]. Needs both Skylab and Mir in your empire. Every cislunar colony you own gains culture, and the host city draws tourists.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_KALPANA_ONE]Kalpana One[\LINK] - World Wonder, cislunar habitats, [LINK=TECH_AUTOMATED_URBANIZATION]Automated Urbanization[\LINK]. A healthy home for a crowd: the city gains health in proportion to its population. The city must have at least 20 citizens to build it; take it in a cislunar city that is about to outgrow its health.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_NOORDUNGS_WHEEL]Noordung's Wheel[\LINK] - World Wonder, cislunar habitats, [LINK=TECH_HZ_SPIN_GRAVITY]Spin Gravity[\LINK]. Turns the population of a near-Earth habitat into research: every citizen adds to the city's science, and the station widens its view. Build it early in a growing cislunar city.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_CORIOLIS_CLINIC]The Coriolis Clinic[\LINK] - National Wonder, any orbital city, [LINK=TECH_HZ_SPIN_GRAVITY]Spin Gravity[\LINK]. Medicine for the spin-born: better health in all your cities, doctor slots and less disease here. The city must have at least 40 citizens to build it.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_TSIOLKOVSKYS_GREENHOUSE]Tsiolkovsky's Greenhouse[\LINK] - World Wonder, any orbital city, [LINK=TECH_VERTICAL_FARMING]Vertical Farming[\LINK]. A food wonder for orbital megacities: every citizen adds food, which raises the size the city can reach. The city must have at least 15 citizens to build it; choose one where food, not happiness or health, holds it back.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_ISLAND_ONE]Island One[\LINK] - World Wonder, cislunar habitats, [LINK=TECH_SUPERSTRONG_ALLOYS]Superstrong Alloys[\LINK]. The model every later sphere copies: each Bernal Sphere hull you own earns gold and culture. Build it in the first cislunar city that raises a Bernal Sphere.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_HABITAT_REGISTRY]Habitat Registry[\LINK] - National Wonder, any orbital city, [LINK=TECH_BINARY_LEGISLATION]Binary Legislation[\LINK]. Pays for itself in a large orbital empire: every cislunar and deep-space colony you own earns gold and research. Needs four cislunar colonies before it can be built.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_ORBITAL_MIGRATION_AUTHORITY]Orbital Migration Authority[\LINK] - National Wonder, any orbital city, [LINK=TECH_PLANETARY_TRADE]Planetary Trade[\LINK]. Speeds growth: one extra citizen in every city at once, faster growth here, and this city builds Habitat Seedships, Colony Arks and Swarm Seeders faster. The city must have at least 30 citizens to build it.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_ALDRIN_CYCLERS]The Aldrin Cyclers[\LINK] - World Wonder, any orbital city, [LINK=TECH_HZ_CYCLER_ORBITS]Cycler Orbits[\LINK]. Trade and travel between worlds: extra trade routes here and in every city, and richer routes from this city (an orbital city trades only with cities joined to it by trajectory routes). Best in a busy market habitat.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_HULL_STANDARDS_BUREAU]Hull Standards Bureau[\LINK] - National Wonder, any orbital city, [LINK=TECH_MEGASTRUCTURE_ENGINEERING]Megastructure Engineering[\LINK]. Makes every hull of the habitat chain faster to build in all your cities. Build it in an industrial habitat with Zero-G Assembly Halls before a wave of hull upgrades.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_GREAT_LIGHTSAIL_REGATTA]The Great Lightsail Regatta[\LINK] - World Wonder, any orbital city, [LINK=TECH_PHOTONIC_SATELLITES]Photonic Satellites[\LINK]. A festival city: happiness grows with its population, and every city is a little happier. Build it in a large habitat with a Sunward Promenade.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_DROPLET_CURTAIN]The Droplet Curtain[\LINK] - World Wonder, any orbital city, [LINK=TECH_THERMAL_NEGATION]Thermal Negation[\LINK]. Heat, not power, limits industry in space: with this curtain every citizen adds production. Build it in an industrial habitat with a Radiator Vane Array; the city must have at least 60 citizens to build it.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_BUBBLEWORLD]Bubbleworld[\LINK] - World Wonder, deep-space colonies, [LINK=TECH_ASTEROID_EXTRACTION]Asteroid Extraction[\LINK]. A deep-space foundry: a large production bonus, engineer slots and great engineers. Needs an asteroid field within the city's reach.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_CERES_MEGASATELLITE]Ceres Megasatellite[\LINK] - World Wonder, deep-space colonies, [LINK=TECH_COLONY_ARCOLOGY]Colony Arcology[\LINK]. Rewards a swarm of linked habitats: each Habitat Constellation you own earns gold and research, and the host city gains food. Needs a deep-space city with an asteroid's surface within its reach and a Habitat Constellation.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_MONUMENT_TO_THE_FIRST_BILLION]Monument to the First Billion[\LINK] - World Wonder, any orbital city, [LINK=TECH_COLONY_GOVERNANCE]Colony Governance[\LINK]. Celebrates the crowd: a great city gains culture for every citizen, and all your cities are happier. The city must have at least 150 citizens to build it.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_SUNLIGHT_COMMONS]The Sunlight Commons[\LINK] - World Wonder, any orbital city, [LINK=TECH_COSMIC_PERSPECTIVE]Cosmic Perspective[\LINK]. Shares light across the swarm: every city gains happiness and health, and the host city gains food. Build it in a habitat with a Habitat League Chamber.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_BERNAL_ACADEMY]The Bernal Academy[\LINK] - National Wonder, any orbital city, [LINK=TECH_DATA_ARCHIVAL]Data Archival[\LINK]. Education across the swarm: every Freefall Institutes district you own gains research, and this city gains scientists and education.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_DYSON_TREE_GROVE]The Dyson Tree Grove[\LINK] - World Wonder, deep-space colonies, [LINK=TECH_ADAPTIVE_RADIATION]Adaptive Radiation[\LINK]. Living air for the outer dark: the trees feed this city and keep it healthy in proportion to its population, and all your cities gain health. Needs a city in trans-Neptunian space or near a Kuiper belt object.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_TOPOPOLIS]The Topopolis[\LINK] - World Wonder, deep-space colonies, [LINK=TECH_ORBITAL_ENGINEERING]Orbital Engineering[\LINK]. The final orbital megacity: a vast harvest raises the city's ceiling, and every citizen adds production and even more commerce. Needs a Habitat Belt and the inner Solar System within reach, and the city must have at least 250 citizens to build it.[NEWLINE][PARAGRAPH:2][BOLD]Power and goods for the planets[\BOLD][NEWLINE]Orbital cities make three trade goods: [LINK=BONUS_HZ_BEAMED_POWER]Beamed Power[\LINK], [LINK=BONUS_HZ_HABITAT_MODULES]Habitat Modules[\LINK], [LINK=BONUS_HZ_ORBITAL_HARVEST]Orbital Harvest[\LINK]. Each has a producer in orbit and receivers or users on the worlds:[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_PHASED_ARRAY_TRANSMITTER]Phased-Array Power Transmitter[\LINK] ([LINK=TECH_HZ_ORBITAL_SOLAR_POWER]Orbital Solar Power[\LINK]): Build it in an orbital city that already has a solar array to create Beamed Power and earn gold from power sales. Each transmitter you own adds gold to every rectenna you own on Earth, the Moon, Mars and Titan, so the power bill of the planets grows with every collector you put in orbit; every rectenna needs at least one transmitter somewhere in your empire.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_RECTENNA_FARM]Rectenna Farm[\LINK] ([LINK=TECH_HZ_ORBITAL_SOLAR_POWER]Orbital Solar Power[\LINK]): Gives an Earth city clean electric power with no fuel and no smoke, solid production, and supplies Beamed Power to the city and its trade network. Each transmitter you own adds gold to every rectenna you own. Needs a Phased-Array Power Transmitter anywhere in your empire; a single transmitter is enough for every Earth city.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_LUNAR_NIGHT_RECTENNA]Lunar Night Rectenna[\LINK] ([LINK=TECH_HZ_ORBITAL_SOLAR_POWER]Orbital Solar Power[\LINK]): Gives a lunar city electric power, a production bonus and a little health, and supplies Beamed Power there. Needs a Phased-Array Power Transmitter anywhere in your empire.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_DUST_STORM_RECTENNA]Dust-Storm Rectenna[\LINK] ([LINK=TECH_HZ_ORBITAL_SOLAR_POWER]Orbital Solar Power[\LINK]): Gives a Martian city electric power, extra food and some production, and supplies Beamed Power there. Needs a Phased-Array Power Transmitter anywhere in your empire.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_TITAN_RELAY_RECTENNA]Titan Relay Rectenna[\LINK] ([LINK=TECH_ABYSS_COLONIZATION]Abyss Colonization[\LINK]): Gives a Titan city production and health that grows with its population, and supplies Beamed Power there. Needs a Phased-Array Power Transmitter anywhere in your empire.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_BEAMED_POWER_MAINS]Beamed Power Mains[\LINK] ([LINK=TECH_ELECTROMAGNETIC_VOLTAGE]Electromagnetic Voltage[\LINK]): Gives production for every citizen, so it is best in your largest Earth cities. It needs Beamed Power continuously: if the city loses access to it, the mains stop working until supply returns.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_PERPETUAL_HARVEST_DECKS]Perpetual Harvest Decks[\LINK] ([LINK=TECH_EXTRATERRESTRIAL_AGRICULTURE]Extraterrestrial Agriculture[\LINK]): Gives an orbital city extra food and creates Orbital Harvest for your colonies and for Earth. It needs Photosynthetic Bay Farms and one of the large habitat hulls, from the Cylinder Archipelago onward, in the city.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_HARVEST_DOWNPORT]Orbital Harvest Downport[\LINK] ([LINK=TECH_EXTRATERRESTRIAL_AGRICULTURE]Extraterrestrial Agriculture[\LINK]): Lands Orbital Harvest on Earth and spreads it through the city's trade network, with a little gold. Needs a Commercial Spaceport in the city and Perpetual Harvest Decks in your empire; each further downport needs more decks.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_COLONY_PROVISION_DEPOT]Colony Provision Depot[\LINK] ([LINK=TECH_EXTRATERRESTRIAL_AGRICULTURE]Extraterrestrial Agriculture[\LINK]): Gives a colony on the Moon, Mars, Venus or Titan extra food and supplies Orbital Harvest there. Needs Perpetual Harvest Decks anywhere in your empire.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_ORBITAL_PRODUCE_MARKET]Orbital Produce Market[\LINK] ([LINK=TECH_GALACTIC_LIFESTYLE]Galactic Lifestyle[\LINK]): Gives an Earth city food and health, and more health if it also has Cultured Meat. It needs Orbital Harvest continuously and switches off while the city has none.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_HABITAT_MODULE_WORKS]Habitat Module Works[\LINK] ([LINK=TECH_MEGASTRUCTURE_ENGINEERING]Megastructure Engineering[\LINK]): Build it in an orbital city with a truss or assembly yard to create Habitat Modules, with some production and gold. The modules speed up habitat hulls in orbit and let the Moon and Mars build prefabricated dome quarters.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_HULL_OUTFITTING_DOCK]Modular Hull Outfitting Dock[\LINK] ([LINK=TECH_EVOLVED_CONSTRUCTION]Evolved Construction[\LINK]): Makes every habitat hull from the Bernal Sphere to the Sunward Habitat Shell faster to build in this city. It works only while the city has Habitat Modules; the surest way is to build it in a city with its own Habitat Module Works.[NEWLINE][ICON_BULLET][LINK=BUILDING_HZ_PREFAB_DOME_QUARTER]Prefabricated Dome Quarter[\LINK] ([LINK=TECH_EVOLVED_CONSTRUCTION]Evolved Construction[\LINK]): Gives a lunar or Martian city happiness and health, and more happiness if it has Beamed Power. Needs a Habitat Module Works anywhere in your empire to ship the modules down.[NEWLINE][PARAGRAPH:2][BOLD]Events[\BOLD][NEWLINE]18 new events can happen in orbital cities when random events are switched on: holidays and votes, rain indoors, a leaking radiator, a liner full of newcomers, and three census milestones when a city in orbit passes 100, 200 and 300 citizens.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_ORBITAL_HINT_1</Tag>
+		<English>Orbital cities pay per citizen: the districts of the Horizons pack give production, research, gold and culture for every person living there. Grow them.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_ORBITAL_HINT_2</Tag>
+		<English>A hull adds food and room; the life-support chain clears the disease and pollution that every citizen brings. A city of 300 needs both (Civilopedia: Orbital 2).</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_ORBITAL_HINT_3</Tag>
+		<English>The three largest habitat hulls need a minimum population only while they are being built. Once finished they never switch off.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_ORBITAL_HINT_4</Tag>
+		<English>Once you know Orbital Megastructures, every new orbital city is founded with a Bernal Sphere and a Slag Shield Shell already in place.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_ORBITAL_HINT_5</Tag>
+		<English>Every citizen adds a point of disease and pollution each turn. In orbit the life-support chain removes them at the same rate.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_ORBITAL_HINT_6</Tag>
+		<English>On higher difficulty levels every citizen brings more crime. The Habitat Council Hall, Hull Warden Network and Habitat League Chamber each remove one crime per citizen every turn.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_ORBITAL_HINT_7</Tag>
+		<English>A city eats 0.2 more food per head for every citizen it has: twice the people need four times the food. That is why the late hulls are so large.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HZ_ORBITAL_HINT_8</Tag>
+		<English>Open space around an orbital city is empty until a space worker improves it. Habitats on the tiles feed the city; mirrors near the Sun build for it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_GERARD_K_O_NEILL</Tag>
+		<English>Gerard K. O'Neill</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_JOHN_DESMOND_BERNAL</Tag>
+		<English>John Desmond Bernal</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_FREEMAN_DYSON</Tag>
+		<English>Freeman Dyson</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_CARL_SAGAN</Tag>
+		<English>Carl Sagan</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SALLY_RIDE</Tag>
+		<English>Sally Ride</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KATHERINE_JOHNSON</Tag>
+		<English>Katherine Johnson</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ROBERT_L_FORWARD</Tag>
+		<English>Robert L. Forward</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_WALTER_HOHMANN</Tag>
+		<English>Walter Hohmann</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ARY_STERNFELD</Tag>
+		<English>Ary Sternfeld</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_SERGEI_KOROLEV</Tag>
+		<English>Sergei Korolev</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HERMANN_OBERTH</Tag>
+		<English>Hermann Oberth</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HERMAN_POTOCNIK</Tag>
+		<English>Herman Potocnik</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KRAFFT_EHRICKE</Tag>
+		<English>Krafft Ehricke</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_PETER_GLASER</Tag>
+		<English>Peter Glaser</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_DANDRIDGE_COLE</Tag>
+		<English>Dandridge Cole</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MAXIME_FAGET</Tag>
+		<English>Maxime Faget</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_VALENTIN_GLUSHKO</Tag>
+		<English>Valentin Glushko</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_MIKHAIL_TIKHONRAVOV</Tag>
+		<English>Mikhail Tikhonravov</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_QIAN_XUESEN</Tag>
+		<English>Qian Xuesen</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_VIKRAM_SARABHAI</Tag>
+		<English>Vikram Sarabhai</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_HIDEO_ITOKAWA</Tag>
+		<English>Hideo Itokawa</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ROBERT_ESNAULT_PELTERIE</Tag>
+		<English>Robert Esnault-Pelterie</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ERNST_STUHLINGER</Tag>
+		<English>Ernst Stuhlinger</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_YURI_KONDRATYUK</Tag>
+		<English>Yuri Kondratyuk</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_FRIEDRICH_ZANDER</Tag>
+		<English>Friedrich Zander</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_KALPANA_CHAWLA</Tag>
+		<English>Kalpana Chawla</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_CHESLEY_BONESTELL</Tag>
+		<English>Chesley Bonestell</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ARTHUR_C_CLARKE</Tag>
+		<English>Arthur C. Clarke</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_ALEXEI_LEONOV</Tag>
+		<English>Alexei Leonov</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GREAT_PERSON_HZ_OLAF_STAPLEDON</Tag>
+		<English>Olaf Stapledon</English>
+	</TEXT>
+</Civ4GameText>

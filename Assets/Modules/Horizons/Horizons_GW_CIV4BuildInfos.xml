@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Horizons module, batch GW: one build per improvement (the AI weighs only improvements that have a build;
+     iTime below 10000). No ObsoleteTech: a pillaged complementary can always be rebuilt (plan section 10).
+     FeatureStructs only where CONTENT_R10.tsv says the build clears features (copied verbatim from the live
+     build it names); every other build leaves the feature standing. Builders:
+     zDepend_Horizons_GW_CIV4UnitInfos.xml. -->
+<Civ4BuildInfos xmlns="x-schema:../../XML/Schema/C2C_CIV4UnitSchema.xml">
+	<BuildInfos>
+		<!-- Navigation Buoy: 300 / 10; removes no feature -->
+		<BuildInfo>
+			<Type>BUILD_HZ_NAVIGATION_BUOY</Type>
+			<Description>TXT_KEY_BUILD_HZ_NAVIGATION_BUOY</Description>
+			<PrereqTech>TECH_NAVIGATION</PrereqTech>
+			<iTime>300</iTime>
+			<iCost>10</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_NAVIGATION_BUOY</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/builds/Tower.dds</Button>
+		</BuildInfo>
+		<!-- Fish Haven: 600 / 20; removes no feature -->
+		<BuildInfo>
+			<Type>BUILD_HZ_ARTIFICIAL_REEF</Type>
+			<Description>TXT_KEY_BUILD_HZ_ARTIFICIAL_REEF</Description>
+			<PrereqTech>TECH_MARINE_BIOLOGY</PrereqTech>
+			<iTime>600</iTime>
+			<iCost>20</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_ARTIFICIAL_REEF</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Horizons/hz_impr_kelp_farm.dds</Button>
+		</BuildInfo>
+		<!-- Offshore Wind Farm: 1600 / 120; removes no feature -->
+		<BuildInfo>
+			<Type>BUILD_HZ_OFFSHORE_WIND_FARM</Type>
+			<Description>TXT_KEY_BUILD_HZ_OFFSHORE_WIND_FARM</Description>
+			<PrereqTech>TECH_RENEWABLE_ENERGY</PrereqTech>
+			<iTime>1600</iTime>
+			<iCost>120</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_OFFSHORE_WIND_FARM</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Builds/BuildWindgenerator.dds</Button>
+		</BuildInfo>
+		<!-- Floating Solar: 1800 / 100; removes no feature -->
+		<BuildInfo>
+			<Type>BUILD_HZ_FLOATING_SOLAR</Type>
+			<Description>TXT_KEY_BUILD_HZ_FLOATING_SOLAR</Description>
+			<PrereqTech>TECH_ECOLOGICAL_ENGINEERING</PrereqTech>
+			<iTime>1800</iTime>
+			<iCost>100</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_FLOATING_SOLAR</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/electricity/Art/solarvoltplant.dds</Button>
+		</BuildInfo>
+		<!-- Wave-Energy Converter: 1500 / 100; removes no feature -->
+		<BuildInfo>
+			<Type>BUILD_HZ_WAVE_CONVERTER</Type>
+			<Description>TXT_KEY_BUILD_HZ_WAVE_CONVERTER</Description>
+			<PrereqTech>TECH_MARINE_ARCHITECTURE</PrereqTech>
+			<iTime>1500</iTime>
+			<iCost>100</iCost>
+			<bKill>0</bKill>
+			<ImprovementType>IMPROVEMENT_HZ_WAVE_CONVERTER</ImprovementType>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<iHotKeyPriority>0</iHotKeyPriority>
+			<Button>Art/Interface/Buttons/Builds/Tidal_Harness.dds</Button>
+		</BuildInfo>
+	</BuildInfos>
+</Civ4BuildInfos>
