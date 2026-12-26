@@ -1,0 +1,46 @@
+def hz_kalundborg_symbiosis():
+    cv = Canvas(4129)
+    K.sky(cv, 'day', horizon=0.20, clouds=0.4)
+    K.sea(cv, '#3f8ac0', 0.20, waves=0.3)
+    K.hills(cv, 0.30, '#5faa4a', 0.03, seed_scale=2)
+    fld = [(-0.18, 0.42, 0.10, '#8fc85a'), (0.86, 0.40, 0.08, '#e6d85a'), (0.10, 0.90, 0.09, '#e6d85a'), (0.90, 0.90, 0.08, '#8fc85a'), (1.16, 0.70, 0.12, '#e6d85a'), (-0.14, 0.76, 0.10, '#7fbf52')]
+    for x, y, s, c in fld:
+        cv.over(c, rot(rect(x - s, y - s * 0.4, x + s, y + s * 0.4, soft=1.5), 12, x, y) * 0.6)
+    if WIDE:
+        for x, y, s in ((-0.10, 0.60, 0.14), (1.10, 0.52, 0.13), (1.17, 0.92, 0.16), (-0.19, 0.95, 0.15)):
+            K.tree(cv, x, y, s)
+    # the closed loop: four pipes, each carrying one plant's by-product to the next
+    cx, cy, rx, ry = 0.5, 0.645, 0.30, 0.20
+    segs = [(270, 360, '#e04a3a'), (0, 90, '#f2c63c'), (90, 180, '#3f90e8'), (180, 270, '#eef1f4')]
+    for a0, a1, c in segs:
+        cv.shape(arc(cx, cy, rx, ry, a0, a1, 0.028), c, bevel=0.009, gloss=0.5, shadow=0.3)
+    for a0, a1, c in segs:
+        am = math.radians((a0 + a1) / 2.0)
+        ax, ay = cx + rx * math.cos(am), cy + ry * math.sin(am)
+        cv.shape(arrow(ax, ay, 0.036, math.degrees(math.atan2(ry * math.cos(am), -rx * math.sin(am)))), lighten(c, 0.35), bevel=0.006, shadow=0.2, outline=0.7, ow=0.006)
+    K.tree(cv, 0.455, 0.715, 0.15)
+    K.tree(cv, 0.555, 0.685, 0.12, leaf='#3f9a4a')
+    # power station (top)
+    X.cooling_tower(cv, 0.425, 0.505, 0.165)
+    K.puff(cv, 0.585, 0.175, 0.04, n=3, drift=(0.03, -0.03), a=0.7)
+    stack = rect(0.565, 0.20, 0.593, 0.42)
+    cv.shape(stack, '#eef0f0', bevel=0.008)
+    cv.flat(union(band(0.20, 0.235), band(0.28, 0.315)) * stack, '#d8402c', 0.9)
+    cv.shape(rect(0.475, 0.405, 0.615, 0.505), '#b4bac2', bevel=0.012)
+    windows(cv, 0.485, 0.605, 0.43, 0.48, 4, 1, col='#ffe9a0', wf=0.5, hf=0.8)
+    # refinery (right): column with flare, storage spheres
+    K.flame(cv, 0.83, 0.50, 0.075)
+    cv.shape(rect(0.815, 0.50, 0.845, 0.70), '#c9d0d8', bevel=0.01, gloss=0.5)
+    cv.mul(rects([(0.815, 0.545 + 0.045 * i, 0.845, 0.553 + 0.045 * i) for i in range(3)]), 0.3)
+    K.tank(cv, 0.765, 0.735, 0.15)
+    K.tank(cv, 0.875, 0.725, 0.115)
+    # factory (bottom)
+    cv.shape(rect(0.395, 0.80, 0.605, 0.90), '#eef0f0', bevel=0.012)
+    cv.shape(union(*[poly([(0.395 + 0.07 * i, 0.805), (0.395 + 0.07 * i, 0.745), (0.465 + 0.07 * i, 0.805)]) for i in range(3)]), '#3f6fb0', bevel=0.008, shadow=0.1)
+    windows(cv, 0.405, 0.595, 0.83, 0.875, 5, 1, col='#39485e', wf=0.5, hf=0.8)
+    # greenhouse and fish pond (left)
+    gh = poly([(0.115, 0.69), (0.115, 0.625), (0.195, 0.575), (0.275, 0.625), (0.275, 0.69)])
+    cv.shape(gh, '#aee6e0', bevel=0.012, gloss=0.8)
+    cv.over('#ffffff', lines([((0.155, 0.60), (0.155, 0.69)), ((0.195, 0.575), (0.195, 0.69)), ((0.235, 0.60), (0.235, 0.69)), ((0.115, 0.645), (0.275, 0.645))], 0.004) * gh * 0.8)
+    cv.shape(ell(0.165, 0.745, 0.055, 0.022), '#3f8fe0', bevel=0.008, depth=-0.8, gloss=0.4, shadow=0, outline=0.5)
+    return fin(cv, 'gold', 'gold')

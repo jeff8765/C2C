@@ -1,0 +1,3379 @@
+{
+ "TERRAIN_ASTEROID_SURFACE": {
+  "short": "asteroid_surface",
+  "art": "ART_DEF_TERRAIN_ASTEROID_SURFACE",
+  "base": "Art/Terrain/Textures/asteroid_surface.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_asteroid_surface.png",
+  "mean": [
+   148,
+   146,
+   148
+  ],
+  "std": [
+   32,
+   33,
+   32
+  ],
+  "base_mean": [
+   140,
+   141,
+   140
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_BADLAND": {
+  "short": "badland",
+  "art": "ART_DEF_TERRAIN_BADLAND",
+  "base": "Art/Terrain/Textures/Land/RockyBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/RockyAridDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_badland.png",
+  "mean": [
+   108,
+   92,
+   69
+  ],
+  "std": [
+   31,
+   24,
+   16
+  ],
+  "base_mean": [
+   132,
+   132,
+   132
+  ],
+  "detail_mean": [
+   104,
+   87,
+   64
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_BARREN": {
+  "short": "barren",
+  "art": "ART_DEF_TERRAIN_BARREN",
+  "base": "Art/Terrain/Textures/Land/LushBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/BarrenDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_barren.png",
+  "mean": [
+   58,
+   47,
+   32
+  ],
+  "std": [
+   11,
+   11,
+   12
+  ],
+  "base_mean": [
+   109,
+   109,
+   109
+  ],
+  "detail_mean": [
+   76,
+   65,
+   51
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_BRANESPACE": {
+  "short": "branespace",
+  "art": "ART_DEF_TERRAIN_BRANESPACE",
+  "base": "Art/Terrain/Textures/branespace.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_branespace.png",
+  "mean": [
+   26,
+   25,
+   17
+  ],
+  "std": [
+   39,
+   40,
+   34
+  ],
+  "base_mean": [
+   36,
+   36,
+   34
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_CALLISTO": {
+  "short": "callisto",
+  "art": "ART_DEF_TERRAIN_CALLISTO",
+  "base": "Art/Terrain/Textures/IceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/IceDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_callisto.png",
+  "mean": [
+   192,
+   213,
+   223
+  ],
+  "std": [
+   14,
+   15,
+   11
+  ],
+  "base_mean": [
+   199,
+   220,
+   230
+  ],
+  "detail_mean": [
+   120,
+   120,
+   120
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_CISLUNAR_SPACE": {
+  "short": "cislunar_space",
+  "art": "ART_DEF_TERRAIN_CISLUNAR_SPACE",
+  "base": "Art/Terrain/Textures/Space/SpaceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Shared/BlackDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_cislunar_space.png",
+  "mean": [
+   0,
+   0,
+   0
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   120,
+   120,
+   120
+  ],
+  "detail_mean": [
+   0,
+   0,
+   0
+  ],
+  "water": false,
+  "open_space": true,
+  "source": "P2K"
+ },
+ "TERRAIN_COAST": {
+  "short": "coast",
+  "art": "ART_DEF_TERRAIN_COAST",
+  "base": "Art/Terrain/Textures/CoastBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/CoastDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 1,
+  "tile": "terrain_coast.png",
+  "mean": [
+   26,
+   48,
+   86
+  ],
+  "std": [
+   10,
+   11,
+   11
+  ],
+  "base_mean": [
+   21,
+   45,
+   82
+  ],
+  "detail_mean": [
+   132,
+   131,
+   131
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_COAST_DEEP": {
+  "short": "coast_deep",
+  "art": "ART_DEF_TERRAIN_COAST_DEEP",
+  "base": "Art/Terrain/Textures/CoastDeepBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/CoastDeepDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 1,
+  "tile": "terrain_coast_deep.png",
+  "mean": [
+   23,
+   26,
+   18
+  ],
+  "std": [
+   22,
+   24,
+   20
+  ],
+  "base_mean": [
+   104,
+   103,
+   104
+  ],
+  "detail_mean": [
+   45,
+   48,
+   39
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_COAST_DEEP_POLAR": {
+  "short": "coast_deep_polar",
+  "art": "ART_DEF_TERRAIN_COAST_DEEP",
+  "base": "Art/Terrain/Textures/CoastDeepBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/CoastDeepDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 1,
+  "tile": "terrain_coast_deep_polar.png",
+  "mean": [
+   23,
+   26,
+   18
+  ],
+  "std": [
+   22,
+   24,
+   20
+  ],
+  "base_mean": [
+   104,
+   103,
+   104
+  ],
+  "detail_mean": [
+   45,
+   48,
+   39
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_COAST_DEEP_TROPICAL": {
+  "short": "coast_deep_tropical",
+  "art": "ART_DEF_TERRAIN_COAST_DEEP",
+  "base": "Art/Terrain/Textures/CoastDeepBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/CoastDeepDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 1,
+  "tile": "terrain_coast_deep_tropical.png",
+  "mean": [
+   23,
+   26,
+   18
+  ],
+  "std": [
+   22,
+   24,
+   20
+  ],
+  "base_mean": [
+   104,
+   103,
+   104
+  ],
+  "detail_mean": [
+   45,
+   48,
+   39
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_COAST_POLAR": {
+  "short": "coast_polar",
+  "art": "ART_DEF_TERRAIN_COAST_POLAR",
+  "base": "Art/Terrain/Textures/CoastPolarBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/CoastDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 1,
+  "tile": "terrain_coast_polar.png",
+  "mean": [
+   45,
+   49,
+   96
+  ],
+  "std": [
+   11,
+   11,
+   11
+  ],
+  "base_mean": [
+   40,
+   46,
+   92
+  ],
+  "detail_mean": [
+   132,
+   131,
+   131
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_COAST_TROPICAL": {
+  "short": "coast_tropical",
+  "art": "ART_DEF_TERRAIN_COAST_TROPICAL",
+  "base": "Art/Terrain/Textures/CoastTropBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/CoastDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 1,
+  "tile": "terrain_coast_tropical.png",
+  "mean": [
+   18,
+   66,
+   94
+  ],
+  "std": [
+   10,
+   11,
+   11
+  ],
+  "base_mean": [
+   13,
+   63,
+   90
+  ],
+  "detail_mean": [
+   132,
+   131,
+   131
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_DESERT": {
+  "short": "desert",
+  "art": "ART_DEF_TERRAIN_DESERT",
+  "base": "Art/Terrain/Textures/Land/DesertBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/DesertDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "variants": 4,
+  "tile": "terrain_desert.png",
+  "mean": [
+   159,
+   101,
+   23
+  ],
+  "std": [
+   13,
+   12,
+   9
+  ],
+  "base_mean": [
+   144,
+   107,
+   66
+  ],
+  "detail_mean": [
+   143,
+   121,
+   85
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_DISTANT_COSMOS": {
+  "short": "distant_cosmos",
+  "art": "ART_DEF_TERRAIN_DISTANT_COSMOS",
+  "base": "Art/Terrain/Textures/distant_cosmos.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_distant_cosmos.png",
+  "mean": [
+   38,
+   37,
+   33
+  ],
+  "std": [
+   64,
+   63,
+   60
+  ],
+  "base_mean": [
+   48,
+   48,
+   55
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_DISTANT_FUTURE": {
+  "short": "distant_future",
+  "art": "ART_DEF_TERRAIN_DISTANT_FUTURE",
+  "base": "Art/Terrain/Textures/distant_future.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_distant_future.png",
+  "mean": [
+   109,
+   66,
+   136
+  ],
+  "std": [
+   62,
+   56,
+   65
+  ],
+  "base_mean": [
+   124,
+   81,
+   164
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_DISTANT_PAST": {
+  "short": "distant_past",
+  "art": "ART_DEF_TERRAIN_DISTANT_PAST",
+  "base": "Art/Terrain/Textures/distant_past.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_distant_past.png",
+  "mean": [
+   86,
+   85,
+   75
+  ],
+  "std": [
+   60,
+   60,
+   56
+  ],
+  "base_mean": [
+   100,
+   101,
+   100
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_DUNES": {
+  "short": "dunes",
+  "art": "ART_DEF_TERRAIN_DUNES",
+  "base": "Art/Terrain/Textures/Land/DunesBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/DunesDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_dunes.png",
+  "mean": [
+   186,
+   144,
+   71
+  ],
+  "std": [
+   7,
+   7,
+   8
+  ],
+  "base_mean": [
+   179,
+   155,
+   99
+  ],
+  "detail_mean": [
+   135,
+   116,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_ENCELADUS": {
+  "short": "enceladus",
+  "art": "ART_DEF_TERRAIN_ENCELADUS",
+  "base": "Art/Terrain/Textures/enceladus.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_enceladus.png",
+  "mean": [
+   226,
+   223,
+   203
+  ],
+  "std": [
+   14,
+   13,
+   13
+  ],
+  "base_mean": [
+   218,
+   217,
+   195
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_EUROPA": {
+  "short": "europa",
+  "art": "ART_DEF_TERRAIN_EUROPA",
+  "base": "Art/Terrain/Textures/europa.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_europa.png",
+  "mean": [
+   152,
+   177,
+   215
+  ],
+  "std": [
+   19,
+   20,
+   21
+  ],
+  "base_mean": [
+   144,
+   171,
+   207
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_GALACTIC_CORE": {
+  "short": "galactic_core",
+  "art": "ART_DEF_TERRAIN_GALACTIC_CORE",
+  "base": "Art/Terrain/Textures/core.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/gray.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_galactic_core.png",
+  "mean": [
+   89,
+   85,
+   87
+  ],
+  "std": [
+   10,
+   7,
+   8
+  ],
+  "base_mean": [
+   139,
+   135,
+   136
+  ],
+  "detail_mean": [
+   78,
+   77,
+   78
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_GANYMEDE": {
+  "short": "ganymede",
+  "art": "ART_DEF_TERRAIN_GANYMEDE",
+  "base": "Art/Terrain/Textures/ganymede.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_ganymede.png",
+  "mean": [
+   121,
+   61,
+   44
+  ],
+  "std": [
+   16,
+   14,
+   14
+  ],
+  "base_mean": [
+   113,
+   56,
+   36
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_GRASSLAND": {
+  "short": "grassland",
+  "art": "ART_DEF_TERRAIN_GRASSLAND",
+  "base": "Art/Terrain/Textures/Land/PlainsBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/Land/GrassDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_grassland.png",
+  "mean": [
+   100,
+   109,
+   20
+  ],
+  "std": [
+   13,
+   13,
+   11
+  ],
+  "base_mean": [
+   137,
+   127,
+   87
+  ],
+  "detail_mean": [
+   91,
+   109,
+   60
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_GREEN_MARS": {
+  "short": "green_mars",
+  "art": "ART_DEF_TERRAIN_GRASSLAND",
+  "base": "Art/Terrain/Textures/Land/PlainsBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/Land/GrassDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_green_mars.png",
+  "mean": [
+   100,
+   109,
+   20
+  ],
+  "std": [
+   13,
+   13,
+   11
+  ],
+  "base_mean": [
+   137,
+   127,
+   87
+  ],
+  "detail_mean": [
+   91,
+   109,
+   60
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_GREEN_MOON": {
+  "short": "green_moon",
+  "art": "ART_DEF_TERRAIN_GRASSLAND",
+  "base": "Art/Terrain/Textures/Land/PlainsBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/Land/GrassDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_green_moon.png",
+  "mean": [
+   100,
+   109,
+   20
+  ],
+  "std": [
+   13,
+   13,
+   11
+  ],
+  "base_mean": [
+   137,
+   127,
+   87
+  ],
+  "detail_mean": [
+   91,
+   109,
+   60
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_HILL": {
+  "short": "hill",
+  "art": "ART_DEF_TERRAIN_HILL",
+  "base": "Art/Terrain/Textures/Land/HillBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "detail": "Art/Terrain/Textures/Land/HillDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 1,
+  "tile": "terrain_hill.png",
+  "mean": [
+   106,
+   91,
+   75
+  ],
+  "std": [
+   23,
+   21,
+   20
+  ],
+  "base_mean": [
+   105,
+   106,
+   103
+  ],
+  "detail_mean": [
+   128,
+   113,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_HYPERSPACE": {
+  "short": "hyperspace",
+  "art": "ART_DEF_TERRAIN_HYPERSPACE",
+  "base": "Art/Terrain/Textures/hyperspace.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_hyperspace.png",
+  "mean": [
+   179,
+   197,
+   213
+  ],
+  "std": [
+   39,
+   39,
+   25
+  ],
+  "base_mean": [
+   194,
+   214,
+   241
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_ICE": {
+  "short": "ice",
+  "art": "ART_DEF_TERRAIN_ICE",
+  "base": "Art/Terrain/Textures/Land/IceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/IceDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_ice.png",
+  "mean": [
+   171,
+   190,
+   210
+  ],
+  "std": [
+   25,
+   24,
+   22
+  ],
+  "base_mean": [
+   124,
+   131,
+   137
+  ],
+  "detail_mean": [
+   175,
+   186,
+   201
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_INFECTED_WATER": {
+  "short": "infected_water",
+  "art": "ART_DEF_TERRAIN_INFECTED_WATER",
+  "base": "Art/Terrain/Textures/CoastBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/slimycoastdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 1,
+  "tile": "terrain_infected_water.png",
+  "mean": [
+   0,
+   77,
+   0
+  ],
+  "std": [
+   0,
+   25,
+   0
+  ],
+  "base_mean": [
+   21,
+   45,
+   82
+  ],
+  "detail_mean": [
+   9,
+   159,
+   15
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_INNER_SOLAR_SYSTEM": {
+  "short": "inner_solar_system",
+  "art": "ART_DEF_TERRAIN_INNER_SOLAR_SYSTEM",
+  "base": "Art/Terrain/Textures/Space/SpaceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/Space/StarField.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_inner_solar_system.png",
+  "mean": [
+   0,
+   0,
+   0
+  ],
+  "std": [
+   2,
+   1,
+   1
+  ],
+  "base_mean": [
+   120,
+   120,
+   120
+  ],
+  "detail_mean": [
+   3,
+   2,
+   2
+  ],
+  "water": false,
+  "open_space": true,
+  "source": "P2K"
+ },
+ "TERRAIN_INTERGALACTIC_VOID": {
+  "short": "intergalactic_void",
+  "art": "ART_DEF_TERRAIN_INTERGALACTIC_VOID",
+  "base": "Art/Terrain/Textures/Space/SpaceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Shared/BlackDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_intergalactic_void.png",
+  "mean": [
+   0,
+   0,
+   0
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   120,
+   120,
+   120
+  ],
+  "detail_mean": [
+   0,
+   0,
+   0
+  ],
+  "water": false,
+  "open_space": true,
+  "source": "P2K"
+ },
+ "TERRAIN_IO": {
+  "short": "io",
+  "art": "ART_DEF_TERRAIN_IO",
+  "base": "Art/Terrain/Textures/io.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/GrassDETAIL.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_io.png",
+  "mean": [
+   46,
+   28,
+   19
+  ],
+  "std": [
+   31,
+   19,
+   16
+  ],
+  "base_mean": [
+   46,
+   29,
+   24
+  ],
+  "detail_mean": [
+   127,
+   126,
+   121
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_JAGGED": {
+  "short": "jagged",
+  "art": "ART_DEF_TERRAIN_JAGGED",
+  "base": "Art/Terrain/Textures/Land/RockyBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/RockyColdDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_jagged.png",
+  "mean": [
+   131,
+   127,
+   120
+  ],
+  "std": [
+   35,
+   34,
+   35
+  ],
+  "base_mean": [
+   132,
+   132,
+   132
+  ],
+  "detail_mean": [
+   126,
+   122,
+   115
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_JUPITER": {
+  "short": "jupiter",
+  "art": "ART_DEF_TERRAIN_JUPITER",
+  "base": "Art/Terrain/Textures/jupiter.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_jupiter.png",
+  "mean": [
+   196,
+   178,
+   120
+  ],
+  "std": [
+   26,
+   28,
+   28
+  ],
+  "base_mean": [
+   187,
+   172,
+   112
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_KUIPER_BELT_OBJECT": {
+  "short": "kuiper_belt_object",
+  "art": "ART_DEF_TERRAIN_KUIPER_BELT_OBJECT",
+  "base": "Art/Terrain/Textures/kbo.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_kuiper_belt_object.png",
+  "mean": [
+   137,
+   127,
+   97
+  ],
+  "std": [
+   51,
+   50,
+   48
+  ],
+  "base_mean": [
+   129,
+   122,
+   89
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_LAKE": {
+  "short": "lake",
+  "art": "ART_DEF_TERRAIN_LAKE",
+  "base": "Art/Terrain/Textures/Water/LakeBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Shared/GreyDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 1,
+  "tile": "terrain_lake.png",
+  "mean": [
+   165,
+   193,
+   216
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   172,
+   200,
+   224
+  ],
+  "detail_mean": [
+   120,
+   121,
+   120
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_LAKE_SHORE": {
+  "short": "lake_shore",
+  "art": "ART_DEF_TERRAIN_LAKE_SHORE",
+  "base": "Art/Terrain/Textures/Water/ShoreBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Water/ShoreDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 1,
+  "tile": "terrain_lake_shore.png",
+  "mean": [
+   77,
+   98,
+   65
+  ],
+  "std": [
+   10,
+   11,
+   13
+  ],
+  "base_mean": [
+   43,
+   80,
+   100
+  ],
+  "detail_mean": [
+   161,
+   146,
+   93
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_LAVA_OCEAN": {
+  "short": "lava_ocean",
+  "art": "ART_DEF_TERRAIN_LAVA_OCEAN",
+  "base": "Art/Terrain/Textures/LavaBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Shared/GreyDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 1,
+  "tile": "terrain_lava_ocean.png",
+  "mean": [
+   247,
+   0,
+   0
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   255,
+   0,
+   0
+  ],
+  "detail_mean": [
+   120,
+   121,
+   120
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_LOCAL_GROUP": {
+  "short": "local_group",
+  "art": "ART_DEF_TERRAIN_LOCAL_GROUP",
+  "base": "Art/Terrain/Textures/oort_cloud.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_local_group.png",
+  "mean": [
+   1,
+   8,
+   0
+  ],
+  "std": [
+   2,
+   9,
+   0
+  ],
+  "base_mean": [
+   0,
+   20,
+   0
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_LUNAR_DOME": {
+  "short": "lunar_dome",
+  "art": "ART_DEF_TERRAIN_LUNAR_DOME",
+  "base": "Art/Terrain/Textures/Land/LushBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Lunar/LunarBasaltDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_lunar_dome.png",
+  "mean": [
+   90,
+   95,
+   100
+  ],
+  "std": [
+   23,
+   23,
+   24
+  ],
+  "base_mean": [
+   109,
+   109,
+   109
+  ],
+  "detail_mean": [
+   109,
+   113,
+   119
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_LUNAR_HIGHLAND": {
+  "short": "lunar_highland",
+  "art": "ART_DEF_TERRAIN_LUNAR_HIGHLAND",
+  "base": "Art/Terrain/Textures/Land/RockyBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/LunarHighlandsDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_lunar_highland.png",
+  "mean": [
+   120,
+   120,
+   120
+  ],
+  "std": [
+   16,
+   15,
+   16
+  ],
+  "base_mean": [
+   132,
+   132,
+   132
+  ],
+  "detail_mean": [
+   116,
+   115,
+   116
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_LUNAR_MARE": {
+  "short": "lunar_mare",
+  "art": "ART_DEF_TERRAIN_LUNAR_MARE",
+  "base": "Art/Terrain/Textures/LunarMariaBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/LunarMariaDETAIL.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_lunar_mare.png",
+  "mean": [
+   102,
+   99,
+   102
+  ],
+  "std": [
+   29,
+   28,
+   29
+  ],
+  "base_mean": [
+   127,
+   126,
+   127
+  ],
+  "detail_mean": [
+   102,
+   101,
+   102
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_LUNAR_REGOLITH": {
+  "short": "lunar_regolith",
+  "art": "ART_DEF_TERRAIN_LUNAR_REGOLITH",
+  "base": "Art/Terrain/Textures/LunarRegolithBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/LunarRegolithDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_lunar_regolith.png",
+  "mean": [
+   104,
+   103,
+   104
+  ],
+  "std": [
+   23,
+   21,
+   23
+  ],
+  "base_mean": [
+   113,
+   111,
+   113
+  ],
+  "detail_mean": [
+   118,
+   119,
+   118
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_LUNAR_RILLE": {
+  "short": "lunar_rille",
+  "art": "ART_DEF_TERRAIN_LUNAR_RILLE",
+  "base": "Art/Terrain/Textures/IceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/IceDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_lunar_rille.png",
+  "mean": [
+   192,
+   213,
+   223
+  ],
+  "std": [
+   14,
+   15,
+   11
+  ],
+  "base_mean": [
+   199,
+   220,
+   230
+  ],
+  "detail_mean": [
+   120,
+   120,
+   120
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_LUSH": {
+  "short": "lush",
+  "art": "ART_DEF_TERRAIN_LUSH",
+  "base": "Art/Terrain/Textures/Land/LushBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/LushDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_lush.png",
+  "mean": [
+   33,
+   82,
+   3
+  ],
+  "std": [
+   13,
+   16,
+   7
+  ],
+  "base_mean": [
+   109,
+   109,
+   109
+  ],
+  "detail_mean": [
+   51,
+   100,
+   15
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_MARSH": {
+  "short": "marsh",
+  "art": "ART_DEF_TERRAIN_MARSH",
+  "base": "Art/Terrain/Textures/Land/TundraBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/MarshDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_marsh.png",
+  "mean": [
+   70,
+   82,
+   23
+  ],
+  "std": [
+   24,
+   23,
+   17
+  ],
+  "base_mean": [
+   95,
+   95,
+   88
+  ],
+  "detail_mean": [
+   103,
+   114,
+   61
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_MARTIAN_BARREN": {
+  "short": "martian_barren",
+  "art": "ART_DEF_TERRAIN_MARTIAN_BARREN",
+  "base": "Art/Terrain/Textures/MartianBarrenBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "detail": "Art/Terrain/Textures/Land/GrassDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_martian_barren.png",
+  "mean": [
+   154,
+   48,
+   0
+  ],
+  "std": [
+   10,
+   13,
+   0
+  ],
+  "base_mean": [
+   191,
+   66,
+   0
+  ],
+  "detail_mean": [
+   91,
+   109,
+   60
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_MARTIAN_DESERT": {
+  "short": "martian_desert",
+  "art": "ART_DEF_TERRAIN_DESERT",
+  "base": "Art/Terrain/Textures/Land/DesertBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/DesertDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "variants": 4,
+  "tile": "terrain_martian_desert.png",
+  "mean": [
+   159,
+   101,
+   23
+  ],
+  "std": [
+   13,
+   12,
+   9
+  ],
+  "base_mean": [
+   144,
+   107,
+   66
+  ],
+  "detail_mean": [
+   143,
+   121,
+   85
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_MARTIAN_DUNES": {
+  "short": "martian_dunes",
+  "art": "ART_DEF_TERRAIN_DESERT",
+  "base": "Art/Terrain/Textures/Land/DesertBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/DesertDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "variants": 4,
+  "tile": "terrain_martian_dunes.png",
+  "mean": [
+   159,
+   101,
+   23
+  ],
+  "std": [
+   13,
+   12,
+   9
+  ],
+  "base_mean": [
+   144,
+   107,
+   66
+  ],
+  "detail_mean": [
+   143,
+   121,
+   85
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_MARTIAN_ICE": {
+  "short": "martian_ice",
+  "art": "ART_DEF_TERRAIN_ICE",
+  "base": "Art/Terrain/Textures/Land/IceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/IceDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_martian_ice.png",
+  "mean": [
+   171,
+   190,
+   210
+  ],
+  "std": [
+   25,
+   24,
+   22
+  ],
+  "base_mean": [
+   124,
+   131,
+   137
+  ],
+  "detail_mean": [
+   175,
+   186,
+   201
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_MARTIAN_PERMAFROST": {
+  "short": "martian_permafrost",
+  "art": "ART_DEF_TERRAIN_PERMAFROST",
+  "base": "Art/Terrain/Textures/Land/IceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/PermafrostDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_martian_permafrost.png",
+  "mean": [
+   180,
+   192,
+   198
+  ],
+  "std": [
+   34,
+   34,
+   38
+  ],
+  "base_mean": [
+   124,
+   131,
+   137
+  ],
+  "detail_mean": [
+   183,
+   188,
+   189
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_MARTIAN_PLAINS": {
+  "short": "martian_plains",
+  "art": "ART_DEF_TERRAIN_MARTIAN_PLAINS",
+  "base": "Art/Terrain/Textures/MartianPlainsBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/Land/PlainsDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_martian_plains.png",
+  "mean": [
+   182,
+   85,
+   0
+  ],
+  "std": [
+   11,
+   13,
+   0
+  ],
+  "base_mean": [
+   194,
+   107,
+   0
+  ],
+  "detail_mean": [
+   115,
+   105,
+   79
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_MARTIAN_ROCKY": {
+  "short": "martian_rocky",
+  "art": "ART_DEF_TERRAIN_ROCKY",
+  "base": "Art/Terrain/Textures/Land/RockyBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/RockyDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "variants": 4,
+  "tile": "terrain_martian_rocky.png",
+  "mean": [
+   82,
+   79,
+   75
+  ],
+  "std": [
+   23,
+   22,
+   22
+  ],
+  "base_mean": [
+   132,
+   132,
+   132
+  ],
+  "detail_mean": [
+   78,
+   75,
+   71
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_MERCURY": {
+  "short": "mercury",
+  "art": "ART_DEF_TERRAIN_MERCURY",
+  "base": "Art/Terrain/Textures/mercuryblend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_mercury.png",
+  "mean": [
+   197,
+   196,
+   220
+  ],
+  "std": [
+   9,
+   9,
+   9
+  ],
+  "base_mean": [
+   189,
+   191,
+   212
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_METHANE_OCEAN": {
+  "short": "methane_ocean",
+  "art": "ART_DEF_TERRAIN_METHANE_OCEAN",
+  "base": "Art/Terrain/Textures/MethaneBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "detail": "Art/Shared/GreyDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 1,
+  "tile": "terrain_methane_ocean.png",
+  "mean": [
+   175,
+   116,
+   80
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   183,
+   122,
+   87
+  ],
+  "detail_mean": [
+   120,
+   121,
+   120
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_MILKY_WAY": {
+  "short": "milky_way",
+  "art": "ART_DEF_TERRAIN_MILKY_WAY",
+  "base": "Art/Terrain/Textures/milkyway.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/gray.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_milky_way.png",
+  "mean": [
+   12,
+   15,
+   13
+  ],
+  "std": [
+   5,
+   6,
+   6
+  ],
+  "base_mean": [
+   61,
+   65,
+   62
+  ],
+  "detail_mean": [
+   78,
+   77,
+   78
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_MUDDY": {
+  "short": "muddy",
+  "art": "ART_DEF_TERRAIN_MUDDY",
+  "base": "Art/Terrain/Textures/Land/MuddyBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/Land/MuddyDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_muddy.png",
+  "mean": [
+   106,
+   88,
+   42
+  ],
+  "std": [
+   12,
+   17,
+   15
+  ],
+  "base_mean": [
+   123,
+   111,
+   80
+  ],
+  "detail_mean": [
+   110,
+   104,
+   90
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_NEBULA": {
+  "short": "nebula",
+  "art": "ART_DEF_TERRAIN_NEBULA",
+  "base": "Art/Terrain/Textures/nebula.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_nebula.png",
+  "mean": [
+   138,
+   103,
+   23
+  ],
+  "std": [
+   15,
+   15,
+   9
+  ],
+  "base_mean": [
+   153,
+   120,
+   51
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_NEPTUNE": {
+  "short": "neptune",
+  "art": "ART_DEF_TERRAIN_NEPTUNE",
+  "base": "Art/Terrain/Textures/neptune.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_neptune.png",
+  "mean": [
+   48,
+   68,
+   189
+  ],
+  "std": [
+   19,
+   26,
+   30
+  ],
+  "base_mean": [
+   40,
+   62,
+   181
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_NEUTRON_STAR": {
+  "short": "neutron_star",
+  "art": "ART_DEF_TERRAIN_NEUTRON_STAR",
+  "base": "Art/Terrain/Textures/neutron_star.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_neutron_star.png",
+  "mean": [
+   14,
+   108,
+   227
+  ],
+  "std": [
+   13,
+   15,
+   8
+  ],
+  "base_mean": [
+   28,
+   125,
+   255
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_NONE": {
+  "short": "none",
+  "art": "ART_DEF_TERRAIN_NONE",
+  "base": "Art/Terrain/Textures/Space/SpaceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Shared/BlackDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_none.png",
+  "mean": [
+   0,
+   0,
+   0
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   120,
+   120,
+   120
+  ],
+  "detail_mean": [
+   0,
+   0,
+   0
+  ],
+  "water": false,
+  "open_space": true,
+  "source": "core"
+ },
+ "TERRAIN_OBSERVABLE_UNIVERSE": {
+  "short": "observable_universe",
+  "art": "ART_DEF_TERRAIN_OBSERVABLE_UNIVERSE",
+  "base": "Art/Terrain/Textures/cosmos.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_observable_universe.png",
+  "mean": [
+   45,
+   43,
+   29
+  ],
+  "std": [
+   35,
+   34,
+   28
+  ],
+  "base_mean": [
+   60,
+   59,
+   55
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_OCEAN": {
+  "short": "ocean",
+  "art": "ART_DEF_TERRAIN_OCEAN",
+  "base": "Art/Terrain/Textures/OceanBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Shared/GreyDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 1,
+  "tile": "terrain_ocean.png",
+  "mean": [
+   42,
+   70,
+   115
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   49,
+   77,
+   122
+  ],
+  "detail_mean": [
+   120,
+   121,
+   120
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_OCEAN_POLAR": {
+  "short": "ocean_polar",
+  "art": "ART_DEF_TERRAIN_OCEAN_POLAR",
+  "base": "Art/Terrain/Textures/OceanBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Shared/Grey2Detail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 1,
+  "tile": "terrain_ocean_polar.png",
+  "mean": [
+   56,
+   84,
+   128
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   49,
+   77,
+   122
+  ],
+  "detail_mean": [
+   134,
+   134,
+   134
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_OCEAN_TROPICAL": {
+  "short": "ocean_tropical",
+  "art": "ART_DEF_TERRAIN_OCEAN_TROPICAL",
+  "base": "Art/Terrain/Textures/OceanBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Shared/Grey1Detail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 1,
+  "tile": "terrain_ocean_tropical.png",
+  "mean": [
+   23,
+   50,
+   96
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   49,
+   77,
+   122
+  ],
+  "detail_mean": [
+   101,
+   100,
+   101
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_ORBIT": {
+  "short": "orbit",
+  "art": "ART_DEF_TERRAIN_CISLUNAR_SPACE",
+  "base": "Art/Terrain/Textures/Space/SpaceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Shared/BlackDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_orbit.png",
+  "mean": [
+   0,
+   0,
+   0
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   120,
+   120,
+   120
+  ],
+  "detail_mean": [
+   0,
+   0,
+   0
+  ],
+  "water": false,
+  "open_space": true,
+  "source": "P2K"
+ },
+ "TERRAIN_ORION_ARM": {
+  "short": "orion_arm",
+  "art": "ART_DEF_TERRAIN_ORION_ARM",
+  "base": "Art/Terrain/Textures/starfield.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/gray.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_orion_arm.png",
+  "mean": [
+   0,
+   0,
+   0
+  ],
+  "std": [
+   5,
+   5,
+   5
+  ],
+  "base_mean": [
+   21,
+   20,
+   20
+  ],
+  "detail_mean": [
+   78,
+   77,
+   78
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_OUTER_SOLAR_SYSTEM": {
+  "short": "outer_solar_system",
+  "art": "ART_DEF_TERRAIN_OUTER_SOLAR_SYSTEM",
+  "base": "Art/Terrain/Textures/Space/SpaceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/Space/StarField.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_outer_solar_system.png",
+  "mean": [
+   0,
+   0,
+   0
+  ],
+  "std": [
+   2,
+   1,
+   1
+  ],
+  "base_mean": [
+   120,
+   120,
+   120
+  ],
+  "detail_mean": [
+   3,
+   2,
+   2
+  ],
+  "water": false,
+  "open_space": true,
+  "source": "P2K"
+ },
+ "TERRAIN_PEAK": {
+  "short": "peak",
+  "art": "ART_DEF_TERRAIN_PEAK",
+  "base": "Art/Terrain/Textures/PeakBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/IceDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 1,
+  "tile": "terrain_peak.png",
+  "mean": [
+   125,
+   126,
+   122
+  ],
+  "std": [
+   68,
+   69,
+   70
+  ],
+  "base_mean": [
+   132,
+   133,
+   130
+  ],
+  "detail_mean": [
+   120,
+   120,
+   120
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_PERMAFROST": {
+  "short": "permafrost",
+  "art": "ART_DEF_TERRAIN_PERMAFROST",
+  "base": "Art/Terrain/Textures/Land/IceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/PermafrostDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_permafrost.png",
+  "mean": [
+   180,
+   192,
+   198
+  ],
+  "std": [
+   34,
+   34,
+   38
+  ],
+  "base_mean": [
+   124,
+   131,
+   137
+  ],
+  "detail_mean": [
+   183,
+   188,
+   189
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_PLAGUED_WATER": {
+  "short": "plagued_water",
+  "art": "ART_DEF_TERRAIN_PLAGUED_WATER",
+  "base": "Art/Terrain/Textures/CoastBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/slimycoastdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 1,
+  "tile": "terrain_plagued_water.png",
+  "mean": [
+   0,
+   77,
+   0
+  ],
+  "std": [
+   0,
+   25,
+   0
+  ],
+  "base_mean": [
+   21,
+   45,
+   82
+  ],
+  "detail_mean": [
+   9,
+   159,
+   15
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_PLAINS": {
+  "short": "plains",
+  "art": "ART_DEF_TERRAIN_PLAINS",
+  "base": "Art/Terrain/Textures/Land/PlainsBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/Land/PlainsDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_plains.png",
+  "mean": [
+   125,
+   105,
+   39
+  ],
+  "std": [
+   13,
+   12,
+   13
+  ],
+  "base_mean": [
+   137,
+   127,
+   87
+  ],
+  "detail_mean": [
+   115,
+   105,
+   79
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_RED_DWARF": {
+  "short": "red_dwarf",
+  "art": "ART_DEF_TERRAIN_RED_DWARF",
+  "base": "Art/Terrain/Textures/red_dwarf.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_red_dwarf.png",
+  "mean": [
+   85,
+   42,
+   33
+  ],
+  "std": [
+   15,
+   15,
+   9
+  ],
+  "base_mean": [
+   101,
+   59,
+   60
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_RED_GIANT": {
+  "short": "red_giant",
+  "art": "ART_DEF_TERRAIN_RED_GIANT",
+  "base": "Art/Terrain/Textures/red_giant.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_red_giant.png",
+  "mean": [
+   124,
+   30,
+   2
+  ],
+  "std": [
+   25,
+   19,
+   5
+  ],
+  "base_mean": [
+   139,
+   46,
+   21
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_ROCKY": {
+  "short": "rocky",
+  "art": "ART_DEF_TERRAIN_ROCKY",
+  "base": "Art/Terrain/Textures/Land/RockyBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/RockyDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "variants": 4,
+  "tile": "terrain_rocky.png",
+  "mean": [
+   82,
+   79,
+   75
+  ],
+  "std": [
+   23,
+   22,
+   22
+  ],
+  "base_mean": [
+   132,
+   132,
+   132
+  ],
+  "detail_mean": [
+   78,
+   75,
+   71
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_SALT_FLATS": {
+  "short": "salt_flats",
+  "art": "ART_DEF_TERRAIN_SALT",
+  "base": "Art/Terrain/Textures/Land/SaltBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/Land/SaltDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_salt_flats.png",
+  "mean": [
+   199,
+   195,
+   188
+  ],
+  "std": [
+   5,
+   5,
+   6
+  ],
+  "base_mean": [
+   245,
+   241,
+   237
+  ],
+  "detail_mean": [
+   82,
+   81,
+   79
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_SATURN": {
+  "short": "saturn",
+  "art": "ART_DEF_TERRAIN_SATURN",
+  "base": "Art/Terrain/Textures/saturnblend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_saturn.png",
+  "mean": [
+   254,
+   247,
+   91
+  ],
+  "std": [
+   2,
+   8,
+   9
+  ],
+  "base_mean": [
+   255,
+   243,
+   83
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_SCRUB": {
+  "short": "scrub",
+  "art": "ART_DEF_TERRAIN_SCRUB",
+  "base": "Art/Terrain/Textures/Land/LushBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/ScrubDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_scrub.png",
+  "mean": [
+   117,
+   105,
+   67
+  ],
+  "std": [
+   29,
+   24,
+   20
+  ],
+  "base_mean": [
+   109,
+   109,
+   109
+  ],
+  "detail_mean": [
+   136,
+   123,
+   85
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_SEA": {
+  "short": "sea",
+  "art": "ART_DEF_TERRAIN_SEA",
+  "base": "Art/Terrain/Textures/Water/SeaBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/Water/SeaDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 1,
+  "tile": "terrain_sea.png",
+  "mean": [
+   30,
+   66,
+   102
+  ],
+  "std": [
+   25,
+   22,
+   21
+  ],
+  "base_mean": [
+   59,
+   97,
+   142
+  ],
+  "detail_mean": [
+   98,
+   96,
+   87
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_SEA_DEEP": {
+  "short": "sea_deep",
+  "art": "ART_DEF_TERRAIN_SEA_DEEP",
+  "base": "Art/Terrain/Textures/Water/SeaDeepBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Shared/GreyDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 1,
+  "tile": "terrain_sea_deep.png",
+  "mean": [
+   0,
+   38,
+   101
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   2,
+   44,
+   109
+  ],
+  "detail_mean": [
+   120,
+   121,
+   120
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_SEA_DEEP_POLAR": {
+  "short": "sea_deep_polar",
+  "art": "ART_DEF_TERRAIN_SEA_DEEP_POLAR",
+  "base": "Art/Terrain/Textures/Water/SeaDeepBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Shared/Grey2Detail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 1,
+  "tile": "terrain_sea_deep_polar.png",
+  "mean": [
+   8,
+   50,
+   116
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   2,
+   44,
+   109
+  ],
+  "detail_mean": [
+   134,
+   134,
+   134
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_SEA_DEEP_TROPICAL": {
+  "short": "sea_deep_tropical",
+  "art": "ART_DEF_TERRAIN_SEA_DEEP_TROPICAL",
+  "base": "Art/Terrain/Textures/Water/SeaDeepBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Shared/Grey1Detail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 1,
+  "tile": "terrain_sea_deep_tropical.png",
+  "mean": [
+   0,
+   16,
+   82
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   2,
+   44,
+   109
+  ],
+  "detail_mean": [
+   101,
+   100,
+   101
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_SEA_POLAR": {
+  "short": "sea_polar",
+  "art": "ART_DEF_TERRAIN_SEA_POLAR",
+  "base": "Art/Terrain/Textures/Water/SeaPolBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/Water/SeaDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 1,
+  "tile": "terrain_sea_polar.png",
+  "mean": [
+   68,
+   91,
+   108
+  ],
+  "std": [
+   27,
+   22,
+   21
+  ],
+  "base_mean": [
+   98,
+   122,
+   148
+  ],
+  "detail_mean": [
+   98,
+   96,
+   87
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_SEA_TROPICAL": {
+  "short": "sea_tropical",
+  "art": "ART_DEF_TERRAIN_SEA_TROPICAL",
+  "base": "Art/Terrain/Textures/Water/SeaTropBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "detail": "Art/Terrain/Textures/Water/SeaDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 1,
+  "tile": "terrain_sea_tropical.png",
+  "mean": [
+   28,
+   94,
+   83
+  ],
+  "std": [
+   25,
+   22,
+   21
+  ],
+  "base_mean": [
+   57,
+   125,
+   123
+  ],
+  "detail_mean": [
+   98,
+   96,
+   87
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_STAR_CLUSTER": {
+  "short": "star_cluster",
+  "art": "ART_DEF_TERRAIN_STAR_CLUSTER",
+  "base": "Art/Terrain/Textures/star_cluster.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_star_cluster.png",
+  "mean": [
+   198,
+   194,
+   186
+  ],
+  "std": [
+   15,
+   15,
+   8
+  ],
+  "base_mean": [
+   214,
+   211,
+   214
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_SUBSURFACE_OCEAN": {
+  "short": "subsurface_ocean",
+  "art": "ART_DEF_TERRAIN_SUBSURFACE_OCEAN",
+  "base": "Art/Terrain/Textures/OceanBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Shared/GreyDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 1,
+  "tile": "terrain_subsurface_ocean.png",
+  "mean": [
+   42,
+   70,
+   115
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   49,
+   77,
+   122
+  ],
+  "detail_mean": [
+   120,
+   121,
+   120
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_SUN": {
+  "short": "sun",
+  "art": "ART_DEF_TERRAIN_SUN",
+  "base": "Art/Terrain/Textures/g_type.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_sun.png",
+  "mean": [
+   237,
+   185,
+   0
+  ],
+  "std": [
+   14,
+   18,
+   1
+  ],
+  "base_mean": [
+   253,
+   201,
+   6
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_SUN_LIKE_STAR": {
+  "short": "sun_like_star",
+  "art": "ART_DEF_TERRAIN_SUN_LIKE_STAR",
+  "base": "Art/Terrain/Textures/g_type.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_sun_like_star.png",
+  "mean": [
+   237,
+   185,
+   0
+  ],
+  "std": [
+   14,
+   18,
+   1
+  ],
+  "base_mean": [
+   253,
+   201,
+   6
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_TAIGA": {
+  "short": "taiga",
+  "art": "ART_DEF_TERRAIN_TAIGA",
+  "base": "Art/Terrain/Textures/Land/PlainsBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/Land/TaigaDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_taiga.png",
+  "mean": [
+   122,
+   117,
+   49
+  ],
+  "std": [
+   45,
+   45,
+   57
+  ],
+  "base_mean": [
+   137,
+   127,
+   87
+  ],
+  "detail_mean": [
+   113,
+   118,
+   87
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_TITAN": {
+  "short": "titan",
+  "art": "ART_DEF_TERRAIN_TITAN",
+  "base": "Art/Terrain/Textures/titan.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_titan.png",
+  "mean": [
+   135,
+   125,
+   111
+  ],
+  "std": [
+   68,
+   42,
+   46
+  ],
+  "base_mean": [
+   127,
+   119,
+   103
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_TRANSNEPTUNIAN_SPACE": {
+  "short": "transneptunian_space",
+  "art": "ART_DEF_TERRAIN_TRANSNEPTUNIAN_SPACE",
+  "base": "Art/Terrain/Textures/Space/SpaceBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/Space/StarField.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 4,
+  "tile": "terrain_transneptunian_space.png",
+  "mean": [
+   0,
+   0,
+   0
+  ],
+  "std": [
+   2,
+   1,
+   1
+  ],
+  "base_mean": [
+   120,
+   120,
+   120
+  ],
+  "detail_mean": [
+   3,
+   2,
+   2
+  ],
+  "water": false,
+  "open_space": true,
+  "source": "P2K"
+ },
+ "TERRAIN_TRANSTELLAR_SPACE": {
+  "short": "transtellar_space",
+  "art": "ART_DEF_TERRAIN_TRANSTELLAR_SPACE",
+  "base": "Art/Terrain/Textures/transtellar.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "detail": "Art/Terrain/Textures/swampdetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "variants": 4,
+  "tile": "terrain_transtellar_space.png",
+  "mean": [
+   4,
+   1,
+   0
+  ],
+  "std": [
+   6,
+   2,
+   0
+  ],
+  "base_mean": [
+   10,
+   0,
+   0
+  ],
+  "detail_mean": [
+   112,
+   111,
+   100
+  ],
+  "water": false,
+  "open_space": true,
+  "source": "P2K"
+ },
+ "TERRAIN_TRENCH": {
+  "short": "trench",
+  "art": "ART_DEF_TERRAIN_TRENCH",
+  "base": "Art/Terrain/Textures/Water/TrenchBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Shared/BlackDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 1,
+  "tile": "terrain_trench.png",
+  "mean": [
+   0,
+   0,
+   0
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   0,
+   0,
+   0
+  ],
+  "detail_mean": [
+   0,
+   0,
+   0
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_TRENCH_POLAR": {
+  "short": "trench_polar",
+  "art": "ART_DEF_TERRAIN_TRENCH",
+  "base": "Art/Terrain/Textures/Water/TrenchBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Shared/BlackDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 1,
+  "tile": "terrain_trench_polar.png",
+  "mean": [
+   0,
+   0,
+   0
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   0,
+   0,
+   0
+  ],
+  "detail_mean": [
+   0,
+   0,
+   0
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_TRENCH_TROPICAL": {
+  "short": "trench_tropical",
+  "art": "ART_DEF_TERRAIN_TRENCH",
+  "base": "Art/Terrain/Textures/Water/TrenchBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Shared/BlackDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "variants": 1,
+  "tile": "terrain_trench_tropical.png",
+  "mean": [
+   0,
+   0,
+   0
+  ],
+  "std": [
+   0,
+   0,
+   0
+  ],
+  "base_mean": [
+   0,
+   0,
+   0
+  ],
+  "detail_mean": [
+   0,
+   0,
+   0
+  ],
+  "water": true,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_TRITON": {
+  "short": "triton",
+  "art": "ART_DEF_TERRAIN_TRITON",
+  "base": "Art/Terrain/Textures/triton.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_triton.png",
+  "mean": [
+   168,
+   170,
+   180
+  ],
+  "std": [
+   33,
+   33,
+   34
+  ],
+  "base_mean": [
+   160,
+   164,
+   172
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_TUNDRA": {
+  "short": "tundra",
+  "art": "ART_DEF_TERRAIN_TUNDRA",
+  "base": "Art/Terrain/Textures/Land/TundraBlend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/Land/TundraDetail.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_tundra.png",
+  "mean": [
+   148,
+   129,
+   109
+  ],
+  "std": [
+   43,
+   53,
+   64
+  ],
+  "base_mean": [
+   95,
+   95,
+   88
+  ],
+  "detail_mean": [
+   180,
+   161,
+   148
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "core"
+ },
+ "TERRAIN_UMBRIEL": {
+  "short": "umbriel",
+  "art": "ART_DEF_TERRAIN_UMBRIEL",
+  "base": "Art/Terrain/Textures/umbriel.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_umbriel.png",
+  "mean": [
+   222,
+   218,
+   217
+  ],
+  "std": [
+   19,
+   18,
+   21
+  ],
+  "base_mean": [
+   214,
+   212,
+   209
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_URANUS": {
+  "short": "uranus",
+  "art": "ART_DEF_TERRAIN_URANUS",
+  "base": "Art/Terrain/Textures/uranusblend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C1.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_uranus.png",
+  "mean": [
+   140,
+   218,
+   221
+  ],
+  "std": [
+   10,
+   9,
+   9
+  ],
+  "base_mean": [
+   132,
+   213,
+   213
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_VENUS": {
+  "short": "venus",
+  "art": "ART_DEF_TERRAIN_VENUS",
+  "base": "Art/Terrain/Textures/venusblend.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_venus.png",
+  "mean": [
+   194,
+   194,
+   8
+  ],
+  "std": [
+   10,
+   9,
+   8
+  ],
+  "base_mean": [
+   186,
+   188,
+   0
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_VENUS_HIGHLANDS": {
+  "short": "venus_highlands",
+  "art": "ART_DEF_TERRAIN_VENUS_HIGHLANDS",
+  "base": "Art/Terrain/Textures/venus3.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C3.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_venus_highlands.png",
+  "mean": [
+   92,
+   80,
+   66
+  ],
+  "std": [
+   29,
+   28,
+   24
+  ],
+  "base_mean": [
+   84,
+   74,
+   58
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_VENUS_LOWLANDS": {
+  "short": "venus_lowlands",
+  "art": "ART_DEF_TERRAIN_VENUS_LOWLANDS",
+  "base": "Art/Terrain/Textures/venus2.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C2.FPK",
+  "detail": "Art/Terrain/Textures/plainsdetail.dds",
+  "detail_from": "Assets\\Art0.FPK",
+  "variants": 4,
+  "tile": "terrain_venus_lowlands.png",
+  "mean": [
+   89,
+   46,
+   32
+  ],
+  "std": [
+   20,
+   19,
+   13
+  ],
+  "base_mean": [
+   81,
+   40,
+   24
+  ],
+  "detail_mean": [
+   135,
+   133,
+   135
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "TERRAIN_VIRGO_SUPERCLUSTER": {
+  "short": "virgo_supercluster",
+  "art": "ART_DEF_TERRAIN_VIRGO_SUPERCLUSTER",
+  "base": "Art/Terrain/Textures/virgo.dds",
+  "base_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "detail": "Art/Terrain/Textures/gray.dds",
+  "detail_from": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "variants": 4,
+  "tile": "terrain_virgo_supercluster.png",
+  "mean": [
+   25,
+   29,
+   27
+  ],
+  "std": [
+   6,
+   7,
+   8
+  ],
+  "base_mean": [
+   75,
+   79,
+   76
+  ],
+  "detail_mean": [
+   78,
+   77,
+   78
+  ],
+  "water": false,
+  "open_space": false,
+  "source": "P2K"
+ },
+ "_WATER_PLANE": {
+  "texture": "Art/Terrain/Water/Water.dds",
+  "found": "Beyond the Sword\\Mods\\Caveman2Cosmos\\Assets\\C2C0.FPK",
+  "alpha": 0.5,
+  "repeat_units": 480.2494761558777,
+  "mean": [
+   28,
+   66,
+   118
+  ]
+ }
+}

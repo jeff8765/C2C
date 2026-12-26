@@ -1,0 +1,332 @@
+Functions of the painter (written by mkapi.py; rules and examples: PAINTER_V2.md, ART_GUIDE.md).
+Units: x and y run from 0 to 1 over the height of the picture; a splash shows x from -0.25 to 1.25, a portrait 0.11 to 0.89.
+
+## paint
+Z()   # Empty mask.
+full3(col)   # H x W x 3 array filled with one colour (writable copy).
+C(h)   # '#rrggbb' or (r,g,b 0..255) or float tuple -> float rgb array.
+mix(a, b, t)
+lighten(c, t)
+darken(c, t)
+sat(c, k)
+poly(pts, soft=0.6)
+ell(cx, cy, rx, ry=None, soft=0.6)
+rect(x0, y0, x1, y1, soft=0.6)
+band(y0, y1, soft=0.6)   # Horizontal band spanning the whole picture width.
+rrect(x0, y0, x1, y1, rad, soft=0.6)
+line(pts, w, soft=0.6, round_caps=True)
+arc(cx, cy, rx, ry, a0, a1, w, soft=0.6)   # Elliptical arc stroke; angles in degrees measured clockwise on screen from +x.
+ring(cx, cy, rx, ry, w, soft=0.6)
+pie(cx, cy, r, a0, a1, soft=0.6)
+regpoly(cx, cy, r, n, rot=0.0, soft=0.6)
+star(cx, cy, r, n=5, inner=0.45, rot=-math.pi / 2, soft=0.6)
+union(*ms)
+sub(a, b)
+inter(a, b)
+blur(m, s)
+shift(m, dx, dy)
+rot(m, deg, cx=0.5, cy=0.5)   # Rotate a mask about (cx, cy). Positive deg = COUNTER-clockwise on screen, negative = clockwise.
+vgrad(top, bottom, y0=0.0, y1=1.0)
+hgrad(left, right, x0=0.0, x1=1.0)
+rgrad(cx, cy, r, inner, outer, power=1.0)
+agrad(c0, c1, ang_deg)
+noise(rng, scale=8, octaves=3, persistence=0.5)   # Smooth value noise in 0..1 over the whole canvas; `scale` = cells per unit height.
+randx(rng)   # Random normalised x anywhere in the visible picture.
+cv.fill(self, col)
+cv.over(self, col, a)
+cv.add(self, col, a)   # Screen-style additive light.
+cv.mul(self, a, strength=1.0)   # Darken by mask a (0..1).
+cv.shape(self, m, col, bevel=0.035, depth=1.0, gloss=0.25, shadow=0.35, outline=0.55, sh_off=(0.012, 0.02), sh_blur=0.02, ambient=0.5, grad=0.18, ow=0.012)   # Composite mask m with colour (rgb or HxWx3) as a solid piece: form and bevel under a warm key light with cool shade, a soft cast shadow and a dark contour in the colour of the piece (paint_light.py does the work, only inside the window that the piece covers).
+cv.flat(self, m, col, a=1.0)
+cv.glow(self, m, col, size=0.04, strength=0.8)
+cv.vignette(self, strength=0.35, power=2.2)
+cv.grain(self, amt=0.035, scale=90)
+cv.frame(self, kind='bronze', w=0.05)   # Bevelled metal frame around a square picture (icon / event modes only).
+cv.badge(self, kind='gold')   # Small star gem at top-left (gold = World Wonder, silver = National Wonder). Icon mode only.
+cv.render(self, sharpen=True)
+cv.render_big(self, size=256)
+fin(cv, frame='bronze', badge=None, vig=0.3)   # Standard finish for every scene. Call it last and return its result.
+
+## kit
+sky(cv, preset='day', ground=None, horizon=0.76, sun=None, clouds=0.35, haze=0.4)   # Gradient sky with soft cloud noise; optional lit ground band and sun (x, y, r, colour).
+land(cv, col, horizon=0.76, haze_col=None, haze=0.4, rough=0.3)
+sea(cv, col='#1f6fa8', horizon=0.66, glint='#ffffff', waves=0.5)   # Water from the horizon down, with horizontal wave glints.
+hills(cv, y, col, amp=0.06, seed_scale=3, soft=1.0)   # A rolling ridge silhouette whose crest sits near y.
+mountains(cv, y, col, n=4, height=0.26, snow=True, jitter=0.5)   # Jagged peaks rising above baseline y; two-tone faces with optional snow caps.
+space(cv, tint='#0b1030', neb=None, nstars=70, neb2=None)   # 0b1030', neb=None, nstars=70, neb2=None):
+stars(cv, n=70, region=None)
+interior(cv, col='#27324a', hot='#56688c', cx=0.5, cy=0.46)   # Studio backdrop for object/emblem icons: radial glow on a dark field.
+parchment(cv, col='#e2cf9e')   # e2cf9e'):
+rays(cv, cx, cy, col='#fff2c0', n=12, strength=0.35, length=0.9)   # God-rays radiating from a point (for wonders / suns).
+planet(cv, cx, cy, r, body='earth', light=(-0.55, -0.6), tilt=None, ring=True, **over)   # A lit sphere with banding / craters / spot / rings according to the BODIES preset.
+limb(cv, body='earth', y=0.8, r=0.9, cx=0.5, **over)   # A huge planet horizon filling the bottom of the icon (orbital scenes).
+surface(cv, body='moon', horizon=0.72, sky_body=None, sky_pos=(0.76, 0.24, 0.14))   # Standing-on-the-surface (or cloud-top, for giants) backdrop. sky_body puts a planet in the sky.
+columns(cv, x0, x1, y0, y1, n=6, col=STONE, w=None)
+temple(cv, cx=0.5, base=0.8, w=0.74, h=0.62, n=6, col=STONE, tym='#b9a27a')   # b9a27a'):
+pyramid(cv, cx=0.55, base=0.8, w=0.7, h=0.56, col=SAND, steps=0, cap=None, apex_shift=0.0)   # Smooth (steps=0) or stepped pyramid with a lit and a shaded face.
+dome(cv, cx, cy, rx, ry=None, col=JADE, finial=GOLD, gloss=0.5, ribs=0)   # Half-dome whose flat base sits at y = cy.
+tower(cv, cx, base, h, w, col=STONE, roof='cone', roofcol=BRICK, windows=1, crenel=False)
+wall(cv, x0, x1, base, h, col=STONE, n=7, gate=False, gatecol='#3b2a25')   # 3b2a25'):
+arch(cv, cx, base, w, h, col=STONE, thick=0.26, inner='#00000000')   # Free-standing triumphal arch / gate.
+obelisk(cv, cx, base, h, w=0.07, col=GRANITE, cap=GOLD)
+pagoda(cv, cx, base, w=0.42, tiers=4, wallc='#b33a2c', roofc='#2f3a4a', th=0.12)   # b33a2c', roofc='#2f3a4a', th=0.12):
+stupa(cv, cx, base, s=0.5, col=MARBLE, gold=GOLD)
+hut(cv, cx, base, s=0.3, wallc=ADOBE, roofc='#b8914a', door=True)   # b8914a', door=True):
+tent(cv, cx, base, s=0.3, col='#c9a877', dark='#3a2a1c')   # c9a877', dark='#3a2a1c'):
+trilithon(cv, cx, base, s=0.22, col=GRANITE)
+bridge(cv, x0, x1, deck=0.6, base=0.86, n=4, col=STONE, thick=0.05)   # Arched masonry bridge / aqueduct.
+suspension_bridge(cv, x0=0.06, x1=0.94, deck=0.66, tower_h=0.36, col='#c8452c')   # c8452c'):
+lighthouse(cv, cx, base, h=0.6, w=0.13, col='#f2efe8', stripe='#c0392b', beam=True)   # f2efe8', stripe='#c0392b', beam=True):
+castle(cv, cx=0.5, base=0.82, w=0.72, h=0.36, col=GRANITE, roofc=BRICK, flag='#c0392b')   # c0392b'):
+factory(cv, cx=0.5, base=0.84, w=0.74, h=0.3, col=BRICK, stacks=2, smoke=True)
+puff(cv, x, y, s=0.08, n=5, col='#e6e2dc', drift=(0.04, -0.045), a=0.8)   # e6e2dc', drift=(0.04, -0.045), a=0.8):
+skyline(cv, base=0.84, x0=0.1, x1=0.9, n=7, hmin=0.18, hmax=0.56, col='#4a6a8a', lit='#ffe9a0', night=False)   # 4a6a8a', lit='#ffe9a0', night=False):
+tree(cv, cx, base, s=0.2, kind='round', leaf='#3f8a3c', trunk=WOOD)   # 3f8a3c', trunk=WOOD):
+flame(cv, cx, base, s=0.2, glow=True)
+figure(cx, base, s=0.3)   # Mask of a simple standing human figure (statue / colossus).
+gear(cx, cy, r, teeth=10, hole=0.32)
+ring_station(cv, cx, cy, s=0.34, tilt=0, col=HULL, lights='#ffe9a0', glowc='#9fe8ff')   # Wheel habitat seen at an angle.
+cylinder_hab(cv, cx, cy, s=0.5, tilt=-25, col=HULL, strip=GLASS)   # O'Neill-style cylinder with window strips.
+satellite(cv, cx, cy, s=0.8, ang=-20, body=GOLD, panel='#2a4fb3')   # 2a4fb3'):
+dish(cv, cx, base, s=0.4, col='#eef2f6', ang=-35)   # Radio telescope on a pedestal.
+rocket(cv, cx, base, s=0.6, col='#f2f2f2', trim='#c0392b', exhaust=False)   # f2f2f2', trim='#c0392b', exhaust=False):
+aerostat(cv, cx, cy, s=0.4, col='#f0e6d2', gond=STEEL, glowc='#ffe9a0')   # Floating cloud-city: lens envelope with a gondola of lit decks beneath.
+dome_hab(cv, cx, base, s=0.44, glass=GLASS, inner='#3f8a4a', rim=STEEL, lights=True)   # Pressurised glass dome on a surface, with greenery / buildings inside.
+mast(cv, cx, base, h=0.5, col=STEEL, beacon='#ff5a4a')   # Lattice antenna / drilling derrick.
+tank(cv, cx, base, s=0.2, col=STEEL, stripe='#e0a030')   # Spherical storage tank on legs.
+crystal(cv, cx, base, s=0.3, col='#7fe0ff', n=3)   # 7fe0ff', n=3):
+token(cv, col='#3a4a6a', rim='gold', r=0.4)   # Round medallion backdrop used for resource icons. Draw the emblem at centre afterwards.
+
+## kit_extra
+dish(cv, cx, base, s=0.4, col='#eef2f6', ang=-32)   # Radio telescope: tilted parabolic bowl (seen partly face-on) on a pedestal with a feed horn.
+figure(cx, base, s=0.3, arm=None, robe=True)   # Mask of a standing statue: head, shoulders and a robe flaring to the base. arm='up' raises the right arm (torch / salute); arm='out' extends it sideways.
+book(cv, cx, cy, s=0.4, cover='#8a2c2c', pages='#f2e8cf')   # Open book seen from the front.
+scroll(cv, cx, cy, s=0.4, col='#ecdcae')   # ecdcae'):
+coins(cv, cx, base, s=0.3, col=GOLD, n=3)
+flask(cv, cx, base, s=0.4, liquid='#4fd0a0', glass='#d8eef6')   # 4fd0a0', glass='#d8eef6'):
+atom(cv, cx, cy, s=0.4, col='#7fe0ff', core='#ffcf5a')   # 7fe0ff', core='#ffcf5a'):
+helix(cv, cx, cy, s=0.6, c1='#ff6a5a', c2='#5ac8ff', rung='#f2f2f2', ang=-30)   # DNA double helix.
+wheat(cv, cx, base, s=0.5, col='#e6b84a')   # e6b84a'):
+sailship(cv, cx, base, s=0.5, hull=WOOD, sail='#f2ead6', flag='#c0392b')   # f2ead6', flag='#c0392b'):
+freighter(cv, cx, cy, s=0.6, ang=-18, hull=HULL, trim='#e0a030', engine='#7fe0ff')   # Blocky interplanetary cargo hauler with a glowing drive.
+scales(cv, cx, cy, s=0.5, col=GOLD)
+drop(cx, cy, s=0.3)   # Mask of a liquid droplet.
+leaf(cx, cy, s=0.3, ang=-35)   # Mask of a pointed leaf.
+chip(cv, cx, cy, s=0.4, col='#2f3f55', pin=GOLD, core='#7fe0ff')   # 2f3f55', pin=GOLD, core='#7fe0ff'):
+network(cv, pts, links, col='#7fe0ff', node=0.028, w=0.008)   # Glowing node graph: pts = [(x, y)], links = [(i, j)].
+geyser(cv, cx, base, h=0.5, col='#e8f4ff', w=0.05)   # Cryovolcanic / steam plume.
+beam(cv, x0, y0, x1, y1, col='#9fe8ff', w=0.02, strength=0.9)   # 9fe8ff', w=0.02, strength=0.9):
+cooling_tower(cv, cx, base, s=0.3, col='#d8d4cc', steam=True)   # d8d4cc', steam=True):
+windmill(cv, cx, base, s=0.5, col=STONE, blade=WOOD)
+dam(cv, x0=0.08, x1=0.92, top=0.42, base=0.88, col='#bdb7aa', water='#2f7fb0', rock='#5f574c')   # Concrete gravity dam between rock abutments, reservoir behind, white spillways.
+amphitheatre(cv, cx=0.5, cy=0.62, s=0.8, col=STONE, tiers=3)   # Colosseum-style oval with arcaded tiers.
+cathedral(cv, cx=0.5, base=0.84, s=0.7, col=STONE, roofc=SLATE, glassc='#c04a8a')   # c04a8a'):
+palace(cv, cx=0.5, base=0.84, w=0.8, h=0.34, col=MARBLE, roofc='#3f6f9a', flag='#c0392b')   # 3f6f9a', flag='#c0392b'):
+terraces(cv, y0=0.34, y1=0.96, n=6, col='#5fae5a', water='#8fd0e8')   # Stepped hillside terraces (rice paddies / hanging gardens).
+cave(cv, cx=0.5, base=0.86, s=0.6, rock='#7a6a5a', fire=True)   # Rock face with a dark cave mouth and an optional hearth glow.
+telescope(cv, cx, base, s=0.5, col='#c9a14a', ang=-40)   # Refracting telescope on a tripod.
+
+## kit_scenery
+tile(beta=1.6, seed=1, n=512, sx=1.0, sy=1.0)   # a seamless cloud-like texture n x n (mean 0, deviation 1); beta: 1 = rough, 2.4 = soft; sx > 1 = drawn out across, sy > 1 = drawn out downwards
+samp(t, u, v)   # texture t at (u, v), one tile = 1.0, repeats
+step(a, b, x)
+lerp3(a, b, t)   # colours a, b (or H x W x 3), t = H x W
+bright(c)
+is_green(c)
+dabs(cv, x, y, l, b, ang, col, op=0.8)   # n soft ellipses: centre (x, y), half length l, half width b (units), angle (radians), colours n x 3
+clouds_over(cv, r, horizon, light, shade, amount=0.35, sun=None)   # heaped clouds that shrink and flatten towards the horizon, lit from the upper left (or from the sun)
+free_sky(cv, top, bottom, cl='#ffffff', horizon=0.76, clouds=0.35, sun=None, ground=None, haze=0.4, ns=5, glow_=0.2, shade=None)   # Sky from two colours: bright along the horizon, lit clouds of colour cl, sun = (x, y, r, colour), ground = colour below.
+sky(cv, preset='day', ground=None, horizon=0.76, sun=None, clouds=0.35, haze=0.4)   # Gradient sky with lit clouds; optional lit ground band and sun (x, y, r, colour).
+free_ground(cv, y, top, bottom, rough=0.25, scale=14, m=None, y1=1.0, soft=1.0, stones=False)   # Ground from y down, coloured top (far) -> bottom (near), with patches that grow towards the viewer; returns its mask.
+land(cv, col, horizon=0.76, haze_col=None, haze=0.4, rough=0.3)
+waves_tile(k0, seed, n=512, spread=5.0)   # seamless water surface with waves of a typical length (k0 per tile) and short crests that run across the picture
+free_water(cv, horizon, top, bottom, y1=1.02, glint='#ffffff', waves=0.5, m=None, mirror=0.7)   # Water from the horizon (or the far bank) down to y1, coloured top -> bottom, inside the mask m; returns the mask.
+sea(cv, col='#1f6fa8', horizon=0.66, glint='#ffffff', waves=0.5)   # Water from the horizon down: it mirrors the sky far away, rolls and glints near by.
+hills(cv, y, col, amp=0.06, seed_scale=3, soft=1.0)   # A rolling ridge whose crest sits near y: light from the left, woods and folds on it, haze at its foot.
+mountains(cv, y, col, n=4, height=0.26, snow=True, jitter=0.5)   # Peaks above the baseline y: broken ridges, a lit and a shaded flank with ribs, snow that lies in the hollows.
+crown(cv, clumps, leaf, seed, ragged=0.3, dark=0.55, light=0.3)   # A crown of leaves from clumps (x, y, r, depth 0..1): one height field, lit from the upper left, then leaf dabs.
+tree(cv, cx, base, s=0.2, kind='round', leaf='#3f8a3c', trunk='#8a5a34')   # 3f8a3c', trunk='#8a5a34'):
+flame(cv, cx, base, s=0.2, glow=True)
+puff(cv, x, y, s=0.08, n=5, col='#e6e2dc', drift=(0.04, -0.045), a=0.8)   # smoke or steam: rolling heaps that grow and thin out along the drift
+rock_face(cv, m, seed=0, a=1.0, snow=None, ribs=1.0, soft=0.03)   # Relief on a mountain, a crag or a cliff that is there already as the mask m: the flank under a rising outline catches the light, the one under a falling outline lies in shade, ribs and gullies run down from the crest. snow = height (y) of the snow line, or None.
+crest(pts, seed=0, rough=0.16, depth=4, a=0, b=None)   # A straight-edged outline made natural: the edges a .. b of pts are broken up (rough = how far they stray, as a part of their length). The closing edge stays straight.
+volcano(cv, cx, base, h, w, col, snow=None, seed=0, crater=0.07, hollow=1.35, haze=0.35, hazec='#c4d2e2', a=1.0, ribs=1.15)   # A volcano far off: hollow flanks, a notched rim, gullies. w = width at the foot, snow = height (y) of the snow line, crater = half width of the rim as a part of w / 2; returns its mask
+woods(cv, m, leaf='#3f7a3a', size=0.022, seed=0, grow=0.0, y0=0.0, a=1.0, other=None, share=0.3, light=0.0)   # A wooded slope from afar on the mask m: crown behind crown, each lit from the upper left, dark in the gaps. size = width of a crown at the height y0, grow = how much larger they are one unit further down, other = colour of some of the trees (share), light = brighter (+) or darker (-) as a whole, a number or a picture H x W
+rock_wall(cv, m, col, seed=0, size=0.09, tall=1.5, a=1.0, strata=0.0, turf=None, contrast=1.0)   # Bare rock close by, painted on the mask m: blocks that each turn a face of their own to the light, cracks between them, grain. size = width of a block, tall = its height / width, strata = how strongly it is layered, turf = colour of the grass on the ledges
+acacia(cv, cx, base, s, leaf='#55703a', trunk='#4a3626', half=0.56, top=0.8, thick=0.14, seed=None, sil=False)   # An umbrella thorn tree of the savanna: a forked stem, limbs that spread like a fan and a flat crown of many small tufts. half = half width of the crown, top = height of its middle, thick = half its thickness, all in parts of s. sil=True: only the outline, in the colour of the trunk.
+fields(cv, m, hy, pal, vx=0.5, ku=1.1, kz=0.45, seed=0, dike='#7a6a44', dw=0.0045, rows=9.0, haze='#d8e6ea', hazek=9.0, a=1.0)   # Fields in perspective on the ground mask m: hy = height (y) of the horizon, vx = where the lines run together; pal = colours of the crops; ku, kz = fields per unit of width / of distance (height of the eye = 1); dike = colour of the ridges between them, dw = their width near by; rows = crop rows per field
+
+## kit_planets
+space(cv, tint='#0b1030', neb=None, nstars=70, neb2=None)   # 0b1030', neb=None, nstars=70, neb2=None):
+stars(cv, n=70, region=None)
+rays(cv, cx, cy, col='#fff2c0', n=12, strength=0.35, length=0.9)   # Soft shafts of light from a point, uneven in width and length.
+planet(cv, cx, cy, r, body='earth', light=(-0.55, -0.6), tilt=None, ring=True, **over)   # A lit globe with its weather, seas, craters, cracks or rings according to the BODIES preset; returns its disc.
+
+## kit_props
+craters(cv, items, a=1.0)   # Bowls in the ground: [(x, y, rx, ry)]. The wall towards the light lies in shadow, the far wall is lit, a low rim runs round.
+surface(cv, body='moon', horizon=0.72, sky_body=None, sky_pos=(0.76, 0.24, 0.14))   # Standing-on-the-surface (or cloud-top, for giants) backdrop. sky_body puts a planet in the sky.
+interior(cv, col='#27324a', hot='#56688c', cx=0.5, cy=0.46)   # Studio backdrop for objects: glow behind the object; in the large pictures a soft shaft of light from the upper left as well.
+parchment(cv, col='#e2cf9e')   # Old parchment: uneven tone, stains, fibres, browned edges.
+tent(cv, cx, base, s=0.3, col='#c9a877', dark='#3a2a1c')   # Cloth tent: hanging sides, panels with seams and folds, a turned-back flap, poles crossed at the top, ropes.
+columns(cv, x0, x1, y0, y1, n=6, col=STONE, w=None)   # A row of columns with base, fluted shaft and capital.
+courses(cv, m, x0, x1, y0, y1, h, a=0.22, seed=0)   # Joints of cut stones on the mask m: rows of height h, stones about twice as wide, each a little different in tone.
+wall(cv, x0, x1, base, h, col=STONE, n=7, gate=False, gatecol='#3b2a25')   # City wall with merlons, stone courses, an arched gate with voussoirs.
+hut(cv, cx, base, s=0.3, wallc=ADOBE, roofc='#b8914a', door=True)   # Round hut under a thatched roof.
+
+## kit_people
+_rng(cv, k=0)   # a second source of random numbers that depends on the scene but leaves cv.rng alone
+_tube(pts, widths, bend=0.18)   # the window of a tube(): (x0, y0, x1, y1, mask), None if nothing of it lies in the picture
+tube(pts, widths, bend=0.18)   # Mask of a limb: a rounded chain through pts [(x, y), ...] with the full widths [w, ...] at these points.
+curve_m(pts, n=6, closed=True)   # Mask of a smooth closed outline through the points.
+head_m(hx, hy, s, d=1, k=1.0)   # Mask of a head nearly in profile, looking along d; the size of the old ellipse (0.072 s x 0.082 s).
+face(cv, hx, hy, s, d, skin, k=1.0, hair='#2a1c14', ear=True)   # Eye, brow, ear, mouth and the shadows between them, as far as the size allows.
+head(cv, hx, hy, s, d=1, skin='#c8906a', ol=0.5, k=1.0, features=True)   # c8906a', ol=0.5, k=1.0, features=True):
+fig(cv, P, s, top, legc=None, armc=None, skin='#c8906a', feet='#2a2018', bk=0.25, mid=None, hands=True, tw=0.2, head=True, glove=None, aw=0.068, lw=0.09, before=None, ol=0.5, pre=None)   # Jointed figure of height ~s. P: 'h' head centre, 'n' neck, 'p' pelvis, 'a1'/'a2' [elbow, hand] of the near / far arm (optional 'a1s'/'a2s' shoulder points), 'l1'/'l2' [knee, foot] of the near / far leg, 'dir' facing. Order: pre(), far arm, far leg, before(), neck, torso, near leg, head, mid(), near arm.
+palm_m(pts, aw, d=1)   # Mask of an open hand at the end of the arm pts, whose width is aw.
+palm(cv, pts, aw, skin, d=1, gloss=0.1, shadow=0.12, outline=0.45)   # An open hand at the end of the arm pts with the lines between the fingers; returns its mask.
+shoe_m(fx, fy, lw, dd=1, ang=0.0)   # Mask of a shoe for a leg of width lw that ends at (fx, fy); ang in degrees clockwise.
+limb_m(pts, w, a=1.18, b=0.96, c=0.76)   # Mask of an arm or leg of width w that tapers.
+trunk_m(n, p, sw, hw)   # Mask of a torso from the shoulders at n (width sw) to the hips at p (width hw): sloping shoulders, chest, waist, hips.
+folds(cv, m, segs, w, a=0.28)   # Soft creases in cloth, inside the mask m.
+robe_m(pts)   # Mask of a skirt or robe given by its corner points: the corners a little rounded.
+drape(cv, m, pts, a=0.26)   # Hanging folds of a robe with the corner points pts, drawn inside the mask m.
+mask_fig(cx, base, s, d=1, arm=0, arm2=0, stride=0.0, lean=0.0, slim=1.0, hr=0.085, tw=0.13, lw=0.075, aw=0.065)   # Mask of a person facing d with the joints, sizes and arm angles of the older fig(): arm / arm2 = front / back arm angle in degrees (0 down, 90 forward, 160 up), a tuple bends the elbow, None omits the arm. Returns (mask, front hand, back hand, head centre, head radius).
+upper(m, y)   # The part of the mask m of mask_fig above y, with the whole arms (the coat).
+arm_over(cv, m, col, bv, ol=0.42)   # The front arm of the last figure once more, over the coat, so that it stands out from the body.
+far_hand(cv, m, skin)   # The back hand of the last figure in the colour of the skin.
+far_hand_at(cv, cx, base, s, d, arm2, lean, slim, skin)   # The same for a scene that asked for a second figure in between.
+covered(m, p)   # Does the mask m cover the point p?
+peg_m(hx, hy, hr, d=1)   # Mask of a shaped head in place of a ball with the radius hr.
+peg_face(cv, hx, hy, hr, d, skin, hair=None, ear=True)
+creases(cv, m, n, p, sw, d=1)   # Creases of a coat or shirt on a torso from n to p with shoulders of the width sw.
+toon_m(hx, hy, hr, d=1)
+toon_shade(cv, oval, hm, skin, hr, d, beard=False)   # Warm cheeks, eye sockets, the shade under the lip and along the jaw of a cartoon head; oval(u, v, ru, rv) gives an ellipse in head units.
+peg_hair(hx, hy, hr, d=1)
+hand_at(x, y, r)   # Mask of a hand of the radius r at the end of an arm that mask_fig drew; a ball if there is none.
+ev_person(cv, x, base, s, body, skin, d=1, arm=0, arm2=0, stride=0.0, lean=0.0, legs=None, robe=None, robec=None, sh=0.25, ol=0.5, slim=1.0, gloss=0.2, sizes=(0.08, 0.125, 0.07, 0.06))   # The clothed person of the event pictures without the head: far arm, legs with shoes, coat or robe, near arm, hands. Returns (front hand, back hand, mask).
+fist(cv, P, s, skin, key='a1')   # The near hand closed round a pole or a tool that was drawn after the figure.
+hair_m(hx, hy, s, d=1)
+hair(cv, hx, hy, s, d=1, col='#2a1e16')   # Short hair on the head of fig(): over the skull, down to the nape, with a parting and a sideburn.
+nape(cv, hx, hy, s, d=1, col='#2a1e16')   # The hair that shows below a hat: temple, sideburn and the back of the head.
+statue(cx, base, s, d=1)   # Mask of a standing human figure of height s for monuments: weight on one leg, arms at the sides.
+statue_robe(cx, base, s, arm=None, robe=True)   # Mask of a standing statue seen from the front; arm='up' raises the right arm (torch, salute), 'out' stretches it sideways.
+cloth_front(cv, kind, hx, hy, hr, col, sh=0.25, ol=0.5)   # Cloth or a wig round a head seen from the front (its face stays free). Returns the mask.
+wig_back(cv, hx, hy, hr, col, sh=0.25, ol=0.5)   # A powdered wig from behind: rolls at the sides, the queue with its bow.
+front_face(cv, hx, hy, hr, skin, hair='#2a1c14', d=0, mood=0, ang=0.0)   # The features of a small face seen from the front, on a head (hr wide, 1.08 hr high) that is already there. d = -1 / 1: turned a little to that side; mood: 0 calm, 1 smiling, 2 singing or calling; ang = the whole head tilted (counter-clockwise).
+back_head_m(hx, hy, hr)   # (head, ears, hair that covers the back of the head)
+shoulders_m(x, yy, s, w)   # The back or the chest of a sitting or standing figure, cut off below.
+bust(cv, x, yy, s, w, hx, hy, hr, coat, skin, hairc, kind='hair', hatc=None, back=None, top=None, front=False, sh=0.25, ol=0.5, d=1, mood=0, body=True)   # Head and shoulders from behind (or from the front, with a face). kind: a hat or a way to wear the hair; back, top: masks of the hat.
+hair_tone(hx, skin)   # A natural colour for the hair that shows under a hat: chosen by the place, dark for dark skin.
+under(cv, hx, hy, hr, d, skin, hat, col=None, ol=0.4)   # The hair below a hat, on a head that is there already (nothing for headwear that covers it).
+wear(cv, kind, hx, hy, hr, d, col, ol=0.45, skin=None)   # Cloth or a wig round a head seen from the side, on a head with its face that is there already: wig, fullwig (17th century, judges), hood, cloth, coif, veil, scarf, bonnet, turban. Returns the mask.
+wear_m(kind, hx, hy, hr, d=1)   # (mask behind the head, mask on the head) of the cloth and wigs that wear() draws, for figures that draw the parts themselves.
+street(cv, x, base, s, col, hat='hair', hatc='#1c1a1e', skin='#e0b090', hairc=None, front=False, sh=0.25, ol=0.5, d=1)   # A person in a long coat standing in the street, from behind (or from the front): x, base = the feet, s = the height without the hat.
+tonsure_m(hx, hy, hr, d)   # A monk's ring of hair: the crown of the head stays bare.
+put_on(cv, kind, top, col, hx, hy, hr, d, skin)   # A round-8 hat (its mask is `top`) on a head that is there already: hair shows below hats; cloth and wigs get their folds and rolls.
+busts(cv, xs, y, s, coats, hats, hatcs, skins, sh, ol, dim, jit, look, hat_m, hairs, hatc, front=None)   # A row of head-and-shoulder figures: from behind if the row stands in the lower part of the picture and looks into the scene, else from the front. Takes the same random numbers from cv.rng as the first version (icons_r8_threads_a.busts).
+lum(c)
+who(x, k=0)   # (skin, colour of the hair, way to wear it) of a person in a group, chosen by the place: the same in every picture.
+vary(c, k, a=0.08)   # The cloth of the k-th person of a group that is dressed alike: a little lighter or darker, warmer or cooler.
+elbow(a, b, L, out)   # The elbow of an arm of length L from the shoulder a to the hand b (v up); out = -1 / 1: the side it points to.
+stand(cv, x, base, s, coat, legs=None, skin='#e0b090', hairc=None, kind='hair', hatc=None, front=False, la=None, ra=None, robe=False, ang=0.0, helm=None, visor=None, pack=None, feet=(-0.062, 0.062), hr=0.078, sh=0.25, ol=0.5, shoes='#1c1714', gloves=None, gloss=0.14, belt=None, trim=None, before='', d=1, mood=0, ground=True)   # An upright person seen from behind (or from the front): head with hair, jacket, trousers and shoes, or a gown (robe=True), or a pressure suit (helm = colour of the helmet, visor = colour of its window, None from behind, pack = colour of the pack on the back). x, base: between the feet; s: the height. la, ra = the arm on the left
+hat_top(kind, hx, hy, hr)   # The mask of a hat on a head seen from behind or from the front (None: no such hat).
+sit(cv, x, base, s, coat, skin='#e0b090', hairc=None, kind='hair', hatc=None, front=False, sh=0.25, ol=0.5, d=1, mood=0, cut=True, headset=None, wide=1.0)   # Head and shoulders of somebody at a table or in the row in front: x, base = middle of the lower edge (nothing is drawn below it), s = the size of the 'seat' figures of round 9: the head at base - 0.70 s, the shoulders at base - 0.47 s, 0.5 s wide. headset: colour of headphones. Returns the mask.
+behind(cv, y, fn)   # Draw with fn() what stands behind a table, a rail or a wall whose upper edge lies at y: below it nothing changes. Returns what fn() returns.
+sit_m(x, base, s, k=0)   # (shoulders, head) of the figure that sit() draws, as masks
+stand_m(x, base, s, k=0, **kw)   # (body, head) of the figure that stand() draws, as masks
+chair(cv, x, base, s, coat, skin='#e0b090', hairc=None, kind='hair', hatc=None, sh=0.25, ol=0.5, d=1, robe=True, trim=None)   # Somebody sitting on a chair, seen from the front, in a gown (robe) or in trousers; s = the height standing. The seat lies at 0.27 s. Returns the mask.
+from_behind(cv, cx, base, s, d, arm, arm2, body, legs=None, skin='#c89a74', hair='#2a1e16', ang=0.0, sh=0.25, ol=0.5, **kw)   # The person of the older figure functions (d; arm and arm2 in degrees: 0 down, 90 towards d, 160 up, a pair bends the elbow), really seen from behind. Hair None or in the colour of the skin = the hood of a clean suit. Returns (mask, front hand, (hx, hy), radius of the head).
+
+## kit_animals
+horse(cv, x, base, h, d=1, col='#c8b898', mane=None, graze=False, shaggy=False, step=0.0, hoof='#2a2420', socks=None, sh=0.35, ol=0.55, seed=1, ass=False)   # A horse; shaggy = the stocky pony of the steppe in its winter coat, step 0..1 = walking, ass = a donkey (see donkey())
+donkey(cv, x, base, h, d=1, col='#8a7c6c', load=None, step=0.6, strap='#5a3e26', seed=1)   # A donkey, with two bundles in the colour load tied over its back
+bison(cv, x, base, h, d=1, dark='#33200f', brown='#6e4526', seed=1)   # small hind quarters, shaggy shoulders, the head carried low
+muskox(cv, x, base, h, d=1, col='#4a3422', graze=False, seed=1)   # the coat hangs almost to the ground, a pale saddle, the horns lie close to the head
+deer(cv, x, base, h, d=1, col='#a8724a', head='high', antlers=True, reindeer=False, belly=None, step=0.3, sh=0.3, ol=0.5, seed=1)   # A stag (or a hind: antlers=False); head 'low' = drinking or grazing; reindeer = stockier, pale ruff, long antlers
+
+## r11kit
+era_i(era)   # 0 (prehistoric) .. 10 (stellar); accepts 'MEDI', 'medieval', 'Medieval' ...
+seed_of(name)
+mw(icon, other)   # Mode-dependent width: thin lines must survive the 6x reduction of an icon.
+S(cv, m, col, bv=0.012, gl=0.25, sh=0.3, ol=0.55, depth=1.0, grad=0.18, ow=None)   # A solid piece: bevel light, drop shadow, dark outline.
+D(cv, m, col, bv=0.006, gl=0.2, ol=0.35, depth=1.0)   # A detail lying ON another piece: no drop shadow, light outline.
+glowdot(cv, x, y, r, col='#fff2b0', strength=0.9)   # fff2b0', strength=0.9):
+tp(pts, cx, cy, s=1.0, ang=0.0)   # Transform points given in a unit box (-0.5..0.5, y down) to the picture: scale s, rotate ang (deg, CCW).
+shadow_under(cv, cx, base, w, a=0.45)
+setting(cv, place, era='renaissance', tod=None, horizon=None, **kw)   # Paint the background of a scene; returns dict(ground=y where things stand, horizon=y or None).
+far_town(cv, y, col, e=4, modern=False)   # A low, hazy row of roofs (or towers) along the horizon, full width.
+kinds(icons)   # -> the decorators (tech, building, wonder, unit, civic, promo, event) that register into `icons`.
+civic_field(cv, category)
+flanks(cv, kinds_, era='renaissance', st=None)   # Splash only: dress both sides OUTSIDE the central square (x < 0 and x > 1). kinds_: one name or a list of trees | pines | palms | cypress | town | domes | skyline | hills | rocks | ships | cranes | columns | stalls | tents | ice | stars | moons | dunes | reeds.
+side_people(cv, kind, era, ground)   # Splash only: small figures at the sides for scale (a row of heads and shoulders, or standing figures).
+thread_seal(cv, code, x=0.835, y=0.835, r=0.068)   # A small round seal in the bottom-right corner carrying the thread's glyph (icons only).
+auto_thread(name)   # The thread code whose request table (staging/<B>/art_<B>.tsv, B in AUTO_THREADS) lists scene id `name`, or None.
+emblem(cv, *parts)   # Auto-layout of one to three motifs for an emblem icon: emblem(cv, (scroll, {}), (sword, {'ang': 30})) 1 part: centred, large; 2: the first large left-centre, the second smaller over its lower right; 3: a triangle.
+scroll(cv, cx, cy, s, col='#ecdcae', ang=0, ink='#6a4a2a', seal=None)   # ecdcae', ang=0, ink='#6a4a2a', seal=None):
+slips(cv, cx, cy, s, col='#d8b870', cord='#7a2a1a', n=9, ang=0)   # A bound roll of bamboo slips (Chinese books before paper), opened flat.
+book(cv, cx, cy, s, cover='#8a2c2c', pages='#f2e8cf', open_=False)   # 8a2c2c', pages='#f2e8cf', open_=False):
+quill(cv, cx, cy, s, col='#f4f0e4', ang=-35, ink=True)   # f4f0e4', ang=-35, ink=True):
+sword(cv, cx, cy, s, ang=0, blade='#d4dae2', hilt=GOLD, grip='#5a2a1a', curved=False)   # d4dae2', hilt=GOLD, grip='#5a2a1a', curved=False):
+spear(cv, cx, cy, s, ang=0, shaft='#7a5a34', head='#c8ccd2', kind='spear')   # A pole arm along the box diagonal: kind spear | pike (longer, thin head) | halberd | lance.
+fire_lance(cv, cx, cy, s, ang=30, shaft='#7a5a34', tube='#c8a24a', flame=True)   # A Song-dynasty fire lance: a spear with a paper-and-bamboo powder tube lashed behind the head, spitting fire.
+cannon(cv, cx, cy, s, d=1, metal='#8a6a3a', carriage='#6a4422', kind='field', ang=8)   # A muzzle-loading cannon in side view: kind field (two-wheel carriage) | bombard (no carriage, huge bore) | barrel.
+balls(cv, cx, base, s, col='#3a3a40', rows=3)   # A pyramid of round shot standing on base.
+vase(cv, cx, cy, s, col=PORCELAIN, deco=COBALT, kind='baluster')   # A porcelain vessel: kind baluster (Ming-style, painted blue) | jar | bowl | flask.
+armillary(cv, cx, cy, s, col=BRASS, stand=WOOD)
+ice_block(cv, cx, cy, s, tongs=True)
+hemispheres(cv, cx, cy, s, col=COPPER, rope='#c8a46a', gap=0.0)   # Magdeburg hemispheres: two copper half-spheres pressed together, rings and ropes pulling both ways.
+cable_section(cv, cx, cy, s, sheath='#2a2a2a', armour='#8a8a90', core='#d8883a', cores=7)   # A cut submarine cable: armour wires around tarred jute, gutta-percha and copper cores.
+cable_run(cv, x0, y0, x1, y1, s=0.05, col='#2a2a2a')   # A cable lying in a curve (e.g. paying out from a ship to the sea floor).
+transistor(cv, cx, cy, s, can='#c8ccd4', legs='#d8b04a', kind='can')   # A transistor: kind can (metal TO can with three leads) | point (Bell Labs point-contact: wedge on a germanium block).
+helix(cv, cx, cy, s, c1='#ff6a5a', c2='#5ac8ff', ang=-30)   # ff6a5a', c2='#5ac8ff', ang=-30):
+scissors(cv, cx, cy, s, col='#d8dde4', grip='#d83a3a', ang=0)   # d8dde4', grip='#d83a3a', ang=0):
+saddle_frame(cv, cx, cy, s, wood='#9a6a3a', pad='#a8281e', kind='camel')   # A riding saddle seen from the side: kind camel (arched wooden frame with pommels front and back over a pad) | horse (leather seat, stirrup).
+posthorn(cv, cx, cy, s, col=BRASS, cord='#a8281e')   # The coiled post horn (badge of the posts since the 16th century).
+letter(cv, cx, cy, s, col='#f2e8d0', seal='#b02a24', ang=0)   # f2e8d0', seal='#b02a24', ang=0):
+parcel(cv, cx, cy, s, col='#c89a5a', tape='#e8d8a8', label=True)   # A cardboard box in three-quarter view, taped.
+lamp_bulb(cv, cx, cy, s, glass='#fff2b8', base='#8a8a90', lit=True, kind='bulb')   # kind bulb (incandescent) | led (a chip with a dome lens).
+gear(cv, cx, cy, s, col='#9aa4b0', teeth=10, hole=0.32)   # 9aa4b0', teeth=10, hole=0.32):
+coins(cv, cx, cy, s, col=GOLD, n=3)
+scales(cv, cx, cy, s, col=GOLD)
+flask(cv, cx, cy, s, liquid='#4fd0a0')   # 4fd0a0'):
+atom(cv, cx, cy, s, col='#7fe0ff')   # 7fe0ff'):
+chip(cv, cx, cy, s)
+fish(cv, cx, cy, s, col='#8aa8b8', belly='#e8eef0', d=1, kind='cod')   # kind cod | herring (slim, silver) | trout (spotted).
+crown(cv, cx, cy, s, col=GOLD, gem='#c8283a')   # c8283a'):
+urn(cv, cx, cy, s, col='#c8b48a', slot=True)   # A ballot urn / box.
+shield(cv, cx, cy, s, col='#2a4a8a', rim=GOLD, charge=None)   # 2a4a8a', rim=GOLD, charge=None):
+laurel(cv, cx, cy, s, col='#6aa040')   # 6aa040'):
+hourglass(cv, cx, cy, s, frame=WOOD, sand='#e8c070')   # e8c070'):
+anvil(cv, cx, cy, s, col='#4a4e56', hammer=True)   # 4a4e56', hammer=True):
+magnifier(cv, cx, cy, s, rim=BRASS, glass='#cfe8f4')   # cfe8f4'):
+bell(cv, cx, cy, s, col=BRASS)
+key(cv, cx, cy, s, col=BRASS, ang=-35)
+flame(cv, cx, cy, s, glow=True)
+drop(cv, cx, cy, s, col='#4aa8e8')   # 4aa8e8'):
+sheaf(cv, cx, cy, s, col='#e6b84a')   # e6b84a'):
+leaf(cv, cx, cy, s, col='#4a9a3a', ang=-35)   # 4a9a3a', ang=-35):
+star_badge(cv, cx, cy, s, col=GOLD, n=5)
+hand(cv, cx, cy, s, skin=SKINS[1], kind='open')   # An open hand seen from the palm (alms, help, oath) - kind open | offer (cupped, from the side).
+house(cv, cx, base, w, h, wall=PLASTER, roof='gable', roofc=TILE, rh=None, windows='rows', winc='#2a2a36', door=True, doorc='#3a2a1c', storeys=None, courses=None, trim=None, lit=False, eaves=0.02)   # A parametric building front. roof: gable | hip | flat | dome | onion | vault | shed | sawtooth | tiers | spire | pyramid | none. windows: rows | arched | slits | grid (glass curtain) | band | portholes | none. courses: brick | stone | timber (half-timbering) | glass | None. Returns dict(x0, x1, top, base, roof_top, cx).
+era_arch(roof)
+chimney(cv, x, top, h=0.22, w=0.04, col=BRICK, smoke=True)
+awning(cv, x0, x1, y, col='#c84a3a', stripe='#f4ece0', drop=0.08)   # A striped market awning sloping down from y to y + drop.
+sign(cv, x, y, r, motif, plate='#efe4c8', rim=GOLD, bracket=True, d=-1, **kw)   # A trade sign: a round plaque hanging from a wall bracket at (x, y), radius r, with motif(cv, x, y, r*1.25, **kw) painted on it. d = side of the wall (-1: bracket comes from the left).
+yurt(cv, cx, base, w, h, felt='#efe6d2', band_='#a8281e', door='#c8862a')   # A ger (yurt): lattice wall under a domed felt roof with a smoke ring.
+kiln_long(cv, x0, x1, base, h, col='#a8603a', fire='#ff8a2a', climb=0.12)   # A dragon kiln: a long tunnel kiln climbing a hillside, stoking holes along its back, a chimney at the top end.
+crane(cv, x, base, h, col='#d8a030', d=1)   # A dockside / building crane: lattice tower and jib.
+module_cyl(cv, cx, cy, L, r, ang=0, col=HULL, band_='#c8b070', windows=True)   # A space-station module: a capped cylinder seen from the side, rotated by ang.
+solar_wing(cv, cx, cy, L, w, ang=0, col='#2a4fb3', frame='#c8ccd2')   # 2a4fb3', frame='#c8ccd2'):
+headgear(cv, kind, hx, hy, s, d=1, col=None)   # Draw a hat / helmet on a head of the jointed figure (head centre hx, hy; figure height s).
+weapon(cv, kind, P, s, d=1, col=None)   # Draw a held weapon / tool at the near hand of pose P (call after person(), or use person(weapon=...)).
+person(cv, cx, base, s, d=1, pose='stand', coat='#7a3a2a', legs=None, skin=None, head='hair', headc=None, weapon_=None, arms=None, belt=None, cape=None, armour=None, wang=None, lit=None)   # A standing / walking / riding person of height s with feet at (cx, base), facing d (1 = right). pose: stand | hold | walk | shoulder | aim | brace | raise | carry | ride (or a dict of joints in body units) head: one of HEADGEAR; weapon_: spear | pike | lance | halberd | staff | fire_lance | flag_pole | rifle | musket | needle_gu
+mounted(cv, cx, base, s, mount='horse', d=1, mcol=None, coat='#7a3a2a', legs=None, head='helmet', headc=None, weapon_=None, gait='walk', armour=None, cape=None, caparison=None, saddlecloth='#a8281e')   # A rider on a horse / camel / elephant; s = overall height of the group. Returns (mount anchors, rider pose).
+ship(cv, cx, wl, s, kind='steamer', d=1, hull='#2a2a30', trim='#c8342a', upper='#f2efe8', funnel='#c8a030', sail='#f2ead6')   # A ship in side view on waterline wl; s = length. kind: steamer (emigrant / passenger steamship: two funnels, masts) | liner | sail (full-rigged) | schooner | cog | galley | tug | supply (offshore supply vessel) | dredger.
+aircraft(cv, cx, cy, s, kind='jet', d=1, col='#d8dce2', trim='#2a4a8a', ang=0)   # An aeroplane in side view (slightly from below): kind jet | airliner | prop | awacs (airliner with a rotodome) | biplane. s = length.
+submersible(cv, cx, cy, s, kind='research', col='#f2f2f0', trim='#e8602a')   # kind research (white deep-diving submersible: viewport, lights, manipulator arm) | bathyscaphe (float over a sphere) | sphere (bathysphere on a cable).
+quadruped_robot(cv, cx, base, s, col='#e8e8ea', joint='#3a3a40', d=1, load=None)   # A legged robot: box body on four jointed legs, sensor head; load = colour of carried packs (a robot mule).
+spacecraft(cv, cx, cy, s, kind='tanker', ang=-12, col=HULL, accent='#e0a030')   # kind tanker (propellant tanks on a truss, engines aft, docking probe) | tug | depot (big insulated tank with sunshade) | probe | capsule.
+boat(cv, cx, wl, s, d=1, hull='#7a5030', kind='rowing')   # Small craft: kind rowing | dory | punt.
+run(modname, icons, prefix, outdir=None, procs=6, ids=None, per_sheet=None)   # Render the module's scenes in the current PAINT_MODE into art/out/<prefix>/<mode>/<id>.png (icon mode also big/), contact sheets art/out/<prefix>/<prefix>_<mode>_N.png, and a lint report. Command line: python icons_r11_x.py [ids] [--procs N] [--sheets] [--lint] For splash mode only the ids that are wonders (a `wonder` decorator)
+make_sheets(outdir, prefix, mode, ids, per=None)
+lint(outdir, ids, others=(), dark=0.16, flat=0.06)   # Automatic first look at the 64 px icons (calibrated 2026-11-28 on round-8 rank icons, which it must flag): too dark, too flat, and look-alike pairs - silhouette (24 px luminance and edge correlation) AND colour (64-bin histogram) both close. `others` = more png paths to compare against (e.g. the neighbours of another painter). R

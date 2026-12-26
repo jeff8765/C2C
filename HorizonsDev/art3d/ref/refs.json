@@ -1,0 +1,82 @@
+{
+ "everest": {
+  "nif": "everest/peak_single.nif",
+  "scale": 1.4,
+  "art_define": "ART_DEF_FEATURE_EVEREST"
+ },
+ "uluru": {
+  "nif": "uluru/uluru.nif",
+  "scale": 4.0,
+  "art_define": "ART_DEF_FEATURE_ULURU"
+ },
+ "fuji": {
+  "nif": "fuji/fuji.nif",
+  "scale": 6.0,
+  "art_define": "ART_DEF_FEATURE_FUJI"
+ },
+ "kilimanjaro": {
+  "nif": "kilimanjaro/kilimanjaro.nif",
+  "scale": 6.0,
+  "art_define": "ART_DEF_FEATURE_KILIMANJARO"
+ },
+ "krakatoa": {
+  "nif": "krakatoa/sopka7.nif",
+  "scale": 0.7,
+  "art_define": "ART_DEF_FEATURE_KRAKATOA"
+ },
+ "barringer": {
+  "nif": "barringer/barringer_crater.nif",
+  "scale": 1.0,
+  "art_define": "ART_DEF_FEATURE_BARRINGER_CRATER"
+ },
+ "basalt": {
+  "nif": "basalt/varhany.nif",
+  "scale": 2.0,
+  "art_define": "ART_DEF_FEATURE_BASALT_ORGAN"
+ },
+ "pamukkale": {
+  "nif": "pamukkale/pamukkale.nif",
+  "scale": 3.4,
+  "art_define": "ART_DEF_FEATURE_PAMUKKALE"
+ },
+ "rockform1": {
+  "nif": "rockform1/rockform1.nif",
+  "scale": 1.0,
+  "art_define": "ART_DEF_FEATURE_ROCKFORMS (Firaxis-style rock feature)"
+ },
+ "nukuoro": {
+  "nif": "nukuoro/atolus.nif",
+  "scale": 0.8,
+  "art_define": "ART_DEF_FEATURE_NUKUORO (water: coast tropical)"
+ },
+ "sugarloaf": {
+  "nif": "sugarloaf/sugarloaf.nif",
+  "scale": 0.002,
+  "art_define": "ART_DEF_FEATURE_SUGARLOAF (water: coast)"
+ },
+ "coral_reef": {
+  "nif": "coral_reef/coral.nif",
+  "scale": 0.45,
+  "art_define": "ART_DEF_FEATURE_CORAL_REEF (water; also the Great Barrier)"
+ },
+ "asteroids": {
+  "nif": "asteroids/asteroids_15_01.nif",
+  "scale": 1.0,
+  "art_define": "ART_DEF_FEATURE_ASTEROIDS, 4-way piece (space)"
+ },
+ "small_moon": {
+  "nif": "small_moon/rockform1.nif",
+  "scale": 1.0,
+  "art_define": "ART_DEF_FEATURE_SMALL_MOON (space; a dark rockform)"
+ },
+ "sednoid": {
+  "nif": "sednoid/ice15_01.nif",
+  "scale": 1.0,
+  "art_define": "ART_DEF_FEATURE_SEDNOID, 4-way ice-pack piece (space)"
+ },
+ "lunar_crater_large": {
+  "nif": "lunar_crater_large/crater.nif",
+  "scale": 6.0,
+  "art_define": "ART_DEF_FEATURE_CRATER_LARGE (Moon)"
+ }
+}
